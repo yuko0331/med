@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>液晶凝胶合作方案</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700&display=swap">
+<style>
+/* 版式：一页纸。先讲参考方法，再讲搬到液晶凝胶上做什么、谁做、怎么推进，最后列出现在要做的事 */
+:root {
+  --bg: #f3f6f7; --surface: #ffffff; --ink: #15212b; --muted: #586874; --line: #d3dce1;
+  --accent: #0b6e79; --accent-soft: #e1f0f1;
+  --pharm: #8b3a6b; --pharm-soft: #f5e8f0; --cs: #2457a6; --cs-soft: #e5edf9;
+  --data: #edf1f3;
+  --font-display: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-body: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  color-scheme: light;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1519; --surface: #161f25; --ink: #e2e9ed; --muted: #9aabb6; --line: #2a3740;
+    --accent: #52c2cc; --accent-soft: #15302f;
+    --pharm: #e590c2; --pharm-soft: #33202c; --cs: #8bb2f2; --cs-soft: #1a2740;
+    --data: #212b32;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1519; --surface: #161f25; --ink: #e2e9ed; --muted: #9aabb6; --line: #2a3740;
+  --accent: #52c2cc; --accent-soft: #15302f;
+  --pharm: #e590c2; --pharm-soft: #33202c; --cs: #8bb2f2; --cs-soft: #1a2740;
+  --data: #212b32;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.75; }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+
+.page {
+  max-width: 880px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 2.5rem 3.5rem;
+  display: grid; gap: 2.5rem;
+}
+section { display: grid; gap: 1rem; min-width: 0; }
+header { display: grid; gap: 0.75rem; }
+h1, h2 { font-family: var(--font-display); font-weight: 700; margin: 0; line-height: 1.3; text-wrap: balance; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.3rem; }
+p { margin: 0; }
+.eyebrow { color: var(--accent); font-size: 0.8rem; letter-spacing: 0.1em; font-weight: 500; }
+.lead { font-size: 1.1rem; max-width: 38em; }
+.muted { color: var(--muted); font-size: 0.85rem; }
+
+.role { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.75rem; font-weight: 700; line-height: 1; padding: 0.3rem 0.55rem; border-radius: 999px; white-space: nowrap; }
+.role::before { content: ""; width: 0.45rem; height: 0.45rem; border-radius: 50%; background: currentColor; }
+.role.pharm { color: var(--pharm); background: var(--pharm-soft); }
+.role.cs { color: var(--cs); background: var(--cs-soft); }
+
+.split { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+.split > div { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.2rem; display: grid; gap: 0.5rem; align-content: start; min-width: 0; }
+.split ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.2rem; }
+
+.table-scroll { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; line-height: 1.6; }
+th, td { text-align: left; vertical-align: top; padding: 0.6rem 0.8rem; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: 0; }
+thead th { background: var(--data); white-space: nowrap; }
+td:first-child { white-space: nowrap; font-weight: 700; }
+
+figure { margin: 0; display: grid; gap: 0.5rem; }
+.fig { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 0.75rem; }
+.fig svg { display: block; width: 100%; height: auto; min-width: 700px; }
+figcaption { color: var(--muted); font-size: 0.85rem; }
+svg text { font-family: var(--font-body); fill: var(--ink); }
+svg .t-muted { fill: var(--muted); }
+svg .t-title { font-weight: 700; }
+svg .t-pharm { fill: var(--pharm); font-weight: 700; }
+svg .t-cs { fill: var(--cs); font-weight: 700; }
+svg .t-accent { fill: var(--accent); font-weight: 700; }
+svg .lane-pharm { fill: var(--pharm-soft); }
+svg .lane-cs { fill: var(--cs-soft); }
+svg .n-pharm { fill: var(--surface); stroke: var(--pharm); stroke-width: 1.8; }
+svg .n-cs { fill: var(--surface); stroke: var(--cs); stroke-width: 1.8; }
+svg .n-data { fill: var(--data); stroke: var(--muted); stroke-dasharray: 5 4; }
+svg .n-ref { fill: var(--surface); stroke: var(--line); stroke-width: 1.4; }
+svg .n-key { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.8; }
+svg .l-muted { fill: none; stroke: var(--muted); stroke-width: 1.6; }
+svg .l-dash { fill: none; stroke: var(--muted); stroke-width: 1.4; stroke-dasharray: 5 4; }
+svg .l-accent { fill: none; stroke: var(--accent); stroke-width: 2; }
+svg .ah { fill: var(--muted); }
+svg .ah-accent { fill: var(--accent); }
+
+.route { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+.route li { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 0.9rem 1.1rem; display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: 0.4rem 1rem; }
+.route .when { font-weight: 700; color: var(--accent); }
+.route .when small { display: block; color: var(--muted); font-weight: 400; font-size: 0.8rem; }
+.route .what { display: grid; gap: 0.35rem; min-width: 0; }
+.route .row { display: flex; gap: 0.5rem; align-items: baseline; flex-wrap: wrap; }
+.route .cost { color: var(--muted); font-size: 0.85rem; }
+@media (max-width: 560px) { .route li { grid-template-columns: 1fr; } }
+
+.asks { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; counter-reset: ask; }
+.asks li { counter-increment: ask; background: var(--pharm-soft); border-radius: 8px; padding: 0.9rem 1.1rem 0.9rem 3.3rem; position: relative; }
+.asks li::before { content: counter(ask); position: absolute; left: 1rem; top: 0.85rem; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--pharm); color: var(--surface); font-weight: 700; display: grid; place-items: center; font-size: 0.9rem; }
+.asks b { display: block; }
+.asks span { color: var(--muted); font-size: 0.9rem; }
+
+.plus { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.3rem; max-width: 44em; }
+footer { border-top: 1px solid var(--line); padding-top: 1rem; color: var(--muted); font-size: 0.85rem; display: grid; gap: 0.25rem; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <p class="eyebrow">液晶凝胶 · 文献数据 + 机器学习</p>
+  <h1>液晶凝胶合作方案</h1>
+  <p class="lead">借用 Liew 等 2026 年在 <i>J Control Release</i> 上的做法（从文献里收集数据、用机器学习找关键因素），把对象换成液晶凝胶：弄清楚组成怎样决定相态，相态又怎样决定流变和药物释放，再用模型指导我们自己配凝胶。</p>
+  <p class="muted">草案 · 待第一次碰头会确认</p>
+</header>
+
+<section aria-labelledby="h-ref">
+  <h2 id="h-ref">参考文章的做法</h2>
+  <p>Liew 等（马来西亚理科大学计算机学院 + 药学院）研究的是聚合物微针，但方法是通用的：检索文献、筛选、人工提取数据、建模、看哪些因素最重要。我们照这个流程做，只换研究对象。</p>
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 1140 180" role="img" aria-label="参考文章的六步流程：检索 3204 篇，筛出 148 篇，提取 313 个处方，整理成两个数据集，6 种模型横扫，Gradient Boosting 最好。">
+        <defs>
+          <marker id="rm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker>
+        </defs>
+        <rect x="10" y="20" width="160" height="140" rx="8" class="n-ref"/>
+        <text x="26" y="48" font-size="14" class="t-title">① 检索</text>
+        <text x="26" y="72" font-size="12" class="t-muted">PubMed +</text>
+        <text x="26" y="90" font-size="12" class="t-muted">Google Scholar</text>
+        <text x="26" y="108" font-size="12" class="t-muted">2000.1 – 2024.4</text>
+        <text x="26" y="142" font-size="19" class="t-accent">3204 篇</text>
+        <path d="M172 90 H196" class="l-muted" marker-end="url(#rm)"/>
+        <rect x="200" y="20" width="160" height="140" rx="8" class="n-ref"/>
+        <text x="216" y="48" font-size="14" class="t-title">② 筛选</text>
+        <text x="216" y="72" font-size="12" class="t-muted">只留报了力学</text>
+        <text x="216" y="90" font-size="12" class="t-muted">测试数据的</text>
+        <text x="216" y="142" font-size="19" class="t-accent">148 篇</text>
+        <path d="M362 90 H386" class="l-muted" marker-end="url(#rm)"/>
+        <rect x="390" y="20" width="160" height="140" rx="8" class="n-ref"/>
+        <text x="406" y="48" font-size="14" class="t-title">③ 提取</text>
+        <text x="406" y="72" font-size="12" class="t-muted">人工从文献录入；</text>
+        <text x="406" y="90" font-size="12" class="t-muted">图中的数据用</text>
+        <text x="406" y="108" font-size="12" class="t-muted">WebPlotDigitizer 扒</text>
+        <text x="406" y="142" font-size="19" class="t-accent">313 个处方</text>
+        <path d="M552 90 H576" class="l-muted" marker-end="url(#rm)"/>
+        <rect x="580" y="20" width="160" height="140" rx="8" class="n-ref"/>
+        <text x="596" y="48" font-size="14" class="t-title">④ 整理</text>
+        <text x="596" y="72" font-size="12" class="t-muted">按测试分成两个</text>
+        <text x="596" y="90" font-size="12" class="t-muted">数据集；处理缺失</text>
+        <text x="596" y="108" font-size="12" class="t-muted">值、取对数</text>
+        <text x="596" y="142" font-size="19" class="t-accent">202 / 605 行</text>
+        <path d="M742 90 H766" class="l-muted" marker-end="url(#rm)"/>
+        <rect x="770" y="20" width="160" height="140" rx="8" class="n-ref"/>
+        <text x="786" y="48" font-size="14" class="t-title">⑤ 建模</text>
+        <text x="786" y="72" font-size="12" class="t-muted">线性、决策树、SVR、</text>
+        <text x="786" y="90" font-size="12" class="t-muted">随机森林、GB、XGBoost</text>
+        <text x="786" y="108" font-size="12" class="t-muted">70/30 划分，贝叶斯调参</text>
+        <text x="786" y="142" font-size="19" class="t-accent">6 种模型</text>
+        <path d="M932 90 H956" class="l-muted" marker-end="url(#rm)"/>
+        <rect x="960" y="20" width="170" height="140" rx="8" class="n-ref"/>
+        <text x="976" y="48" font-size="14" class="t-title">⑥ 解释</text>
+        <text x="976" y="72" font-size="12" class="t-muted">Gradient Boosting 最好</text>
+        <text x="976" y="90" font-size="12" class="t-muted">用 SHAP 看哪些因素</text>
+        <text x="976" y="108" font-size="12" class="t-muted">最重要</text>
+        <text x="976" y="142" font-size="19" class="t-accent">R² 0.64 / 0.911</text>
+      </svg>
+    </div>
+    <figcaption>图 1　参考文章的流程（根据原文方法部分自绘）。它预测的是微针的单针失效力和 Parafilm 插入穿孔率。</figcaption>
+  </figure>
+  <div class="split">
+    <div>
+      <b>可以照搬的经验</b>
+      <ul>
+        <li>图里的数据用 WebPlotDigitizer 扒，原图截图留档</li>
+        <li>缺失多但机制上重要的特征不要删（它删掉一个后 R² 从 0.64 掉到 0.327）</li>
+        <li>数据少也别用合成数据扩充，它试过反而变差</li>
+        <li>类别变量用 one-hot</li>
+      </ul>
+    </div>
+    <div>
+      <b>它没做到、我们要补的</b>
+      <ul>
+        <li>只建了一级指标，没有往下串</li>
+        <li>按 70/30 划分，没按文献分组，结果可能偏乐观</li>
+        <li>没有湿实验验证</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="h-what">
+  <h2 id="h-what">搬到液晶凝胶上做什么</h2>
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 1100 300" role="img" aria-label="我们想建的三级关系：处方与条件决定相态（立方、六方、层状），相态影响流变（黏度、弹性模量），再影响药物释放（累积释放、突释、t50）；处方也会直接影响释放。">
+        <defs>
+          <marker id="cm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker>
+          <marker id="ca" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah-accent"/></marker>
+        </defs>
+        <text x="20" y="36" font-size="12" class="t-muted">输入：处方与条件</text>
+        <rect x="20" y="48" width="300" height="220" rx="8" class="n-ref"/>
+        <text x="38" y="82" font-size="13.5"><tspan class="t-title">脂质</tspan>：种类、比例</text>
+        <text x="38" y="118" font-size="13.5"><tspan class="t-title">水 / 溶剂</tspan>：种类、含量</text>
+        <text x="38" y="154" font-size="13.5"><tspan class="t-title">添加剂</tspan>：种类、含量</text>
+        <text x="38" y="190" font-size="13.5"><tspan class="t-title">药物</tspan>：分子量、logP、载药量</text>
+        <text x="38" y="226" font-size="13.5"><tspan class="t-title">条件</tspan>：温度、释放介质和方法</text>
+        <text x="38" y="252" font-size="11.5" class="t-muted">脂质如单油酸甘油酯、植烷三醇等</text>
+
+        <rect x="400" y="118" width="180" height="88" rx="8" class="n-key"/>
+        <text x="490" y="148" text-anchor="middle" font-size="15" class="t-title">① 相态</text>
+        <text x="490" y="170" text-anchor="middle" font-size="12.5" class="t-muted">立方 · 六方 · 层状</text>
+        <text x="490" y="190" text-anchor="middle" font-size="12" class="t-muted">偏光显微镜 · SAXS</text>
+
+        <rect x="650" y="118" width="180" height="88" rx="8" class="n-ref"/>
+        <text x="740" y="148" text-anchor="middle" font-size="15" class="t-title">② 流变</text>
+        <text x="740" y="170" text-anchor="middle" font-size="12.5" class="t-muted">黏度 · 弹性模量</text>
+        <text x="740" y="190" text-anchor="middle" font-size="12" class="t-muted">能不能注射</text>
+
+        <rect x="900" y="118" width="180" height="88" rx="8" class="n-ref"/>
+        <text x="990" y="148" text-anchor="middle" font-size="15" class="t-title">③ 释放</text>
+        <text x="990" y="170" text-anchor="middle" font-size="12.5" class="t-muted">累积释放曲线</text>
+        <text x="990" y="190" text-anchor="middle" font-size="12" class="t-muted">突释 · 释放一半的时间</text>
+
+        <path d="M320 162 H396" class="l-accent" marker-end="url(#ca)"/>
+        <path d="M580 162 H646" class="l-accent" marker-end="url(#ca)"/>
+        <path d="M830 162 H896" class="l-accent" marker-end="url(#ca)"/>
+        <path d="M490 206 C 520 270, 940 270, 975 210" class="l-dash" marker-end="url(#cm)"/>
+        <text x="732" y="288" text-anchor="middle" font-size="12" class="t-muted">相态直接影响释放快慢</text>
+        <path d="M300 48 C 360 0, 950 0, 985 114" class="l-dash" marker-end="url(#cm)"/>
+        <text x="650" y="46" text-anchor="middle" font-size="12" class="t-muted">处方本身也直接影响释放</text>
+      </svg>
+    </div>
+    <figcaption>图 2　我们想建的三级关系（草案）。相态是中间环节：同样的药，在不同相态里释放快慢可能差很多，这正好用跨文献数据来检验。</figcaption>
+  </figure>
+  <p class="muted">PubMed 试检索：液晶 + 凝胶 + 药物或释放约 430 条，再限定释放相关词约 110 条，比微针少得多。好处是相态数据很多：不少文献会画整张相图，一篇就能贡献几十个"组成 → 相态"的点。</p>
+</section>
+
+<section aria-labelledby="h-prior">
+  <h2 id="h-prior">已有的相关工作</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>文献</th><th>做了什么</th><th>数据从哪来</th></tr></thead>
+      <tbody>
+        <tr><td>Le 等 2016</td><td>用机器学习从组成、脂肪酸添加剂和温度预测脂质液晶的相态（<i>Mol Pharm</i> 13:996）</td><td>作者自己实验室的数据</td></tr>
+        <tr><td>Gazzi 等 2025</td><td>液晶中间相的生产工艺优化，用机器学习预测药物释放（<i>J Colloid Interface Sci</i> 678:595）</td><td>作者自己实验室的数据</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>两篇都只用了自己实验室的数据，也没把相态和释放串起来。我们检索到的范围内，还没有跨文献的液晶凝胶数据库。</p>
+</section>
+
+<section aria-labelledby="h-who">
+  <h2 id="h-who">谁做什么</h2>
+  <div class="split">
+    <div>
+      <span class="role cs">计算机 + AI</span>
+      <ul>
+        <li>检索、筛选文献</li>
+        <li>从全文里提取处方、相态、流变和释放数据，建库</li>
+        <li>建模，找出关键因素，挑候选处方</li>
+      </ul>
+    </div>
+    <div>
+      <span class="role pharm">药学</span>
+      <ul>
+        <li><b>定标准</b>：相态怎么判、释放怎么测、什么样的凝胶算合格</li>
+        <li><b>做裁判</b>：给一小批标准答案，抽查 AI 的结果</li>
+        <li><b>做湿实验</b>：配制、测试模型挑出的处方</li>
+      </ul>
+    </div>
+  </div>
+  <figure>
+    <div class="fig">
+      <svg viewBox="0 0 1200 380" role="img" aria-label="药学定标准，计算机用 AI 检索、筛选、提取，药学抽查约 10%，数据入库，计算机建模挑处方，药学做湿实验，实测结果回到模型，循环 2 到 3 轮。">
+        <defs>
+          <marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker>
+          <marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah-accent"/></marker>
+        </defs>
+        <rect x="10" y="20" width="1180" height="120" rx="8" class="lane-pharm"/>
+        <rect x="10" y="240" width="1180" height="120" rx="8" class="lane-cs"/>
+        <text x="62" y="86" text-anchor="middle" font-size="18" class="t-pharm">药学</text>
+        <text x="62" y="306" text-anchor="middle" font-size="18" class="t-cs">计算机</text>
+        <rect x="125" y="45" width="160" height="70" rx="6" class="n-pharm"/>
+        <text x="205" y="75" text-anchor="middle" font-size="15" class="t-title">① 定标准</text>
+        <text x="205" y="97" text-anchor="middle" font-size="12" class="t-muted">口径 · 标准答案</text>
+        <rect x="305" y="265" width="160" height="70" rx="6" class="n-cs"/>
+        <text x="385" y="295" text-anchor="middle" font-size="15" class="t-title">② 检索 · 筛选 · 提取</text>
+        <text x="385" y="317" text-anchor="middle" font-size="12" class="t-muted">AI 完成，计算机复核</text>
+        <rect x="465" y="155" width="160" height="70" rx="6" class="n-data"/>
+        <text x="545" y="185" text-anchor="middle" font-size="15" class="t-title">待抽查数据</text>
+        <text x="545" y="207" text-anchor="middle" font-size="12" class="t-muted">每个值附原文出处</text>
+        <rect x="625" y="45" width="160" height="70" rx="6" class="n-pharm"/>
+        <text x="705" y="75" text-anchor="middle" font-size="15" class="t-title">③ 抽查约 10%</text>
+        <text x="705" y="97" text-anchor="middle" font-size="12" class="t-muted">看异常值清单</text>
+        <rect x="785" y="155" width="160" height="70" rx="6" class="n-data"/>
+        <text x="865" y="185" text-anchor="middle" font-size="15" class="t-title">数据库</text>
+        <text x="865" y="207" text-anchor="middle" font-size="12" class="t-muted">已校验 · 可追溯</text>
+        <rect x="965" y="265" width="160" height="70" rx="6" class="n-cs"/>
+        <text x="1045" y="295" text-anchor="middle" font-size="15" class="t-title">④ 建模 · 挑处方</text>
+        <text x="1045" y="317" text-anchor="middle" font-size="12" class="t-muted">留一篇文献验证</text>
+        <rect x="965" y="45" width="160" height="70" rx="6" class="n-pharm"/>
+        <text x="1045" y="75" text-anchor="middle" font-size="15" class="t-title">⑤ 湿实验</text>
+        <text x="1045" y="97" text-anchor="middle" font-size="12" class="t-muted">测相态、流变、释放</text>
+        <path d="M205 115 V300 H301" class="l-muted" marker-end="url(#am)"/>
+        <text x="214" y="196" font-size="12.5">字段口径</text>
+        <text x="214" y="214" font-size="12.5">标准答案</text>
+        <path d="M385 265 V190 H461" class="l-muted" marker-end="url(#am)"/>
+        <text x="393" y="182" font-size="12.5">预填结果</text>
+        <path d="M545 155 V80 H621" class="l-muted" marker-end="url(#am)"/>
+        <text x="553" y="72" font-size="12.5">抽查样本</text>
+        <path d="M785 80 H865 V151" class="l-muted" marker-end="url(#am)"/>
+        <text x="793" y="72" font-size="12.5">抽查结论</text>
+        <path d="M865 225 V300 H961" class="l-muted" marker-end="url(#am)"/>
+        <text x="873" y="292" font-size="12.5">训练数据</text>
+        <path d="M1012 265 V119" class="l-accent" marker-end="url(#aa)"/>
+        <text x="1006" y="196" text-anchor="end" font-size="12.5" class="t-accent">候选处方</text>
+        <path d="M1078 115 V261" class="l-accent" marker-end="url(#aa)"/>
+        <text x="1084" y="196" font-size="12.5" class="t-accent">实测结果</text>
+        <text x="1045" y="220" text-anchor="middle" font-size="12.5" class="t-accent">2–3 轮</text>
+      </svg>
+    </div>
+    <figcaption>图 3　数据怎么在两边流动。灰色虚线框是流转的数据。</figcaption>
+  </figure>
+</section>
+
+<section aria-labelledby="h-route">
+  <h2 id="h-route">路线</h2>
+  <ol class="route">
+    <li>
+      <div class="when">第一步<small>对齐</small></div>
+      <div class="what">
+        <b>定口径，给标准答案</b>
+        <div class="row"><span class="role cs">计算机</span><span>试检索，搭好 AI 筛选和提取流程</span></div>
+        <div class="row"><span class="role pharm">药学</span><span>开一次碰头会定口径；两人各筛几百条摘要作标准答案</span></div>
+      </div>
+    </li>
+    <li>
+      <div class="when">第二步<small>建库</small></div>
+      <div class="what">
+        <b>AI 建库：处方、相态、流变、释放</b>
+        <div class="row"><span class="role cs">计算机</span><span>AI 筛文献、提取数据、扒释放曲线和相图，校验后入库</span></div>
+        <div class="row"><span class="role pharm">药学</span><span>抽查约 10% 的录入结果，看异常值清单</span></div>
+      </div>
+    </li>
+    <li>
+      <div class="when">第三步<small>建模</small></div>
+      <div class="what">
+        <b>找出决定相态、流变、释放的关键因素</b>
+        <div class="row"><span class="role cs">计算机</span><span>三级分别建模，按"换一篇文献还准不准"验证，划出能做的候选处方</span></div>
+        <div class="row"><span class="role pharm">药学</span><span>判断结论在药剂学上说不说得通</span></div>
+      </div>
+    </li>
+    <li>
+      <div class="when">第四步<small>湿实验</small></div>
+      <div class="what">
+        <b>模型挑处方，药学配出来测</b>
+        <div class="row"><span class="role cs">计算机</span><span>每轮根据实测结果更新模型，挑下一批</span></div>
+        <div class="row"><span class="role pharm">药学</span><span>先做 1–2 个参比处方，再做 2–3 轮，测相态、流变、释放</span></div>
+        <span class="cost">药学的主要工作量在这一步</span>
+      </div>
+    </li>
+    <li>
+      <div class="when">第五步<small>成文</small></div>
+      <div class="what">
+        <b>一起写论文</b>
+        <div class="row"><span class="role cs">计算机</span><span>数据与模型方法、结果图表</span></div>
+        <div class="row"><span class="role pharm">药学</span><span>引言、材料方法、机制讨论</span></div>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section aria-labelledby="h-now">
+  <h2 id="h-now">现在请你们做的四件事</h2>
+  <ol class="asks">
+    <li><b>确认方向和范围</b><span>只做体相液晶凝胶，还是把立方液晶纳米粒（cubosome）也算进来；终点是否就是相态 → 流变 → 释放这三级</span></li>
+    <li><b>告诉我们实验室条件</b><span>有哪些脂质原料和添加剂；能不能做偏光显微镜、SAXS、流变；释放怎么测；每月能配、能测几个处方</span></li>
+    <li><b>定三个口径</b><span>相态怎么判定（只看偏光，还是要 SAXS；两相共存怎么记）；释放怎么测、怎么算；什么样的凝胶算合格（比如释放持续多久、突释不超过多少、黏度在什么范围）</span></li>
+    <li><b>指定三个人</b><span>两人筛摘要作标准答案，一人裁定分歧</span></li>
+  </ol>
+  <p class="muted">这四件事一次约 45 分钟的碰头会就能过完。</p>
+</section>
+
+<section aria-labelledby="h-plus">
+  <h2 id="h-plus">比参考文章多做的三步</h2>
+  <ul class="plus">
+    <li><b>串起三级</b>：从组成到相态，再到流变和释放，看相态在中间起多大作用。</li>
+    <li><b>验证更严</b>：按"换一篇没见过的文献还准不准"来验证，不用随机划分。</li>
+    <li><b>有湿实验</b>：模型挑处方，药学配出来验证，循环 2–3 轮。</li>
+  </ul>
+</section>
+
+<footer>
+  <p>参考方法：Liew XY 等，<i>J Control Release</i> 2026, 390, 114505，<a href="https://doi.org/10.1016/j.jconrel.2025.114505">doi:10.1016/j.jconrel.2025.114505</a></p>
+  <p>相关工作：Le TC 等，<i>Mol Pharm</i> 2016, 13, 996，<a href="https://doi.org/10.1021/acs.molpharmaceut.5b00848">doi:10.1021/acs.molpharmaceut.5b00848</a>；Gazzi R 等，<i>J Colloid Interface Sci</i> 2025, 678, 595，<a href="https://doi.org/10.1016/j.jcis.2024.09.099">doi:10.1016/j.jcis.2024.09.099</a>（文献信息检索自 PubMed）</p>
+</footer>
+
+</div>
+</body>
+</html>

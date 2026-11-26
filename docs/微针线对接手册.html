@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>微针线对接手册</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* 版式：实验手册。宽屏左侧目录常驻，右侧单栏阅读；角色（药学 / 计算机 / 共同）用固定的三种语义色标注 */
+:root {
+  --bg: #f3f6f7;
+  --surface: #ffffff;
+  --ink: #15212b;
+  --muted: #586874;
+  --line: #d3dce1;
+  --accent: #0b6e79;
+  --accent-soft: #e1f0f1;
+  --pharm: #8b3a6b;
+  --pharm-soft: #f5e8f0;
+  --cs: #2457a6;
+  --cs-soft: #e5edf9;
+  --shared: #4a5a66;
+  --shared-soft: #e6ebee;
+  --warn: #9a5800;
+  --warn-soft: #fbf0e0;
+
+  --font-display: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-body: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --step--1: 0.8125rem;
+  --step-0: 0.9375rem;
+  --step-1: 1.125rem;
+  --step-2: 1.4rem;
+  --step-3: 2rem;
+  --radius: 6px;
+  color-scheme: light;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1519;
+    --surface: #161f25;
+    --ink: #e2e9ed;
+    --muted: #9aabb6;
+    --line: #2a3740;
+    --accent: #52c2cc;
+    --accent-soft: #15302f;
+    --pharm: #e590c2;
+    --pharm-soft: #33202c;
+    --cs: #8bb2f2;
+    --cs-soft: #1a2740;
+    --shared: #aab8c2;
+    --shared-soft: #212b32;
+    --warn: #f0b264;
+    --warn-soft: #33281a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1519;
+  --surface: #161f25;
+  --ink: #e2e9ed;
+  --muted: #9aabb6;
+  --line: #2a3740;
+  --accent: #52c2cc;
+  --accent-soft: #15302f;
+  --pharm: #e590c2;
+  --pharm-soft: #33202c;
+  --cs: #8bb2f2;
+  --cs-soft: #1a2740;
+  --shared: #aab8c2;
+  --shared-soft: #212b32;
+  --warn: #f0b264;
+  --warn-soft: #33281a;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--step-0);
+  line-height: 1.75;
+}
+img, svg { max-width: 100%; }
+[hidden] { display: none !important; }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:focus-visible, input:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px;
+}
+code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
+code {
+  background: var(--shared-soft); padding: 0.05em 0.35em; border-radius: 4px;
+  overflow-wrap: anywhere;
+}
+
+.wrap {
+  max-width: 1180px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 2.5rem 4rem;
+  display: grid; grid-template-columns: 1fr; gap: 2.5rem;
+}
+@media (min-width: 1000px) {
+  .wrap { grid-template-columns: 200px minmax(0, 1fr); gap: 3rem; }
+}
+
+/* 目录 */
+.toc { display: none; }
+@media (min-width: 1000px) {
+  .toc {
+    display: block; position: sticky;
+    top: calc(env(safe-area-inset-top, 0px) + 1.5rem);
+    align-self: start; font-size: var(--step--1);
+  }
+}
+.toc p { margin: 0 0 0.5rem; color: var(--muted); letter-spacing: 0.08em; font-size: 0.75rem; }
+.toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.15rem; }
+.toc a { display: block; color: var(--muted); text-decoration: none; padding: 0.2rem 0.5rem; border-radius: 4px; }
+.toc a:hover { color: var(--ink); background: var(--shared-soft); }
+
+main { min-width: 0; display: grid; gap: 3.25rem; }
+section { min-width: 0; display: grid; gap: 1rem; scroll-margin-top: 1.5rem; }
+.prose { max-width: 42em; }
+.prose p, section > p { margin: 0; }
+
+/* 标题 */
+.eyebrow { margin: 0; color: var(--accent); font-size: var(--step--1); letter-spacing: 0.1em; font-weight: 500; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; line-height: 1.3; }
+h1 { font-size: var(--step-3); font-weight: 700; }
+h2 { font-size: var(--step-2); font-weight: 700; display: flex; gap: 0.6rem; align-items: baseline; flex-wrap: wrap; }
+h2 .num { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); font-weight: 500; }
+h3 { font-size: var(--step-1); font-weight: 600; }
+.lead { font-size: var(--step-1); line-height: 1.7; max-width: 38em; margin: 0; }
+.meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; color: var(--muted); font-size: var(--step--1); margin: 0; }
+
+header.top { display: grid; gap: 1rem; padding-bottom: 1.75rem; border-bottom: 1px solid var(--line); }
+
+/* 角色标签 */
+.role {
+  display: inline-flex; align-items: center; gap: 0.3rem;
+  font-size: 0.75rem; font-weight: 500; line-height: 1;
+  padding: 0.28rem 0.5rem; border-radius: 999px; white-space: nowrap;
+}
+.role::before { content: ""; width: 0.45rem; height: 0.45rem; border-radius: 50%; background: currentColor; }
+.role.pharm { color: var(--pharm); background: var(--pharm-soft); }
+.role.cs { color: var(--cs); background: var(--cs-soft); }
+.role.shared { color: var(--shared); background: var(--shared-soft); }
+.legend { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; color: var(--muted); font-size: var(--step--1); }
+
+.status {
+  display: inline-block; font-size: 0.72rem; font-weight: 500; padding: 0.12rem 0.45rem;
+  border-radius: 4px; white-space: nowrap; line-height: 1.5;
+}
+.status.todo { color: var(--warn); background: var(--warn-soft); }
+.status.ok { color: var(--accent); background: var(--accent-soft); }
+
+/* 摘要三栏 */
+.summary { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.summary > div {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1rem 1.1rem; display: grid; gap: 0.5rem; align-content: start; min-width: 0;
+}
+.summary h3 { font-size: var(--step-0); font-family: var(--font-body); font-weight: 700; }
+.summary ul, .summary ol { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.3rem; }
+
+/* 通用列表 */
+ul.plain, ol.plain { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.45rem; max-width: 46em; }
+
+/* 表格 */
+.table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: var(--step--1); line-height: 1.6; }
+th, td { text-align: left; vertical-align: top; padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: 0; }
+thead th { background: var(--shared-soft); font-weight: 700; color: var(--ink); white-space: nowrap; }
+td.k { white-space: nowrap; font-weight: 700; }
+td .mono { color: var(--muted); }
+.stages td:first-child { white-space: nowrap; }
+.stages td { min-width: 9.5em; }
+.stages td:first-child { min-width: 7.5em; }
+.fields td:nth-child(1) { min-width: 8em; }
+.fields td:nth-child(2) { white-space: nowrap; }
+.fields td:nth-child(3) { min-width: 16em; }
+.num-cell { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* 提示块 */
+.note {
+  background: var(--accent-soft); border-radius: var(--radius); padding: 0.9rem 1.1rem;
+  max-width: 46em; display: grid; gap: 0.4rem;
+}
+.note.warn { background: var(--warn-soft); }
+.note strong { color: var(--ink); }
+.note p { margin: 0; }
+
+/* 图 */
+figure { margin: 0; display: grid; gap: 0.6rem; min-width: 0; }
+.fig-scroll { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.75rem; }
+.fig-scroll svg { display: block; width: 100%; height: auto; min-width: 680px; }
+figcaption { color: var(--muted); font-size: var(--step--1); max-width: 46em; }
+
+svg text { font-family: var(--font-body); fill: var(--ink); }
+svg .t-muted { fill: var(--muted); }
+svg .t-title { font-weight: 700; }
+svg .t-pharm { fill: var(--pharm); font-weight: 700; }
+svg .t-cs { fill: var(--cs); font-weight: 700; }
+svg .t-accent { fill: var(--accent); font-weight: 700; }
+svg .s-ink { stroke: var(--ink); fill: none; }
+svg .s-muted { stroke: var(--muted); fill: none; }
+svg .s-accent { stroke: var(--accent); fill: none; }
+svg .f-needle { fill: var(--shared-soft); stroke: var(--ink); }
+svg .f-plate { fill: var(--line); stroke: var(--ink); }
+svg .f-film { fill: var(--warn-soft); stroke: var(--warn); }
+svg .f-film-hit { fill: var(--warn); stroke: var(--warn); }
+svg .lane-pharm { fill: var(--pharm-soft); }
+svg .lane-cs { fill: var(--cs-soft); }
+svg .box { fill: var(--surface); stroke: var(--ink); }
+svg .box-pharm { fill: var(--surface); stroke: var(--pharm); stroke-width: 1.5; }
+svg .box-cs { fill: var(--surface); stroke: var(--cs); stroke-width: 1.5; }
+svg .box-data { fill: var(--shared-soft); stroke: var(--muted); stroke-dasharray: 4 3; }
+svg .arrowhead { fill: var(--muted); }
+svg .arrowhead-accent { fill: var(--accent); }
+
+/* 清单 */
+.checklist { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.checklist li {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.25rem 0.75rem; padding: 0.75rem 0.9rem;
+}
+.checklist input { width: 1.05rem; height: 1.05rem; margin: 0.35rem 0 0; accent-color: var(--accent); }
+.checklist label { font-weight: 700; cursor: pointer; }
+.checklist .why { grid-column: 2; color: var(--muted); font-size: var(--step--1); margin: 0; }
+.checklist li.done label { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--line); }
+.progress { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; font-size: var(--step--1); color: var(--muted); }
+.bar { flex: 1 1 160px; max-width: 280px; height: 6px; background: var(--shared-soft); border-radius: 3px; overflow: hidden; }
+.bar > span { display: block; height: 100%; width: 0; background: var(--accent); transition: width 0.25s; }
+.btn {
+  font: inherit; font-size: var(--step--1); color: var(--muted); background: transparent;
+  border: 1px solid var(--line); border-radius: 4px; padding: 0.2rem 0.6rem; cursor: pointer;
+}
+.btn:hover { color: var(--ink); border-color: var(--muted); }
+
+/* 时间线 */
+.timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; max-width: 50em; }
+.timeline li { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 1rem; padding: 0.7rem 0; border-top: 1px solid var(--line); }
+.timeline li:first-child { border-top: 0; }
+.timeline .when { font-family: var(--font-mono); font-size: var(--step--1); color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 0.15rem; }
+.timeline .what { display: grid; gap: 0.25rem; }
+.timeline .what p { margin: 0; }
+.timeline .tags { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+@media (max-width: 520px) {
+  .timeline li { grid-template-columns: 1fr; gap: 0.2rem; }
+}
+
+.refs { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.5rem; font-size: var(--step--1); max-width: 52em; }
+footer { color: var(--muted); font-size: var(--step--1); border-top: 1px solid var(--line); padding-top: 1.25rem; display: grid; gap: 0.3rem; }
+footer p { margin: 0; }
+
+@media (prefers-reduced-motion: reduce) { .bar > span { transition: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav class="toc" aria-label="目录">
+  <p>目录</p>
+  <ol>
+    <li><a href="#summary">一页看懂</a></li>
+    <li><a href="#blueprint">参照：D 篇</a></li>
+    <li><a href="#beyond">我们多走的三步</a></li>
+    <li><a href="#flow">全流程与分工</a></li>
+    <li><a href="#fields">字段与定义</a></li>
+    <li><a href="#endpoints">终点与建模</a></li>
+    <li><a href="#wetlab">湿实验闭环</a></li>
+    <li><a href="#checklist">药学先给的清单</a></li>
+    <li><a href="#timeline">时间线</a></li>
+    <li><a href="#risks">风险</a></li>
+    <li><a href="#meeting">第一次对接会</a></li>
+    <li><a href="#borrow">文献怎么用</a></li>
+    <li><a href="#refs">参考文献</a></li>
+  </ol>
+</nav>
+
+<main>
+
+<header class="top">
+  <p class="eyebrow">聚合物微针阵列贴片 · 文献挖掘 + 机器学习</p>
+  <h1>微针线对接手册</h1>
+  <p class="lead">以 Liew 等 2026 年发表在 <i>J Control Release</i> 上的微针力学研究为蓝本。除了湿实验，检索、筛选、提取、建库、建模这些活都由计算机和 AI 完成；药学在湿实验之外只做 AI 替代不了的事：定标准、给标准答案、抽查、解释机制。这份手册把每一步谁做什么、交接什么写清楚，供双方对接用。</p>
+  <p class="meta"><span>v0.2 草案 · 2026-11-25（分工改为"AI 干活，药学定标准、做裁判"）</span><span>状态：待双方在第一次对接会上确认</span></p>
+  <div class="legend" aria-label="角色图例">
+    <span>本文用三种颜色标注负责方：</span>
+    <span class="role pharm">药学</span>
+    <span class="role cs">计算机</span>
+    <span class="role shared">共同</span>
+  </div>
+</header>
+
+<section id="summary" aria-labelledby="h-summary">
+  <h2 id="h-summary"><span class="num">00</span>一页看懂</h2>
+  <div class="summary">
+    <div>
+      <h3>要做什么</h3>
+      <p>从已发表文献里收集聚合物微针贴片的几何、材料、工艺和测试数据，建模解释"什么决定微针扎不扎得进去、扎进去后放药快不快"，再用模型指导本实验室设计新贴片。</p>
+    </div>
+    <div>
+      <h3>比 D 篇多走的三步</h3>
+      <ol>
+        <li>力学 → 穿透 → 释放三级串起来</li>
+        <li>按"换一篇新文献还准不准"来验证</li>
+        <li>药学做贴片，模型选点，2–3 轮闭环</li>
+      </ol>
+    </div>
+    <div>
+      <h3>药学最先要定的</h3>
+      <ul>
+        <li>实验室有哪些模具（决定湿实验能调什么）</li>
+        <li>力学失效和 Parafilm 计数的判定口径</li>
+        <li>目标窗口：多大的力、穿几层、多快溶解算合格</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="blueprint" aria-labelledby="h-blueprint">
+  <h2 id="h-blueprint"><span class="num">01</span>参照：D 篇做了什么</h2>
+  <p class="prose">Liew 等（马来西亚理科大学计算机学院与药学院合作）从文献中挖掘聚合物微针贴片的数据，预测力学性能。和我们的分工结构几乎一样，所以直接拿它当蓝本。D 篇回答"做什么"；"怎么做才站得住"要从其他几篇借，见第 11 节。</p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>环节</th><th>D 篇的做法与结果</th></tr></thead>
+      <tbody>
+        <tr><td class="k">检索与筛选</td><td>PubMed + Google Scholar，限英文，2000-01-01 至 2024-04-30。关键词是 microneedle、geometry、fabrication、mechanical、polymer、penetration、strength、failure force、fracture force 的组合，原文没给逐字的布尔检索式。3204 条命中 → 148 篇报了体外或离体力学评价，命中率约 4.6%。药物以纳米粒、脂质体、纳米乳等形式载入的排除</td></tr>
+        <tr><td class="k">数据规模</td><td class="num-cell" style="white-space:normal">313 个处方；力学数据清洗后 202 行，穿透数据 605 行（去掉了第 6–8 层全为 0 的行）</td></tr>
+        <tr><td class="k">数据来源</td><td>全部人工从文献提取；图中数据用 WebPlotDigitizer 扒；文献没报的分子量查 DrugBank Online 和 Chemaxon Marvin Sketch</td></tr>
+        <tr><td class="k">终点</td><td>单针失效力（N）；Parafilm 体外插入穿孔率（%）。离体皮肤数据太少，整体放弃</td></tr>
+        <tr><td class="k">模型</td><td>六种模型横扫，贝叶斯优化调参，Gradient Boosting 最稳；失效力 R² 0.64、MAE 0.467，插入穿孔率 R² 0.911。数据按 70/30 划分训练和测试，原文没提按处方或按文献分组</td></tr>
+        <tr><td class="k">关键因素</td><td>几何尺寸压倒性主导：针间距、针高、单针体积，其次是聚合物含量和分子量；穿孔率第一影响因素是 Parafilm 层数</td></tr>
+        <tr><td class="k">没做的</td><td>没有湿实验验证；没有把力学和释放串起来。做了一个预测用的图形界面，但数据只写了"可应要求提供"，没有公开</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note">
+    <p><strong>四条直接照用的经验</strong>（已对照 D 篇原文核实）</p>
+    <ul class="plain">
+      <li><b>针尖半径缺失约 49% 也不能删</b>：保留时 R² 为 0.64，删掉只剩 0.327。</li>
+      <li><b>SMOGN 过采样有害</b>：202 行扩到 243 行后，R² 从 0.64 降到 0.525。</li>
+      <li><b>PCA 降维和 stacking 集成都没有带来提升</b>，还牺牲了可解释性。</li>
+      <li><b>针密度的负作用</b>：D 篇的 SHAP 显示，针密度高时对穿孔率是负作用，针间距越大越容易穿透。这和业内常说的"钉床效应"（针太密，力被分散）方向一致，但"钉床效应"这个词是我们的解读，原文没用。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="beyond" aria-labelledby="h-beyond">
+  <h2 id="h-beyond"><span class="num">02</span>我们多走的三步</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>升级</th><th>做什么</th><th>已有工作做到哪</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="k">① 三级串联</td>
+          <td>力学（能不能扎进去）→ 穿透（扎进去多少）→ 释放（放出来多快）。上一级的折外预测作为下一级的输入，看几何和材料各在哪一级起作用</td>
+          <td>D 篇只做了力学和插入。Biswas 2024、Yuan 2023 用 ML 预测微针给药后的释放或渗透。我们检索到的工作里，这几级都是分开建模的</td>
+        </tr>
+        <tr>
+          <td class="k">② 跨文献可靠性</td>
+          <td>主指标用"留一篇文献"：模型拿到一篇从没见过的文献还准不准；再用混合效应模型估计文献（实验室）之间的系统差异有多大</td>
+          <td>PLGA 微球上已有研究显示，留一篇文献时预测会明显变差（Sharma 2026）。我们没检索到在微针上做过这种检验的工作</td>
+        </tr>
+        <tr>
+          <td class="k">③ 湿实验闭环</td>
+          <td>药学做 1–2 个参比贴片，用来校准本实验室的系统偏差；之后 2–3 轮，每轮由模型挑 2–3 个处方，药学制备测试后回灌模型</td>
+          <td>D 篇没有湿实验。Yan 2025 在单个实验室用 18 次正交实验 + ML 同时优化硬度和溶解速度，但没有用文献数据作先验</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="prose">另外，筛选和录入由 AI 完成，计算机侧做常规复核，药学只抽查，目标把处方数做到 D 篇的规模（300+），而录入人力不必翻倍。具体做法见项目里的《AI 辅助筛选与提取》文档。</p>
+</section>
+
+<section id="flow" aria-labelledby="h-flow">
+  <h2 id="h-flow"><span class="num">03</span>全流程与分工</h2>
+  <div class="note">
+    <p><strong>分工原则：AI 干活，药学定标准、做裁判。</strong></p>
+    <p>检索、筛选、提取、扒曲线、建库、建模、选处方，都由计算机和 AI 完成，常规复核也由计算机侧做。药学在湿实验之外只做四件 AI 替代不了的事：</p>
+    <ul class="plain">
+      <li><b>定标准</b>：失效力怎么判、针间距怎么量、什么样的贴片算合格。AI 能照抄每篇原文怎么写，但口径怎么统一，得懂行的人拍板。</li>
+      <li><b>给标准答案</b>：论文要报告 AI 筛选的召回率和提取的准确率，这需要一小批由领域专家判定的样本。这是一次性的活。</li>
+      <li><b>抽查</b>：随机抽约 10% 的录入结果，再看一遍计算机标出的异常值（比如"针高 50 mm"）。</li>
+      <li><b>解释</b>：判断 SHAP 结论在药剂学上说不说得通，写机制讨论。</li>
+    </ul>
+  </div>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>药学在湿实验之外做什么</th><th>阶段</th><th>粗估投入</th></tr></thead>
+      <tbody>
+        <tr><td>定字段口径、目标窗口，填实验室能力清单</td><td>S0</td><td>一次对接会，加几小时审阅</td></tr>
+        <tr><td>筛 300 条摘要作为标准答案（两人各筛一遍，一人裁定分歧）</td><td>S2</td><td>每人约 3–5 小时，一次性</td></tr>
+        <tr><td>文献录入的标准答案</td><td>S3</td><td>D 篇数据没公开，只写了"可应要求提供"。写信要到就直接用它当标准答案，药学不用录；要不到就录约 10 篇，每篇 1–2 小时</td></tr>
+        <tr><td>裁定计算机判不了的疑难条目；下载付费期刊全文</td><td>S2、S4</td><td>零碎时间</td></tr>
+        <tr><td>抽查约 10% 的录入结果，看异常值清单</td><td>S4</td><td>视最终文献量，十几小时</td></tr>
+        <tr><td>确认特征分组（可调 / 固定 / 方法学变量）</td><td>S5</td><td>1–2 小时</td></tr>
+        <tr><td>机制解释与写作</td><td>S6、S8</td><td>写论文阶段</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="prose" style="color: var(--muted); font-size: var(--step--1);">以上投入是粗估，试点之后按实际情况调整。湿实验的投入另算，见第 06 节和第 07 节的"实验产能"。</p>
+  <figure>
+    <div class="fig-scroll">
+      <svg viewBox="0 0 1000 330" role="img" aria-label="数据在药学和计算机两侧之间的流向：计算机检索、用 AI 预填并自动校验，药学抽查约 10% 并看异常值，校验后的数据入库，计算机建模选点，药学制备测试，实测结果回到模型，循环 2 到 3 轮。">
+        <defs>
+          <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" class="arrowhead"/>
+          </marker>
+          <marker id="ah-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" class="arrowhead-accent"/>
+          </marker>
+        </defs>
+        <rect x="0" y="20" width="1000" height="100" class="lane-pharm"/>
+        <rect x="0" y="210" width="1000" height="100" class="lane-cs"/>
+        <text x="14" y="75" class="t-pharm" font-size="14">药学</text>
+        <text x="14" y="265" class="t-cs" font-size="14">计算机</text>
+
+        <!-- 计算机：检索 + 预填 -->
+        <rect x="70" y="228" width="150" height="64" rx="5" class="box-cs"/>
+        <text x="145" y="255" text-anchor="middle" font-size="13" class="t-title">检索 · AI 筛选</text>
+        <text x="145" y="275" text-anchor="middle" font-size="11.5" class="t-muted">AI 预填 · 自动校验</text>
+
+        <!-- 数据：待抽查 -->
+        <rect x="250" y="133" width="150" height="64" rx="5" class="box-data"/>
+        <text x="325" y="160" text-anchor="middle" font-size="13" class="t-title">待抽查数据包</text>
+        <text x="325" y="180" text-anchor="middle" font-size="11.5" class="t-muted">每个值附原文出处</text>
+
+        <!-- 药学：抽查 -->
+        <rect x="430" y="38" width="150" height="64" rx="5" class="box-pharm"/>
+        <text x="505" y="65" text-anchor="middle" font-size="13" class="t-title">抽查约 10%</text>
+        <text x="505" y="85" text-anchor="middle" font-size="11.5" class="t-muted">看异常值清单</text>
+
+        <!-- 数据：数据库 -->
+        <rect x="610" y="133" width="150" height="64" rx="5" class="box-data"/>
+        <text x="685" y="160" text-anchor="middle" font-size="13" class="t-title">数据库</text>
+        <text x="685" y="180" text-anchor="middle" font-size="11.5" class="t-muted">已校验 · 可追溯</text>
+
+        <!-- 闭环列 -->
+        <rect x="790" y="38" width="150" height="64" rx="5" class="box-pharm"/>
+        <text x="865" y="65" text-anchor="middle" font-size="13" class="t-title">制备贴片</text>
+        <text x="865" y="85" text-anchor="middle" font-size="11.5" class="t-muted">力学 · 穿透 · 释放</text>
+        <rect x="790" y="228" width="150" height="64" rx="5" class="box-cs"/>
+        <text x="865" y="255" text-anchor="middle" font-size="13" class="t-title">建模 · SHAP</text>
+        <text x="865" y="275" text-anchor="middle" font-size="11.5" class="t-muted">挑下一批处方</text>
+
+        <!-- 连线 -->
+        <path d="M145 228 V165 H246" class="s-muted" stroke-width="1.5" marker-end="url(#ah)"/>
+        <text x="152" y="157" font-size="11.5" class="t-muted">预填结果</text>
+        <path d="M325 133 V70 H426" class="s-muted" stroke-width="1.5" marker-end="url(#ah)"/>
+        <text x="332" y="62" font-size="11.5" class="t-muted">抽查样本</text>
+        <path d="M580 70 H685 V129" class="s-muted" stroke-width="1.5" marker-end="url(#ah)"/>
+        <text x="590" y="62" font-size="11.5" class="t-muted">抽查结论</text>
+        <path d="M685 197 V260 H786" class="s-muted" stroke-width="1.5" marker-end="url(#ah)"/>
+        <text x="692" y="252" font-size="11.5" class="t-muted">训练数据</text>
+
+        <path d="M835 228 V106" class="s-accent" stroke-width="1.8" marker-end="url(#ah-acc)"/>
+        <text x="829" y="170" text-anchor="end" font-size="11.5" class="t-accent">候选处方</text>
+        <path d="M905 102 V224" class="s-accent" stroke-width="1.8" marker-end="url(#ah-acc)"/>
+        <text x="911" y="170" font-size="11.5" class="t-accent">实测结果</text>
+        <text x="870" y="174" text-anchor="middle" font-size="12" class="t-accent">2–3 轮</text>
+      </svg>
+    </div>
+    <figcaption>数据在两边之间的流向。计算机侧产出的东西，预填数据要经药学抽查，候选处方要经药学实测，才能回到模型。最右一列是湿实验闭环。这张图只画了提取和闭环两段；S0–S8 每一步的分工和交接，见同目录的泳道图《微针线全流程与分工》（PNG / SVG）。</figcaption>
+  </figure>
+
+  <div class="table-scroll">
+    <table class="stages">
+      <thead><tr><th>阶段</th><th>药学做什么</th><th>计算机做什么</th><th>交付物</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><b>S0 对齐定义</b><br><span class="role shared">共同</span></td>
+          <td>确认纳入 / 排除标准、字段定义（第 04 节）和目标窗口；填实验室能力清单（第 07 节）</td>
+          <td>把字段定义写进数据库结构和 AI 提取模板</td>
+          <td>《字段字典 v1》《实验室能力清单》</td>
+        </tr>
+        <tr>
+          <td><b>S1 检索</b><br><span class="role cs">计算机</span></td>
+          <td>审一遍检索式有没有漏掉常用术语</td>
+          <td>以 D 篇的关键词为底（microneedle × geometry / fabrication / mechanical / polymer / penetration / strength / failure force / fracture force），再补常用材料名（PVP、透明质酸、PVA、Gantrez、PLGA、CMC、壳聚糖、明胶），因为很多文献标题只写材料名、不写 polymer。跑 PubMed、OpenAlex，WoS 用机构权限导出；Google Scholar 没有官方接口，只做人工补漏；去重入库。按近似式试算：PubMed 约 4100 条、OpenAlex 约 7100 条（2000 年至今，限题名和摘要）</td>
+          <td>题录库、命中数</td>
+        </tr>
+        <tr>
+          <td><b>S2 筛选</b><br><span class="mono">题录 + 全文</span><br><span class="role cs">计算机</span> <span class="role pharm">药学</span></td>
+          <td><b>给标准答案</b>：两人独立筛 300 条摘要，一人裁定分歧（纳入的不足 50 篇就加抽）。之后只裁定计算机判不了的疑难条目；有机构权限的同学下载付费期刊全文</td>
+          <td>AI 全量初筛题录，对照标准答案算召回率，≥ 95% 才放量；复核 AI 判"纳入"和"拿不准"的，抽查 AI 排除的 10%；开放获取全文批量取 XML；AI 全文分诊，估出每篇的处方数、终点和数据位置</td>
+          <td>全文清单（按处方数排序）</td>
+        </tr>
+        <tr>
+          <td><b>S3 试点</b><br><span class="mono">检验 AI 准不准</span><br><span class="role shared">共同</span></td>
+          <td><b>给标准答案</b>：D 篇数据没公开，可写信向通讯作者索取，要到就直接当标准答案；要不到，药学录约 10 篇</td>
+          <td>让 AI 提取同一批文献，逐字段对答案、算准确率；按结果修订字段和提示词</td>
+          <td>AI 准确率报告、字段字典 v2</td>
+        </tr>
+        <tr>
+          <td><b>S4 全量提取</b><br><span class="role cs">计算机</span> <span class="role pharm">药学</span></td>
+          <td><b>抽查</b>：随机抽约 10% 的录入结果对照原文；看计算机标出的异常值清单；裁定口径不清的条目</td>
+          <td>AI 按数据密度排队预填（一篇里处方多的先录），每个值附原文出处；AI 初扒曲线，看叠加图核对，对不上的用 WebPlotDigitizer 手扒；自动校验取值范围和单位，标出异常值</td>
+          <td>≥ 150 个处方入库（争取 300+）；4 月底冻结分析方案</td>
+        </tr>
+        <tr>
+          <td><b>S5 建模</b><br><span class="role cs">计算机</span> <span class="role pharm">药学</span></td>
+          <td>确认特征分组：哪些算可调、哪些固定、哪些是方法学变量 <span class="status todo">新增</span></td>
+          <td>三个终点分别建模，留一篇文献验证，SHAP 解释（第 05 节）</td>
+          <td>模型报告、SHAP 图</td>
+        </tr>
+        <tr>
+          <td><b>S6 机制解释</b><br><span class="role shared">共同</span></td>
+          <td>判断 SHAP 结论在药剂学上说不说得通，写机制讨论</td>
+          <td>出设计准则表，划定湿实验的候选空间</td>
+          <td>设计准则表、候选处方池</td>
+        </tr>
+        <tr>
+          <td><b>S7 湿实验闭环</b><br><span class="role pharm">药学</span> <span class="role cs">计算机</span></td>
+          <td>制备参比贴片和每轮候选，测力学、穿透、释放</td>
+          <td>每轮回灌实测数据，挑下一批处方（第 06 节）</td>
+          <td>5–11 个处方的实测数据、是否命中目标窗口</td>
+        </tr>
+        <tr>
+          <td><b>S8 成文</b><br><span class="role shared">共同</span></td>
+          <td>引言、材料方法、机制讨论</td>
+          <td>数据与模型方法、结果图表、开源数据与代码</td>
+          <td>论文初稿</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="fields" aria-labelledby="h-fields">
+  <h2 id="h-fields"><span class="num">04</span>字段与定义</h2>
+  <p class="prose">D 篇的结论是几何尺寸主导力学性能，所以几何必须录全，不能只记一个针高。下面这张图里的几个量，各篇文献的叫法和量法并不统一，第一次对接会上要先定口径。</p>
+  <figure>
+    <div class="fig-scroll">
+      <svg viewBox="0 0 900 300" role="img" aria-label="左图：微针侧视图，标出针高、基底宽、针尖半径、边到边的针间距 INS 和中心到中心的 pitch。右图：Parafilm 插入测试，8 层 Parafilm 叠放，微针扎穿前 3 层，按层统计穿孔率。">
+        <defs>
+          <marker id="dim" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" class="arrowhead"/>
+          </marker>
+          <marker id="push" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" class="arrowhead-accent"/>
+          </marker>
+        </defs>
+
+        <text x="80" y="22" font-size="13" class="t-title">(a) 几何定义</text>
+        <!-- 底板与三根针 -->
+        <rect x="80" y="220" width="400" height="20" class="f-plate" stroke-width="1"/>
+        <polygon points="110,220 190,220 150,72" class="f-needle" stroke-width="1.2"/>
+        <polygon points="250,220 330,220 290,72" class="f-needle" stroke-width="1.2"/>
+        <polygon points="390,220 470,220 430,72" class="f-needle" stroke-width="1.2"/>
+
+        <!-- 针高 h -->
+        <line x1="100" y1="72" x2="140" y2="72" class="s-muted" stroke-dasharray="3 3"/>
+        <line x1="96" y1="76" x2="96" y2="216" class="s-muted" marker-start="url(#dim)" marker-end="url(#dim)"/>
+        <text x="88" y="150" text-anchor="end" font-size="12">针高 h</text>
+
+        <!-- 基底宽 w -->
+        <line x1="110" y1="244" x2="110" y2="268" class="s-muted" stroke-dasharray="3 3"/>
+        <line x1="190" y1="244" x2="190" y2="268" class="s-muted" stroke-dasharray="3 3"/>
+        <line x1="114" y1="262" x2="186" y2="262" class="s-muted" marker-start="url(#dim)" marker-end="url(#dim)"/>
+        <text x="150" y="284" text-anchor="middle" font-size="12">基底宽 w</text>
+
+        <!-- 针间距 INS（边到边） -->
+        <line x1="330" y1="244" x2="330" y2="268" class="s-accent" stroke-dasharray="3 3"/>
+        <line x1="390" y1="244" x2="390" y2="268" class="s-accent" stroke-dasharray="3 3"/>
+        <line x1="334" y1="262" x2="386" y2="262" class="s-accent" stroke-width="1.5" marker-start="url(#dim)" marker-end="url(#dim)"/>
+        <text x="360" y="284" text-anchor="middle" font-size="12" class="t-accent">针间距 INS（边到边）</text>
+
+        <!-- 中心距 pitch -->
+        <line x1="150" y1="72" x2="150" y2="44" class="s-muted" stroke-dasharray="3 3"/>
+        <line x1="290" y1="72" x2="290" y2="44" class="s-muted" stroke-dasharray="3 3"/>
+        <line x1="154" y1="50" x2="286" y2="50" class="s-muted" marker-start="url(#dim)" marker-end="url(#dim)"/>
+        <text x="220" y="42" text-anchor="middle" font-size="12">中心距 pitch</text>
+
+        <!-- 针尖半径 r -->
+        <circle cx="430" cy="78" r="8" class="s-accent" stroke-width="1.5"/>
+        <line x1="437" y1="72" x2="468" y2="52" class="s-accent"/>
+        <text x="472" y="50" font-size="12" class="t-accent">针尖半径 r</text>
+
+        <!-- (b) Parafilm -->
+        <text x="620" y="22" font-size="13" class="t-title">(b) Parafilm 插入测试</text>
+        <line x1="720" y1="28" x2="720" y2="48" class="s-accent" stroke-width="1.8" marker-end="url(#push)"/>
+        <text x="728" y="42" font-size="11.5" class="t-accent">插入力 F，保持 t 秒</text>
+        <rect x="650" y="52" width="140" height="8" class="f-plate" stroke-width="1"/>
+        <polygon points="670,60 690,60 680,142" class="f-needle" stroke-width="1"/>
+        <polygon points="710,60 730,60 720,142" class="f-needle" stroke-width="1"/>
+        <polygon points="750,60 770,60 760,142" class="f-needle" stroke-width="1"/>
+        <rect x="620" y="100" width="200" height="10" class="f-film-hit" stroke-width="1"/>
+        <rect x="620" y="114" width="200" height="10" class="f-film-hit" stroke-width="1"/>
+        <rect x="620" y="128" width="200" height="10" class="f-film-hit" stroke-width="1"/>
+        <rect x="620" y="142" width="200" height="10" class="f-film" stroke-width="1"/>
+        <rect x="620" y="156" width="200" height="10" class="f-film" stroke-width="1"/>
+        <rect x="620" y="170" width="200" height="10" class="f-film" stroke-width="1"/>
+        <rect x="620" y="184" width="200" height="10" class="f-film" stroke-width="1"/>
+        <rect x="620" y="198" width="200" height="10" class="f-film" stroke-width="1"/>
+        <text x="612" y="109" text-anchor="end" font-size="11.5" class="t-muted">第 1 层</text>
+        <text x="612" y="207" text-anchor="end" font-size="11.5" class="t-muted">第 8 层</text>
+        <text x="828" y="125" font-size="11.5">扎穿 3 层</text>
+        <text x="620" y="236" font-size="12">第 n 层穿孔率 = 第 n 层的孔数 ÷ 针数</text>
+        <text x="620" y="256" font-size="12" class="t-muted">每一层单独算一个数，一个处方得到 8 行</text>
+      </svg>
+    </div>
+    <figcaption>左：INS 是相邻两针<b>基底边缘之间</b>的距离，pitch 是<b>针中心之间</b>的距离。D 篇里 INS 是失效力的第一影响因素，两者混录会直接污染结论。右：Parafilm 测试要按层记录，"第几层"和"一共叠了几层"是两个字段。</figcaption>
+  </figure>
+
+  <div class="table-scroll">
+    <table class="fields">
+      <thead><tr><th>字段</th><th>单位</th><th>定义 / 录入规则</th><th>口径状态</th></tr></thead>
+      <tbody>
+        <tr><td>针形状 <span class="mono">needle_shape</span></td><td>—</td><td>锥形、棱锥、锥柱复合、棱锥长方体复合、方尖碑形等</td><td><span class="status ok">建议</span></td></tr>
+        <tr><td>针高 <span class="mono">needle_height_um</span></td><td>μm</td><td>从底板上表面到针尖</td><td><span class="status ok">建议</span></td></tr>
+        <tr><td>基底宽 <span class="mono">base_width_um</span></td><td>μm</td><td>方形底取边长，圆形底取直径</td><td><span class="status ok">建议</span></td></tr>
+        <tr><td>针尖半径 <span class="mono">tip_radius_um</span></td><td>μm</td><td>文献常不报（约一半缺失），缺就留空，<b>不要估</b></td><td><span class="status ok">建议</span></td></tr>
+        <tr><td>单针体积 <span class="mono">single_needle_volume_um3</span></td><td>μm³</td><td>由几何算：锥形 π(w/2)²h/3，方底棱锥 w²h/3；复合形状分段算</td><td><span class="status todo">待确认</span> 复合形状怎么分段</td></tr>
+        <tr><td>针间距 <span class="mono">inter_needle_spacing_um</span></td><td>μm</td><td>相邻针基底边到边。文献只给中心距时，由 pitch − w 换算并标注"换算"</td><td><span class="status ok">已核实</span> 与 D 篇 Fig. 1A 一致</td></tr>
+        <tr><td>中心距 <span class="mono">pitch_um</span></td><td>μm</td><td>相邻针中心到中心</td><td><span class="status ok">建议</span></td></tr>
+        <tr><td>针数 / 阵列面积 <span class="mono">mn_number_per_patch</span> / <span class="mono">mn_array_area_cm2</span></td><td>个 / cm²</td><td>针密度由二者算出</td><td><span class="status ok">建议</span></td></tr>
+        <tr><td>聚合物与浓度 <span class="mono">material</span> / <span class="mono">conc_wt_pct</span></td><td>wt%</td><td>每种聚合物一行，记牌号和分子量。D 篇按浇铸用聚合物溶液的 %w/v 记，建议照此，方便和它对比</td><td><span class="status todo">待确认</span></td></tr>
+        <tr><td>微针类型与工艺 <span class="mono">mn_type</span> / <span class="mono">casting_method</span></td><td>—</td><td>溶解型、水凝胶型等；真空 / 离心 / 正压浇铸，次数，干燥温度、时间、湿度</td><td><span class="status ok">建议</span></td></tr>
+        <tr><td>压缩速率 <span class="mono">rate_of_force_mm_s</span></td><td>mm/s</td><td>D 篇里排第三的影响因素，跨 4 个数量级</td><td><span class="status ok">建议</span></td></tr>
+        <tr><td>失效力 <span class="mono">failure_force_n</span></td><td>N（整阵列）</td><td>入库时再除以针数得到单针值。D 篇把"失效力或最大力"统一除以针数，两种判定混在一起</td><td><span class="status todo">待确认</span> 我们是否要区分判定方式</td></tr>
+        <tr><td>失效判定标准 <span class="mono">failure_criterion</span></td><td>—</td><td>拟新增字段，记录每篇用的判定方式，建模时作为方法学变量</td><td><span class="status todo">拟新增</span></td></tr>
+        <tr><td>Parafilm 层 <span class="mono">parafilm_layers</span></td><td>层</td><td>拟拆成"第几层"和"总层数"两个字段（见上图 b）</td><td><span class="status todo">拟修改</span></td></tr>
+        <tr><td>插入力、保持时间 <span class="mono">insertion_force_n</span></td><td>N、s</td><td>多数文献用 32 N；保持时间拟新增字段</td><td><span class="status todo">拟新增</span> 保持时间</td></tr>
+        <tr><td>离体插入 <span class="mono">skin_model</span> / <span class="mono">penetration_depth_um</span></td><td>— / μm</td><td>猪皮、人皮、鼠皮等；深度测量方法（组织切片、OCT、染色、共聚焦）</td><td><span class="status ok">建议</span></td></tr>
+        <tr><td>释放 / 溶解</td><td>%、min</td><td>Franz 扩散池累积释放曲线，或体外 / 皮内溶解时间</td><td><span class="status todo">待确认</span> 主终点用哪个</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="prose">字段名对应项目数据库里的 <code>microneedle_geometry</code>、<code>mechanical_test</code>、<code>process</code> 等表。标"拟新增"或"拟修改"的，等对接会确认后由计算机侧改结构。</p>
+</section>
+
+<section id="endpoints" aria-labelledby="h-endpoints">
+  <h2 id="h-endpoints"><span class="num">05</span>终点与建模</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>级</th><th>终点</th><th>要注意的</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="k">① 力学</td>
+          <td>单针失效力（N/针）= 整阵列失效力 ÷ 针数</td>
+          <td>按针数平均会低估整阵列的真实失效力，因为钉床效应不是线性叠加，写局限时要提。各篇失效判定口径不一，作为方法学变量入模。另可用"相对于同篇参比贴片"的失效力做敏感性分析，抵消各实验室仪器的系统差（借 C 篇比值终点的思路，<span class="status todo">建议</span>）</td>
+        </tr>
+        <tr>
+          <td class="k">② 穿透</td>
+          <td>Parafilm 各层穿孔率（%），主终点；离体皮肤穿透深度，补充分析</td>
+          <td>穿孔率是双峰分布（大量 0% 和 100%），D 篇砍掉了第 6–8 层全为 0 的数据。离体数据缺失常年超过 70%，D 篇整体放弃</td>
+        </tr>
+        <tr>
+          <td class="k">③ 释放</td>
+          <td>预设时间点的累积释放量，或溶解完成时间</td>
+          <td>主终点和时间点等药学定了再冻结。曲线做到一半就停测的要记成截尾，不能删也不能填。单针表面积/体积比作特征（B 篇；Yuan 2023 也发现微针表面积是关键参数）；另训一个先测早期溶解点的 few-shot 版（B 篇）</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="plain">
+    <li><b>三个模型分开建</b>，不混成一个；上一级只用<b>折外预测值</b>传给下一级，避免信息泄漏。</li>
+    <li><b>特征分四组</b>：几何（可调）、材料与工艺（可调）、药物（固定）、测试条件（方法学混杂）。测试条件必须入模，但讨论"关键处方因素"时单独拎出来（A 篇的教训：测试条件的影响可以压过处方本身）。共混聚合物按质量分数压成加权分子量等单值（A 篇）。</li>
+    <li><b>几何特征先去冗余</b>：INS 和 pitch、针高和单针体积、长径比彼此高度相关，先用层次聚类看相关矩阵再筛（B 篇）。可补充由几何算出的长细比、截面惯性矩等力学描述符（借 Abdullah 2024 的有限元思路，<span class="status todo">建议</span>，前提是文献的几何数据够算）。</li>
+    <li><b>验证</b>：主指标是"留一篇文献"，文献等权的平均误差。D 篇是 70/30 划分，原文没提分组；它的穿透数据每层一行，同一处方的不同层可能同时落进训练集和测试集，R² 0.911 很可能偏乐观。我们的数字会更低，不能和它直接比，论文里要说明这一点。</li>
+    <li><b>模型</b>：Gradient Boosting、XGBoost、LightGBM 为主，加 TabPFN 作基线，用 GPBoost 估计文献间的系统差异；SHAP 解释。</li>
+    <li><b>照搬 D 篇的规矩</b>：针尖半径缺失也保留；不做 SMOGN、不做 PCA；类别变量用 one-hot。</li>
+  </ul>
+</section>
+
+<section id="wetlab" aria-labelledby="h-wetlab">
+  <h2 id="h-wetlab"><span class="num">06</span>湿实验闭环</h2>
+  <div class="note warn">
+    <p><strong>先看模具：它决定湿实验能调什么。</strong></p>
+    <p>D 篇说几何主导力学，但几何由模具决定。如果实验室只有一两种模具，闭环里能调的就只剩材料和工艺（聚合物种类、浓度、分子量、干燥条件）。这些对力学的影响较小，对释放的影响可能更大，正好对应我们"力学看几何、释放看材料"的假设。所以模具清单是第一件要给的东西。</p>
+  </div>
+  <ol class="plain">
+    <li><b>定目标窗口</b>（药学定，开始前写死）。例如：单针失效力 ≥ __ N，第 __ 层 Parafilm 穿孔率 ≥ __%，溶解时间 ≤ __ min。用"落在窗口内"作目标，不用"越大越好"。力、穿透、溶解是几个会互相牵制的目标（硬度高的配方往往溶解慢），可以借 Yan 2025 用 Pareto 前沿看取舍的做法。</li>
+    <li><b>第 0 轮：参比贴片 1–2 个。</b>选文献里最常见、本实验室也能做的组合，用来估计本实验室相对文献的系统偏差。</li>
+    <li><b>之后 2–3 轮，每轮 2–3 个处方。</b>模型只在本实验室能做的组合里挑；药学制备、测试，数据回灌后再挑下一轮。</li>
+    <li><b>总量 5–11 个处方</b>：最少 1 个参比 + 2 轮 × 2 个，最多 2 + 3 轮 × 3 个。每个处方的重复片数由药学定。命中的处方最好换一个批次再复验一次。</li>
+    <li><b>对照</b>：资源允许的话，并行一组"不用文献模型"的对照；不允许就用历史文献做回顾性模拟作对照。</li>
+  </ol>
+</section>
+
+<section id="checklist" aria-labelledby="h-checklist">
+  <h2 id="h-checklist"><span class="num">07</span>药学先给的清单</h2>
+  <p class="prose">这些是第一次对接会前后需要药学提供的信息。勾选状态只保存在当前浏览器里。</p>
+  <div class="progress">
+    <span id="progress-text">已备好 0 / 11</span>
+    <div class="bar" aria-hidden="true"><span id="progress-bar"></span></div>
+    <button type="button" class="btn" id="reset-checks">清空勾选</button>
+  </div>
+  <ul class="checklist" id="checklist">
+    <li><input type="checkbox" id="c-molds"><label for="c-molds">可用模具清单</label><p class="why">每套模具的针形状、针高、基底宽、针间距或中心距、阵列规格、模具材料。决定湿实验里几何能不能调。</p></li>
+    <li><input type="checkbox" id="c-polymers"><label for="c-polymers">可用聚合物牌号与分子量</label><p class="why">如 PVP、HA、PVA、Gantrez S-97、PLGA 的具体牌号，以及浓度可调范围。决定材料特征的取值空间。</p></li>
+    <li><input type="checkbox" id="c-drug"><label for="c-drug">模型药物</label><p class="why">1–2 个，及载药量范围。</p></li>
+    <li><input type="checkbox" id="c-process"><label for="c-process">制备工艺参数</label><p class="why">浇铸方式（离心 / 真空 / 正压）、次数，干燥温度、时间、湿度。</p></li>
+    <li><input type="checkbox" id="c-mech"><label for="c-mech">力学测试规范</label><p class="why">仪器型号、探头、压缩速率、失效判定标准。</p></li>
+    <li><input type="checkbox" id="c-parafilm"><label for="c-parafilm">Parafilm 插入测试规范</label><p class="why">总层数、插入力、保持时间、孔的计数方法。</p></li>
+    <li><input type="checkbox" id="c-skin"><label for="c-skin">离体皮肤条件</label><p class="why">能否拿到猪皮或鼠皮，穿透深度用什么方法测。</p></li>
+    <li><input type="checkbox" id="c-release"><label for="c-release">释放 / 溶解测试方法</label><p class="why">Franz 扩散池还是溶解时间，取哪些时间点。</p></li>
+    <li><input type="checkbox" id="c-target"><label for="c-target">目标窗口初稿</label><p class="why">力、穿透层数、溶解或释放各要达到多少算合格。</p></li>
+    <li><input type="checkbox" id="c-capacity"><label for="c-capacity">实验产能</label><p class="why">每月能制备并测试多少个处方、每个处方几片重复。决定闭环能做几轮。</p></li>
+    <li><input type="checkbox" id="c-people"><label for="c-people">人员安排</label><p class="why">谁筛 300 条摘要作标准答案（两人 + 一位裁定）、谁负责抽查和裁定疑难条目、谁能下载付费期刊全文；投入大致见第 03 节的粗估表。</p></li>
+  </ul>
+</section>
+
+<section id="timeline" aria-labelledby="h-timeline">
+  <h2 id="h-timeline"><span class="num">08</span>时间线（建议）</h2>
+  <p class="prose">项目原计划里微针线排在第二位，安排在 2027 年 3–9 月和主线并行。如果双方同意把微针作为第一条合作线，可以按下面的节奏提前启动。</p>
+  <ol class="timeline">
+    <li><span class="when">2026-12 上</span><div class="what"><p><b>S0 对齐 + S1 检索</b>：开对接会，定字段口径；跑试检索，确认命中量级。</p><div class="tags"><span class="role shared">共同</span><span class="role cs">计算机</span></div></div></li>
+    <li><span class="when">2026-12 下 – 01</span><div class="what"><p><b>S2 筛选 + S3 试点</b>：药学筛 300 条摘要作标准答案，AI 召回率达标后放量；用 D 篇数据（或药学录的约 10 篇）检验 AI 提取准不准，修订字段字典。</p><div class="tags"><span class="role cs">计算机</span><span class="role pharm">药学</span></div></div></li>
+    <li><span class="when">2027-02 – 04</span><div class="what"><p><b>S4 全量提取</b>：AI 预填、计算机校验、药学抽查约 10%，目标 ≥ 150 个处方，争取 300+。4 月底冻结分析方案：终点、时间点、目标窗口、验证方式都写死。</p><div class="tags"><span class="role pharm">药学</span><span class="role cs">计算机</span></div></div></li>
+    <li><span class="when">2027-05 – 06</span><div class="what"><p><b>S5 建模 + S6 机制解释</b>：三级模型、SHAP、设计准则；用历史文献做回顾性模拟。</p><div class="tags"><span class="role cs">计算机</span><span class="role shared">共同</span></div></div></li>
+    <li><span class="when">2027-07 – 09</span><div class="what"><p><b>S7 湿实验闭环</b>：参比贴片 + 2–3 轮，共 5–11 个处方。</p><div class="tags"><span class="role pharm">药学</span><span class="role cs">计算机</span></div></div></li>
+    <li><span class="when">2027-10 – 12</span><div class="what"><p><b>S8 成文投稿</b>；数据库和代码随论文公开。</p><div class="tags"><span class="role shared">共同</span></div></div></li>
+  </ol>
+</section>
+
+<section id="risks" aria-labelledby="h-risks">
+  <h2 id="h-risks"><span class="num">09</span>风险</h2>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>风险</th><th>对策</th></tr></thead>
+      <tbody>
+        <tr><td class="k">文献命中率低</td><td>D 篇只有 4.6%。要拿到约 150 篇可用文献，要筛 3000 条以上题录；题录筛选交给 AI，人只看它判纳入和拿不准的</td></tr>
+        <tr><td class="k">各篇测法不统一</td><td>失效判定、Parafilm 层数、插入力都记成字段，作为方法学变量入模；按口径分层报告</td></tr>
+        <tr><td class="k">关键几何缺失多</td><td>针尖半径约一半缺失，照样保留；填补方法在交叉验证内部比较，不用均值硬填</td></tr>
+        <tr><td class="k">离体数据太少</td><td>以 Parafilm 为主终点，离体只做补充；录入时就盯住离体数据的缺失比例</td></tr>
+        <tr><td class="k">本实验室和文献有系统差异</td><td>参比贴片校准；模型报"换一篇新文献"的误差，不只报漂亮的随机划分结果</td></tr>
+        <tr><td class="k">模具太少，几何调不动</td><td>闭环改为在固定几何下调材料和工艺，并在论文里说明设计空间的边界</td></tr>
+        <tr><td class="k">闭环实验量增加</td><td>最小方案 5 个处方；没有并行对照时，节省多少实验以回顾性模拟为准</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="meeting" aria-labelledby="h-meeting">
+  <h2 id="h-meeting"><span class="num">10</span>第一次对接会</h2>
+  <div class="summary">
+    <div>
+      <h3>议程（约 45 分钟）</h3>
+      <ol>
+        <li>确认方向和分工：是否把微针作为第一条合作线（10 分钟）</li>
+        <li>过一遍第 04 节标"待确认"的口径（15 分钟）</li>
+        <li>实验室能力清单：模具、聚合物、测试设备（10 分钟）</li>
+        <li>目标窗口初稿（5 分钟）</li>
+        <li>时间线和人力（5 分钟）</li>
+      </ol>
+    </div>
+    <div>
+      <h3>本周就能开始的</h3>
+      <ul>
+        <li><span class="role cs">计算机</span> 用 D 篇的关键词加常用材料名跑一次试检索，报命中量</li>
+        <li><span class="role cs">计算机</span> 下载 Biswas 2024 的公开微针数据，看字段能否对上我们的释放级</li>
+        <li><span class="role pharm">药学</span> 列出实验室现有模具和聚合物</li>
+        <li><span class="role pharm">药学</span> 指定筛标准答案的两人和一位裁定人</li>
+        <li><span class="role shared">共同</span> 决定要不要写信向 D 篇通讯作者 Choon Fu Goh 索取数据（原文写"可应要求提供"）</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="borrow" aria-labelledby="h-borrow">
+  <h2 id="h-borrow"><span class="num">11</span>文献怎么用</h2>
+  <p class="prose">D 篇说明微针线该做什么。组里原有的 A、B、C 三篇说明怎么做才站得住，其中好几条在微针上比在主线上更用得着。新查到的几篇补上穿透、释放两级和湿实验的设计。标"建议"的是我们自己的延伸，还没验证。</p>
+
+  <h3>组里原有的三篇</h3>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>文献</th><th>微针线借什么</th><th>用在</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="k">A 篇<br><span class="mono">Yanes 2025</span><br><span class="mono">脂质体释放</span></td>
+          <td>
+            <ul class="plain">
+              <li>测试条件的影响能压过处方本身：微针的压缩速率、Parafilm 层数、插入力都要作为方法学变量入模（D 篇也印证了，Parafilm 层数是穿孔率的第一影响因素）</li>
+              <li>多组分加权：PVP + PVA、HA 共混这类，按质量分数压成加权分子量</li>
+              <li>它用标签编码导致 SHAP 失真，所以我们用 one-hot</li>
+              <li>项目的 SQLite 关系库就是照它搭的</li>
+            </ul>
+          </td>
+          <td>S0 字段、S5 建模</td>
+        </tr>
+        <tr>
+          <td class="k">B 篇<br><span class="mono">Bannigan 2023</span><br><span class="mono">长效注射剂</span></td>
+          <td>
+            <ul class="plain">
+              <li>分组嵌套交叉验证：同一处方的多次测试必须同进同出，是我们验证框架的底子</li>
+              <li>层次聚类去冗余：微针几何特征彼此高度相关，这一步在微针线上比在主线上更需要</li>
+              <li>表面积/体积比：单针的表面积/体积比影响溶解快慢，适合作释放级的特征</li>
+              <li>few-shot：先测早期溶解点，再预测完整释放</li>
+              <li>由 SHAP 导出设计准则表，再做湿实验验证。这是 S6、S7 的模板，也是它能发 Nat Commun 的原因</li>
+            </ul>
+          </td>
+          <td>S5 建模、释放级、S6–S7</td>
+        </tr>
+        <tr>
+          <td class="k">C 篇<br><span class="mono">Qiu 2025</span><br><span class="mono">脑靶向</span></td>
+          <td>
+            <ul class="plain">
+              <li>用比值终点抵消方法差异：可用"相对于同篇参比贴片"的失效力做敏感性分析，抵消各实验室仪器的系统差 <span class="status todo">建议</span></li>
+              <li>枚举候选空间再做贝叶斯优化。我们的 S7 在它基础上加了实验室校准和多轮回灌</li>
+              <li>405 篇文献的筛选漏斗，可作筛选留痕的参照</li>
+            </ul>
+          </td>
+          <td>终点设计、S2、S7</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>新查到的几篇</h3>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>文献</th><th>微针线借什么</th><th>用在</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="k">Sharma 2026<br><span class="mono">PLGA 微球</span></td>
+          <td>先做"留一篇文献"验证，再算文献间的组内相关系数（ICC），这套诊断微针线也应先做一遍。微针文献间的差异如果也很大，参比贴片校准就更有必要</td>
+          <td>S5 验证</td>
+        </tr>
+        <tr>
+          <td class="k">Biswas 2024<br>Yuan 2023</td>
+          <td>释放级的终点和特征参考：Yuan 发现载药量、渗透时间和微针表面积是关键参数，和 B 篇表面积/体积比的思路一致。Biswas 用的是文献数据，查一下数据有没有公开，有的话可作释放级的种子</td>
+          <td>释放级</td>
+        </tr>
+        <tr>
+          <td class="k">Yan 2025<br><span class="mono">单实验室优化</span></td>
+          <td>18 次正交实验 + ML，用 Pareto 前沿同时优化硬度和溶解速度。我们的目标窗口也是多目标，可以借它的取舍方法；它也是"不用文献先验"这一路做法的现成参照</td>
+          <td>S7 湿实验</td>
+        </tr>
+        <tr>
+          <td class="k">Abdullah 2024<br><span class="mono">有限元 + DOE</span></td>
+          <td>研究针形状对屈曲和变形的影响。可借来从几何算出长细比、截面惯性矩等力学描述符作特征，给数据驱动模型加一点物理约束 <span class="status todo">建议</span></td>
+          <td>S5 特征</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>四篇的数据从哪来、公开没有</h3>
+  <p class="prose">四篇都是自己从文献里人工挖的数据，没有一篇用现成的处方数据库；公开查询库只用来补药物性质。以下已对照原文核实。</p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>文献</th><th>检索库</th><th>处方数据怎么来</th><th>药物 / 材料性质从哪查</th><th>数据和代码公开没有</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="k">A Yanes 2025</td>
+          <td>三种检索方法，细节在补充材料（项目里没有）</td>
+          <td>人工提取，WebPlotDigitizer 扒曲线，存进 SQLite 的 10 张表</td>
+          <td>正文没写，在补充材料</td>
+          <td><span class="status ok">公开</span> GitHub（danielyanes22/accelerated_IVR）和诺丁汉大学数据库（doi:10.17639/nott.7522）</td>
+        </tr>
+        <tr>
+          <td class="k">B Bannigan 2023</td>
+          <td>Web of Science，"polymeric microparticle" 和 "drug delivery"；另加本组已发表的研究</td>
+          <td>人工提取，GetData Graph Digitizer 扒曲线；181 条曲线、43 个药物–聚合物组合、3783 个点</td>
+          <td>药物描述符由 RDKit 从 SMILES 算；聚合物信息只取原文报道的</td>
+          <td><span class="status ok">公开</span> 数据在 Zenodo 和 ChemRxiv，代码在 GitHub 和 Zenodo</td>
+        </tr>
+        <tr>
+          <td class="k">C Qiu 2025</td>
+          <td>PubMed，1970–2024，原文给了逐字的检索式</td>
+          <td>人工提取或从图中扒</td>
+          <td>正文没写</td>
+          <td><span class="status todo">部分</span> 代码公开（GitHub jxzly/NanoMed），数据"可应合理要求提供"</td>
+        </tr>
+        <tr>
+          <td class="k">D Liew 2026</td>
+          <td>PubMed + Google Scholar，2000-01 至 2024-04</td>
+          <td>人工提取，WebPlotDigitizer 扒图</td>
+          <td>文献没报的分子量查 DrugBank Online 和 Chemaxon Marvin Sketch</td>
+          <td><span class="status todo">未公开</span> 数据"可应要求提供"</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <h3>能直接用的公开数据和查询库</h3>
+  <p class="prose">下表只列核实过的。微针方向唯一公开的文献数据是 Biswas 2024，正好覆盖第三级（释放 / 渗透）；力学和插入那两级仍要靠自己挖，或者向 D 篇作者索取。</p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>名称</th><th>内容</th><th>许可</th><th>我们怎么用</th></tr></thead>
+      <tbody>
+        <tr><td class="k">Biswas 2024 微针数据</td><td>从文献收集的微针数据：水凝胶微针的体外释放、实心微针打孔后的皮肤渗透；含代码。Mendeley Data，doi:10.17632/536h5hwxzp.1</td><td>CC BY 4.0</td><td>释放级的种子数据；也可当释放级 AI 提取的标准答案</td></tr>
+        <tr><td class="k">Yuan 2023 微针数据</td><td>作者课题组自己的皮肤渗透实验：6 种药、191 个数据点，随文附件（Data S1）公开。不是文献挖掘的数据</td><td>随论文开放获取</td><td>可作释放级的小参照。它留出一种药测试时偏差很大，正好说明换个场景就不准，可在论文里引用</td></tr>
+        <tr><td class="k">Bao 2025、Goren 2025</td><td>PLGA 微球释放、PLGA 纳米粒处方（主线用）</td><td>见数据页</td><td>主线种子数据</td></tr>
+        <tr><td class="k">PubChem</td><td>SMILES、分子量、计算 logP、TPSA 等；部分实验熔点、溶解度、pKa；有免费接口</td><td>美国政府数据，公共领域</td><td>药物表的首选来源；描述符再用 RDKit 从 SMILES 统一计算</td></tr>
+        <tr><td class="k">ChEMBL</td><td>计算的 logD、pKa 等；有免费接口</td><td>CC BY-SA</td><td>PubChem 缺的字段从这里补，注明来源</td></tr>
+        <tr><td class="k">DrugBank</td><td>实验熔点、溶解度、pKa 等；D 篇用它补分子量</td><td>CC BY-NC 4.0；学术下载目前暂停</td><td>只作备用，用到的值注明来源</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="prose">聚合物性质（玻璃化转变温度、分子量等）没有好用的开放数据库，照 B 篇的做法，只取原文报道的值，并记下牌号；透明质酸这类天然多糖尤其如此。</p>
+
+  <h3>阅读分工</h3>
+  <div class="summary">
+    <div>
+      <p><span class="role pharm">药学</span></p>
+      <ul>
+        <li><b>D 篇精读</b>：重点看数据表、特征定义和 SHAP 结论，判断哪些字段口径要统一</li>
+        <li><b>B 篇</b>：湿实验和设计准则表的部分</li>
+        <li><b>Yan 2025</b>：正交实验设计和多目标取舍</li>
+      </ul>
+    </div>
+    <div>
+      <p><span class="role cs">计算机</span></p>
+      <ul>
+        <li><b>A、B 两篇的方法部分</b>：分组交叉验证、去冗余、置换检验</li>
+        <li><b>Sharma 2026</b>：留一篇文献和 ICC 的做法</li>
+        <li><b>Abdullah 2024</b>：哪些力学描述符能从文献几何算出来</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="refs" aria-labelledby="h-refs">
+  <h2 id="h-refs"><span class="num">12</span>参考文献</h2>
+  <ol class="refs">
+    <li>Liew XY, Lee JY, Ong JY, et al. Machine learning-driven insights into the mechanical performance of polymeric microneedle array patches. <i>J Control Release</i> 2026, 390, 114505. <a href="https://doi.org/10.1016/j.jconrel.2025.114505">doi:10.1016/j.jconrel.2025.114505</a></li>
+    <li>Biswas, et al. Development and comparison of machine learning models for in-vitro drug permeation prediction from microneedle patch. <i>Eur J Pharm Biopharm</i> 2024. <a href="https://doi.org/10.1016/j.ejpb.2024.114311">doi:10.1016/j.ejpb.2024.114311</a></li>
+    <li>Yuan, et al. Prediction of drug permeation through microneedled skin by machine learning. <i>Bioeng Transl Med</i> 2023. <a href="https://doi.org/10.1002/btm2.10512">doi:10.1002/btm2.10512</a></li>
+    <li>Yan, et al. Machine learning-driven optimization of therapeutic substance composition for high-hardness, fast-dissolving microneedles for androgenetic alopecia treatment. <i>ACS Nano</i> 2025. <a href="https://doi.org/10.1021/acsnano.5c05505">doi:10.1021/acsnano.5c05505</a></li>
+    <li>Sharma K, et al. Diagnosing the information limits of in vitro drug release from PLGA microparticle data. <i>Pharmaceutics</i> 2026, 18, 805. <a href="https://doi.org/10.3390/pharmaceutics18070805">doi:10.3390/pharmaceutics18070805</a></li>
+    <li>Abdullah, et al. Optimizing solid microneedle design: a comprehensive ML-augmented DOE approach. <i>ACS Meas Sci Au</i> 2024. <a href="https://doi.org/10.1021/acsmeasuresciau.4c00021">doi:10.1021/acsmeasuresciau.4c00021</a></li>
+    <li>（A 篇）Yanes, et al. <i>Digital Discovery</i> 2025, 4, 2983–2993. 脂质体体外释放。</li>
+    <li>（B 篇）Bannigan, et al. <i>Nat Commun</i> 2023, 14, 35. 聚合物长效注射剂。<a href="https://doi.org/10.1038/s41467-022-35343-w">doi:10.1038/s41467-022-35343-w</a></li>
+    <li>（C 篇）Qiu, et al. <i>Cell Biomaterials</i> 2025, 1, 100130. 脑靶向递送。</li>
+  </ol>
+</section>
+
+<footer>
+  <p>文献信息检索自 PubMed，DOI 见上。A、B、C、D 四篇的检索、数据来源和公开情况已对照项目 paper 文件夹里的原文核实；其他几篇只核对了题录和摘要。</p>
+  <p>配套的项目文档：《研究方案》《ML 特征表规范》《AI 辅助筛选与提取》《方案审查记录》。</p>
+</footer>
+
+</main>
+</div>
+
+<script>
+(function () {
+  var KEY = "mn-handoff-checklist-v1";
+  var list = document.getElementById("checklist");
+  var boxes = Array.prototype.slice.call(list.querySelectorAll('input[type="checkbox"]'));
+  var text = document.getElementById("progress-text");
+  var bar = document.getElementById("progress-bar");
+
+  function load() {
+    try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { return {}; }
+  }
+  function save(state) {
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* 存不了就只在本页有效 */ }
+  }
+  function render() {
+    var n = 0;
+    boxes.forEach(function (b) {
+      b.closest("li").classList.toggle("done", b.checked);
+      if (b.checked) n++;
+    });
+    text.textContent = "已备好 " + n + " / " + boxes.length;
+    bar.style.width = (100 * n / boxes.length) + "%";
+  }
+
+  var state = load();
+  boxes.forEach(function (b) {
+    b.checked = !!state[b.id];
+    b.addEventListener("change", function () {
+      state[b.id] = b.checked; save(state); render();
+    });
+  });
+  document.getElementById("reset-checks").addEventListener("click", function () {
+    boxes.forEach(function (b) { b.checked = false; state[b.id] = false; });
+    save(state); render();
+  });
+  render();
+})();
+</script>
+</body>
+</html>
