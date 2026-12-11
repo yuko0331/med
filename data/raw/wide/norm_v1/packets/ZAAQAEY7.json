@@ -1,0 +1,234 @@
+{
+ "study_id": "ZAAQAEY7",
+ "drug": {
+  "name": "phloroglucinol",
+  "loading_raw": "0.25 wt % in the aqueous solution before mixing with lipid",
+  "salt_form": ""
+ },
+ "comp_unit": "wt % of the initially prepared bulk mesophase, before equilibration in excess solution",
+ "FORMULATIONS": [
+  {
+   "label": "Dimodan_pH2",
+   "comp": {
+    "Dimodan": 70,
+    "water solution": 30
+   },
+   "extra": {
+    "water solution": "pH 2, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with hydrochloric acid"
+   },
+   "drug_loaded": false,
+   "note": "Unmodified lipid comparison for temperature scans. Composition basis inferred from the corresponding Dimodan–water comparison."
+  },
+  {
+   "label": "Dimodan_pH7",
+   "comp": {
+    "Dimodan": 70,
+    "water solution": 30
+   },
+   "extra": {
+    "water solution": "pH 7, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with sodium hydroxide"
+   },
+   "drug_loaded": false,
+   "note": "Unmodified lipid comparison for temperature scans. Composition basis inferred from the corresponding Dimodan–water comparison."
+  },
+  {
+   "label": "97_3_pH2_blank",
+   "comp": {
+    "Dimodan/linoleic acid blend": 70,
+    "water solution": 30
+   },
+   "extra": {
+    "Dimodan": "97 wt % of lipid blend",
+    "linoleic acid": "3 wt % of lipid blend",
+    "water solution": "pH 2, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with hydrochloric acid"
+   },
+   "drug_loaded": false,
+   "note": "Initially drug-free matrix for diffusion and blank measurements."
+  },
+  {
+   "label": "97_3_pH7_blank",
+   "comp": {
+    "Dimodan/linoleic acid blend": 70,
+    "water solution": 30
+   },
+   "extra": {
+    "Dimodan": "97 wt % of lipid blend",
+    "linoleic acid": "3 wt % of lipid blend",
+    "water solution": "pH 7, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with sodium hydroxide"
+   },
+   "drug_loaded": false,
+   "note": "Initially drug-free matrix for diffusion and blank measurements."
+  },
+  {
+   "label": "97_3_pH2_loaded",
+   "comp": {
+    "Dimodan/linoleic acid blend": 70,
+    "water solution": 30
+   },
+   "extra": {
+    "Dimodan": "97 wt % of lipid blend",
+    "linoleic acid": "3 wt % of lipid blend",
+    "water solution": "pH 2, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with hydrochloric acid",
+    "phloroglucinol": "0.25 wt % in water solution"
+   },
+   "drug_loaded": true,
+   "note": "Equilibrated in excess phloroglucinol solution before release."
+  },
+  {
+   "label": "97_3_pH7_loaded",
+   "comp": {
+    "Dimodan/linoleic acid blend": 70,
+    "water solution": 30
+   },
+   "extra": {
+    "Dimodan": "97 wt % of lipid blend",
+    "linoleic acid": "3 wt % of lipid blend",
+    "water solution": "pH 7, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with sodium hydroxide",
+    "phloroglucinol": "0.25 wt % in water solution"
+   },
+   "drug_loaded": true,
+   "note": "Starting formulation for fixed pH 7 release and sequential pH switching."
+  },
+  {
+   "label": "ML97_LA3_pH7_drug",
+   "comp": {
+    "monolinolein": 97,
+    "linoleic acid": 3
+   },
+   "extra": {
+    "water solution": "30 wt % of initial mesophase (150 mM KCl/HEPES, NaOH to pH 7, 0.25 wt % phloroglucinol), then excess solution",
+    "ethanol": "mixing solvent for 32.33 g Dimodan and 1 g linoleic acid, evaporated under vacuum"
+   },
+   "drug_loaded": true,
+   "note": "3.5 g lipid blend + 1.5 g pH 7 drug solution; 0.19 cm3 equilibrated 3 days in 2.31 cm3 drug solution"
+  },
+  {
+   "label": "ML97_LA3_pH2_drug",
+   "comp": {
+    "monolinolein": 97,
+    "linoleic acid": 3
+   },
+   "extra": {
+    "water solution": "30 wt % of initial mesophase (150 mM KCl/HEPES, HCl to pH 2, 0.25 wt % phloroglucinol), then excess solution",
+    "ethanol": "mixing solvent for 32.33 g Dimodan and 1 g linoleic acid, evaporated under vacuum"
+   },
+   "drug_loaded": true,
+   "note": "3.5 g lipid blend + 1.5 g pH 2 drug solution; 0.19 cm3 equilibrated 3 days in 2.31 cm3 drug solution"
+  },
+  {
+   "label": "ML97_LA3_pH7_blank",
+   "comp": {
+    "monolinolein": 97,
+    "linoleic acid": 3
+   },
+   "extra": {
+    "water solution": "30 wt % of initial mesophase (150 mM KCl/HEPES, NaOH to pH 7); 70:30 for CPOM or excess for SAXS/diffusion",
+    "ethanol": "mixing solvent for 32.33 g Dimodan and 1 g linoleic acid, evaporated under vacuum"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free mesophase at pH 7 for CPOM, SAXS, diffusion, and UV-vis background blank"
+  },
+  {
+   "label": "ML97_LA3_pH2_blank",
+   "comp": {
+    "monolinolein": 97,
+    "linoleic acid": 3
+   },
+   "extra": {
+    "water solution": "30 wt % of initial mesophase (150 mM KCl/HEPES, HCl to pH 2); 70:30 for CPOM or excess for SAXS/diffusion",
+    "ethanol": "mixing solvent for 32.33 g Dimodan and 1 g linoleic acid, evaporated under vacuum"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free mesophase at pH 2 for CPOM, SAXS, diffusion, and UV-vis background blank"
+  },
+  {
+   "label": "ML100_pH7_blank",
+   "comp": {
+    "monolinolein": 100
+   },
+   "extra": {
+    "water solution": "30 wt % of bulk mesophase (70:30 lipid/solution; 150 mM KCl/HEPES, NaOH to pH 7)"
+   },
+   "drug_loaded": false,
+   "note": "Pure Dimodan U/J control bulk phase at pH 7 for CPOM"
+  },
+  {
+   "label": "ML100_pH2_blank",
+   "comp": {
+    "monolinolein": 100
+   },
+   "extra": {
+    "water solution": "30 wt % of bulk mesophase (70:30 lipid/solution; 150 mM KCl/HEPES, HCl to pH 2)"
+   },
+   "drug_loaded": false,
+   "note": "Pure Dimodan U/J control bulk phase at pH 2 for CPOM"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Fixed pH 2 release",
+   "labels": [
+    "97_3_pH2_loaded"
+   ],
+   "sample": "0.19 cm³ bulk mesophase in a poly(methyl methacrylate) tube, with two exposed surfaces of 0.385 cm² each",
+   "medium": "2.31 cm³ drug-free aqueous solution, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with hydrochloric acid",
+   "volume_ml": null,
+   "apparatus": "membraneless",
+   "figure": "Fig 5a,b"
+  },
+  {
+   "test": "Fixed pH 7 release",
+   "labels": [
+    "97_3_pH7_loaded"
+   ],
+   "sample": "0.19 cm³ bulk mesophase in a poly(methyl methacrylate) tube, with two exposed surfaces of 0.385 cm² each",
+   "medium": "2.31 cm³ drug-free aqueous solution, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with sodium hydroxide",
+   "volume_ml": null,
+   "apparatus": "membraneless",
+   "figure": "Fig 5a,b"
+  },
+  {
+   "test": "Sequential pH 7 → 2 → 7 release",
+   "labels": [
+    "97_3_pH7_loaded"
+   ],
+   "sample": "0.19 cm³ bulk mesophase in a poly(methyl methacrylate) tube, with two exposed surfaces of 0.385 cm² each",
+   "medium": "2.31 cm³ drug-free aqueous solution at 150 mM total ionic strength, switched from pH 7 to 2 to 7",
+   "volume_ml": null,
+   "apparatus": "membraneless",
+   "figure": "Fig 6"
+  },
+  {
+   "test": "R1_pH7 [agy] Fig 5a, Fig 5b",
+   "labels": [
+    "ML97_LA3_pH7_drug"
+   ],
+   "sample": "0.19 cm3 bulk mesophase in PMMA tube (two free surfaces of 0.385 cm2 each)",
+   "medium": "150 mM KCl/HEPES aqueous solution adjusted with NaOH",
+   "volume_ml": 2.31,
+   "apparatus": "membraneless",
+   "figure": "Fig 5a, Fig 5b"
+  },
+  {
+   "test": "R2_pH2 [agy] Fig 5a, Fig 5b",
+   "labels": [
+    "ML97_LA3_pH2_drug"
+   ],
+   "sample": "0.19 cm3 bulk mesophase in PMMA tube (two free surfaces of 0.385 cm2 each)",
+   "medium": "150 mM KCl/HEPES aqueous solution adjusted with HCl",
+   "volume_ml": 2.31,
+   "apparatus": "membraneless",
+   "figure": "Fig 5a, Fig 5b"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": [
+  {
+   "test": "Sequential pH 7 → 2 → 7 release",
+   "label": "97_3_pH7_loaded",
+   "unit": "other",
+   "n_points": 10,
+   "max_value": 0.0
+  }
+ ]
+}

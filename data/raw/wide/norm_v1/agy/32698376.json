@@ -1,0 +1,421 @@
+{
+ "study_id": "32698376",
+ "formulations": [
+  {
+   "label": "0% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 65.22,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.78,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "30 mg phytantriol hydrated with 16 µL Milli-Q water (16.00 mg assuming density 1.00 g/mL; total 46.00 mg); 0% sucrose stearate (absent). Chloroform (~0.5 mL) used to solubilize lipids was removed under N2 and overnight vacuum before hydration."
+  },
+  {
+   "label": "5% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 63.05,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": 3.32,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.63,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "30 mg phytantriol plus 1.58 mg sucrose stearate (to reach 5% w/w SS in the 31.58 mg lipid mixture), hydrated with 16 µL Milli-Q water (16.00 mg assuming density 1.00 g/mL; total 47.58 mg). Processing chloroform (~0.5 mL) evaporated prior to hydration."
+  },
+  {
+   "label": "10% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 60.81,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": 6.76,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 32.43,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "30 mg phytantriol plus 3.33 mg sucrose stearate (to reach 10% w/w SS in the 33.33 mg lipid mixture), hydrated with 16 µL Milli-Q water (16.00 mg assuming density 1.00 g/mL; total 49.33 mg). Processing chloroform (~0.5 mL) evaporated prior to hydration."
+  },
+  {
+   "label": "15% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 58.49,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": 10.32,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.19,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "30 mg phytantriol plus 5.29 mg sucrose stearate (to reach 15% w/w SS in the 35.29 mg lipid mixture), hydrated with 16 µL Milli-Q water (16.00 mg assuming density 1.00 g/mL; total 51.29 mg). Processing chloroform (~0.5 mL) evaporated prior to hydration."
+  },
+  {
+   "label": "Phyt",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 65.93,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.02,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "p-nitrophenyl phosphate",
+     "wt_pct": 0.04,
+     "raw": "31 µL of 5 × 10−3 M in TRIS buffer pH 7.5",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "Doubled SAXS lipid film (60 mg phytantriol, 0% sucrose stearate) hydrated with 31 µL of 5 × 10−3 M p-nitrophenyl phosphate in TRIS buffer pH 7.5. Assuming 1.00 g/mL aqueous solution density (31.00 mg solution) and article-stated substrate MW = 263.05 g/mol gives 0.0408 mg drug and 30.9592 mg buffer (total 91.00 mg). Processing chloroform removed prior to hydration."
+  },
+  {
+   "label": "Phyt/5% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 63.72,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": 3.35,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 32.88,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "p-nitrophenyl phosphate",
+     "wt_pct": 0.04,
+     "raw": "31 µL of 5 × 10−3 M in TRIS buffer pH 7.5",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "Doubled SAXS lipid film (60 mg phytantriol + 3.16 mg sucrose stearate = 63.16 mg lipid mixture at 5% w/w SS) hydrated with 31 µL of 5 × 10−3 M p-nitrophenyl phosphate in TRIS buffer pH 7.5 (31.00 mg assuming 1.00 g/mL density: 0.0408 mg drug using MW = 263.05 g/mol and 30.9592 mg buffer; total 94.16 mg). Processing chloroform removed prior to hydration."
+  },
+  {
+   "label": "Phyt/10% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 61.43,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": 6.83,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.7,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "p-nitrophenyl phosphate",
+     "wt_pct": 0.04,
+     "raw": "31 µL of 5 × 10−3 M in TRIS buffer pH 7.5",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Doubled SAXS lipid film (60 mg phytantriol + 6.67 mg sucrose stearate = 66.67 mg lipid mixture at 10% w/w SS) hydrated with 31 µL of 5 × 10−3 M p-nitrophenyl phosphate in TRIS buffer pH 7.5 (31.00 mg assuming 1.00 g/mL density: 0.0408 mg drug using MW = 263.05 g/mol and 30.9592 mg buffer; total 97.67 mg). Processing chloroform removed prior to hydration."
+  },
+  {
+   "label": "Phyt/15% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 59.06,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": 10.42,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.48,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "p-nitrophenyl phosphate",
+     "wt_pct": 0.04,
+     "raw": "31 µL of 5 × 10−3 M in TRIS buffer pH 7.5",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Doubled SAXS lipid film (60 mg phytantriol + 10.59 mg sucrose stearate = 70.59 mg lipid mixture at 15% w/w SS) hydrated with 31 µL of 5 × 10−3 M p-nitrophenyl phosphate in TRIS buffer pH 7.5 (31.00 mg assuming 1.00 g/mL density: 0.0408 mg drug using MW = 263.05 g/mol and 30.9592 mg buffer; total 101.59 mg). Processing chloroform removed prior to hydration."
+  },
+  {
+   "label": "Phyt_AP",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 65.75,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.25,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alkaline phosphatase",
+     "wt_pct": null,
+     "raw": "16 U/mL in TRIS buffer pH 7.5 (theoretical 0.2 U/mL in 2.5 mL)",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Incomplete: alkaline phosphatase loading is given only in enzymatic activity units (16 U/mL; ~0.5 U total) without specific activity (U/mg) or mass concentration, so enzyme wt% cannot be determined. Vehicle wt% estimated from 60 mg phytantriol (0% SS) and 31.25 µL hydrating buffer back-calculated from dilution (0.2 U/mL × 2.5 mL / 16 U/mL = 31.25 µL, consistent with 31 µL in substrate protocol) assuming 1.00 g/mL density and negligible enzyme mass."
+  },
+  {
+   "label": "Phyt/5% SS_AP",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 63.55,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": 3.34,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.1,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alkaline phosphatase",
+     "wt_pct": null,
+     "raw": "16 U/mL in TRIS buffer pH 7.5 (theoretical 0.2 U/mL in 2.5 mL)",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "Incomplete: alkaline phosphatase loading is given only in activity units (16 U/mL; ~0.5 U total) without specific activity (U/mg), so enzyme wt% cannot be determined. Vehicle wt% estimated from 60 mg phytantriol + 3.16 mg sucrose stearate (5% w/w in lipid mixture) and 31.25 µL hydrating buffer back-calculated from stated cuvette dilution (0.2 U/mL in 2.5 mL) assuming 1.00 g/mL density and negligible enzyme mass."
+  },
+  {
+   "label": "Phyt/10% SS_AP",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 61.28,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": 6.81,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.91,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alkaline phosphatase",
+     "wt_pct": null,
+     "raw": "16 U/mL in TRIS buffer pH 7.5 (theoretical 0.2 U/mL in 2.5 mL)",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Incomplete: alkaline phosphatase loading is given only in activity units (16 U/mL; ~0.5 U total) without specific activity (U/mg), so enzyme wt% cannot be determined. Vehicle wt% estimated from 60 mg phytantriol + 6.67 mg sucrose stearate (10% w/w in lipid mixture) and 31.25 µL hydrating buffer back-calculated from stated cuvette dilution (0.2 U/mL in 2.5 mL) assuming 1.00 g/mL density and negligible enzyme mass."
+  },
+  {
+   "label": "Phyt/15% SS_AP",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 58.92,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": 10.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.69,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alkaline phosphatase",
+     "wt_pct": null,
+     "raw": "16 U/mL in TRIS buffer pH 7.5 (theoretical 0.2 U/mL in 2.5 mL)",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "Incomplete: alkaline phosphatase loading is given only in activity units (16 U/mL; ~0.5 U total) without specific activity (U/mg), so enzyme wt% cannot be determined. Vehicle wt% estimated from 60 mg phytantriol + 10.59 mg sucrose stearate (15% w/w in lipid mixture) and 31.25 µL hydrating buffer back-calculated from stated cuvette dilution (0.2 U/mL in 2.5 mL) assuming 1.00 g/mL density and negligible enzyme mass."
+  }
+ ],
+ "doses": [],
+ "flags": [
+  "NON_PERCENT_SERIES for R1_substrate_confinement (Phyt, Phyt/5% SS, Phyt/10% SS, Phyt/15% SS; unit: 'other', max_value: 0.302–0.424) are not released drug amounts: Fig 3b/3c report dimensionless UV–vis absorbance at 400 nm of the enzymatic conversion product p-nitrophenol (where theoretical complete conversion corresponds to A = 1 at 6 × 10−5 M in 2.5 mL, and late-time absorbance is suppressed by enzyme product inhibition despite ongoing substrate release at 310 nm in Fig 3d) and Fig 5b reports reaction rates (mmol/min). Per instructions, no dose entry is given in doses to avoid invalid division by dose_mg (note: actual substrate loaded per cuvette is 0.0408 mg from 31 µL × 5 × 10−3 M × 263.05 g/mol in 91.00–101.59 mg bulk cubic phase).",
+  "NON_PERCENT_SERIES for R2_enzyme_confinement (Phyt_AP, Phyt/5% SS_AP, Phyt/10% SS_AP, Phyt/15% SS_AP; unit: 'other', max_value: 0.268–0.3755) are not released drug amounts: Fig 4b/4c/4d report dimensionless UV–vis absorbance at 400 nm of p-nitrophenol catalytically generated from external substrate (6 × 10−5 M) via substrate penetration into channels and/or enzyme escape, and Fig 5b reports reaction rates; additionally, the encapsulated alkaline phosphatase dose is stated only in activity units (~0.5 U; theoretical 0.2 U/mL in 2.5 mL) with no specific activity (U/mg) to compute mg. Per instructions, no dose is given.",
+  "Alkaline phosphatase formulations (Phyt_AP, Phyt/5% SS_AP, Phyt/10% SS_AP, Phyt/15% SS_AP) are marked complete: false because enzyme concentration is reported solely as 16 U/mL without specific activity (U/mg), and the hydrating buffer volume is not explicitly stated in µL (back-calculated as 31.25 µL from 0.2 U/mL × 2.5 mL / 16 U/mL, matching the 31 µL substrate protocol).",
+  "In Section 3.3.1, '30 mg of Phyt were weighted ... in the presence of appropriate amounts of sucrose stearate in order to reach a final amount in the final lipid mixture of 5, 10, or 15% wt' was calculated literally with fixed Phyt mass (30 mg for SAXS, 60 mg for UV–vis) plus m_SS = m_Phyt × p/(100 − p); if total lipid mixture were instead fixed at 30 mg (or 60 mg), water wt% would be slightly higher (34.78% in SAXS and 34.02% in substrate UV–vis across all SS levels).",
+  "TRIS buffer pH 7.5 molarity is not reported in the article; buffer is mapped to canonical 'water' with assumed density 1.00 g/mL."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

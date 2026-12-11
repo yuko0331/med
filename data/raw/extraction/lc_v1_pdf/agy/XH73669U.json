@@ -1,0 +1,366 @@
+{
+ "pmid": "24617448",
+ "pmcid": null,
+ "doi": "10.1021/jp4125974",
+ "year": 2014,
+ "journal": "The Journal of Physical Chemistry B",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Bulk reverse hexagonal (HII) mesophase containing open-shell PPI-maltose glycodendrimers investigated for sustained release of sodium diclofenac"
+ },
+ "system": "GMO / tricaprylin / water (or D2O) with open-shell maltose-modified poly(propylene imine) glycodendrimers (PPI-Mal G2, G3, G5)",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "diclofenac",
+   "salt_form": "sodium",
+   "loading_raw": "0.25 wt %",
+   "src": "Experimental Section: Sample Preparation"
+  }
+ ],
+ "comp_unit": "wt %",
+ "formulations": [
+  {
+   "label": "blank",
+   "comp": {
+    "GMO": 72,
+    "tricaprylin": 8,
+    "water": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank HII control mesophase without dendrimer or drug",
+   "src": "Experimental Section: Sample Preparation; Table 1"
+  },
+  {
+   "label": "PPI-Mal-G2",
+   "comp": {
+    "GMO": 72,
+    "tricaprylin": 8,
+    "water": 20,
+    "PPI-Mal-G2": 0.5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "0.5 wt % PPI-Mal-G2 solubilized in water prior to incorporation",
+   "src": "Experimental Section: Sample Preparation; Table 1"
+  },
+  {
+   "label": "PPI-Mal-G3",
+   "comp": {
+    "GMO": 72,
+    "tricaprylin": 8,
+    "water": 20,
+    "PPI-Mal-G3": 0.5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "0.5 wt % PPI-Mal-G3 solubilized in water prior to incorporation",
+   "src": "Experimental Section: Sample Preparation; Table 1"
+  },
+  {
+   "label": "PPI-Mal-G5",
+   "comp": {
+    "GMO": 72,
+    "tricaprylin": 8,
+    "water": 20,
+    "PPI-Mal-G5": 0.5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "0.5 wt % PPI-Mal-G5 solubilized in water prior to incorporation",
+   "src": "Experimental Section: Sample Preparation; Table 1"
+  },
+  {
+   "label": "blank_Na-DFC",
+   "comp": {
+    "GMO": 71.775,
+    "tricaprylin": 7.975,
+    "water": 20,
+    "Na-DFC": 0.25
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Drug-loaded reference HII mesophase without dendrimer",
+   "src": "Experimental Section: Sample Preparation; Table 1"
+  },
+  {
+   "label": "PPI-Mal-G2_Na-DFC",
+   "comp": {
+    "GMO": 71.775,
+    "tricaprylin": 7.975,
+    "water": 20,
+    "PPI-Mal-G2": 0.5,
+    "Na-DFC": 0.25
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "0.5 wt % PPI-Mal-G2 cosolubilized with 0.25 wt % Na-DFC",
+   "src": "Experimental Section: Sample Preparation; Table 1"
+  },
+  {
+   "label": "PPI-Mal-G3_Na-DFC",
+   "comp": {
+    "GMO": 71.775,
+    "tricaprylin": 7.975,
+    "water": 20,
+    "PPI-Mal-G3": 0.5,
+    "Na-DFC": 0.25
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "0.5 wt % PPI-Mal-G3 cosolubilized with 0.25 wt % Na-DFC",
+   "src": "Experimental Section: Sample Preparation; Table 1"
+  },
+  {
+   "label": "PPI-Mal-G5_Na-DFC",
+   "comp": {
+    "GMO": 71.775,
+    "tricaprylin": 7.975,
+    "water": 20,
+    "PPI-Mal-G5": 0.5,
+    "Na-DFC": 0.25
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "0.5 wt % PPI-Mal-G5 cosolubilized with 0.25 wt % Na-DFC",
+   "src": "Experimental Section: Sample Preparation; Table 1"
+  },
+  {
+   "label": "blank_D2O",
+   "comp": {
+    "GMO": 72,
+    "tricaprylin": 8,
+    "D2O": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "D2O replacing water for ATR-FTIR spectroscopy",
+   "src": "Table 2; Fig 3 caption"
+  },
+  {
+   "label": "PPI-Mal-G2_D2O",
+   "comp": {
+    "GMO": 72,
+    "tricaprylin": 8,
+    "D2O": 20,
+    "PPI-Mal-G2": 0.5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "D2O system with PPI-Mal-G2 for ATR-FTIR spectroscopy",
+   "src": "Table 2; Fig 3 caption"
+  },
+  {
+   "label": "PPI-Mal-G3_D2O",
+   "comp": {
+    "GMO": 72,
+    "tricaprylin": 8,
+    "D2O": 20,
+    "PPI-Mal-G3": 0.5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "D2O system with PPI-Mal-G3 for ATR-FTIR spectroscopy",
+   "src": "Table 2; Fig 3 caption"
+  },
+  {
+   "label": "PPI-Mal-G5_D2O",
+   "comp": {
+    "GMO": 72,
+    "tricaprylin": 8,
+    "D2O": 20,
+    "PPI-Mal-G5": 0.5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "D2O system with PPI-Mal-G5 for ATR-FTIR spectroscopy",
+   "src": "Table 2; Fig 3 caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "blank",
+   "state": "as prepared (20 wt % water, pH 7)",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 57.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Experimental Section: SAXS"
+  },
+  {
+   "label": "PPI-Mal-G2",
+   "state": "as prepared (20 wt % water, pH 7)",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 56,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Experimental Section: SAXS"
+  },
+  {
+   "label": "PPI-Mal-G3",
+   "state": "as prepared (20 wt % water, pH 7)",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 54.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Experimental Section: SAXS"
+  },
+  {
+   "label": "PPI-Mal-G5",
+   "state": "as prepared (20 wt % water, pH 7)",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 53,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Experimental Section: SAXS"
+  },
+  {
+   "label": "blank_Na-DFC",
+   "state": "as prepared (20 wt % water, pH 7)",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 54,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Experimental Section: SAXS"
+  },
+  {
+   "label": "PPI-Mal-G2_Na-DFC",
+   "state": "as prepared (20 wt % water, pH 7)",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 51.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Experimental Section: SAXS"
+  },
+  {
+   "label": "PPI-Mal-G3_Na-DFC",
+   "state": "as prepared (20 wt % water, pH 7)",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 52.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Experimental Section: SAXS"
+  },
+  {
+   "label": "PPI-Mal-G5_Na-DFC",
+   "state": "as prepared (20 wt % water, pH 7)",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 53.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Experimental Section: SAXS"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "blank_Na-DFC",
+    "PPI-Mal-G2_Na-DFC",
+    "PPI-Mal-G3_Na-DFC",
+    "PPI-Mal-G5_Na-DFC"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "500 mg of LLC",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 10,
+   "temp_c": 25,
+   "agitation": "vial gently shaken before sampling",
+   "replacement": "2 mL of fresh PBS",
+   "duration_raw": "24 h",
+   "sampling_raw": "2 mL collected at constant times",
+   "figure": "Fig 5",
+   "points": [
+    {
+     "label": "blank_Na-DFC",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 8,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results and Discussion (p. 4021)"
+    },
+    {
+     "label": "PPI-Mal-G2_Na-DFC",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 9,
+     "pct_hi": null,
+     "sd": 0.3,
+     "src": "Results and Discussion (p. 4021)"
+    },
+    {
+     "label": "PPI-Mal-G3_Na-DFC",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 14,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results and Discussion (p. 4021)"
+    },
+    {
+     "label": "PPI-Mal-G5_Na-DFC",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 17,
+     "pct_hi": null,
+     "sd": 0.3,
+     "src": "Results and Discussion (p. 4021)"
+    }
+   ],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 5: cumulative Na-DFC release curves of 4 formulations (24 h values in text; full time axis in figure)"
+ ],
+ "flags": [
+  "Labels combine Table 1 row names with _Na-DFC for drug-loaded columns and _D2O for Table 2 FTIR samples",
+  "Unclear if 0.5 wt % PPI-Mal replaces water or is added on top of 72/8/20 wt % GMO/tricaprylin/water (reported sum 100.5 wt %)",
+  "Table 1 reports SAXS lattice parameter uncertainty as ± 0.5 Å for all formulations",
+  "Discrepancy: Table 1 gives 57.3 Å (blank) and 51.5 Å (PPI-Mal-G2 + Na-DFC), whereas p. 4021 text states 56 Å and 51 Å",
+  "Release tested at 25 °C (room temperature) rather than physiological 37 °C",
+  "Release SD (± 0.3%) printed only after second value in each pair: '14% and 17 ± 0.3%' and '8% and 9 ± 0.3%'",
+  "Blank dendrimer leaching test (no drug): 2% PPI-Mal-G2 released at 24 h; practically no PPI-Mal-G3 or PPI-Mal-G5 released (p. 4021)"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

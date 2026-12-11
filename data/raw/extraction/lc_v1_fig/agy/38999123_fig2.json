@@ -1,0 +1,713 @@
+{
+ "task_id": "38999123_fig2",
+ "image_size": [
+  719,
+  453
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "release",
+   "plot_bbox_px": [
+    77,
+    11,
+    707,
+    393
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 77
+     },
+     {
+      "value": 1,
+      "px": 156
+     },
+     {
+      "value": 2,
+      "px": 235
+     },
+     {
+      "value": 3,
+      "px": 313
+     },
+     {
+      "value": 4,
+      "px": 392
+     },
+     {
+      "value": 5,
+      "px": 471
+     },
+     {
+      "value": 6,
+      "px": 550
+     },
+     {
+      "value": 7,
+      "px": 628
+     },
+     {
+      "value": 8,
+      "px": 707
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "AP released (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 393
+     },
+     {
+      "value": 2,
+      "px": 359
+     },
+     {
+      "value": 4,
+      "px": 324
+     },
+     {
+      "value": 6,
+      "px": 290
+     },
+     {
+      "value": 8,
+      "px": 255
+     },
+     {
+      "value": 10,
+      "px": 220
+     },
+     {
+      "value": 12,
+      "px": 185
+     },
+     {
+      "value": 14,
+      "px": 150
+     },
+     {
+      "value": 16,
+      "px": 116
+     },
+     {
+      "value": 18,
+      "px": 81
+     },
+     {
+      "value": 20,
+      "px": 46
+     },
+     {
+      "value": 22,
+      "px": 11
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "LC1-AP",
+     "label": "LC1-AP",
+     "style": "filled medium-blue circles, solid medium-blue line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": 1.01,
+       "px": [
+        77,
+        393
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 2.82,
+       "y_err": null,
+       "px": [
+        116,
+        344
+       ]
+      },
+      {
+       "x": 1,
+       "y": 7.23,
+       "y_err": 1.02,
+       "px": [
+        156,
+        268
+       ]
+      },
+      {
+       "x": 2,
+       "y": 10.33,
+       "y_err": 1.04,
+       "px": [
+        234,
+        214
+       ]
+      },
+      {
+       "x": 4,
+       "y": 15.56,
+       "y_err": 1.02,
+       "px": [
+        392,
+        123
+       ]
+      },
+      {
+       "x": 6,
+       "y": 16.82,
+       "y_err": 1.01,
+       "px": [
+        550,
+        101
+       ]
+      },
+      {
+       "x": 8,
+       "y": 17.74,
+       "y_err": 1.04,
+       "px": [
+        707,
+        85
+       ]
+      }
+     ],
+     "note": "Markers at 0, 0.5, and 6 h are partially or fully occluded by LC8-AP, LC6-AP/LC8-AP, and LC2-AP respectively (positions confirmed from adjacent line segments). Upward-only (+y) error bars of ~1.0% are visible at 0, 1, 2, 4, 6, and 8 h; at 0.5 h the error-bar cap is occluded behind LC3-AP."
+    },
+    {
+     "legend": "LC2-AP",
+     "label": "LC2-AP",
+     "style": "filled red circles, solid red line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        77,
+        393
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 3.7,
+       "y_err": null,
+       "px": [
+        116,
+        329
+       ]
+      },
+      {
+       "x": 1,
+       "y": 7.36,
+       "y_err": 1.33,
+       "px": [
+        156,
+        266
+       ]
+      },
+      {
+       "x": 2,
+       "y": 9.29,
+       "y_err": 2.71,
+       "px": [
+        234,
+        232
+       ]
+      },
+      {
+       "x": 4,
+       "y": 12.57,
+       "y_err": 1.79,
+       "px": [
+        392,
+        175
+       ]
+      },
+      {
+       "x": 6,
+       "y": 16.88,
+       "y_err": 2.25,
+       "px": [
+        550,
+        100
+       ]
+      },
+      {
+       "x": 8,
+       "y": 17.97,
+       "y_err": 2.07,
+       "px": [
+        707,
+        81
+       ]
+      }
+     ],
+     "note": "Markers at 0 h and 0.5 h are occluded behind LC8-AP and LC3-AP respectively (0.5 h position read from adjacent red line segments). Upward-only (+y) error bars are clearly resolved at 1, 2, 4, 6, and 8 h; at 0.5 h the error-bar cap is occluded behind LC4-AP."
+    },
+    {
+     "legend": "LC3-AP",
+     "label": "LC3-AP",
+     "style": "filled olive-green circles, solid olive-green line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        77,
+        393
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 3.65,
+       "y_err": null,
+       "px": [
+        116,
+        330
+       ]
+      },
+      {
+       "x": 1,
+       "y": 5.32,
+       "y_err": null,
+       "px": [
+        156,
+        301
+       ]
+      },
+      {
+       "x": 2,
+       "y": 7.04,
+       "y_err": null,
+       "px": [
+        234,
+        271
+       ]
+      },
+      {
+       "x": 4,
+       "y": 10.1,
+       "y_err": 0.17,
+       "px": [
+        392,
+        218
+       ]
+      },
+      {
+       "x": 6,
+       "y": 11.99,
+       "y_err": null,
+       "px": [
+        550,
+        185
+       ]
+      },
+      {
+       "x": 8,
+       "y": 12.49,
+       "y_err": null,
+       "px": [
+        707,
+        176
+       ]
+      }
+     ],
+     "note": "Marker at 0 h is covered by LC8-AP. A small upward error bar is resolved at 4 h; no bar extends beyond the marker at 2 h and 6 h, and stems from lower series overlap at 1 h and 8 h."
+    },
+    {
+     "legend": "LC4-AP",
+     "label": "LC4-AP",
+     "style": "filled purple circles, solid purple line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        77,
+        393
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 4.4,
+       "y_err": null,
+       "px": [
+        116,
+        317
+       ]
+      },
+      {
+       "x": 1,
+       "y": 7.63,
+       "y_err": 0.22,
+       "px": [
+        156,
+        261
+       ]
+      },
+      {
+       "x": 2,
+       "y": 9.75,
+       "y_err": null,
+       "px": [
+        234,
+        224
+       ]
+      },
+      {
+       "x": 4,
+       "y": 11.88,
+       "y_err": 0.23,
+       "px": [
+        392,
+        187
+       ]
+      },
+      {
+       "x": 6,
+       "y": 13.52,
+       "y_err": 0.2,
+       "px": [
+        550,
+        158
+       ]
+      },
+      {
+       "x": 8,
+       "y": 15.5,
+       "y_err": 0.23,
+       "px": [
+        707,
+        124
+       ]
+      }
+     ],
+     "note": "Marker at 0 h is covered by LC8-AP. Small upward-only (+y) error bars (~0.2%) are resolved at 1, 4, 6, and 8 h; at 2 h the stem overlaps with the LC2-AP error bar."
+    },
+    {
+     "legend": "LC5-AP",
+     "label": "LC5-AP",
+     "style": "filled cyan/light-blue circles, solid cyan/light-blue line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        77,
+        393
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 3.25,
+       "y_err": null,
+       "px": [
+        116,
+        337
+       ]
+      },
+      {
+       "x": 1,
+       "y": 4.09,
+       "y_err": null,
+       "px": [
+        156,
+        322
+       ]
+      },
+      {
+       "x": 2,
+       "y": 4.49,
+       "y_err": null,
+       "px": [
+        234,
+        315
+       ]
+      },
+      {
+       "x": 4,
+       "y": 7.26,
+       "y_err": null,
+       "px": [
+        392,
+        267
+       ]
+      },
+      {
+       "x": 6,
+       "y": 10.24,
+       "y_err": null,
+       "px": [
+        550,
+        216
+       ]
+      },
+      {
+       "x": 8,
+       "y": 11.3,
+       "y_err": null,
+       "px": [
+        707,
+        197
+       ]
+      }
+     ],
+     "note": "Markers at 0, 2, and 8 h are partially or fully occluded by LC8-AP, LC7-AP, and LC8-AP respectively. Upward error bars share the same vertical column as LC6-AP, LC7-AP, and LC8-AP and cannot be unambiguously assigned."
+    },
+    {
+     "legend": "LC6-AP",
+     "label": "LC6-AP",
+     "style": "filled orange circles, solid orange line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        77,
+        393
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 2.92,
+       "y_err": null,
+       "px": [
+        116,
+        343
+       ]
+      },
+      {
+       "x": 1,
+       "y": 4.76,
+       "y_err": null,
+       "px": [
+        156,
+        311
+       ]
+      },
+      {
+       "x": 2,
+       "y": 5.21,
+       "y_err": null,
+       "px": [
+        234,
+        303
+       ]
+      },
+      {
+       "x": 4,
+       "y": 7.57,
+       "y_err": null,
+       "px": [
+        392,
+        262
+       ]
+      },
+      {
+       "x": 6,
+       "y": 9.18,
+       "y_err": null,
+       "px": [
+        550,
+        234
+       ]
+      },
+      {
+       "x": 8,
+       "y": 11.76,
+       "y_err": null,
+       "px": [
+        707,
+        189
+       ]
+      }
+     ],
+     "note": "Markers at 0, 2, and 4 h are occluded behind LC8-AP (positions read from adjacent orange line segments). Upward error-bar stems and caps are occluded by higher markers or overlap with LC5-AP, LC7-AP, and LC8-AP along the same x-column."
+    },
+    {
+     "legend": "LC7-AP",
+     "label": "LC7-AP",
+     "style": "filled dark-navy circles, solid dark-navy line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        77,
+        393
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 2.03,
+       "y_err": null,
+       "px": [
+        116,
+        358
+       ]
+      },
+      {
+       "x": 1,
+       "y": 3.77,
+       "y_err": null,
+       "px": [
+        156,
+        328
+       ]
+      },
+      {
+       "x": 2,
+       "y": 4.52,
+       "y_err": null,
+       "px": [
+        234,
+        315
+       ]
+      },
+      {
+       "x": 4,
+       "y": 7.62,
+       "y_err": null,
+       "px": [
+        392,
+        261
+       ]
+      },
+      {
+       "x": 6,
+       "y": 10.58,
+       "y_err": null,
+       "px": [
+        550,
+        210
+       ]
+      },
+      {
+       "x": 8,
+       "y": 13.55,
+       "y_err": null,
+       "px": [
+        707,
+        158
+       ]
+      }
+     ],
+     "note": "Markers at 0 h and 4 h are occluded behind LC8-AP (4 h position read from adjacent dark-navy line segments). Upward error bars are occluded by higher markers (e.g. at 0.5 h behind LC8-AP) or overlap with LC5-AP, LC6-AP, and LC8-AP along the same x-column."
+    },
+    {
+     "legend": "LC8-AP",
+     "label": "LC8-AP",
+     "style": "filled dark-maroon circles, solid dark-maroon line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        77,
+        393
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 2.67,
+       "y_err": null,
+       "px": [
+        116,
+        347
+       ]
+      },
+      {
+       "x": 1,
+       "y": 4.41,
+       "y_err": null,
+       "px": [
+        156,
+        317
+       ]
+      },
+      {
+       "x": 2,
+       "y": 5.19,
+       "y_err": null,
+       "px": [
+        234,
+        303
+       ]
+      },
+      {
+       "x": 4,
+       "y": 7.52,
+       "y_err": null,
+       "px": [
+        392,
+        263
+       ]
+      },
+      {
+       "x": 6,
+       "y": 9.79,
+       "y_err": null,
+       "px": [
+        550,
+        223
+       ]
+      },
+      {
+       "x": 8,
+       "y": 11.1,
+       "y_err": null,
+       "px": [
+        707,
+        200
+       ]
+      }
+     ],
+     "note": "Upward error bars overlap with higher markers and stems from LC5-AP, LC6-AP, and LC7-AP along the same x-column and cannot be unambiguously assigned."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Data points are plotted only at t = 0, 0.5, 1, 2, 4, 6, and 8 h (no points are drawn at 7 h despite the text sampling description). X-axis tickmarks are not drawn; x-axis calibration uses the plot axis range from t = 0 at the y-axis (x = 77 px) to t = 8 at the right plot edge (x = 707 px, 78.75 px/h), noting that printed x-axis numerals are shifted ~4 px right of the true data columns. Error bars are drawn upward only (+y); where multiple series cluster closely, vertical black error-bar stems overlap on the same x-column or have caps hidden behind higher markers (unassigned lower-cluster caps occur at y = 284, 290, 296 px for 1 h; y = 287, 295, 309 px for 2 h; y = 230, 235, 255, 259 px for 4 h; and y = 144, 167, 172 px for 8 h)."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "No data points are plotted at 7 h in the figure, although the paper text lists 7 h among the sampling times.",
+  "Error bars are one-sided (+y only) and share identical x-coordinates across all 8 series, causing stem overlap and cap occlusion behind markers for several points (especially LC5-AP through LC8-AP)."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "molecules-29-03173-g002.jpg",
+  "size": [
+   719,
+   453
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

@@ -1,0 +1,809 @@
+{
+ "pmid": "19331865",
+ "pmcid": null,
+ "doi": "10.1016/j.jconrel.2009.01.009",
+ "year": 2009,
+ "journal": "Journal of Controlled Release",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "mixed",
+  "reason": "Glucose release was measured from bulk liquid crystalline matrices. Injectable lamellar precursors were tested as temperature-responsive subcutaneous depots."
+ },
+ "system": "Phytantriol with vitamin E acetate in PBS. GMO with oleic acid was screened for the same temperature-triggered transition.",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": "subcutaneous in rats, with an intravenous tail-vein glucose solution reference"
+ },
+ "drugs": [
+  {
+   "name": "D-glucose with 14C-glucose tracer",
+   "salt_form": null,
+   "loading_raw": "In vitro: 0.25 μCi in the PBS component. Precursor aqueous component: approximately 700 mg/mL glucose. Target radioactivity: 1.35 μCi.",
+   "src": "Sections 2.1, 2.3 and 2.4.2"
+  }
+ ],
+ "comp_unit": "% (w/w) of lipid mixture",
+ "formulations": [
+  {
+   "label": "Phyt_VitEA3.1_CPLM",
+   "comp": {
+    "vitamin E acetate": 3.1
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "excess, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Optical phase screen.",
+   "src": "Sections 2.2.1 and 3.1.1"
+  },
+  {
+   "label": "Phyt_VitEA3.3_CPLM",
+   "comp": {
+    "vitamin E acetate": 3.3
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "excess, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Optical phase screen.",
+   "src": "Sections 2.2.1 and 3.1.1"
+  },
+  {
+   "label": "Phyt_VitEA3.5_CPLM",
+   "comp": {
+    "vitamin E acetate": 3.5
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "excess, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Optical phase screen.",
+   "src": "Sections 2.2.1 and 3.1.1"
+  },
+  {
+   "label": "Phyt_VitEA3.8_CPLM",
+   "comp": {
+    "vitamin E acetate": 3.8
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "excess, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Optical phase screen.",
+   "src": "Sections 2.2.1 and 3.1.1"
+  },
+  {
+   "label": "GMO_OA3_CPLM",
+   "comp": {
+    "oleic acid": 3
+   },
+   "extra": {
+    "GMO": "Myverol 18-99 K",
+    "PBS": "excess, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Optical phase screen.",
+   "src": "Sections 2.1, 2.2.1 and 3.1.1"
+  },
+  {
+   "label": "GMO_OA5_CPLM",
+   "comp": {
+    "oleic acid": 5
+   },
+   "extra": {
+    "GMO": "Myverol 18-99 K",
+    "PBS": "excess, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Optical phase screen.",
+   "src": "Sections 2.1, 2.2.1 and 3.1.1"
+  },
+  {
+   "label": "GMO_OA7_CPLM",
+   "comp": {
+    "oleic acid": 7
+   },
+   "extra": {
+    "GMO": "Myverol 18-99 K",
+    "PBS": "excess, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Optical phase screen.",
+   "src": "Sections 2.1, 2.2.1 and 3.1.1"
+  },
+  {
+   "label": "Phyt_VitEA2.5_SAXS",
+   "comp": {
+    "vitamin E acetate": 2.5
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "50% (w/w) of total"
+   },
+   "drug_loaded": false,
+   "note": "Lower endpoint of the reported SAXS composition range.",
+   "src": "Sections 2.2.2 and 3.1.2"
+  },
+  {
+   "label": "Phyt_VitEA3_SAXS",
+   "comp": {
+    "vitamin E acetate": 3
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "50% (w/w) of total"
+   },
+   "drug_loaded": false,
+   "note": "Selected switching composition characterized in excess PBS.",
+   "src": "Sections 2.2.2 and 3.1.2, Figs 4–5"
+  },
+  {
+   "label": "Phyt_VitEA3.5_SAXS",
+   "comp": {
+    "vitamin E acetate": 3.5
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "50% (w/w) of total"
+   },
+   "drug_loaded": false,
+   "note": "Upper endpoint of the reported SAXS composition range.",
+   "src": "Sections 2.2.2 and 3.1.2"
+  },
+  {
+   "label": "GMO_OA_SAXS",
+   "comp": {},
+   "extra": {
+    "GMO": "Myverol 18-99 K",
+    "oleic acid": "exact concentration for reported lattice parameters unspecified",
+    "PBS": "50% (w/w) of total"
+   },
+   "drug_loaded": false,
+   "note": "GMO series screened out because of the wide cubic and hexagonal coexistence region.",
+   "src": "Sections 2.1, 2.2.2 and 3.1.2, Fig 3B"
+  },
+  {
+   "label": "Phyt_VitEA3_release",
+   "comp": {
+    "vitamin E acetate": 3
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "30% v/v of total matrix",
+    "14C-glucose": "0.25 μCi in PBS component"
+   },
+   "drug_loaded": true,
+   "note": "Bulk matrix used for both static and switching release studies.",
+   "src": "Sections 2.3 and 3.2, Table 1"
+  },
+  {
+   "label": "Phyt",
+   "comp": {},
+   "extra": {
+    "phytantriol": "sole lipid",
+    "aqueous component": "12% (w/w)",
+    "glucose": "approximately 700 mg/mL in aqueous component",
+    "14C-glucose": "target 1.35 μCi"
+   },
+   "drug_loaded": true,
+   "note": "Injectable precursor expected to remain cubic after hydration throughout the temperature switch.",
+   "src": "Section 2.4.2, Table 2"
+  },
+  {
+   "label": "Phyt + VitEA",
+   "comp": {
+    "vitamin E acetate": 3
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "aqueous component": "12% (w/w)",
+    "glucose": "approximately 700 mg/mL in aqueous component",
+    "14C-glucose": "target 1.35 μCi"
+   },
+   "drug_loaded": true,
+   "note": "Injectable switching precursor.",
+   "src": "Section 2.4.2, Table 2"
+  },
+  {
+   "label": "Phyt_Q2_ref18",
+   "comp": {},
+   "extra": {
+    "phytantriol": "without vitamin E acetate"
+   },
+   "drug_loaded": true,
+   "note": "Published cubic comparator from reference [18].",
+   "src": "Introduction, Fig 2A caption, Table 1 footnote a"
+  },
+  {
+   "label": "Phyt_VitEA10_ref18",
+   "comp": {
+    "vitamin E acetate": 10
+   },
+   "extra": {
+    "phytantriol": "base lipid"
+   },
+   "drug_loaded": true,
+   "note": "Published hexagonal comparator from reference [18].",
+   "src": "Introduction, Table 1 footnotes a and b"
+  }
+ ],
+ "phase": [
+  {
+   "label": "Phyt_VitEA3.1_CPLM",
+   "state": "excess PBS interface, onset of fan-like birefringence during heating",
+   "temp_raw": "36.8 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM, 1 °C/min",
+   "src": "Sections 2.2.1 and 3.1.1"
+  },
+  {
+   "label": "Phyt_VitEA3.3_CPLM",
+   "state": "excess PBS interface, onset of fan-like birefringence during heating",
+   "temp_raw": "34.4 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM, 1 °C/min",
+   "src": "Sections 2.2.1 and 3.1.1"
+  },
+  {
+   "label": "Phyt_VitEA3.5_CPLM",
+   "state": "excess PBS interface, onset of fan-like birefringence during heating",
+   "temp_raw": "31.4 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM, 1 °C/min",
+   "src": "Sections 2.2.1 and 3.1.1"
+  },
+  {
+   "label": "Phyt_VitEA3.8_CPLM",
+   "state": "excess PBS interface, onset of fan-like birefringence during heating",
+   "temp_raw": "30.5 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM, 1 °C/min",
+   "src": "Sections 2.2.1 and 3.1.1"
+  },
+  {
+   "label": "GMO_OA3_CPLM",
+   "state": "excess PBS interface, onset of fan-like birefringence during heating",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM, 1 °C/min",
+   "src": "Sections 2.2.1 and 3.1.1"
+  },
+  {
+   "label": "GMO_OA5_CPLM",
+   "state": "excess PBS interface, onset of fan-like birefringence during heating",
+   "temp_raw": "30 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM, 1 °C/min",
+   "src": "Sections 2.2.1 and 3.1.1"
+  },
+  {
+   "label": "GMO_OA7_CPLM",
+   "state": "excess PBS interface, onset of fan-like birefringence during heating",
+   "temp_raw": "28 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM, 1 °C/min",
+   "src": "Sections 2.2.1 and 3.1.1"
+  },
+  {
+   "label": "Phyt_VitEA3_SAXS",
+   "state": "fully swollen in excess PBS",
+   "temp_raw": "30 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS-based phase diagram",
+   "src": "Section 3.1.2, Figs 3A and 4"
+  },
+  {
+   "label": "Phyt_VitEA3_SAXS",
+   "state": "fully swollen in excess PBS, transition region",
+   "temp_raw": "between 30 °C and 40 °C",
+   "with_drug": false,
+   "phase": "Pn3m+H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1.2, Figs 3A and 4"
+  },
+  {
+   "label": "Phyt_VitEA3_SAXS",
+   "state": "fully swollen in excess PBS",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS-based phase diagram",
+   "src": "Section 3.1.2, Figs 3A and 4"
+  },
+  {
+   "label": "Phyt_VitEA3_SAXS",
+   "state": "excess PBS, approximate cubic lattice parameter across temperature scan",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 62,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.1.2, Fig 5"
+  },
+  {
+   "label": "Phyt_VitEA3_SAXS",
+   "state": "excess PBS, approximate hexagonal lattice parameter across temperature scan",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 48,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.1.2, Fig 5"
+  },
+  {
+   "label": "GMO_OA_SAXS",
+   "state": "fully swollen in excess PBS",
+   "temp_raw": "31 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 83.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.1.2"
+  },
+  {
+   "label": "GMO_OA_SAXS",
+   "state": "excess PBS, lattice parameter of coexisting cubic phase",
+   "temp_raw": "45 °C",
+   "with_drug": false,
+   "phase": "Pn3m+H2",
+   "spacing_value": 80.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.1.2"
+  },
+  {
+   "label": "GMO_OA_SAXS",
+   "state": "excess PBS, lattice parameter of coexisting hexagonal phase",
+   "temp_raw": "45 °C",
+   "with_drug": false,
+   "phase": "Pn3m+H2",
+   "spacing_value": 58.6,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.1.2"
+  },
+  {
+   "label": "Phyt",
+   "state": "injectable precursor, 12% (w/w) aqueous component before administration",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Authors' precursor assignment",
+   "src": "Section 2.4.2"
+  },
+  {
+   "label": "Phyt + VitEA",
+   "state": "injectable precursor, 12% (w/w) aqueous component before administration",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Authors' precursor assignment",
+   "src": "Section 2.4.2"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Partial pseudobinary phytantriol, excess water and vitamin E acetate diagram showing temperature-dependent Q2, H2 and L2 regions. Reproduced from reference [13].",
+   "src": "Fig 2B caption"
+  },
+  {
+   "what": "SAXS phase diagram versus temperature and vitamin E acetate concentration in phytantriol with excess PBS, showing Pn3m, H2 and coexistence.",
+   "src": "Fig 3A caption, Section 3.1.2"
+  },
+  {
+   "what": "SAXS phase diagram versus temperature and oleic acid concentration in GMO with excess PBS, showing Pn3m and broad Pn3m+H2 coexistence.",
+   "src": "Fig 3B caption, Section 3.1.2"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "Phyt",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": null,
+   "cond": "27G needle. Maximum injectable water content reported for the precursor systems was 12% (w/w).",
+   "src": "Section 2.4.2"
+  },
+  {
+   "label": "Phyt + VitEA",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": null,
+   "cond": "27G needle. Maximum injectable water content reported for the precursor systems was 12% (w/w).",
+   "src": "Section 2.4.2"
+  }
+ ],
+ "release": [
+  {
+   "test": "Static 30 °C",
+   "labels": [
+    "Phyt_VitEA3_release"
+   ],
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "Approximately 400 mg in a glass micro-beaker, exposed area 50.2 mm2",
+   "medium": "PBS with 10 mM sodium azide",
+   "medium_ph": 7.4,
+   "volume_ml": 500,
+   "temp_c": 30,
+   "agitation": "100 rpm",
+   "replacement": "200 μL sample replaced with 200 μL PBS",
+   "duration_raw": "one week",
+   "sampling_raw": null,
+   "figure": "Fig 6",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "Phyt_VitEA3_release",
+     "model": "Single-sided matrix diffusion, Eq. (1)",
+     "params": "Q2, D = 75 ± 4 × 10−8 cm2 s−1 (mean ± s.d., n = 3)",
+     "src": "Section 2.3.1, Table 1"
+    }
+   ],
+   "src": "Sections 2.1, 2.3 and 3.2.1, Fig 6"
+  },
+  {
+   "test": "Static 40 °C",
+   "labels": [
+    "Phyt_VitEA3_release"
+   ],
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "Approximately 400 mg in a glass micro-beaker, exposed area 50.2 mm2",
+   "medium": "PBS with 10 mM sodium azide",
+   "medium_ph": 7.4,
+   "volume_ml": 500,
+   "temp_c": 40,
+   "agitation": "100 rpm",
+   "replacement": "200 μL sample replaced with 200 μL PBS",
+   "duration_raw": "one week",
+   "sampling_raw": null,
+   "figure": "Fig 6",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "Phyt_VitEA3_release",
+     "model": "Single-sided matrix diffusion, Eq. (1)",
+     "params": "H2, D = 12 ± 1 × 10−8 cm2 s−1 (mean ± s.d., n = 3)",
+     "src": "Section 2.3.1, Table 1"
+    }
+   ],
+   "src": "Sections 2.1, 2.3 and 3.2.1, Fig 6"
+  },
+  {
+   "test": "Dynamic 30 °C → 40 °C → 30 °C",
+   "labels": [
+    "Phyt_VitEA3_release"
+   ],
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "Approximately 400 mg in a glass micro-beaker, exposed area 50.2 mm2",
+   "medium": "PBS with 10 mM sodium azide",
+   "medium_ph": 7.4,
+   "volume_ml": 500,
+   "temp_c": null,
+   "agitation": "100 rpm",
+   "replacement": "200 μL sample replaced with 200 μL PBS",
+   "duration_raw": "one week",
+   "sampling_raw": null,
+   "figure": "Fig 7A",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "Phyt_VitEA3_release",
+     "model": "Single-sided matrix diffusion, Eq. (1)",
+     "params": "Initial Q2, 30 °C, D = 71 ± 2 × 10−8 cm2 s−1",
+     "src": "Section 2.3.1, Table 1"
+    },
+    {
+     "label": "Phyt_VitEA3_release",
+     "model": "Single-sided matrix diffusion, Eq. (1)",
+     "params": "Intermediate H2, 40 °C, D = 0.4 ± 0.5 × 10−8 cm2 s−1",
+     "src": "Section 2.3.1, Table 1"
+    },
+    {
+     "label": "Phyt_VitEA3_release",
+     "model": "Single-sided matrix diffusion, Eq. (1)",
+     "params": "Final Q2, 30 °C, D = 160 ± 10 × 10−8 cm2 s−1",
+     "src": "Section 2.3.1, Table 1"
+    }
+   ],
+   "src": "Sections 2.1, 2.3 and 3.2.2, Fig 7A"
+  },
+  {
+   "test": "Dynamic 40 °C → 30 °C → 40 °C",
+   "labels": [
+    "Phyt_VitEA3_release"
+   ],
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "Approximately 400 mg in a glass micro-beaker, exposed area 50.2 mm2",
+   "medium": "PBS with 10 mM sodium azide",
+   "medium_ph": 7.4,
+   "volume_ml": 500,
+   "temp_c": null,
+   "agitation": "100 rpm",
+   "replacement": "200 μL sample replaced with 200 μL PBS",
+   "duration_raw": "one week",
+   "sampling_raw": null,
+   "figure": "Fig 7B",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "Phyt_VitEA3_release",
+     "model": "Single-sided matrix diffusion, Eq. (1)",
+     "params": "Initial H2, 40 °C, D = 7.2 ± 0.3 × 10−8 cm2 s−1",
+     "src": "Section 2.3.1, Table 1"
+    },
+    {
+     "label": "Phyt_VitEA3_release",
+     "model": "Single-sided matrix diffusion, Eq. (1)",
+     "params": "Intermediate Q2, 30 °C, D = 188 ± 3 × 10−8 cm2 s−1",
+     "src": "Section 2.3.1, Table 1"
+    },
+    {
+     "label": "Phyt_VitEA3_release",
+     "model": "Single-sided matrix diffusion, Eq. (1)",
+     "params": "Final H2, 40 °C, D = 0.04 ± 0.04 × 10−8 cm2 s−1",
+     "src": "Section 2.3.1, Table 1"
+    }
+   ],
+   "src": "Sections 2.1, 2.3 and 3.2.2, Fig 7B"
+  },
+  {
+   "test": "Published static comparators from reference [18]",
+   "labels": [
+    "Phyt_Q2_ref18",
+    "Phyt_VitEA10_ref18"
+   ],
+   "apparatus": null,
+   "mwco_kda": null,
+   "sample": null,
+   "medium": null,
+   "medium_ph": null,
+   "volume_ml": null,
+   "temp_c": 37,
+   "agitation": null,
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": "Fig 2A",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "Phyt_Q2_ref18",
+     "model": "Matrix diffusion",
+     "params": "Q2, D = 74 ± 3 × 10−8 cm2 s−1",
+     "src": "Table 1, literature row, footnote a"
+    },
+    {
+     "label": "Phyt_VitEA10_ref18",
+     "model": "Matrix diffusion",
+     "params": "H2, D = 7 ± 1 × 10−8 cm2 s−1",
+     "src": "Table 1, literature row, footnotes a and b"
+    }
+   ],
+   "src": "Introduction, Fig 2A caption, Table 1"
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "Phyt",
+   "is_control": false,
+   "species": "male Sprague Dawley rat, 250–330 g",
+   "route": "subcutaneous",
+   "dose_raw": "Nominal 67 mg/kg glucose, approximately 300 mg precursor",
+   "sampling_raw": "0.2 mL blood samples, AUC truncated to 480 min",
+   "metrics": [
+    {
+     "name": "AUC to 480 min",
+     "value": "6598 ± 460",
+     "sd": null,
+     "unit": "µg/mL min"
+    },
+    {
+     "name": "Cmax",
+     "value": "66.2 ± 1.6",
+     "sd": null,
+     "unit": "µg/mL"
+    },
+    {
+     "name": "tmax",
+     "value": "101 ± 11",
+     "sd": null,
+     "unit": "min"
+    },
+    {
+     "name": "F",
+     "value": "20.5 ± 1.4",
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Temperature switched from 40 °C to 30 °C at 240 min, with no apparent effect on the plasma profile.",
+   "src": "Sections 2.4.1–2.4.3 and 3.3, Table 2"
+  },
+  {
+   "label": "Phyt + VitEA",
+   "is_control": false,
+   "species": "male Sprague Dawley rat, 250–330 g",
+   "route": "subcutaneous",
+   "dose_raw": "Nominal 67 mg/kg glucose, approximately 300 mg precursor",
+   "sampling_raw": "0.2 mL blood samples, AUC truncated to 480 min",
+   "metrics": [
+    {
+     "name": "AUC to 480 min",
+     "value": "18,300 ± 1800",
+     "sd": null,
+     "unit": "µg/mL min"
+    },
+    {
+     "name": "Cmax",
+     "value": "37.8 ± 2.6",
+     "sd": null,
+     "unit": "µg/mL"
+    },
+    {
+     "name": "tmax",
+     "value": "173 ± 93",
+     "sd": null,
+     "unit": "min"
+    },
+    {
+     "name": "F",
+     "value": "57.1 ± 5.7",
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "Mean plasma concentration across points after 20 min",
+     "value": "33.5 ± 1.8",
+     "sd": null,
+     "unit": "μg/mL"
+    }
+   ],
+   "note": "Cooling from 40 °C to 30 °C at 240 min increased absorption. Plasma concentrations continued rising after the 300 min sample.",
+   "src": "Sections 2.4.1–2.4.3, 3.3 and 4, Table 2"
+  },
+  {
+   "label": "Solution",
+   "is_control": true,
+   "species": "male Sprague Dawley rat, 250–330 g",
+   "route": "subcutaneous",
+   "dose_raw": "Nominal 67 mg/kg glucose, approximately 300 μL 14C-glucose solution in PBS",
+   "sampling_raw": "0.2 mL blood samples, AUC truncated to 480 min",
+   "metrics": [
+    {
+     "name": "AUC to 480 min",
+     "value": "14,800 ± 2200",
+     "sd": null,
+     "unit": "µg/mL min"
+    },
+    {
+     "name": "Cmax",
+     "value": "89 ± 13",
+     "sd": null,
+     "unit": "µg/mL"
+    },
+    {
+     "name": "tmax",
+     "value": "54.7 ± 4.7",
+     "sd": null,
+     "unit": "min"
+    },
+    {
+     "name": "F",
+     "value": "46.1 ± 6.9",
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Temperature switched from 40 °C to 30 °C at 240 min, with no apparent effect on the plasma profile.",
+   "src": "Sections 2.4.1–2.4.3 and 3.3, Table 2"
+  },
+  {
+   "label": "IV",
+   "is_control": true,
+   "species": "male Sprague Dawley rat, 250–330 g",
+   "route": "intravenous, tail vein",
+   "dose_raw": "Nominal 50 mg/kg glucose in 200 μL saline",
+   "sampling_raw": "0.2 mL blood samples",
+   "metrics": [
+    {
+     "name": "AUC",
+     "value": "32,100 ± 2100",
+     "sd": null,
+     "unit": "µg/mL min"
+    }
+   ],
+   "note": "Intravenous reference for bioavailability.",
+   "src": "Sections 2.4.1–2.4.3, Table 2"
+  }
+ ],
+ "digitize": [
+  "Fig 2A: published glucose release profiles at 37 °C for GMO and phytantriol-based matrices. Exact curve count and duration unspecified in caption.",
+  "Fig 6: two static glucose release curves over one week, 30 °C and 40 °C, plotted against square root of time.",
+  "Fig 7A: one dynamic glucose release curve over one week, 30 °C → 40 °C → 30 °C. Switch times marked graphically.",
+  "Fig 7B: one dynamic glucose release curve over one week, 40 °C → 30 °C → 40 °C. Switch times marked graphically.",
+  "Fig 8: three subcutaneous plasma concentration profiles. Cooling at 240 min, subcutaneous AUC truncated to 480 min (Section 3.3, Table 2)."
+ ],
+ "flags": [
+  "Sections 2.2.2–2.4.2 use different hydration bases: 50% (w/w) for SAXS, 30% v/v for release, and 12% (w/w) for injection.",
+  "Section 2.1 identifies Myverol 18-99 K as the GMO surrogate. Unreported base-lipid percentages were left unspecified.",
+  "Section 2.2.1 describes 2.5–4% additive for CPLM. Section 3.1.1 explicitly reports GMO samples containing 5% and 7% oleic acid.",
+  "Section 3.1.1 reports optical transition temperatures. Section 3.1.2 resolves GMO phase coexistence and reports no pure H2 even at 46 °C.",
+  "Section 2.2.2 specifies a 31–45 °C SAXS scan. Section 3.1.2 also discusses phase behavior at 30 °C and 46 °C.",
+  "Section 3.1.2 does not identify the exact oleic acid concentration for the GMO lattice parameters. GMO_OA_SAXS represents this unresolved composition.",
+  "Section 3.1.2 reports 62 Å and 48 Å approximately. Neither value was assigned to a specific measurement temperature.",
+  "Sections 3.2.1–3.2.2 assign release-matrix phases from separate SAXS characterization. Section 4 states that in vivo phase formation was not directly verified.",
+  "Table 1 reports diffusion coefficients as mean ± s.d., n = 3. Its 37 °C rows reproduce reference [18].",
+  "Table 1 reports 188 ± 3 for the intermediate Q2 diffusion coefficient. Section 4 gives approximately 187 in the same units.",
+  "Table 2 pharmacokinetic values are mean ± SEM, n = 3, dose-normalised to 50 mg/kg. SEM is retained in value strings.",
+  "Section 4 does not specify the uncertainty type for 33.5 ± 1.8 μg/mL across post-20 min samples.",
+  "Table 2 calls F absolute oral bioavailability, although Sections 2.4.2–2.4.3 compare subcutaneous with intravenous administration.",
+  "Section 2.4.2 describes intravenous tail-vein injection in saline. Table 2 describes intravenous infusion in PBS.",
+  "Section 2.4.2 reports a separate 1 mL saline injection at the depot site after each liquid crystal precursor dose."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

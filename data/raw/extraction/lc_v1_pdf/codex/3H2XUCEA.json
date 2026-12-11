@@ -1,0 +1,532 @@
+{
+ "pmid": "28291360",
+ "pmcid": null,
+ "doi": "10.1021/acs.molpharmaceut.6b01141",
+ "year": 2017,
+ "journal": "Molecular Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "The fluid precursor formed a bulk liquid crystalline gel in excess water and a persistent depot after intratumoral injection."
+ },
+ "system": "Myverol 18-92 K monoglycerides (MO), branched polyethylenimine (PEI, 25 kDa), propylene glycol (PG), and tris buffer (1.0 M, pH 6.5)",
+ "route": {
+  "intended": "intratumoral",
+  "in_vivo": "intratumoral injection into right-flank A431 xenografts"
+ },
+ "drugs": [
+  {
+   "name": "siRNA, identity unspecified",
+   "salt_form": null,
+   "loading_raw": "10 and 100 μM in the complex for SAXS",
+   "src": "Methods, Preparation of Precursor Fluid Formulation and Characterization by SAXS"
+  },
+  {
+   "name": "siRNA, identity unspecified",
+   "salt_form": null,
+   "loading_raw": "2.5 mg of siRNA in 12.5 μL of siRNA solution mixed with 12.5 μL of PFF",
+   "src": "Methods, In Situ Gel Formation in in Vivo Tumor Model"
+  },
+  {
+   "name": "nonspecific siRNA (ns-siRNA)",
+   "salt_form": null,
+   "loading_raw": "0.11−60 mM in binding assay",
+   "src": "Methods and Results, Binding Ability of siRNA/Precursor Fluid Formulation Complex and Its Serum Stability"
+  },
+  {
+   "name": "Alexa 488 siRNA (scrAlexa 488)",
+   "salt_form": null,
+   "loading_raw": "200 pmol of siRNA/1 × 10⁵ cells",
+   "src": "Methods, Materials and In Vitro Uptake Studies"
+  },
+  {
+   "name": "Firefly luciferase siRNA (siLuc)",
+   "salt_form": null,
+   "loading_raw": "400 pmol/10⁵ cells",
+   "src": "Methods, In Vitro Silencing Efficiency"
+  },
+  {
+   "name": "nonspecific siRNA (ns-siRNA)",
+   "salt_form": null,
+   "loading_raw": "400 pmol/10⁵ cells",
+   "src": "Methods, In Vitro Silencing Efficiency"
+  },
+  {
+   "name": "epidermal growth factor receptor siRNA",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Discussion, photochemical internalization experiment referencing Supplementary Fig 2S"
+  }
+ ],
+ "comp_unit": "w/w/w/w of PFF before mixing with siRNA solution",
+ "formulations": [
+  {
+   "label": "PFF",
+   "comp": {
+    "MO": 7.85,
+    "PEI": 0.65,
+    "PG": 76.5,
+    "tris buffer": 15
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Drug-free precursor and intratumoral comparator.",
+   "src": "Methods, Preparation of Precursor Fluid Formulation and In Situ Gel Formation in in Vivo Tumor Model"
+  },
+  {
+   "label": "G-PFF + 10 μM siRNA",
+   "comp": {
+    "MO": 7.85,
+    "PEI": 0.65,
+    "PG": 76.5,
+    "tris buffer": 15
+   },
+   "extra": {
+    "siRNA": "10 μM in the complex",
+    "siRNA solution:PFF": "1:1, v/v"
+   },
+   "drug_loaded": true,
+   "note": "Table 1 names the hydrated gel. Component amounts describe its PFF precursor.",
+   "src": "Table 1 and Methods, Preparation of Precursor Fluid Formulation and Characterization by SAXS"
+  },
+  {
+   "label": "G-PFF + 100 μM siRNA",
+   "comp": {
+    "MO": 7.85,
+    "PEI": 0.65,
+    "PG": 76.5,
+    "tris buffer": 15
+   },
+   "extra": {
+    "siRNA": "100 μM in the complex",
+    "siRNA solution:PFF": "1:1, v/v"
+   },
+   "drug_loaded": true,
+   "note": "Table 1 names the hydrated gel. Component amounts describe its PFF precursor.",
+   "src": "Table 1 and Methods, Preparation of Precursor Fluid Formulation and Characterization by SAXS"
+  },
+  {
+   "label": "PFF/ns-siRNA 0.11 mM",
+   "comp": {
+    "MO": 7.85,
+    "PEI": 0.65,
+    "PG": 76.5,
+    "tris buffer": 15
+   },
+   "extra": {
+    "ns-siRNA": "0.11 mM",
+    "siRNA solution:PFF": "1:1, v/v"
+   },
+   "drug_loaded": true,
+   "note": "Lower endpoint of the binding screen.",
+   "src": "Methods and Results, Binding Ability of siRNA/Precursor Fluid Formulation Complex and Its Serum Stability"
+  },
+  {
+   "label": "PFF/ns-siRNA 15 mM",
+   "comp": {
+    "MO": 7.85,
+    "PEI": 0.65,
+    "PG": 76.5,
+    "tris buffer": 15
+   },
+   "extra": {
+    "ns-siRNA": "15 mM",
+    "siRNA solution:PFF": "1:1, v/v"
+   },
+   "drug_loaded": true,
+   "note": "Highest concentration reported as bound.",
+   "src": "Methods and Results, Binding Ability of siRNA/Precursor Fluid Formulation Complex and Its Serum Stability"
+  },
+  {
+   "label": "PFF/ns-siRNA 60 mM",
+   "comp": {
+    "MO": 7.85,
+    "PEI": 0.65,
+    "PG": 76.5,
+    "tris buffer": 15
+   },
+   "extra": {
+    "ns-siRNA": "60 mM",
+    "siRNA solution:PFF": "1:1, v/v"
+   },
+   "drug_loaded": true,
+   "note": "Upper endpoint of the binding screen, above the reported binding capacity.",
+   "src": "Methods and Results, Binding Ability of siRNA/Precursor Fluid Formulation Complex and Its Serum Stability"
+  },
+  {
+   "label": "PFF/scrAlexa 488",
+   "comp": {
+    "MO": 7.85,
+    "PEI": 0.65,
+    "PG": 76.5,
+    "tris buffer": 15
+   },
+   "extra": {
+    "Alexa 488 siRNA": "200 pmol of siRNA/1 × 10⁵ cells",
+    "siRNA solution:PFF": "1:1, v/v"
+   },
+   "drug_loaded": true,
+   "note": "Cell uptake assay dose.",
+   "src": "Methods, In Vitro Uptake Studies and Preparation of Precursor Fluid Formulation"
+  },
+  {
+   "label": "PFF/siLuc",
+   "comp": {
+    "MO": 7.85,
+    "PEI": 0.65,
+    "PG": 76.5,
+    "tris buffer": 15
+   },
+   "extra": {
+    "siLuc": "400 pmol/10⁵ cells",
+    "siRNA solution:PFF": "1:1, v/v"
+   },
+   "drug_loaded": true,
+   "note": "Luciferase silencing assay dose.",
+   "src": "Methods, In Vitro Silencing Efficiency and Preparation of Precursor Fluid Formulation"
+  },
+  {
+   "label": "PFF/ns-siRNA silencing control",
+   "comp": {
+    "MO": 7.85,
+    "PEI": 0.65,
+    "PG": 76.5,
+    "tris buffer": 15
+   },
+   "extra": {
+    "ns-siRNA": "400 pmol/10⁵ cells",
+    "siRNA solution:PFF": "1:1, v/v"
+   },
+   "drug_loaded": true,
+   "note": "Sequence control in luciferase silencing assay.",
+   "src": "Methods, In Vitro Silencing Efficiency and Preparation of Precursor Fluid Formulation"
+  },
+  {
+   "label": "PFF/EGFR siRNA",
+   "comp": {
+    "MO": 7.85,
+    "PEI": 0.65,
+    "PG": 76.5,
+    "tris buffer": 15
+   },
+   "extra": {
+    "cargo": "siRNA against EGFR"
+   },
+   "drug_loaded": true,
+   "note": "Evaluated in A549 cells with photochemical internalization.",
+   "src": "Discussion, photochemical internalization experiment referencing Supplementary Fig 2S"
+  },
+  {
+   "label": "PFF/siRNA intratumoral",
+   "comp": {
+    "MO": 7.85,
+    "PEI": 0.65,
+    "PG": 76.5,
+    "tris buffer": 15
+   },
+   "extra": {
+    "PFF aliquot": "12.5 μL",
+    "siRNA": "2.5 mg in 12.5 μL of siRNA solution"
+   },
+   "drug_loaded": true,
+   "note": "Complexed for 30 min before injection.",
+   "src": "Methods, In Situ Gel Formation in in Vivo Tumor Model"
+  }
+ ],
+ "phase": [
+  {
+   "label": "G-PFF + 10 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m+Pm3n",
+   "spacing_value": 8.0307,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, cubic D (1)",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 10 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m+Pm3n",
+   "spacing_value": 6.1079,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, cubic D (2)",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 10 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m+Pm3n",
+   "spacing_value": 5.6754,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, cubic D (1)",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 10 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.0197,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, hexagonal",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 10 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m+Pm3n",
+   "spacing_value": 4.6497,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, cubic D (1)",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 10 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 2.9063,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, hexagonal",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 10 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 2.5244,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, hexagonal",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 10 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m+Pm3n",
+   "spacing_value": 8.04,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS, cubic D (1), ac1",
+   "src": "Table 1, ac1 = 8.04 ± 0.07 nm"
+  },
+  {
+   "label": "G-PFF + 10 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m+Pm3n",
+   "spacing_value": 6.11,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS, cubic D (2), ac2",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 10 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.81,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS, hexagonal, aH",
+   "src": "Table 1, aH = 5.81 ± 0.03 nm"
+  },
+  {
+   "label": "G-PFF + 100 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m+Pm3n",
+   "spacing_value": 8.0307,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, cubic D (1)",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 100 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m+Pm3n",
+   "spacing_value": 6.0259,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, cubic D (2)",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 100 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m+Pm3n",
+   "spacing_value": 5.616,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, cubic D (1)",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 100 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.0773,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, hexagonal",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 100 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m+Pm3n",
+   "spacing_value": 4.6014,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, cubic D (1)",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 100 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 2.9255,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, hexagonal",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 100 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 2.539,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, hexagonal",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 100 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m+Pm3n",
+   "spacing_value": 7.98,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS, cubic D (1), ac1",
+   "src": "Table 1, ac1 = 7.98 ± 0.07 nm"
+  },
+  {
+   "label": "G-PFF + 100 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m+Pm3n",
+   "spacing_value": 6.02,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS, cubic D (2), ac2",
+   "src": "Table 1"
+  },
+  {
+   "label": "G-PFF + 100 μM siRNA",
+   "state": "24 h after formation in excess water",
+   "temp_raw": "(22 ± 2) °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.86,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS, hexagonal, aH",
+   "src": "Table 1, aH = 5.86 ± 0.03 nm"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "PFF",
+   "is_control": true,
+   "species": "female NU/NU Crl:NU-Foxn1nu nude mice",
+   "route": "intratumoral",
+   "dose_raw": "12.5 μL of PFF",
+   "sampling_raw": "days 1, 7, and 14",
+   "metrics": [
+    {
+     "name": "intratumoral gel persistence",
+     "value": "at least 14",
+     "sd": null,
+     "unit": "days"
+    }
+   ],
+   "note": "Gel identified by macroscopic inspection and H&E histology.",
+   "src": "Methods and Results, In Situ Gel Formation in in Vivo Tumor Model, Fig 4"
+  },
+  {
+   "label": "PFF/siRNA intratumoral",
+   "is_control": false,
+   "species": "female NU/NU Crl:NU-Foxn1nu nude mice",
+   "route": "intratumoral",
+   "dose_raw": "12.5 μL of PFF + 12.5 μL of siRNA solution containing 2.5 mg of siRNA",
+   "sampling_raw": "days 1, 7, and 14",
+   "metrics": [
+    {
+     "name": "intratumoral gel persistence",
+     "value": "at least 14",
+     "sd": null,
+     "unit": "days"
+    }
+   ],
+   "note": "Histology showed a gel network within the tumor.",
+   "src": "Methods and Results, In Situ Gel Formation in in Vivo Tumor Model, Fig 4B"
+  }
+ ],
+ "digitize": [],
+ "flags": [
+  "Methods, In Vitro Uptake Studies and Discussion attribute 25% release over 24 h to reference 11, which used siRNA:PFF 2:8 (v/v).",
+  "Discussion assumes similar release for the current 1:1 (v/v) complexes based on SAXS. This article reports no independent cumulative release measurements.",
+  "Table 1 lists Pn3m and Pm3n collectively. Individual cubic spacings retain the authors’ D (1) and D (2) assignments in the method field.",
+  "Methods, SAXS used 100 μL of siRNA/PFF complex with 900 μL of excess water. Table 1 reports spacings of the resulting gel.",
+  "Methods, Materials identifies MO as Myverol 18-92 K, containing 93% monoglycerides, predominantly glyceryl monolinoleate.",
+  "Results, Binding Ability reports the screen in mM. Methods, SAXS reports concentrations in μM. Both units are retained as printed.",
+  "Methods, In Situ Gel Formation reports 2.5 mg of siRNA in the injected solution. The siRNA identity is unspecified.",
+  "Fig 4 measures gel persistence. Drug retention, release, and gene silencing were not quantified in vivo."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

@@ -1,0 +1,426 @@
+{
+ "pmid": "26319637",
+ "pmcid": null,
+ "doi": "10.1016/j.ijpharm.2015.08.072",
+ "year": 2015,
+ "journal": "International Journal of Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Hydrated bulk lipid matrices reversibly switched between hexagonal and bicontinuous cubic phases during FITC-dextran release."
+ },
+ "system": "Phytantriol (PHYT), oleic acid (OA) and sucrose stearate (ST) in excess aqueous buffer",
+ "route": {
+  "intended": "Oral or subcutaneous delivery discussed",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "FITC-dextran (4000 Da)",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Sections 2.1 and 3.2"
+  },
+  {
+   "name": "FITC-dextran (7100 Da)",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Sections 2.1 and 3.2"
+  },
+  {
+   "name": "FITC-dextran (21,000 Da)",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Sections 2.1 and 3.2"
+  }
+ ],
+ "comp_unit": "% (w/w) of lipid composition",
+ "formulations": [
+  {
+   "label": "PHYT_only",
+   "comp": {
+    "OA": 0,
+    "ST": 0
+   },
+   "extra": {
+    "PHYT": "PHYT alone"
+   },
+   "drug_loaded": false,
+   "note": "Structural screening composition.",
+   "src": "Sections 3.1 and 4"
+  },
+  {
+   "label": "PHYT_OA5",
+   "comp": {
+    "OA": 5
+   },
+   "extra": {
+    "PHYT": "present"
+   },
+   "drug_loaded": false,
+   "note": "ST content unspecified for the low-pH cubic observation.",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "PHYT_OA10_ST0",
+   "comp": {
+    "OA": 10,
+    "ST": 0
+   },
+   "extra": {
+    "PHYT": "present"
+   },
+   "drug_loaded": false,
+   "note": "Structural screening composition.",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "PHYT_OA10_ST30",
+   "comp": {
+    "OA": 10,
+    "ST": 30
+   },
+   "extra": {
+    "PHYT": "present"
+   },
+   "drug_loaded": false,
+   "note": "Structural screening composition.",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "PHYT_OA25_ST0",
+   "comp": {
+    "OA": 25,
+    "ST": 0
+   },
+   "extra": {
+    "PHYT": "present"
+   },
+   "drug_loaded": false,
+   "note": "Endpoint of the OA-only screening series.",
+   "src": "Section 4"
+  },
+  {
+   "label": "PHYT55_OA15_ST30",
+   "comp": {
+    "PHYT": 55,
+    "OA": 15,
+    "ST": 30
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Reported lipid recipe. Cubic water channel diameter 10.4 nm. SAXS sample loading unspecified.",
+   "src": "Table 1; Section 3.2"
+  },
+  {
+   "label": "PHYT65_OA20_ST15",
+   "comp": {
+    "PHYT": 65,
+    "OA": 20,
+    "ST": 15
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Reported lipid recipe. Cubic water channel diameter 6.1 nm. SAXS sample loading unspecified.",
+   "src": "Table 1; Section 3.2"
+  },
+  {
+   "label": "PHYT55_OA15_ST30_4000",
+   "comp": {
+    "PHYT": 55,
+    "OA": 15,
+    "ST": 30
+   },
+   "extra": {
+    "FITC-dextran": "4000 Da; loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Fig. 6A",
+   "src": "Table 1; Section 3.2"
+  },
+  {
+   "label": "PHYT55_OA15_ST30_7100",
+   "comp": {
+    "PHYT": 55,
+    "OA": 15,
+    "ST": 30
+   },
+   "extra": {
+    "FITC-dextran": "7100 Da; loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Fig. 6A",
+   "src": "Table 1; Section 3.2"
+  },
+  {
+   "label": "PHYT55_OA15_ST30_21000",
+   "comp": {
+    "PHYT": 55,
+    "OA": 15,
+    "ST": 30
+   },
+   "extra": {
+    "FITC-dextran": "21,000 Da; loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Fig. 6A",
+   "src": "Table 1; Section 3.2"
+  },
+  {
+   "label": "PHYT65_OA20_ST15_4000",
+   "comp": {
+    "PHYT": 65,
+    "OA": 20,
+    "ST": 15
+   },
+   "extra": {
+    "FITC-dextran": "4000 Da; loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Fig. 6B",
+   "src": "Table 1; Section 3.2"
+  },
+  {
+   "label": "PHYT65_OA20_ST15_7100",
+   "comp": {
+    "PHYT": 65,
+    "OA": 20,
+    "ST": 15
+   },
+   "extra": {
+    "FITC-dextran": "7100 Da; loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Fig. 6B",
+   "src": "Table 1; Section 3.2"
+  },
+  {
+   "label": "PHYT65_OA20_ST15_21000",
+   "comp": {
+    "PHYT": 65,
+    "OA": 20,
+    "ST": 15
+   },
+   "extra": {
+    "FITC-dextran": "21,000 Da; loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Fig. 6B",
+   "src": "Table 1; Section 3.2"
+  }
+ ],
+ "phase": [
+  {
+   "label": "PHYT_only",
+   "state": "Excess citrate buffer, pH 5.5; cubic phase, space group unspecified",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Sections 2.2–2.3 and 3.1"
+  },
+  {
+   "label": "PHYT_OA5",
+   "state": "Excess citrate buffer, pH 5.5; cubic phase, space group unspecified",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Sections 2.2–2.3 and 3.1"
+  },
+  {
+   "label": "PHYT_OA10_ST0",
+   "state": "Excess PBS, pH 7.4, equilibrated for 5–7 days",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "Pn3m",
+   "spacing_value": 85,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS; space group inferred from reported peak ratios",
+   "src": "Section 3.1; Figs. 3A and 4A"
+  },
+  {
+   "label": "PHYT_OA10_ST0",
+   "state": "Excess citrate buffer, pH 5.5, equilibrated for 5–7 days",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": 47,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.1; Figs. 3B and 4A"
+  },
+  {
+   "label": "PHYT_OA10_ST30",
+   "state": "Excess PBS, pH 7.4, equilibrated for 5–7 days",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "Pn3m",
+   "spacing_value": 164,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS; same peak pattern reported throughout ST series",
+   "src": "Section 3.1; Figs. 3A and 4A"
+  },
+  {
+   "label": "PHYT_OA10_ST30",
+   "state": "Excess citrate buffer, pH 5.5, equilibrated for 5–7 days",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": 95,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.1; Figs. 3B and 4A"
+  },
+  {
+   "label": "PHYT55_OA15_ST30",
+   "state": "Excess PBS, pH 7.4; reverse bicontinuous cubic (V2), space group unspecified",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": 185.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Section 3.2; Fig. 6A"
+  },
+  {
+   "label": "PHYT55_OA15_ST30",
+   "state": "Excess citrate buffer, pH 5.5",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Sections 3.2 and 4; Fig. 6A"
+  },
+  {
+   "label": "PHYT65_OA20_ST15",
+   "state": "Excess PBS, pH 7.4; reverse bicontinuous cubic (V2), space group unspecified",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": 114.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Section 3.2; Fig. 6B"
+  },
+  {
+   "label": "PHYT65_OA20_ST15",
+   "state": "Excess citrate buffer, pH 5.5",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Sections 3.2 and 4; Fig. 6B"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Lattice-parameter contours versus OA and ST content in excess aqueous solution at pH 7.4 and pH 5.5.",
+   "src": "Fig. 5A–B caption; Section 3.1"
+  }
+ ],
+ "rheology": [],
+ "release": [
+  {
+   "test": "Reversible pH-triggered FITC-dextran release, n = 3",
+   "labels": [
+    "PHYT55_OA15_ST30_4000",
+    "PHYT55_OA15_ST30_7100",
+    "PHYT55_OA15_ST30_21000",
+    "PHYT65_OA20_ST15_4000",
+    "PHYT65_OA20_ST15_7100",
+    "PHYT65_OA20_ST15_21000"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "Approximately 200 mg of loaded matrix per microwell; custom holder inverted into a 24-well plate",
+   "medium": "Citrate buffer (pH 5.5) and PBS (pH 7.4), alternated every 5–7 days, starting with citrate buffer",
+   "medium_ph": null,
+   "volume_ml": 2,
+   "temp_c": 37,
+   "agitation": "Ratek Solid State Control agitator at 50 RPM",
+   "replacement": "Fresh buffer (2 mL) added after each sample collection",
+   "duration_raw": null,
+   "sampling_raw": "Regular time intervals",
+   "figure": "Fig. 6A–B",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "PHYT55_OA15_ST30_4000",
+     "model": "Higuchi",
+     "params": "Cubic phase: first switch D = 16.3 × 10⁻⁸ cm² s⁻¹; second switch D = 13.3 × 10⁻⁸ cm² s⁻¹.",
+     "src": "Sections 3.2 and 4"
+    },
+    {
+     "label": "PHYT55_OA15_ST30_7100",
+     "model": "Higuchi",
+     "params": "Linear release versus square root of time; diffusion coefficients plotted.",
+     "src": "Section 3.2; Fig. 7"
+    },
+    {
+     "label": "PHYT55_OA15_ST30_21000",
+     "model": "Higuchi",
+     "params": "D = 6.90 × 10⁻⁹ cm² s⁻¹; switch unspecified.",
+     "src": "Sections 3.2 and 4"
+    },
+    {
+     "label": "PHYT65_OA20_ST15_4000",
+     "model": "Higuchi",
+     "params": "Linear release versus square root of time; diffusion coefficients plotted.",
+     "src": "Section 3.2; Fig. 7"
+    },
+    {
+     "label": "PHYT65_OA20_ST15_7100",
+     "model": "Higuchi",
+     "params": "Linear release versus square root of time; diffusion coefficients plotted.",
+     "src": "Section 3.2; Fig. 7"
+    },
+    {
+     "label": "PHYT65_OA20_ST15_21000",
+     "model": "Higuchi",
+     "params": "D = 2.60 × 10⁻⁹ cm² s⁻¹; switch unspecified.",
+     "src": "Sections 3.2 and 4"
+    }
+   ],
+   "src": "Section 2.4; Fig. 2 caption; Section 3.2; Fig. 6 caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig. 6A: three FITC-dextran release curves, 10.39 nm cubic channels, four pH stages; last labeled time tick 30 hrs⁰·⁵.",
+  "Fig. 6B: three FITC-dextran release curves, 6.10 nm cubic channels, four pH stages; last labeled time tick 30 hrs⁰·⁵.",
+  "Fig. 7: phase-specific diffusion coefficients for three dextran sizes in two matrices across pH switches; mean and SD, n = 3."
+ ],
+ "flags": [
+  "Section 3.2 reports approximately 50%, 20% and 10% released during Fig. 6A’s first cubic stage for 4000, 7100 and 21,000 Da, respectively; elapsed time unspecified.",
+  "Fig. 6 caption labels the intermediate dextran 7000 Da; Sections 2.1 and 3.2 identify it as 7100 Da.",
+  "Section 2.4 prints a 200 mL aliquot from a 2 mL well. The intended aliquot volume is unclear.",
+  "Table 1 and Fig. 6 panels were matched by cubic channel diameter: 10.4 and 10.39 nm for A; 6.1 and 6.10 nm for B.",
+  "Table 1 and Section 3.1 describe lipid recipes. Separate drug-free SAXS preparations are unconfirmed; lattice parameters are recorded once per matrix.",
+  "Section 3.1 calls the 10% OA cubic phase V2. Pn3m is inferred from its reported peak ratios and unchanged ST-series peak pattern.",
+  "Section 3.1 reports cubic phase at pH 5.5 with 0% or 5% OA; Section 4 broadly describes OA-containing formulations as hexagonal there.",
+  "Section 4 reports 75 Å to 123 Å lattice parameters and 3.69 nm to 6.63 nm channel diameters across 0–25% OA without ST.",
+  "Section 3.1 references supplementary Tables S1 and S2 for full structural screening data; their contents were not supplied.",
+  "Section 2.2 reports room-temperature equilibration for 5–7 days; Section 2.3 gives no SAXS measurement temperature."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

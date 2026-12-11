@@ -1,0 +1,198 @@
+{
+ "study_id": "25364693",
+ "formulations": [
+  {
+   "label": "Gel 1",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 15.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "ciprofloxacin hydrochloride",
+     "wt_pct": 5.0,
+     "raw": "5% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Theoretical composition explicitly stated in Abstract and Conclusion as ciprofloxacin-GMO-water 5:80:15% w/w (also confirmed by assay: 75.0 mg drug in 1500.0 mg gel = 5.0% w/w)."
+  },
+  {
+   "label": "Gel 2",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 15.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "ciprofloxacin hydrochloride",
+     "wt_pct": 10.0,
+     "raw": "75.0 mg of active ingredient in approximately 750.0 mg of gel",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Table 1 is omitted from the article text. Drug content is 10.0% w/w from the assay sample (75.0 mg ciprofloxacin hydrochloride in 750.0 mg gel; confirmed by 150.0 mg drug in ~1.5 g dissolution sample). Theoretical water content is 15.0% w/w as set for the produced gels; GMO (75.0% w/w) fills the remainder of the ternary ciprofloxacin-monoolein-water gel."
+  },
+  {
+   "label": "Gel 3",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 15.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "gentamicin sulfate",
+     "wt_pct": 5.0,
+     "raw": "75.0 mg of active ingredient in approximately 1500.0 mg of gel",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Table 1 is omitted from the article text. Drug content is 5.0% w/w from the assay sample (75.0 mg gentamicin sulfate in 1500.0 mg gel; confirmed by 75.0 mg drug in ~1.5 g dissolution sample). Theoretical water content is 15.0% w/w as set for the produced gels; GMO (80.0% w/w) fills the remainder of the ternary gentamicin-monoolein-water gel."
+  },
+  {
+   "label": "Gel 4",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 15.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "gentamicin sulfate",
+     "wt_pct": 10.0,
+     "raw": "75.0 mg of active ingredient in approximately 750.0 mg of gel",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Table 1 is omitted from the article text. Drug content is 10.0% w/w from the assay sample (75.0 mg gentamicin sulfate in 750.0 mg gel; confirmed by 150.0 mg drug in ~1.5 g dissolution sample). Theoretical water content is 15.0% w/w as set for the produced gels; GMO (75.0% w/w) fills the remainder of the ternary gentamicin-monoolein-water gel."
+  },
+  {
+   "label": "REF",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 85.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 15.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Table 1 is omitted from the article text. Drug-free reference (Blanc) monoolein-water gel with theoretical water content set at 15.0% w/w and GMO (85.0% w/w) as the remainder."
+  }
+ ],
+ "doses": [
+  {
+   "test": "Ciprofloxacin hydrochloride dissolution in topical dissolution cells, triplicate",
+   "label": "Gel 1",
+   "dose_mg": 75.0,
+   "sample_amount": "about 1.5 [g] weighed gel",
+   "area_cm2": null,
+   "how": "Reported as 75.0 mg active ingredient (1.5 g gel x 5% w/w = 75.0 mg)",
+   "evidence": "Topical dissolution cells (Distek, Netherlands) were filled with about 1.5 weighed gels containing about 75.0 or 150.0 mg of active ingredients"
+  },
+  {
+   "test": "Ciprofloxacin hydrochloride dissolution in topical dissolution cells, triplicate",
+   "label": "Gel 2",
+   "dose_mg": 150.0,
+   "sample_amount": "about 1.5 [g] weighed gel",
+   "area_cm2": null,
+   "how": "Reported as 150.0 mg active ingredient (1.5 g gel x 10% w/w = 150.0 mg)",
+   "evidence": "Topical dissolution cells (Distek, Netherlands) were filled with about 1.5 weighed gels containing about 75.0 or 150.0 mg of active ingredients"
+  },
+  {
+   "test": "Gentamicin sulfate dissolution in topical dissolution cells, triplicate",
+   "label": "Gel 3",
+   "dose_mg": 75.0,
+   "sample_amount": "about 1.5 [g] weighed gel",
+   "area_cm2": null,
+   "how": "Reported as 75.0 mg active ingredient (1.5 g gel x 5% w/w = 75.0 mg)",
+   "evidence": "Topical dissolution cells (Distek, Netherlands) were filled with about 1.5 weighed gels containing about 75.0 or 150.0 mg of active ingredients"
+  },
+  {
+   "test": "Gentamicin sulfate dissolution in topical dissolution cells, triplicate",
+   "label": "Gel 4",
+   "dose_mg": 150.0,
+   "sample_amount": "about 1.5 [g] weighed gel",
+   "area_cm2": null,
+   "how": "Reported as 150.0 mg active ingredient (1.5 g gel x 10% w/w = 150.0 mg)",
+   "evidence": "Topical dissolution cells (Distek, Netherlands) were filled with about 1.5 weighed gels containing about 75.0 or 150.0 mg of active ingredients"
+  }
+ ],
+ "flags": [
+  "Table 1 (theoretical % w/w compositions) and Table 2 are omitted from the article text; compositions for Gel 2, Gel 3, Gel 4, and REF were reconstructed from the collective theoretical water content (15% w/w), assay/dissolution drug loadings (5% and 10% w/w), and GMO as remainder.",
+  "In the dissolution section, 'about 1.5 weighed gels containing about 75.0 or 150.0 mg of active ingredients' omits the unit 'g' (1.5 g of 5% w/w Gels 1 and 3 = 75.0 mg drug; 1.5 g of 10% w/w Gels 2 and 4 = 150.0 mg drug).",
+  "Experimental water content by Karl-Fischer (<13% w/w) and TGA (~14% w/w) was slightly lower than the 15% w/w theoretical target; compositions are given on the theoretical basis.",
+  "Ethanol 96% denatured with isopropanol is listed in Materials (likely used as an analytical reagent for free fatty acid titration or removed under low pressure at 50 C) and is absent from the theoretical gel compositions."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

@@ -1,0 +1,713 @@
+{
+ "pmid": "29225151",
+ "pmcid": null,
+ "doi": "10.1016/j.actbio.2017.11.057",
+ "year": 2018,
+ "journal": "Acta Biomaterialia",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable GMO/ethanol lyotropic liquid crystal precursor forming an in situ gel upon hydration for postoperative analgesia"
+ },
+ "system": "Glyceryl monooleate (GMO) and ethanol",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": "subcutaneous (rat sciatic nerve site; rabbit and rat dorsum)"
+ },
+ "drugs": [
+  {
+   "name": "bupivacaine",
+   "salt_form": "hydrochloride",
+   "loading_raw": "1%, 2%, 5% and 10% w/w",
+   "src": "Section 2.1 text; Section 2.2 text"
+  }
+ ],
+ "comp_unit": "w/w mass ratio parts of vehicle (BUP added in % w/w)",
+ "formulations": [
+  {
+   "label": "ISFG_8_2",
+   "comp": {
+    "GMO": 8,
+    "ethanol": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank precursor/gel without drug (GMO/ethanol 8:2 w/w)",
+   "src": "Section 2.2 text; Fig 3B caption; Section 3.4 text"
+  },
+  {
+   "label": "BUP-ISFG_6_4_BUP2",
+   "comp": {
+    "GMO": 6,
+    "ethanol": 4
+   },
+   "extra": {
+    "BUP": "2% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Precursor with GMO/ethanol 6:4 w/w and 2% w/w BUP (Fig 2 release and water uptake)",
+   "src": "Section 2.2 text; Section 3.2 text; Fig 2 caption"
+  },
+  {
+   "label": "BUP-ISFG_7_3_BUP2",
+   "comp": {
+    "GMO": 7,
+    "ethanol": 3
+   },
+   "extra": {
+    "BUP": "2% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Precursor with GMO/ethanol 7:3 w/w and 2% w/w BUP (Fig 2 release and water uptake)",
+   "src": "Section 2.2 text; Fig 2 caption"
+  },
+  {
+   "label": "BUP-ISFG_8_2_BUP1",
+   "comp": {
+    "GMO": 8,
+    "ethanol": 2
+   },
+   "extra": {
+    "BUP": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Precursor with GMO/ethanol 8:2 w/w and 1% w/w BUP",
+   "src": "Section 2.2 text; Fig 2H caption"
+  },
+  {
+   "label": "BUP-ISFG_8_2_BUP2",
+   "comp": {
+    "GMO": 8,
+    "ethanol": 2
+   },
+   "extra": {
+    "BUP": "2% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Precursor with GMO/ethanol 8:2 w/w and 2% w/w BUP (default in Fig 2 studies)",
+   "src": "Section 2.2 text; Section 3.2 text; Fig 2 caption"
+  },
+  {
+   "label": "BUP-ISFG",
+   "comp": {
+    "GMO": 8,
+    "ethanol": 2
+   },
+   "extra": {
+    "BUP": "5% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Optimized formulation (GMO/ethanol 8:2 w/w with 5% w/w BUP; default except Fig 2)",
+   "src": "Section 2.2 text; Section 3.1 text; Section 3.2 text"
+  },
+  {
+   "label": "BUP-ISFG_8_2_BUP10",
+   "comp": {
+    "GMO": 8,
+    "ethanol": 2
+   },
+   "extra": {
+    "BUP": "10% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Screened out: turbid suspension exceeding drug solubilization capacity",
+   "src": "Section 2.2 text; Section 3.1 text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "BUP-ISFG",
+   "state": "precursor solution before hydration (0 s)",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.3 text; Fig 3C caption"
+  },
+  {
+   "label": "BUP-ISFG",
+   "state": "5 s after contact with water/PBS",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.3 text; Fig 3C caption"
+  },
+  {
+   "label": "BUP-ISFG",
+   "state": "10 s after contact with water/PBS",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.3 text; Fig 3C caption"
+  },
+  {
+   "label": "BUP-ISFG",
+   "state": "20 s after contact with water/PBS (excess water)",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM (confirmed by SAXS)",
+   "src": "Section 3.3 text; Fig 3C caption"
+  },
+  {
+   "label": "ISFG_8_2",
+   "state": "hydrated in situ gel",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 8.65,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.3 text; Fig 3B caption"
+  },
+  {
+   "label": "BUP-ISFG",
+   "state": "hydrated in situ gel",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 8.79,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.3 text; Fig 3B caption"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "BUP-ISFG",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 50.68,
+   "sd": 5.32,
+   "unit": "cP",
+   "cond": "shear rate 10 s^-1, 25 ± 0.5 °C",
+   "src": "Section 3.4 text; Fig 4A caption"
+  },
+  {
+   "label": "BUP-ISFG",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 1.21,
+   "sd": 0.02,
+   "unit": "10^4 cP",
+   "cond": "shear rate 10 s^-1, 25 ± 0.5 °C",
+   "src": "Section 3.4 text; Fig 4A caption"
+  },
+  {
+   "label": "BUP-ISFG",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 2000,
+   "sd": null,
+   "unit": "cP",
+   "cond": "three-step thixotropy test at 0.1 s^-1, 37 ± 0.5 °C (reported as approximately 2000 cP)",
+   "src": "Section 3.4 text; Fig 4D caption"
+  },
+  {
+   "label": "BUP-ISFG",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 2.7,
+   "sd": null,
+   "unit": "cP",
+   "cond": "three-step thixotropy test upon increasing shear rate from 0.1 to 100 s^-1, 37 ± 0.5 °C",
+   "src": "Section 3.4 text; Fig 4D caption"
+  },
+  {
+   "label": "BUP-ISFG",
+   "sample": "gel",
+   "test": "other",
+   "value": 10,
+   "sd": null,
+   "unit": "s",
+   "cond": "thixotropic recovery time at 0.1 s^-1 after 100 s^-1 shear, 37 ± 0.5 °C (approximately 10 s)",
+   "src": "Section 3.4 text; Fig 4D caption"
+  },
+  {
+   "label": "BUP-ISFG",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": "G' > G''",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "frequency sweep (0.1 to 100 Hz) at 37 ± 0.5 °C",
+   "src": "Section 3.4 text; Fig 4C caption"
+  },
+  {
+   "label": "BUP-ISFG",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable via 25-gauge needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "0.5 mL precursor injected into 5 mL PBS via 25-gauge needle",
+   "src": "Section 2.2 text"
+  },
+  {
+   "label": "BUP-ISFG",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "in seconds",
+   "sd": null,
+   "unit": "s",
+   "cond": "0.5 mL precursor in 5 mL PBS, test-tube inversion method",
+   "src": "Section 2.2 text; Section 3.3 text"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1_GMO_ethanol_ratio",
+   "labels": [
+    "BUP-ISFG_6_4_BUP2",
+    "BUP-ISFG_7_3_BUP2",
+    "BUP-ISFG_8_2_BUP2"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 3.5,
+   "sample": null,
+   "medium": "0.020 M PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 10,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 100 rpm",
+   "replacement": "completely withdrawn and replaced with 10 mL fresh PBS",
+   "duration_raw": "72 h",
+   "sampling_raw": "1, 2, 4, 8, 12, 24, 36, 48 and 72 h",
+   "figure": "Fig 2A, Fig 2B",
+   "points": [
+    {
+     "label": "BUP-ISFG_6_4_BUP2",
+     "t_raw": 4,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 52.4,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "BUP-ISFG_8_2_BUP2",
+     "t_raw": 4,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 36.9,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2 text"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "BUP-ISFG_6_4_BUP2",
+     "model": "Higuchi (initial 12 h)",
+     "params": "r > 0.99 (slope k and intercept not numerically reported)",
+     "src": "Section 3.2 text; Fig 2B"
+    },
+    {
+     "label": "BUP-ISFG_7_3_BUP2",
+     "model": "Higuchi (initial 12 h)",
+     "params": "r > 0.99 (slope k and intercept not numerically reported)",
+     "src": "Section 3.2 text; Fig 2B"
+    },
+    {
+     "label": "BUP-ISFG_8_2_BUP2",
+     "model": "Higuchi (initial 12 h)",
+     "params": "r > 0.99 (slope k and intercept not numerically reported)",
+     "src": "Section 3.2 text; Fig 2B"
+    }
+   ]
+  },
+  {
+   "test": "R2_membraneless",
+   "labels": [
+    "BUP-ISFG_8_2_BUP2"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": "0.020 M PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 10,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 100 rpm",
+   "replacement": "completely withdrawn and replaced with 10 mL fresh PBS",
+   "duration_raw": "72 h",
+   "sampling_raw": "1, 2, 4, 8, 12, 24, 36, 48 and 72 h",
+   "figure": "Fig 2E",
+   "points": [],
+   "kinetics": []
+  },
+  {
+   "test": "R3_medium_pH",
+   "labels": [
+    "BUP-ISFG_8_2_BUP2"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 3.5,
+   "sample": null,
+   "medium": "0.020 M buffer at varied pH (values in Supplementary material)",
+   "medium_ph": null,
+   "volume_ml": 10,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 100 rpm",
+   "replacement": "completely withdrawn and replaced with 10 mL fresh PBS",
+   "duration_raw": "72 h",
+   "sampling_raw": "1, 2, 4, 8, 12, 24, 36, 48 and 72 h",
+   "figure": "Fig 2F",
+   "points": [],
+   "kinetics": []
+  },
+  {
+   "test": "R4_ionic_strength",
+   "labels": [
+    "BUP-ISFG_8_2_BUP2"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 3.5,
+   "sample": null,
+   "medium": "PBS at varied ionic strengths (values in Supplementary material)",
+   "medium_ph": 7.4,
+   "volume_ml": 10,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 100 rpm",
+   "replacement": "completely withdrawn and replaced with 10 mL fresh PBS",
+   "duration_raw": "72 h",
+   "sampling_raw": "1, 2, 4, 8, 12, 24, 36, 48 and 72 h",
+   "figure": "Fig 2G",
+   "points": [],
+   "kinetics": []
+  },
+  {
+   "test": "R5_drug_loading",
+   "labels": [
+    "BUP-ISFG_8_2_BUP1",
+    "BUP-ISFG_8_2_BUP2",
+    "BUP-ISFG"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 3.5,
+   "sample": null,
+   "medium": "0.020 M PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 10,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 100 rpm",
+   "replacement": "completely withdrawn and replaced with 10 mL fresh PBS",
+   "duration_raw": "72 h",
+   "sampling_raw": "1, 2, 4, 8, 12, 24, 36, 48 and 72 h",
+   "figure": "Fig 2H",
+   "points": [],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "BUP-ISFG",
+   "is_control": false,
+   "species": "rabbit (New Zealand, 2.0 ± 0.3 kg)",
+   "route": "subcutaneous (dorsum)",
+   "dose_raw": "15 mg/kg (BUP equivalent)",
+   "sampling_raw": "0.16, 0.33, 0.5, 1, 2, 4, 8, 12, 24, 36, 48 and 72 h",
+   "metrics": [
+    {
+     "name": "t1/2",
+     "value": 35.59,
+     "sd": 12.11,
+     "unit": "h"
+    },
+    {
+     "name": "tmax",
+     "value": 10.0,
+     "sd": 2.19,
+     "unit": "h"
+    },
+    {
+     "name": "Cmax",
+     "value": 0.49,
+     "sd": 0.05,
+     "unit": "μg/mL"
+    },
+    {
+     "name": "AUC0-t",
+     "value": 13.45,
+     "sd": 1.67,
+     "unit": "μg·h/mL"
+    },
+    {
+     "name": "AUC0-inf",
+     "value": 17.45,
+     "sd": 2.29,
+     "unit": "μg·h/mL"
+    },
+    {
+     "name": "MRT",
+     "value": 49.21,
+     "sd": 13.45,
+     "unit": "h"
+    }
+   ],
+   "note": "BUP-ISFG group; double-peak plasma profile, Cmax well below 3-5 μg/mL toxic threshold",
+   "src": "Section 2.7 text; Section 3.6 text; Table 2"
+  },
+  {
+   "label": "BUP for injection",
+   "is_control": true,
+   "species": "rabbit (New Zealand, 2.0 ± 0.3 kg)",
+   "route": "subcutaneous (dorsum)",
+   "dose_raw": "15 mg/kg (BUP equivalent)",
+   "sampling_raw": "0.16, 0.33, 0.5, 1, 2, 4, 8, 12 and 24 h",
+   "metrics": [
+    {
+     "name": "t1/2",
+     "value": 8.18,
+     "sd": 1.23,
+     "unit": "h"
+    },
+    {
+     "name": "tmax",
+     "value": 0.42,
+     "sd": 0.09,
+     "unit": "h"
+    },
+    {
+     "name": "Cmax",
+     "value": 2.79,
+     "sd": 0.6,
+     "unit": "μg/mL"
+    },
+    {
+     "name": "C_24h",
+     "value": 0.06,
+     "sd": null,
+     "unit": "μg/mL"
+    },
+    {
+     "name": "AUC0-t",
+     "value": 7.25,
+     "sd": 0.68,
+     "unit": "μg·h/mL"
+    },
+    {
+     "name": "AUC0-inf",
+     "value": 8.0,
+     "sd": 0.58,
+     "unit": "μg·h/mL"
+    },
+    {
+     "name": "MRT",
+     "value": 7.73,
+     "sd": 1.41,
+     "unit": "h"
+    }
+   ],
+   "note": "BUP-injection group (7.5 mg/mL commercial BUP HCl)",
+   "src": "Section 2.1 text; Section 2.7 text; Section 3.6 text; Table 2"
+  },
+  {
+   "label": "BUP-ISFG",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 200 ± 20 g)",
+   "route": "subcutaneous (around sciatic nerve)",
+   "dose_raw": "2.0 mg equivalent BUP per rat (single injection)",
+   "sampling_raw": "2, 4, 6, 24, 26, 28, 48, 50, 52 and 72 h",
+   "metrics": [
+    {
+     "name": "50% PWT at 2 h",
+     "value": 1.22,
+     "sd": null,
+     "unit": "g"
+    },
+    {
+     "name": "50% PWT at 4 h",
+     "value": 1.51,
+     "sd": null,
+     "unit": "g"
+    },
+    {
+     "name": "50% PWT at 6 h",
+     "value": 1.85,
+     "sd": null,
+     "unit": "g"
+    },
+    {
+     "name": "50% PWT at 72 h",
+     "value": 9.48,
+     "sd": null,
+     "unit": "g"
+    }
+   ],
+   "note": "ISFG-L group; single subcutaneous injection near sciatic nerve; persistent analgesia over 72 h",
+   "src": "Section 2.6.2 text; Section 3.5 text; Table 1"
+  },
+  {
+   "label": "BUP-ISFG",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 200 ± 20 g)",
+   "route": "subcutaneous (around sciatic nerve)",
+   "dose_raw": "6.0 mg equivalent BUP per rat (single injection)",
+   "sampling_raw": "2, 4, 6, 24, 26, 28, 48, 50, 52 and 72 h",
+   "metrics": [
+    {
+     "name": "50% PWT at 2 h",
+     "value": 1.82,
+     "sd": null,
+     "unit": "g"
+    },
+    {
+     "name": "50% PWT at 6 h",
+     "value": 2.71,
+     "sd": null,
+     "unit": "g"
+    },
+    {
+     "name": "50% PWT at 72 h",
+     "value": 10.77,
+     "sd": null,
+     "unit": "g"
+    }
+   ],
+   "note": "ISFG-H group; single subcutaneous injection near sciatic nerve; persistent analgesia over 72 h",
+   "src": "Section 2.6.2 text; Section 3.5 text; Table 1"
+  },
+  {
+   "label": "BUP for injection",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 200 ± 20 g)",
+   "route": "subcutaneous (around sciatic nerve)",
+   "dose_raw": "2.0 mg per rat per day for 3 days",
+   "sampling_raw": "2, 4, 6, 24, 26, 28, 48, 50, 52 and 72 h",
+   "metrics": [
+    {
+     "name": "50% PWT at 2 h",
+     "value": 4.68,
+     "sd": null,
+     "unit": "g"
+    },
+    {
+     "name": "analgesia duration per injection",
+     "value": 6,
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Injection group (positive control, 7.5 mg/mL commercial BUP HCl); analgesia lasted 6 h per injection",
+   "src": "Section 2.6.2 text; Section 3.5 text; Table 1"
+  },
+  {
+   "label": "untreated control",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 200 ± 20 g)",
+   "route": null,
+   "dose_raw": null,
+   "sampling_raw": "2, 4, 6, 24, 26, 28, 48, 50, 52 and 72 h",
+   "metrics": [
+    {
+     "name": "50% PWT pre-surgery",
+     "value": 12,
+     "sd": null,
+     "unit": "g"
+    },
+    {
+     "name": "50% PWT at 2 h",
+     "value": 1.03,
+     "sd": null,
+     "unit": "g"
+    },
+    {
+     "name": "50% PWT at 4 h",
+     "value": 1.12,
+     "sd": null,
+     "unit": "g"
+    },
+    {
+     "name": "50% PWT at 6 h",
+     "value": 1.2,
+     "sd": null,
+     "unit": "g"
+    },
+    {
+     "name": "50% PWT at 72 h",
+     "value": 8.24,
+     "sd": null,
+     "unit": "g"
+    }
+   ],
+   "note": "Untreated incisional pain surgery control; pre-surgery 50% PWT was 12 g",
+   "src": "Section 2.6.2 text; Section 3.5 text; Table 1"
+  },
+  {
+   "label": "BUP-ISFG",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 200 ± 20 g)",
+   "route": "subcutaneous (dorsum)",
+   "dose_raw": null,
+   "sampling_raw": "1, 3, 7 and 14 day",
+   "metrics": [
+    {
+     "name": "remaining gel volume at day 14",
+     "value": "≈30",
+     "sd": null,
+     "unit": "% of original volume"
+    },
+    {
+     "name": "initial depot size",
+     "value": "≈3 × 3",
+     "sd": null,
+     "unit": "cm"
+    },
+    {
+     "name": "depot size at 2 weeks",
+     "value": "2 × 1",
+     "sd": null,
+     "unit": "cm"
+    }
+   ],
+   "note": "Subcutaneous depot biodegraded over 14 days; rabbit H&E showed transient macrophage infiltration resolving by day 14",
+   "src": "Section 2.8 text; Section 3.7 text; Fig 7B caption"
+  }
+ ],
+ "digitize": [
+  "Fig 2A: cumulative release curves of 3 GMO/ethanol ratios (6:4, 7:3, 8:2 with 2% BUP) over 72 h",
+  "Fig 2B: Higuchi plots of drug release for 3 GMO/ethanol ratios over initial 12 h",
+  "Fig 2C-D: water uptake curves and second-order swelling plots of 3 GMO/ethanol ratios over 24 h",
+  "Fig 2E: release curves comparing dialysis bag and membraneless methods (GMO/ethanol 8:2, 2% BUP) over 72 h",
+  "Fig 2F: release curves at different medium pH values (0.020 M, GMO/ethanol 8:2, 2% BUP) over 72 h",
+  "Fig 2G: release curves at different medium ionic strengths (pH 7.4, GMO/ethanol 8:2, 2% BUP) over 72 h",
+  "Fig 2H: release curves at different BUP loading contents (GMO/ethanol 8:2) over 72 h",
+  "Fig 4B: viscosity vs shear rate curves with and without 5% w/w BUP at 25 °C and 37 °C (4 curves)",
+  "Fig 4C: G' and G'' vs frequency (0.1 to 100 Hz) of BUP-ISFG gel at 37 °C",
+  "Fig 4D: thixotropy viscosity vs time curve of BUP-ISFG gel at 37 °C over 51 s",
+  "Fig 5: in vivo 50% paw withdrawal threshold (PWT) vs time profiles of 4 rat groups over 72 h",
+  "Fig 6: rabbit plasma BUP concentration-time profiles of 2 groups (BUP-ISFG over 72 h, BUP for injection over 24 h)"
+ ],
+ "flags": [
+  "Section 3.1 states 5% w/w BUP was default, whereas Fig 2 caption states release/swelling tests used 2% BUP except Fig 2H",
+  "Section 2.2 does not specify whether BUP % w/w is based on blank precursor weight or total formulation weight",
+  "Fig 4B caption states 'ISFG gel', whereas Section 3.4 text describes Fig 4B as precursor solution viscosity vs shear rate",
+  "Specific pH values, ionic strengths, and loading levels for Fig 2E-H release tests are only in Supplementary material",
+  "Precursor sample mass or volume per replicate is not reported for the in vitro drug release tests (Section 2.3)",
+  "Dialysis bag MWCO is reported as 3500 Da in Section 2.1 (recorded as 3.5 in mwco_kda)",
+  "PDF text conversion mangled μ and ∞ symbols (lg/mL, lgh/mL, AUC0-1 in Table 2) and negative superscripts (s1 for s^-1)",
+  "Authors assign water-free GMO/ethanol (8:2) precursor at 0 s to lamellar phase (Lalpha) from PLM cruciate flower texture",
+  "Label mapping: optimized GMO/ethanol 8:2 with 5% w/w BUP is labeled 'BUP-ISFG'; other compositions have explicit ratio/loading suffixes"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

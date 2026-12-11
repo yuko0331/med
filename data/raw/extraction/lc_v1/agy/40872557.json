@@ -1,0 +1,1090 @@
+{
+ "pmid": "40872557",
+ "pmcid": "PMC12389179",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Mucoadhesive liquid crystal precursor system undergoing in situ phase transition upon saliva contact for topical oral anesthesia"
+ },
+ "system": "PPG-5-CETETH-20 (Procetyl AWS), oleic acid, and 0.5% (w/v) chitosan aqueous dispersion",
+ "route": {
+  "intended": "topical oral mucosa (buccal/dental)",
+  "in_vivo": "topical on chicken chorioallantoic membrane (HET-CAM irritation assay)"
+ },
+ "drugs": [
+  {
+   "name": "lidocaine",
+   "salt_form": "hydrochloride",
+   "loading_raw": "5% (w/w)",
+   "src": "Section 4.1, Section 4.2"
+  },
+  {
+   "name": "epinephrine",
+   "salt_form": null,
+   "loading_raw": "0.001% (w/w)",
+   "src": "Section 4.1, Section 4.2"
+  }
+ ],
+ "comp_unit": "% (w/w) (exact vehicle percentages in missing Table S1)",
+ "formulations": [
+  {
+   "label": "F",
+   "comp": {},
+   "extra": {
+    "PPG-5-CETETH-20": "unreported % (in missing Table S1)",
+    "oleic acid": "unreported % (in missing Table S1)",
+    "chitosan dispersion (0.5% w/v)": "unreported % (in missing Table S1)"
+   },
+   "drug_loaded": false,
+   "note": "Blank LCPS baseline precursor chosen from 54-point ternary phase diagram",
+   "src": "Section 2.1, Section 4.2"
+  },
+  {
+   "label": "F30",
+   "comp": {},
+   "extra": {
+    "PPG-5-CETETH-20": "unreported % (in missing Table S1)",
+    "oleic acid": "unreported % (in missing Table S1)",
+    "chitosan dispersion (0.5% w/v)": "unreported % (in missing Table S1)",
+    "artificial saliva": "30% added to F (3:10 saliva:formulation; w/w in Sec 2.1, v/v in Sec 4.2)"
+   },
+   "drug_loaded": false,
+   "note": "Blank LCPS diluted with 30% artificial saliva (pH 6.8)",
+   "src": "Section 2.1, Section 4.2"
+  },
+  {
+   "label": "F100",
+   "comp": {},
+   "extra": {
+    "PPG-5-CETETH-20": "unreported % (in missing Table S1)",
+    "oleic acid": "unreported % (in missing Table S1)",
+    "chitosan dispersion (0.5% w/v)": "unreported % (in missing Table S1)",
+    "artificial saliva": "100% added to F (1:1 saliva:formulation; w/w in Sec 2.1, v/v in Sec 4.2)"
+   },
+   "drug_loaded": false,
+   "note": "Blank LCPS diluted with 100% artificial saliva (pH 6.8)",
+   "src": "Section 2.1, Section 4.2"
+  },
+  {
+   "label": "FL",
+   "comp": {},
+   "extra": {
+    "PPG-5-CETETH-20": "unreported % (in missing Table S1)",
+    "oleic acid": "unreported % (in missing Table S1)",
+    "chitosan dispersion (0.5% w/v)": "unreported % (in missing Table S1)",
+    "lidocaine hydrochloride": "5% (w/w) introduced into aqueous phase"
+   },
+   "drug_loaded": true,
+   "note": "LCPS loaded with 5% lidocaine hydrochloride",
+   "src": "Section 2.1, Section 4.2"
+  },
+  {
+   "label": "FL30",
+   "comp": {},
+   "extra": {
+    "PPG-5-CETETH-20": "unreported % (in missing Table S1)",
+    "oleic acid": "unreported % (in missing Table S1)",
+    "chitosan dispersion (0.5% w/v)": "unreported % (in missing Table S1)",
+    "lidocaine hydrochloride": "5% (w/w) in undiluted FL",
+    "artificial saliva": "30% added to FL (3:10 saliva:formulation; w/w in Sec 2.1, v/v in Sec 4.2)"
+   },
+   "drug_loaded": true,
+   "note": "FL diluted with 30% artificial saliva (pH 6.8)",
+   "src": "Section 2.1, Section 4.2"
+  },
+  {
+   "label": "FL100",
+   "comp": {},
+   "extra": {
+    "PPG-5-CETETH-20": "unreported % (in missing Table S1)",
+    "oleic acid": "unreported % (in missing Table S1)",
+    "chitosan dispersion (0.5% w/v)": "unreported % (in missing Table S1)",
+    "lidocaine hydrochloride": "5% (w/w) in undiluted FL",
+    "artificial saliva": "100% added to FL (1:1 saliva:formulation; w/w in Sec 2.1, v/v in Sec 4.2)"
+   },
+   "drug_loaded": true,
+   "note": "FL diluted with 100% artificial saliva (pH 6.8)",
+   "src": "Section 2.1, Section 4.2"
+  },
+  {
+   "label": "FLE",
+   "comp": {},
+   "extra": {
+    "PPG-5-CETETH-20": "unreported % (in missing Table S1)",
+    "oleic acid": "unreported % (in missing Table S1)",
+    "chitosan dispersion (0.5% w/v)": "unreported % (in missing Table S1)",
+    "lidocaine hydrochloride": "5% (w/w) introduced into aqueous phase",
+    "epinephrine": "0.001% (w/w) added to oil phase"
+   },
+   "drug_loaded": true,
+   "note": "LCPS co-loaded with 5% lidocaine hydrochloride and 0.001% epinephrine",
+   "src": "Section 2.1, Section 4.2"
+  },
+  {
+   "label": "FLE30",
+   "comp": {},
+   "extra": {
+    "PPG-5-CETETH-20": "unreported % (in missing Table S1)",
+    "oleic acid": "unreported % (in missing Table S1)",
+    "chitosan dispersion (0.5% w/v)": "unreported % (in missing Table S1)",
+    "lidocaine hydrochloride": "5% (w/w) in undiluted FLE",
+    "epinephrine": "0.001% (w/w) in undiluted FLE",
+    "artificial saliva": "30% added to FLE (3:10 saliva:formulation; w/w in Sec 2.1, v/v in Sec 4.2)"
+   },
+   "drug_loaded": true,
+   "note": "FLE diluted with 30% artificial saliva (pH 6.8)",
+   "src": "Section 2.1, Section 4.2"
+  },
+  {
+   "label": "FLE100",
+   "comp": {},
+   "extra": {
+    "PPG-5-CETETH-20": "unreported % (in missing Table S1)",
+    "oleic acid": "unreported % (in missing Table S1)",
+    "chitosan dispersion (0.5% w/v)": "unreported % (in missing Table S1)",
+    "lidocaine hydrochloride": "5% (w/w) in undiluted FLE",
+    "epinephrine": "0.001% (w/w) in undiluted FLE",
+    "artificial saliva": "100% added to FLE (1:1 saliva:formulation; w/w in Sec 2.1, v/v in Sec 4.2)"
+   },
+   "drug_loaded": true,
+   "note": "FLE diluted with 100% artificial saliva (pH 6.8)",
+   "src": "Section 2.1, Section 4.2"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F",
+   "state": "undiluted precursor",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, SAXS",
+   "src": "Section 2.1 text"
+  },
+  {
+   "label": "FL",
+   "state": "undiluted precursor",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, SAXS",
+   "src": "Section 2.1 text"
+  },
+  {
+   "label": "FLE",
+   "state": "undiluted precursor",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, SAXS",
+   "src": "Section 2.1 text"
+  },
+  {
+   "label": "F30",
+   "state": "diluted with 30% artificial saliva (3:10 saliva:formulation)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.1 text (q ratio 1:2:3)"
+  },
+  {
+   "label": "F100",
+   "state": "diluted with 100% artificial saliva (1:1 saliva:formulation)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.1 text"
+  },
+  {
+   "label": "FL30",
+   "state": "diluted with 30% artificial saliva (3:10 saliva:formulation)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.1 text (Maltese crosses)"
+  },
+  {
+   "label": "FL100",
+   "state": "diluted with 100% artificial saliva (1:1 saliva:formulation)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.1 text"
+  },
+  {
+   "label": "FL100",
+   "state": "diluted with 100% artificial saliva (1:1 saliva:formulation)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.1 text (d1/d2 = 2)"
+  },
+  {
+   "label": "FLE30",
+   "state": "diluted with 30% artificial saliva (3:10 saliva:formulation)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, SAXS",
+   "src": "Section 2.1 text (Maltese crosses; q ratio 1:2:3)"
+  },
+  {
+   "label": "FLE100",
+   "state": "diluted with 100% artificial saliva (1:1 saliva:formulation)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.1 text"
+  },
+  {
+   "label": "FLE100",
+   "state": "diluted with 100% artificial saliva (1:1 saliva:formulation)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.1 text (q ratio 1:2:3)"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Ternary phase diagram of Procetyl AWS, oleic acid, and 0.5% (w/v) chitosan dispersion (54 formulations)",
+   "src": "Section 2.1, Fig 1A caption"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "F",
+   "sample": "precursor",
+   "test": "other",
+   "value": "G' > G''",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "Oscillatory frequency sweep 0.1–10 Hz at 37 °C",
+   "src": "Section 2.1 text"
+  },
+  {
+   "label": "F",
+   "sample": "precursor",
+   "test": "other",
+   "value": 680,
+   "sd": 73,
+   "unit": "mN",
+   "cond": "Peak mucoadhesive strength on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "F",
+   "sample": "precursor",
+   "test": "other",
+   "value": 189,
+   "sd": 28,
+   "unit": "mN·s",
+   "cond": "Mucoadhesive strength work on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "F30",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G''",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "Oscillatory frequency sweep 0.1–10 Hz at 37 °C",
+   "src": "Section 2.1 text"
+  },
+  {
+   "label": "F30",
+   "sample": "gel",
+   "test": "other",
+   "value": 49,
+   "sd": 2,
+   "unit": "mN",
+   "cond": "TPA hardness; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "F30",
+   "sample": "gel",
+   "test": "other",
+   "value": 147,
+   "sd": 7,
+   "unit": "mN·s",
+   "cond": "TPA compressibility; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "F30",
+   "sample": "gel",
+   "test": "other",
+   "value": 81,
+   "sd": 10,
+   "unit": "mN·s",
+   "cond": "TPA adhesiveness; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "F30",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.687,
+   "sd": 49,
+   "unit": "Dimensionless",
+   "cond": "TPA cohesion; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "F30",
+   "sample": "gel",
+   "test": "other",
+   "value": 466,
+   "sd": 123,
+   "unit": "mN",
+   "cond": "Peak mucoadhesive strength on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "F30",
+   "sample": "gel",
+   "test": "other",
+   "value": 223,
+   "sd": 29,
+   "unit": "mN·s",
+   "cond": "Mucoadhesive strength work on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "F100",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G''",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "Oscillatory frequency sweep 0.1–10 Hz at 37 °C",
+   "src": "Section 2.1 text"
+  },
+  {
+   "label": "F100",
+   "sample": "gel",
+   "test": "other",
+   "value": 138,
+   "sd": 9,
+   "unit": "mN",
+   "cond": "TPA hardness; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "F100",
+   "sample": "gel",
+   "test": "other",
+   "value": 478,
+   "sd": 40,
+   "unit": "mN·s",
+   "cond": "TPA compressibility; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "F100",
+   "sample": "gel",
+   "test": "other",
+   "value": 464,
+   "sd": 43,
+   "unit": "mN·s",
+   "cond": "TPA adhesiveness; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "F100",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.803,
+   "sd": 17,
+   "unit": "Dimensionless",
+   "cond": "TPA cohesion; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "F100",
+   "sample": "gel",
+   "test": "other",
+   "value": 144,
+   "sd": 23,
+   "unit": "mN",
+   "cond": "Peak mucoadhesive strength on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "F100",
+   "sample": "gel",
+   "test": "other",
+   "value": 174,
+   "sd": 18,
+   "unit": "mN·s",
+   "cond": "Mucoadhesive strength work on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "FL",
+   "sample": "precursor",
+   "test": "other",
+   "value": "G'' > G'",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "Oscillatory frequency sweep 0.1–10 Hz at 37 °C",
+   "src": "Section 2.1 text"
+  },
+  {
+   "label": "FL",
+   "sample": "precursor",
+   "test": "other",
+   "value": 238,
+   "sd": 24,
+   "unit": "mN",
+   "cond": "Peak mucoadhesive strength on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "FL",
+   "sample": "precursor",
+   "test": "other",
+   "value": 84,
+   "sd": 13,
+   "unit": "mN·s",
+   "cond": "Mucoadhesive strength work on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "FL30",
+   "sample": "gel",
+   "test": "other",
+   "value": 33,
+   "sd": 1,
+   "unit": "mN",
+   "cond": "TPA hardness; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FL30",
+   "sample": "gel",
+   "test": "other",
+   "value": 111,
+   "sd": 5,
+   "unit": "mN·s",
+   "cond": "TPA compressibility; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FL30",
+   "sample": "gel",
+   "test": "other",
+   "value": 30,
+   "sd": 5,
+   "unit": "mN·s",
+   "cond": "TPA adhesiveness; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FL30",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.821,
+   "sd": 21,
+   "unit": "Dimensionless",
+   "cond": "TPA cohesion; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FL30",
+   "sample": "gel",
+   "test": "other",
+   "value": 183,
+   "sd": 22,
+   "unit": "mN",
+   "cond": "Peak mucoadhesive strength on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "FL30",
+   "sample": "gel",
+   "test": "other",
+   "value": 119,
+   "sd": 22,
+   "unit": "mN·s",
+   "cond": "Mucoadhesive strength work on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "FL100",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G''",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "Oscillatory frequency sweep 0.1–10 Hz at 37 °C",
+   "src": "Section 2.1 text"
+  },
+  {
+   "label": "FL100",
+   "sample": "gel",
+   "test": "other",
+   "value": 179,
+   "sd": 11,
+   "unit": "mN",
+   "cond": "TPA hardness; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FL100",
+   "sample": "gel",
+   "test": "other",
+   "value": 681,
+   "sd": 52,
+   "unit": "mN·s",
+   "cond": "TPA compressibility; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FL100",
+   "sample": "gel",
+   "test": "other",
+   "value": 596,
+   "sd": 44,
+   "unit": "mN·s",
+   "cond": "TPA adhesiveness; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FL100",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.742,
+   "sd": 15,
+   "unit": "Dimensionless",
+   "cond": "TPA cohesion; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FL100",
+   "sample": "gel",
+   "test": "other",
+   "value": 218,
+   "sd": 24,
+   "unit": "mN",
+   "cond": "Peak mucoadhesive strength on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "FL100",
+   "sample": "gel",
+   "test": "other",
+   "value": 111,
+   "sd": 7,
+   "unit": "mN·s",
+   "cond": "Mucoadhesive strength work on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "FLE",
+   "sample": "precursor",
+   "test": "other",
+   "value": "G'' > G'",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "Oscillatory frequency sweep 0.1–10 Hz at 37 °C",
+   "src": "Section 2.1 text"
+  },
+  {
+   "label": "FLE",
+   "sample": "precursor",
+   "test": "other",
+   "value": 420,
+   "sd": 51,
+   "unit": "mN",
+   "cond": "Peak mucoadhesive strength on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "FLE",
+   "sample": "precursor",
+   "test": "other",
+   "value": 120,
+   "sd": 18,
+   "unit": "mN·s",
+   "cond": "Mucoadhesive strength work on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "FLE30",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G''",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "Oscillatory frequency sweep 0.1–10 Hz at 37 °C",
+   "src": "Section 2.1 text"
+  },
+  {
+   "label": "FLE30",
+   "sample": "gel",
+   "test": "other",
+   "value": 34,
+   "sd": 1,
+   "unit": "mN",
+   "cond": "TPA hardness; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FLE30",
+   "sample": "gel",
+   "test": "other",
+   "value": 98,
+   "sd": 8,
+   "unit": "mN·s",
+   "cond": "TPA compressibility; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FLE30",
+   "sample": "gel",
+   "test": "other",
+   "value": 54,
+   "sd": 5,
+   "unit": "mN·s",
+   "cond": "TPA adhesiveness; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FLE30",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.793,
+   "sd": 26,
+   "unit": "Dimensionless",
+   "cond": "TPA cohesion; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FLE30",
+   "sample": "gel",
+   "test": "other",
+   "value": 407,
+   "sd": 178,
+   "unit": "mN",
+   "cond": "Peak mucoadhesive strength on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "FLE30",
+   "sample": "gel",
+   "test": "other",
+   "value": 210,
+   "sd": 24,
+   "unit": "mN·s",
+   "cond": "Mucoadhesive strength work on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "FLE100",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G''",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "Oscillatory frequency sweep 0.1–10 Hz at 37 °C",
+   "src": "Section 2.1 text"
+  },
+  {
+   "label": "FLE100",
+   "sample": "gel",
+   "test": "other",
+   "value": 191,
+   "sd": 24,
+   "unit": "mN",
+   "cond": "TPA hardness; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FLE100",
+   "sample": "gel",
+   "test": "other",
+   "value": 756,
+   "sd": 111,
+   "unit": "mN·s",
+   "cond": "TPA compressibility; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FLE100",
+   "sample": "gel",
+   "test": "other",
+   "value": 638,
+   "sd": 95,
+   "unit": "mN·s",
+   "cond": "TPA adhesiveness; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FLE100",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.711,
+   "sd": 26,
+   "unit": "Dimensionless",
+   "cond": "TPA cohesion; 25.0 ± 0.5 °C, 10 mm probe, 2 mm/s, 15 mm depth",
+   "src": "Table 1"
+  },
+  {
+   "label": "FLE100",
+   "sample": "gel",
+   "test": "other",
+   "value": 154,
+   "sd": 18,
+   "unit": "mN",
+   "cond": "Peak mucoadhesive strength on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  },
+  {
+   "label": "FLE100",
+   "sample": "gel",
+   "test": "other",
+   "value": 296,
+   "sd": 21,
+   "unit": "mN·s",
+   "cond": "Mucoadhesive strength work on porcine buccal epithelium; 37 °C, 0.552 N for 10 s, 2 mm/s",
+   "src": "Table 1"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "FL"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": 12,
+   "sample": "infinite dose in donor dosing ring (1.77 cm2 area)",
+   "medium": "phosphate-buffered saline (PBS)",
+   "medium_ph": 7.4,
+   "volume_ml": 7,
+   "temp_c": 37,
+   "agitation": "300 rpm stirring",
+   "replacement": null,
+   "duration_raw": "24 h",
+   "sampling_raw": "15, 30, 45 min; 1, 1.5, 2, 2.5, 3, 4, 5, 6, 7, 12, 24 h",
+   "figure": "Fig 5",
+   "points": [
+    {
+     "label": "FL",
+     "t_raw": 6,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 4,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.2 text"
+    },
+    {
+     "label": "FL",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 8,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.2 text"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "FL",
+     "model": "Korsmeyer-Peppas",
+     "params": "R2 = 0.9704, n = 0.5105",
+     "src": "Table 2"
+    },
+    {
+     "label": "FL",
+     "model": "Higuchi",
+     "params": "R2 = 0.9723, K = 1.6935",
+     "src": "Table 2"
+    },
+    {
+     "label": "FL",
+     "model": "First order",
+     "params": "R2 = 0.4965, K = 0.0046",
+     "src": "Table 2"
+    },
+    {
+     "label": "FL",
+     "model": "Weibull",
+     "params": "R2 = 0.9943, b = 0.7780 (best fit, case 3)",
+     "src": "Table 2, Section 2.2 text"
+    }
+   ]
+  }
+ ],
+ "permeation": [
+  {
+   "label": "FL",
+   "membrane": "porcine buccal mucosa epithelium",
+   "metric": "Flow (steady-state flux Jss)",
+   "value": 41.4,
+   "sd": 1.01,
+   "unit": "µg.cm−2·h−1",
+   "src": "Table 3"
+  },
+  {
+   "label": "FL",
+   "membrane": "porcine buccal mucosa epithelium",
+   "metric": "Lag time",
+   "value": "- (immediate permeation)",
+   "sd": null,
+   "unit": "h",
+   "src": "Table 3, Section 2.3 text"
+  }
+ ],
+ "invivo": [
+  {
+   "label": "F",
+   "is_control": false,
+   "species": "chicken embryo (fertilized egg day 10 CAM)",
+   "route": "topical on chorioallantoic membrane (HET-CAM)",
+   "dose_raw": "0.3 mL for 180 s",
+   "sampling_raw": "T0 (before) and T5 (3 min after saline rinse)",
+   "metrics": [
+    {
+     "name": "Group 1 irritation score",
+     "value": 7,
+     "sd": null,
+     "unit": "score (Moderate irritant)"
+    },
+    {
+     "name": "Group 2 irritation score",
+     "value": 6,
+     "sd": null,
+     "unit": "score (Moderate irritant)"
+    },
+    {
+     "name": "Group 3 irritation score",
+     "value": 6,
+     "sd": null,
+     "unit": "score (Moderate irritant)"
+    }
+   ],
+   "note": "Classified as moderate irritant in HET-CAM assay",
+   "src": "Table 4, Section 4.8"
+  },
+  {
+   "label": "FL",
+   "is_control": false,
+   "species": "chicken embryo (fertilized egg day 10 CAM)",
+   "route": "topical on chorioallantoic membrane (HET-CAM)",
+   "dose_raw": "0.3 mL for 180 s",
+   "sampling_raw": "T0 (before) and T5 (3 min after saline rinse)",
+   "metrics": [
+    {
+     "name": "Group 1 irritation score",
+     "value": 6,
+     "sd": null,
+     "unit": "score (Moderate irritant)"
+    },
+    {
+     "name": "Group 2 irritation score",
+     "value": 5,
+     "sd": null,
+     "unit": "score (Slight irritant)"
+    },
+    {
+     "name": "Group 3 irritation score",
+     "value": 6,
+     "sd": null,
+     "unit": "score (Moderate irritant)"
+    }
+   ],
+   "note": "Classified as slight to moderate irritant in HET-CAM assay",
+   "src": "Table 4, Section 2.4, Section 4.8"
+  },
+  {
+   "label": "FLE",
+   "is_control": false,
+   "species": "chicken embryo (fertilized egg day 10 CAM)",
+   "route": "topical on chorioallantoic membrane (HET-CAM)",
+   "dose_raw": "0.3 mL for 180 s",
+   "sampling_raw": "T0 (before) and T5 (3 min after saline rinse)",
+   "metrics": [
+    {
+     "name": "Group 1 irritation score",
+     "value": 5,
+     "sd": null,
+     "unit": "score (Slight irritant)"
+    },
+    {
+     "name": "Group 2 irritation score",
+     "value": 5,
+     "sd": null,
+     "unit": "score (Slight irritant)"
+    },
+    {
+     "name": "Group 3 irritation score",
+     "value": 3,
+     "sd": null,
+     "unit": "score (Slight irritant)"
+    }
+   ],
+   "note": "Classified as slight irritant across all three groups",
+   "src": "Table 4, Section 4.8"
+  },
+  {
+   "label": "FC",
+   "is_control": true,
+   "species": "chicken embryo (fertilized egg day 10 CAM)",
+   "route": "topical on chorioallantoic membrane (HET-CAM)",
+   "dose_raw": "0.3 mL for 180 s",
+   "sampling_raw": "T0 (before) and T5 (3 min after saline rinse)",
+   "metrics": [
+    {
+     "name": "Group 1 irritation score",
+     "value": 7,
+     "sd": null,
+     "unit": "score (Moderate irritant)"
+    },
+    {
+     "name": "Group 2 irritation score",
+     "value": 6,
+     "sd": null,
+     "unit": "score (Moderate irritant)"
+    },
+    {
+     "name": "Group 3 irritation score",
+     "value": 7,
+     "sd": null,
+     "unit": "score (Moderate irritant)"
+    }
+   ],
+   "note": "Commercial lidocaine 50 mg/g dermatological ointment control; moderate irritant",
+   "src": "Table 4, Section 4.8"
+  },
+  {
+   "label": "Positive control (0.1 mol/L NaOH)",
+   "is_control": true,
+   "species": "chicken embryo (fertilized egg day 10 CAM)",
+   "route": "topical on chorioallantoic membrane (HET-CAM)",
+   "dose_raw": "0.3 mL for 180 s",
+   "sampling_raw": "T0 (before) and T5 (3 min after saline rinse)",
+   "metrics": [
+    {
+     "name": "Group 1 irritation score",
+     "value": 14,
+     "sd": null,
+     "unit": "score (Irritant)"
+    },
+    {
+     "name": "Group 2 irritation score",
+     "value": 16,
+     "sd": null,
+     "unit": "score (Irritant)"
+    },
+    {
+     "name": "Group 3 irritation score",
+     "value": 15,
+     "sd": null,
+     "unit": "score (Irritant)"
+    }
+   ],
+   "note": "HET-CAM positive control",
+   "src": "Table 4, Section 4.8"
+  },
+  {
+   "label": "Negative control (0.9% saline solution)",
+   "is_control": true,
+   "species": "chicken embryo (fertilized egg day 10 CAM)",
+   "route": "topical on chorioallantoic membrane (HET-CAM)",
+   "dose_raw": "0.3 mL for 180 s",
+   "sampling_raw": "T0 (before) and T5 (3 min after saline rinse)",
+   "metrics": [
+    {
+     "name": "Group 1 irritation score",
+     "value": 0,
+     "sd": null,
+     "unit": "score (Non-irritant)"
+    },
+    {
+     "name": "Group 2 irritation score",
+     "value": 0,
+     "sd": null,
+     "unit": "score (Non-irritant)"
+    },
+    {
+     "name": "Group 3 irritation score",
+     "value": 0,
+     "sd": null,
+     "unit": "score (Non-irritant)"
+    }
+   ],
+   "note": "HET-CAM negative control",
+   "src": "Table 4, Section 4.8"
+  }
+ ],
+ "digitize": [
+  "Fig 2: SAXS curves of 9 formulations (F, FL, FLE at 0%, 30%, 100% artificial saliva)",
+  "Fig 3: ascending and descending flow rheograms of 12 formulations (FC, F, FL, FLE at 0%, 30%, 100% saliva) at 37 °C",
+  "Fig 4: oscillatory G' and G'' vs frequency (0.1–10 Hz) curves of 12 formulations at 37 °C",
+  "Fig 5: in vitro lidocaine release profiles of 2 formulations (FC and FL) over 24 h",
+  "Fig 6: in vitro lidocaine cumulative permeation curves across porcine buccal mucosa of 2 formulations (FC and FL) over 3 h"
+ ],
+ "flags": [
+  "Exact percentages of PPG-5-CETETH-20, oleic acid, and 0.5% chitosan dispersion are in missing Supplementary Table S1.",
+  "Saliva dilution basis inconsistent: Section 2.1 states 30% and 100% (w/w); Section 4.2 states 30% and 100% (v/v) (3:10 and 1:1).",
+  "SAXS d-spacings (Table S2) and numerical continuous/oscillatory rheology parameters (Tables S3, S4) are in missing Supplementary Material.",
+  "Section 2.1 contradicts itself on F30 PLM (hexagonal/striated vs Maltese crosses/lamellar); SAXS 1:2:3 confirms Lalpha.",
+  "FL100 and FLE100 appeared dark/isotropic under PLM (termed cubic), whereas SAXS peak ratios (1:2 and 1:2:3) indicated lamellar phase.",
+  "Table 1 Cohesion SDs (e.g., 0.687 ± 49) appear misprinted without decimal prefix (likely 0.049); copied verbatim.",
+  "Non-LC ointment control FC released 35% at 6 h and ~40% at 24 h (Weibull R2=0.9979, b=0.7457).",
+  "Non-LC ointment control FC permeation flow was 635.0 ± 161.4 µg.cm−2·h−1 with lag time 0.33 ± 0.03 h.",
+  "FLE was not evaluated in drug release or permeation assays; epinephrine release/permeation was not measured.",
+  "Permeation dose discrepancy: Section 2.3 states ~1 g applied, whereas Section 4.7 states 0.5 g FL and 0.7 g FC.",
+  "Release cellulose acetate membrane MWCO reported as range 12–14 kDa (1.77 cm2 area); recorded as 12 kDa."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

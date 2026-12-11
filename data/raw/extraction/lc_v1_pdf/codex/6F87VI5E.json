@@ -1,0 +1,522 @@
+{
+ "pmid": "29232147",
+ "pmcid": null,
+ "doi": "10.1021/acs.molpharmaceut.7b01022",
+ "year": 2018,
+ "journal": "Molecular Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "dispersion",
+  "reason": "Concentrated hydrated lipid dispersions formed lamellar matrices for mRNA. SAXS characterized their structure, but the study reported no release time course."
+ },
+ "system": "EPC or DOPC lamellar lipid matrices with varying DOTAP and mRNA fractions in aqueous trehalose",
+ "route": {
+  "intended": "Local parenteral injection, including intradermal, intratumoral, intranodal, and intramuscular administration",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "messenger RNA (mRNA)",
+   "salt_form": null,
+   "loading_raw": "up to 20 mol % mRNA, calculated as single nucleotides using 330 g/mol per repeat unit",
+   "src": "Results, p. 644; Methods, Transfection Efficiency (luciferase-encoding mRNA)"
+  }
+ ],
+ "comp_unit": "mol %; lipid fractions refer to total lipid, and added mRNA is counted as nucleotide equivalents",
+ "formulations": [
+  {
+   "label": "EPC_only",
+   "comp": {
+    "DOTAP": 0,
+    "mRNA": 0
+   },
+   "extra": {
+    "EPC": "pure EPC",
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Fig 1 caption"
+  },
+  {
+   "label": "EPC_R5",
+   "comp": {
+    "DOTAP": 0,
+    "mRNA": 5
+   },
+   "extra": {
+    "EPC": "sole lipid",
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": true,
+   "note": "mRNA was present in the aqueous phase. Incorporation into the bilayers was not established for this sample.",
+   "src": "Fig 1 caption; Results, pp. 644–646; Table 1 heading"
+  },
+  {
+   "label": "EPC_D5",
+   "comp": {
+    "DOTAP": 5,
+    "mRNA": 0
+   },
+   "extra": {
+    "EPC": "matrix lipid",
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Fig 1 caption"
+  },
+  {
+   "label": "EPC_D5_R5",
+   "comp": {
+    "DOTAP": 5,
+    "mRNA": 5
+   },
+   "extra": {
+    "EPC": "matrix lipid",
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Reported (+/−) charge ratio 1/1.",
+   "src": "Fig 1 caption"
+  },
+  {
+   "label": "EPC_D5_R10",
+   "comp": {
+    "DOTAP": 5,
+    "mRNA": 10
+   },
+   "extra": {
+    "EPC": "matrix lipid",
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Reported (+/−) charge ratio 1/2.",
+   "src": "Fig 1 caption"
+  },
+  {
+   "label": "DOPC_only",
+   "comp": {
+    "DOTAP": 0,
+    "mRNA": 0
+   },
+   "extra": {
+    "DOPC": "pure DOPC",
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Fig 2 caption"
+  },
+  {
+   "label": "DOPC_R_unspecified",
+   "comp": {
+    "DOTAP": 0
+   },
+   "extra": {
+    "DOPC": "sole lipid",
+    "mRNA": "present, fraction unspecified",
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": true,
+   "note": "The text identifies a DOTAP-free, mRNA-containing comparison but does not resolve its loading.",
+   "src": "Results, pp. 646–647; Methods, Lipoplex Preparation with Film Method"
+  },
+  {
+   "label": "DOPC_D2.5",
+   "comp": {
+    "DOTAP": 2.5,
+    "mRNA": 0
+   },
+   "extra": {
+    "DOPC": "matrix lipid",
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": false,
+   "note": "Identified from the additional DOTAP series and comparison with mRNA-free samples.",
+   "src": "Results, pp. 646–647; Fig 4 discussion; Methods, Lipoplex Preparation with Film Method"
+  },
+  {
+   "label": "DOPC_D2.5_R5",
+   "comp": {
+    "DOTAP": 2.5,
+    "mRNA": 5
+   },
+   "extra": {
+    "DOPC": "matrix lipid",
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Reported (+/−) charge ratio 1/2.",
+   "src": "Results, p. 646, Fig 3 discussion; Methods, Lipoplex Preparation with Film Method"
+  },
+  {
+   "label": "DOPC_D2.5_R20",
+   "comp": {
+    "DOTAP": 2.5,
+    "mRNA": 20
+   },
+   "extra": {
+    "DOPC": "matrix lipid",
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Pairing inferred from the reported DOTAP levels and fixed-loading series. The corresponding table row is unavailable.",
+   "src": "Results, p. 646; Fig 3b–c and Fig 6 captions; Methods, Lipoplex Preparation with Film Method"
+  },
+  {
+   "label": "DOPC_D5",
+   "comp": {
+    "DOTAP": 5,
+    "mRNA": 0
+   },
+   "extra": {
+    "DOPC": "matrix lipid",
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Fig 2 caption"
+  },
+  {
+   "label": "DOPC_D5_R2.5",
+   "comp": {
+    "DOTAP": 5,
+    "mRNA": 2.5
+   },
+   "extra": {
+    "DOPC": "matrix lipid",
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Reported (+/−) charge ratio 2/1.",
+   "src": "Fig 2 caption"
+  },
+  {
+   "label": "DOPC_D5_R5",
+   "comp": {
+    "DOTAP": 5,
+    "mRNA": 5
+   },
+   "extra": {
+    "DOPC": "matrix lipid",
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Reported (+/−) charge ratio 1/1.",
+   "src": "Fig 2 caption"
+  },
+  {
+   "label": "DOPC_D5_R10",
+   "comp": {
+    "DOTAP": 5,
+    "mRNA": 10
+   },
+   "extra": {
+    "DOPC": "matrix lipid",
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Reported (+/−) charge ratio 1/2.",
+   "src": "Fig 2 caption"
+  },
+  {
+   "label": "DOPC_D5_R20",
+   "comp": {
+    "DOTAP": 5,
+    "mRNA": 20
+   },
+   "extra": {
+    "DOPC": "matrix lipid",
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Reported (+/−) charge ratio 1/4.",
+   "src": "Fig 2 caption"
+  },
+  {
+   "label": "DOPC_D10",
+   "comp": {
+    "DOPC": 90,
+    "DOTAP": 10,
+    "mRNA": 0
+   },
+   "extra": {
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": false,
+   "note": "Lipid composition is explicit in the preparation example. The mRNA-free comparison is described in the Results.",
+   "src": "Methods, Lipoplex Preparation with Film Method; Results, pp. 646–647"
+  },
+  {
+   "label": "DOPC_D10_R5",
+   "comp": {
+    "DOPC": 90,
+    "DOTAP": 10,
+    "mRNA": 5
+   },
+   "extra": {
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Results, p. 647; Fig 5a caption; Methods, Lipoplex Preparation with Film Method"
+  },
+  {
+   "label": "DOPC_D10_R10",
+   "comp": {
+    "DOPC": 90,
+    "DOTAP": 10,
+    "mRNA": 10
+   },
+   "extra": {
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Results, p. 647; Fig 5b caption; Methods, Lipoplex Preparation with Film Method"
+  },
+  {
+   "label": "DOPC_D10_R20",
+   "comp": {
+    "DOPC": 90,
+    "DOTAP": 10,
+    "mRNA": 20
+   },
+   "extra": {
+    "total lipid": "100 mg/mL",
+    "trehalose solution": "10%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Results, p. 647; Fig 5c caption; Methods, Lipoplex Preparation with Film Method"
+  }
+ ],
+ "phase": [
+  {
+   "label": "EPC_only",
+   "state": "Hydrated dispersion, 100 mg/mL lipid in 10% trehalose; d-spacing slightly above 70 Å",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Fig 1 caption; Results, p. 645; Methods, Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "EPC_R5",
+   "state": "Hydrated dispersion; Bragg peaks at the same positions as pure EPC, with lower intensity",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Fig 1 caption; Results, p. 645; Methods, Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "EPC_D5",
+   "state": "Hydrated dispersion; weak low-q peak tentatively attributed to an extended d-spacing of about 230 Å",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 230,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, tentative low-q peak assignment",
+   "src": "Fig 1 caption; Results, p. 645; Methods, Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "EPC_D5_R5",
+   "state": "Hydrated dispersion; lamellar Bragg peaks recovered",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Fig 1 caption; Results, p. 646; Methods, Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "EPC_D5_R10",
+   "state": "Hydrated dispersion; larger lamellar spacing than EPC_D5_R5",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Fig 1 caption; Results, p. 646; Methods, Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "DOPC_only",
+   "state": "Hydrated dispersion, 100 mg/mL lipid in 10% trehalose",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Fig 2 caption; Results, pp. 646–647; Methods, Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "DOPC_R_unspecified",
+   "state": "Hydrated dispersion; mRNA alone had no reported effect on DOPC d-spacing",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Results, p. 646; Methods, Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "DOPC_D5",
+   "state": "Hydrated dispersion; bilayers showed increased spacing and loss of interbilayer correlation",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 2 caption; Results, p. 646; Methods, Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "DOPC_D2.5_R5",
+   "state": "Hydrated dispersion; lamellar spacing similar to DOPC_D5_R10",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Results, p. 646, Fig 3a discussion; Methods, Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "DOPC_D5_R2.5",
+   "state": "Hydrated dispersion, 100 mg/mL lipid in 10% trehalose",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Fig 2 caption; Results, p. 646; Methods, Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "DOPC_D5_R5",
+   "state": "Hydrated dispersion, 100 mg/mL lipid in 10% trehalose",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Fig 2 caption; Results, p. 646; Methods, Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "DOPC_D5_R10",
+   "state": "Hydrated dispersion, 100 mg/mL lipid in 10% trehalose",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Fig 2 caption; Results, p. 646; Methods, Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "DOPC_D5_R20",
+   "state": "Hydrated dispersion, 100 mg/mL lipid in 10% trehalose",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Fig 2 caption; Results, p. 646; Methods, Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "DOPC_D10_R5",
+   "state": "Lipid concentration from 100 mg/mL down to 0.5 mg/mL; peak positions unchanged on dilution",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": "d_spacing",
+   "method": "Synchrotron SAXS",
+   "src": "Fig 5a caption; Results, pp. 647–648; Methods, Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "DOPC_D10_R10",
+   "state": "Lipid concentration from 100 mg/mL down to 0.5 mg/mL; peak positions unchanged on dilution",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": "d_spacing",
+   "method": "Synchrotron SAXS",
+   "src": "Fig 5b caption; Results, pp. 647–648; Methods, Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "DOPC_D10_R20",
+   "state": "Lipid concentration from 100 mg/mL down to 0.5 mg/mL; peak positions unchanged on dilution",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": "d_spacing",
+   "method": "Synchrotron SAXS",
+   "src": "Fig 5c caption; Results, pp. 647–648; Methods, Small-Angle X-ray Scattering"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [],
+ "flags": [
+  "Tables 1–2 contain headings but no readable cells in the supplied text. Full composition and measurement coverage cannot be verified.",
+  "Fig 1 caption prints “5% mRNA” for EPC without DOTAP. Table 1 heading and Results identify the mRNA basis as mol % of nucleotides.",
+  "Discussion, p. 648: about 70−80 Å is a collective d-spacing range for systems containing DOTAP and mRNA. Individual values are unspecified.",
+  "Results, p. 645: about 230 Å is a tentative spacing estimate from a weak peak at about 0.027 Å−1 for EPC_D5.",
+  "Methods and Fig 3c: RiboGreen measured dye-accessible mRNA after dilution. The measured fraction is not cumulative release.",
+  "Fig 6 and Conclusion: luciferase expression demonstrated mRNA functionality in cultured C2C12 cells. No release kinetics or animal administration were reported."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

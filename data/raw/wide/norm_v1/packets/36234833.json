@@ -1,0 +1,83 @@
+{
+ "study_id": "36234833",
+ "drug": {
+  "name": "sertaconazole",
+  "loading_raw": "0.5% w/w",
+  "salt_form": "nitrate"
+ },
+ "comp_unit": "% w/w of GMO and water in precursor vehicle",
+ "FORMULATIONS": [
+  {
+   "label": "Empty precursor solution",
+   "comp": {
+    "GMO": 80,
+    "water": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Also studied after swelling."
+  },
+  {
+   "label": "Drug-loaded precursor solution",
+   "comp": {
+    "GMO": 80,
+    "water": 20
+   },
+   "extra": {
+    "sertaconazole nitrate": "0.5% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Drug dissolved in preheated GMO before water addition. Also studied after swelling."
+  },
+  {
+   "label": "Nile red-dyed drug-loaded precursor solution",
+   "comp": {
+    "GMO": 80,
+    "water": 20
+   },
+   "extra": {
+    "sertaconazole nitrate": "0.5% w/w",
+    "Nile red": "Amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "Dyed sample used to visualize the transition during injection."
+  },
+  {
+   "label": "Drug-loaded cubic phase + PSM 4%(w/w)",
+   "comp": {
+    "GMO": 80,
+    "water": 20
+   },
+   "extra": {
+    "sertaconazole nitrate": "0.5% w/w in precursor",
+    "SVF": "Full swelling",
+    "porcine stomach mucin": "4% (w/w) PSM"
+   },
+   "drug_loaded": true,
+   "note": "Mucoadhesion test mixture. GMO and water amounts describe the starting precursor. The gel-to-mucin mixing ratio was unreported."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro sertaconazole nitrate release",
+   "labels": [
+    "Drug-loaded precursor solution"
+   ],
+   "sample": "Drug-loaded precursor injected into a cellulose dialysis bag; gel formed on contact with acceptor medium",
+   "medium": "SVF: methanol 75:25 v/v",
+   "volume_ml": 100,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 8b"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": [
+  {
+   "test": "In vitro sertaconazole nitrate release",
+   "label": "Drug-loaded precursor solution",
+   "unit": "µg",
+   "n_points": 10,
+   "max_value": 65.9
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "pmid": "32916575",
+ "pmcid": null,
+ "doi": "10.1016/j.jcis.2020.08.084",
+ "year": 2021,
+ "journal": "Journal of Colloid and Interface Science",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "A drug-free lipid precursor formed bulk inverse bicontinuous cubic phases upon exposure to human synovial fluid or albumin-containing buffer."
+ },
+ "system": "Monoolein (MO), castor oil (CO), and N-methyl-2-pyrolidone (NMP), hydrated with phosphate buffer (PBS) or synovial fluid (SF).",
+ "route": {
+  "intended": "intra-articular",
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "MO/CO weight ratio within the lipid fraction",
+ "formulations": [
+  {
+   "label": "P1",
+   "comp": {
+    "MO": 90,
+    "CO": 10
+   },
+   "extra": {
+    "MO/CO mixture": "40 wt% of precursor",
+    "NMP": "60 wt% of precursor"
+   },
+   "drug_loaded": false,
+   "note": "Organic stock solution used in the time-resolved experiments.",
+   "src": "Section 2.2; Fig 3 caption"
+  },
+  {
+   "label": "Sample 1",
+   "comp": {
+    "MO": 100,
+    "CO": 0
+   },
+   "extra": {
+    "lipid/NMP ratio": "100/0",
+    "PBS": "75 (w/v)%, 67 mM, pH 7.4",
+    "medium/precursor volume ratio": "3/1"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1, sample 1 and footnote a; Section 2.1"
+  },
+  {
+   "label": "Sample 2",
+   "comp": {
+    "MO": 100,
+    "CO": 0
+   },
+   "extra": {
+    "lipid/NMP ratio": "100/0",
+    "albumin-containing PBS": "75 (w/v)%, 67 mM, pH 7.4",
+    "HSA": "2% (w/v) in PBS",
+    "medium/precursor volume ratio": "3/1"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1, sample 2 and footnote a; Section 2.1"
+  },
+  {
+   "label": "Sample 3",
+   "comp": {
+    "MO": 100,
+    "CO": 0
+   },
+   "extra": {
+    "lipid/NMP ratio": "60/40",
+    "PBS": "75 (w/v)%, 67 mM, pH 7.4",
+    "medium/precursor volume ratio": "3/1"
+   },
+   "drug_loaded": false,
+   "note": "Lipid/NMP ratio follows Table 1.",
+   "src": "Table 1, sample 3 and footnote a; Section 2.1"
+  },
+  {
+   "label": "Sample 4",
+   "comp": {
+    "MO": 100,
+    "CO": 0
+   },
+   "extra": {
+    "lipid/NMP ratio": "60/40",
+    "albumin-containing PBS": "75 (w/v)%, 67 mM, pH 7.4",
+    "HSA": "2% (w/v) in PBS",
+    "medium/precursor volume ratio": "3/1"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1, sample 4 and footnote a; Section 2.1"
+  },
+  {
+   "label": "Sample 5",
+   "comp": {
+    "MO": 90,
+    "CO": 10
+   },
+   "extra": {
+    "lipid/NMP ratio": "60/40",
+    "PBS": "75 (w/v)%, 67 mM, pH 7.4",
+    "medium/precursor volume ratio": "3/1"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1, sample 5 and footnote a; Section 2.1"
+  },
+  {
+   "label": "Sample 6",
+   "comp": {
+    "MO": 90,
+    "CO": 10
+   },
+   "extra": {
+    "lipid/NMP ratio": "60/40",
+    "albumin-containing PBS": "75 (w/v)%, 67 mM, pH 7.4",
+    "HSA": "2% (w/v) in PBS",
+    "medium/precursor volume ratio": "3/1"
+   },
+   "drug_loaded": false,
+   "note": "Fully hydrated equilibrium comparator for the time-resolved P1 measurements.",
+   "src": "Table 1, sample 6 and footnote a; Sections 2.1 and 3.2"
+  },
+  {
+   "label": "Samples 7–9",
+   "comp": {
+    "MO": 90,
+    "CO": 10
+   },
+   "extra": {
+    "lipid/NMP ratio in Table 1": "60/40",
+    "MO/CO mixture in P1": "40 wt%",
+    "NMP in P1": "60 wt%",
+    "SF": "pooled human SF containing 2.4% (w/v) albumin",
+    "medium/precursor volume ratio": "3/1"
+   },
+   "drug_loaded": false,
+   "note": "Three observation times after exposing P1 to SF. Table 1 and Section 2.2 disagree on precursor composition.",
+   "src": "Table 1, samples 7–9; Sections 2.1, 2.2 and 3.2"
+  },
+  {
+   "label": "Samples 10–13",
+   "comp": {
+    "MO": 90,
+    "CO": 10
+   },
+   "extra": {
+    "lipid/NMP ratio in Table 1": "60/40",
+    "MO/CO mixture in P1": "40 wt%",
+    "NMP in P1": "60 wt%",
+    "PBS": "67 mM, pH 7.4",
+    "HSA": "2% (w/v) in PBS",
+    "medium/precursor volume ratio": "3/1"
+   },
+   "drug_loaded": false,
+   "note": "Four observation times after exposing P1 to albumin-containing PBS. Table 1 and Section 2.2 disagree on precursor composition.",
+   "src": "Table 1, samples 10–13; Sections 2.1, 2.2 and 3.2"
+  }
+ ],
+ "phase": [
+  {
+   "label": "Sample 1",
+   "state": "Fully hydrated in PBS for 1–2 weeks",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.91,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1, sample 1, footnote a"
+  },
+  {
+   "label": "Sample 2",
+   "state": "Fully hydrated in PBS containing 2% (w/v) albumin for 1–2 weeks",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.91,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1, sample 2, footnote a"
+  },
+  {
+   "label": "Sample 3",
+   "state": "Fully hydrated in PBS for 1–2 weeks",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.73,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1, sample 3, footnote a"
+  },
+  {
+   "label": "Sample 4",
+   "state": "Fully hydrated in PBS containing 2% (w/v) albumin for 1–2 weeks",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.73,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1, sample 4, footnote a"
+  },
+  {
+   "label": "Sample 5",
+   "state": "Fully hydrated in PBS for 1–2 weeks, coexisting with Pn3m",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 12.21,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1, sample 5, footnote a"
+  },
+  {
+   "label": "Sample 5",
+   "state": "Fully hydrated in PBS for 1–2 weeks, coexisting with Im3m",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.47,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1, sample 5, footnote a"
+  },
+  {
+   "label": "Sample 6",
+   "state": "Fully hydrated in PBS containing 2% (w/v) albumin for 1–2 weeks",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.33,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1, sample 6, footnote a"
+  },
+  {
+   "label": "Samples 7–9",
+   "state": "First cubic phase after SF contact, approximate initial lattice parameter",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.4,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Section 3.2 text"
+  },
+  {
+   "label": "Samples 7–9",
+   "state": "460 s in SF",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.26,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Table 1, sample 7, footnote b"
+  },
+  {
+   "label": "Samples 7–9",
+   "state": "First cubic phase by 600 s in SF",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.19,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Section 3.2 text"
+  },
+  {
+   "label": "Samples 7–9",
+   "state": "630 s in SF, first cubic phase",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.07,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Table 1, sample 8, footnote c"
+  },
+  {
+   "label": "Samples 7–9",
+   "state": "630 s in SF, second cubic phase",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.35,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Table 1, sample 8, footnote c"
+  },
+  {
+   "label": "Samples 7–9",
+   "state": "Second cubic phase in SF, start of reported 9.32 to 9.41 nm variation during 600–5280 s",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.32,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Section 3.2 text"
+  },
+  {
+   "label": "Samples 7–9",
+   "state": "5280 s in SF, first cubic phase",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.01,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Table 1, sample 9, footnote d"
+  },
+  {
+   "label": "Samples 7–9",
+   "state": "5280 s in SF, second cubic phase",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.41,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Table 1, sample 9, footnote d"
+  },
+  {
+   "label": "Samples 10–13",
+   "state": "260 s in albumin-containing PBS, coexisting with Pn3m",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 13.45,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Table 1, sample 10, footnote e"
+  },
+  {
+   "label": "Samples 10–13",
+   "state": "260 s in albumin-containing PBS, coexisting with Im3m",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.48,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Table 1, sample 10, footnote e"
+  },
+  {
+   "label": "Samples 10–13",
+   "state": "460 s in albumin-containing PBS, coexisting with two Pn3m phases",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 13.24,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Table 1, sample 11, footnote f"
+  },
+  {
+   "label": "Samples 10–13",
+   "state": "460 s in albumin-containing PBS, one of two coexisting Pn3m phases",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.1,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Table 1, sample 11, footnote f"
+  },
+  {
+   "label": "Samples 10–13",
+   "state": "460 s in albumin-containing PBS, one of two coexisting Pn3m phases",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.61,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Table 1, sample 11, footnote f"
+  },
+  {
+   "label": "Samples 10–13",
+   "state": "630 s in albumin-containing PBS, coexisting with two Pn3m phases",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 12.99,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Table 1, sample 12, footnote g"
+  },
+  {
+   "label": "Samples 10–13",
+   "state": "630 s in albumin-containing PBS, one of two coexisting Pn3m phases",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.9,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Table 1, sample 12, footnote g"
+  },
+  {
+   "label": "Samples 10–13",
+   "state": "630 s in albumin-containing PBS, one of two coexisting Pn3m phases",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.4,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Table 1, sample 12, footnote g"
+  },
+  {
+   "label": "Samples 10–13",
+   "state": "1350 s in albumin-containing PBS, first characteristic Im3m peak still detectable",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "TR-SAXS",
+   "src": "Section 3.2 text discussing Fig 5B"
+  },
+  {
+   "label": "Samples 10–13",
+   "state": "2340 s in albumin-containing PBS, coexisting with traces of another Pn3m phase",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.13,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Table 1, sample 13, footnote h"
+  },
+  {
+   "label": "Samples 10–13",
+   "state": "2340 s in albumin-containing PBS, trace Pn3m phase with approximate lattice parameter",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.5,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "TR-SAXS",
+   "src": "Table 1, sample 13, footnote h"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 4C: two Pn3m lattice-parameter time courses in SF, plotted up to 1920 s (Section 3.2; Fig 4 caption).",
+  "Fig 4D: two Pn3m diffraction-intensity time courses in SF; Section 3.2 reports stabilization after 2650 s. Plot endpoint unspecified."
+ ],
+ "flags": [
+  "Table 1 lists lipid/organic solvent as 60/40 for samples 7–13. Section 2.2 and Fig 3–5 captions specify 40 wt% lipid and 60 wt% NMP.",
+  "Table 1 lists lipid/organic solvent as 60/40 for sample 3. Section 3.1 also describes sample 3 as lacking NMP.",
+  "Table 1 samples 7–9 and 10–13 are repeated observations of P1 after hydration in SF and albumin-containing PBS, respectively.",
+  "Section 3.2 attributes the approximately 120 s lag to SF transit to the irradiated region. This is a transport delay.",
+  "Section 3.2 mentions a tabulated 1350 s measurement. Table 1 contains no such row.",
+  "Section 3.2 describes increasing Pn3m lattice parameters from 460 to 630 s in albumin-containing PBS. Table 1 reports decreases for both.",
+  "Sections 3.2 and 4 concern drug-free structural measurements. Bupivacaine appears only in discussion of an earlier study."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

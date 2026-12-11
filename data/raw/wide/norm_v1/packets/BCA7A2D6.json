@@ -1,0 +1,385 @@
+{
+ "study_id": "BCA7A2D6",
+ "drug": {
+  "name": "D-glucose with 14C-glucose tracer",
+  "loading_raw": "In vitro: 0.25 μCi in the PBS component. Precursor aqueous component: approximately 700 mg/mL glucose. Target radioactivity: 1.35 μCi.",
+  "salt_form": ""
+ },
+ "comp_unit": "% (w/w) of lipid mixture",
+ "FORMULATIONS": [
+  {
+   "label": "Phyt_VitEA3.1_CPLM",
+   "comp": {
+    "vitamin E acetate": 3.1,
+    "phytantriol": 96.9
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "excess, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Optical phase screen.",
+   "comp_sources": {
+    "codex": {
+     "vitamin E acetate": 3.1
+    },
+    "agy": {
+     "phytantriol": 96.9,
+     "vitamin E acetate": 3.1
+    }
+   }
+  },
+  {
+   "label": "Phyt_VitEA3.3_CPLM",
+   "comp": {
+    "vitamin E acetate": 3.3,
+    "phytantriol": 96.7
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "excess, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Optical phase screen.",
+   "comp_sources": {
+    "codex": {
+     "vitamin E acetate": 3.3
+    },
+    "agy": {
+     "phytantriol": 96.7,
+     "vitamin E acetate": 3.3
+    }
+   }
+  },
+  {
+   "label": "Phyt_VitEA3.5_CPLM",
+   "comp": {
+    "vitamin E acetate": 3.5,
+    "phytantriol": 96.5
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "excess, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Optical phase screen.",
+   "comp_sources": {
+    "codex": {
+     "vitamin E acetate": 3.5
+    },
+    "agy": {
+     "phytantriol": 96.5,
+     "vitamin E acetate": 3.5
+    }
+   }
+  },
+  {
+   "label": "Phyt_VitEA3.8_CPLM",
+   "comp": {
+    "vitamin E acetate": 3.8,
+    "phytantriol": 96.2
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "excess, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Optical phase screen.",
+   "comp_sources": {
+    "codex": {
+     "vitamin E acetate": 3.8
+    },
+    "agy": {
+     "phytantriol": 96.2,
+     "vitamin E acetate": 3.8
+    }
+   }
+  },
+  {
+   "label": "GMO_OA3_CPLM",
+   "comp": {
+    "oleic acid": 3,
+    "GMO": 97
+   },
+   "extra": {
+    "GMO": "Myverol 18-99 K",
+    "PBS": "excess, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Optical phase screen.",
+   "comp_sources": {
+    "codex": {
+     "oleic acid": 3
+    },
+    "agy": {
+     "GMO": 97,
+     "oleic acid": 3
+    }
+   }
+  },
+  {
+   "label": "GMO_OA5_CPLM",
+   "comp": {
+    "oleic acid": 5,
+    "GMO": 95
+   },
+   "extra": {
+    "GMO": "Myverol 18-99 K",
+    "PBS": "excess, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Optical phase screen.",
+   "comp_sources": {
+    "codex": {
+     "oleic acid": 5
+    },
+    "agy": {
+     "GMO": 95,
+     "oleic acid": 5
+    }
+   }
+  },
+  {
+   "label": "GMO_OA7_CPLM",
+   "comp": {
+    "oleic acid": 7,
+    "GMO": 93
+   },
+   "extra": {
+    "GMO": "Myverol 18-99 K",
+    "PBS": "excess, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Optical phase screen.",
+   "comp_sources": {
+    "codex": {
+     "oleic acid": 7
+    },
+    "agy": {
+     "GMO": 93,
+     "oleic acid": 7
+    }
+   }
+  },
+  {
+   "label": "Phyt_VitEA2.5_SAXS",
+   "comp": {
+    "vitamin E acetate": 2.5
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "50% (w/w) of total"
+   },
+   "drug_loaded": false,
+   "note": "Lower endpoint of the reported SAXS composition range."
+  },
+  {
+   "label": "Phyt_VitEA3_SAXS",
+   "comp": {
+    "vitamin E acetate": 3
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "50% (w/w) of total"
+   },
+   "drug_loaded": false,
+   "note": "Selected switching composition characterized in excess PBS."
+  },
+  {
+   "label": "Phyt_VitEA3.5_SAXS",
+   "comp": {
+    "vitamin E acetate": 3.5
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "50% (w/w) of total"
+   },
+   "drug_loaded": false,
+   "note": "Upper endpoint of the reported SAXS composition range."
+  },
+  {
+   "label": "GMO_OA_SAXS",
+   "comp": {},
+   "extra": {
+    "GMO": "Myverol 18-99 K",
+    "oleic acid": "exact concentration for reported lattice parameters unspecified",
+    "PBS": "50% (w/w) of total"
+   },
+   "drug_loaded": false,
+   "note": "GMO series screened out because of the wide cubic and hexagonal coexistence region."
+  },
+  {
+   "label": "Phyt_VitEA3_release",
+   "comp": {
+    "vitamin E acetate": 3
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "PBS": "30% v/v of total matrix",
+    "14C-glucose": "0.25 μCi in PBS component"
+   },
+   "drug_loaded": true,
+   "note": "Bulk matrix used for both static and switching release studies."
+  },
+  {
+   "label": "Phyt",
+   "comp": {
+    "phytantriol": 100
+   },
+   "extra": {
+    "phytantriol": "sole lipid",
+    "aqueous component": "12% (w/w)",
+    "glucose": "approximately 700 mg/mL in aqueous component",
+    "14C-glucose": "target 1.35 μCi"
+   },
+   "drug_loaded": true,
+   "note": "Injectable precursor expected to remain cubic after hydration throughout the temperature switch.",
+   "comp_sources": {
+    "codex": {},
+    "agy": {
+     "phytantriol": 100
+    }
+   }
+  },
+  {
+   "label": "Phyt + VitEA",
+   "comp": {
+    "vitamin E acetate": 3,
+    "phytantriol": 97
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "aqueous component": "12% (w/w)",
+    "glucose": "approximately 700 mg/mL in aqueous component",
+    "14C-glucose": "target 1.35 μCi"
+   },
+   "drug_loaded": true,
+   "note": "Injectable switching precursor.",
+   "comp_sources": {
+    "codex": {
+     "vitamin E acetate": 3
+    },
+    "agy": {
+     "phytantriol": 97,
+     "vitamin E acetate": 3
+    }
+   }
+  },
+  {
+   "label": "Phyt_Q2_ref18",
+   "comp": {},
+   "extra": {
+    "phytantriol": "without vitamin E acetate"
+   },
+   "drug_loaded": true,
+   "note": "Published cubic comparator from reference [18]."
+  },
+  {
+   "label": "Phyt_VitEA10_ref18",
+   "comp": {
+    "vitamin E acetate": 10
+   },
+   "extra": {
+    "phytantriol": "base lipid"
+   },
+   "drug_loaded": true,
+   "note": "Published hexagonal comparator from reference [18]."
+  },
+  {
+   "label": "Phyt_VitEA3_50PBS",
+   "comp": {
+    "phytantriol": 97,
+    "vitamin E acetate": 3
+   },
+   "extra": {
+    "PBS": "50% (w/w) of total (pH 7.4)"
+   },
+   "drug_loaded": false,
+   "note": "Equilibrated 48 h at 37 °C for SAXS phase and lattice parameter analysis"
+  },
+  {
+   "label": "GMO_OA_50PBS",
+   "comp": {},
+   "extra": {
+    "GMO": "base lipid (Myverol 18-99 K)",
+    "oleic acid": "~3% (w/w) in GMO (exact Fig 3B % for reported lattice parameters not stated)",
+    "PBS": "50% (w/w) of total (pH 7.4)"
+   },
+   "drug_loaded": false,
+   "note": "Screened out after SAXS showed wide Q2+H2 coexistence and no pure H2 up to 46 °C"
+  },
+  {
+   "label": "Phyt_VitEA3_30PBS",
+   "comp": {
+    "phytantriol": 97,
+    "vitamin E acetate": 3
+   },
+   "extra": {
+    "PBS": "30% v/v of total matrix (pH 7.4)",
+    "14C-glucose": "0.25 μCi in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Pre-hydrated bulk LC matrix (just below excess water boundary) for in vitro release"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Static 30 °C",
+   "labels": [
+    "Phyt_VitEA3_release"
+   ],
+   "sample": "Approximately 400 mg in a glass micro-beaker, exposed area 50.2 mm2",
+   "medium": "PBS with 10 mM sodium azide",
+   "volume_ml": 500,
+   "apparatus": "USP_basket",
+   "figure": "Fig 6"
+  },
+  {
+   "test": "Static 40 °C",
+   "labels": [
+    "Phyt_VitEA3_release"
+   ],
+   "sample": "Approximately 400 mg in a glass micro-beaker, exposed area 50.2 mm2",
+   "medium": "PBS with 10 mM sodium azide",
+   "volume_ml": 500,
+   "apparatus": "USP_basket",
+   "figure": "Fig 6"
+  },
+  {
+   "test": "Dynamic 30 °C → 40 °C → 30 °C",
+   "labels": [
+    "Phyt_VitEA3_release"
+   ],
+   "sample": "Approximately 400 mg in a glass micro-beaker, exposed area 50.2 mm2",
+   "medium": "PBS with 10 mM sodium azide",
+   "volume_ml": 500,
+   "apparatus": "USP_basket",
+   "figure": "Fig 7A"
+  },
+  {
+   "test": "Dynamic 40 °C → 30 °C → 40 °C",
+   "labels": [
+    "Phyt_VitEA3_release"
+   ],
+   "sample": "Approximately 400 mg in a glass micro-beaker, exposed area 50.2 mm2",
+   "medium": "PBS with 10 mM sodium azide",
+   "volume_ml": 500,
+   "apparatus": "USP_basket",
+   "figure": "Fig 7B"
+  },
+  {
+   "test": "Published static comparators from reference [18]",
+   "labels": [
+    "Phyt_Q2_ref18",
+    "Phyt_VitEA10_ref18"
+   ],
+   "sample": null,
+   "medium": null,
+   "volume_ml": null,
+   "apparatus": null,
+   "figure": "Fig 2A"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

@@ -1,0 +1,704 @@
+{
+ "study_id": "34547899",
+ "formulations": [
+  {
+   "label": "MO_blank_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 60.0,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 40.0,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank hydrated MO bulk cubic gel prepared from 60 mg molten MO and 40 μL Milli-Q water (40 mg assuming water density 1.00 g/mL; total 100 mg)."
+  },
+  {
+   "label": "MO_DPH_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 60.0,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "DPH aqueous stock (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 39.0,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "diphenhydramine hydrochloride",
+     "wt_pct": 1.0,
+     "raw": "1 mg per 100 mg of hydrated gel (40 μL of 100 mg in 4 mL water)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Prepared from 60 mg molten MO and 40 μL of DPH aqueous stock (100 mg DPH in 4 mL water = 25 mg/mL = 2.5% w/v). Assuming dilute aqueous stock density of 1.00 g/mL and treating % w/v as % w/w gives 40 mg stock (1.0 mg DPH + 39.0 mg water) and 100 mg total hydrated gel."
+  },
+  {
+   "label": "MO_CBX_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 60.0,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "CBX aqueous stock (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 39.0,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "carbinoxamine maleate",
+     "wt_pct": 1.0,
+     "raw": "1 mg per 100 mg of hydrated gel (40 μL of 100 mg in 4 mL water)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Prepared from 60 mg molten MO and 40 μL of CBX aqueous stock (100 mg CBX in 4 mL water = 25 mg/mL = 2.5% w/v). Assuming dilute aqueous stock density of 1.00 g/mL and treating % w/v as % w/w gives 40 mg stock (1.0 mg CBX + 39.0 mg water) and 100 mg total hydrated gel."
+  },
+  {
+   "label": "MO_CZH_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 59.41,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 39.6,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "cetirizine dihydrochloride",
+     "wt_pct": 0.99,
+     "raw": "1 mg added to 60 mg MO + 40 μL Milli-Q water",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Prepared by adding 1 mg CZH to 60 mg molten MO followed by 40 μL Milli-Q water (40 mg assuming density 1.00 g/mL), giving 101 mg total batch mass (nominally referred to in text as 1 mg for 100 mg of gel total / 1 wt %)."
+  },
+  {
+   "label": "MO_AZL_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 59.41,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 39.6,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "azelastine hydrochloride",
+     "wt_pct": 0.99,
+     "raw": "1 mg added to 60 mg MO + 40 μL Milli-Q water",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Prepared by adding 1 mg AZL to 60 mg molten MO followed by 40 μL Milli-Q water (40 mg assuming density 1.00 g/mL), giving 101 mg total batch mass (nominally referred to in text as 1 mg for 100 mg of gel total / 1 wt %)."
+  },
+  {
+   "label": "MPL_blank_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MPL",
+     "canonical": "monopalmitolein",
+     "class": "lipid",
+     "wt_pct": 50.0,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank hydrated MPL bulk cubic gel prepared from 50 mg molten MPL and 50 μL Milli-Q water (50 mg assuming water density 1.00 g/mL; total 100 mg)."
+  },
+  {
+   "label": "MPL_DPH_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MPL",
+     "canonical": "monopalmitolein",
+     "class": "lipid",
+     "wt_pct": 50.0,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "DPH aqueous stock (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 49.0,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "diphenhydramine hydrochloride",
+     "wt_pct": 1.0,
+     "raw": "1 mg per 100 mg of hydrated gel (50 μL of 80 mg in 4 mL water)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Prepared from 50 mg molten MPL and 50 μL of DPH aqueous stock (80 mg DPH in 4 mL water = 20 mg/mL = 2.0% w/v). Assuming dilute aqueous stock density of 1.00 g/mL and treating % w/v as % w/w gives 50 mg stock (1.0 mg DPH + 49.0 mg water) and 100 mg total hydrated gel."
+  },
+  {
+   "label": "MPL_CBX_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MPL",
+     "canonical": "monopalmitolein",
+     "class": "lipid",
+     "wt_pct": 50.0,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "CBX aqueous stock (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 49.0,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "carbinoxamine maleate",
+     "wt_pct": 1.0,
+     "raw": "1 mg per 100 mg of hydrated gel (50 μL of 80 mg in 4 mL water)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Prepared from 50 mg molten MPL and 50 μL of CBX aqueous stock (80 mg CBX in 4 mL water = 20 mg/mL = 2.0% w/v). Assuming dilute aqueous stock density of 1.00 g/mL and treating % w/v as % w/w gives 50 mg stock (1.0 mg CBX + 49.0 mg water) and 100 mg total hydrated gel."
+  },
+  {
+   "label": "MPL_CZH_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MPL",
+     "canonical": "monopalmitolein",
+     "class": "lipid",
+     "wt_pct": 49.5,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 49.5,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "cetirizine dihydrochloride",
+     "wt_pct": 0.99,
+     "raw": "1 mg added to 50 mg MPL + 50 μL Milli-Q water",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "Prepared by adding 1 mg CZH to 50 mg molten MPL followed by 50 μL Milli-Q water (50 mg assuming density 1.00 g/mL), giving 101 mg total batch mass (nominally referred to in text as 1 mg for 100 mg of gel total / 1 wt %)."
+  },
+  {
+   "label": "MPL_AZL_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MPL",
+     "canonical": "monopalmitolein",
+     "class": "lipid",
+     "wt_pct": 49.5,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 49.5,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "azelastine hydrochloride",
+     "wt_pct": 0.99,
+     "raw": "1 mg added to 50 mg MPL + 50 μL Milli-Q water",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "Prepared by adding 1 mg AZL to 50 mg molten MPL followed by 50 μL Milli-Q water (50 mg assuming density 1.00 g/mL), giving 101 mg total batch mass (nominally referred to in text as 1 mg for 100 mg of gel total / 1 wt %)."
+  },
+  {
+   "label": "MO_blank_cub_F0",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.46,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS + gel water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 98.54,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Unstabilized blank cubosome dispersion: 500 mg MO_blank_bulk (300 mg MO + 200 mg water) fragmented in 20 mL PBS (0 wt % Pluronic F-127; 20,000 mg assuming PBS density 1.00 g/mL), giving 20,500 mg total dispersion (20,200 mg total aqueous phase)."
+  },
+  {
+   "label": "MO_DPH_cub_F0",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.46,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS + gel water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 98.51,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "diphenhydramine hydrochloride",
+     "wt_pct": 0.02,
+     "raw": "1 wt % in 500 mg MO_DPH_bulk dispersed in 20 mL PBS",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "Unstabilized DPH cubosome dispersion: 500 mg MO_DPH_bulk (300 mg MO, 195 mg water, 5 mg DPH) fragmented in 20 mL PBS (0 wt % Pluronic F-127; 20,000 mg assuming PBS density 1.00 g/mL), giving 20,500 mg total unwashed dispersion (5 mg / 20,500 mg = 0.024% DPH)."
+  },
+  {
+   "label": "MO_CBX_cub_F0",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.46,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS + gel water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 98.51,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "carbinoxamine maleate",
+     "wt_pct": 0.02,
+     "raw": "1 wt % in 500 mg MO_CBX_bulk dispersed in 20 mL PBS",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "Unstabilized CBX cubosome dispersion: 500 mg MO_CBX_bulk (300 mg MO, 195 mg water, 5 mg CBX) fragmented in 20 mL PBS (0 wt % Pluronic F-127; 20,000 mg assuming PBS density 1.00 g/mL), giving 20,500 mg total unwashed dispersion (5 mg / 20,500 mg = 0.024% CBX)."
+  },
+  {
+   "label": "MO_CZH_cub_F0",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.45,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS + gel water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 98.53,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "cetirizine dihydrochloride",
+     "wt_pct": 0.02,
+     "raw": "1 wt % in 500 mg MO_CZH_bulk dispersed in 20 mL PBS",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Unstabilized CZH cubosome dispersion: 500 mg MO_CZH_bulk (297.03 mg MO, 198.02 mg water, 4.95 mg CZH) fragmented in 20 mL PBS (0 wt % Pluronic F-127; 20,000 mg assuming PBS density 1.00 g/mL), giving 20,500 mg total unwashed dispersion."
+  },
+  {
+   "label": "MO_AZL_cub_F0",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.45,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS + gel water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 98.53,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "azelastine hydrochloride",
+     "wt_pct": 0.02,
+     "raw": "1 wt % in 500 mg MO_AZL_bulk dispersed in 20 mL PBS",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Unstabilized AZL cubosome dispersion: 500 mg MO_AZL_bulk (297.03 mg MO, 198.02 mg water, 4.95 mg AZL) fragmented in 20 mL PBS (0 wt % Pluronic F-127; 20,000 mg assuming PBS density 1.00 g/mL), giving 20,500 mg total unwashed dispersion."
+  },
+  {
+   "label": "MO_blank_cub_F1",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.46,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Pluronic F-127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.98,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "PBS + gel water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 97.56,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Stabilized blank cubosome dispersion: 500 mg MO_blank_bulk (300 mg MO + 200 mg water) fragmented in 20 mL of 1 wt % Pluronic F-127 in PBS (20,000 mg assuming aqueous solution density 1.00 g/mL = 200 mg F-127 + 19,800 mg PBS), giving 20,500 mg total dispersion (20,000 mg total aqueous phase)."
+  },
+  {
+   "label": "MO_DPH_cub_F1",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.46,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Pluronic F-127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.98,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "PBS + gel water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 97.54,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "diphenhydramine hydrochloride",
+     "wt_pct": 0.02,
+     "raw": "1 wt % in 500 mg MO_DPH_bulk dispersed in 20 mL of 1 wt % Pluronic F-127 in PBS",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Stabilized DPH cubosome dispersion: 500 mg MO_DPH_bulk (300 mg MO, 195 mg water, 5 mg DPH) fragmented in 20 mL of 1 wt % Pluronic F-127 in PBS (20,000 mg assuming density 1.00 g/mL = 200 mg F-127 + 19,800 mg PBS), giving 20,500 mg total unwashed dispersion (5 mg / 20,500 mg = 0.024% DPH)."
+  },
+  {
+   "label": "MO_CBX_cub_F1",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.46,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Pluronic F-127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.98,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "PBS + gel water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 97.54,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "carbinoxamine maleate",
+     "wt_pct": 0.02,
+     "raw": "1 wt % in 500 mg MO_CBX_bulk dispersed in 20 mL of 1 wt % Pluronic F-127 in PBS",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Stabilized CBX cubosome dispersion: 500 mg MO_CBX_bulk (300 mg MO, 195 mg water, 5 mg CBX) fragmented in 20 mL of 1 wt % Pluronic F-127 in PBS (20,000 mg assuming density 1.00 g/mL = 200 mg F-127 + 19,800 mg PBS), giving 20,500 mg total unwashed dispersion (5 mg / 20,500 mg = 0.024% CBX)."
+  },
+  {
+   "label": "MO_CZH_cub_F1",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.45,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Pluronic F-127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.98,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "PBS + gel water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 97.55,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "cetirizine dihydrochloride",
+     "wt_pct": 0.02,
+     "raw": "1 wt % in 500 mg MO_CZH_bulk dispersed in 20 mL of 1 wt % Pluronic F-127 in PBS",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Stabilized CZH cubosome dispersion: 500 mg MO_CZH_bulk (297.03 mg MO, 198.02 mg water, 4.95 mg CZH) fragmented in 20 mL of 1 wt % Pluronic F-127 in PBS (20,000 mg assuming density 1.00 g/mL = 200 mg F-127 + 19,800 mg PBS), giving 20,500 mg total unwashed dispersion."
+  },
+  {
+   "label": "MO_AZL_cub_F1",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.45,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Pluronic F-127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.98,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "PBS + gel water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 97.55,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "azelastine hydrochloride",
+     "wt_pct": 0.02,
+     "raw": "1 wt % in 500 mg MO_AZL_bulk dispersed in 20 mL of 1 wt % Pluronic F-127 in PBS",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Stabilized AZL cubosome dispersion: 500 mg MO_AZL_bulk (297.03 mg MO, 198.02 mg water, 4.95 mg AZL) fragmented in 20 mL of 1 wt % Pluronic F-127 in PBS (20,000 mg assuming density 1.00 g/mL = 200 mg F-127 + 19,800 mg PBS), giving 20,500 mg total unwashed dispersion."
+  },
+  {
+   "label": "free DPH",
+   "state": "solid",
+   "complete": true,
+   "components": [],
+   "drugs": [
+    {
+     "name": "diphenhydramine hydrochloride",
+     "wt_pct": 100.0,
+     "raw": "as-received free drug",
+     "how": "inferred_from_text"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Neat as-received crystalline diphenhydramine hydrochloride powder (≥98% purity, Merck) added directly to 100 mL dissolution medium in Duran flasks."
+  },
+  {
+   "label": "free CBX",
+   "state": "solid",
+   "complete": true,
+   "components": [],
+   "drugs": [
+    {
+     "name": "carbinoxamine maleate",
+     "wt_pct": 100.0,
+     "raw": "as-received free drug",
+     "how": "inferred_from_text"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Neat as-received crystalline carbinoxamine maleate powder (≥98% purity, Merck) added directly to 100 mL dissolution medium in Duran flasks."
+  },
+  {
+   "label": "free CZH",
+   "state": "solid",
+   "complete": true,
+   "components": [],
+   "drugs": [
+    {
+     "name": "cetirizine dihydrochloride",
+     "wt_pct": 100.0,
+     "raw": "as-received free drug",
+     "how": "inferred_from_text"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Neat as-received crystalline cetirizine dihydrochloride powder (≥98% purity, Merck) added directly to 100 mL dissolution medium in Duran flasks."
+  },
+  {
+   "label": "free AZL",
+   "state": "solid",
+   "complete": true,
+   "components": [],
+   "drugs": [
+    {
+     "name": "azelastine hydrochloride",
+     "wt_pct": 100.0,
+     "raw": "as-received free drug",
+     "how": "inferred_from_text"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Neat as-received crystalline azelastine hydrochloride powder (≥98% purity, Merck) added directly to 100 mL dissolution medium in Duran flasks."
+  }
+ ],
+ "doses": [],
+ "flags": [
+  "Bulk CZH and AZL gels: the recipe adds 1 mg drug to 60 mg MO + 40 μL water (or 50 mg MPL + 50 μL water), giving 101 mg total mass (0.99 wt % drug, 59.41/39.60 wt % MO/water or 49.50/49.50 wt % MPL/water), whereas the authors refer to this nominally as '1 mg for 100 mg of gel total' (1 wt %).",
+  "Bulk DPH and CBX gels: aqueous stocks ('100 or 80 mg in 4 mL of water', 40 or 50 μL added) were treated as 25 and 20 mg/mL (2.5% and 2.0% w/v ≈ w/w at assumed density 1.00 g/mL), yielding 1.00 wt % drug and 39.00 or 49.00 wt % water; if interpreted strictly as 100 or 80 mg added to 4.00 g water (2.44 or 1.96 wt % stock) at 1.00 g/mL, drug wt % would be 0.98% and water 39.02% or 49.02%.",
+  "Unstabilized cubosomes (MO_*_cub_F0): the text states cubic phases were 'also dispersed in the absence of stabilizer' (Table 4: 0 wt % vs 1 wt % Pluronic F-127); the same 500 mg bulk gel per 20 mL PBS ratio as the stabilized F1 dispersions was assumed. Note also that Table 4 duplicates the exact same EE% values for both 0 wt % and 1 wt % Pluronic F-127 rows; dispersions were tested as prepared without removing unencapsulated drug.",
+  "Release test doses: all release curves (Figures 5–7) are reported in % released (NON_PERCENT_SERIES is empty), and the Drug Release Studies section does not state the sample mass/volume or drug dose placed in each dissolution vessel (bulk gels were prepared at ~100 mg gel / ~1 mg API per vial in the preparation section, but it is not confirmed whether one entire vial was used per release vessel; bulk medium volume, cubosome volume placed inside Pur-A-Lyzer dialysis tubes, and free drug mass added to 100 mL Duran flasks are also unstated)."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

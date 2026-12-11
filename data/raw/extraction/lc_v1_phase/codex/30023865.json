@@ -1,0 +1,687 @@
+{
+ "pmid": "30023865",
+ "pmcid": "PMC6044969",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "mixed",
+  "reason": "The study characterizes hydrated bulk lyotropic phases and PEGylated nanoparticle dispersions across MO/EPA compositions. It reports no drug-release experiment."
+ },
+ "system": "Monoolein (MO) and eicosapentaenoic acid (EPA) in BHT-containing phosphate buffer, with DOPE-PEG2000 in selected bulk samples and dispersions.",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "cis-5,8,11,14,17-eicosapentaenoic acid (EPA)",
+   "salt_form": "free acid",
+   "loading_raw": "Composition-specific MO/EPA ratios (mol/mol)",
+   "src": "Materials and Sample Preparation; Figs 1–3 and 5 captions"
+  }
+ ],
+ "comp_unit": "wt % of hydrated sample",
+ "formulations": [
+  {
+   "label": "B_MO",
+   "comp": {
+    "MO": 40,
+    "aqueous phase": 60
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Pure MO lipid phase.",
+   "src": "Fig 4 caption and SAXS results text"
+  },
+  {
+   "label": "B_MO_PEG",
+   "comp": {
+    "lipid phase": 40,
+    "aqueous phase": 60
+   },
+   "extra": {
+    "lipid components": "MO/DOPE-PEG2000"
+   },
+   "drug_loaded": false,
+   "note": "Figure 4 does not specify the PEGylated lipid amount for this bulk sample.",
+   "src": "Fig 4 caption and SAXS results text"
+  },
+  {
+   "label": "B_90_10",
+   "comp": {
+    "lipid phase": 40,
+    "aqueous phase": 60
+   },
+   "extra": {
+    "MO/EPA": "90:10 mol/mol"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 1a–c caption; Materials and Sample Preparation"
+  },
+  {
+   "label": "B_90_10_PEG",
+   "comp": {
+    "lipid phase": 40,
+    "aqueous phase": 60
+   },
+   "extra": {
+    "MO/EPA": "90:10 mol/mol",
+    "DOPE-PEG2000": "2 mol %"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 1d caption; Materials and Sample Preparation"
+  },
+  {
+   "label": "B_85_15",
+   "comp": {
+    "lipid phase": 40,
+    "aqueous phase": 60
+   },
+   "extra": {
+    "MO/EPA": "85:15 mol/mol"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 2a caption and POM results text"
+  },
+  {
+   "label": "B_80_20",
+   "comp": {
+    "lipid phase": 40,
+    "aqueous phase": 60
+   },
+   "extra": {
+    "MO/EPA": "80:20 mol/mol"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 2b,c caption and POM results text"
+  },
+  {
+   "label": "B_70_30",
+   "comp": {
+    "lipid phase": 40,
+    "aqueous phase": 60
+   },
+   "extra": {
+    "MO/EPA": "70:30 mol/mol"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 2d caption and POM results text"
+  },
+  {
+   "label": "B_50_50",
+   "comp": {
+    "lipid phase": 40,
+    "aqueous phase": 60
+   },
+   "extra": {
+    "MO/EPA": "50:50 mol/mol"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 3a caption; Materials and Sample Preparation"
+  },
+  {
+   "label": "B_30_70",
+   "comp": {
+    "lipid phase": 40,
+    "aqueous phase": 60
+   },
+   "extra": {
+    "MO/EPA": "30:70 mol/mol"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 3b caption; Materials and Sample Preparation"
+  },
+  {
+   "label": "B_20_80",
+   "comp": {
+    "lipid phase": 40,
+    "aqueous phase": 60
+   },
+   "extra": {
+    "MO/EPA": "20:80 mol/mol"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 3c caption; Materials and Sample Preparation"
+  },
+  {
+   "label": "B_10_90",
+   "comp": {
+    "lipid phase": 40,
+    "aqueous phase": 60
+   },
+   "extra": {
+    "MO/EPA": "10:90 mol/mol"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 3d caption; Materials and Sample Preparation"
+  },
+  {
+   "label": "D_MO_PEG",
+   "comp": {
+    "lipid phase": 5,
+    "aqueous phase": 95
+   },
+   "extra": {
+    "MO/EPA": "1:0 mol/mol",
+    "DOPE-PEG2000": "2 mol % with regard to MO",
+    "MO/DOPE-PEG2000": "98:2 mol/mol (Fig 7)"
+   },
+   "drug_loaded": false,
+   "note": "Both reported PEG composition descriptions are retained.",
+   "src": "Fig 5A plot 1 and Fig 7a,b captions"
+  },
+  {
+   "label": "D_85_15_PEG",
+   "comp": {
+    "lipid phase": 5,
+    "aqueous phase": 95
+   },
+   "extra": {
+    "MO/EPA": "85:15 mol/mol",
+    "DOPE-PEG2000": "2 mol % with regard to MO"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 5A plot 2 caption"
+  },
+  {
+   "label": "D_80_20_PEG",
+   "comp": {
+    "lipid phase": 5,
+    "aqueous phase": 95
+   },
+   "extra": {
+    "MO/EPA": "80:20 mol/mol",
+    "DOPE-PEG2000": "2 mol % with regard to MO"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 5A plot 3 caption"
+  },
+  {
+   "label": "D_70_30_PEG",
+   "comp": {
+    "lipid phase": 5,
+    "aqueous phase": 95
+   },
+   "extra": {
+    "MO/EPA": "70:30 mol/mol",
+    "DOPE-PEG2000": "2 mol % with regard to MO"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 5A plot 4 caption"
+  },
+  {
+   "label": "D_50_50_PEG",
+   "comp": {
+    "lipid phase": 5,
+    "aqueous phase": 95
+   },
+   "extra": {
+    "MO/EPA": "50:50 mol/mol",
+    "DOPE-PEG2000": "2 mol % with regard to MO"
+   },
+   "drug_loaded": true,
+   "note": "SAXS used unfiltered material. Figure 8c examined a sterile-filtered sample.",
+   "src": "Fig 5A plot 5 and Fig 8c captions"
+  },
+  {
+   "label": "D_40_60_PEG",
+   "comp": {
+    "lipid phase": 5,
+    "aqueous phase": 95
+   },
+   "extra": {
+    "MO/EPA": "40:60 mol/mol",
+    "DOPE-PEG2000": "2 mol % with regard to MO"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 5A plot 6 caption"
+  },
+  {
+   "label": "D_30_70_PEG",
+   "comp": {
+    "lipid phase": 5,
+    "aqueous phase": 95
+   },
+   "extra": {
+    "MO/EPA": "30:70 mol/mol",
+    "DOPE-PEG2000": "2 mol % with regard to MO"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 5A plot 7 caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "B_MO",
+   "state": "hydrated bulk phase",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.4,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Fig 4 and SAXS results text; Synchrotron SAXS methods"
+  },
+  {
+   "label": "B_MO_PEG",
+   "state": "hydrated bulk phase; Pn3m domain coexisting with Im3m",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 13.3,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Fig 4 and SAXS results text; Synchrotron SAXS methods"
+  },
+  {
+   "label": "B_MO_PEG",
+   "state": "hydrated bulk phase; Im3m domain coexisting with Pn3m",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 23.0,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Fig 4 and SAXS results text; Synchrotron SAXS methods"
+  },
+  {
+   "label": "B_90_10",
+   "state": "hydrated bulk thin film; isotropic viscous layer described as typical of MO cubic phase",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Fig 1a–c caption and POM results text"
+  },
+  {
+   "label": "B_90_10_PEG",
+   "state": "hydrated bulk thin film; fragmentation of domains attributed to bicontinuous cubic phase",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Fig 1d caption and POM results text"
+  },
+  {
+   "label": "B_85_15",
+   "state": "hydrated anisotropic bulk film; dark domains attributed to cubic phase coexist with birefringent intermediate structures",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Fig 2a caption and POM results text"
+  },
+  {
+   "label": "B_80_20",
+   "state": "hydrated anisotropic bulk film; dark domains attributed to cubic phase coexist with birefringent intermediate structures",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Fig 2b,c caption and POM results text"
+  },
+  {
+   "label": "B_80_20",
+   "state": "hydrated anisotropic bulk film; texture suggests a minor lamellar fraction",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM, tentative texture assignment",
+   "src": "Fig 2c and POM results text"
+  },
+  {
+   "label": "B_70_30",
+   "state": "hydrated anisotropic bulk film; dark domains attributed to cubic phase coexist with birefringent intermediate structures",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Fig 2d caption and POM results text"
+  },
+  {
+   "label": "B_50_50",
+   "state": "hydrated bulk film; diminished irregular domains attributed to cubic phase at the transition toward droplet morphology",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM, residual domains",
+   "src": "Fig 3a caption and POM results text"
+  },
+  {
+   "label": "B_30_70",
+   "state": "hydrated bulk film; emulsion-type droplets without birefringence",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Fig 3b caption and POM results text"
+  },
+  {
+   "label": "B_20_80",
+   "state": "hydrated bulk film; emulsion-type droplets without birefringence",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Fig 3c caption and POM results text"
+  },
+  {
+   "label": "B_10_90",
+   "state": "hydrated bulk film; emulsion-type droplets without birefringence",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Fig 3d caption and POM results text"
+  },
+  {
+   "label": "D_MO_PEG",
+   "state": "filtered dispersion; bilayer form factor without cubic Bragg peaks",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 5A plot 1 and SAXS results text; Synchrotron SAXS methods"
+  },
+  {
+   "label": "D_85_15_PEG",
+   "state": "filtered dispersion; bilayer form factor without cubic Bragg peaks",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 5A plot 2 and SAXS results text; Synchrotron SAXS methods"
+  },
+  {
+   "label": "D_80_20_PEG",
+   "state": "filtered dispersion; bilayer form factor without cubic Bragg peaks",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 5A plot 3 and SAXS results text; Synchrotron SAXS methods"
+  },
+  {
+   "label": "D_70_30_PEG",
+   "state": "filtered dispersion; bilayer form factor without cubic Bragg peaks",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 5A plot 4 and SAXS results text; Synchrotron SAXS methods"
+  },
+  {
+   "label": "D_50_50_PEG",
+   "state": "unfiltered dispersion; double diamond cubic domains coexist with lamellar and onionlike bilayers",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 7.8,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Fig 5B and SAXS results text; Synchrotron SAXS methods"
+  },
+  {
+   "label": "D_50_50_PEG",
+   "state": "unfiltered dispersion; PEGylated multilamellar membrane repeat",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 8.9,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Fig 5B and SAXS results text; Synchrotron SAXS methods"
+  },
+  {
+   "label": "D_50_50_PEG",
+   "state": "unfiltered dispersion; minor onionlike bilayer fraction, repeat spacing L",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 4.7,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Fig 5B and SAXS results text; Synchrotron SAXS methods"
+  },
+  {
+   "label": "D_40_60_PEG",
+   "state": "unfiltered dispersion; broad peak at q ∼ 0.15 Å–1, bilayer correlation distance L = 4.2 nm",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "sponge",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS, sponge interpretation supported by cryo-TEM",
+   "src": "Fig 5A plot 6 and SAXS results text; Synchrotron SAXS methods"
+  },
+  {
+   "label": "D_30_70_PEG",
+   "state": "unfiltered dispersion; broad peak at q ∼ 0.18 Å–1, bilayer correlation distance L = 3.5 nm",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "sponge",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS, sponge interpretation supported by cryo-TEM",
+   "src": "Fig 5A plot 7 and SAXS results text; Synchrotron SAXS methods"
+  },
+  {
+   "label": "D_MO_PEG",
+   "state": "after 0.2 μm filtration; double membrane vesicles, including vase-like structures",
+   "temp_raw": "around 90 K",
+   "with_drug": false,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cryo-TEM",
+   "src": "Fig 7a,b and cryo-TEM results and methods"
+  },
+  {
+   "label": "D_70_30_PEG",
+   "state": "after vigorous physical agitation; small vesicles",
+   "temp_raw": "around 90 K",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cryo-TEM",
+   "src": "Fig 7c,d and cryo-TEM results and methods"
+  },
+  {
+   "label": "D_85_15_PEG",
+   "state": "sterile-filtered dispersion; vesicular and cubosomal precursor morphologies described collectively across Fig 8",
+   "temp_raw": "around 90 K",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cryo-TEM",
+   "src": "Fig 8a caption; Cryo-TEM methods"
+  },
+  {
+   "label": "D_80_20_PEG",
+   "state": "sterile-filtered dispersion; vesicular and cubosomal precursor morphologies described collectively across Fig 8",
+   "temp_raw": "around 90 K",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cryo-TEM",
+   "src": "Fig 8b,d caption; Cryo-TEM methods"
+  },
+  {
+   "label": "D_50_50_PEG",
+   "state": "sterile-filtered dispersion; vesicular and cubosomal precursor morphologies described collectively across Fig 8",
+   "temp_raw": "around 90 K",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cryo-TEM",
+   "src": "Fig 8c caption; Cryo-TEM methods"
+  },
+  {
+   "label": "D_85_15_PEG",
+   "state": "excess aqueous medium; cubosomes coexist with bilayer vesicles and intermediate nonlamellar structures; cubic symmetry unspecified",
+   "temp_raw": "around 90 K",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cryo-TEM",
+   "src": "Fig 9 and cryo-TEM results and methods"
+  },
+  {
+   "label": "D_80_20_PEG",
+   "state": "excess aqueous medium; cubosomes with projected primitive-type cubic packing; exact space group unspecified",
+   "temp_raw": "around 90 K",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cryo-TEM and image fast Fourier transform",
+   "src": "Fig 9b and cryo-TEM results and methods"
+  },
+  {
+   "label": "D_50_50_PEG",
+   "state": "unfiltered dispersion; dense particles coexist with carriers containing joined oil-like and vesicular compartments",
+   "temp_raw": "around 90 K",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cryo-TEM",
+   "src": "Fig 10 and cryo-TEM results and methods"
+  },
+  {
+   "label": "D_40_60_PEG",
+   "state": "unfiltered dispersion; multilamellar and onionlike structures coexist with vesicles, spongosome precursors and dense oil-like compartments",
+   "temp_raw": "around 90 K",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cryo-TEM",
+   "src": "Fig 11 and cryo-TEM results and methods"
+  },
+  {
+   "label": "D_30_70_PEG",
+   "state": "swollen spongosomes with large aqueous channels and varying degrees of membrane perforation",
+   "temp_raw": "around 90 K",
+   "with_drug": true,
+   "phase": "sponge",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cryo-TEM",
+   "src": "Fig 12 and cryo-TEM results and methods"
+  },
+  {
+   "label": "D_30_70_PEG",
+   "state": "coexisting weakly hydrated spongosomes; some contain a dense droplet interpreted as an EPA-rich nanodomain",
+   "temp_raw": "around 90 K",
+   "with_drug": true,
+   "phase": "sponge",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cryo-TEM",
+   "src": "Fig 13 and cryo-TEM results and methods"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [],
+ "flags": [
+  "Materials and Sample Preparation: aqueous phase was 1 × 10–2 M phosphate buffer, pH 7, containing BHT; BHT amount unspecified.",
+  "Figs 1 and 4: Fig 4 identifies EPA-free samples. Its lattice parameters cannot be assigned to the 90:10 MO/EPA films in Fig 1.",
+  "Figs 2 and 3a: isotropic entries describe residual domains within heterogeneous bulk films. POM did not establish their cubic space group.",
+  "Figs 5 and 7: the EPA-free dispersion has two reported PEG descriptions with different reference bases; both are preserved without conversion.",
+  "Fig 5A: filtration could remove larger particles. Filtered samples lacked cubic Bragg peaks; a bilayer form factor alone does not establish Lalpha.",
+  "Fig 5A: 4.2 nm and 3.5 nm are broad-peak correlation distances, recorded in state because neither is an indexed Bragg spacing.",
+  "Fig 5B: the first lamellar peak is printed as q1 = 00705 Å–1. The reported repeat distance is retained.",
+  "Figs 5B and 11: onionlike spacing was measured at 50:50 MO/EPA; the cited onionlike cryo-TEM morphology was imaged at 40:60.",
+  "Figs 7–10: null phase entries retain observed morphologies where the measurement did not establish a specific mesophase or cubic space group.",
+  "Cryo-TEM methods: around 90 K is the imaging temperature of vitrified specimens. Materials and Sample Preparation reports hydration at room temperature.",
+  "QELS methods: 0.890 cP describes the aqueous measurement medium; no formulation viscosity was measured."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1+prompt_v1_phase_addendum.md"
+}

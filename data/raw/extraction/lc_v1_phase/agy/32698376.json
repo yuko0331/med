@@ -1,0 +1,698 @@
+{
+ "pmid": "32698376",
+ "pmcid": "PMC7404178",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Bulk phytantriol/sucrose stearate/water cubic mesophases confining model small-molecule substrate or enzyme to control diffusion, release, and enzymatic kinetics"
+ },
+ "system": "Phytantriol (Phyt) with sucrose stearate (SS) and Milli-Q water or TRIS buffer (pH 7.5)",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "p-nitrophenyl phosphate",
+   "salt_form": null,
+   "loading_raw": "31 µL of 5 × 10−3 M in TRIS pH 7.5 per doubled lipid film (theoretical 6 × 10−5 M in 2.5 mL)",
+   "src": "Section 3.3.2 text"
+  },
+  {
+   "name": "alkaline phosphatase",
+   "salt_form": null,
+   "loading_raw": "16 U/mL in TRIS pH 7.5 hydrating doubled lipid film (theoretical 0.2 U/mL in 2.5 mL cuvette)",
+   "src": "Section 3.3.2 text"
+  }
+ ],
+ "comp_unit": "% w/w in final lipid mixture",
+ "formulations": [
+  {
+   "label": "0% SS",
+   "comp": {
+    "sucrose stearate": 0
+   },
+   "extra": {
+    "phytantriol": "30 mg",
+    "Milli-Q water": "16 μL (excess water)"
+   },
+   "drug_loaded": false,
+   "note": "Blank Phyt/H2O mesophase; Table 1 lattice parameters from ref [37]",
+   "src": "Table 1; Section 3.3.1 text"
+  },
+  {
+   "label": "5% SS",
+   "comp": {
+    "sucrose stearate": 5
+   },
+   "extra": {
+    "phytantriol": "30 mg",
+    "Milli-Q water": "16 μL (excess water)"
+   },
+   "drug_loaded": false,
+   "note": "Blank Phyt/SS/H2O mesophase for SAXS",
+   "src": "Table 1; Section 3.3.1 text"
+  },
+  {
+   "label": "10% SS",
+   "comp": {
+    "sucrose stearate": 10
+   },
+   "extra": {
+    "phytantriol": "30 mg",
+    "Milli-Q water": "16 μL (excess water)"
+   },
+   "drug_loaded": false,
+   "note": "Blank Phyt/SS/H2O mesophase for SAXS",
+   "src": "Table 1; Section 3.3.1 text"
+  },
+  {
+   "label": "15% SS",
+   "comp": {
+    "sucrose stearate": 15
+   },
+   "extra": {
+    "phytantriol": "30 mg",
+    "Milli-Q water": "16 μL (excess water)"
+   },
+   "drug_loaded": false,
+   "note": "Blank Phyt/SS/H2O mesophase for SAXS",
+   "src": "Table 1; Section 3.3.1 text"
+  },
+  {
+   "label": "Phyt",
+   "comp": {
+    "sucrose stearate": 0
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "31 µL containing 5 × 10−3 M p-nitrophenyl phosphate"
+   },
+   "drug_loaded": true,
+   "note": "p-nitrophenyl phosphate confined in bulk cubic phase",
+   "src": "Table 2; Section 3.3.2 text"
+  },
+  {
+   "label": "Phyt/5% SS",
+   "comp": {
+    "sucrose stearate": 5
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "31 µL containing 5 × 10−3 M p-nitrophenyl phosphate"
+   },
+   "drug_loaded": true,
+   "note": "p-nitrophenyl phosphate confined in bulk cubic phase",
+   "src": "Table 2; Section 3.3.2 text"
+  },
+  {
+   "label": "Phyt/10% SS",
+   "comp": {
+    "sucrose stearate": 10
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "31 µL containing 5 × 10−3 M p-nitrophenyl phosphate"
+   },
+   "drug_loaded": true,
+   "note": "p-nitrophenyl phosphate confined in bulk cubic phase",
+   "src": "Table 2; Section 3.3.2 text"
+  },
+  {
+   "label": "Phyt/15% SS",
+   "comp": {
+    "sucrose stearate": 15
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "31 µL containing 5 × 10−3 M p-nitrophenyl phosphate"
+   },
+   "drug_loaded": true,
+   "note": "p-nitrophenyl phosphate confined in bulk cubic phase",
+   "src": "Table 2; Section 3.3.2 text"
+  },
+  {
+   "label": "Phyt_AP",
+   "comp": {
+    "sucrose stearate": 0
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "16 U/mL alkaline phosphatase solution (theoretical 0.2 U/mL in 2.5 mL)"
+   },
+   "drug_loaded": true,
+   "note": "Alkaline phosphatase confined in bulk cubic phase",
+   "src": "Section 2.4 text; Section 3.3.2 text"
+  },
+  {
+   "label": "Phyt/5% SS_AP",
+   "comp": {
+    "sucrose stearate": 5
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "16 U/mL alkaline phosphatase solution (theoretical 0.2 U/mL in 2.5 mL)"
+   },
+   "drug_loaded": true,
+   "note": "Alkaline phosphatase confined in bulk cubic phase",
+   "src": "Section 2.4 text; Section 3.3.2 text"
+  },
+  {
+   "label": "Phyt/10% SS_AP",
+   "comp": {
+    "sucrose stearate": 10
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "16 U/mL alkaline phosphatase solution (theoretical 0.2 U/mL in 2.5 mL)"
+   },
+   "drug_loaded": true,
+   "note": "Alkaline phosphatase confined in bulk cubic phase",
+   "src": "Section 2.4 text; Section 3.3.2 text"
+  },
+  {
+   "label": "Phyt/15% SS_AP",
+   "comp": {
+    "sucrose stearate": 15
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "16 U/mL alkaline phosphatase solution (theoretical 0.2 U/mL in 2.5 mL)"
+   },
+   "drug_loaded": true,
+   "note": "Alkaline phosphatase confined in bulk cubic phase",
+   "src": "Section 2.4 text; Section 3.3.2 text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "0% SS",
+   "state": "excess water (reported from ref [37])",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 6.6,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "0% SS",
+   "state": "excess water (reported from ref [37])",
+   "temp_raw": "30 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 6.5,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "0% SS",
+   "state": "excess water (reported from ref [37])",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 6.4,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "0% SS",
+   "state": "excess water (reported from ref [37])",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 6.3,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "0% SS",
+   "state": "excess water (reported from ref [37])",
+   "temp_raw": "45 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 4.8,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "0% SS",
+   "state": "excess water (reported from ref [37])",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 4.0,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "5% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 7.2,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "5% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "30 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 7.0,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "5% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 6.7,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "5% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 6.6,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "5% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "45 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 6.6,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "5% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 6.4,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "10% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 7.5,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "10% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "30 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 7.2,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "10% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 7.1,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "10% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 6.9,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "10% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "45 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 6.7,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "10% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 6.6,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "15% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 10.5,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "15% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "30 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 10.3,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "15% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 9.9,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "15% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 7.4,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "15% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "45 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 7.1,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "15% SS",
+   "state": "excess water (16 μL Milli-Q water per 30 mg Phyt, ≥12 h equilibration)",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 7.0,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "Phyt",
+   "state": "hydrated with substrate in TRIS pH 7.5 (structure unchanged vs blank)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.3 text (SI Fig S1)"
+  },
+  {
+   "label": "Phyt/5% SS",
+   "state": "hydrated with substrate in TRIS pH 7.5 (structure unchanged vs blank)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.3 text (SI Fig S1)"
+  },
+  {
+   "label": "Phyt/10% SS",
+   "state": "hydrated with substrate in TRIS pH 7.5 (structure unchanged vs blank)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.3 text (SI Fig S1)"
+  },
+  {
+   "label": "Phyt/15% SS",
+   "state": "hydrated with substrate in TRIS pH 7.5 (structure unchanged vs blank)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.3 text (SI Fig S1)"
+  },
+  {
+   "label": "Phyt_AP",
+   "state": "hydrated with AP in TRIS pH 7.5 (structure unchanged vs blank)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.4 text (SI)"
+  },
+  {
+   "label": "Phyt/5% SS_AP",
+   "state": "hydrated with AP in TRIS pH 7.5 (structure unchanged vs blank)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.4 text (SI)"
+  },
+  {
+   "label": "Phyt/10% SS_AP",
+   "state": "hydrated with AP in TRIS pH 7.5 (structure unchanged vs blank)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.4 text (SI)"
+  },
+  {
+   "label": "Phyt/15% SS_AP",
+   "state": "hydrated with AP in TRIS pH 7.5 (structure unchanged vs blank)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.4 text (SI)"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "R1_substrate_confinement",
+   "labels": [
+    "Phyt",
+    "Phyt/5% SS",
+    "Phyt/10% SS",
+    "Phyt/15% SS"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "bulk cubic phase in plastic ring at top of cuvette",
+   "medium": "0.2 U/mL alkaline phosphatase in TRIS buffer",
+   "medium_ph": 7.5,
+   "volume_ml": 2.5,
+   "temp_c": 25,
+   "agitation": "magnetic cuvette stir bar",
+   "replacement": "none (continuous in situ UV-vis monitoring)",
+   "duration_raw": "4 h (Fig 3b,d) and 6 days (Fig 3c)",
+   "sampling_raw": "in situ UV-vis at 400 nm (p-nitrophenol) and 310 nm (p-nitrophenyl phosphate)",
+   "figure": "Fig 3b, Fig 3c, Fig 3d, Fig 5b",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "Phyt",
+     "model": "initial enzymatic conversion rate (release-limited)",
+     "params": "rate = 3.78 × 10−4 ± 3 × 10−6 mmol/min; max UV absorbance at 3 days",
+     "src": "Table 2; Section 2.3 text"
+    },
+    {
+     "label": "Phyt/5% SS",
+     "model": "initial enzymatic conversion rate (release-limited)",
+     "params": "rate = 5.30 × 10−4 ± 1 × 10−5 mmol/min",
+     "src": "Table 2"
+    },
+    {
+     "label": "Phyt/10% SS",
+     "model": "initial enzymatic conversion rate (release-limited)",
+     "params": "rate = 5.5 × 10−4 ± 1 × 10−5 mmol/min",
+     "src": "Table 2"
+    },
+    {
+     "label": "Phyt/15% SS",
+     "model": "initial enzymatic conversion rate (release-limited)",
+     "params": "rate = 8.56 × 10−4 ± 3 × 10−6 mmol/min; max UV absorbance at 2 days",
+     "src": "Table 2; Section 2.3 text"
+    }
+   ]
+  },
+  {
+   "test": "R2_enzyme_confinement",
+   "labels": [
+    "Phyt_AP",
+    "Phyt/5% SS_AP",
+    "Phyt/10% SS_AP",
+    "Phyt/15% SS_AP"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "bulk cubic phase in plastic ring at top of cuvette",
+   "medium": "6 × 10−5 M p-nitrophenyl phosphate in TRIS buffer",
+   "medium_ph": 7.5,
+   "volume_ml": 2.5,
+   "temp_c": 25,
+   "agitation": "magnetic cuvette stir bar",
+   "replacement": "buffer replaced once with fresh 6 × 10−5 M substrate solution before step 2",
+   "duration_raw": "90 min in text (30 min in Fig 4b), then 250 min in fresh buffer (Fig 4c)",
+   "sampling_raw": "in situ UV-vis at 400 nm (p-nitrophenol)",
+   "figure": "Fig 4b, Fig 4c, Fig 4d, Fig 5b",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "Phyt_AP",
+     "model": "step 1 enzymatic kinetics",
+     "params": "monotonous curve, no lag time",
+     "src": "Section 2.4 text"
+    },
+    {
+     "label": "Phyt/5% SS_AP",
+     "model": "two-stage enzymatic kinetics",
+     "params": "lag time ≈ 10 min",
+     "src": "Section 2.4 text"
+    },
+    {
+     "label": "Phyt/10% SS_AP",
+     "model": "two-stage enzymatic kinetics",
+     "params": "lag time = 7–8 min",
+     "src": "Section 2.4 text"
+    },
+    {
+     "label": "Phyt/15% SS_AP",
+     "model": "two-stage enzymatic kinetics",
+     "params": "lag time = 5 min",
+     "src": "Section 2.4 text"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 1a–c: SAXS profiles of 5%, 10%, 15% w/w SS mesophases at 25–50 °C (6 curves per panel)",
+  "Fig 3b: p-nitrophenol UV-vis absorbance at 400 nm (confined substrate) for 4 formulations over 4 h",
+  "Fig 3c: p-nitrophenol UV-vis absorbance at 400 nm (confined substrate) for 4 formulations over 6 days",
+  "Fig 3d: p-nitrophenyl phosphate UV-vis absorbance at 310 nm (substrate release) for 4 formulations over 4 h",
+  "Fig 4b: p-nitrophenol UV-vis absorbance at 400 nm (confined AP, step 1) for 4 formulations over 30 min",
+  "Fig 4c: p-nitrophenol UV-vis absorbance at 400 nm (confined AP, step 2 after buffer replacement) for 4 formulations over 250 min",
+  "Fig 4d: p-nitrophenol UV-vis absorbance at 400 nm after Triton X-100 disruption (residual AP control) for 4 formulations",
+  "Fig 5b: enzymatic reaction rates vs channel size (nm) for confined substrate (4 points) and confined AP (4 points)"
+ ],
+ "flags": [
+  "Labels '0% SS'..'15% SS' (Table 1) are blank; 'Phyt'..'Phyt/15% SS' (Table 2) are substrate-loaded; '*_AP' created for AP-loaded",
+  "Table 2 rate unit 'mmol/min' is likely a typo for 'μmol/min' (cuvette has 0.15 μmol substrate; text Vmax is 7.9e-2 μmol/min)",
+  "Free-substrate control ('No mesophase', Table 2): rate 1.18 × 10−2 ± 6 × 10−5 mmol/min; KM = 0.034 mM, Vmax = 7.9 × 10−2 μmol/min",
+  "Table 1 also reports water channel diameters dw (1.2–3.6 nm) and d SDs (±0.1–0.2 nm); 0% SS d from ref [37]",
+  "Discrepancy: 0% SS dw at 25 °C is 2.2 nm in Section 2.1 vs 2.3 ± 0.1 nm in Table 1",
+  "Discrepancy: AP confinement step 1 duration is 90 min in Section 2.4 text vs 30 min in Fig 4b caption",
+  "Release is monitored via UV-vis absorbance (310 and 400 nm) rather than cumulative % released; reaction temp 25 °C stated in Section 2.2"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1+prompt_v1_phase_addendum.md"
+}

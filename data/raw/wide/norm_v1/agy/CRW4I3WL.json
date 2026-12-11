@@ -1,0 +1,776 @@
+{
+ "study_id": "CRW4I3WL",
+ "formulations": [
+  {
+   "label": "Run 1",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 1.59,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 21.94,
+   "notes": "Based on 1 g (1000 mg) LLC vehicle mixed via double-sided syringe with 50 mg risperidone in 200 μL NMP (205.6 mg at density 1.028 g/mL; total precursor 1255.6 mg, vehicle fraction 0.7964; matches 5 mg risperidone per 100 mg vehicle in Section 2.7). TA is 0% w/w in vehicle (absent). Missing 78.05 wt% (98% of vehicle) consists of PC (canonical: PC), SMO (canonical: Span80), and an unreported amount of vehicle NMP mixed into the LLC prior to drug addition (Section 2.2; constituent ratios deferred to Supplementary Table S2, not in article), plus PC:SMO = 60 is ambiguously defined across the text."
+  },
+  {
+   "label": "Run 2",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 0.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.98,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 25.13,
+   "notes": "Center-point replicate (identical composition to Runs 3, 7, 8, 11). Based on 1000 mg LLC vehicle + 200 μL NMP (205.6 mg at 1.028 g/mL) + 50 mg risperidone = 1255.6 mg total precursor (vehicle scaled by 0.7964); TA defined in article as tocopherol acetate. Missing 74.86 wt% (94% of vehicle) consists of PC, SMO (Span80), and unreported vehicle NMP (Section 2.2; Supplementary Table S2 not in article), with PC:SMO = 50."
+  },
+  {
+   "label": "Run 4",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 0.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 7.96,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 29.11,
+   "notes": "Based on 1000 mg LLC vehicle + 200 μL NMP (205.6 mg at 1.028 g/mL) + 50 mg risperidone = 1255.6 mg total precursor (vehicle scaled by 0.7964); TA = tocopherol acetate. Missing 70.88 wt% (89% of vehicle) consists of PC, SMO (Span80), and unreported vehicle NMP (Section 2.2; Supplementary Table S2 not in article), with PC:SMO = 50."
+  },
+  {
+   "label": "Run 5",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 1.59,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 7.96,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 29.9,
+   "notes": "Based on 1000 mg LLC vehicle + 200 μL NMP (205.6 mg at 1.028 g/mL) + 50 mg risperidone = 1255.6 mg total precursor (vehicle scaled by 0.7964); TA = tocopherol acetate. Missing 70.09 wt% (88% of vehicle) consists of PC, SMO (Span80), and unreported vehicle NMP (Section 2.2; Supplementary Table S2 not in article), with PC:SMO = 40."
+  },
+  {
+   "label": "Run 6",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 0.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.98,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 25.13,
+   "notes": "Based on 1000 mg LLC vehicle + 200 μL NMP (205.6 mg at 1.028 g/mL) + 50 mg risperidone = 1255.6 mg total precursor (vehicle scaled by 0.7964); TA = tocopherol acetate. Missing 74.86 wt% (94% of vehicle) consists of PC, SMO (Span80), and unreported vehicle NMP (Section 2.2; Supplementary Table S2 not in article), with PC:SMO = 60."
+  },
+  {
+   "label": "Run 9",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 0.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.98,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 25.13,
+   "notes": "Based on 1000 mg LLC vehicle + 200 μL NMP (205.6 mg at 1.028 g/mL) + 50 mg risperidone = 1255.6 mg total precursor (vehicle scaled by 0.7964); TA = tocopherol acetate. Missing 74.86 wt% (94% of vehicle) consists of PC, SMO (Span80), and unreported vehicle NMP (Section 2.2; Supplementary Table S2 not in article), with PC:SMO = 40."
+  },
+  {
+   "label": "Run 10",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 0.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 21.15,
+   "notes": "Based on 1000 mg LLC vehicle + 200 μL NMP (205.6 mg at 1.028 g/mL) + 50 mg risperidone = 1255.6 mg total precursor (vehicle scaled by 0.7964). TA is 0% w/w in vehicle (absent). Missing 78.85 wt% (99% of vehicle) consists of PC, SMO (Span80), and unreported vehicle NMP (Section 2.2; Supplementary Table S2 not in article), with PC:SMO = 50."
+  },
+  {
+   "label": "Run 12",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.98,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 24.33,
+   "notes": "Based on 1000 mg LLC vehicle + 200 μL NMP (205.6 mg at 1.028 g/mL) + 50 mg risperidone = 1255.6 mg total precursor (vehicle scaled by 0.7964); TA = tocopherol acetate. Tween 80 is 0% w/w in vehicle (absent). Missing 75.66 wt% (95% of vehicle) consists of PC, SMO (Span80), and unreported vehicle NMP (Section 2.2; Supplementary Table S2 not in article), with PC:SMO = 50."
+  },
+  {
+   "label": "Run 13",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 20.35,
+   "notes": "Based on 1000 mg LLC vehicle + 200 μL NMP (205.6 mg at 1.028 g/mL) + 50 mg risperidone = 1255.6 mg total precursor (vehicle scaled by 0.7964). Both Tween 80 and TA are 0% w/w in vehicle (absent). Missing 79.64 wt% (100% of vehicle) consists of PC, SMO (Span80), and unreported vehicle NMP (Section 2.2; Supplementary Table S2 not in article), with PC:SMO = 40."
+  },
+  {
+   "label": "Run 14",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 7.96,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 28.31,
+   "notes": "Based on 1000 mg LLC vehicle + 200 μL NMP (205.6 mg at 1.028 g/mL) + 50 mg risperidone = 1255.6 mg total precursor (vehicle scaled by 0.7964); TA = tocopherol acetate. Tween 80 is 0% w/w in vehicle (absent). Missing 71.68 wt% (90% of vehicle) consists of PC, SMO (Span80), and unreported vehicle NMP (Section 2.2; Supplementary Table S2 not in article), with PC:SMO = 60."
+  },
+  {
+   "label": "Run 15",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 1.59,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.98,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 25.92,
+   "notes": "Based on 1000 mg LLC vehicle + 200 μL NMP (205.6 mg at 1.028 g/mL) + 50 mg risperidone = 1255.6 mg total precursor (vehicle scaled by 0.7964); TA = tocopherol acetate. Missing 74.07 wt% (93% of vehicle) consists of PC, SMO (Span80), and unreported vehicle NMP (Section 2.2; Supplementary Table S2 not in article), with PC:SMO = 50."
+  },
+  {
+   "label": "Optimal LLC-risperidone",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 0.65,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 2.87,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 23.87,
+   "notes": "Optimal vehicle has Tween 80 = 0.82% w/w, TA (tocopherol acetate) = 3.6% w/w, and PC:SMO = 58.6% (Abstract, Section 3.1). Based on 1000 mg LLC vehicle (Section 2.14) + 200 μL NMP (205.6 mg at 1.028 g/mL) + 50 mg risperidone = 1255.6 mg total precursor (vehicle scaled by 0.7964). Missing 76.12 wt% (95.58% of vehicle) consists of PC, SMO (Span80), and unreported vehicle NMP (Section 2.2; Supplementary Table S2 not in article). Residual precursor moisture measured by Karl Fischer (1.59 ± 0.2% w/w, Section 3.3) is analytical trace water rather than an added ingredient."
+  },
+  {
+   "label": "Optimal LLC without the drug",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 0.82,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.6,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 4.42,
+   "notes": "Drug-free optimal LLC vehicle used as blank control in cytotoxicity (Section 2.10) and rabbit PK/histopathology Group II (Section 2.12). Tween 80 (0.82% w/w) and TA (tocopherol acetate, 3.6% w/w) are inferred from the optimal vehicle composition stated in the Abstract and Section 3.1. Missing 95.58 wt% consists of PC, SMO (Span80) at PC:SMO = 58.6%, and an unspecified amount of NMP in the blank vehicle (Supplementary Table S2 not in article; also unspecified whether blank 200 μL NMP was mixed in to match the drug premix)."
+  },
+  {
+   "label": "Run 3",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 0.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.98,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 25.13,
+   "notes": "Center-point replicate (identical composition to Runs 2, 7, 8, 11). Based on 1000 mg LLC vehicle + 200 μL NMP (205.6 mg at 1.028 g/mL) + 50 mg risperidone = 1255.6 mg total precursor (vehicle scaled by 0.7964); TA = tocopherol acetate. Missing 74.86 wt% (94% of vehicle) consists of PC, SMO (Span80), and unreported vehicle NMP (Section 2.2; Supplementary Table S2 not in article), with PC:SMO = 50."
+  },
+  {
+   "label": "Run 7",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 0.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.98,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 25.13,
+   "notes": "Center-point replicate (identical composition to Runs 2, 3, 8, 11). Based on 1000 mg LLC vehicle + 200 μL NMP (205.6 mg at 1.028 g/mL) + 50 mg risperidone = 1255.6 mg total precursor (vehicle scaled by 0.7964); TA = tocopherol acetate. Missing 74.86 wt% (94% of vehicle) consists of PC, SMO (Span80), and unreported vehicle NMP (Section 2.2; Supplementary Table S2 not in article), with PC:SMO = 50."
+  },
+  {
+   "label": "Run 8",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 0.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.98,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 25.13,
+   "notes": "Center-point replicate (identical composition to Runs 2, 3, 7, 11). Based on 1000 mg LLC vehicle + 200 μL NMP (205.6 mg at 1.028 g/mL) + 50 mg risperidone = 1255.6 mg total precursor (vehicle scaled by 0.7964); TA = tocopherol acetate. Missing 74.86 wt% (94% of vehicle) consists of PC, SMO (Span80), and unreported vehicle NMP (Section 2.2; Supplementary Table S2 not in article), with PC:SMO = 50."
+  },
+  {
+   "label": "Run 11",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 0.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.98,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.37,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "risperidone",
+     "wt_pct": 3.98,
+     "raw": "50 mg risperidone in 200 μL NMP per 1 g vehicle",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 25.13,
+   "notes": "Center-point replicate (identical composition to Runs 2, 3, 7, 8). Based on 1000 mg LLC vehicle + 200 μL NMP (205.6 mg at 1.028 g/mL) + 50 mg risperidone = 1255.6 mg total precursor (vehicle scaled by 0.7964); TA = tocopherol acetate. Missing 74.86 wt% (94% of vehicle) consists of PC, SMO (Span80), and unreported vehicle NMP (Section 2.2; Supplementary Table S2 not in article), with PC:SMO = 50."
+  },
+  {
+   "label": "Risperdal CONSTA®",
+   "state": "suspension",
+   "complete": false,
+   "components": [],
+   "drugs": [],
+   "sum_wt_pct": 0.0,
+   "notes": "Commercial risperidone sustained-release microsphere product (Janssen Pharmaceutical Co.). Article does not report its polymer/excipient composition, drug loading wt%, reconstitution diluent volume, or whether dry microspheres or reconstituted suspension were placed in the dialysis bag (Section 2.7); only the 25 mg risperidone IM dose in rabbits is stated (Section 2.12)."
+  }
+ ],
+ "doses": [
+  {
+   "test": "Risperidone formulation screening",
+   "label": "Run 1",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Risperidone formulation screening",
+   "label": "Run 2",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Risperidone formulation screening",
+   "label": "Run 4",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Risperidone formulation screening",
+   "label": "Run 5",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Risperidone formulation screening",
+   "label": "Run 6",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Risperidone formulation screening",
+   "label": "Run 9",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Risperidone formulation screening",
+   "label": "Run 10",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Risperidone formulation screening",
+   "label": "Run 12",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Risperidone formulation screening",
+   "label": "Run 13",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Risperidone formulation screening",
+   "label": "Run 14",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Risperidone formulation screening",
+   "label": "Run 15",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Risperidone formulation screening",
+   "label": "Run 3",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Risperidone formulation screening",
+   "label": "Run 7",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Risperidone formulation screening",
+   "label": "Run 8",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Risperidone formulation screening",
+   "label": "Run 11",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Optimized LLC and marketed microsphere comparison",
+   "label": "Optimal LLC-risperidone",
+   "dose_mg": 5.0,
+   "sample_amount": "5 mg risperidone in 100 mg vehicle",
+   "area_cm2": null,
+   "how": "reported directly as 5 mg risperidone",
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Optimized LLC and marketed microsphere comparison",
+   "label": "Risperdal CONSTA®",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": null,
+   "how": null,
+   "evidence": "The LLC formulations (15 runs) containing 5 mg risperidone in 100 mg vehicle, as well as Risperdal CONSTA® were introduced into 12 kDa dialysis bags"
+  },
+  {
+   "test": "Release after accelerated storage of separate prefilled syringes",
+   "label": "Optimal LLC-risperidone",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": null,
+   "how": null,
+   "evidence": "Optimized LLC (1 g) and risperidone (50 mg) were sterilized by filtration (0.22 µm) and kept at the accelerated condition (75 ± 5 % humidity, 40 ± 2 °C) in separate pre-filled syringes... The sustained-release potential of the final formulation (LLC- risperidone) was also investigated in vitro using a coupling syringe"
+  }
+ ],
+ "flags": [
+  "Unreported vehicle NMP and missing Supplementary Table S2: Section 2.2 states that the 15 LLC vehicles were prepared by mixing PC, SMO, Tween 80, TA, and NMP at 60 °C prior to filtration, and then mixed with a separate solution of 50 mg risperidone in 200 μL NMP via a double-sided syringe; Section 3.1 refers to Supplementary Table S2 for the constituent ratios, which is not included in the article text. The NMP wt% reported here (16.37%) accounts only for the 200 μL drug premix (density 1.028 g/mL).",
+  "Ambiguous PC:SMO definition: Table 1/2 report PC:SMO = 40, 50, 60 (optimal 58.6%), referred to variously in the text as 'PC to SMO ratio of 58.6%', 'PC: oil ratio ... 40%', and '60% of PC was considered the optimal amount of lipid ... optimal PC ratio seems to range from 50 to 60%'; without Supplementary Table S2 and the vehicle NMP content, individual PC and SMO wt% values cannot be determined.",
+  "Batch mass pairing across sections: Combining 1 g LLC vehicle (Section 2.14, consistent with 5 mg risperidone per 100 mg vehicle in Section 2.7) with 50 mg risperidone + 200 μL NMP (205.6 mg, Section 2.2) gives 1255.6 mg total precursor; if '100 mg vehicle' in Section 2.7 instead included the premix NMP, total batch mass would be 1050 mg.",
+  "Abbreviation notes: TA is defined by the article as tocopherol acetate (mapped to vitamin_E_acetate, not triacetin); SMO is written as 'sorbitol monooleate' in Abstract/Abbreviations, defined as 'sorbitan monooleate (SMO, Span80)' in Section 1, and redundantly listed alongside Span 80 in Section 4 (mapped to Span80).",
+  "In vitro release doses not stated for Risperdal CONSTA® in Section 2.7 (only 25 mg in vivo IM dose in Section 2.12 is reported) or for the stability release aliquot in Section 2.14 (1 g LLC and 50 mg risperidone were stored and mixed, but whether a 5 mg / 100 mg vehicle aliquot per Section 2.7 or the entire syringe was tested is not specified)."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

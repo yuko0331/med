@@ -1,0 +1,616 @@
+{
+ "pmid": "29027137",
+ "pmcid": null,
+ "doi": "10.1208/s12249-017-0894-y",
+ "year": 2018,
+ "journal": "AAPS PharmSciTech",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "In situ forming cubic liquid crystalline gel precursor based on GMO for intra-articular injection"
+ },
+ "system": "GMO, ethanol (ET), propylene glycol (PG), water, and sodium hyaluronate (HA)",
+ "route": {
+  "intended": "intra-articular",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "sinomenine",
+   "salt_form": "hydrochloride",
+   "loading_raw": "3.75, 10.60, or 18.80 mg/g (0 mg/g in F10)",
+   "src": "Abstract; Table I; Results: Gelation"
+  }
+ ],
+ "comp_unit": "wt% (GMO, ethanol, propylene glycol, water; SMH and HA reported in mg/g)",
+ "formulations": [
+  {
+   "label": "F1",
+   "comp": {
+    "GMO": 45,
+    "ethanol": 12,
+    "propylene glycol": 18,
+    "water": 25
+   },
+   "extra": {
+    "sinomenine hydrochloride": "3.75 mg/g",
+    "sodium hyaluronate": "0.75 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Row 1 in Tables I-II; screened out (not injectable through 25-G needle)",
+   "src": "Table I"
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "GMO": 50,
+    "ethanol": 12,
+    "propylene glycol": 18,
+    "water": 20
+   },
+   "extra": {
+    "sinomenine hydrochloride": "3.75 mg/g",
+    "sodium hyaluronate": "0.75 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Row 2 in Tables I-II; preliminary screening",
+   "src": "Table I"
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "GMO": 55,
+    "ethanol": 12,
+    "propylene glycol": 18,
+    "water": 15
+   },
+   "extra": {
+    "sinomenine hydrochloride": "3.75 mg/g",
+    "sodium hyaluronate": "0.75 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Row 3 in Tables I-II; preliminary screening",
+   "src": "Table I"
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "GMO": 60,
+    "ethanol": 12,
+    "propylene glycol": 18,
+    "water": 10
+   },
+   "extra": {
+    "sinomenine hydrochloride": "3.75 mg/g",
+    "sodium hyaluronate": "0.75 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Row 4 in Tables I-II; preliminary screening",
+   "src": "Table I"
+  },
+  {
+   "label": "F5",
+   "comp": {
+    "GMO": 65,
+    "ethanol": 12,
+    "propylene glycol": 18,
+    "water": 5
+   },
+   "extra": {
+    "sinomenine hydrochloride": "3.75 mg/g",
+    "sodium hyaluronate": "0.75 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Row 5 in Tables I-II; preliminary screening",
+   "src": "Table I"
+  },
+  {
+   "label": "F6",
+   "comp": {
+    "GMO": 55,
+    "ethanol": 8,
+    "propylene glycol": 12,
+    "water": 25
+   },
+   "extra": {
+    "sinomenine hydrochloride": "3.75 mg/g",
+    "sodium hyaluronate": "0.75 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Row 6 in Tables I-II; selected for SAXS, rheology, and release",
+   "src": "Table I"
+  },
+  {
+   "label": "F7",
+   "comp": {
+    "GMO": 55,
+    "ethanol": 10,
+    "propylene glycol": 15,
+    "water": 20
+   },
+   "extra": {
+    "sinomenine hydrochloride": "3.75 mg/g",
+    "sodium hyaluronate": "0.75 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Row 7 in Tables I-II; selected for SAXS, rheology, and release",
+   "src": "Table I"
+  },
+  {
+   "label": "F8",
+   "comp": {
+    "GMO": 55,
+    "ethanol": 10,
+    "propylene glycol": 15,
+    "water": 20
+   },
+   "extra": {
+    "sinomenine hydrochloride": "18.80 mg/g",
+    "sodium hyaluronate": "0.75 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Row 8 in Tables I-II; screened out (not injectable through 25-G needle)",
+   "src": "Table I"
+  },
+  {
+   "label": "F9",
+   "comp": {
+    "GMO": 55,
+    "ethanol": 10,
+    "propylene glycol": 15,
+    "water": 20
+   },
+   "extra": {
+    "sinomenine hydrochloride": "10.60 mg/g",
+    "sodium hyaluronate": "0.75 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Row 9 in Tables I-II; selected optimal formulation",
+   "src": "Table I"
+  },
+  {
+   "label": "F10",
+   "comp": {
+    "GMO": 55,
+    "ethanol": 10,
+    "propylene glycol": 15,
+    "water": 20
+   },
+   "extra": {
+    "sinomenine hydrochloride": "0 mg/g",
+    "sodium hyaluronate": "0.75 mg/g"
+   },
+   "drug_loaded": false,
+   "note": "Row 10 in Tables I-II; drug-free formulation",
+   "src": "Table I"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F6",
+   "state": "precursor before excess water",
+   "temp_raw": "ambient temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation and PLM",
+   "src": "Methods: Visual Observation, PLM; Results: PLM"
+  },
+  {
+   "label": "F7",
+   "state": "precursor before excess water",
+   "temp_raw": "ambient temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation and PLM",
+   "src": "Methods: Visual Observation, PLM; Results: PLM"
+  },
+  {
+   "label": "F9",
+   "state": "precursor before excess water",
+   "temp_raw": "ambient temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation and PLM",
+   "src": "Methods: Visual Observation, PLM; Results: PLM"
+  },
+  {
+   "label": "F6",
+   "state": "gel in excess water",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 65.78,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS and PLM",
+   "src": "Methods: SAXS; Results: PLM, SAXS"
+  },
+  {
+   "label": "F7",
+   "state": "gel in excess water",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 67.45,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS and PLM",
+   "src": "Methods: SAXS; Results: PLM, SAXS"
+  },
+  {
+   "label": "F9",
+   "state": "gel in excess water",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 77.63,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS and PLM",
+   "src": "Methods: SAXS; Results: PLM, SAXS"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Not injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25-G needle, room temperature",
+   "src": "Table II; Methods: Evaluation of Syringeability"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25-G needle, room temperature",
+   "src": "Table II; Methods: Evaluation of Syringeability"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25-G needle, room temperature",
+   "src": "Table II; Methods: Evaluation of Syringeability"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25-G needle, room temperature",
+   "src": "Table II; Methods: Evaluation of Syringeability"
+  },
+  {
+   "label": "F5",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25-G needle, room temperature",
+   "src": "Table II; Methods: Evaluation of Syringeability"
+  },
+  {
+   "label": "F6",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25-G needle, room temperature",
+   "src": "Table II; Methods: Evaluation of Syringeability"
+  },
+  {
+   "label": "F7",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25-G needle, room temperature",
+   "src": "Table II; Methods: Evaluation of Syringeability"
+  },
+  {
+   "label": "F8",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Not injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25-G needle, room temperature",
+   "src": "Table II; Methods: Evaluation of Syringeability"
+  },
+  {
+   "label": "F9",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25-G needle, room temperature",
+   "src": "Table II; Methods: Evaluation of Syringeability"
+  },
+  {
+   "label": "F10",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25-G needle, room temperature",
+   "src": "Table II; Methods: Evaluation of Syringeability"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 9.87,
+   "sd": 1.03,
+   "unit": "s",
+   "cond": "1 g sample at 37°C, magnetic stirring 30 rpm, 10 μL water increments",
+   "src": "Table II"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 10.8,
+   "sd": 0.51,
+   "unit": "s",
+   "cond": "1 g sample at 37°C, magnetic stirring 30 rpm, 10 μL water increments",
+   "src": "Table II"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 9.07,
+   "sd": 1.36,
+   "unit": "s",
+   "cond": "1 g sample at 37°C, magnetic stirring 30 rpm, 10 μL water increments",
+   "src": "Table II"
+  },
+  {
+   "label": "F5",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 8.57,
+   "sd": 1.69,
+   "unit": "s",
+   "cond": "1 g sample at 37°C, magnetic stirring 30 rpm, 10 μL water increments",
+   "src": "Table II"
+  },
+  {
+   "label": "F6",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 8.4,
+   "sd": 0.62,
+   "unit": "s",
+   "cond": "1 g sample at 37°C, magnetic stirring 30 rpm, 10 μL water increments",
+   "src": "Table II"
+  },
+  {
+   "label": "F7",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 4.13,
+   "sd": 0.81,
+   "unit": "s",
+   "cond": "1 g sample at 37°C, magnetic stirring 30 rpm, 10 μL water increments",
+   "src": "Table II"
+  },
+  {
+   "label": "F8",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 8.84,
+   "sd": 0.76,
+   "unit": "s",
+   "cond": "1 g sample at 37°C, magnetic stirring 30 rpm, 10 μL water increments",
+   "src": "Table II"
+  },
+  {
+   "label": "F9",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 6.7,
+   "sd": 1.93,
+   "unit": "s",
+   "cond": "1 g sample at 37°C, magnetic stirring 30 rpm, 10 μL water increments",
+   "src": "Table II"
+  },
+  {
+   "label": "F10",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 4.03,
+   "sd": 1.05,
+   "unit": "s",
+   "cond": "1 g sample at 37°C, magnetic stirring 30 rpm, 10 μL water increments",
+   "src": "Table II"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.58,
+   "sd": 0.31,
+   "unit": "mL",
+   "cond": "Minimum water volume for gelation (Vmin), 1 g sample, 37°C, 30 rpm",
+   "src": "Table II"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "other",
+   "value": 1.0,
+   "sd": 0.54,
+   "unit": "mL",
+   "cond": "Minimum water volume for gelation (Vmin), 1 g sample, 37°C, 30 rpm",
+   "src": "Table II"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "other",
+   "value": 1.63,
+   "sd": 0.32,
+   "unit": "mL",
+   "cond": "Minimum water volume for gelation (Vmin), 1 g sample, 37°C, 30 rpm",
+   "src": "Table II"
+  },
+  {
+   "label": "F5",
+   "sample": "precursor",
+   "test": "other",
+   "value": 1.79,
+   "sd": 0.2,
+   "unit": "mL",
+   "cond": "Minimum water volume for gelation (Vmin), 1 g sample, 37°C, 30 rpm",
+   "src": "Table II"
+  },
+  {
+   "label": "F6",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.79,
+   "sd": 0.17,
+   "unit": "mL",
+   "cond": "Minimum water volume for gelation (Vmin), 1 g sample, 37°C, 30 rpm",
+   "src": "Table II"
+  },
+  {
+   "label": "F7",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.73,
+   "sd": 0.33,
+   "unit": "mL",
+   "cond": "Minimum water volume for gelation (Vmin), 1 g sample, 37°C, 30 rpm",
+   "src": "Table II"
+  },
+  {
+   "label": "F8",
+   "sample": "precursor",
+   "test": "other",
+   "value": 1.56,
+   "sd": 0.45,
+   "unit": "mL",
+   "cond": "Minimum water volume for gelation (Vmin), 1 g sample, 37°C, 30 rpm",
+   "src": "Table II"
+  },
+  {
+   "label": "F9",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.97,
+   "sd": 0.15,
+   "unit": "mL",
+   "cond": "Minimum water volume for gelation (Vmin), 1 g sample, 37°C, 30 rpm",
+   "src": "Table II"
+  },
+  {
+   "label": "F10",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.68,
+   "sd": 0.28,
+   "unit": "mL",
+   "cond": "Minimum water volume for gelation (Vmin), 1 g sample, 37°C, 30 rpm",
+   "src": "Table II"
+  },
+  {
+   "label": "F6",
+   "sample": "gel",
+   "test": "other",
+   "value": "≈ 1",
+   "sd": null,
+   "unit": "rad s−1",
+   "cond": "G'/G'' crossover angular frequency at 37°C (G'' > G' below, G' > G'' above)",
+   "src": "Results: Rheological Investigation; Fig. III"
+  },
+  {
+   "label": "F7",
+   "sample": "gel",
+   "test": "other",
+   "value": "≈ 1",
+   "sd": null,
+   "unit": "rad s−1",
+   "cond": "G'/G'' crossover angular frequency at 37°C (G'' > G' below, G' > G'' above)",
+   "src": "Results: Rheological Investigation; Fig. III"
+  },
+  {
+   "label": "F9",
+   "sample": "gel",
+   "test": "other",
+   "value": "≈ 1",
+   "sd": null,
+   "unit": "rad s−1",
+   "cond": "G'/G'' crossover angular frequency at 37°C (G'' > G' below, G' > G'' above)",
+   "src": "Results: Rheological Investigation; Fig. III"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "F6",
+    "F7",
+    "F9"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 12,
+   "sample": "1 g formulation in 6 cm dialysis tube",
+   "medium": "phosphate buffer",
+   "medium_ph": 7.4,
+   "volume_ml": 10,
+   "temp_c": 37,
+   "agitation": "shaken continuously at 100 rpm",
+   "replacement": "replaced with fresh medium (aliquot volume not stated)",
+   "duration_raw": "216 h",
+   "sampling_raw": "0.5, 1, 2, 6, 12, 24, 36, 48, 72, 96, 120, 144, 168, 192, and 216 h",
+   "figure": "Fig. IV",
+   "points": [],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig. II: flow curves (shear stress vs shear rate, 1-200 s-1) of gelled F6, F7, and F9 at 37°C",
+  "Fig. III: oscillatory frequency sweeps (G' and G'', 0.1-100 rad s-1) of gelled F6, F7, and F9 at 37°C",
+  "Fig. IV: in vitro cumulative release profiles of F6, F7, and F9 (3 curves) over 216 h"
+ ],
+ "flags": [
+  "Tables I-II list formulations as 1-10; text and Figs. II-IV refer to them as F1-F10.",
+  "Table I caption says wt%, but Sinomenine and HA columns are in mg/g while GMO, ET, PG, and water sum to 100%.",
+  "Table I column header says 'Sinomenine (mg/g)', whereas Materials and text state sinomenine hydrochloride (SMH) was used.",
+  "Contradiction for F9: Table I gives 10% ET, 15% PG (sum 100%), whereas p. 863 text states 8% ET, 12% PG (sum 95%).",
+  "Control free SMH solution in in vitro release was completely released (100%) within 1 h (not shown in Fig. IV).",
+  "Release similarity factors f2: F7 vs F6 = 67.02, F9 vs F7 = 40.54, F9 vs F6 = 46.96; sustained for 9 days.",
+  "Dialysis MWCO reported as 12,000 Da (recorded as 12 in mwco_kda)."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

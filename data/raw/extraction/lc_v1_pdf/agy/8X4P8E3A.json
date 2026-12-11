@@ -1,0 +1,1165 @@
+{
+ "pmid": "25325902",
+ "pmcid": null,
+ "doi": "10.1039/c4cp03635b",
+ "year": 2014,
+ "journal": "Phys. Chem. Chem. Phys.",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "mixed",
+  "reason": "Drug-free bulk hydrated LLC matrices and dispersed SA hexosomes with gold nanorods designed for NIR photothermal on-demand drug delivery; no drug release tested"
+ },
+ "system": "Hydrated PHYT, GMO, SA, ME, PHYT/GMO mixed with DOPC or lysoPC, and POPE/cholesterol LLCs with hydrophobized gold nanorods",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "mol% of lipid phase (pure single lipid = 100; binary base lipid balance, aqueous phase, and GNR in extra)",
+ "formulations": [
+  {
+   "label": "PHYT",
+   "comp": {
+    "PHYT": 100
+   },
+   "extra": {
+    "MilliQ water": "equal weight to lipid (1:1 w/w, 50% water)"
+   },
+   "drug_loaded": false,
+   "note": "Bulk non-dispersed phytantriol matrix; SAXS data reproduced from refs 18 and 19",
+   "src": "Materials and methods: Bulk non-dispersed systems; Fig 2A; Table 1"
+  },
+  {
+   "label": "PHYT-GNR",
+   "comp": {
+    "PHYT": 100
+   },
+   "extra": {
+    "GNR": "3 nM in lipid",
+    "MilliQ water": "equal weight to lipid (1:1 w/w, 50% water)"
+   },
+   "drug_loaded": false,
+   "note": "810 nm dodecanethiol-functionalised GNR; SAXS data reproduced from refs 18 and 19",
+   "src": "Materials and methods: Liquid crystalline formulation; Fig 2A; Fig 3A"
+  },
+  {
+   "label": "GMO",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "MilliQ water": "equal weight to lipid (1:1 w/w, 50% water)"
+   },
+   "drug_loaded": false,
+   "note": "Bulk non-dispersed Rylo MG90 (>95% w/w glycerol monooleate) matrix",
+   "src": "Materials and methods: Bulk non-dispersed systems; Fig 2B; Table 1"
+  },
+  {
+   "label": "GMO-GNR",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "GNR": "3 nM in lipid",
+    "MilliQ water": "equal weight to lipid (1:1 w/w, 50% water)"
+   },
+   "drug_loaded": false,
+   "note": "Bulk GMO hybrid matrix with 810 nm hydrophobized GNR",
+   "src": "Materials and methods: Liquid crystalline formulation; Fig 2B; Fig 3B"
+  },
+  {
+   "label": "SA",
+   "comp": {
+    "SA": 100
+   },
+   "extra": {
+    "MilliQ water": "equal weight to lipid (1:1 w/w, 50% water)"
+   },
+   "drug_loaded": false,
+   "note": "Bulk non-dispersed selachyl alcohol matrix",
+   "src": "Materials and methods: Bulk non-dispersed systems; Fig 2C; Table 1"
+  },
+  {
+   "label": "SA-GNR",
+   "comp": {
+    "SA": 100
+   },
+   "extra": {
+    "GNR": "3 nM in lipid",
+    "MilliQ water": "equal weight to lipid (1:1 w/w, 50% water)"
+   },
+   "drug_loaded": false,
+   "note": "Bulk selachyl alcohol hybrid matrix with 810 nm hydrophobized GNR",
+   "src": "Materials and methods: Liquid crystalline formulation; Fig 2C; Fig 3C; Fig 7A-B"
+  },
+  {
+   "label": "ME",
+   "comp": {
+    "ME": 100
+   },
+   "extra": {
+    "MilliQ water": "equal weight to lipid (1:1 w/w, 50% water)"
+   },
+   "drug_loaded": false,
+   "note": "Bulk non-dispersed monoelaidin matrix",
+   "src": "Materials and methods: Bulk non-dispersed systems; Fig 2D; Table 1"
+  },
+  {
+   "label": "ME-GNR",
+   "comp": {
+    "ME": 100
+   },
+   "extra": {
+    "GNR": "3 nM in lipid",
+    "MilliQ water": "equal weight to lipid (1:1 w/w, 50% water)"
+   },
+   "drug_loaded": false,
+   "note": "Bulk monoelaidin hybrid matrix with 810 nm hydrophobized GNR",
+   "src": "Materials and methods: Liquid crystalline formulation; Fig 2D; Fig 3D"
+  },
+  {
+   "label": "SA_hexosomes",
+   "comp": {
+    "SA": 100
+   },
+   "extra": {
+    "SA amount": "0.2 g",
+    "1.0% w/v Pluronics F-127 solution": "2 mL"
+   },
+   "drug_loaded": false,
+   "note": "Dispersed selachyl alcohol hexosomes prepared by ultrasonication",
+   "src": "Materials and methods: Dispersed particulate systems"
+  },
+  {
+   "label": "SA-GNR_hexosomes",
+   "comp": {
+    "SA": 100
+   },
+   "extra": {
+    "SA amount": "0.2 g",
+    "GNR": "3 nM in lipid (0.3 nM in Fig 7C caption)",
+    "1.0% w/v Pluronics F-127 solution": "2 mL"
+   },
+   "drug_loaded": false,
+   "note": "Photoresponsive dispersed selachyl alcohol hexosomes with 810 nm GNR",
+   "src": "Materials and methods: Dispersed particulate systems; Fig 4; Fig 7C"
+  },
+  {
+   "label": "PHYT_DOPC9.8",
+   "comp": {
+    "DOPC": 9.8
+   },
+   "extra": {
+    "PHYT": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Bulk mixed lipid matrix equilibrated >48 h without heating",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Fig 9A"
+  },
+  {
+   "label": "PHYT_DOPC22.0",
+   "comp": {
+    "DOPC": 22.0
+   },
+   "extra": {
+    "PHYT": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Bulk mixed lipid matrix equilibrated >48 h without heating",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Fig 9A"
+  },
+  {
+   "label": "PHYT_DOPC43.3",
+   "comp": {
+    "DOPC": 43.3
+   },
+   "extra": {
+    "PHYT": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Bulk mixed lipid matrix exhibiting vesicle to V2D transition on heating",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Fig 9A"
+  },
+  {
+   "label": "PHYT44DOPC",
+   "comp": {
+    "DOPC": 44.4
+   },
+   "extra": {
+    "PHYT": "balance of binary lipid phase",
+    "GNR": "3 nM in lipid",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "44.4 mol% DOPC in PHYT with 810 nm GNR; photothermal SAXS in ESI",
+   "src": "Results: NIR-triggered photothermal La to V2D phase transitions"
+  },
+  {
+   "label": "PHYT_DOPC62.5",
+   "comp": {
+    "DOPC": 62.5
+   },
+   "extra": {
+    "PHYT": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Bulk mixed lipid matrix screened out (no V2D transition)",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Fig 9A"
+  },
+  {
+   "label": "GMO_DOPC5.4",
+   "comp": {
+    "DOPC": 5.4
+   },
+   "extra": {
+    "GMO": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Bulk mixed lipid matrix equilibrated >48 h without heating",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Fig 9B"
+  },
+  {
+   "label": "GMO_DOPC11.0",
+   "comp": {
+    "DOPC": 11.0
+   },
+   "extra": {
+    "GMO": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Bulk mixed lipid matrix equilibrated >48 h without heating",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Fig 9B"
+  },
+  {
+   "label": "GMO_DOPC45",
+   "comp": {
+    "DOPC": 45
+   },
+   "extra": {
+    "GMO": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Bulk mixed lipid matrix exhibiting vesicle to V2D transition at 85 °C",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Fig 9B"
+  },
+  {
+   "label": "lysoPC",
+   "comp": {
+    "lysoPC": 100
+   },
+   "extra": {
+    "MilliQ water": "1:1 w/w with lipid"
+   },
+   "drug_loaded": false,
+   "note": "Pure hydrated 1-oleoyl-2-hydroxy-sn-glycero-3-phosphocholine control",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10"
+  },
+  {
+   "label": "PHYT_lysoPC10.8",
+   "comp": {
+    "lysoPC": 10.8
+   },
+   "extra": {
+    "PHYT": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Screened out (did not show La to V2D transition)",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10A"
+  },
+  {
+   "label": "PHYT_lysoPC19.7",
+   "comp": {
+    "lysoPC": 19.7
+   },
+   "extra": {
+    "PHYT": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Screened out (did not show La to V2D transition)",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10A"
+  },
+  {
+   "label": "PHYT_lysoPC28.3",
+   "comp": {
+    "lysoPC": 28.3
+   },
+   "extra": {
+    "PHYT": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Screened out (remained La across temperature scan)",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10A"
+  },
+  {
+   "label": "PHYT_lysoPC39.1",
+   "comp": {
+    "lysoPC": 39.1
+   },
+   "extra": {
+    "PHYT": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Screened out and omitted from Fig 10A summary (remained La throughout)",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices"
+  },
+  {
+   "label": "PHYT_lysoPC58.5",
+   "comp": {
+    "lysoPC": 58.5
+   },
+   "extra": {
+    "PHYT": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Screened out and omitted from Fig 10A summary (remained La throughout)",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices"
+  },
+  {
+   "label": "GMO_lysoPC11.1",
+   "comp": {
+    "lysoPC": 11.1
+   },
+   "extra": {
+    "GMO": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Screened out (did not show La to V2D transition)",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10B"
+  },
+  {
+   "label": "GMO_lysoPC19.7",
+   "comp": {
+    "lysoPC": 19.7
+   },
+   "extra": {
+    "GMO": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Screened out (did not show La to V2D transition)",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10B"
+  },
+  {
+   "label": "GMO_lysoPC30.0",
+   "comp": {
+    "lysoPC": 30.0
+   },
+   "extra": {
+    "GMO": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Screened out (remained La across temperature scan)",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10B"
+  },
+  {
+   "label": "GMO_lysoPC38.5",
+   "comp": {
+    "lysoPC": 38.5
+   },
+   "extra": {
+    "GMO": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Screened out and omitted from Fig 10B summary (remained La throughout)",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices"
+  },
+  {
+   "label": "GMO_lysoPC67.5",
+   "comp": {
+    "lysoPC": 67.5
+   },
+   "extra": {
+    "GMO": "balance of binary lipid phase",
+    "MilliQ water": "1:1 w/w with lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Screened out and omitted from Fig 10B summary (remained La throughout)",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices"
+  },
+  {
+   "label": "POPE20Ch",
+   "comp": {
+    "cholesterol": 20.1
+   },
+   "extra": {
+    "POPE": "balance of binary lipid phase",
+    "MilliQ water": "50% water (1:1 w/w)"
+   },
+   "drug_loaded": false,
+   "note": "20.1 mol% cholesterol in POPE hydrated with 50% MilliQ water",
+   "src": "Results: NIR-triggered photothermal La to V2D phase transitions; Fig 11A,C"
+  },
+  {
+   "label": "POPE20Ch-GNR",
+   "comp": {
+    "cholesterol": 20.1
+   },
+   "extra": {
+    "POPE": "balance of binary lipid phase",
+    "GNR": "3 nM in lipid",
+    "MilliQ water": "50% water (1:1 w/w)"
+   },
+   "drug_loaded": false,
+   "note": "20.1 mol% cholesterol in POPE + 3 nM 810 nm GNR with 50% water",
+   "src": "Results: NIR-triggered photothermal La to V2D phase transitions; Fig 11B,D"
+  }
+ ],
+ "phase": [
+  {
+   "label": "PHYT",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrated >24 h",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Results: Equilibrium behaviour"
+  },
+  {
+   "label": "PHYT-GNR",
+   "state": "bulk hydrated 1:1 w/w with water, before NIR laser",
+   "temp_raw": "30 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Methods: SAXS; Results: Effect of laser activation; Fig 3A"
+  },
+  {
+   "label": "PHYT-GNR",
+   "state": "bulk hydrated 1:1 w/w with water, within 5 s NIR laser (390 mW)",
+   "temp_raw": "30 °C (ΔTapp 50 °C)",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Results: Effect of laser activation; Fig 3A; Table 1"
+  },
+  {
+   "label": "PHYT-GNR",
+   "state": "bulk hydrated 1:1 w/w with water, transient cooling after NIR laser",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Results: Effect of laser activation"
+  },
+  {
+   "label": "GMO",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrated >24 h",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Results: Equilibrium behaviour"
+  },
+  {
+   "label": "GMO-GNR",
+   "state": "bulk hydrated 1:1 w/w with water, before NIR laser",
+   "temp_raw": "30 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Methods: SAXS; Results: Effect of laser activation; Fig 3B"
+  },
+  {
+   "label": "GMO-GNR",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium transition temperature",
+   "temp_raw": "48 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Effect of laser activation"
+  },
+  {
+   "label": "GMO-GNR",
+   "state": "bulk hydrated 1:1 w/w with water, within 5 s NIR laser (390 mW)",
+   "temp_raw": "30 °C (ΔTapp 32 °C)",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Results: Effect of laser activation; Fig 3B; Table 1"
+  },
+  {
+   "label": "GMO-GNR",
+   "state": "bulk hydrated 1:1 w/w with water, supercooled after NIR laser",
+   "temp_raw": "down to Tapp 25 °C",
+   "with_drug": false,
+   "phase": "H2+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Results: Effect of laser activation"
+  },
+  {
+   "label": "SA",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrated >24 h",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "SA",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium temperature scan",
+   "temp_raw": "30–80 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Methods: SAXS; Results: Equilibrium behaviour; Fig 2C"
+  },
+  {
+   "label": "SA-GNR",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium temperature scan",
+   "temp_raw": "30–80 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS, cryoFESEM",
+   "src": "Results: Equilibrium behaviour; Fig 2C; Fig 7A"
+  },
+  {
+   "label": "SA-GNR",
+   "state": "bulk hydrated 1:1 w/w with water, 5 cycles of 5 s on/5 s off NIR laser",
+   "temp_raw": "30 °C (ΔTapp 23 °C at 5 s)",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Results: Effect of laser activation; Fig 3C; Table 1"
+  },
+  {
+   "label": "SA-GNR_hexosomes",
+   "state": "dispersion in 1.0% w/v Pluronics F-127, 10 cycles of 5 s on/5 s off NIR laser",
+   "temp_raw": "30 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS, cryoTEM",
+   "src": "Results: Effect of laser activation; Fig 4; Fig 7C"
+  },
+  {
+   "label": "ME",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrated >24 h",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "ME",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium heating transition",
+   "temp_raw": "~40 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Equilibrium behaviour"
+  },
+  {
+   "label": "ME",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium heating scan",
+   "temp_raw": "62–72 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Equilibrium behaviour"
+  },
+  {
+   "label": "ME-GNR",
+   "state": "bulk hydrated 1:1 w/w with water, before NIR laser",
+   "temp_raw": "30 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Effect of laser activation; Fig 3D"
+  },
+  {
+   "label": "ME-GNR",
+   "state": "bulk hydrated 1:1 w/w with water, 5 cycles of 5 s on/5 s off NIR laser",
+   "temp_raw": "30 °C (ΔTapp 3 °C at 5 s)",
+   "with_drug": false,
+   "phase": "Lalpha+H2+Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Results: Effect of laser activation; Fig 3D; Table 1"
+  },
+  {
+   "label": "PHYT_DOPC9.8",
+   "state": "bulk hydrated 1:1 w/w with water, high temperature in 25–85 °C scan",
+   "temp_raw": "up to 85 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Fig 9A"
+  },
+  {
+   "label": "PHYT_DOPC22.0",
+   "state": "bulk hydrated 1:1 w/w with water, lower temperatures in 25–85 °C scan",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Fig 9A"
+  },
+  {
+   "label": "PHYT_DOPC22.0",
+   "state": "bulk hydrated 1:1 w/w with water, high temperature in 25–85 °C scan",
+   "temp_raw": "up to 85 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Fig 9A"
+  },
+  {
+   "label": "PHYT_DOPC43.3",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrated >48 h",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha (vesicles)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Fig 9A"
+  },
+  {
+   "label": "PHYT_DOPC43.3",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium heating",
+   "temp_raw": "55 °C",
+   "with_drug": false,
+   "phase": "Pn3m+Lalpha (vesicles)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Discussion"
+  },
+  {
+   "label": "PHYT44DOPC",
+   "state": "bulk hydrated 1:1 w/w with water, starting phase before NIR laser",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: NIR-triggered photothermal La to V2D phase transitions"
+  },
+  {
+   "label": "PHYT_DOPC62.5",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrated >48 h",
+   "temp_raw": "25–85 °C",
+   "with_drug": false,
+   "phase": "Lalpha (vesicles)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices"
+  },
+  {
+   "label": "GMO_DOPC5.4",
+   "state": "bulk hydrated 1:1 w/w with water, high temperature in 25–85 °C scan",
+   "temp_raw": "up to 85 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Fig 9B"
+  },
+  {
+   "label": "GMO_DOPC11.0",
+   "state": "bulk hydrated 1:1 w/w with water, high temperature in 25–85 °C scan",
+   "temp_raw": "up to 85 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Fig 9B"
+  },
+  {
+   "label": "GMO_DOPC45",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrated >48 h",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha (vesicles)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Fig 9B"
+  },
+  {
+   "label": "GMO_DOPC45",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium heating",
+   "temp_raw": "85 °C",
+   "with_drug": false,
+   "phase": "Pn3m+Lalpha (vesicles)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of DOPC to PHYT & GMO matrices; Discussion"
+  },
+  {
+   "label": "lysoPC",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium scan below 62.5 °C",
+   "temp_raw": "25 to <62.5 °C",
+   "with_drug": false,
+   "phase": "Lalpha (vesicles)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10"
+  },
+  {
+   "label": "lysoPC",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium heating above 62.5 °C",
+   "temp_raw": "62.5–80 °C",
+   "with_drug": false,
+   "phase": "H2+Lalpha (vesicles)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10"
+  },
+  {
+   "label": "PHYT_lysoPC10.8",
+   "state": "bulk hydrated 1:1 w/w with water, initial temperature",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10A"
+  },
+  {
+   "label": "PHYT_lysoPC10.8",
+   "state": "bulk hydrated 1:1 w/w with water, intermediate heating in 25–80 °C scan",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10A"
+  },
+  {
+   "label": "PHYT_lysoPC10.8",
+   "state": "bulk hydrated 1:1 w/w with water, high temperature in 25–80 °C scan",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10A"
+  },
+  {
+   "label": "PHYT_lysoPC19.7",
+   "state": "bulk hydrated 1:1 w/w with water, below 52.5 °C",
+   "temp_raw": "25 to <52.5 °C",
+   "with_drug": false,
+   "phase": "Ia3d+H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10A"
+  },
+  {
+   "label": "PHYT_lysoPC19.7",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium heating",
+   "temp_raw": "52.5–70 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10A"
+  },
+  {
+   "label": "PHYT_lysoPC19.7",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium heating",
+   "temp_raw": "70–80 °C",
+   "with_drug": false,
+   "phase": "Ia3d+H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10A"
+  },
+  {
+   "label": "PHYT_lysoPC28.3",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium scan",
+   "temp_raw": "25–80 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10A"
+  },
+  {
+   "label": "PHYT_lysoPC39.1",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium scan",
+   "temp_raw": "25–80 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices"
+  },
+  {
+   "label": "PHYT_lysoPC58.5",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium scan",
+   "temp_raw": "25–80 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices"
+  },
+  {
+   "label": "GMO_lysoPC11.1",
+   "state": "bulk hydrated 1:1 w/w with water, extended temperature range from 25 °C",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10B"
+  },
+  {
+   "label": "GMO_lysoPC19.7",
+   "state": "bulk hydrated 1:1 w/w with water, initial temperature",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m+Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10B"
+  },
+  {
+   "label": "GMO_lysoPC19.7",
+   "state": "bulk hydrated 1:1 w/w with water, elevated temperature in 25–80 °C scan",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha (vesicles)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10B"
+  },
+  {
+   "label": "GMO_lysoPC30.0",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium scan",
+   "temp_raw": "25–80 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices; Fig 10B"
+  },
+  {
+   "label": "GMO_lysoPC38.5",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium scan",
+   "temp_raw": "25–80 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices"
+  },
+  {
+   "label": "GMO_lysoPC67.5",
+   "state": "bulk hydrated 1:1 w/w with water, equilibrium scan",
+   "temp_raw": "25–80 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Addition of lysoPC into PHYT & GMO matrices"
+  },
+  {
+   "label": "POPE20Ch",
+   "state": "bulk hydrated with 50% water, equilibrated >48 h",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: NIR-triggered photothermal La to V2D phase transitions; Fig 11A"
+  },
+  {
+   "label": "POPE20Ch",
+   "state": "bulk hydrated with 50% water, equilibrium heating",
+   "temp_raw": "45 °C",
+   "with_drug": false,
+   "phase": "Lalpha+H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: NIR-triggered photothermal La to V2D phase transitions; Fig 11A"
+  },
+  {
+   "label": "POPE20Ch",
+   "state": "bulk hydrated with 50% water, equilibrium heating",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: NIR-triggered photothermal La to V2D phase transitions; Fig 11A"
+  },
+  {
+   "label": "POPE20Ch",
+   "state": "bulk hydrated with 50% water, during 160 s NIR laser (810 nm, 586 mW)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Results: NIR-triggered photothermal La to V2D phase transitions; Fig 11C"
+  },
+  {
+   "label": "POPE20Ch-GNR",
+   "state": "bulk hydrated with 50% water, equilibrated >48 h",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: NIR-triggered photothermal La to V2D phase transitions; Fig 11B"
+  },
+  {
+   "label": "POPE20Ch-GNR",
+   "state": "bulk hydrated with 50% water, equilibrium heating",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: NIR-triggered photothermal La to V2D phase transitions; Fig 11B"
+  },
+  {
+   "label": "POPE20Ch-GNR",
+   "state": "bulk hydrated with 50% water, equilibrium heating",
+   "temp_raw": "55–80 °C",
+   "with_drug": false,
+   "phase": "H2+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: NIR-triggered photothermal La to V2D phase transitions; Fig 11B"
+  },
+  {
+   "label": "POPE20Ch-GNR",
+   "state": "bulk hydrated with 50% water, at 26 s of NIR laser (810 nm, 586 mW)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Results: NIR-triggered photothermal La to V2D phase transitions; Fig 11D"
+  },
+  {
+   "label": "POPE20Ch-GNR",
+   "state": "bulk hydrated with 50% water, at 70 s of NIR laser (810 nm, 586 mW)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Results: NIR-triggered photothermal La to V2D phase transitions; Fig 11D"
+  },
+  {
+   "label": "POPE20Ch-GNR",
+   "state": "bulk hydrated with 50% water, persisting >=220 s after 160 s NIR laser off",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Results: NIR-triggered photothermal La to V2D phase transitions; Fig 11D"
+  },
+  {
+   "label": "POPE20Ch-GNR",
+   "state": "bulk hydrated with 50% water, at 500 s after start (post-laser relaxation)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Results: NIR-triggered photothermal La to V2D phase transitions; Fig 11D"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Literature excess-water thermal phase behaviour diagrams of PHYT, GMO, SA, and ME",
+   "src": "Fig 1"
+  },
+  {
+   "what": "Equilibrium temperature-dependent phase behaviour and lattice parameters (30–80 °C) of PHYT, GMO, SA, and ME +/- 3 nM GNR",
+   "src": "Fig 2"
+  },
+  {
+   "what": "Equilibrium thermal phase behaviour bars alongside DSC specific heat capacity (20–70 °C) of hydrated PHYT, GMO, SA, and ME",
+   "src": "Fig 6"
+  },
+  {
+   "what": "Partial temperature-composition equilibrium phase diagrams and lattice parameters (25–85 °C) of hydrated PHYT+DOPC and GMO+DOPC mixtures",
+   "src": "Fig 9"
+  },
+  {
+   "what": "Partial temperature-composition equilibrium phase diagrams (25–80 °C) of hydrated PHYT+lysoPC and GMO+lysoPC mixtures",
+   "src": "Fig 10"
+  },
+  {
+   "what": "Equilibrium temperature-dependent SAXS phase behaviour (25–80 °C) of hydrated POPE20Ch and POPE20Ch+3 nM GNR",
+   "src": "Fig 11A-B"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 2: equilibrium lattice parameter vs temperature curves for PHYT, GMO, SA, and ME +/- 3 nM GNR (30–80 °C)",
+  "Fig 9C-D: equilibrium lattice parameter vs temperature curves for PHYT+DOPC and GMO+DOPC mixtures (25–85 °C)"
+ ],
+ "flags": [
+  "No drug was loaded and no drug release, rheology, permeation, or in vivo experiments were performed; photothermal nanostructure design study only.",
+  "Binary lipid mixtures reported only as mol% additive in base lipid; base lipid balance not computed per Rule 1 and recorded in extra.",
+  "Additional intermediate DOPC and lysoPC concentrations appear in Figs 9–10 and ESI without exact mol% values stated in the main text.",
+  "GNR loading in SA-GNR_hexosomes is 3 nM in lipid before dispersing 0.2 g in 2 mL, stated as 0.3 nM in Fig 7C caption.",
+  "Continuous-wave NIR laser specs differ between Methods (808 nm, 572 mW, 120 s) and Fig 11 caption (810 nm, 586 mW, 160 s).",
+  "DOPC is used in Results but omitted from Materials, whereas DPhPE is listed in Materials with no results reported in main text.",
+  "PHYT and PHYT-GNR SAXS data in Figs 2A, 3A, and 5A are reproduced from authors' prior papers (refs 18 and 19) for comparison.",
+  "pdftotext conversion corrupted math glyphs in source text (e.g. > as 4, < as o, ~ as B, ° as 1); restored in extracted units."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

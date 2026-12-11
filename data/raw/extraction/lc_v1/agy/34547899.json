@@ -1,0 +1,865 @@
+{
+ "pmid": "34547899",
+ "pmcid": "PMC8493555",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "mixed",
+  "reason": "Investigates both hydrated bulk lipid cubic phase gels (MO, MPL) and dispersed cubosomes (MO) for sustained antihistamine delivery"
+ },
+ "system": "Monoolein (9.9 MAG) or monopalmitolein (9.7 MAG) with water; MO cubosomes dispersed in PBS with or without Pluronic F-127",
+ "route": {
+  "intended": "topical/mucosal (nasal, dermal) or oral",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "diphenhydramine",
+   "salt_form": "hydrochloride",
+   "loading_raw": "1 mg per 100 mg of hydrated gel (1 wt %)",
+   "src": "Methods: Preparation of the Bulk Antihistamine-LCP Matrix Formulations; Table 2"
+  },
+  {
+   "name": "carbinoxamine",
+   "salt_form": "maleate",
+   "loading_raw": "1 mg per 100 mg of hydrated gel (1 wt %)",
+   "src": "Methods: Preparation of the Bulk Antihistamine-LCP Matrix Formulations; Table 2"
+  },
+  {
+   "name": "azelastine",
+   "salt_form": "hydrochloride",
+   "loading_raw": "1 mg for 100 mg of gel total (1 wt %)",
+   "src": "Methods: Preparation of the Bulk Antihistamine-LCP Matrix Formulations; Table 2"
+  },
+  {
+   "name": "cetirizine",
+   "salt_form": "dihydrochloride",
+   "loading_raw": "1 mg for 100 mg of gel total (1 wt %)",
+   "src": "Methods: Preparation of the Bulk Antihistamine-LCP Matrix Formulations; Table 2"
+  }
+ ],
+ "comp_unit": "mg lipid per bulk gel sample (precursor basis for cubosomes)",
+ "formulations": [
+  {
+   "label": "MO_bulk_blank",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "water": "40 μL Milli-Q water (≥40 wt % aqueous phase)"
+   },
+   "drug_loaded": false,
+   "note": "Blank hydrated MO bulk cubic gel",
+   "src": "Methods: Preparation of the Bulk Antihistamine-LCP Matrix Formulations; Table 2"
+  },
+  {
+   "label": "MO_bulk_DPH",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "water": "40 μL of 100 mg/4 mL DPH aqueous stock (≥40 wt % aqueous phase)",
+    "DPH": "1 mg per 100 mg hydrated gel (1 wt %)"
+   },
+   "drug_loaded": true,
+   "note": "DPH-loaded MO bulk cubic gel",
+   "src": "Methods: Preparation of the Bulk Antihistamine-LCP Matrix Formulations; Table 2"
+  },
+  {
+   "label": "MO_bulk_CBX",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "water": "40 μL of 100 mg/4 mL CBX aqueous stock (≥40 wt % aqueous phase)",
+    "CBX": "1 mg per 100 mg hydrated gel (1 wt %)"
+   },
+   "drug_loaded": true,
+   "note": "CBX-loaded MO bulk cubic gel",
+   "src": "Methods: Preparation of the Bulk Antihistamine-LCP Matrix Formulations; Table 2"
+  },
+  {
+   "label": "MO_bulk_CZH",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "water": "40 μL Milli-Q water (≥40 wt % aqueous phase)",
+    "CZH": "1 mg per 60 mg MO (1 mg for 100 mg gel total; 1 wt %)"
+   },
+   "drug_loaded": true,
+   "note": "CZH-loaded MO bulk cubic gel",
+   "src": "Methods: Preparation of the Bulk Antihistamine-LCP Matrix Formulations; Table 2"
+  },
+  {
+   "label": "MO_bulk_AZL",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "water": "40 μL Milli-Q water (≥40 wt % aqueous phase)",
+    "AZL": "1 mg per 60 mg MO (1 mg for 100 mg gel total; 1 wt %)"
+   },
+   "drug_loaded": true,
+   "note": "AZL-loaded MO bulk cubic gel",
+   "src": "Methods: Preparation of the Bulk Antihistamine-LCP Matrix Formulations; Table 2"
+  },
+  {
+   "label": "MPL_bulk_blank",
+   "comp": {
+    "MPL": 50
+   },
+   "extra": {
+    "water": "50 μL Milli-Q water (≥50 wt % aqueous phase)"
+   },
+   "drug_loaded": false,
+   "note": "Blank hydrated MPL bulk cubic gel",
+   "src": "Methods: Preparation of the Bulk Antihistamine-LCP Matrix Formulations; Table 2"
+  },
+  {
+   "label": "MPL_bulk_DPH",
+   "comp": {
+    "MPL": 50
+   },
+   "extra": {
+    "water": "50 μL of 80 mg/4 mL DPH aqueous stock (≥50 wt % aqueous phase)",
+    "DPH": "1 mg per 100 mg hydrated gel (1 wt %)"
+   },
+   "drug_loaded": true,
+   "note": "DPH-loaded MPL bulk cubic gel",
+   "src": "Methods: Preparation of the Bulk Antihistamine-LCP Matrix Formulations; Table 2"
+  },
+  {
+   "label": "MPL_bulk_CBX",
+   "comp": {
+    "MPL": 50
+   },
+   "extra": {
+    "water": "50 μL of 80 mg/4 mL CBX aqueous stock (≥50 wt % aqueous phase)",
+    "CBX": "1 mg per 100 mg hydrated gel (1 wt %)"
+   },
+   "drug_loaded": true,
+   "note": "CBX-loaded MPL bulk cubic gel",
+   "src": "Methods: Preparation of the Bulk Antihistamine-LCP Matrix Formulations; Table 2"
+  },
+  {
+   "label": "MPL_bulk_CZH",
+   "comp": {
+    "MPL": 50
+   },
+   "extra": {
+    "water": "50 μL Milli-Q water (≥50 wt % aqueous phase)",
+    "CZH": "1 mg per 50 mg MPL (1 mg for 100 mg gel total; 1 wt %)"
+   },
+   "drug_loaded": true,
+   "note": "CZH-loaded MPL bulk cubic gel",
+   "src": "Methods: Preparation of the Bulk Antihistamine-LCP Matrix Formulations; Table 2"
+  },
+  {
+   "label": "MPL_bulk_AZL",
+   "comp": {
+    "MPL": 50
+   },
+   "extra": {
+    "water": "50 μL Milli-Q water (≥50 wt % aqueous phase)",
+    "AZL": "1 mg per 50 mg MPL (1 mg for 100 mg gel total; 1 wt %)"
+   },
+   "drug_loaded": true,
+   "note": "AZL-loaded MPL bulk cubic gel",
+   "src": "Methods: Preparation of the Bulk Antihistamine-LCP Matrix Formulations; Table 2"
+  },
+  {
+   "label": "MO_cub0_blank",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "water": "40 μL per 60 mg MO in bulk gel",
+    "PBS": "20 mL per 500 mg bulk gel",
+    "Pluronic F-127": "0 wt %"
+   },
+   "drug_loaded": false,
+   "note": "Unstabilized blank MO cubosomes; size 182.7 ± 0.1 nm, PDI 0.24, zeta -6.9 ± 0.2 mV",
+   "src": "Methods: Preparation of Cubic Dispersions (Cubosomes); Table 4"
+  },
+  {
+   "label": "MO_cub0_DPH",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "water": "40 μL of 100 mg/4 mL DPH stock per 60 mg MO in bulk gel",
+    "PBS": "20 mL per 500 mg bulk gel",
+    "Pluronic F-127": "0 wt %",
+    "DPH": "1 wt % theoretical in bulk gel (EE 87.5 ± 1.4%)"
+   },
+   "drug_loaded": true,
+   "note": "Unstabilized DPH MO cubosomes; size 301 ± 23 nm, PDI 0.38, zeta -11.8 ± 1.0 mV",
+   "src": "Methods: Preparation of Cubic Dispersions (Cubosomes); Table 4"
+  },
+  {
+   "label": "MO_cub0_CBX",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "water": "40 μL of 100 mg/4 mL CBX stock per 60 mg MO in bulk gel",
+    "PBS": "20 mL per 500 mg bulk gel",
+    "Pluronic F-127": "0 wt %",
+    "CBX": "1 wt % theoretical in bulk gel (EE 90.5 ± 1.2%)"
+   },
+   "drug_loaded": true,
+   "note": "Unstabilized CBX MO cubosomes; size 289 ± 10 nm, PDI 0.23, zeta -2.9 ± 1.0 mV",
+   "src": "Methods: Preparation of Cubic Dispersions (Cubosomes); Table 4"
+  },
+  {
+   "label": "MO_cub0_AZL",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "water": "40 μL per 60 mg MO in bulk gel",
+    "PBS": "20 mL per 500 mg bulk gel",
+    "Pluronic F-127": "0 wt %",
+    "AZL": "1 wt % theoretical in bulk gel (EE 93.1 ± 0.7%)"
+   },
+   "drug_loaded": true,
+   "note": "Unstabilized AZL MO cubosomes; size 271 ± 20 nm, PDI 0.20, zeta -25.9 ± 0.5 mV",
+   "src": "Methods: Preparation of Cubic Dispersions (Cubosomes); Table 4"
+  },
+  {
+   "label": "MO_cub0_CZH",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "water": "40 μL per 60 mg MO in bulk gel",
+    "PBS": "20 mL per 500 mg bulk gel",
+    "Pluronic F-127": "0 wt %",
+    "CZH": "1 wt % theoretical in bulk gel (EE 94.9 ± 0.7%)"
+   },
+   "drug_loaded": true,
+   "note": "Unstabilized CZH MO cubosomes; size 153 ± 12 nm, PDI 0.29, zeta -15.5 ± 0.2 mV",
+   "src": "Methods: Preparation of Cubic Dispersions (Cubosomes); Table 4"
+  },
+  {
+   "label": "MO_cubF127_blank",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "water": "40 μL per 60 mg MO in bulk gel",
+    "Pluronic F-127": "20 mL of 1 wt % solution in PBS per 500 mg bulk gel"
+   },
+   "drug_loaded": false,
+   "note": "Blank F-127 MO cubosomes (MO_Blank/BLK); size 133.9 ± 0.1 nm, PDI 0.25, zeta 1.0 ± 0.1 mV",
+   "src": "Methods: Preparation of Cubic Dispersions (Cubosomes); Table 4"
+  },
+  {
+   "label": "MO_cubF127_DPH",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "water": "40 μL of 100 mg/4 mL DPH stock per 60 mg MO in bulk gel",
+    "Pluronic F-127": "20 mL of 1 wt % solution in PBS per 500 mg bulk gel",
+    "DPH": "1 wt % theoretical in bulk gel (EE 87.5 ± 1.4%)"
+   },
+   "drug_loaded": true,
+   "note": "DPH F-127 MO cubosomes; size 135.4 ± 1.2 nm, PDI 0.19, zeta 7.5 ± 0.3 mV",
+   "src": "Methods: Preparation of Cubic Dispersions (Cubosomes); Tables 3 and 4"
+  },
+  {
+   "label": "MO_cubF127_CBX",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "water": "40 μL of 100 mg/4 mL CBX stock per 60 mg MO in bulk gel",
+    "Pluronic F-127": "20 mL of 1 wt % solution in PBS per 500 mg bulk gel",
+    "CBX": "1 wt % theoretical in bulk gel (EE 90.5 ± 1.2%)"
+   },
+   "drug_loaded": true,
+   "note": "CBX F-127 MO cubosomes (MO_CBX); size 140.6 ± 4.5 nm, PDI 0.17, zeta 4.6 ± 0.1 mV",
+   "src": "Methods: Preparation of Cubic Dispersions (Cubosomes); Tables 3 and 4"
+  },
+  {
+   "label": "MO_cubF127_AZL",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "water": "40 μL per 60 mg MO in bulk gel",
+    "Pluronic F-127": "20 mL of 1 wt % solution in PBS per 500 mg bulk gel",
+    "AZL": "1 wt % theoretical in bulk gel (EE 93.1 ± 0.7%)"
+   },
+   "drug_loaded": true,
+   "note": "AZL F-127 MO cubosomes (MO_AZL); size 140.1 ± 2.3 nm, PDI 0.17, zeta 17.4 ± 0.0 mV",
+   "src": "Methods: Preparation of Cubic Dispersions (Cubosomes); Tables 3 and 4"
+  },
+  {
+   "label": "MO_cubF127_CZH",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "water": "40 μL per 60 mg MO in bulk gel",
+    "Pluronic F-127": "20 mL of 1 wt % solution in PBS per 500 mg bulk gel",
+    "CZH": "1 wt % theoretical in bulk gel (EE 94.9 ± 0.7%)"
+   },
+   "drug_loaded": true,
+   "note": "CZH F-127 MO cubosomes (MO_CZH); size 147.1 ± 4.9 nm, PDI 0.23, zeta 2.1 ± 0.2 mV",
+   "src": "Methods: Preparation of Cubic Dispersions (Cubosomes); Tables 3 and 4"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MO_bulk_blank",
+   "state": "hydrated bulk gel within 24 h of preparation",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.3,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_bulk_DPH",
+   "state": "hydrated bulk gel within 24 h of preparation (first coexisting dimension)",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 11.29,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_bulk_DPH",
+   "state": "hydrated bulk gel within 24 h of preparation (second coexisting dimension)",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 12.66,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_bulk_CBX",
+   "state": "hydrated bulk gel within 24 h of preparation",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 11.82,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_bulk_CZH",
+   "state": "hydrated bulk gel within 24 h of preparation",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 10.47,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_bulk_AZL",
+   "state": "hydrated bulk gel within 24 h of preparation (first coexisting dimension)",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 10.8,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_bulk_AZL",
+   "state": "hydrated bulk gel within 24 h of preparation (second coexisting dimension)",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 12.05,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MPL_bulk_blank",
+   "state": "hydrated bulk gel within 24 h of preparation",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 11.41,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MPL_bulk_DPH",
+   "state": "hydrated bulk gel within 24 h of preparation (first coexisting dimension)",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 11.73,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MPL_bulk_DPH",
+   "state": "hydrated bulk gel within 24 h of preparation (second coexisting dimension)",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 13.25,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MPL_bulk_CBX",
+   "state": "hydrated bulk gel within 24 h of preparation (first coexisting dimension)",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 11.93,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MPL_bulk_CBX",
+   "state": "hydrated bulk gel within 24 h of preparation (second coexisting dimension)",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 13.47,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MPL_bulk_CZH",
+   "state": "hydrated bulk gel within 24 h of preparation",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 10.98,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MPL_bulk_AZL",
+   "state": "hydrated bulk gel within 24 h of preparation (first coexisting dimension)",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 11.91,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MPL_bulk_AZL",
+   "state": "hydrated bulk gel within 24 h of preparation (second coexisting dimension)",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 12.99,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_cubF127_CBX",
+   "state": "cubosome dispersion in 1 wt % Pluronic F-127 in PBS within 24 h of preparation",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 10.79,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 3"
+  },
+  {
+   "label": "MO_cubF127_DPH",
+   "state": "cubosome dispersion in 1 wt % Pluronic F-127 in PBS within 24 h of preparation",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 10.66,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 3"
+  },
+  {
+   "label": "MO_cubF127_CZH",
+   "state": "cubosome dispersion in 1 wt % Pluronic F-127 in PBS within 24 h of preparation",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 9.43,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 3"
+  },
+  {
+   "label": "MO_cubF127_AZL",
+   "state": "cubosome dispersion in 1 wt % Pluronic F-127 in PBS within 24 h of preparation",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 10.57,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 3"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "Bulk_PBS",
+   "labels": [
+    "MO_bulk_DPH",
+    "MO_bulk_CBX",
+    "MO_bulk_CZH",
+    "MO_bulk_AZL",
+    "MPL_bulk_DPH",
+    "MPL_bulk_CBX",
+    "MPL_bulk_CZH",
+    "MPL_bulk_AZL"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": "phosphate-buffered saline (PBS)",
+   "medium_ph": 7.4,
+   "volume_ml": null,
+   "temp_c": 37,
+   "agitation": "shaking at 150 rpm",
+   "replacement": "entire release media withdrawn and replenished with freshly made stock",
+   "duration_raw": "216 h",
+   "sampling_raw": "between 0 and 216 h",
+   "figure": "Fig 6",
+   "points": [
+    {
+     "label": "MO_bulk_DPH",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 47.5,
+     "pct_hi": null,
+     "sd": 0.7,
+     "src": "Results: Drug Release Studies text"
+    },
+    {
+     "label": "MPL_bulk_DPH",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 55.6,
+     "pct_hi": null,
+     "sd": 1.8,
+     "src": "Results: Drug Release Studies text"
+    },
+    {
+     "label": "MO_bulk_CBX",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 62.7,
+     "pct_hi": null,
+     "sd": 2.3,
+     "src": "Results: Drug Release Studies text"
+    },
+    {
+     "label": "MPL_bulk_CBX",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 64.3,
+     "pct_hi": null,
+     "sd": 1.6,
+     "src": "Results: Drug Release Studies text"
+    }
+   ],
+   "kinetics": []
+  },
+  {
+   "test": "Bulk_SNF",
+   "labels": [
+    "MO_bulk_DPH",
+    "MO_bulk_CBX",
+    "MO_bulk_CZH",
+    "MO_bulk_AZL",
+    "MPL_bulk_DPH",
+    "MPL_bulk_CBX",
+    "MPL_bulk_CZH",
+    "MPL_bulk_AZL"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": "simulated nasal fluid (SNF)",
+   "medium_ph": 6.4,
+   "volume_ml": null,
+   "temp_c": 37,
+   "agitation": "shaking at 150 rpm",
+   "replacement": "entire release media withdrawn and replenished with freshly made stock",
+   "duration_raw": "216 h",
+   "sampling_raw": "between 0 and 216 h",
+   "figure": "Fig 6",
+   "points": [],
+   "kinetics": []
+  },
+  {
+   "test": "Bulk_FaSSGF",
+   "labels": [
+    "MO_bulk_DPH",
+    "MO_bulk_CBX",
+    "MO_bulk_CZH",
+    "MO_bulk_AZL",
+    "MPL_bulk_DPH",
+    "MPL_bulk_CBX",
+    "MPL_bulk_CZH",
+    "MPL_bulk_AZL"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": "fasted state simulated gastric fluid (FaSSGF)",
+   "medium_ph": 1.6,
+   "volume_ml": null,
+   "temp_c": 37,
+   "agitation": "shaking at 150 rpm",
+   "replacement": "entire release media withdrawn and replenished with freshly made stock",
+   "duration_raw": "216 h",
+   "sampling_raw": "between 0 and 216 h",
+   "figure": "Fig 6",
+   "points": [
+    {
+     "label": "MO_bulk_DPH",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "between",
+     "pct": 70,
+     "pct_hi": 97,
+     "sd": null,
+     "src": "Results: Drug Release Studies text"
+    },
+    {
+     "label": "MPL_bulk_DPH",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "between",
+     "pct": 70,
+     "pct_hi": 97,
+     "sd": null,
+     "src": "Results: Drug Release Studies text"
+    },
+    {
+     "label": "MO_bulk_CBX",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "between",
+     "pct": 70,
+     "pct_hi": 97,
+     "sd": null,
+     "src": "Results: Drug Release Studies text"
+    },
+    {
+     "label": "MPL_bulk_CBX",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "between",
+     "pct": 70,
+     "pct_hi": 97,
+     "sd": null,
+     "src": "Results: Drug Release Studies text"
+    }
+   ],
+   "kinetics": []
+  },
+  {
+   "test": "Cubosome_PBS",
+   "labels": [
+    "MO_cubF127_DPH",
+    "MO_cubF127_CBX",
+    "MO_cubF127_CZH",
+    "MO_cubF127_AZL"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": "phosphate-buffered saline (PBS)",
+   "medium_ph": 7.4,
+   "volume_ml": 15,
+   "temp_c": 37,
+   "agitation": "shaking at 150 rpm",
+   "replacement": "1 mL removed and replenished with 1 mL fresh media",
+   "duration_raw": "48 h",
+   "sampling_raw": "between 0 and 48 h",
+   "figure": "Fig 7",
+   "points": [
+    {
+     "label": "MO_cubF127_DPH",
+     "t_raw": 40,
+     "t_unit": "min",
+     "op": "<",
+     "pct": 5,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: Mucoadhesion Study text (citing Fig 7)"
+    },
+    {
+     "label": "MO_cubF127_AZL",
+     "t_raw": 40,
+     "t_unit": "min",
+     "op": "<",
+     "pct": 5,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: Mucoadhesion Study text (citing Fig 7)"
+    },
+    {
+     "label": "MO_cubF127_CZH",
+     "t_raw": 40,
+     "t_unit": "min",
+     "op": "<",
+     "pct": 5,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: Mucoadhesion Study text (citing Fig 7)"
+    },
+    {
+     "label": "MO_cubF127_CBX",
+     "t_raw": 40,
+     "t_unit": "min",
+     "op": "≈",
+     "pct": 20,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: Mucoadhesion Study text (citing Fig 7)"
+    },
+    {
+     "label": "MO_cubF127_CZH",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: Drug Release Studies and Cytotoxicity Study text"
+    },
+    {
+     "label": "MO_cubF127_CZH",
+     "t_raw": 48,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 75,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: Cytotoxicity Study text (citing Fig 7)"
+    }
+   ],
+   "kinetics": []
+  },
+  {
+   "test": "Cubosome_SNF",
+   "labels": [
+    "MO_cubF127_DPH",
+    "MO_cubF127_CBX",
+    "MO_cubF127_CZH",
+    "MO_cubF127_AZL"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": "simulated nasal fluid (SNF)",
+   "medium_ph": 6.4,
+   "volume_ml": 15,
+   "temp_c": 37,
+   "agitation": "shaking at 150 rpm",
+   "replacement": "1 mL removed and replenished with 1 mL fresh media",
+   "duration_raw": "48 h",
+   "sampling_raw": "between 0 and 48 h",
+   "figure": "Fig 7",
+   "points": [],
+   "kinetics": []
+  },
+  {
+   "test": "Cubosome_FaSSGF",
+   "labels": [
+    "MO_cubF127_DPH",
+    "MO_cubF127_CBX",
+    "MO_cubF127_CZH",
+    "MO_cubF127_AZL"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": "fasted state simulated gastric fluid (FaSSGF)",
+   "medium_ph": 1.6,
+   "volume_ml": 15,
+   "temp_c": 37,
+   "agitation": "shaking at 150 rpm",
+   "replacement": "1 mL removed and replenished with 1 mL fresh media",
+   "duration_raw": "48 h",
+   "sampling_raw": "between 0 and 48 h",
+   "figure": "Fig 7",
+   "points": [],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 5: free drug control dissolution curves of 4 antihistamines in 3 media (12 curves, up to 60 h)",
+  "Fig 6: release curves of 8 bulk LCP formulations (MO and MPL with 4 drugs) in 3 media (24 curves) over 216 h",
+  "Fig 7: release curves of 4 MO cubosome formulations in 3 media (12 curves) over 48 h"
+ ],
+ "flags": [
+  "Formulation labels inferred from lipid, form (bulk, cub0, cubF127), and drug; text calls F-127 cubosomes MO_Blank/BLK, MO_AZL, MO_CBX, MO_CZH.",
+  "Bulk gel combines 60 mg MO + 40 μL water (or 50 mg MPL + 50 μL water) + 1 mg drug (~101 mg).",
+  "Assigned mesophase QIID in Tables 2–3 mapped to Pn3m; five bulk gels showed two coexisting QIID lattice parameters (possible dehydration).",
+  "Bulk gel equilibration stated as ≥48 h, but SAXS reported within 24 h; PLM mentioned in Abstract without results in main text.",
+  "Table 4 reports identical EE% values for 0 wt % and 1 wt % Pluronic F-127 cubosome rows.",
+  "Bulk release medium volume and sample mass not stated; duration stated as 216 h, though once referred to as a two-week period.",
+  "Cubosome dialysis MWCO is a range (6–8 kDa, Pur-A-Lyzer); text states complete release within 48 h, contradicting ~50–75% for CZH.",
+  "In PBS, cubosomes released all DPH/CBX/AZL within 24 h; at 12 h at minimum ~10% CBX, ~20% AZL, ~5% DPH, ~60% CZH remained.",
+  "Free drug controls (Fig 5, 100 mL media) dissolved 100% within 10 min, except AZL (~80% at 10 min, 100% within 1 h).",
+  "Bulk LCP gels in FaSSGF (pH 1.6) lost 21.6 ± 5.7% of original mass after 10 d.",
+  "Cetirizine dihydrochloride (CZH) is once written as cetirizine dichloride in the Introduction."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

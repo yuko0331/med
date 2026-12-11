@@ -1,0 +1,323 @@
+{
+ "pmid": "21452814",
+ "pmcid": null,
+ "doi": "10.1021/la200591u",
+ "year": 2011,
+ "journal": "Langmuir",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Preformed bulk mesophases reversibly switch between Im3m and H2 as pH changes, controlling phloroglucinol release."
+ },
+ "system": "Dimodan U/J (industrial-grade monolinolein) and linoleic acid in buffered aqueous solution",
+ "route": {
+  "intended": "oral, targeting the intestine or colon",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "phloroglucinol",
+   "salt_form": null,
+   "loading_raw": "0.25 wt % in the aqueous solution before mixing with lipid",
+   "src": "Experimental Section, Materials and Bulk Mesophase Preparation"
+  }
+ ],
+ "comp_unit": "wt % of the initially prepared bulk mesophase, before equilibration in excess solution",
+ "formulations": [
+  {
+   "label": "Dimodan_pH2",
+   "comp": {
+    "Dimodan": 70,
+    "water solution": 30
+   },
+   "extra": {
+    "water solution": "pH 2, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with hydrochloric acid"
+   },
+   "drug_loaded": false,
+   "note": "Unmodified lipid comparison for temperature scans. Composition basis inferred from the corresponding Dimodan–water comparison.",
+   "src": "Results and Discussion, Mesophase Symmetry; Fig 3 caption; Experimental Section, CPOM"
+  },
+  {
+   "label": "Dimodan_pH7",
+   "comp": {
+    "Dimodan": 70,
+    "water solution": 30
+   },
+   "extra": {
+    "water solution": "pH 7, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with sodium hydroxide"
+   },
+   "drug_loaded": false,
+   "note": "Unmodified lipid comparison for temperature scans. Composition basis inferred from the corresponding Dimodan–water comparison.",
+   "src": "Results and Discussion, Mesophase Symmetry; Fig 3 caption; Experimental Section, CPOM"
+  },
+  {
+   "label": "97_3_pH2_blank",
+   "comp": {
+    "Dimodan/linoleic acid blend": 70,
+    "water solution": 30
+   },
+   "extra": {
+    "Dimodan": "97 wt % of lipid blend",
+    "linoleic acid": "3 wt % of lipid blend",
+    "water solution": "pH 2, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with hydrochloric acid"
+   },
+   "drug_loaded": false,
+   "note": "Initially drug-free matrix for diffusion and blank measurements.",
+   "src": "Experimental Section, Materials and Bulk Mesophase Preparation; Sample Preparation; Results and Discussion, Mesophase Symmetry"
+  },
+  {
+   "label": "97_3_pH7_blank",
+   "comp": {
+    "Dimodan/linoleic acid blend": 70,
+    "water solution": 30
+   },
+   "extra": {
+    "Dimodan": "97 wt % of lipid blend",
+    "linoleic acid": "3 wt % of lipid blend",
+    "water solution": "pH 7, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with sodium hydroxide"
+   },
+   "drug_loaded": false,
+   "note": "Initially drug-free matrix for diffusion and blank measurements.",
+   "src": "Experimental Section, Materials and Bulk Mesophase Preparation; Sample Preparation; Results and Discussion, Mesophase Symmetry"
+  },
+  {
+   "label": "97_3_pH2_loaded",
+   "comp": {
+    "Dimodan/linoleic acid blend": 70,
+    "water solution": 30
+   },
+   "extra": {
+    "Dimodan": "97 wt % of lipid blend",
+    "linoleic acid": "3 wt % of lipid blend",
+    "water solution": "pH 2, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with hydrochloric acid",
+    "phloroglucinol": "0.25 wt % in water solution"
+   },
+   "drug_loaded": true,
+   "note": "Equilibrated in excess phloroglucinol solution before release.",
+   "src": "Experimental Section, Materials and Bulk Mesophase Preparation; Sample Preparation; Results and Discussion, Mesophase Symmetry"
+  },
+  {
+   "label": "97_3_pH7_loaded",
+   "comp": {
+    "Dimodan/linoleic acid blend": 70,
+    "water solution": 30
+   },
+   "extra": {
+    "Dimodan": "97 wt % of lipid blend",
+    "linoleic acid": "3 wt % of lipid blend",
+    "water solution": "pH 7, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with sodium hydroxide",
+    "phloroglucinol": "0.25 wt % in water solution"
+   },
+   "drug_loaded": true,
+   "note": "Starting formulation for fixed pH 7 release and sequential pH switching.",
+   "src": "Experimental Section, Materials and Bulk Mesophase Preparation; Results and Discussion, pH-Dependent Release; Fig 6 caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "97_3_pH2_blank",
+   "state": "Equilibrated in excess drug-free solution at pH 2 before diffusion",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental Section, Sample Preparation; Results and Discussion, Mesophase Symmetry; Fig 7 caption"
+  },
+  {
+   "label": "97_3_pH7_blank",
+   "state": "Equilibrated in excess drug-free solution at pH 7 before diffusion",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental Section, Sample Preparation; Results and Discussion, Mesophase Symmetry; Fig 7 caption"
+  },
+  {
+   "label": "97_3_pH2_loaded",
+   "state": "After 3 days in excess phloroglucinol solution at pH 2, before release",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental Section, Sample Preparation; Results and Discussion, Mesophase Symmetry; Fig 4b"
+  },
+  {
+   "label": "97_3_pH7_loaded",
+   "state": "After 3 days in excess phloroglucinol solution at pH 7, before release",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental Section, Sample Preparation; Results and Discussion, Mesophase Symmetry; Fig 4a"
+  },
+  {
+   "label": "97_3_pH2_loaded",
+   "state": "After release at pH 2, residual drug content unreported",
+   "temp_raw": "37 °C",
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion, Mesophase Symmetry; Fig 4b caption"
+  },
+  {
+   "label": "97_3_pH7_loaded",
+   "state": "After release at pH 7, residual drug content unreported",
+   "temp_raw": "37 °C",
+   "with_drug": null,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion, Mesophase Symmetry; Fig 4a caption"
+  },
+  {
+   "label": "97_3_pH7_loaded",
+   "state": "Transient coexistence after switching the release medium from pH 7 to pH 2",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2+Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Authors' interpretation of the dynamic release slope",
+   "src": "Results and Discussion, pH-Dependent Release; Fig 6 discussion"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Cubic-to-reverse-hexagonal transition temperatures for Dimodan–water and 97:3 Dimodan/linoleic acid–water at pH 2 and 7, scanned from 20 to 70 °C.",
+   "src": "Fig 3 caption; Experimental Section, CPOM; Results and Discussion, Mesophase Symmetry"
+  }
+ ],
+ "rheology": [],
+ "release": [
+  {
+   "test": "Fixed pH 2 release",
+   "labels": [
+    "97_3_pH2_loaded"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "0.19 cm³ bulk mesophase in a poly(methyl methacrylate) tube, with two exposed surfaces of 0.385 cm² each",
+   "medium": "2.31 cm³ drug-free aqueous solution, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with hydrochloric acid",
+   "medium_ph": 2,
+   "volume_ml": null,
+   "temp_c": 37,
+   "agitation": null,
+   "replacement": "Solution periodically removed from both sides for UV–vis measurement and replaced with fresh drug-free solution.",
+   "duration_raw": null,
+   "sampling_raw": "Periodically",
+   "figure": "Fig 5a,b",
+   "points": [
+    {
+     "label": "97_3_pH2_loaded",
+     "t_raw": 20,
+     "t_unit": "h",
+     "op": "<",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results and Discussion, pH-Dependent Release, Fig 5a discussion: HII had not yet released half the initially loaded drug"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "97_3_pH2_loaded",
+     "model": "Higuchi, Fickian diffusion",
+     "params": "D = 2.2 × 10⁻⁸ cm²/s, slope = 1.34 × 10⁻⁸",
+     "src": "Results and Discussion, pH-Dependent Release, eq 1 and Fig 5b discussion"
+    }
+   ],
+   "src": "Experimental Section, Materials and Bulk Mesophase Preparation; Sample Preparation; Results and Discussion, pH-Dependent Release"
+  },
+  {
+   "test": "Fixed pH 7 release",
+   "labels": [
+    "97_3_pH7_loaded"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "0.19 cm³ bulk mesophase in a poly(methyl methacrylate) tube, with two exposed surfaces of 0.385 cm² each",
+   "medium": "2.31 cm³ drug-free aqueous solution, 150 mM total ionic strength, potassium chloride and HEPES, adjusted with sodium hydroxide",
+   "medium_ph": 7,
+   "volume_ml": null,
+   "temp_c": 37,
+   "agitation": null,
+   "replacement": "Solution periodically removed from both sides for UV–vis measurement and replaced with fresh drug-free solution.",
+   "duration_raw": null,
+   "sampling_raw": "Periodically",
+   "figure": "Fig 5a,b",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "97_3_pH7_loaded",
+     "model": "Higuchi, Fickian diffusion",
+     "params": "D = 30.6 × 10⁻⁸ cm²/s, slope = 5 × 10⁻⁸",
+     "src": "Results and Discussion, pH-Dependent Release, eq 1 and Fig 5b discussion"
+    }
+   ],
+   "src": "Experimental Section, Materials and Bulk Mesophase Preparation; Sample Preparation; Results and Discussion, pH-Dependent Release"
+  },
+  {
+   "test": "Sequential pH 7 → 2 → 7 release",
+   "labels": [
+    "97_3_pH7_loaded"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "0.19 cm³ bulk mesophase in a poly(methyl methacrylate) tube, with two exposed surfaces of 0.385 cm² each",
+   "medium": "2.31 cm³ drug-free aqueous solution at 150 mM total ionic strength, switched from pH 7 to 2 to 7",
+   "medium_ph": null,
+   "volume_ml": null,
+   "temp_c": 37,
+   "agitation": null,
+   "replacement": "Solutions on both sides replaced to change pH.",
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": "Fig 6",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "97_3_pH7_loaded",
+     "model": "Segment slopes of release versus square root of time",
+     "params": "Initial pH 7 slope = 5.7 × 10⁻⁸, pH 2 slope = 2.58 × 10⁻⁸, final pH 7 slope = 5.3 × 10⁻⁸",
+     "src": "Results and Discussion, pH-Dependent Release, Fig 6 discussion"
+    }
+   ],
+   "src": "Experimental Section, Sample Preparation; Results and Discussion, pH-Dependent Release; Fig 6 caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 5a: two percentage-release curves versus time, pH 2 and 7. Exact time span unreported; text places the normalization plateau at >50–100 h.",
+  "Fig 5b: two release curves in moles per unit area versus square root of time, pH 2 and 7. Exact span unreported.",
+  "Fig 6: one sequential pH 7 → 2 → 7 release profile versus square root of time. Switch times and total span unreported.",
+  "Fig 7a,b: two matrix-diffusion curves per panel over 400 h, showing percentage versus time and moles per unit area versus square root of time."
+ ],
+ "flags": [
+  "Fig 5a discussion describes pH 7 release as nearly complete after 20 h without specifying a percentage.",
+  "Fig 5a discussion assumes 100% release at long times. Percentages were normalized to the observed plateau after subtracting the blank signal.",
+  "Fig 4c shows Im3m → H2 → Im3m after 5 days at each successive pH (7 → 2 → 7). Drug loading is unspecified.",
+  "Fig 4b discussion reports a slight scattering-vector shift after acidic exposure; H2 symmetry persisted.",
+  "Fig 5b and Fig 6 discussion report numerical slopes without explicit slope units. Fig 5b uses mol/cm² versus square root of time (s⁰·⁵).",
+  "Fig 7 measures diffusion through initially drug-free mesophases. The reported Im3m:H2 slope ratio was approximately 4 and the inferred diffusion-coefficient ratio approximately 16."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

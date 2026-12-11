@@ -1,0 +1,618 @@
+{
+ "study_id": "WFP8INZ5",
+ "formulations": [
+  {
+   "label": "CE-forming ME",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 8.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 41.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 34.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 11.3,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 5.7,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 1 给出接触外部水相前的微乳组成。该微乳沿稀释线 A 加水后形成粗乳。"
+  },
+  {
+   "label": "LC-forming ME",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 15.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 43.3,
+     "how": "reported"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 14.5,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 7.2,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 1 给出形成界面液晶层前的微乳组成，前体本身含水 20.00 wt%。"
+  },
+  {
+   "label": "CE",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 31.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 25.67,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 8.56,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 4.28,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.01,
+   "notes": "表 2 给出粗乳含水量。其余 70.00 wt% 按稀释线 A 的 45∶55 分为油和混合物，混合物中的 Solutol HS 15、Span 80 和乙醇按质量比 3∶1∶0.5 分配。"
+  },
+  {
+   "label": "LC (23% water)",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 23.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 15.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 41.07,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 13.69,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 6.84,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 2 的样品已形成液晶。无水组分占 77.00 wt%，按稀释线 B 的 20∶80 分为油和混合物，再将混合物按 3∶1∶0.5 分配。"
+  },
+  {
+   "label": "LC (30% water)",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 14.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 37.33,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 12.44,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 6.22,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 99.99,
+   "notes": "表 2 的样品已形成液晶。无水组分占 70.00 wt%，按稀释线 B 的 20∶80 分为油和混合物，再将混合物按 3∶1∶0.5 分配。"
+  },
+  {
+   "label": "CE-forming ME (progesterone)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 7.92,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 40.59,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 33.66,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 11.19,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 5.64,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "progesterone",
+     "wt_pct": 1.0,
+     "raw": "final progesterone concentration of 1% (w/w)",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "第 2.6 节明确给出孕酮在终制剂中的质量分数。表 1 各载体组分乘以 0.99。"
+  },
+  {
+   "label": "LC-forming ME (progesterone)",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 14.85,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 42.87,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 14.36,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 7.13,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "progesterone",
+     "wt_pct": 1.0,
+     "raw": "final progesterone concentration of 1% (w/w)",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "表 1 各载体组分乘以 0.99，得到加入 Franz 扩散池时含 1.00 wt% 孕酮的前体组成。"
+  },
+  {
+   "label": "CE-forming ME (99mTc)",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 40.16,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 33.3,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 11.07,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 5.58,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sodium [99mTc]pertechnetate",
+     "wt_pct": null,
+     "raw": "20 MBq/ml",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 90.11,
+   "notes": "按体积可加估算，每 1 mL 终制剂含 0.020 mL 水性原液（20/1000）和 0.980 mL 表 1 载体。按题给组分密度估算载体密度为 0.973 g/mL，水性原液取 1.00 g/mL。原载体中的水与整份原液合计约 9.89 wt%。原文未给原液中高锝酸钠的质量浓度，故无法单列水和示踪剂的质量分数。合计仅含已量化组分。"
+  },
+  {
+   "label": "LC-forming ME (99mTc)",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 14.7,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 42.42,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 14.21,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 7.05,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sodium [99mTc]pertechnetate",
+     "wt_pct": null,
+     "raw": "20 MBq/ml",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 78.38,
+   "notes": "按体积可加估算，每 1 mL 终制剂含 0.020 mL 水性原液（20/1000）和 0.980 mL 表 1 载体。按题给组分密度估算载体密度为 0.984 g/mL，水性原液取 1.00 g/mL。原载体中的水与整份原液合计约 21.63 wt%。原文未给原液中高锝酸钠的质量浓度，故无法单列水和示踪剂的质量分数。合计仅含已量化组分。"
+  },
+  {
+   "label": "CE-forming ME (Nile Red)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 8.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 41.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 34.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 11.3,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 5.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Nile Red",
+     "canonical": "other:Nile Red",
+     "class": "dye",
+     "wt_pct": 0.01,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.01,
+   "notes": "按组分体积可加且微量染料对密度影响可忽略，估算微乳密度为 0.973 g/mL。50 μg/mL 对应约 0.00514 wt% 尼罗红，表 1 组分按剩余质量同比缩放。亚甲蓝仅存在于外部接触水滴中。"
+  },
+  {
+   "label": "LC-forming ME (Nile Red)",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 15.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 43.3,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 14.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 7.2,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Nile Red",
+     "canonical": "other:Nile Red",
+     "class": "dye",
+     "wt_pct": 0.01,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.01,
+   "notes": "按组分体积可加且微量染料对密度影响可忽略，估算前体密度为 0.984 g/mL。50 μg/mL 对应约 0.00508 wt% 尼罗红，表 1 组分按剩余质量同比缩放。亚甲蓝仅存在于外部接触水滴中。"
+  },
+  {
+   "label": "oil solution",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Migloyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 99.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "progesterone",
+     "wt_pct": 1.0,
+     "raw": "1%, w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "第 2.6 节将对照描述为孕酮溶于 Miglyol 812N 的二元溶液，因此油占余量 99.00 wt%。对照句中油名拼作 Migloyol 812N。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "99mTc gamma-scintigraphy of activity remaining at the application site",
+   "label": "CE-forming ME (99mTc)",
+   "dose_mg": null,
+   "sample_amount": "100 μl of radiolabeled ME",
+   "area_cm2": null,
+   "how": "每皿初始活度为 0.100 mL × 20 MBq/mL = 2.00 MBq。原文未给高锝酸钠的质量浓度或每毫克盐的活度。",
+   "evidence": "The final concentration of 99mTc in both MEs formulations was 20 MBq/ml. … Aliquots of 100 μl of each ME formulation were added"
+  },
+  {
+   "test": "99mTc gamma-scintigraphy of activity remaining at the application site",
+   "label": "LC-forming ME (99mTc)",
+   "dose_mg": null,
+   "sample_amount": "100 μl of radiolabeled ME",
+   "area_cm2": null,
+   "how": "每皿初始活度为 0.100 mL × 20 MBq/mL = 2.00 MBq。原文未给高锝酸钠的质量浓度或每毫克盐的活度。",
+   "evidence": "The final concentration of 99mTc in both MEs formulations was 20 MBq/ml. … Aliquots of 100 μl of each ME formulation were added"
+  },
+  {
+   "test": "Progesterone release across a dialysis membrane",
+   "label": "CE-forming ME (progesterone)",
+   "dose_mg": null,
+   "sample_amount": "2 ml formulation, 1.1 cm thick slab",
+   "area_cm2": 1.77,
+   "how": "孕酮为 10 mg/g。每池剂量等于 2 mL × 含药微乳密度（g/mL）× 10 mg/g；原文未给含药微乳密度或样品质量。",
+   "evidence": "The final progesterone concentration of 1% (w/w) … The donor chamber was charged with 2 ml of formulations which formed a 1.1 cm thick slab."
+  },
+  {
+   "test": "Progesterone release across a dialysis membrane",
+   "label": "LC-forming ME (progesterone)",
+   "dose_mg": null,
+   "sample_amount": "2 ml formulation, 1.1 cm thick slab",
+   "area_cm2": 1.77,
+   "how": "孕酮为 10 mg/g。每池剂量等于 2 mL × 含药前体密度（g/mL）× 10 mg/g；原文未给含药前体密度或样品质量。",
+   "evidence": "The final progesterone concentration of 1% (w/w) … The donor chamber was charged with 2 ml of formulations which formed a 1.1 cm thick slab."
+  },
+  {
+   "test": "Progesterone release across a dialysis membrane",
+   "label": "oil solution",
+   "dose_mg": null,
+   "sample_amount": "2 ml formulation, 1.1 cm thick slab",
+   "area_cm2": 1.77,
+   "how": "孕酮为 10 mg/g。每池剂量等于 2 mL × 含药油溶液密度（g/mL）× 10 mg/g；题给 0.95 g/mL 是纯载体油的密度，原文未给含药溶液密度或样品质量。",
+   "evidence": "The donor chamber was charged with 2 ml of formulations … Progesterone dissolved in Migloyol 812N (1%, w/w) was used as a control solution."
+  }
+ ],
+ "flags": [
+  "图 6 报告给药部位的剩余放射活度百分比。活度下降同时受制剂铺展和示踪剂释放影响，不能直接用 100% 减去剩余百分比求药物释放率。图 7 报告孕酮累积释放百分比。",
+  "放射性标记和尼罗红制剂的体积换算使用题给组分密度及体积可加假设。尼罗红的估算值接近 0.005 wt% 的舍入边界，定量复用时宜保留原始浓度 50 μg/mL。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

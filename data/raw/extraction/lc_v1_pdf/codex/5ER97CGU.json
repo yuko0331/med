@@ -1,0 +1,654 @@
+{
+ "pmid": "42562133",
+ "pmcid": null,
+ "doi": "10.1016/j.ijpharm.2026.127284",
+ "year": 2026,
+ "journal": "International Journal of Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable lipid precursors form bulk inverse hexagonal or lamellar depots upon contact with aqueous fluid."
+ },
+ "system": "Quject® gel containing lecithin (Soy PC S 100), Span 20, and tocopherol acetate, prepared with ethanol and DMSO.",
+ "route": {
+  "intended": "subcutaneous injection for postoperative analgesia",
+  "in_vivo": "subcutaneous injection in rats and mice"
+ },
+ "drugs": [
+  {
+   "name": "ropivacaine",
+   "salt_form": "HCl",
+   "loading_raw": null,
+   "src": "Sections 2.1–2.3"
+  }
+ ],
+ "comp_unit": null,
+ "formulations": [
+  {
+   "label": "Depot #101",
+   "comp": {},
+   "extra": {
+    "solution A": "lecithin (Soy PC S 100), Span 20, and tocopherol acetate in ethanol",
+    "solution B": "ropivacaine in DMSO",
+    "solution A:solution B": "3:1 w/w"
+   },
+   "drug_loaded": true,
+   "note": "Selected for structural, release, pharmacokinetic, and efficacy studies.",
+   "src": "Sections 2.2–2.3, 3.1, 3.5–3.6"
+  },
+  {
+   "label": "Depot #102",
+   "comp": {},
+   "extra": {
+    "solution A": "lecithin (Soy PC S 100), Span 20, and tocopherol acetate in ethanol",
+    "solution B": "ropivacaine in DMSO",
+    "solution A:solution B": "3:1 w/w"
+   },
+   "drug_loaded": true,
+   "note": "Lamellar comparator with a distinct lipid ratio.",
+   "src": "Sections 2.2–2.3 and 3.1"
+  },
+  {
+   "label": "Depot #103",
+   "comp": {},
+   "extra": {
+    "solution A": "lecithin (Soy PC S 100), Span 20, and tocopherol acetate in ethanol",
+    "solution B": "ropivacaine in DMSO",
+    "solution A:solution B": "3:1 w/w"
+   },
+   "drug_loaded": true,
+   "note": "Lamellar comparator with a distinct lipid ratio.",
+   "src": "Sections 2.2–2.3 and 3.1"
+  },
+  {
+   "label": "Depot #104",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Release-screening formulation; individual lipid amounts unavailable.",
+   "src": "Section 3.1; Fig 2B caption"
+  },
+  {
+   "label": "Depot #105",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Release-screening formulation; individual lipid amounts unavailable.",
+   "src": "Section 3.1; Fig 2B caption"
+  },
+  {
+   "label": "Depot #106",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Release-screening formulation; individual lipid amounts unavailable.",
+   "src": "Section 3.1; Fig 2B caption"
+  },
+  {
+   "label": "Depot #107",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Release-screening formulation; individual lipid amounts unavailable.",
+   "src": "Section 3.1; Fig 2B caption"
+  },
+  {
+   "label": "Depot #108",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Release-screening formulation; individual lipid amounts unavailable.",
+   "src": "Section 3.1; Fig 2B caption"
+  },
+  {
+   "label": "Depot #109",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Release-screening formulation; individual lipid amounts unavailable.",
+   "src": "Section 3.1; Fig 2B caption"
+  },
+  {
+   "label": "Depot #101 (G2)",
+   "comp": {},
+   "extra": {
+    "DiD": "fluorescent tracer mixed with Depot #101; amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "DiD-labeled variant used for depot localization.",
+   "src": "Section 2.8; Fig 7 caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "Depot #101",
+   "state": "Gel after mixing solution C with water or phosphate buffer at 1:2 under continuous stirring",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.8,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS; morphology corroborated by cryo-TEM",
+   "src": "Sections 2.3 and 3.2; Figs 3 and 5B"
+  },
+  {
+   "label": "Depot #102",
+   "state": "Gel after mixing solution C with water or phosphate buffer at 1:2 under continuous stirring",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 8.87,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS; morphology examined by cryo-TEM",
+   "src": "Sections 2.3 and 3.2; Fig 3"
+  },
+  {
+   "label": "Depot #103",
+   "state": "Gel after mixing solution C with water or phosphate buffer at 1:2 under continuous stirring",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 8.87,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Sections 2.3 and 3.2"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Ternary Soy PC S 100/Span 20/tocopherol acetate diagram identifying the gelation zone upon aqueous exposure.",
+   "src": "Fig 2A caption; Sections 2.2 and 3.1"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "Depot #101",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 79.3,
+   "sd": null,
+   "unit": "cP",
+   "cond": "Liquid state at 22° ± 3° C",
+   "src": "Section 2.4"
+  },
+  {
+   "label": "Depot #102",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 68.0,
+   "sd": null,
+   "unit": "cP",
+   "cond": "Liquid state at 22° ± 3° C",
+   "src": "Section 2.4"
+  },
+  {
+   "label": "Depot #103",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 73.5,
+   "sd": null,
+   "unit": "cP",
+   "cond": "Liquid state at 22° ± 3° C",
+   "src": "Section 2.4"
+  },
+  {
+   "label": "Depot #101",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": "G′ > G″",
+   "sd": null,
+   "unit": null,
+   "cond": "After gelation, 5–37° C; oscillatory measurements at 0.5% strain",
+   "src": "Sections 2.4 and 3.3; Fig 4"
+  },
+  {
+   "label": "Depot #101",
+   "sample": "gel",
+   "test": "other",
+   "value": "tan δ < 0.2",
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "37° C; frequency sweep 0.1–100 rad/s at 0.5% strain",
+   "src": "Sections 2.4 and 3.3"
+  },
+  {
+   "label": "Depot #101",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "1–3",
+   "sd": null,
+   "unit": "min",
+   "cond": "Upon contact with aqueous fluid; visual and rheological time-sweep assessments in the hexagonal depot discussion",
+   "src": "Section 3.3"
+  },
+  {
+   "label": "Depot #102",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": "Lower G′ and greater frequency dependence than Depot #101",
+   "sd": null,
+   "unit": null,
+   "cond": "Post-gelation frequency sweep, 0.1–100 rad/s at 0.5% strain",
+   "src": "Sections 2.4 and 3.3"
+  },
+  {
+   "label": "Depot #103",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": "Lower G′ and greater frequency dependence than Depot #101",
+   "sd": null,
+   "unit": null,
+   "cond": "Post-gelation frequency sweep, 0.1–100 rad/s at 0.5% strain",
+   "src": "Sections 2.4 and 3.3"
+  }
+ ],
+ "release": [
+  {
+   "test": "Cumulative in vitro ropivacaine release by HPLC",
+   "labels": [
+    "Depot #101",
+    "Depot #102",
+    "Depot #103",
+    "Depot #104",
+    "Depot #105",
+    "Depot #106",
+    "Depot #107",
+    "Depot #108",
+    "Depot #109"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "50 μL of each formulation gelled directly in buffer for 30–60 min before rotation",
+   "medium": "5 mM phosphate buffer",
+   "medium_ph": 6.0,
+   "volume_ml": 5,
+   "temp_c": 37,
+   "agitation": "30 rpm on a vertical multi-function rotator",
+   "replacement": "4 mL withdrawn and immediately replaced with an equal volume of fresh buffer",
+   "duration_raw": "14 days",
+   "sampling_raw": "days 0, 1, 3, 7, 10, and 14",
+   "figure": "Fig 2B; Fig 5A",
+   "src": "Section 2.5; Figs 2B and 5A captions; Section 3.4",
+   "points": [
+    {
+     "label": "Depot #101",
+     "t_raw": 0,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 3.8,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4"
+    },
+    {
+     "label": "Depot #101",
+     "t_raw": 1,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 23.33,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4"
+    },
+    {
+     "label": "Depot #101",
+     "t_raw": 3,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 31.64,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4"
+    },
+    {
+     "label": "Depot #101",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 43.66,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4"
+    },
+    {
+     "label": "Depot #101",
+     "t_raw": 14,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 95.91,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4"
+    },
+    {
+     "label": "Depot #102",
+     "t_raw": 0,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 21.51,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4"
+    },
+    {
+     "label": "Depot #102",
+     "t_raw": 1,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 88.32,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4"
+    },
+    {
+     "label": "Depot #102",
+     "t_raw": 3,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 92.7,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4, 72-h (Day 3) comparison"
+    },
+    {
+     "label": "Depot #102",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "≈",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4"
+    },
+    {
+     "label": "Depot #103",
+     "t_raw": 0,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 24.05,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4, initial burst"
+    },
+    {
+     "label": "Depot #103",
+     "t_raw": 1,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 61.54,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4"
+    },
+    {
+     "label": "Depot #103",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 92.16,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4"
+    },
+    {
+     "label": "Depot #103",
+     "t_raw": 14,
+     "t_unit": "day",
+     "op": "≈",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "Depot #101",
+     "model": "Near-linear release; diffusion-controlled interpretation",
+     "params": null,
+     "src": "Section 3.4"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "Depot #101",
+   "is_control": false,
+   "species": "male Sprague–Dawley rat",
+   "route": "subcutaneous",
+   "dose_raw": "4 mg/kg",
+   "sampling_raw": "0, 0.5, 1, 1.5, 2, 4, 8, 12, 24, 36, 48, 60, and 72 h",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 58.13,
+     "sd": 10.36,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 3.5,
+     "sd": 1.0,
+     "unit": "h"
+    },
+    {
+     "name": "t½",
+     "value": 5.98,
+     "sd": 1.8,
+     "unit": "h"
+    },
+    {
+     "name": "tlast",
+     "value": 42,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "AUCinf",
+     "value": 496.85,
+     "sd": 34.15,
+     "unit": "ng⋅h/mL"
+    }
+   ],
+   "note": "Plasma LC-MS/MS; non-compartmental analysis; n = 4/group.",
+   "src": "Sections 2.6 and 3.5; Fig 6 caption"
+  },
+  {
+   "label": "Depot #102",
+   "is_control": false,
+   "species": "male Sprague–Dawley rat",
+   "route": "subcutaneous",
+   "dose_raw": "4 mg/kg",
+   "sampling_raw": "0, 0.5, 1, 1.5, 2, 4, 8, 12, 24, 36, 48, 60, and 72 h",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 116.4,
+     "sd": 19.13,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 3.5,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "tlast",
+     "value": 10,
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Plasma LC-MS/MS; non-compartmental analysis; n = 4/group.",
+   "src": "Sections 2.6 and 3.5; Fig 6 caption"
+  },
+  {
+   "label": "ropivacaine HCl solution",
+   "is_control": true,
+   "species": "male Sprague–Dawley rat",
+   "route": "subcutaneous",
+   "dose_raw": "4 mg/kg",
+   "sampling_raw": "0, 0.5, 1, 1.5, 2, 4, 8, 12, 24, 36, 48, 60, and 72 h",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 231.0,
+     "sd": 43.31,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 0.63,
+     "sd": 0.25,
+     "unit": "h"
+    },
+    {
+     "name": "t½",
+     "value": 0.81,
+     "sd": 0.03,
+     "unit": "h"
+    },
+    {
+     "name": "tlast",
+     "value": 8,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "AUCinf",
+     "value": 599.33,
+     "sd": 38.13,
+     "unit": "ng⋅h/mL"
+    }
+   ],
+   "note": "Plasma LC-MS/MS; non-compartmental analysis; n = 4/group.",
+   "src": "Sections 2.6 and 3.5; Fig 6 caption"
+  },
+  {
+   "label": "Depot #101",
+   "is_control": false,
+   "species": "male Sprague–Dawley rat",
+   "route": "subcutaneous after plantar incision",
+   "dose_raw": "100 μL/head",
+   "sampling_raw": "Baseline, post-surgery/pre-dose; 1, 2, 3, 4, 5, 6, and 24 h; 2, 3, and 5 days",
+   "metrics": [
+    {
+     "name": "Sustained analgesia by von Frey test",
+     "value": 72,
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "n = 6/group. Paw withdrawal threshold remained significantly above the allodynia threshold through 72 h.",
+   "src": "Sections 2.7 and 3.6; Fig 8B caption"
+  },
+  {
+   "label": "ropivacaine HCl solution",
+   "is_control": true,
+   "species": "male Sprague–Dawley rat",
+   "route": "subcutaneous after plantar incision",
+   "dose_raw": "100 μL/head",
+   "sampling_raw": "Baseline, post-surgery/pre-dose; 1, 2, 3, 4, 5, 6, and 24 h; 2, 3, and 5 days",
+   "metrics": [
+    {
+     "name": "Near-baseline paw withdrawal threshold recovery",
+     "value": "1–2",
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "Analgesic effect fully dissipated by",
+     "value": 6,
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "von Frey test; n = 6/group.",
+   "src": "Sections 2.7 and 3.6"
+  },
+  {
+   "label": "vehicle",
+   "is_control": true,
+   "species": "male Sprague–Dawley rat",
+   "route": "subcutaneous after plantar incision",
+   "dose_raw": "100 μL/head",
+   "sampling_raw": "Baseline, post-surgery/pre-dose; 1, 2, 3, 4, 5, 6, and 24 h; 2, 3, and 5 days",
+   "metrics": [],
+   "note": "Minimal, short-lived analgesic effect; vehicle composition unspecified; n = 6/group.",
+   "src": "Sections 2.7 and 3.6"
+  },
+  {
+   "label": "commercial reference (Experal)",
+   "is_control": true,
+   "species": "male Sprague–Dawley rat",
+   "route": "subcutaneous after plantar incision",
+   "dose_raw": "100 μL/head",
+   "sampling_raw": "Baseline, post-surgery/pre-dose; 1, 2, 3, 4, 5, 6, and 24 h; 2, 3, and 5 days",
+   "metrics": [],
+   "note": "Minimal, short-lived analgesic effect; commercial control identity conflicts with Fig 8B caption; n = 6/group.",
+   "src": "Sections 2.7 and 3.6; Fig 8B caption"
+  },
+  {
+   "label": "Depot #101 (G2)",
+   "is_control": false,
+   "species": "male BALB/c nude mouse",
+   "route": "subcutaneous",
+   "dose_raw": null,
+   "sampling_raw": "0 h, 1 h; 1, 2, 3, 7, 14, 21, and 28 days",
+   "metrics": [
+    {
+     "name": "Localized DiD fluorescence visible through",
+     "value": 28,
+     "sd": null,
+     "unit": "days"
+    }
+   ],
+   "note": "DiD fluorescence tracks residual lipid matrix. Ropivacaine retention was not measured by imaging.",
+   "src": "Sections 2.8 and 3.5; Fig 7 caption"
+  },
+  {
+   "label": "DiD positive control (G1)",
+   "is_control": true,
+   "species": "male BALB/c nude mouse",
+   "route": "subcutaneous",
+   "dose_raw": null,
+   "sampling_raw": "0 h, 1 h; 1, 2, 3, 7, 14, 21, and 28 days",
+   "metrics": [],
+   "note": "Rapid systemic distribution with markedly reduced fluorescence by Days 21 and 28.",
+   "src": "Section 2.8; Fig 7 caption"
+  }
+ ],
+ "digitize": [
+  "Fig 2B: nine cumulative release curves, Depots #101–#109, over 14 days; mean ± SD, n = 3.",
+  "Fig 5A: three cumulative release curves, Depots #101–#103, over 14 days; Section 3.4 supplies selected values.",
+  "Fig 4B–D: gel rheology for three depots at 5, 25, and 37° C over 0.1–100 rad/s.",
+  "Fig 6A: three plasma concentration–time profiles; sampling through 72 h in Section 2.6. Plotted time span unavailable.",
+  "Fig 8B: four paw withdrawal threshold profiles over 5 days."
+ ],
+ "flags": [
+  "Sections 2.2 and 3.1 report 22 candidate compositions. Only Depots #101–#109 are identified; individual lipid amounts and drug loadings are unavailable.",
+  "Section 2.3 gives 3:1 w/w for complete solutions A:B. The 1:2 aqueous mixing ratio applies to SAXS sample preparation.",
+  "Section 2.1 identifies ropivacaine HCl as the supplied material. Section 2.3 calls the depot ingredient ropivacaine without separately specifying its salt form.",
+  "Section 3.2 reports q ≈ 0.80, 1.38, and 1.60 nm⁻1 for Depot #101. The reported first peak and lattice parameter appear inconsistent.",
+  "Section 3.2 assigns both lamellar depots an approximate 8.87 nm d-spacing from a single broad peak at q ≈ 0.70 nm⁻1.",
+  "Section 3.4 estimates aqueous dimensions of ≈2.2 nm for hexagonal channels and ≈4.5 nm for lamellar interlayers, assuming 50% water content for the latter.",
+  "Section 2.4 assigns 79.3 cP to liquid Depot #101. Section 3.3 calls approximately 79.3 cP post-gelation viscosity.",
+  "Fig 4 caption lists tan δ values without formulation assignments: 0.086 and 0.75 at 5° C, 0.031 and 0.75 at 25° C, 0.75 at 37° C.",
+  "Section 2.2 gives <5 min as a screening criterion. Section 3.3 reports 1–3 min without individual gelation times for each depot.",
+  "The abstract reports ≥95% lamellar release by Day 7. Section 3.4 gives 92.16% for Depot #103.",
+  "Section 3.2 reports ≥88% lamellar release within 24 h. Section 3.4 gives 61.54% for Depot #103 on Day 1.",
+  "Fig 5A caption gives ≥60% for lamellar depletion without a time. Section 3.4 gives initial bursts of 21.51% and 24.05%.",
+  "Section 2.5 specifies pH 6.0 sink buffer. Day 0 is the initial burst; elapsed time to the first withdrawal is unspecified.",
+  "Section 2.6 reports four pharmacokinetic groups. Fig 6 and Section 3.5 identify only three.",
+  "Section 3.4 discusses a 100 μg/head dose. Section 2.7 reports 100 μL/head for efficacy; formulation concentration is unspecified.",
+  "Sections 2.7 and 3.6 name the commercial efficacy control Experal. Fig 8B caption names Nacaine.",
+  "Supplementary Tables S1–S4 are referenced but absent from the supplied article text."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

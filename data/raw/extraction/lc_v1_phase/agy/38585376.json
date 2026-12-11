@@ -1,0 +1,850 @@
+{
+ "pmid": "38585376",
+ "pmcid": "PMC10995948",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "bulk_gel",
+  "reason": "Bulk 7.10 MAG lyotropic mesophases studied for in meso membrane protein crystallization, not drug delivery"
+ },
+ "system": "7.10 MAG/water bulk mesophases with cholesterol, DOPC, and membrane proteins (Lnt, AlgE, A2aR) in detergent buffers",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "% (w/w)",
+ "formulations": [
+  {
+   "label": "710MAG100_W0",
+   "comp": {
+    "7.10 MAG": 100,
+    "water": 0
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Dry 7.10 MAG (0% w/w water)",
+   "src": "Methods: Sample Preparation; Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG95_W5",
+   "comp": {
+    "7.10 MAG": 95,
+    "water": 5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "7.10 MAG with 5% (w/w) water",
+   "src": "Fig 2C caption; Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG90_W10",
+   "comp": {
+    "7.10 MAG": 90,
+    "water": 10
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "7.10 MAG with 10% (w/w) water",
+   "src": "Fig 2B caption"
+  },
+  {
+   "label": "710MAG85_W15",
+   "comp": {
+    "7.10 MAG": 85,
+    "water": 15
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "7.10 MAG with 15% (w/w) water",
+   "src": "Fig 2A, 2J captions"
+  },
+  {
+   "label": "710MAG80_W20",
+   "comp": {
+    "7.10 MAG": 80,
+    "water": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "7.10 MAG with 20% (w/w) water",
+   "src": "Fig 3 caption; Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG70_W30",
+   "comp": {
+    "7.10 MAG": 70,
+    "water": 30
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "7.10 MAG with 30% (w/w) water",
+   "src": "Fig 2H, 2K captions"
+  },
+  {
+   "label": "710MAG65_W35",
+   "comp": {
+    "7.10 MAG": 65,
+    "water": 35
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "7.10 MAG with 35% (w/w) water",
+   "src": "Fig 2D, 2F captions; Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG60_W40",
+   "comp": {
+    "7.10 MAG": 60,
+    "water": 40
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "7.10 MAG with 40% (w/w) water",
+   "src": "Fig 2L caption; Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG55_W45",
+   "comp": {
+    "7.10 MAG": 55,
+    "water": 45
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "7.10 MAG with 45% (w/w) water",
+   "src": "Fig 2I caption"
+  },
+  {
+   "label": "710MAG40_W60",
+   "comp": {
+    "7.10 MAG": 40,
+    "water": 60
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Fully hydrated 7.10 MAG with 60% (w/w) water (also 0 mol % additive control)",
+   "src": "Fig 2E, 2G, 4, 9, 10 captions; Results text"
+  },
+  {
+   "label": "710MAG30_W70",
+   "comp": {
+    "7.10 MAG": 30,
+    "water": 70
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "7.10 MAG with 70% (w/w) water (upper limit of hydration series)",
+   "src": "Methods: Sample Preparation; Results: Phase Characterization text"
+  },
+  {
+   "label": "710MAG_Chol20mol_W60",
+   "comp": {
+    "water": 60
+   },
+   "extra": {
+    "7.10 MAG": "balance of 40% (w/w) lipid mixture",
+    "cholesterol": "20 mol % in 7.10 MAG"
+   },
+   "drug_loaded": false,
+   "note": "Cholesterol solubility threshold in fully hydrated 7.10 MAG",
+   "src": "Methods: Sample Preparation; Results: Compatibility with Cholesterol text; Fig 9"
+  },
+  {
+   "label": "710MAG_Chol30mol_W60",
+   "comp": {
+    "water": 60
+   },
+   "extra": {
+    "7.10 MAG": "balance of 40% (w/w) lipid mixture",
+    "cholesterol": "30 mol % in 7.10 MAG"
+   },
+   "drug_loaded": false,
+   "note": "Maximum cholesterol concentration tested in 7.10 MAG at 60% (w/w) water",
+   "src": "Methods: Sample Preparation; Results: Compatibility with Cholesterol text; Fig 9"
+  },
+  {
+   "label": "710MAG_DOPC15mol_W60",
+   "comp": {
+    "water": 60
+   },
+   "extra": {
+    "7.10 MAG": "balance of 40% (w/w) lipid mixture",
+    "DOPC": "~15 mol % in 7.10 MAG"
+   },
+   "drug_loaded": false,
+   "note": "Approximate onset (~15 mol % DOPC) of dramatic Pn3m lattice swelling",
+   "src": "Results: Compatibility with Cholesterol and DOPC text; Fig 10"
+  },
+  {
+   "label": "710MAG_DOPC30mol_W60",
+   "comp": {
+    "water": 60
+   },
+   "extra": {
+    "7.10 MAG": "balance of 40% (w/w) lipid mixture",
+    "DOPC": "30 mol % in 7.10 MAG"
+   },
+   "drug_loaded": false,
+   "note": "Maximum DOPC concentration tested in 7.10 MAG at 60% (w/w) water",
+   "src": "Methods: Sample Preparation; Results: Compatibility with DOPC text; Fig 10"
+  },
+  {
+   "label": "710MAG_BufferA",
+   "comp": {},
+   "extra": {
+    "7.10 MAG": "3 volumes dry molten lipid",
+    "Buffer A": "2 volumes (20 mM Na-citrate pH 6.0, 200 mM NaCl, 10% v/v glycerol, 0.05% w/v LMNG)"
+   },
+   "drug_loaded": false,
+   "note": "Protein-free Buffer A control mesophase",
+   "src": "Methods: Protein Production and Crystallization; Results: Compatibility with Test Membrane Proteins"
+  },
+  {
+   "label": "710MAG_BufferB",
+   "comp": {},
+   "extra": {
+    "7.10 MAG": "3 volumes dry molten lipid",
+    "Buffer B": "2 volumes (20 mM Tris-HCl pH 8.0, 150 mM NaCl, 0.45% v/v C8E4)"
+   },
+   "drug_loaded": false,
+   "note": "Protein-free Buffer B control mesophase",
+   "src": "Methods: Protein Production and Crystallization; Results: Compatibility with Test Membrane Proteins"
+  },
+  {
+   "label": "710MAG_Lnt",
+   "comp": {},
+   "extra": {
+    "7.10 MAG": "3 volumes dry molten lipid",
+    "Lnt": "13 mg/mL in Buffer A",
+    "Buffer A": "2 volumes (20 mM Na-citrate pH 6.0, 200 mM NaCl, 10% v/v glycerol, 0.05% w/v LMNG)"
+   },
+   "drug_loaded": false,
+   "note": "Lnt membrane protein-laden mesophase for SAXS and crystallization",
+   "src": "Methods: Protein Production and Crystallization; Results: Compatibility with Test Membrane Proteins"
+  },
+  {
+   "label": "710MAG_AlgE",
+   "comp": {},
+   "extra": {
+    "7.10 MAG": "3 volumes dry molten lipid",
+    "AlgE": "35 mg/mL in Buffer B",
+    "Buffer B": "2 volumes (20 mM Tris-HCl pH 8.0, 150 mM NaCl, 0.45% v/v C8E4)"
+   },
+   "drug_loaded": false,
+   "note": "AlgE membrane protein-laden mesophase for SAXS and crystallization",
+   "src": "Methods: Protein Production and Crystallization; Results: Compatibility with Test Membrane Proteins"
+  },
+  {
+   "label": "710MAG_Chol10wt_A2aR",
+   "comp": {},
+   "extra": {
+    "7.10 MAG": "3 volumes dry molten lipid doped with 10% (w/w) cholesterol",
+    "cholesterol": "10% (w/w) in 7.10 MAG",
+    "A2aR": "60 mg/mL in Buffer C",
+    "Buffer C": "2 volumes (25 mM HEPES pH 7.5, 800 mM NaCl, 220 mM imidazole, glycerol, DDM, CHS, ZM241385)"
+   },
+   "drug_loaded": false,
+   "note": "A2aR GPCR-laden cubic mesophase for crystallization (no SAXS reported)",
+   "src": "Methods: Protein Production and Crystallization"
+  }
+ ],
+ "phase": [
+  {
+   "label": "710MAG100_W0",
+   "state": "dry lipid, operational heating from 25 °C (before melting)",
+   "temp_raw": "25 to <32 °C",
+   "with_drug": false,
+   "phase": "Lc",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG100_W0",
+   "state": "dry lipid, operational heating from 25 °C (melting complete at 32 °C)",
+   "temp_raw": "≥32 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG100_W0",
+   "state": "dry lipid, operational cooling from 25 °C",
+   "temp_raw": "25 to -5 °C",
+   "with_drug": false,
+   "phase": "Lc",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG95_W5",
+   "state": "5% (w/w) water, operational heating (FI low-temperature boundary)",
+   "temp_raw": "≥~27 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG95_W5",
+   "state": "5% (w/w) water, operational heating",
+   "temp_raw": "95 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "WAXS and SAXS",
+   "src": "Fig 2C caption"
+  },
+  {
+   "label": "710MAG90_W10",
+   "state": "10% (w/w) water, equilibrated at RT",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "WAXS and SAXS",
+   "src": "Fig 2B caption"
+  },
+  {
+   "label": "710MAG90_W10",
+   "state": "10% (w/w) water, operational cooling from 25 °C (undercooled)",
+   "temp_raw": "25 to -5 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG85_W15",
+   "state": "15% (w/w) water",
+   "temp_raw": "5 °C",
+   "with_drug": false,
+   "phase": "Lc",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "WAXS and SAXS",
+   "src": "Fig 2A caption"
+  },
+  {
+   "label": "710MAG85_W15",
+   "state": "15% (w/w) water, equilibrated at RT",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 38.8,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Fig 2J caption"
+  },
+  {
+   "label": "710MAG80_W20",
+   "state": "20% (w/w) water, operational cooling from 25 °C before freezing",
+   "temp_raw": "25 to ~12 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text; Fig 3 caption"
+  },
+  {
+   "label": "710MAG80_W20",
+   "state": "20% (w/w) water, operational cooling (spontaneous transition from undercooled Lalpha)",
+   "temp_raw": "~10 to -5 °C",
+   "with_drug": false,
+   "phase": "Lc",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text; Fig 3 caption"
+  },
+  {
+   "label": "710MAG70_W30",
+   "state": "30% (w/w) water, equilibrated at RT (spotty pattern)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 2H caption"
+  },
+  {
+   "label": "710MAG70_W30",
+   "state": "30% (w/w) water, operational heating",
+   "temp_raw": "27 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 122.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Fig 2K caption"
+  },
+  {
+   "label": "710MAG70_W30",
+   "state": "30% (w/w) water, operational cooling from 25 °C (undercooled)",
+   "temp_raw": "25 to -5 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG65_W35",
+   "state": "35% (w/w) water, equilibrated at RT",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "WAXS and SAXS",
+   "src": "Fig 2D, 2F captions"
+  },
+  {
+   "label": "710MAG65_W35",
+   "state": "35% (w/w) water, operational cooling from 25 °C (undercooled)",
+   "temp_raw": "25 to -5 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG65_W35",
+   "state": "~35% (w/w) water, operational heating (full hydration boundary at high temperature)",
+   "temp_raw": "96 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG65_W35",
+   "state": "~35% (w/w) water, operational heating above FI boundary",
+   "temp_raw": ">~96 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG60_W40",
+   "state": "40% (w/w) water, equilibrated at RT (onset of full hydration)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 93.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Fig 2L caption; Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG60_W40",
+   "state": "40% (w/w) water, operational cooling from 25 °C (undercooled)",
+   "temp_raw": "25 to -5 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG60_W40",
+   "state": "40% (w/w) water, operational heating above FI boundary",
+   "temp_raw": ">~96 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG55_W45",
+   "state": "45% (w/w) water, equilibrated at RT (spotty pattern, full hydration)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 2I caption"
+  },
+  {
+   "label": "710MAG55_W45",
+   "state": "45% (w/w) water, operational cooling from 25 °C (undercooled)",
+   "temp_raw": "25 to -5 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG40_W60",
+   "state": "60% (w/w) water (full hydration), equilibrated at RT",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "WAXS and SAXS",
+   "src": "Fig 2E, 2G captions"
+  },
+  {
+   "label": "710MAG40_W60",
+   "state": "60% (w/w) water (0 mol % cholesterol control, reported as ~110 Å)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 110,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results: Compatibility with Cholesterol text; Fig 9"
+  },
+  {
+   "label": "710MAG40_W60",
+   "state": "60% (w/w) water (0 mol % DOPC control), prepared at 20 °C",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 108,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results: Compatibility with DOPC text; Fig 10"
+  },
+  {
+   "label": "710MAG40_W60",
+   "state": "60% (w/w) water, cooled in 5 °C steps (30 min each)",
+   "temp_raw": "20, 15, 10, 5, and 0 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 9, 10 captions; Results: Compatibility text"
+  },
+  {
+   "label": "710MAG40_W60",
+   "state": "60% (w/w) water, operational cooling from 25 °C (undercooled below ~15 °C)",
+   "temp_raw": "25 to -5 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational and Approach-to-Equilibrium text"
+  },
+  {
+   "label": "710MAG40_W60",
+   "state": "60% (w/w) water, heating in 1 °C steps (10 min each, 6 °C/h)",
+   "temp_raw": "94 to <~100 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text; Fig 4 caption"
+  },
+  {
+   "label": "710MAG40_W60",
+   "state": "60% (w/w) water, heating in 1 °C steps (6 °C/h), direct transition",
+   "temp_raw": "~100 to ~103 °C",
+   "with_drug": false,
+   "phase": "Pn3m+isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Fig 4 caption"
+  },
+  {
+   "label": "710MAG40_W60",
+   "state": "60% (w/w) water, heating in 1 °C steps (10 min each, 6 °C/h)",
+   "temp_raw": "~103 to 105 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text; Fig 4 caption"
+  },
+  {
+   "label": "710MAG40_W60",
+   "state": "60% (w/w) water, approach-to-equilibrium heating after LN2 quench and 40 min at -5 °C",
+   "temp_raw": "-5 to ~15 °C",
+   "with_drug": false,
+   "phase": "Lc",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Approach-to-Equilibrium Phase Behavior text"
+  },
+  {
+   "label": "710MAG30_W70",
+   "state": "70% (w/w) water (full hydration with excess water), equilibrated at RT",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG30_W70",
+   "state": "70% (w/w) water, operational cooling from 25 °C (undercooled)",
+   "temp_raw": "25 to -5 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Operational Phase Diagram text"
+  },
+  {
+   "label": "710MAG30_W70",
+   "state": "70% (w/w) water, approach-to-equilibrium heating after LN2 quench",
+   "temp_raw": "-5 to ~15 °C",
+   "with_drug": false,
+   "phase": "Lc",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and WAXS",
+   "src": "Results: Approach-to-Equilibrium Phase Behavior text"
+  },
+  {
+   "label": "710MAG_Chol20mol_W60",
+   "state": "60% (w/w) water, 20 mol % cholesterol in 7.10 MAG (Pn3m ~110 Å)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m+crystalline cholesterol",
+   "spacing_value": 110,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results: Compatibility with Cholesterol text; Fig 9 caption"
+  },
+  {
+   "label": "710MAG_Chol20mol_W60",
+   "state": "60% (w/w) water, 20 mol % cholesterol, cooled in 5 °C steps (30 min each)",
+   "temp_raw": "20, 15, 10, 5, and 0 °C",
+   "with_drug": false,
+   "phase": "Pn3m+crystalline cholesterol",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Compatibility with Cholesterol text; Fig 9 caption"
+  },
+  {
+   "label": "710MAG_Chol30mol_W60",
+   "state": "60% (w/w) water, 30 mol % cholesterol in 7.10 MAG (Pn3m ~110 Å)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m+crystalline cholesterol",
+   "spacing_value": 110,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results: Compatibility with Cholesterol text; Fig 9 caption"
+  },
+  {
+   "label": "710MAG_Chol30mol_W60",
+   "state": "60% (w/w) water, 30 mol % cholesterol, cooled in 5 °C steps (30 min each)",
+   "temp_raw": "20, 15, 10, 5, and 0 °C",
+   "with_drug": false,
+   "phase": "Pn3m+crystalline cholesterol",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Compatibility with Cholesterol text; Fig 9 caption"
+  },
+  {
+   "label": "710MAG_DOPC15mol_W60",
+   "state": "60% (w/w) water, ~15 mol % DOPC in 7.10 MAG (onset of steep swelling)",
+   "temp_raw": "0 to 25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Compatibility with DOPC text; Fig 10 caption"
+  },
+  {
+   "label": "710MAG_DOPC30mol_W60",
+   "state": "60% (w/w) water, 30 mol % DOPC in 7.10 MAG",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 210,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results: Compatibility with DOPC text"
+  },
+  {
+   "label": "710MAG_DOPC30mol_W60",
+   "state": "60% (w/w) water, 30 mol % DOPC, cooled in 5 °C steps (30 min each)",
+   "temp_raw": "20, 15, 10, 5, and 0 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results & Discussion: Compatibility with DOPC text; Fig 10 caption"
+  },
+  {
+   "label": "710MAG_BufferA",
+   "state": "3:2 v/v molten 7.10 MAG : Buffer A, duplicate average",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 106.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results: Compatibility with Test Membrane Proteins text; Fig 11"
+  },
+  {
+   "label": "710MAG_BufferB",
+   "state": "3:2 v/v molten 7.10 MAG : Buffer B, duplicate average",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 104.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results: Compatibility with Test Membrane Proteins text; Fig 11"
+  },
+  {
+   "label": "710MAG_Lnt",
+   "state": "3:2 v/v molten 7.10 MAG : Lnt (13 mg/mL in Buffer A), duplicate average",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 104.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results: Compatibility with Test Membrane Proteins text; Fig 11"
+  },
+  {
+   "label": "710MAG_AlgE",
+   "state": "3:2 v/v molten 7.10 MAG : AlgE (35 mg/mL in Buffer B), dominant Pn3m",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m+Im3m",
+   "spacing_value": 111.6,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results: Compatibility with Test Membrane Proteins text; Fig 11"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Operational T-C diagram of 7.10 MAG/water (0-70% w/w water, -5 to 105 °C, heating and cooling): Lc, Lalpha, Ia3d, Pn3m, FI",
+   "src": "Fig 3"
+  },
+  {
+   "what": "Approach-to-equilibrium T-C diagram of 7.10 MAG/water (0-70% w/w water, -5 to 65 °C, heating): Lc, Lc+ice, Lalpha, Ia3d, Pn3m, FI",
+   "src": "Fig 7"
+  },
+  {
+   "what": "Phase and lattice parameter diagram of 7.10 MAG/cholesterol at 60% w/w water (0-30 mol % cholesterol, 25 to 0 °C): Pn3m, crystalline cholesterol",
+   "src": "Fig 9"
+  },
+  {
+   "what": "Phase and lattice parameter diagram of 7.10 MAG/DOPC at 60% w/w water (0-30 mol % DOPC, 25 to 0 °C): Pn3m",
+   "src": "Fig 10"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3: operational T-C phase diagram of 7.10 MAG/water (0-70% w/w water, -5 to 105 °C), phases Lc, Lalpha, Ia3d, Pn3m, FI",
+  "Fig 4: structure parameters vs temperature (94-105 °C, 1 °C steps) for 7.10 MAG with 60% w/w water across Pn3m-to-FI transition",
+  "Fig 5: structure parameters of 7.10 MAG/water phases vs temperature (25-105 °C, A) and water content (0-70% w/w, B) upon heating",
+  "Fig 6: lattice parameters of 7.10 MAG/water phases vs temperature (25 to -5 °C, A) and water content (0-70% w/w, B) upon cooling",
+  "Fig 7: approach-to-equilibrium T-C phase diagram of 7.10 MAG/water (0-70% w/w water, -5 to 65 °C), Lc, Lc+ice, Lalpha, Ia3d, Pn3m, FI",
+  "Fig 8: lattice parameters of 7.10 MAG/water phases vs temperature (-5 to 65 °C) and water content (0-70% w/w) under approach-to-equilibrium heating",
+  "Fig 9: lattice parameters and phases of 7.10 MAG/cholesterol (60% w/w water) vs temperature (25-0 °C) and cholesterol (0-30 mol %)",
+  "Fig 10: Pn3m lattice parameters of 7.10 MAG/DOPC (60% w/w water) vs temperature (25-0 °C) and DOPC concentration (0-30 mol %)",
+  "Fig 11: cubic-Pn3m lattice parameters of 7.10 MAG with water, Buffer A, Buffer B, Lnt, and AlgE at 25 °C"
+ ],
+ "flags": [
+  "Not a drug delivery study: characterizes bulk 7.10 MAG mesophases for in meso membrane protein crystallization (Lnt, AlgE, A2aR; ZM241385 ligand stabilizes A2aR)",
+  "DOI, journal, and publication year are not stated in the article text (only PDB analysis date 9 January 2024 in Fig 1)",
+  "Binary compositions reported as % (w/w) water (0-70% in 5% steps); 7.10 MAG % in comp is 100 minus water %",
+  "Pn3m lattice parameter at 25 °C is 93.0 Å at 40% w/w water vs 108 or ~110 Å at 60% w/w water",
+  "Fluid isotropic melt/inverse micellar phase reported as FI by SAXS/WAXS is mapped to isotropic in phase entries",
+  "Typo in Fig 10 caption states 'cholesterol concentration (B)' instead of 'DOPC concentration (B)'",
+  "In AlgE mesophase, cubic-Pn3m (111.6 Å) dominates with trace second phase likely cubic-Im3m; higher DOPC samples also had trace unidentified phase"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1+prompt_v1_phase_addendum.md"
+}

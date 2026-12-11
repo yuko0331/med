@@ -1,0 +1,198 @@
+{
+ "study_id": "3ZBUKA8Z",
+ "drug": {
+  "name": "naltrexone",
+  "loading_raw": "0.5, 0.75, 1% or 5% (w/w); dissolved up to 1%; suspended at 5% in BRIJ-80 only",
+  "salt_form": "hydrochloride"
+ },
+ "comp_unit": "BRIJ 97:PG ratio (w/w) in the precursor vehicle",
+ "FORMULATIONS": [
+  {
+   "label": "BRIJ-95",
+   "comp": {
+    "BRIJ 97": 95,
+    "PG": 5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Selected for hydration and swelling studies."
+  },
+  {
+   "label": "BRIJ-90",
+   "comp": {
+    "BRIJ 97": 90,
+    "PG": 10
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Screened precursor with a transient lamellar phase upon hydration."
+  },
+  {
+   "label": "BRIJ-80",
+   "comp": {
+    "BRIJ 97": 80,
+    "PG": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Selected for hydration and swelling studies."
+  },
+  {
+   "label": "BRIJ-60",
+   "comp": {
+    "BRIJ 97": 60,
+    "PG": 40
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Screened precursor."
+  },
+  {
+   "label": "BRIJ-30",
+   "comp": {
+    "BRIJ 97": 30,
+    "PG": 70
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Screening endpoint; precursors with more than 50% PG did not form a hexagonal phase."
+  },
+  {
+   "label": "BRIJ-95_NTX0.5",
+   "comp": {
+    "BRIJ 97": 95,
+    "PG": 5
+   },
+   "extra": {
+    "naltrexone hydrochloride": "0.5% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Clear, fluid precursor."
+  },
+  {
+   "label": "BRIJ-95_NTX0.75",
+   "comp": {
+    "BRIJ 97": 95,
+    "PG": 5
+   },
+   "extra": {
+    "naltrexone hydrochloride": "0.75% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Clear, fluid precursor."
+  },
+  {
+   "label": "BRIJ-95_NTX1",
+   "comp": {
+    "BRIJ 97": 95,
+    "PG": 5
+   },
+   "extra": {
+    "naltrexone hydrochloride": "1% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Dissolved drug; tested for release."
+  },
+  {
+   "label": "BRIJ-80_NTX0.5",
+   "comp": {
+    "BRIJ 97": 80,
+    "PG": 20
+   },
+   "extra": {
+    "naltrexone hydrochloride": "0.5% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Clear, fluid precursor."
+  },
+  {
+   "label": "BRIJ-80_NTX0.75",
+   "comp": {
+    "BRIJ 97": 80,
+    "PG": 20
+   },
+   "extra": {
+    "naltrexone hydrochloride": "0.75% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Clear, fluid precursor."
+  },
+  {
+   "label": "BRIJ-80_NTX1",
+   "comp": {
+    "BRIJ 97": 80,
+    "PG": 20
+   },
+   "extra": {
+    "naltrexone hydrochloride": "1% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Dissolved drug; tested for release."
+  },
+  {
+   "label": "BRIJ-80_NTX5",
+   "comp": {
+    "BRIJ 97": 80,
+    "PG": 20
+   },
+   "extra": {
+    "naltrexone hydrochloride": "5% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Precursor suspension became transparent during hydration as drug dissolved."
+  },
+  {
+   "label": "BRIJ-95_W20",
+   "comp": {
+    "BRIJ 97": 95,
+    "PG": 5
+   },
+   "extra": {
+    "water": "20% (w/w) in hydrated system"
+   },
+   "drug_loaded": false,
+   "note": "Lamellar phase."
+  },
+  {
+   "label": "BRIJ-90_W70",
+   "comp": {
+    "BRIJ 97": 90,
+    "PG": 10
+   },
+   "extra": {
+    "water": "70% (w/w) in hydrated system"
+   },
+   "drug_loaded": false,
+   "note": "Normal hexagonal phase coexisting with excess water."
+  },
+  {
+   "label": "BRIJ-60_W30",
+   "comp": {
+    "BRIJ 97": 60,
+    "PG": 40
+   },
+   "extra": {
+    "water": "30% (w/w) in hydrated system"
+   },
+   "drug_loaded": false,
+   "note": "Normal hexagonal phase coexisting with excess water."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Naltrexone release during in situ gel formation",
+   "labels": [
+    "BRIJ-95_NTX1",
+    "BRIJ-80_NTX1",
+    "BRIJ-80_NTX5"
+   ],
+   "sample": "Fluid precursor applied to donor compartment; cellulose membrane, cutoff 1000 Da. Donor amount unreported.",
+   "medium": "phosphate-buffered saline (100 mM)",
+   "volume_ml": null,
+   "apparatus": "franz_cell",
+   "figure": "Fig 4A–C"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

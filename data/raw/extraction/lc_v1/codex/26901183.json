@@ -1,0 +1,470 @@
+{
+ "pmid": "26901183",
+ "pmcid": "PMC6273544",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "mixed",
+  "reason": "Topical bulk lamellar and hexagonal liquid crystals were evaluated alongside a microemulsion and an emulsion control."
+ },
+ "system": "Polyether functional siloxane (PFS), silicone glycol copolymer fluid (SFGC), and an aqueous carbomer homopolymer type A (C971) dispersion",
+ "route": {
+  "intended": "topical skin application",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "methotrexate",
+   "salt_form": null,
+   "loading_raw": "1.25% wt/wt added in the oil phase",
+   "src": "Sections 3.1 and 3.2; Table 5"
+  }
+ ],
+ "comp_unit": "% w/w as listed in Table 5",
+ "formulations": [
+  {
+   "label": "F1",
+   "comp": {
+    "aqueous phase": 30,
+    "SFGC": 40,
+    "PFS": 30
+   },
+   "extra": {
+    "aqueous phase": "5% (wt/wt) C971 dispersion",
+    "O:S ratio": "1.33"
+   },
+   "drug_loaded": false,
+   "note": "Microemulsion",
+   "src": "Tables 1 and 5"
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "aqueous phase": 30,
+    "SFGC": 30,
+    "PFS": 40
+   },
+   "extra": {
+    "aqueous phase": "5% (wt/wt) C971 dispersion",
+    "O:S ratio": "0.75"
+   },
+   "drug_loaded": false,
+   "note": "Lamellar liquid crystal",
+   "src": "Tables 1 and 5"
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "aqueous phase": 30,
+    "SFGC": 10,
+    "PFS": 60
+   },
+   "extra": {
+    "aqueous phase": "5% (wt/wt) C971 dispersion",
+    "O:S ratio": "0.17"
+   },
+   "drug_loaded": false,
+   "note": "Hexagonal liquid crystal",
+   "src": "Tables 1 and 5"
+  },
+  {
+   "label": "F1M",
+   "comp": {
+    "aqueous phase": 30,
+    "SFGC": 40,
+    "PFS": 30,
+    "methotrexate": 1.25
+   },
+   "extra": {
+    "aqueous phase": "5% (wt/wt) C971 dispersion",
+    "O:S ratio": "1.33"
+   },
+   "drug_loaded": true,
+   "note": "Microemulsion",
+   "src": "Tables 1 and 5"
+  },
+  {
+   "label": "F2M",
+   "comp": {
+    "aqueous phase": 30,
+    "SFGC": 30,
+    "PFS": 40,
+    "methotrexate": 1.25
+   },
+   "extra": {
+    "aqueous phase": "5% (wt/wt) C971 dispersion",
+    "O:S ratio": "0.75"
+   },
+   "drug_loaded": true,
+   "note": "Lamellar liquid crystal",
+   "src": "Tables 1 and 5"
+  },
+  {
+   "label": "F3M",
+   "comp": {
+    "aqueous phase": 30,
+    "SFGC": 10,
+    "PFS": 60,
+    "methotrexate": 1.25
+   },
+   "extra": {
+    "aqueous phase": "5% (wt/wt) C971 dispersion",
+    "O:S ratio": "0.17"
+   },
+   "drug_loaded": true,
+   "note": "Hexagonal liquid crystal",
+   "src": "Tables 1 and 5"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F1",
+   "state": "Unloaded bulk microemulsion",
+   "temp_raw": "25 °C (SAXS); 25 ± 0.5 °C (PLM)",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and SAXS",
+   "src": "Table 1; Fig 3 caption; Sections 3.3.1 and 3.3.2"
+  },
+  {
+   "label": "F1M",
+   "state": "MTX-loaded bulk microemulsion",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Sections 2.2.1 and 3.3.2"
+  },
+  {
+   "label": "F2",
+   "state": "Unloaded bulk formulation",
+   "temp_raw": "25 °C (SAXS); 25 ± 0.5 °C (PLM)",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and SAXS",
+   "src": "Table 1; Fig 3 caption; Sections 3.3.1 and 3.3.2"
+  },
+  {
+   "label": "F2M",
+   "state": "MTX-loaded bulk formulation",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 3.3.2"
+  },
+  {
+   "label": "F3",
+   "state": "Unloaded bulk hexagonal liquid crystal",
+   "temp_raw": "25 °C (SAXS); 25 ± 0.5 °C (PLM)",
+   "with_drug": false,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and SAXS",
+   "src": "Table 1; Fig 3 caption; Sections 3.3.1 and 3.3.2"
+  },
+  {
+   "label": "F3M",
+   "state": "MTX-loaded bulk hexagonal liquid crystal",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 3.3.2"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Ternary diagram of PFS, SFGC and aqueous C971 dispersion showing liquid crystal, microemulsion and emulsion regions across 36 screened compositions.",
+   "src": "Fig 2 caption; Sections 2.1 and 3.2"
+  },
+  {
+   "what": "Liquid crystal region at 30% (wt/wt) aqueous phase, 10% to 40% (wt/wt) oil and 30% to 60% (wt/wt) surfactant.",
+   "src": "Section 2.1 text"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "F1",
+   "sample": "dispersion",
+   "test": "other",
+   "value": 1.034,
+   "sd": 0.094,
+   "unit": "dimensionless",
+   "cond": "Power-law flow index η; Newtonian, time independent; 32 ± 0.1 °C; 0.01 to 110 s−1 and back.",
+   "src": "Table 2; Sections 2.2.2 and 3.3.3"
+  },
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.921,
+   "sd": 0.024,
+   "unit": "dimensionless",
+   "cond": "Power-law flow index η; pseudoplastic, time independent; 32 ± 0.1 °C; 0.01 to 110 s−1 and back.",
+   "src": "Table 2; Sections 2.2.2 and 3.3.3"
+  },
+  {
+   "label": "F3",
+   "sample": "gel",
+   "test": "other",
+   "value": 2.59,
+   "sd": 0.292,
+   "unit": "dimensionless",
+   "cond": "Power-law flow index η; dilatant, thixotropic; 32 ± 0.1 °C; 0.01 to 110 s−1 and back.",
+   "src": "Table 2; Sections 2.2.2 and 3.3.3"
+  },
+  {
+   "label": "F1",
+   "sample": "dispersion",
+   "test": "other",
+   "value": 0.019,
+   "sd": 0.002,
+   "unit": "N",
+   "cond": "Texture profile hardness; 25 ± 0.5 °C.",
+   "src": "Table 3; Section 3.3.4"
+  },
+  {
+   "label": "F1",
+   "sample": "dispersion",
+   "test": "other",
+   "value": 0.3,
+   "sd": 0.027,
+   "unit": "N∙s",
+   "cond": "Texture profile compressibility; 25 ± 0.5 °C.",
+   "src": "Table 3; Section 3.3.4"
+  },
+  {
+   "label": "F1",
+   "sample": "dispersion",
+   "test": "other",
+   "value": 0.036,
+   "sd": 0.019,
+   "unit": "N∙s",
+   "cond": "Texture profile adhesiveness; 25 ± 0.5 °C.",
+   "src": "Table 3; Section 3.3.4"
+  },
+  {
+   "label": "F1",
+   "sample": "dispersion",
+   "test": "other",
+   "value": 0.798,
+   "sd": 0.048,
+   "unit": "Dimensionless",
+   "cond": "Texture profile cohesiveness; 25 ± 0.5 °C.",
+   "src": "Table 3; Section 3.3.4"
+  },
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.016,
+   "sd": 0.001,
+   "unit": "N",
+   "cond": "Texture profile hardness; 25 ± 0.5 °C.",
+   "src": "Table 3; Section 3.3.4"
+  },
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.255,
+   "sd": 0.02,
+   "unit": "N∙s",
+   "cond": "Texture profile compressibility; 25 ± 0.5 °C.",
+   "src": "Table 3; Section 3.3.4"
+  },
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.029,
+   "sd": 0.026,
+   "unit": "N∙s",
+   "cond": "Texture profile adhesiveness; 25 ± 0.5 °C.",
+   "src": "Table 3; Section 3.3.4"
+  },
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.8,
+   "sd": 0.057,
+   "unit": "Dimensionless",
+   "cond": "Texture profile cohesiveness; 25 ± 0.5 °C.",
+   "src": "Table 3; Section 3.3.4"
+  },
+  {
+   "label": "F3",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.056,
+   "sd": 0.008,
+   "unit": "N",
+   "cond": "Texture profile hardness; 25 ± 0.5 °C.",
+   "src": "Table 3; Section 3.3.4"
+  },
+  {
+   "label": "F3",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.84,
+   "sd": 0.008,
+   "unit": "N∙s",
+   "cond": "Texture profile compressibility; 25 ± 0.5 °C.",
+   "src": "Table 3; Section 3.3.4"
+  },
+  {
+   "label": "F3",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.766,
+   "sd": 0.363,
+   "unit": "N∙s",
+   "cond": "Texture profile adhesiveness; 25 ± 0.5 °C.",
+   "src": "Table 3; Section 3.3.4"
+  },
+  {
+   "label": "F3",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.792,
+   "sd": 0.014,
+   "unit": "Dimensionless",
+   "cond": "Texture profile cohesiveness; 25 ± 0.5 °C.",
+   "src": "Table 3; Section 3.3.4"
+  }
+ ],
+ "release": [
+  {
+   "test": "In vitro MTX release",
+   "labels": [
+    "F1M",
+    "F2M",
+    "F3M",
+    "EM"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": null,
+   "sample": "about 300 mg on a 1.77 cm2 synthetic cellulose acetate membrane, cut-off 12–14 kDa",
+   "medium": "0.2 M pH 7.4 phosphate buffer",
+   "medium_ph": 7.4,
+   "volume_ml": 7,
+   "temp_c": 32.0,
+   "agitation": "300 rpm",
+   "replacement": "2 mL withdrawn and replaced with the same amount of fresh dissolution medium",
+   "duration_raw": "12 h",
+   "sampling_raw": "Results: 0.5, 1, 2, 4, 6, 8, 10 and 12 h. Methods: 30 min, 1, 2, 3, 4, 10 and 12 h.",
+   "figure": "Fig 6",
+   "src": "Sections 2.2.5 and 3.3.6; Fig 6 caption",
+   "points": [
+    {
+     "label": "F1M",
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 37.23,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.2.5 text"
+    },
+    {
+     "label": "F2M",
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 32.68,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.2.5 text"
+    },
+    {
+     "label": "F3M",
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 35.78,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.2.5 text"
+    },
+    {
+     "label": "EM",
+     "is_control": true,
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 52.17,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.2.5 text"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "F1M",
+     "model": "Weibull",
+     "params": "adjusted R2 = 0.9994, b = 1.36",
+     "src": "Table 4; Section 2.2.5"
+    },
+    {
+     "label": "F2M",
+     "model": "Weibull",
+     "params": "adjusted R2 = 0.9979, b = 1.17",
+     "src": "Table 4; Section 2.2.5"
+    },
+    {
+     "label": "F3M",
+     "model": "Weibull",
+     "params": "adjusted R2 = 0.9998, b = 1.48",
+     "src": "Table 4; Section 2.2.5"
+    },
+    {
+     "label": "EM",
+     "is_control": true,
+     "model": "Weibull",
+     "params": "adjusted R2 = 0.9989, b = 2.63",
+     "src": "Table 4; Section 2.2.5"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 6: Four MTX release curves through 12 h for F1M, F2M, F3M and EM (n = 6). Intermediate percentages require digitization."
+ ],
+ "flags": [
+  "Table 5 specifies 5% (wt/wt) C971 dispersion. Section 3.2 describes 5% (w/w) stock and 0.5% final C971; the abstract describes 0.5% (wt/wt) aqueous dispersion.",
+  "Table 5 retains the same vehicle percentages after MTX addition. Section 3.2 describes adding MTX to the oil phase.",
+  "Section 3.2 reports 36 screened proportions. Table 5 provides individual compositions only for the selected vehicles and their MTX-loaded counterparts.",
+  "Table 1 identifies F3 and F3M as hexagonal. It does not distinguish normal from inverse hexagonal topology, so H2 remains unassigned.",
+  "Table 1 reports q peaks without explicit units. Its d1/d2 and d1/d3 columns are ratios despite their Å headers.",
+  "Fig 4 caption gives 32 ± 0.5 °C for rheology; Section 3.3.3 gives 32 ± 0.1 °C.",
+  "Table 3 reports three texture replicates; Section 3.3.4 reports seven.",
+  "Section 3.3.6 identifies EM as 30% S, 60% AP and 10% of OP. Its MTX loading is unspecified.",
+  "Section 3.3.6 gives a release temperature of 32.0 ± 0.5 °C. Sampling schedules differ between Sections 2.2.5 and 3.3.6.",
+  "Fig 6 caption uses FM1, FM2 and FM3 for formulations called F1M, F2M and F3M in Section 2.2.5.",
+  "Fig 5 caption calls bioadhesion in vivo. Section 3.3.5 describes excised porcine ear skin. Section 3.4 mentions permeation and retention without reporting results."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

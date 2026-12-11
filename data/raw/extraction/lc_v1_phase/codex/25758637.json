@@ -1,0 +1,380 @@
+{
+ "pmid": "25758637",
+ "pmcid": "PMC4381959",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Drug-free bulk monoolein forms lyotropic cubic and inverted hexagonal phases in excess aqueous solution. The study measures thermal phase transitions."
+ },
+ "system": "Monoolein in excess water or aqueous sucrose solutions",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "mol/kg of water for sucrose in the bulk aqueous solution",
+ "formulations": [
+  {
+   "label": "MO_excess_water",
+   "comp": {},
+   "extra": {
+    "water": "excess pure water"
+   },
+   "drug_loaded": false,
+   "note": "Pure-water reference for the sucrose series. Sample leakage prevented direct DSC kinetics measurements.",
+   "src": "Sections 1, 2.2 and 3.3"
+  },
+  {
+   "label": "MO_water_density",
+   "comp": {},
+   "extra": {
+    "monoolein": "~10 mg",
+    "milliQ water": "~1.2 g"
+   },
+   "drug_loaded": false,
+   "note": "Density preparations ranged from 0.5–5 wt % monoolein. The exact concentration of the Fig. 2 sample is unspecified.",
+   "src": "Sections 2.1 and 3.1; Fig. 2 caption"
+  },
+  {
+   "label": "MO_sucrose_0.5",
+   "comp": {
+    "sucrose": 0.5
+   },
+   "extra": {
+    "monoolein": "about 1 mg",
+    "sucrose solution": "about 10 mg"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2; Tables 1 and 2"
+  },
+  {
+   "label": "MO_sucrose_1.0",
+   "comp": {
+    "sucrose": 1.0
+   },
+   "extra": {
+    "monoolein": "about 1 mg",
+    "sucrose solution": "about 10 mg"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2; Tables 1 and 2"
+  },
+  {
+   "label": "MO_sucrose_1.5",
+   "comp": {
+    "sucrose": 1.5
+   },
+   "extra": {
+    "monoolein": "about 1 mg",
+    "sucrose solution": "about 10 mg"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2; Tables 1 and 2"
+  },
+  {
+   "label": "MO_sucrose_2.0",
+   "comp": {
+    "sucrose": 2.0
+   },
+   "extra": {
+    "monoolein": "about 1 mg",
+    "sucrose solution": "about 10 mg"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2; Tables 1 and 2"
+  },
+  {
+   "label": "MO_sucrose_2.5",
+   "comp": {
+    "sucrose": 2.5
+   },
+   "extra": {
+    "monoolein": "about 1 mg",
+    "sucrose solution": "about 10 mg"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2; Tables 1 and 2"
+  },
+  {
+   "label": "MO_sucrose_3.0",
+   "comp": {
+    "sucrose": 3.0
+   },
+   "extra": {
+    "monoolein": "about 1 mg",
+    "sucrose solution": "about 10 mg"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2; Tables 1 and 2"
+  },
+  {
+   "label": "MO_water_0.25",
+   "comp": {},
+   "extra": {
+    "water": "0.25 water weight fraction in the cubic phase"
+   },
+   "drug_loaded": false,
+   "note": "Hydrated phase composition at the transition in excess water.",
+   "src": "Table 3, footnote b (Briggs et al.)"
+  },
+  {
+   "label": "MO_water_0.23",
+   "comp": {},
+   "extra": {
+    "water": "0.23 water weight fraction in the HII phase"
+   },
+   "drug_loaded": false,
+   "note": "Hydrated phase composition at the transition in excess water.",
+   "src": "Table 3, footnote b (Briggs et al.)"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MO_excess_water",
+   "state": "in excess pure water",
+   "temp_raw": "below room temperature to 90 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Published monoolein–water phase diagrams",
+   "src": "Section 1"
+  },
+  {
+   "label": "MO_excess_water",
+   "state": "in excess pure water",
+   "temp_raw": "above 90 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Published monoolein–water phase diagrams",
+   "src": "Section 1"
+  },
+  {
+   "label": "MO_water_density",
+   "state": "high hydration, excess water during density scans",
+   "temp_raw": "below 24 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Assignment from published phase diagrams",
+   "src": "Sections 2.1 and 3.1"
+  },
+  {
+   "label": "MO_water_density",
+   "state": "high hydration, excess water during density scans",
+   "temp_raw": "above 24 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Assignment from published phase diagrams",
+   "src": "Sections 2.1 and 3.1"
+  },
+  {
+   "label": "MO_sucrose_0.5",
+   "state": "excess sucrose solution, low-temperature phase recovered on cooling",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC transition assignment",
+   "src": "Sections 1 and 3.5; Table 1"
+  },
+  {
+   "label": "MO_sucrose_0.5",
+   "state": "excess sucrose solution, high-temperature phase reached on heating",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC transition assignment",
+   "src": "Section 3.5; Table 2"
+  },
+  {
+   "label": "MO_sucrose_1.0",
+   "state": "excess sucrose solution, low-temperature phase recovered on cooling",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC transition assignment",
+   "src": "Sections 1 and 3.5; Table 1"
+  },
+  {
+   "label": "MO_sucrose_1.0",
+   "state": "excess sucrose solution, high-temperature phase reached on heating",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC transition assignment",
+   "src": "Section 3.5; Table 2"
+  },
+  {
+   "label": "MO_sucrose_1.5",
+   "state": "excess sucrose solution, low-temperature phase recovered on cooling",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC transition assignment",
+   "src": "Sections 1 and 3.5; Table 1"
+  },
+  {
+   "label": "MO_sucrose_1.5",
+   "state": "excess sucrose solution, high-temperature phase reached on heating",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC transition assignment",
+   "src": "Section 3.5; Table 2"
+  },
+  {
+   "label": "MO_sucrose_2.0",
+   "state": "excess sucrose solution, low-temperature phase recovered on cooling",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC transition assignment",
+   "src": "Sections 1 and 3.3; Fig. 3 caption; Table 1"
+  },
+  {
+   "label": "MO_sucrose_2.0",
+   "state": "excess sucrose solution, high-temperature phase reached on heating",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC transition assignment",
+   "src": "Section 3.3; Fig. 3 caption; Table 2"
+  },
+  {
+   "label": "MO_sucrose_2.5",
+   "state": "excess sucrose solution, low-temperature phase recovered on cooling",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC transition assignment",
+   "src": "Sections 1 and 3.5; Table 1"
+  },
+  {
+   "label": "MO_sucrose_2.5",
+   "state": "excess sucrose solution, high-temperature phase reached on heating",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC transition assignment",
+   "src": "Section 3.5; Table 2"
+  },
+  {
+   "label": "MO_sucrose_3.0",
+   "state": "excess sucrose solution, low-temperature phase recovered on cooling",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC transition assignment",
+   "src": "Sections 1 and 3.5; Table 1"
+  },
+  {
+   "label": "MO_sucrose_3.0",
+   "state": "excess sucrose solution, high-temperature phase reached on heating",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC transition assignment",
+   "src": "Section 3.5; Table 2"
+  },
+  {
+   "label": "MO_water_0.25",
+   "state": "cubic phase at the transition in excess water",
+   "temp_raw": "90 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 70.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Literature value from Briggs et al.",
+   "src": "Section 1; Table 3, footnote b"
+  },
+  {
+   "label": "MO_water_0.23",
+   "state": "inverted hexagonal phase at the transition in excess water",
+   "temp_raw": "90 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 53.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Literature value from Briggs et al.",
+   "src": "Table 3, footnote b"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Monoolein in excess sucrose solution: transition temperature versus sucrose molality, 0.5–3.0 mol/kg; scans about 20°C to 90°C; Pn3m and H2.",
+   "src": "Sections 2.2 and 3.3; Fig. 5 caption; Table 1"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig. 5: Pn3m–H2 heating, cooling and extrapolated equilibrium transition temperatures versus sucrose molality; six concentrations, about 20°C to 90°C across scans."
+ ],
+ "flags": [
+  "Section 1 defines cubic as the D-surface phase; Section 3.1 identifies it as Pn3m. The sucrose series uses DSC transition assignments.",
+  "Section 2.2 reports heating and cooling rates of 0.2, 0.1, 0.05, 0.02, and 0.01 °C/s. Scan temperature ranges varied with sucrose concentration.",
+  "Section 3.3 reports a transition temperature decrease of 19.8°C/(mol/kg). The Fig. 5 caption gives the slope magnitude and a 90.0 °C intercept.",
+  "Section 3.1 attributes Pn3m on both sides of 24 °C to published phase diagrams. The density slope change remains unexplained.",
+  "Table 3 reports phase-specific water weight fractions and lattice parameters from Briggs et al. These describe lipid-rich phases coexisting with excess water.",
+  "The abstract gives conflicting cooling directions. Sections 3.3–3.5 and 4 identify cooling as HII to cubic and heating as cubic to HII."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1+prompt_v1_phase_addendum.md"
+}

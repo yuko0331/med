@@ -1,0 +1,445 @@
+{
+ "pmid": "24794897",
+ "pmcid": null,
+ "doi": "10.1016/j.jconrel.2014.04.034",
+ "year": 2014,
+ "journal": "Journal of Controlled Release",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable in situ hexagonal liquid crystal-forming precursor (LCFS) based on sorbitan monooleate for monthly subcutaneous delivery"
+ },
+ "system": "Sorbitan monooleate (SMO), phosphatidyl choline, tocopherol acetate, Tween 80, ethanol, and DMSO",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": "subcutaneous (rat, rabbit, beagle dog, back)"
+ },
+ "drugs": [
+  {
+   "name": "leuprolide",
+   "salt_form": "acetate",
+   "loading_raw": "3.75 mg in 90 μl LCFS (dissolved in 5 μl DMSO)",
+   "src": "Section 2.2 text"
+  }
+ ],
+ "comp_unit": "w/w% of LCFS vehicle solution (drug in DMSO added)",
+ "formulations": [
+  {
+   "label": "LCFS",
+   "comp": {
+    "SMO": 33,
+    "phosphatidyl choline": 45,
+    "tocopherol acetate": 10,
+    "Tween 80": 2,
+    "ethanol": 10
+   },
+   "extra": {
+    "DMSO": "5 μl per 90 μl final LCFS",
+    "leuprolide acetate": "3.75 mg per 90 μl final LCFS"
+   },
+   "drug_loaded": true,
+   "note": "3.75 mg leuprolide acetate in 5 μl DMSO mixed into vehicle for 90 μl monthly dose",
+   "src": "Section 2.2 text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LCFS",
+   "state": "15 μl LCFS dispersed by probe sonication in 3 ml triple distilled water",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Cryo-TEM",
+   "src": "Sections 2.3 and 3.2 text, Fig 4"
+  },
+  {
+   "label": "LCFS",
+   "state": "15 μl LCFS thin film hydrated in 10 ml triple distilled water for 15 min",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.3 and 3.2 text, Fig 5"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "LCFS",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 650,
+   "sd": null,
+   "unit": "cPs",
+   "cond": "approximate value for liquid form; temperature, shear rate, and viscometer not reported",
+   "src": "Section 2.2 text"
+  },
+  {
+   "label": "LCFS",
+   "sample": "gel",
+   "test": "gelation_time",
+   "value": 5,
+   "sd": null,
+   "unit": "min",
+   "cond": "100 μl LCFS in 3 ml PBS (pH 7.4) at room temperature; initial transition to gel-like mesophase",
+   "src": "Sections 2.2 and 3.1 text"
+  },
+  {
+   "label": "LCFS",
+   "sample": "gel",
+   "test": "gelation_time",
+   "value": 6,
+   "sd": null,
+   "unit": "h",
+   "cond": "100 μl LCFS in 3 ml PBS (pH 7.4) at room temperature; full surface and internal semi-solid state",
+   "src": "Sections 2.2 and 3.1 text"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1_Tween80_0%",
+   "labels": [
+    "LCFS"
+   ],
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "LCFS with 3.75 mg leuprolide acetate pre-formed into mesophase in 3 ml purified water",
+   "medium": "triethylamine-phosphoric acid buffer with 0.02% sodium azide and 0% (w/v) Tween 80",
+   "medium_ph": 7.0,
+   "volume_ml": 500,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "5 ml replaced with equal volume of fresh medium",
+   "duration_raw": "168 h",
+   "sampling_raw": "0, 1, 3, 6, 12, 18, 24, 48, 72, 120 and 168 h",
+   "figure": "Fig 6",
+   "points": [
+    {
+     "label": "LCFS",
+     "t_raw": 168,
+     "t_unit": "h",
+     "op": "<",
+     "pct": 5,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3 text"
+    }
+   ],
+   "kinetics": []
+  },
+  {
+   "test": "R2_Tween80_0.02%",
+   "labels": [
+    "LCFS"
+   ],
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "LCFS with 3.75 mg leuprolide acetate pre-formed into mesophase in 3 ml purified water",
+   "medium": "triethylamine-phosphoric acid buffer with 0.02% sodium azide and 0.02% (w/v) Tween 80",
+   "medium_ph": 7.0,
+   "volume_ml": 500,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "5 ml replaced with equal volume of fresh medium",
+   "duration_raw": "168 h",
+   "sampling_raw": "0, 1, 3, 6, 12, 18, 24, 48, 72, 120 and 168 h",
+   "figure": "Fig 6",
+   "points": [
+    {
+     "label": "LCFS",
+     "t_raw": 168,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 40.9,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3 text"
+    }
+   ],
+   "kinetics": []
+  },
+  {
+   "test": "R3_Tween80_0.2%",
+   "labels": [
+    "LCFS"
+   ],
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "LCFS with 3.75 mg leuprolide acetate pre-formed into mesophase in 3 ml purified water",
+   "medium": "triethylamine-phosphoric acid buffer with 0.02% sodium azide and 0.2% (w/v) Tween 80",
+   "medium_ph": 7.0,
+   "volume_ml": 500,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "5 ml replaced with equal volume of fresh medium",
+   "duration_raw": "168 h",
+   "sampling_raw": "0, 1, 3, 6, 12, 18, 24, 48, 72, 120 and 168 h",
+   "figure": "Fig 6",
+   "points": [
+    {
+     "label": "LCFS",
+     "t_raw": 168,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 71.2,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3 text"
+    }
+   ],
+   "kinetics": []
+  },
+  {
+   "test": "R4_Tween80_2.0%",
+   "labels": [
+    "LCFS"
+   ],
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "LCFS with 3.75 mg leuprolide acetate pre-formed into mesophase in 3 ml purified water",
+   "medium": "triethylamine-phosphoric acid buffer with 0.02% sodium azide and 2.0% (w/v) Tween 80",
+   "medium_ph": 7.0,
+   "volume_ml": 500,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "5 ml replaced with equal volume of fresh medium",
+   "duration_raw": "168 h",
+   "sampling_raw": "0, 1, 3, 6, 12, 18, 24, 48, 72, 120 and 168 h",
+   "figure": "Fig 6",
+   "points": [
+    {
+     "label": "LCFS",
+     "t_raw": 72,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 87.5,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3 text"
+    },
+    {
+     "label": "LCFS",
+     "t_raw": 168,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 94.3,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3 text"
+    }
+   ],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "LCFS",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male)",
+   "route": "subcutaneous",
+   "dose_raw": "12.5 mg/kg (3.75 mg leuprolide acetate)",
+   "sampling_raw": "0, 0.5, 1, 3, 6 h and 1, 3, 5, 7, 10, 14, 21, 28 days",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 80.7,
+     "sd": 13.6,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "Tmax",
+     "value": 1.0,
+     "sd": 0.0,
+     "unit": "h"
+    },
+    {
+     "name": "AUClast",
+     "value": 3233,
+     "sd": 297,
+     "unit": "h·ng/ml"
+    },
+    {
+     "name": "AUCinf",
+     "value": 4068,
+     "sd": 580,
+     "unit": "h·ng/ml"
+    },
+    {
+     "name": "T1/2",
+     "value": 168.2,
+     "sd": 27.4,
+     "unit": "h"
+    }
+   ],
+   "note": "Steady-state plasma concentration 2.7–3.6 ng/ml from 7 to 28 days; n=5",
+   "src": "Table 1, Section 3.5 text"
+  },
+  {
+   "label": "Reference",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male)",
+   "route": "subcutaneous",
+   "dose_raw": "12.5 mg/kg (3.75 mg leuprolide acetate)",
+   "sampling_raw": "0, 0.5, 1, 3, 6 h and 1, 3, 5, 7, 10, 14, 21, 28 days",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 155.7,
+     "sd": 28.5,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "Tmax",
+     "value": 1.0,
+     "sd": 0.0,
+     "unit": "h"
+    },
+    {
+     "name": "AUClast",
+     "value": 3358,
+     "sd": 649,
+     "unit": "h·ng/ml"
+    },
+    {
+     "name": "AUCinf",
+     "value": 3736,
+     "sd": 779,
+     "unit": "h·ng/ml"
+    },
+    {
+     "name": "T1/2",
+     "value": 153.2,
+     "sd": 20.7,
+     "unit": "h"
+    }
+   ],
+   "note": "Commercial PLGA depot (Leuplin DPS Injection 3.75 mg); 1.7–5.7 ng/ml from 7 to 28 days; n=5",
+   "src": "Table 1, Section 3.5 text"
+  },
+  {
+   "label": "LCFS",
+   "is_control": false,
+   "species": "dog (beagle, male)",
+   "route": "subcutaneous",
+   "dose_raw": "0.375 mg/kg (3.75 mg leuprolide acetate; second dose at day 28 for PD)",
+   "sampling_raw": "0, 1, 3, 6, 12 h; 1, 2, 3, 5, 7, 10, 14, 21, 28 d (PK); 35–56 d (PD)",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 12.7,
+     "sd": 4.2,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "Tmax",
+     "value": 2.2,
+     "sd": 1.1,
+     "unit": "h"
+    },
+    {
+     "name": "AUClast",
+     "value": 538.5,
+     "sd": 221.3,
+     "unit": "h·ng/ml"
+    },
+    {
+     "name": "AUCinf",
+     "value": 598.1,
+     "sd": 237.8,
+     "unit": "h·ng/ml"
+    },
+    {
+     "name": "T1/2",
+     "value": 161.1,
+     "sd": 31.6,
+     "unit": "h"
+    }
+   ],
+   "note": "Maintained 0.3–0.8 ng/ml leuprolide (7–28 days) and suppressed testosterone over 56 days; n=5",
+   "src": "Table 2, Section 3.5 text"
+  },
+  {
+   "label": "Reference",
+   "is_control": true,
+   "species": "dog (beagle, male)",
+   "route": "subcutaneous",
+   "dose_raw": "0.375 mg/kg (3.75 mg leuprolide acetate; second dose at day 28 for PD)",
+   "sampling_raw": "0, 1, 3, 6, 12 h; 1, 2, 3, 5, 7, 10, 14, 21, 28 d (PK); 35–56 d (PD)",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 29.8,
+     "sd": 21.5,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "Tmax",
+     "value": 1.4,
+     "sd": 0.9,
+     "unit": "h"
+    },
+    {
+     "name": "AUClast",
+     "value": 580.1,
+     "sd": 370.1,
+     "unit": "h·ng/ml"
+    },
+    {
+     "name": "AUCinf",
+     "value": 673.8,
+     "sd": 393.7,
+     "unit": "h·ng/ml"
+    },
+    {
+     "name": "T1/2",
+     "value": 185.8,
+     "sd": 29.8,
+     "unit": "h"
+    }
+   ],
+   "note": "Commercial PLGA depot (Leuplin DPS Injection 3.75 mg); 0.4–1.2 ng/ml leuprolide (7–28 days); n=5",
+   "src": "Table 2, Section 3.5 text"
+  },
+  {
+   "label": "LCFS",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male) and rabbit (New Zealand white, female)",
+   "route": "subcutaneous",
+   "dose_raw": "LCFS containing 3.75 mg leuprolide acetate",
+   "sampling_raw": "autopsy at 7, 14 and 28 days",
+   "metrics": [
+    {
+     "name": "remaining_mesophase_28d",
+     "value": "≈70",
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Visual observation after autopsy; <1 cm flat gel mass with no local inflammation or adhesion",
+   "src": "Sections 2.6 and 3.4 text"
+  }
+ ],
+ "digitize": [
+  "Fig 3B: water content of LCFS mesophases in PBS (pH 7.4) over 336 h (1 curve)",
+  "Fig 6: in vitro leuprolide release curves of LCFS in 4 Tween 80 media over 168 h",
+  "Fig 9: rat plasma leuprolide concentration-time profiles of 2 groups (Reference, LCFS) over 28 days",
+  "Fig 10A: dog plasma leuprolide concentration-time profiles of 2 groups (Reference, LCFS) over 28 days",
+  "Fig 10B: dog plasma testosterone concentration-time profiles of 2 groups (Reference, LCFS) over 56 days"
+ ],
+ "flags": [
+  "Vehicle composition in w/w%, while drug/DMSO given as 3.75 mg in 5 μl DMSO per 90 μl total LCFS",
+  "Hexagonal phase (H2) assigned by Cryo-TEM and PLM without SAXS; dispersed particles showed both hexagonal and cubic symmetries",
+  "Non-physiological release medium: triethylamine-phosphoric acid buffer (pH 7.0) with 0.02% sodium azide and 0–2.0% w/v Tween 80",
+  "Tween 80 accelerated mesophase erosion during 168 h release (>80% mass left at ≤0.02%, ~40% at 0.2%, ~10% at 2.0%)",
+  "In excess PBS (pH 7.4), bulk LCFS mesophase water content increased to 21.4% at 240 h and plateaued",
+  "Reference is commercial PLGA depot (Leuplin DPS Injection 3.75 mg), included in invivo with is_control=true"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

@@ -1,0 +1,337 @@
+{
+ "study_id": "26901183",
+ "formulations": [
+  {
+   "label": "F1",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SFGC",
+     "canonical": "other:silicone_glycol_copolymer",
+     "class": "oil",
+     "wt_pct": 40.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PFS",
+     "canonical": "other:polyether_functional_siloxane",
+     "class": "surfactant",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "C971",
+     "canonical": "other:carbomer",
+     "class": "polymer",
+     "wt_pct": 0.15,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.85,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Microemulsion (Table 5: 40% SFGC [DC 193 Fluid], 30% PFS [DC 5329], 30% aqueous phase). Aqueous phase decomposed as 0.5% w/w C971 (Carbopol 971P) dispersion in Milli-Q water per Abstract, Intro, Section 3.2, Fig. 2, and Conclusions (Table 5 footnote states 5% w/w C971 dispersion; trace triethanolamine used to adjust pH to 6.0 is unquantified)."
+  },
+  {
+   "label": "F2",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SFGC",
+     "canonical": "other:silicone_glycol_copolymer",
+     "class": "oil",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PFS",
+     "canonical": "other:polyether_functional_siloxane",
+     "class": "surfactant",
+     "wt_pct": 40.0,
+     "how": "reported"
+    },
+    {
+     "raw": "C971",
+     "canonical": "other:carbomer",
+     "class": "polymer",
+     "wt_pct": 0.15,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.85,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Lamellar liquid crystal (Table 5: 30% SFGC, 40% PFS, 30% aqueous phase). Aqueous phase decomposed as 0.5% w/w C971 dispersion in water (0.15% C971, 29.85% water; trace triethanolamine to pH 6.0 unquantified)."
+  },
+  {
+   "label": "F3",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SFGC",
+     "canonical": "other:silicone_glycol_copolymer",
+     "class": "oil",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PFS",
+     "canonical": "other:polyether_functional_siloxane",
+     "class": "surfactant",
+     "wt_pct": 60.0,
+     "how": "reported"
+    },
+    {
+     "raw": "C971",
+     "canonical": "other:carbomer",
+     "class": "polymer",
+     "wt_pct": 0.15,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.85,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Hexagonal liquid crystal (Table 5: 10% SFGC, 60% PFS, 30% aqueous phase). Aqueous phase decomposed as 0.5% w/w C971 dispersion in water (0.15% C971, 29.85% water; trace triethanolamine to pH 6.0 unquantified)."
+  },
+  {
+   "label": "F1M",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SFGC",
+     "canonical": "other:silicone_glycol_copolymer",
+     "class": "oil",
+     "wt_pct": 39.51,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "PFS",
+     "canonical": "other:polyether_functional_siloxane",
+     "class": "surfactant",
+     "wt_pct": 29.63,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "C971",
+     "canonical": "other:carbomer",
+     "class": "polymer",
+     "wt_pct": 0.15,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.48,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methotrexate",
+     "wt_pct": 1.23,
+     "raw": "1.25% wt/wt",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "MTX-loaded microemulsion. Per Section 3.2 and Table 5, 1.25% w/w MTX was added to the 100-part F1 vehicle (40 SFGC / 30 PFS / 30 aqueous phase of 0.5% w/w C971 dispersion = 101.25 total parts); all components and drug scaled by 100/101.25."
+  },
+  {
+   "label": "F2M",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SFGC",
+     "canonical": "other:silicone_glycol_copolymer",
+     "class": "oil",
+     "wt_pct": 29.63,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "PFS",
+     "canonical": "other:polyether_functional_siloxane",
+     "class": "surfactant",
+     "wt_pct": 39.51,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "C971",
+     "canonical": "other:carbomer",
+     "class": "polymer",
+     "wt_pct": 0.15,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.48,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methotrexate",
+     "wt_pct": 1.23,
+     "raw": "1.25% wt/wt",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "MTX-loaded lamellar liquid crystal. Per Section 3.2 and Table 5, 1.25% w/w MTX was added to the 100-part F2 vehicle (30 SFGC / 40 PFS / 30 aqueous phase of 0.5% w/w C971 dispersion = 101.25 total parts); all components and drug scaled by 100/101.25."
+  },
+  {
+   "label": "F3M",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SFGC",
+     "canonical": "other:silicone_glycol_copolymer",
+     "class": "oil",
+     "wt_pct": 9.88,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "PFS",
+     "canonical": "other:polyether_functional_siloxane",
+     "class": "surfactant",
+     "wt_pct": 59.26,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "C971",
+     "canonical": "other:carbomer",
+     "class": "polymer",
+     "wt_pct": 0.15,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.48,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methotrexate",
+     "wt_pct": 1.23,
+     "raw": "1.25% wt/wt",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "MTX-loaded hexagonal liquid crystal. Per Section 3.2 and Table 5, 1.25% w/w MTX was added to the 100-part F3 vehicle (10 SFGC / 60 PFS / 30 aqueous phase of 0.5% w/w C971 dispersion = 101.25 total parts); all components and drug scaled by 100/101.25."
+  },
+  {
+   "label": "EM",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SFGC",
+     "canonical": "other:silicone_glycol_copolymer",
+     "class": "oil",
+     "wt_pct": 10.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "PFS",
+     "canonical": "other:polyether_functional_siloxane",
+     "class": "surfactant",
+     "wt_pct": 30.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "C971",
+     "canonical": "other:carbomer",
+     "class": "polymer",
+     "wt_pct": 0.3,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 59.7,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Emulsion control for drug release. Section 3.3.6 gives the vehicle as 30% PFS, 60% aqueous phase (0.5% w/w C971 dispersion -> 0.30% C971, 59.70% water), and 10% SFGC, and Fig. 6/Section 2.2.5 show MTX release from EM, but the exact MTX wt% loaded into EM is never explicitly stated in the article (if 1.25% w/w added as in F1M-F3M, rescaled values would be 9.88% SFGC, 29.63% PFS, 0.30% C971, 58.96% water, and 1.23% MTX)."
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro MTX release",
+   "label": "F1M",
+   "dose_mg": 3.7,
+   "sample_amount": "about 300 mg",
+   "area_cm2": 1.77,
+   "how": "300 mg x (1.25 / 101.25) = 3.70 mg (3.75 mg if 1.25% w/w of final formulation)",
+   "evidence": "Synthetic cellulose acetate membrane (molar mass cut-off 12–14 kDa) with an area of 1.77 cm2 ... Samples with about 300 mg of F1M, F2M, F3M and an emulsion system (EM), used as a control (30% S, 60% AP and 10% of OP), were placed on the membrane surface at the donor compartment."
+  },
+  {
+   "test": "In vitro MTX release",
+   "label": "F2M",
+   "dose_mg": 3.7,
+   "sample_amount": "about 300 mg",
+   "area_cm2": 1.77,
+   "how": "300 mg x (1.25 / 101.25) = 3.70 mg (3.75 mg if 1.25% w/w of final formulation)",
+   "evidence": "Synthetic cellulose acetate membrane (molar mass cut-off 12–14 kDa) with an area of 1.77 cm2 ... Samples with about 300 mg of F1M, F2M, F3M and an emulsion system (EM), used as a control (30% S, 60% AP and 10% of OP), were placed on the membrane surface at the donor compartment."
+  },
+  {
+   "test": "In vitro MTX release",
+   "label": "F3M",
+   "dose_mg": 3.7,
+   "sample_amount": "about 300 mg",
+   "area_cm2": 1.77,
+   "how": "300 mg x (1.25 / 101.25) = 3.70 mg (3.75 mg if 1.25% w/w of final formulation)",
+   "evidence": "Synthetic cellulose acetate membrane (molar mass cut-off 12–14 kDa) with an area of 1.77 cm2 ... Samples with about 300 mg of F1M, F2M, F3M and an emulsion system (EM), used as a control (30% S, 60% AP and 10% of OP), were placed on the membrane surface at the donor compartment."
+  },
+  {
+   "test": "In vitro MTX release",
+   "label": "EM",
+   "dose_mg": null,
+   "sample_amount": "about 300 mg",
+   "area_cm2": 1.77,
+   "how": null,
+   "evidence": "Synthetic cellulose acetate membrane (molar mass cut-off 12–14 kDa) with an area of 1.77 cm2 ... Samples with about 300 mg of F1M, F2M, F3M and an emulsion system (EM), used as a control (30% S, 60% AP and 10% of OP), were placed on the membrane surface at the donor compartment."
+  }
+ ],
+ "flags": [
+  "Internal C971 concentration contradiction: Abstract, Introduction, Section 3.2 (first sentence), Fig. 2 caption, and Section 4 state the aqueous phase is a 0.5% (wt/wt) C971 dispersion (used here: 0.15 wt% C971 in F1–F3, 0.30 wt% in EM), whereas Table 5 footnote calls the aqueous phase a 5% (wt/wt) C971 dispersion (which would give 1.50 wt% C971 in F1–F3) and Section 3.2 also states a 5% C971 dispersion was added to each formulation to reach a final concentration of 0.5%.",
+  "Trace pH adjuster unquantified: Section 3.2 states the C971 dispersion pH was adjusted to 6.0 with triethanolamine without reporting the mass added; it is included within the water fraction.",
+  "MTX loading basis in F1M–F3M: Table 5 lists 100 parts vehicle (30 AP + OP + S) plus 1.25 parts MTX (sum 101.25) and Section 3.2 states 1.25% wt/wt MTX was added in the OP of F1–F3, so MTX is normalised to 1.23 wt% (3.70 mg per 300 mg release sample); if 1.25% w/w was instead of the final formulation mass, MTX would be 1.25 wt% (3.75 mg dose).",
+  "EM drug loading not explicitly stated: EM is MTX-loaded as the release control in Fig. 6 and Section 2.2.5 (52.17% released at 12 h), and Section 3.3.6 gives its vehicle (30% PFS, 60% AP, 10% SFGC), but the exact MTX wt% in EM is omitted from the text (likely 1.25% w/w added as in F1M–F3M)."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

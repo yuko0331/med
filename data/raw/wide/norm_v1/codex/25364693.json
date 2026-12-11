@@ -1,0 +1,196 @@
+{
+ "study_id": "25364693",
+ "formulations": [
+  {
+   "label": "Gel 1",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 15.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "ciprofloxacin hydrochloride",
+     "wt_pct": 5.0,
+     "raw": "ciprofloxacin hydrochloride: 5% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "原文直接给出盐酸环丙沙星、GMO 和水的质量比为 5:80:15。药物晶体分散在预制凝胶中。"
+  },
+  {
+   "label": "Gel 2",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 15.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "ciprofloxacin hydrochloride",
+     "wt_pct": 10.0,
+     "raw": "75.0 mg of active ingredient in approximately 750.0 mg of gel",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "含量测定取样量对应的标称载药量为 75.0/750.0 × 100% = 10.00%。按全文给出的理论含水量 15.00% 计算，GMO 占余量 75.00%。"
+  },
+  {
+   "label": "Gel 3",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 15.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "gentamicin sulfate",
+     "wt_pct": 5.0,
+     "raw": "75.0 mg of active ingredient in approximately 1500.0 mg of gel",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "含量测定取样量对应的标称载药量为 75.0/1500.0 × 100% = 5.00%。按理论含水量 15.00% 计算，GMO 占余量 80.00%。"
+  },
+  {
+   "label": "Gel 4",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 15.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "gentamicin sulfate",
+     "wt_pct": 10.0,
+     "raw": "75.0 mg of active ingredient in approximately 750.0 mg of gel",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "含量测定取样量对应的标称载药量为 75.0/750.0 × 100% = 10.00%。按理论含水量 15.00% 计算，GMO 占余量 75.00%。"
+  },
+  {
+   "label": "REF",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 85.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 15.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "REF 为仅含 GMO 和水的空白凝胶。采用文中对所制凝胶统一说明的理论含水量 15.00%，GMO 占余量 85.00%。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Ciprofloxacin hydrochloride dissolution in topical dissolution cells, triplicate",
+   "label": "Gel 1",
+   "dose_mg": 75.0,
+   "sample_amount": "约 1.5 g 凝胶（g 由载药量和剂量反推）",
+   "area_cm2": null,
+   "how": "每池约 1500 mg 凝胶 × 5.00% = 约 75 mg 盐酸环丙沙星。",
+   "evidence": "filled with about 1.5 weighed gels containing about 75.0 or 150.0 mg of active ingredients"
+  },
+  {
+   "test": "Ciprofloxacin hydrochloride dissolution in topical dissolution cells, triplicate",
+   "label": "Gel 2",
+   "dose_mg": 150.0,
+   "sample_amount": "约 1.5 g 凝胶（g 由载药量和剂量反推）",
+   "area_cm2": null,
+   "how": "每池约 1500 mg 凝胶 × 10.00% = 约 150 mg 盐酸环丙沙星。",
+   "evidence": "filled with about 1.5 weighed gels containing about 75.0 or 150.0 mg of active ingredients"
+  },
+  {
+   "test": "Gentamicin sulfate dissolution in topical dissolution cells, triplicate",
+   "label": "Gel 3",
+   "dose_mg": 75.0,
+   "sample_amount": "约 1.5 g 凝胶（g 由载药量和剂量反推）",
+   "area_cm2": null,
+   "how": "每池约 1500 mg 凝胶 × 5.00% = 约 75 mg 硫酸庆大霉素。",
+   "evidence": "filled with about 1.5 weighed gels containing about 75.0 or 150.0 mg of active ingredients"
+  },
+  {
+   "test": "Gentamicin sulfate dissolution in topical dissolution cells, triplicate",
+   "label": "Gel 4",
+   "dose_mg": 150.0,
+   "sample_amount": "约 1.5 g 凝胶（g 由载药量和剂量反推）",
+   "area_cm2": null,
+   "how": "每池约 1500 mg 凝胶 × 10.00% = 约 150 mg 硫酸庆大霉素。",
+   "evidence": "filled with about 1.5 weighed gels containing about 75.0 or 150.0 mg of active ingredients"
+  }
+ ],
+ "flags": [
+  "各配方采用理论组成。卡尔费休法测得的水分低于约 13% w/w，热重分析第一阶段失重约 14% w/w。所给正文仅含表 1 标题，REF 的 15.00% 含水量依据全文统一给出的理论目标。",
+  "溶出方法中“about 1.5”后缺少质量单位。按各组相同的装样量，文中列出的约 75 mg 和 150 mg 分别与 1.5 g 凝胶的 5.00% 和 10.00% 载药量吻合。含量测定段的 750.0 mg 是提取取样量。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

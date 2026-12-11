@@ -1,0 +1,155 @@
+{
+ "study_id": "35214184",
+ "formulations": [
+  {
+   "label": "Empty",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "第 2.2 节给出了层状前体接触过量水相前的组成。PBS 为 10 mM，按缓冲液整体质量计。"
+  },
+  {
+   "label": "Fluorescein Disodium Salt",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 79.96,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.99,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fluorescein disodium salt",
+     "wt_pct": 0.05,
+     "raw": "0.5 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "荧光素二钠溶于 10 mM PBS。按每克最终层状前体含药 0.5 mg 折算，载体占 99.95 wt%，其中 GMO 与 PBS 的质量比为 80∶20。"
+  },
+  {
+   "label": "Methylene Blue",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 79.96,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.99,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methylene blue",
+     "wt_pct": 0.05,
+     "raw": "0.5 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "亚甲蓝溶于 10 mM PBS。按每克最终层状前体含药 0.5 mg 折算，载体占 99.95 wt%，其中 GMO 与 PBS 的质量比为 80∶20。"
+  },
+  {
+   "label": "Nile Red",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 79.96,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.99,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "nile red",
+     "wt_pct": 0.05,
+     "raw": "0.5 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "尼罗红溶于预热的 GMO。按每克最终层状前体含药 0.5 mg 折算，载体占 99.95 wt%，其中 GMO 与 10 mM PBS 的质量比为 80∶20。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Dialysis into PBS",
+   "label": "Fluorescein Disodium Salt",
+   "dose_mg": null,
+   "sample_amount": "每个透析袋装入 1 mL 层状前体",
+   "area_cm2": null,
+   "how": "每袋剂量等于 0.5 mg/g 乘以袋内前体质量。原文仅给出取样体积，缺少该体积的质量或前体密度。",
+   "evidence": "A volume of 1 mL of each LLC lamellar phase formulation was placed in a cellulose acetate dialysis bag"
+  },
+  {
+   "test": "Dialysis into PBS",
+   "label": "Methylene Blue",
+   "dose_mg": null,
+   "sample_amount": "每个透析袋装入 1 mL 层状前体",
+   "area_cm2": null,
+   "how": "每袋剂量等于 0.5 mg/g 乘以袋内前体质量。原文仅给出取样体积，缺少该体积的质量或前体密度。",
+   "evidence": "A volume of 1 mL of each LLC lamellar phase formulation was placed in a cellulose acetate dialysis bag"
+  },
+  {
+   "test": "Dialysis into hydroalcoholic medium",
+   "label": "Nile Red",
+   "dose_mg": null,
+   "sample_amount": "每个透析袋装入 1 mL 层状前体",
+   "area_cm2": null,
+   "how": "每袋剂量等于 0.5 mg/g 乘以袋内前体质量。原文仅给出取样体积，缺少该体积的质量或前体密度。",
+   "evidence": "A volume of 1 mL of each LLC lamellar phase formulation was placed in a cellulose acetate dialysis bag"
+  }
+ ],
+ "flags": [
+  "图 8 图注将三种药物的释放介质统称为 pH 7.4 缓冲液。尼罗红按第 2.6 节的具体方法归入水醇介质试验。水与乙醇的比例为 80∶20，另含 1% Tween80，两者均描述袋外释放介质。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

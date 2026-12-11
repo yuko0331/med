@@ -1,0 +1,547 @@
+{
+ "task_id": "7XL4KIIS_fig2",
+ "image_size": [
+  853,
+  688
+ ],
+ "panels": [
+  {
+   "panel": "OG",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    201,
+    171,
+    800,
+    260
+   ],
+   "x_axis": {
+    "title": "% water added to surfactant",
+    "unit": "wt%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 201
+     },
+     {
+      "value": 7,
+      "px": 301
+     },
+     {
+      "value": 29.9,
+      "px": 476
+     },
+     {
+      "value": 100,
+      "px": 800
+     }
+    ]
+   },
+   "y_axis": null,
+   "series": null,
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "L2",
+     "phase": "L2",
+     "polygon_px": [
+      [
+       213,
+       171
+      ],
+      [
+       257,
+       171
+      ],
+      [
+       301,
+       171
+      ],
+      [
+       301,
+       216
+      ],
+      [
+       301,
+       260
+      ],
+      [
+       257,
+       260
+      ],
+      [
+       213,
+       260
+      ],
+      [
+       213,
+       216
+      ]
+     ],
+     "note": "Upper boundary printed as 7 ± 1. Preceded at the left end of the bar by a narrow unlabelled dark-red strip (x=201..213 px) aligned with '0' and 'Pure Surfactant'."
+    },
+    {
+     "raw": "HII",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       301,
+       171
+      ],
+      [
+       389,
+       171
+      ],
+      [
+       476,
+       171
+      ],
+      [
+       476,
+       216
+      ],
+      [
+       476,
+       260
+      ],
+      [
+       389,
+       260
+      ],
+      [
+       301,
+       260
+      ],
+      [
+       301,
+       216
+      ]
+     ],
+     "note": "Spans from 7 ± 1 to 29.9 ± 1.1 wt% water."
+    },
+    {
+     "raw": "HII + excess H2O",
+     "phase": "H2+other",
+     "polygon_px": [
+      [
+       476,
+       171
+      ],
+      [
+       638,
+       171
+      ],
+      [
+       800,
+       171
+      ],
+      [
+       800,
+       216
+      ],
+      [
+       800,
+       260
+      ],
+      [
+       638,
+       260
+      ],
+      [
+       476,
+       260
+      ],
+      [
+       476,
+       216
+      ]
+     ],
+     "note": "Inverse hexagonal phase in coexistence with excess water from 29.9 ± 1.1 to 100 wt% water ('Pure Water')."
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "1D partial binary phase diagram for OG + water at 37 °C. Schematic horizontal axis: pixel widths are not uniformly proportional to wt% across 0-100%; boundary ticks give the exact printed transition compositions (0, 7 ± 1, 29.9 ± 1.1, 100). Shared x-axis title at bottom of figure; 'Pure Surfactant' -> 'Dilution' -> 'Pure Water' header at top."
+  },
+  {
+   "panel": "PG",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    198,
+    335,
+    798,
+    423
+   ],
+   "x_axis": {
+    "title": "% water added to surfactant",
+    "unit": "wt%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 198
+     },
+     {
+      "value": 7,
+      "px": 299
+     },
+     {
+      "value": 39.0,
+      "px": 530
+     },
+     {
+      "value": 100,
+      "px": 798
+     }
+    ]
+   },
+   "y_axis": null,
+   "series": null,
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "L2",
+     "phase": "L2",
+     "polygon_px": [
+      [
+       211,
+       335
+      ],
+      [
+       255,
+       335
+      ],
+      [
+       299,
+       335
+      ],
+      [
+       299,
+       379
+      ],
+      [
+       299,
+       423
+      ],
+      [
+       255,
+       423
+      ],
+      [
+       211,
+       423
+      ],
+      [
+       211,
+       379
+      ]
+     ],
+     "note": "Upper boundary printed as 7 ± 1. Preceded at the left end of the bar by a narrow unlabelled dark-red strip (x=198..211 px) aligned with '0'."
+    },
+    {
+     "raw": "HII",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       299,
+       335
+      ],
+      [
+       415,
+       335
+      ],
+      [
+       530,
+       335
+      ],
+      [
+       530,
+       379
+      ],
+      [
+       530,
+       423
+      ],
+      [
+       415,
+       423
+      ],
+      [
+       299,
+       423
+      ],
+      [
+       299,
+       379
+      ]
+     ],
+     "note": "Spans from 7 ± 1 to 39.0 ± 2.7 wt% water."
+    },
+    {
+     "raw": "HII + excess H2O",
+     "phase": "H2+other",
+     "polygon_px": [
+      [
+       530,
+       335
+      ],
+      [
+       664,
+       335
+      ],
+      [
+       798,
+       335
+      ],
+      [
+       798,
+       379
+      ],
+      [
+       798,
+       423
+      ],
+      [
+       664,
+       423
+      ],
+      [
+       530,
+       423
+      ],
+      [
+       530,
+       379
+      ]
+     ],
+     "note": "Inverse hexagonal phase in coexistence with excess water from 39.0 ± 2.7 to 100 wt% water."
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "1D partial binary phase diagram for PG + water at 37 °C. Schematic horizontal axis: pixel widths are not uniformly proportional to wt% across 0-100%; boundary ticks give the exact printed transition compositions (0, 7 ± 1, 39.0 ± 2.7, 100)."
+  },
+  {
+   "panel": "GMO",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    200,
+    491,
+    799,
+    579
+   ],
+   "x_axis": {
+    "title": "% water added to surfactant",
+    "unit": "wt%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 200
+     },
+     {
+      "value": 5,
+      "px": 297
+     },
+     {
+      "value": 20,
+      "px": 406
+     },
+     {
+      "value": 35.0,
+      "px": 516
+     },
+     {
+      "value": 100,
+      "px": 799
+     }
+    ]
+   },
+   "y_axis": null,
+   "series": null,
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "L2",
+     "phase": "L2",
+     "polygon_px": [
+      [
+       212,
+       491
+      ],
+      [
+       255,
+       491
+      ],
+      [
+       297,
+       491
+      ],
+      [
+       297,
+       535
+      ],
+      [
+       297,
+       579
+      ],
+      [
+       255,
+       579
+      ],
+      [
+       212,
+       579
+      ],
+      [
+       212,
+       535
+      ]
+     ],
+     "note": "Upper boundary printed in italics as 5. Preceded at the left end of the bar by a narrow unlabelled dark-red strip (x=200..212 px) aligned with '0'."
+    },
+    {
+     "raw": "Lα",
+     "phase": "Lalpha",
+     "polygon_px": [
+      [
+       297,
+       491
+      ],
+      [
+       352,
+       491
+      ],
+      [
+       406,
+       491
+      ],
+      [
+       406,
+       535
+      ],
+      [
+       406,
+       579
+      ],
+      [
+       352,
+       579
+      ],
+      [
+       297,
+       579
+      ],
+      [
+       297,
+       535
+      ]
+     ],
+     "note": "Spans from 5 to 20 wt% water (both printed in italics)."
+    },
+    {
+     "raw": "Q",
+     "phase": "cubic_unspecified",
+     "polygon_px": [
+      [
+       406,
+       491
+      ],
+      [
+       461,
+       491
+      ],
+      [
+       516,
+       491
+      ],
+      [
+       516,
+       535
+      ],
+      [
+       516,
+       579
+      ],
+      [
+       461,
+       579
+      ],
+      [
+       406,
+       579
+      ],
+      [
+       406,
+       535
+      ]
+     ],
+     "note": "Bicontinuous cubic phase spanning from 20 to 35.0 ± 4.4 wt% water."
+    },
+    {
+     "raw": "Q + excess H2O",
+     "phase": "cubic_unspecified+other",
+     "polygon_px": [
+      [
+       516,
+       491
+      ],
+      [
+       658,
+       491
+      ],
+      [
+       799,
+       491
+      ],
+      [
+       799,
+       535
+      ],
+      [
+       799,
+       579
+      ],
+      [
+       658,
+       579
+      ],
+      [
+       516,
+       579
+      ],
+      [
+       516,
+       535
+      ]
+     ],
+     "note": "Cubic phase in coexistence with excess water from 35.0 ± 4.4 to 100 wt% water."
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "1D partial binary phase diagram for GMO + water at 37 °C. Schematic horizontal axis: pixel widths are not uniformly proportional to wt% across 0-100%; boundary ticks give the exact printed transition compositions (0, 5, 20, 35.0 ± 4.4, 100). Note that the figure prints 35.0 ± 4.4 whereas the extracted text states 34.9 ± 4.4%."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "Schematic 1D phase bars: horizontal pixel coordinates are not uniformly linear across 0-100% water; all printed boundary values are provided in x_axis.ticks.",
+  "Figure prints 35.0 ± 4.4 for the GMO excess-water boundary, whereas the extracted paper text states 34.9 ± 4.4% (w/w)."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "7XL4KIIS_fig2.png",
+  "size": [
+   853,
+   688
+  ],
+  "scale": 2,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

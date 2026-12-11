@@ -1,0 +1,765 @@
+{
+ "study_id": "33668475",
+ "formulations": [
+  {
+   "label": "M1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 33.76,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Epikuron® 200",
+     "canonical": "lecithin",
+     "class": "phospholipid",
+     "wt_pct": 23.73,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 26.32,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 16.18,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 99.99,
+   "notes": "表3批量为927 mg。按接触泪液前的油包水微乳计算。"
+  },
+  {
+   "label": "M2",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 34.17,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Epikuron® 200",
+     "canonical": "lecithin",
+     "class": "phospholipid",
+     "wt_pct": 24.02,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 25.44,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Avastin® diluted with vehicle — water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "trehalose dihydrate",
+     "canonical": "other:trehalose dihydrate",
+     "class": "carbohydrate",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "monobasic sodium phosphate",
+     "canonical": "other:monobasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "dibasic sodium phosphate",
+     "canonical": "other:dibasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "polysorbate 20",
+     "canonical": "Tween20",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": 0.14,
+     "raw": "150 µL × 8.33 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 83.77,
+   "notes": "假设稀释后的Avastin®密度为1.00 g/mL，得到批量916 mg，其中BVZ为1.2495 mg。水和载液辅料合计148.7505 mg，占16.24 wt%；文中未给出各自浓度。"
+  },
+  {
+   "label": "LC1",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 26.78,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Epikuron® 200",
+     "canonical": "lecithin",
+     "class": "phospholipid",
+     "wt_pct": 18.82,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 24.47,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.94,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.01,
+   "notes": "按表3单独制备的层状液晶计算。批量1169 mg，包含350 mg水。"
+  },
+  {
+   "label": "LC2",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 28.2,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Epikuron® 200",
+     "canonical": "lecithin",
+     "class": "phospholipid",
+     "wt_pct": 20.45,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 22.52,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 15.32,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Avastin® diluted with vehicle — water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "trehalose dihydrate",
+     "canonical": "other:trehalose dihydrate",
+     "class": "carbohydrate",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "monobasic sodium phosphate",
+     "canonical": "other:monobasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "dibasic sodium phosphate",
+     "canonical": "other:dibasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "polysorbate 20",
+     "canonical": "Tween20",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": 0.11,
+     "raw": "150 µL × 8.33 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 86.6,
+   "notes": "假设稀释后的Avastin®密度为1.00 g/mL，得到批量1110 mg，其中BVZ为1.2495 mg。15.32 wt%仅为单独称入的170 mg水；药液另带入水和辅料共148.7505 mg，占13.40 wt%，各自用量未报告。"
+  },
+  {
+   "label": "PL1",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 1.36,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Labrasol®",
+     "canonical": "Labrasol",
+     "class": "surfactant",
+     "wt_pct": 2.4,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 21.22,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Pluronic® F-127 solution — Pluronic® F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 15.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "vehicle — water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "trehalose dihydrate",
+     "canonical": "other:trehalose dihydrate",
+     "class": "carbohydrate",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "monobasic sodium phosphate",
+     "canonical": "other:monobasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "dibasic sodium phosphate",
+     "canonical": "other:dibasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "polysorbate 20",
+     "canonical": "Tween20",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 39.98,
+   "notes": "批量1249 mg。937 mg聚合物溶液含187.4 mg F127，其余749.6 mg占整批60.02 wt%。第3.4节称其为水溶液，第2.6节明确将微乳用聚合物溶液描述为用vehicle配制。按后一描述，该60.02 wt%包括水和载液辅料。若空白批实际仅用水配制，水即为60.02 wt%。"
+  },
+  {
+   "label": "PL2",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 1.4,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Labrasol®",
+     "canonical": "Labrasol",
+     "class": "surfactant",
+     "wt_pct": 2.46,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 26.11,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Pluronic® F-127 solution — Pluronic® F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 12.69,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "vehicle and Avastin® — water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "trehalose dihydrate",
+     "canonical": "other:trehalose dihydrate",
+     "class": "carbohydrate",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "monobasic sodium phosphate",
+     "canonical": "other:monobasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "dibasic sodium phosphate",
+     "canonical": "other:dibasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "polysorbate 20",
+     "canonical": "Tween20",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": 0.16,
+     "raw": "80 µL of Avastin® (containing 2 mg BVZ)",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 42.82,
+   "notes": "表3的8.33 mg/mL稀释脚注仅适用于M2和LC2。按Avastin®密度1.00 g/mL计算，PL2批量为1218 mg。773 mg聚合物溶液带入154.6 mg F127；两种溶液合计带入696.4 mg水和载液辅料，占57.18 wt%。"
+  },
+  {
+   "label": "PL2 BVZ–AOT (1:150)",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Labrasol®",
+     "canonical": "Labrasol",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Pluronic® F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "dioctyl sodium sulfosuccinate (AOT)",
+     "canonical": "other:dioctyl sodium sulfosuccinate",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "vehicle — water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "trehalose dihydrate",
+     "canonical": "other:trehalose dihydrate",
+     "class": "carbohydrate",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "monobasic sodium phosphate",
+     "canonical": "other:monobasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "dibasic sodium phosphate",
+     "canonical": "other:dibasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "polysorbate 20",
+     "canonical": "Tween20",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": 0.16,
+     "raw": "1.6 mg/mL in O/W ME",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 0.16,
+   "notes": "按第2.6节对水包油微乳给出的标称BVZ浓度和分散体系假设密度1.00 g/mL换算。1:150是沉淀前的投料摩尔比。表2报告BVZ沉淀收率为91.7%，未给出沉淀中AOT含量、该变体各组分质量或实测最终BVZ浓度。"
+  },
+  {
+   "label": "PL2 BVZ–CEF (1:150)",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Labrasol®",
+     "canonical": "Labrasol",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Pluronic® F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "cefuroxime (CEF)",
+     "canonical": "other:cefuroxime",
+     "class": "counterion",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "vehicle — water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "trehalose dihydrate",
+     "canonical": "other:trehalose dihydrate",
+     "class": "carbohydrate",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "monobasic sodium phosphate",
+     "canonical": "other:monobasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "dibasic sodium phosphate",
+     "canonical": "other:dibasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "polysorbate 20",
+     "canonical": "Tween20",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": 0.16,
+     "raw": "1.6 mg/mL in O/W ME",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 0.16,
+   "notes": "按第2.6节对水包油微乳给出的标称BVZ浓度和分散体系假设密度1.00 g/mL换算。头孢呋辛在本试验中用作反离子，释放测定物为BVZ。1:150是投料摩尔比，76.0%是BVZ沉淀收率；文中未给出沉淀中CEF含量、该变体各组分质量或实测最终BVZ浓度。"
+  },
+  {
+   "label": "Pluronic F127 gel",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Pluronic F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 80.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "按第3.5节对独立空白参照的描述，以20% w/w F127水溶液计算，余量为水。该参照在18 °C呈液态，在32 °C成胶。文中未单独说明此参照使用了微乳的复合载液。"
+  },
+  {
+   "label": "Pluronic F127 + BVZ",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Pluronic F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "aqueous/vehicle solution — water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "trehalose dihydrate",
+     "canonical": "other:trehalose dihydrate",
+     "class": "carbohydrate",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "monobasic sodium phosphate",
+     "canonical": "other:monobasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "dibasic sodium phosphate",
+     "canonical": "other:dibasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "polysorbate 20",
+     "canonical": "Tween20",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": null,
+     "raw": "BVZ incorporated as Avastin®",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "20% w/w是聚合物溶液浓度。文中未给出此参照的Avastin®加入量，亦未说明加药后是否将F127调回20%。"
+  },
+  {
+   "label": "Pluronic® F127 + BVZ",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Pluronic® F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "aqueous/vehicle solution — water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "trehalose dihydrate",
+     "canonical": "other:trehalose dihydrate",
+     "class": "carbohydrate",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "monobasic sodium phosphate",
+     "canonical": "other:monobasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "dibasic sodium phosphate",
+     "canonical": "other:dibasic sodium phosphate",
+     "class": "buffer salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "polysorbate 20",
+     "canonical": "Tween20",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": null,
+     "raw": "free BVZ in Pluronic® F127 solution",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "表5中32 °C释放参照的标签，与不带®的载药聚合物记录对应。原文未报告该参照的最终BVZ浓度或加药后F127的质量分数。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "O/W microemulsion release at 32 °C",
+   "label": "PL2",
+   "dose_mg": 1.6,
+   "sample_amount": "1 mL ME in a test tube",
+   "area_cm2": null,
+   "how": "每管1 mL微乳 × 1.6 mg BVZ/mL。",
+   "evidence": "test tubes were filled with 1 mL ME […] The final BVZ concentration in O/W ME was 1.6 mg/mL."
+  },
+  {
+   "test": "O/W microemulsion release at 32 °C",
+   "label": "PL2 BVZ–AOT (1:150)",
+   "dose_mg": 1.6,
+   "sample_amount": "1 mL ME in a test tube",
+   "area_cm2": null,
+   "how": "每管1 mL × 水包油微乳标称浓度1.6 mg BVZ/mL。该离子对批次的实测剂量未单列。",
+   "evidence": "test tubes were filled with 1 mL ME […] The final BVZ concentration in O/W ME was 1.6 mg/mL."
+  },
+  {
+   "test": "O/W microemulsion release at 32 °C",
+   "label": "PL2 BVZ–CEF (1:150)",
+   "dose_mg": 1.6,
+   "sample_amount": "1 mL ME in a test tube",
+   "area_cm2": null,
+   "how": "每管1 mL × 水包油微乳标称浓度1.6 mg BVZ/mL。该离子对批次的实测剂量未单列。",
+   "evidence": "test tubes were filled with 1 mL ME […] The final BVZ concentration in O/W ME was 1.6 mg/mL."
+  },
+  {
+   "test": "O/W microemulsion release at 18 °C",
+   "label": "PL2 BVZ–AOT (1:150)",
+   "dose_mg": 1.6,
+   "sample_amount": "1 mL ME in a test tube",
+   "area_cm2": null,
+   "how": "第2.11节同一试管法，每管1 mL × 水包油微乳标称浓度1.6 mg BVZ/mL。",
+   "evidence": "test tubes were filled with 1 mL ME […] The release of BVZ as an ion pair from O/W ME was also investigated at 18 °C"
+  },
+  {
+   "test": "O/W microemulsion release at 18 °C",
+   "label": "PL2 BVZ–CEF (1:150)",
+   "dose_mg": 1.6,
+   "sample_amount": "1 mL ME in a test tube",
+   "area_cm2": null,
+   "how": "第2.11节同一试管法，每管1 mL × 水包油微乳标称浓度1.6 mg BVZ/mL。",
+   "evidence": "test tubes were filled with 1 mL ME […] The release of BVZ as an ion pair from O/W ME was also investigated at 18 °C"
+  },
+  {
+   "test": "Polymer reference release at 32 °C",
+   "label": "Pluronic® F127 + BVZ",
+   "dose_mg": null,
+   "sample_amount": "Pluronic® F127 solution containing free BVZ",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "The percentage of released BVZ over time from PL2 compared to Pluronic® F127 solution at 32 °C is reported in Table 5."
+  }
+ ],
+ "flags": [
+  "sum_wt_pct为已量化条目四舍五入后的合计。部分配方虽能确定水和载液辅料的总质量，但因海藻糖和聚山梨酯20等未分别定量，不能将该总量全部计作水。",
+  "表3仅给出游离BVZ版PL2的批量。两个离子对变体的0.16 wt%和1.60 mg/管均源于第2.6节水包油微乳的通用标称浓度。表2的沉淀收率不足以独立核实最终装管剂量。",
+  "第2.11节的1 mL供试样品明确指微乳。聚合物参照的用量和载药浓度未单列。0.63 cm²属于第2.13节角膜渗透实验；无膜试管释放实验未报告界面面积。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

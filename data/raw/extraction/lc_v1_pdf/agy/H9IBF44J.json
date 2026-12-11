@@ -1,0 +1,783 @@
+{
+ "pmid": "42648564",
+ "pmcid": null,
+ "doi": "10.1016/j.ijpharm.2026.127343",
+ "year": 2026,
+ "journal": "International Journal of Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable low-viscosity in situ liquid crystal forming precursor transitioning to HII or Pn3m depot gel upon hydration"
+ },
+ "system": "Phosphatidylcholine (PC) with diethylene glycol monoethyl ether (DGME) and LAMP (with PC/GDO/EtOH reference control)",
+ "route": {
+  "intended": "perineural and subcutaneous injection for long-acting local anesthesia",
+  "in_vivo": "perineural surrounding sciatic nerve (rat, 25G) and dorsal subcutaneous (rat)"
+ },
+ "drugs": [
+  {
+   "name": "bupivacaine",
+   "salt_form": "hydrochloride",
+   "loading_raw": "3 mg in 200 μL precursor (stability); 70 mg/kg in 400 µL (PD) or 60 mg/kg (PK); general loading unstated",
+   "src": "Sections 2.4, 2.15, 2.17, 2.19"
+  }
+ ],
+ "comp_unit": "mass ratio parts (w/w, as reported)",
+ "formulations": [
+  {
+   "label": "DGME_PC_2_1",
+   "comp": {
+    "DGME": 2,
+    "PC": 1
+   },
+   "extra": {
+    "lipid_concentration": "0.5 mg/mL"
+   },
+   "drug_loaded": false,
+   "note": "Solubility screen; transparent solution right after preparation and after 1 day",
+   "src": "Table 1"
+  },
+  {
+   "label": "DGME_PC_1.75_1",
+   "comp": {
+    "DGME": 1.75,
+    "PC": 1
+   },
+   "extra": {
+    "lipid_concentration": "0.57 mg/mL"
+   },
+   "drug_loaded": false,
+   "note": "Solubility screen; transparent solution right after preparation and after 1 day",
+   "src": "Table 1"
+  },
+  {
+   "label": "DGME_PC_1.5_1",
+   "comp": {
+    "DGME": 1.5,
+    "PC": 1
+   },
+   "extra": {
+    "lipid_concentration": "0.67 mg/mL"
+   },
+   "drug_loaded": false,
+   "note": "Solubility screen; transparent solution right after preparation and after 1 day",
+   "src": "Table 1"
+  },
+  {
+   "label": "DGME_PC_1.25_1",
+   "comp": {
+    "DGME": 1.25,
+    "PC": 1
+   },
+   "extra": {
+    "lipid_concentration": "0.8 mg/mL"
+   },
+   "drug_loaded": false,
+   "note": "Solubility screen; transparent solution right after preparation and after 1 day",
+   "src": "Table 1"
+  },
+  {
+   "label": "DGME_PC_1_1",
+   "comp": {
+    "DGME": 1,
+    "PC": 1
+   },
+   "extra": {
+    "lipid_concentration": "1 mg/mL"
+   },
+   "drug_loaded": false,
+   "note": "Solubility screen; transparent solution right after preparation and after 1 day",
+   "src": "Table 1"
+  },
+  {
+   "label": "DGME_PC_0.75_1",
+   "comp": {
+    "DGME": 0.75,
+    "PC": 1
+   },
+   "extra": {
+    "lipid_concentration": "1.33 mg/mL (Table 1); 1.33 g/mL (Section 3.1)",
+    "alt_ratio": "PC:DGME = 4:3 (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Selected stock PC/DGME lipid solution; transparent solution",
+   "src": "Table 1; Section 2.4; Section 3.1"
+  },
+  {
+   "label": "DGME_PC_0.5_1",
+   "comp": {
+    "DGME": 0.5,
+    "PC": 1
+   },
+   "extra": {
+    "lipid_concentration": "2 mg/mL"
+   },
+   "drug_loaded": false,
+   "note": "Screened out; cloudy solid-liquid mixture",
+   "src": "Table 1"
+  },
+  {
+   "label": "DGME_PC_0.25_1",
+   "comp": {
+    "DGME": 0.25,
+    "PC": 1
+   },
+   "extra": {
+    "lipid_concentration": "4 mg/mL"
+   },
+   "drug_loaded": false,
+   "note": "Screened out; cloudy solid-liquid mixture",
+   "src": "Table 1"
+  },
+  {
+   "label": "LCFS_1_9",
+   "comp": {
+    "PC/DGME lipid solution": 1,
+    "LAMP": 9
+   },
+   "extra": {
+    "PC:DGME": "4:3 (w/w)",
+    "alt_ratio": "10:90 (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Screened out lower endpoint of 9-ratio screen; failed to form gel in excess water",
+   "src": "Section 2.4; Section 3.1"
+  },
+  {
+   "label": "LCFS_9_1",
+   "comp": {
+    "PC/DGME lipid solution": 9,
+    "LAMP": 1
+   },
+   "extra": {
+    "PC:DGME": "4:3 (w/w)",
+    "alt_ratio": "90:10 (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Screened out upper endpoint of 9-ratio screen; failed to form gel in excess water",
+   "src": "Section 2.4; Section 3.1"
+  },
+  {
+   "label": "L1",
+   "comp": {
+    "PC/DGME lipid solution": 6,
+    "LAMP": 4
+   },
+   "extra": {
+    "PC:DGME": "4:3 (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Blank L1 LCFS precursor (6:4 lipid solution to LAMP w/w)",
+   "src": "Section 2.4; Section 3.1"
+  },
+  {
+   "label": "L2",
+   "comp": {
+    "PC/DGME lipid solution": 7,
+    "LAMP": 3
+   },
+   "extra": {
+    "PC:DGME": "4:3 (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Blank L2 LCFS precursor (7:3 lipid solution to LAMP w/w)",
+   "src": "Section 2.4; Section 3.1"
+  },
+  {
+   "label": "G",
+   "comp": {
+    "PC": 9,
+    "GDO": 9,
+    "EtOH": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank laboratory-prepared reference control LCFS",
+   "src": "Section 3.3"
+  },
+  {
+   "label": "L1_Bup",
+   "comp": {
+    "PC/DGME lipid solution": 6,
+    "LAMP": 4
+   },
+   "extra": {
+    "PC:DGME": "4:3 (w/w)",
+    "Bup·HCl": "unstated in general; 3 mg per 200 μL (stability); 70 mg/kg in 400 µL (PD); 60 mg/kg (PK)"
+   },
+   "drug_loaded": true,
+   "note": "Bup·HCl-loaded L1 LCFS precursor",
+   "src": "Sections 2.4, 2.15, 2.17, 2.19, 3.1"
+  },
+  {
+   "label": "L2_Bup",
+   "comp": {
+    "PC/DGME lipid solution": 7,
+    "LAMP": 3
+   },
+   "extra": {
+    "PC:DGME": "4:3 (w/w)",
+    "Bup·HCl": "unstated in general; 3 mg per 200 μL (stability); 70 mg/kg in 400 µL (PD); 60 mg/kg (PK)"
+   },
+   "drug_loaded": true,
+   "note": "Bup·HCl-loaded L2 LCFS precursor",
+   "src": "Sections 2.4, 2.15, 2.17, 2.19, 3.1"
+  },
+  {
+   "label": "G_Bup",
+   "comp": {
+    "PC": 9,
+    "GDO": 9,
+    "EtOH": 2
+   },
+   "extra": {
+    "Bup·HCl": "unstated in general; 3 mg per 200 μL (stability); 70 mg/kg in 400 µL (PD); 60 mg/kg (PK)"
+   },
+   "drug_loaded": true,
+   "note": "Bup·HCl-loaded reference control G LCFS precursor",
+   "src": "Sections 2.4, 2.15, 2.17, 2.19, 3.3"
+  }
+ ],
+ "phase": [
+  {
+   "label": "L1",
+   "state": "hydrated 10 min in PBS (Section 2.6) or 72 h in excess water (Section 3.1)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.6; Section 3.1; Fig 1C"
+  },
+  {
+   "label": "L2",
+   "state": "hydrated 10 min in PBS (Section 2.6) or 72 h in excess water (Section 3.1)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.6; Section 3.1; Fig 1C"
+  },
+  {
+   "label": "L1",
+   "state": "in-situ formed gel in aqueous environment wrapped in Kapton film",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.6; Section 3.2; Fig 1E"
+  },
+  {
+   "label": "L1_Bup",
+   "state": "in-situ formed gel in aqueous environment wrapped in Kapton film",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.6; Section 3.2; Fig 1E"
+  },
+  {
+   "label": "L2",
+   "state": "in-situ formed gel in aqueous environment wrapped in Kapton film",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.6; Section 3.2; Fig 1E"
+  },
+  {
+   "label": "L2_Bup",
+   "state": "in-situ formed gel in aqueous environment wrapped in Kapton film",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.6; Section 3.2; Fig 1E"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "L1",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "easily passable with continuous trace",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "25G needle",
+   "src": "Section 3.2; Section 3.3; Fig 1D"
+  },
+  {
+   "label": "L2",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "easily passable with continuous trace",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "25G needle",
+   "src": "Section 3.2; Section 3.3; Fig 1D"
+  },
+  {
+   "label": "G",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "less continuous trace than L1 and L2",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "25G needle",
+   "src": "Section 3.3"
+  },
+  {
+   "label": "L1_Bup",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable (400 µL)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "25G needle, in vivo perineural injection",
+   "src": "Section 2.15; Section 2.16"
+  },
+  {
+   "label": "L2_Bup",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable (400 µL)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "25G needle, in vivo perineural injection",
+   "src": "Section 2.15; Section 2.16"
+  },
+  {
+   "label": "G_Bup",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable (400 µL)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "25G needle, in vivo perineural injection",
+   "src": "Section 2.15; Section 2.16"
+  },
+  {
+   "label": "L1",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "Newtonian, significantly lower than G (see Fig 2A)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "25 °C, 15-mm parallel plate, shear rate 0.1–100 s⁻¹",
+   "src": "Section 2.7; Section 3.3; Fig 2A"
+  },
+  {
+   "label": "L2",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "Newtonian, significantly lower than G (see Fig 2A)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "25 °C, 15-mm parallel plate, shear rate 0.1–100 s⁻¹",
+   "src": "Section 2.7; Section 3.3; Fig 2A"
+  },
+  {
+   "label": "G",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "shear-thinning, higher than L1 and L2 (see Fig 2A)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "25 °C, 15-mm parallel plate, shear rate 0.1–100 s⁻¹",
+   "src": "Section 2.7; Section 3.3; Fig 2A"
+  },
+  {
+   "label": "L1_Bup",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "Newtonian, significantly lower than G_Bup (see Fig 2B)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "25 °C, 15-mm parallel plate, shear rate 0.1–100 s⁻¹",
+   "src": "Section 2.7; Section 3.3; Fig 2B"
+  },
+  {
+   "label": "L2_Bup",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "Newtonian, significantly lower than G_Bup (see Fig 2B)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "25 °C, 15-mm parallel plate, shear rate 0.1–100 s⁻¹",
+   "src": "Section 2.7; Section 3.3; Fig 2B"
+  },
+  {
+   "label": "G_Bup",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "shear-thinning, higher than L1_Bup and L2_Bup (see Fig 2B)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "25 °C, 15-mm parallel plate, shear rate 0.1–100 s⁻¹",
+   "src": "Section 2.7; Section 3.3; Fig 2B"
+  },
+  {
+   "label": "L1",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (1–100 rad/s); yields at 100% strain and self-heals at 1% strain",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "800 µL precursor in PBS 24 h, 25 °C, 1-mm gap",
+   "src": "Section 2.7; Section 3.3; Fig 2C, E, G"
+  },
+  {
+   "label": "L2",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (1–100 rad/s); yields at 100% strain and self-heals at 1% strain",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "800 µL precursor in PBS 24 h, 25 °C, 1-mm gap",
+   "src": "Section 2.7; Section 3.3; Fig 2C, E, G"
+  },
+  {
+   "label": "G",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (1–100 rad/s); yields at 100% strain and self-heals at 1% strain",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "800 µL precursor in PBS 24 h, 25 °C, 1-mm gap",
+   "src": "Section 2.7; Section 3.3; Fig 2C, E, G"
+  },
+  {
+   "label": "L1_Bup",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (1–100 rad/s); yields at 100% strain and self-heals at 1% strain",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "800 µL precursor in PBS 24 h, 25 °C, 1-mm gap",
+   "src": "Section 2.7; Section 3.3; Fig 2D, F, H"
+  },
+  {
+   "label": "L2_Bup",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (1–100 rad/s); yields at 100% strain and self-heals at 1% strain",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "800 µL precursor in PBS 24 h, 25 °C, 1-mm gap",
+   "src": "Section 2.7; Section 3.3; Fig 2D, F, H"
+  },
+  {
+   "label": "G_Bup",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (1–100 rad/s); yields at 100% strain and self-heals at 1% strain",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "800 µL precursor in PBS 24 h, 25 °C, 1-mm gap",
+   "src": "Section 2.7; Section 3.3; Fig 2D, F, H"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "L1_Bup",
+    "L2_Bup",
+    "G_Bup"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 8,
+   "sample": null,
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 10,
+   "temp_c": 37,
+   "agitation": "shaking incubator at 100 rpm",
+   "replacement": "1 mL withdrawn and replaced with equal volume of fresh PBS",
+   "duration_raw": "168 h (7 days)",
+   "sampling_raw": "0.25, 0.5, 1, 2, 4, 6, 12, 24, 36, 48, 60, 72, 84, 96, 108, 120, 132, 144, 156, 168 h",
+   "figure": "Fig 3A",
+   "points": [],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "Free Bup·HCl",
+   "is_control": true,
+   "species": "rat (SD, male, 200 ± 20 g)",
+   "route": "perineural (surrounding right sciatic nerve, 25G)",
+   "dose_raw": "35 mg/kg twice (at 0 and 96 h), 400 µL",
+   "sampling_raw": "168 h",
+   "metrics": [
+    {
+     "name": "analgesic_duration",
+     "value": "≈ 6",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Incisional pain model (n = 6); preliminary 70 mg/kg free Bup·HCl caused death within 5 min",
+   "src": "Section 2.15; Section 3.7; Fig 5C, D"
+  },
+  {
+   "label": "L1_Bup",
+   "is_control": false,
+   "species": "rat (SD, male, 200 ± 20 g)",
+   "route": "perineural (surrounding right sciatic nerve, 25G)",
+   "dose_raw": "70 mg/kg (single injection at 0 h, 400 µL)",
+   "sampling_raw": "168 h",
+   "metrics": [
+    {
+     "name": "analgesic_duration",
+     "value": "≥ 168",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Incisional pain model (n = 6); continuous analgesia over entire 168 h without systemic toxicity",
+   "src": "Section 2.15; Section 3.7; Fig 5C, D"
+  },
+  {
+   "label": "L2_Bup",
+   "is_control": false,
+   "species": "rat (SD, male, 200 ± 20 g)",
+   "route": "perineural (surrounding right sciatic nerve, 25G)",
+   "dose_raw": "70 mg/kg (single injection at 0 h, 400 µL)",
+   "sampling_raw": "168 h",
+   "metrics": [
+    {
+     "name": "analgesic_duration",
+     "value": "≥ 168",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Incisional pain model (n = 6); slightly superior analgesia in first 24 h vs L1 and G",
+   "src": "Section 2.15; Section 3.7; Fig 5C, D"
+  },
+  {
+   "label": "G_Bup",
+   "is_control": false,
+   "species": "rat (SD, male, 200 ± 20 g)",
+   "route": "perineural (surrounding right sciatic nerve, 25G)",
+   "dose_raw": "70 mg/kg (single injection at 0 h, 400 µL)",
+   "sampling_raw": "168 h",
+   "metrics": [
+    {
+     "name": "analgesic_duration",
+     "value": "≥ 168",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Incisional pain model (n = 6); continuous analgesia over entire 168 h",
+   "src": "Section 2.15; Section 3.7; Fig 5C, D"
+  },
+  {
+   "label": "Free Bup·HCl",
+   "is_control": true,
+   "species": "rat (SD, male, 200 ± 20 g)",
+   "route": "perineural (surrounding right sciatic nerve, 25G)",
+   "dose_raw": "35 mg/kg twice (at 0 and 96 h), 400 µL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "sensory_block_onset",
+     "value": "< 1",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Sciatic nerve block model (n = 6); shorter sensory and motor block than LCFS groups",
+   "src": "Section 2.16; Section 3.8; Fig 6C–F"
+  },
+  {
+   "label": "L1_Bup",
+   "is_control": false,
+   "species": "rat (SD, male, 200 ± 20 g)",
+   "route": "perineural (surrounding right sciatic nerve, 25G)",
+   "dose_raw": "70 mg/kg (single injection at 0 h, 400 µL)",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "sensory_block_onset",
+     "value": "< 1",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Sciatic nerve block model (n = 6); significantly prolonged sensory and motor block vs free Bup·HCl",
+   "src": "Section 2.16; Section 3.8; Fig 6C–F"
+  },
+  {
+   "label": "L2_Bup",
+   "is_control": false,
+   "species": "rat (SD, male, 200 ± 20 g)",
+   "route": "perineural (surrounding right sciatic nerve, 25G)",
+   "dose_raw": "70 mg/kg (single injection at 0 h, 400 µL)",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "sensory_block_onset",
+     "value": "< 1",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Sciatic nerve block model (n = 6); significantly prolonged sensory and motor block vs free Bup·HCl",
+   "src": "Section 2.16; Section 3.8; Fig 6C–F"
+  },
+  {
+   "label": "G_Bup",
+   "is_control": false,
+   "species": "rat (SD, male, 200 ± 20 g)",
+   "route": "perineural (surrounding right sciatic nerve, 25G)",
+   "dose_raw": "70 mg/kg (single injection at 0 h, 400 µL)",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "sensory_block_onset",
+     "value": "< 1",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Sciatic nerve block model (n = 6); significantly prolonged sensory and motor block vs free Bup·HCl",
+   "src": "Section 2.16; Section 3.8; Fig 6C–F"
+  },
+  {
+   "label": "Free Bup·HCl",
+   "is_control": true,
+   "species": "rat (SD, male, 200 ± 20 g)",
+   "route": "perineural (surrounding right sciatic nerve)",
+   "dose_raw": "30 mg/kg on days 0 and 4 (0 and 96 h)",
+   "sampling_raw": "10, 20, 30 min, 1, 2, 4, 6, 12, 24, 36, 48, 60, 72, 96, 120, 144, 168 h",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 2.36,
+     "sd": 0.21,
+     "unit": "μg/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 0.36,
+     "sd": 0.07,
+     "unit": "h (implied; omitted in text)"
+    },
+    {
+     "name": "C_12h",
+     "value": 0.02,
+     "sd": null,
+     "unit": "μg/mL"
+    }
+   ],
+   "note": "7-day PK study (n = 6); full PK parameters in Table S1",
+   "src": "Section 2.17; Section 3.9; Fig 7B, C"
+  },
+  {
+   "label": "L1_Bup",
+   "is_control": false,
+   "species": "rat (SD, male, 200 ± 20 g)",
+   "route": "perineural (surrounding right sciatic nerve)",
+   "dose_raw": "60 mg/kg (single injection on day 0)",
+   "sampling_raw": "10, 20, 30 min, 1, 2, 4, 6, 12, 24, 36, 48, 60, 72, 96, 120, 144, 168 h",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": "< 2.36",
+     "sd": null,
+     "unit": "μg/mL"
+    }
+   ],
+   "note": "7-day PK study (n = 6); steady plasma level over 168 h; numeric PK parameters in Table S1",
+   "src": "Section 2.17; Section 3.9; Fig 7B, C"
+  },
+  {
+   "label": "L2_Bup",
+   "is_control": false,
+   "species": "rat (SD, male, 200 ± 20 g)",
+   "route": "perineural (surrounding right sciatic nerve)",
+   "dose_raw": "60 mg/kg (single injection on day 0)",
+   "sampling_raw": "10, 20, 30 min, 1, 2, 4, 6, 12, 24, 36, 48, 60, 72, 96, 120, 144, 168 h",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": "< 2.36",
+     "sd": null,
+     "unit": "μg/mL"
+    }
+   ],
+   "note": "7-day PK study (n = 6); steady plasma level over 168 h; numeric PK parameters in Table S1",
+   "src": "Section 2.17; Section 3.9; Fig 7B, C"
+  },
+  {
+   "label": "G_Bup",
+   "is_control": false,
+   "species": "rat (SD, male, 200 ± 20 g)",
+   "route": "perineural (surrounding right sciatic nerve)",
+   "dose_raw": "60 mg/kg (single injection on day 0)",
+   "sampling_raw": "10, 20, 30 min, 1, 2, 4, 6, 12, 24, 36, 48, 60, 72, 96, 120, 144, 168 h",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": "< 2.36",
+     "sd": null,
+     "unit": "μg/mL"
+    }
+   ],
+   "note": "7-day PK study (n = 6); steady plasma level over 168 h; numeric PK parameters in Table S1",
+   "src": "Section 2.17; Section 3.9; Fig 7B, C"
+  }
+ ],
+ "digitize": [
+  "Fig 1B: viscosity of PC at 20%, 30%, and 40% (w/w) in propylene glycol vs DGME",
+  "Fig 1E: SAXS profiles and lattice parameters of L1, L2, L1_Bup, and L2_Bup gels",
+  "Fig 2A–B: viscosity vs shear rate (0.1–100 s⁻¹) of blank (2A) and Bup·HCl-loaded (2B) L1, L2, and G precursors",
+  "Fig 2C–D: frequency sweeps (G' and G'', 1–100 rad/s) of blank (2C) and Bup·HCl-loaded (2D) L1, L2, and G gels",
+  "Fig 2E–F: strain sweeps (G' and G'', 0.1%–100%) of blank (2E) and Bup·HCl-loaded (2F) L1, L2, and G gels",
+  "Fig 2G–H: step-strain self-healing (G' and G'' at 1% and 100% strain) of blank and drug-loaded L1, L2, and G gels",
+  "Fig 3A: in vitro cumulative Bup·HCl release curves of 3 formulations (L1_Bup, L2_Bup, G_Bup) over 7 days (168 h)",
+  "Fig 3E: water absorption rates of L1, L2, and G LCFS gels",
+  "Fig 4A–B: in vitro mass degradation curves of LCFS gels in PBS (4A) and PBS with 5% EtOH (4B)",
+  "Fig 4G: semi-quantitative IVIS fluorescence retention curves of free ICG and ICG@LCFS over 168 h",
+  "Fig 5C–D: 50% paw-withdrawal threshold curves of 5 groups over 72 h (5C) and 168 h (5D) in incisional pain rats",
+  "Fig 6C–F: paw withdrawal latency curves, motor block scores, and block durations of 5 groups in sciatic nerve block model",
+  "Fig 7B–C: rat plasma Bup·HCl concentration-time curves of 4 groups over 168 h (7B) and 72 h (7C)"
+ ],
+ "flags": [
+  "General Bup·HCl loading in precursor for SAXS, rheology, and in vitro release is not stated in Section 2.4 or 2.9",
+  "Apparent drug concentration differs between Section 2.19 stability (3 mg in 200 μL) and Section 2.15 PD (70 mg/kg in 400 μL, ~200 g rats)",
+  "In vitro release sample mass/volume in dialysis bag is not reported; precursor was pre-equilibrated 30 min at 37 °C before adding PBS",
+  "Section 2.9 reports dialysis MWCO as '8000' without unit (Da implied; recorded as 8 in mwco_kda)",
+  "Table 1 header prints lipid concentration in 'mg/mL' (0.5–4), whereas Section 3.1 states selected concentration as '1.33 g/mL'",
+  "L1 and L2 compositions are given as nested mass ratios: 6:4 and 7:3 of PC/DGME stock solution (4:3 w/w) to LAMP",
+  "Nine PC/DGME-to-LAMP ratios from 1:9 (10:90) to 9:1 (90:10) were screened (Fig. S1); intermediate failed ratios were not printed in text",
+  "Section 3.1 also screened binary PC solutions (20%, 30%, 40% w/w) in propylene glycol, glycerol, and DGME",
+  "SAXS lattice parameters for L1, L2, L1_Bup, and L2_Bup were calculated and shown in Fig. 1E / Figs. S3–S6, not printed in text",
+  "PLM hydration protocol differs between Section 2.6 (10 min in PBS on slide) and Section 3.1 (72 h in excess water)",
+  "Section 3.9 omits time unit on free Bup·HCl Tmax ('0.36 ± 0.07', h implied); numeric PK parameters for LCFS are in Table S1",
+  "Section 2.11 / 3.6 substituted fluorescent tracer ICG (3 mg in 400 μL, dorsal s.c.) to image depot retention over 168 h"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

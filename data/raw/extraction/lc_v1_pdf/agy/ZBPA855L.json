@@ -1,0 +1,368 @@
+{
+ "pmid": "24316265",
+ "pmcid": null,
+ "doi": "10.1016/j.jconrel.2013.11.022",
+ "year": 2014,
+ "journal": "Journal of Controlled Release",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Microemulsion precursors undergoing water-induced in-situ phase transition to liquid crystal depots upon subcutaneous injection"
+ },
+ "system": "Miglyol 812N, Solutol HS 15, Span 80, ethanol, and water",
+ "route": {
+  "intended": "subcutaneous (extravascular)",
+  "in_vivo": "subcutaneous (rabbit, thigh, 23G)"
+ },
+ "drugs": [
+  {
+   "name": "pertechnetate (99mTc)",
+   "salt_form": "sodium",
+   "loading_raw": "approximately 16 MBq 99mTc per ml",
+   "src": "Keywords; Section 2.9"
+  }
+ ],
+ "comp_unit": "%, w/w",
+ "formulations": [
+  {
+   "label": "CE-ME",
+   "comp": {
+    "water": 8,
+    "Miglyol 812N": 41,
+    "Solutol HS 15": 34,
+    "Span 80": 11.3,
+    "ethanol": 5.7
+   },
+   "extra": {
+    "pertechnetate (99mTc)": "approximately 16 MBq 99mTc per ml (in normal sterile saline replacing water for in-vivo)",
+    "Nile Red": "10 μg/ml (in-vitro visual and PLM tests only)"
+   },
+   "drug_loaded": true,
+   "note": "Table 1 label: CE-forming ME; W/O microemulsion (droplet size 70 nm); blank Milli-Q water used in rheology",
+   "src": "Table 1; Section 2.2; Section 2.9; Section 3.1"
+  },
+  {
+   "label": "LC-ME1",
+   "comp": {
+    "water": 20,
+    "Miglyol 812N": 15,
+    "Solutol HS 15": 43.3,
+    "Span 80": 14.5,
+    "ethanol": 7.2
+   },
+   "extra": {
+    "pertechnetate (99mTc)": "approximately 16 MBq 99mTc per ml (in normal sterile saline replacing water for in-vivo)",
+    "Nile Red": "10 μg/ml (in-vitro visual and PLM tests only)"
+   },
+   "drug_loaded": true,
+   "note": "Table 1 label: LC-forming ME1; oil-rich O/W microemulsion (droplet size ~42 nm); blank Milli-Q water used in rheology",
+   "src": "Table 1; Section 2.2; Section 2.9; Section 3.1"
+  },
+  {
+   "label": "LC-ME2",
+   "comp": {
+    "water": 24,
+    "Miglyol 812N": 6,
+    "Solutol HS 15": 46.7,
+    "Span 80": 15.5,
+    "ethanol": 7.8
+   },
+   "extra": {
+    "pertechnetate (99mTc)": "approximately 16 MBq 99mTc per ml (in normal sterile saline replacing water for in-vivo)",
+    "Nile Red": "10 μg/ml (in-vitro visual and PLM tests only)"
+   },
+   "drug_loaded": true,
+   "note": "Table 1 label: LC-forming ME2; oil-poor O/W microemulsion; blank Milli-Q water used in rheology",
+   "src": "Table 1; Section 2.2; Section 2.9; Section 3.1"
+  }
+ ],
+ "phase": [
+  {
+   "label": "CE-ME",
+   "state": "precursor before hydration",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3; Section 3.1"
+  },
+  {
+   "label": "CE-ME",
+   "state": "mixed with 5% (w/w) added water",
+   "temp_raw": "20–21 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "rheology and phase diagram",
+   "src": "Section 2.6; Section 3.4; Fig 1"
+  },
+  {
+   "label": "CE-ME",
+   "state": "contact with water or 10–15% (w/w) added water",
+   "temp_raw": "20–21 °C",
+   "with_drug": false,
+   "phase": "coarse emulsion",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, phase-contrast microscopy, rheology",
+   "src": "Section 2.3; Section 3.2; Section 3.3; Section 3.4"
+  },
+  {
+   "label": "LC-ME1",
+   "state": "precursor before hydration",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3; Section 3.1"
+  },
+  {
+   "label": "LC-ME1",
+   "state": "mixed with 5% (w/w) added water",
+   "temp_raw": "20–21 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "rheology and phase diagram",
+   "src": "Section 2.6; Section 3.4; Fig 1"
+  },
+  {
+   "label": "LC-ME1",
+   "state": "mixed with 10% or 15% (w/w) added water",
+   "temp_raw": "20–21 °C",
+   "with_drug": false,
+   "phase": "birefringent LC (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, rheology, phase diagram",
+   "src": "Section 2.3; Section 3.4; Fig 1"
+  },
+  {
+   "label": "LC-ME1",
+   "state": "water droplet interface or injected in excess water (compact depot 1 h)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "birefringent LC (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual observation",
+   "src": "Section 3.2; Section 3.3; Fig 2B"
+  },
+  {
+   "label": "LC-ME2",
+   "state": "precursor before hydration",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3; Section 3.1"
+  },
+  {
+   "label": "LC-ME2",
+   "state": "mixed with 10% or 15% (w/w) added water",
+   "temp_raw": "20–21 °C",
+   "with_drug": false,
+   "phase": "birefringent LC (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, rheology, phase diagram",
+   "src": "Section 2.3; Section 3.4; Fig 1"
+  },
+  {
+   "label": "LC-ME2",
+   "state": "water droplet interface or injected in excess water (>24 h intact gel)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "birefringent LC (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual observation",
+   "src": "Section 3.2; Section 3.3; Fig 2C"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Pseudo-ternary diagram of water, Miglyol 812N, and Solutol HS 15/Span 80/ethanol (3:1:0.5 w/w/w) showing ME, LC, CE regions",
+   "src": "Fig 1; Section 2.2; Section 3.1"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "CE-ME",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "280–300",
+   "sd": null,
+   "unit": "mPas",
+   "cond": "Newtonian flow, unhydrated ME, 20 ± 1 °C",
+   "src": "Section 3.4"
+  },
+  {
+   "label": "LC-ME1",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "280–300",
+   "sd": null,
+   "unit": "mPas",
+   "cond": "Newtonian flow, unhydrated ME, 20 ± 1 °C",
+   "src": "Section 3.4"
+  },
+  {
+   "label": "LC-ME2",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "280–300",
+   "sd": null,
+   "unit": "mPas",
+   "cond": "Newtonian flow, unhydrated ME, 20 ± 1 °C",
+   "src": "Section 3.4"
+  },
+  {
+   "label": "LC-ME1",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "2 times precursor",
+   "sd": null,
+   "unit": "fold change",
+   "cond": "10% (w/w) added water, 20 rpm (40 s-1, 80 dyn/cm2), 20–21 °C",
+   "src": "Section 2.6; Section 3.4"
+  },
+  {
+   "label": "LC-ME1",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "13 times precursor",
+   "sd": null,
+   "unit": "fold change",
+   "cond": "15% (w/w) added water, 20 rpm (40 s-1, 80 dyn/cm2), 20–21 °C",
+   "src": "Section 2.6; Section 3.4"
+  },
+  {
+   "label": "LC-ME2",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "approximately 25 times precursor",
+   "sd": null,
+   "unit": "fold change",
+   "cond": "10% (w/w) added water, 20 rpm (40 s-1, 80 dyn/cm2), 20–21 °C",
+   "src": "Section 2.6; Section 3.4"
+  },
+  {
+   "label": "CE-ME",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable through 23-gauge needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "0.5 ml in 1 ml syringe",
+   "src": "Section 2.10"
+  },
+  {
+   "label": "LC-ME1",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable through 23-gauge needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "0.5 ml in 1 ml syringe",
+   "src": "Section 2.10"
+  },
+  {
+   "label": "LC-ME2",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable through 23-gauge needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "0.5 ml in 1 ml syringe",
+   "src": "Section 2.10"
+  }
+ ],
+ "release": [],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "CE-ME",
+   "is_control": false,
+   "species": "rabbit (New Zealand White, 2.9 ± 0.4 kg)",
+   "route": "subcutaneous (thigh, 23G)",
+   "dose_raw": "0.5 ml, approximately 8 MBq 99mTc",
+   "sampling_raw": "90 min (5-min dynamic gamma-scintigraphy images)",
+   "metrics": [
+    {
+     "name": "injection_site_disappearance_t1/2",
+     "value": 33,
+     "sd": 17,
+     "unit": "min"
+    }
+   ],
+   "note": "n = 4 or 5; first-order disappearance from injection site; coarse-emulsion-forming comparator",
+   "src": "Section 2.8; Section 2.10; Section 3.5"
+  },
+  {
+   "label": "LC-ME1",
+   "is_control": false,
+   "species": "rabbit (New Zealand White, 2.9 ± 0.4 kg)",
+   "route": "subcutaneous (thigh, 23G)",
+   "dose_raw": "0.5 ml, approximately 8 MBq 99mTc",
+   "sampling_raw": "90 min (5-min dynamic gamma-scintigraphy images)",
+   "metrics": [],
+   "note": "n = 4 or 5; first-order disappearance slower than CE-ME (p > 0.05) and faster than LC-ME2",
+   "src": "Section 2.8; Section 2.10; Section 3.5"
+  },
+  {
+   "label": "LC-ME2",
+   "is_control": false,
+   "species": "rabbit (New Zealand White, 2.9 ± 0.4 kg)",
+   "route": "subcutaneous (thigh, 23G)",
+   "dose_raw": "0.5 ml, approximately 8 MBq 99mTc",
+   "sampling_raw": "90 min (5-min dynamic gamma-scintigraphy images)",
+   "metrics": [
+    {
+     "name": "injection_site_disappearance_t1/2",
+     "value": 77,
+     "sd": 30,
+     "unit": "min"
+    }
+   ],
+   "note": "n = 4 or 5; first-order disappearance significantly slower than CE-ME and LC-ME1 (p < 0.01)",
+   "src": "Section 2.8; Section 2.10; Section 3.5"
+  }
+ ],
+ "digitize": [
+  "Fig 1: pseudo-ternary phase diagram of water, Miglyol 812N, and Solutol HS 15/Span 80/ethanol (3:1:0.5) showing ME, LC, CE regions",
+  "Fig 3A: viscosity vs shear rate (1 to 128 rpm) curves of 2 hydrated formulations (LC-ME1 and LC-ME2 with 10% water)",
+  "Fig 3B: viscosity at 20 rpm vs added water (0, 5, 10, 15% w/w) curves of 3 formulations",
+  "Fig 5: in-vivo SC injection site remaining radioactivity (%) vs time curves of 3 formulations over 90 min",
+  "Fig 6A: in-vivo SC injection site retention half-life (min) bar chart of 3 formulations",
+  "Fig 6B: in-vivo radioactivity outflow and inflow rates bar chart of 3 formulations"
+ ],
+ "flags": [
+  "No quantitative in-vitro drug release assay was conducted; only in-vivo SC gamma-scintigraphy of 99mTc tracer over 90 min was measured",
+  "Exact LC mesophase (lamellar vs hexagonal) was not determined by SAXS; LC transition was identified only via PLM birefringence and viscosity",
+  "Abstract says LC-ME2 t1/2 (77 min) was 2.3x LC-ME1, contradicting Section 3.5 where 77 ± 30 min was 2.3x CE-ME (33 ± 17 min)",
+  "For in-vivo injection, Milli-Q water in Table 1 was replaced with normal sterile saline containing 99mTc-pertechnetate (~16 MBq/ml)",
+  "Section 3.5 does not specify whether ± values for t1/2 are SD or SE (Fig 5 caption uses SE, n = 4–5)",
+  "Section 2.6 equates 20 rpm to both shear rate 40 s-1 and shear stress 80 dyn/cm2 across samples of differing viscosity",
+  "Table 1 column 'Oil' corresponds to Miglyol 812N; labels CE-forming ME, LC-forming ME1/ME2 are shortened to CE-ME, LC-ME1, LC-ME2"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

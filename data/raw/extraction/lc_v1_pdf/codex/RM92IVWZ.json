@@ -1,0 +1,497 @@
+{
+ "pmid": null,
+ "pmcid": null,
+ "doi": "10.1016/j.jddst.2024.106373",
+ "year": 2024,
+ "journal": "Journal of Drug Delivery Science and Technology",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "The injectable suspension forms a bulk liquid crystalline gel upon aqueous contact and sustains alendronate release."
+ },
+ "system": "Phosphatidylcholine (PC), glycerol di-oleate (GDO) or sorbitan monooleate (SMO), and N-methyl-2-pyrrolidone (NMP) or ethanol",
+ "route": {
+  "intended": "subcutaneous injection",
+  "in_vivo": "subcutaneous injection of F2 in rats"
+ },
+ "drugs": [
+  {
+   "name": "alendronate",
+   "salt_form": "sodium",
+   "loading_raw": "17.5 mg of alendronate powder per 800 mg LLC base",
+   "src": "Sections 2.1 and 2.3, Table 1"
+  }
+ ],
+ "comp_unit": "mg per formulation batch",
+ "formulations": [
+  {
+   "label": "F1",
+   "comp": {
+    "alendronate": 17.5,
+    "NMP": 240,
+    "PC": 280,
+    "GDO": 280
+   },
+   "extra": {
+    "NMP": "30%w/w of LLC base",
+    "PC": "35 % w/w of LLC base",
+    "GDO": "35 % w/w of LLC base"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 and Section 2.3"
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "alendronate": 17.5,
+    "NMP": 240,
+    "PC": 280,
+    "SMO": 280
+   },
+   "extra": {
+    "NMP": "30%w/w of LLC base",
+    "PC": "35 % w/w of LLC base",
+    "SMO": "35 % w/w of LLC base"
+   },
+   "drug_loaded": true,
+   "note": "Selected for in vivo evaluation.",
+   "src": "Table 1, Sections 2.3 and 3.1"
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "alendronate": 17.5,
+    "ethanol": 240,
+    "PC": 280,
+    "GDO": 280
+   },
+   "extra": {
+    "ethanol": "30%w/w of LLC base",
+    "PC": "35 % w/w of LLC base",
+    "GDO": "35 % w/w of LLC base"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 and Section 2.3"
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "alendronate": 17.5,
+    "ethanol": 240,
+    "PC": 280,
+    "SMO": 280
+   },
+   "extra": {
+    "ethanol": "30%w/w of LLC base",
+    "PC": "35 % w/w of LLC base",
+    "SMO": "35 % w/w of LLC base"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 and Section 2.3"
+  },
+  {
+   "label": "LLC Base",
+   "comp": {
+    "NMP": 240,
+    "PC": 280,
+    "SMO": 280
+   },
+   "extra": {
+    "NMP": "30%w/w of LLC base",
+    "PC": "35 % w/w of LLC base",
+    "SMO": "35 % w/w of LLC base"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free control. Batch amounts inferred from the selected F2 vehicle. Injected vehicle mass was not reported.",
+   "src": "Table 1, Sections 2.3, 2.6.3 and 3.2"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F1",
+   "state": "thin-layer gel after 15 min of aqueous contact",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cross-polarized optical microscopy, 10x",
+   "src": "Sections 2.4.1 and 3.1, Fig. 5A"
+  },
+  {
+   "label": "F2",
+   "state": "thin-layer gel after 15 min of aqueous contact",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cross-polarized optical microscopy, 10x",
+   "src": "Sections 2.4.1 and 3.1, Fig. 5B"
+  },
+  {
+   "label": "F3",
+   "state": "thin-layer gel after 15 min of aqueous contact",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cross-polarized optical microscopy, 10x",
+   "src": "Sections 2.4.1 and 3.1, Fig. 5C"
+  },
+  {
+   "label": "F4",
+   "state": "thin-layer gel after 15 min of aqueous contact",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cross-polarized optical microscopy, 10x",
+   "src": "Sections 2.4.1 and 3.1, Fig. 5D"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 580,
+   "sd": null,
+   "unit": "cP (cPs)",
+   "cond": "Brookfield at 25 °C, one day after preparation, before aqueous contact",
+   "src": "Sections 2.4.2 and 3.1"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 620,
+   "sd": null,
+   "unit": "cP (cPs)",
+   "cond": "Brookfield at 25 °C, one day after preparation, before aqueous contact",
+   "src": "Sections 2.4.2 and 3.1"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 495,
+   "sd": null,
+   "unit": "cP (cPs)",
+   "cond": "Brookfield at 25 °C, one day after preparation, before aqueous contact",
+   "src": "Sections 2.4.2 and 3.1"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 510,
+   "sd": null,
+   "unit": "cP (cPs)",
+   "cond": "Brookfield at 25 °C, one day after preparation, before aqueous contact",
+   "src": "Sections 2.4.2 and 3.1"
+  },
+  {
+   "label": "F1",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 1180,
+   "sd": null,
+   "unit": "cPs",
+   "cond": "Brookfield at 25 °C, one day after preparation, after gel formation in buffer",
+   "src": "Sections 2.4.2 and 3.1"
+  },
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 1175,
+   "sd": null,
+   "unit": "cPs",
+   "cond": "Brookfield at 25 °C, one day after preparation, after gel formation in buffer",
+   "src": "Sections 2.4.2 and 3.1"
+  },
+  {
+   "label": "F3",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 970,
+   "sd": null,
+   "unit": "cPs",
+   "cond": "Brookfield at 25 °C, one day after preparation, after gel formation in buffer",
+   "src": "Sections 2.4.2 and 3.1"
+  },
+  {
+   "label": "F4",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 1050,
+   "sd": null,
+   "unit": "cPs",
+   "cond": "Brookfield at 25 °C, one day after preparation, after gel formation in buffer",
+   "src": "Sections 2.4.2 and 3.1"
+  },
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "<10",
+   "sd": null,
+   "unit": "s",
+   "cond": "Dispensed through a 23G needle with gentle pressure",
+   "src": "Section 3.1 text"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "<10",
+   "sd": null,
+   "unit": "s",
+   "cond": "Dispensed through a 23G needle with gentle pressure",
+   "src": "Section 3.1 text"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "<10",
+   "sd": null,
+   "unit": "s",
+   "cond": "Dispensed through a 23G needle with gentle pressure",
+   "src": "Section 3.1 text"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "<10",
+   "sd": null,
+   "unit": "s",
+   "cond": "Dispensed through a 23G needle with gentle pressure",
+   "src": "Section 3.1 text"
+  }
+ ],
+ "release": [
+  {
+   "test": "Cumulative in-vitro alendronate release",
+   "labels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 12,
+   "sample": "Formulation containing 17.5 mg alendronate and 800 mg LLC base, gelled upon buffer contact",
+   "medium": "PBS with 2 % (w/v) Tween 80",
+   "medium_ph": null,
+   "volume_ml": 75,
+   "temp_c": 37,
+   "agitation": "constant stirring at 50 rpm",
+   "replacement": "2 mL withdrawn and replaced with an equivalent amount of fresh PBS buffer",
+   "duration_raw": "30 days",
+   "sampling_raw": "2, 4, 6, 8, 12, 18, 24, 32, 36 h and 2, 3, 4, 7, 10, 14, 17, 21, 24, 28, 30 days",
+   "figure": "Fig. 3",
+   "points": [
+    {
+     "label": "F1",
+     "t_raw": 30,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 49.43,
+     "pct_hi": null,
+     "sd": 5.54,
+     "src": "Section 3.1 text"
+    },
+    {
+     "label": "F2",
+     "t_raw": 30,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 63.82,
+     "pct_hi": null,
+     "sd": 4.1,
+     "src": "Section 3.1 text"
+    },
+    {
+     "label": "F3",
+     "t_raw": 30,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 84.83,
+     "pct_hi": null,
+     "sd": 4.17,
+     "src": "Section 3.1 text"
+    },
+    {
+     "label": "F4",
+     "t_raw": 30,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 99.83,
+     "pct_hi": null,
+     "sd": 4.99,
+     "src": "Section 3.1 text"
+    }
+   ],
+   "kinetics": [],
+   "src": "Sections 2.3, 2.5 and 3.1, Fig. 3 caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "F2",
+   "is_control": false,
+   "species": "female Wistar rat",
+   "route": "subcutaneous injection",
+   "dose_raw": "0.58 mg/kg/d alendronate, single dose for one-month study",
+   "sampling_raw": "one month after treatment initiation",
+   "metrics": [
+    {
+     "name": "Osteoclast activity",
+     "value": 0,
+     "sd": null,
+     "unit": "score",
+     "src": "Section 3.3 text"
+    },
+    {
+     "name": "Osteoarthritis",
+     "value": 0,
+     "sd": null,
+     "unit": "score",
+     "src": "Section 3.3 text"
+    }
+   ],
+   "note": "OPG increased versus LLC Base, oral alendronate and NMP. RUNX2, VEGF and Collagen Type I increased versus LLC Base and oral alendronate.",
+   "src": "Sections 2.6.3, 3.2 and 3.3, Figs. 6 and 7D"
+  },
+  {
+   "label": "LLC Base",
+   "is_control": true,
+   "species": "female Wistar rat",
+   "route": "intradermal injection",
+   "dose_raw": "single dose",
+   "sampling_raw": "one month after treatment initiation",
+   "metrics": [
+    {
+     "name": "Osteoclast activity",
+     "value": "+2",
+     "sd": null,
+     "unit": "score",
+     "src": "Section 3.3 text"
+    },
+    {
+     "name": "Osteoarthritis",
+     "value": "+1",
+     "sd": null,
+     "unit": "score",
+     "src": "Section 3.3 text"
+    }
+   ],
+   "note": "Selected LLC formulation without alendronate.",
+   "src": "Sections 2.6.3 and 3.3, Fig. 7A"
+  },
+  {
+   "label": "Oral alendronate",
+   "is_control": true,
+   "species": "female Wistar rat",
+   "route": "oral gavage",
+   "dose_raw": "0.1 mg/kg/day for one month",
+   "sampling_raw": "one month after treatment initiation",
+   "metrics": [
+    {
+     "name": "Osteoclast activity",
+     "value": "+2",
+     "sd": null,
+     "unit": "score",
+     "src": "Section 3.3 text"
+    },
+    {
+     "name": "Osteoarthritis",
+     "value": "+1",
+     "sd": null,
+     "unit": "score",
+     "src": "Section 3.3 text"
+    }
+   ],
+   "note": "Alendronate dissolved in an aqueous solution.",
+   "src": "Sections 2.6.3 and 3.3, Fig. 7B"
+  },
+  {
+   "label": "NMP",
+   "is_control": true,
+   "species": "female Wistar rat",
+   "route": "subcutaneous injection",
+   "dose_raw": "0.58 mg/kg/d alendronate, single dose for one-month study",
+   "sampling_raw": "one month after treatment initiation",
+   "metrics": [
+    {
+     "name": "Osteoclast activity",
+     "value": 0,
+     "sd": null,
+     "unit": "score",
+     "src": "Section 3.3 text"
+    },
+    {
+     "name": "Osteoarthritis",
+     "value": 0,
+     "sd": null,
+     "unit": "score",
+     "src": "Section 3.3 text"
+    }
+   ],
+   "note": "Alendronate dissolved in NMP.",
+   "src": "Sections 2.6.3 and 3.3, Fig. 7C"
+  },
+  {
+   "label": "sham (control)",
+   "is_control": true,
+   "species": "female Wistar rat",
+   "route": "oral gavage",
+   "dose_raw": null,
+   "sampling_raw": "one month after treatment initiation",
+   "metrics": [
+    {
+     "name": "Osteoarthritis",
+     "value": 0,
+     "sd": null,
+     "unit": "score",
+     "src": "Section 3.3 text, remaining groups"
+    }
+   ],
+   "note": "Physiological saline by gavage for one month.",
+   "src": "Sections 2.6.3 and 3.3, Fig. 7E"
+  }
+ ],
+ "digitize": [
+  "Fig. 3 shows four cumulative alendronate release curves, F1–F4, sampled from 2 h through 30 days. Only day 30 is quantified in Section 3.1.",
+  "Fig. 4A shows gel degradation for F1–F4 from 1 to 30 days. Fig. 4B compares water absorption before and after PBS contact.",
+  "Fig. 6A–D shows OPG, RUNX2, VEGF and Collagen Type I expression across five groups one month after treatment, normalized to β-actin."
+ ],
+ "flags": [
+  "Section 2.1 identifies sodium alendronate. Table 1 lists alendronate without specifying whether mass represents sodium salt or free-acid equivalent.",
+  "Section 3.1 and Fig. 5 assign F1/F2 as inverse hexagonal from anisotropic textures and F3/F4 as cubic from darkness. No SAXS confirmation was reported.",
+  "Sections 2.4.2 and 3.1 report pseudoplastic behavior at 10–100 Pa. The spindle speed corresponding to each tabulated extraction value is unspecified.",
+  "Section 2.5 specifies surfactant in the initial release medium. Tween 80 content of replacement PBS is unspecified.",
+  "Section 2.4.3 specifies pH 7.4 for water absorption. Section 2.5 gives no pH for drug release.",
+  "Section 3.1 reports 30-day degradation for F1–F4, respectively: 40.76 ± 1.47 %, 32.15 ± 0.45 %, 60.11 ± 1.91 %, 62.81 ± 3.37 %.",
+  "Section 3.1 reports post-contact water absorption for F1–F4, respectively: 31.47 ± 1.13 %, 28.07 ± 0.71 %, 35.30 ± 0.30 %, 39.40 ± 0.85 %.",
+  "Section 2.6.3 expresses single-injection doses in mg/kg/d. It reports intradermal administration for LLC Base and subcutaneous administration for F2 and NMP.",
+  "Sections 2.6.1 and 2.6.3 describe all rats as ovariectomized while identifying a sham group. Sham surgical status is unclear.",
+  "Sections 2.6.1 and 3.2 report pretreatment tibial density of 543.4 ± 41 HU in ovariectomized rats and 671.4 ± 25 HU in sham rats.",
+  "Section 3.2 describes the F2 versus NMP RUNX2 difference as nonsignificant while reporting p < 0.05."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

@@ -1,0 +1,76 @@
+{
+ "study_id": "NCWPKCWT",
+ "drug": {
+  "name": "recombinant human vascular endothelial growth factor (VEGF)",
+  "loading_raw": "1 µg in 0.1 mL precursor for the animal experiment",
+  "salt_form": ""
+ },
+ "comp_unit": "% OG as reported; percentage basis unspecified",
+ "FORMULATIONS": [
+  {
+   "label": "F1",
+   "comp": {
+    "OG": 0
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Standard GMO, DMAC, and PBS formulation without OG."
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "OG": 3.15
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "GMO, DMAC, and PBS amounts unavailable."
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "OG": 6.3
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "GMO, DMAC, and PBS amounts unavailable."
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "OG": 9.45
+   },
+   "extra": {
+    "VEGF": "1 µg in 0.1 mL precursor for the animal experiment"
+   },
+   "drug_loaded": true,
+   "note": "Selected for cellular and animal experiments. Loading for the in vitro release test was unspecified."
+  },
+  {
+   "label": "blank LLC",
+   "comp": {
+    "OG": 9.45
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Drug-free F4 comparator used for biodegradation and angiogenesis studies."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro cumulative VEGF release measured by ELISA",
+   "labels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "sample": "100 µL VEGF-LLC precursor injected into a PET Transwell culture insert in a 24-well plate",
+   "medium": null,
+   "volume_ml": 1,
+   "apparatus": "other",
+   "figure": "Fig. 4A, C–F"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

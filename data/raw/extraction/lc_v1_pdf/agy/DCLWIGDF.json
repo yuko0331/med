@@ -1,0 +1,268 @@
+{
+ "pmid": "26710233",
+ "pmcid": null,
+ "doi": "10.1021/acs.langmuir.5b03507",
+ "year": 2016,
+ "journal": "Langmuir",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Bulk monoolein LLC phases equilibrated in excess cytochrome-c solutions; characterizes polymorphism and protein loading only, with no drug release study."
+ },
+ "system": "Monoolein (MO) in excess aqueous cytochrome-c soaking solutions",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "cytochrome-c",
+   "salt_form": null,
+   "loading_raw": "1, 5, 10, 25, and 50 mg/mL soaking solutions (with 25 mg/mL MO); up to 25% v/v in cubic phase",
+   "src": "Materials and Methods: Samples Preparation; Results: Loading Efficiency"
+  }
+ ],
+ "comp_unit": "mg/mL in total soaking mixture",
+ "formulations": [
+  {
+   "label": "MO_Cyt1",
+   "comp": {
+    "MO": 25,
+    "cytochrome-c": 1
+   },
+   "extra": {
+    "water": "excess aqueous soaking solution",
+    "cytochrome-c_molar": "0.08 mM in soaking solution"
+   },
+   "drug_loaded": true,
+   "note": "MO soaked in 1 mg/mL cytochrome-c solution at 25 °C; aliquots sampled over 1–28 days",
+   "src": "Materials and Methods: Samples Preparation"
+  },
+  {
+   "label": "MO_Cyt5",
+   "comp": {
+    "MO": 25,
+    "cytochrome-c": 5
+   },
+   "extra": {
+    "water": "excess aqueous soaking solution",
+    "cytochrome-c_molar": "0.41 mM in soaking solution"
+   },
+   "drug_loaded": true,
+   "note": "MO soaked in 5 mg/mL cytochrome-c solution at 25 °C; aliquots sampled over 1–28 days",
+   "src": "Materials and Methods: Samples Preparation"
+  },
+  {
+   "label": "MO_Cyt10",
+   "comp": {
+    "MO": 25,
+    "cytochrome-c": 10
+   },
+   "extra": {
+    "water": "excess aqueous soaking solution",
+    "cytochrome-c_molar": "0.81 mM in soaking solution"
+   },
+   "drug_loaded": true,
+   "note": "MO soaked in 10 mg/mL cytochrome-c solution at 25 °C; aliquots sampled over 1–28 days",
+   "src": "Materials and Methods: Samples Preparation"
+  },
+  {
+   "label": "MO_Cyt25",
+   "comp": {
+    "MO": 25,
+    "cytochrome-c": 25
+   },
+   "extra": {
+    "water": "excess aqueous soaking solution",
+    "cytochrome-c_molar": "2.0 mM in soaking solution"
+   },
+   "drug_loaded": true,
+   "note": "MO soaked in 25 mg/mL cytochrome-c solution at 25 °C; aliquots sampled over 1–28 days",
+   "src": "Materials and Methods: Samples Preparation"
+  },
+  {
+   "label": "MO_Cyt50",
+   "comp": {
+    "MO": 25,
+    "cytochrome-c": 50
+   },
+   "extra": {
+    "water": "excess aqueous soaking solution",
+    "cytochrome-c_molar": "4.1 mM in soaking solution"
+   },
+   "drug_loaded": true,
+   "note": "MO soaked in 50 mg/mL cytochrome-c solution at 25 °C; aliquots sampled over 1–28 days",
+   "src": "Materials and Methods: Samples Preparation"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MO_Cyt1",
+   "state": "after 8 days incubation in excess soaking solution",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "low-angle X-ray diffraction",
+   "src": "Fig 2 caption"
+  },
+  {
+   "label": "MO_Cyt5",
+   "state": "after 8 days incubation in excess soaking solution",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": 121.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "low-angle X-ray diffraction",
+   "src": "Results and Discussion: Structural Parameters"
+  },
+  {
+   "label": "MO_Cyt5",
+   "state": "after 13 days incubation in excess soaking solution",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": 118.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "low-angle X-ray diffraction",
+   "src": "Results and Discussion: Structural Parameters"
+  },
+  {
+   "label": "MO_Cyt5",
+   "state": "after 8 days incubation in excess soaking solution",
+   "temp_raw": "80 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 54.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "low-angle X-ray diffraction",
+   "src": "Results and Discussion: Structural Parameters"
+  },
+  {
+   "label": "MO_Cyt10",
+   "state": "after 8 days incubation in excess soaking solution",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": 114.8,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "low-angle X-ray diffraction",
+   "src": "Fig 2 caption; Results and Discussion: Structural Parameters"
+  },
+  {
+   "label": "MO_Cyt10",
+   "state": "after 13 days incubation in excess soaking solution",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "low-angle X-ray diffraction",
+   "src": "Results and Discussion: Loading Efficiency"
+  },
+  {
+   "label": "MO_Cyt25",
+   "state": "after 8 days incubation in excess soaking solution",
+   "temp_raw": "40 °C",
+   "with_drug": true,
+   "phase": "P4332",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "low-angle X-ray diffraction",
+   "src": "Fig 7 caption"
+  },
+  {
+   "label": "MO_Cyt50",
+   "state": "after 5 days incubation in excess soaking solution",
+   "temp_raw": "40 °C",
+   "with_drug": true,
+   "phase": "P4332",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "low-angle X-ray diffraction",
+   "src": "Fig 7 caption"
+  },
+  {
+   "label": "MO_Cyt50",
+   "state": "after 8 days incubation in excess soaking solution",
+   "temp_raw": "65 °C",
+   "with_drug": true,
+   "phase": "P4332",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "low-angle X-ray diffraction",
+   "src": "Fig 2 caption"
+  },
+  {
+   "label": "MO_Cyt50",
+   "state": "after 8 days incubation in excess soaking solution",
+   "temp_raw": "80 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 49.4,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "low-angle X-ray diffraction",
+   "src": "Results and Discussion: Structural Parameters"
+  },
+  {
+   "label": "MO_Cyt50",
+   "state": "after 8 days incubation in excess soaking solution (reentrant Hex*)",
+   "temp_raw": "< 60 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 72,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "low-angle X-ray diffraction",
+   "src": "Results and Discussion: Structural Parameters"
+  },
+  {
+   "label": "MO_Cyt50",
+   "state": "after 13 days incubation in excess soaking solution",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "P4332",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "low-angle X-ray diffraction",
+   "src": "Results and Discussion: Loading Efficiency; Fig 8 caption"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Temperature-concentration phase diagram of monoolein in pure water (literature summary)",
+   "src": "Fig 1"
+  },
+  {
+   "what": "Temperature vs soaking cytochrome-c concentration phase diagrams of MO after 5, 8, and 13 days incubation",
+   "src": "Fig 4"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [],
+ "flags": [
+  "No drug release, rheology, permeation, or in vivo experiments; Fig 5 measures protein uptake into bulk MO over 28 days",
+  "Samples prepared in excess aqueous cytochrome-c solutions (cMO = 25 mg/mL); exact phase compositions are unknown and estimated from lattice parameters",
+  "Labels MO_Cyt1 to MO_Cyt50 were inferred from nominal soaking cytochrome-c concentrations (1–50 mg/mL); Table S1 data in SI omitted",
+  "P4332 is an inverse nonbicontinuous cubic phase (rod network plus globules); reentrant Hex* (<60 °C, a up to 72 Å) occurs at high c*",
+  "Fig 7 caption lists 8 mg/mL soaking solution instead of 10 mg/mL stated in Methods and all other figures (apparent typo)",
+  "Published online Dec 28, 2015; journal issue is Langmuir 2016, 32, 873–881; no PMCID reported"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

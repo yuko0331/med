@@ -1,0 +1,145 @@
+{
+ "study_id": "28761831",
+ "drug": {
+  "name": "griseofulvin",
+  "loading_raw": "0.2%",
+  "salt_form": ""
+ },
+ "comp_unit": "% as reported in Table 2 for oil, S/C mixture and water",
+ "FORMULATIONS": [
+  {
+   "label": "MEG-1",
+   "comp": {
+    "Oil": 30,
+    "S/C": 65,
+    "Water": 5
+   },
+   "extra": {
+    "Oleic acid:Transcutol P": "10:1",
+    "(Labrasol + Span 20):Pleurol Oleic": "5:1 weight ratio"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "MEG-2",
+   "comp": {
+    "Oil": 30,
+    "S/C": 67,
+    "Water": 3
+   },
+   "extra": {
+    "Oleic acid:Transcutol P": "10:1",
+    "(Labrasol + Span 20):Pleurol Oleic": "5:1 weight ratio"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "MEG-3",
+   "comp": {
+    "Oil": 5,
+    "S/C": 90,
+    "Water": 5
+   },
+   "extra": {
+    "Oleic acid:Transcutol P": "10:1",
+    "(Labrasol + Span 20):Pleurol Oleic": "5:1 weight ratio"
+   },
+   "drug_loaded": true,
+   "note": "The SAXS discussion also describes a bicontinuous microemulsion morphology."
+  },
+  {
+   "label": "MEG-4",
+   "comp": {
+    "Oil": 5,
+    "S/C": 92,
+    "Water": 3
+   },
+   "extra": {
+    "Oleic acid:Transcutol P": "10:1",
+    "(Labrasol + Span 20):Pleurol Oleic": "5:1 weight ratio"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "MEG-5",
+   "comp": {
+    "Oil": 5,
+    "S/C": 92,
+    "Water": 3
+   },
+   "extra": {
+    "Oleic acid:Transcutol P": "10:1",
+    "(Labrasol + Span 20):Pleurol Oleic": "3:1 weight ratio"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "MEG-6",
+   "comp": {
+    "Oil": 5,
+    "S/C": 90,
+    "Water": 5
+   },
+   "extra": {
+    "Oleic acid:Transcutol P": "10:1",
+    "(Labrasol + Span 20):Pleurol Oleic": "3:1 weight ratio"
+   },
+   "drug_loaded": true,
+   "note": "The SAXS discussion also describes a bicontinuous microemulsion morphology."
+  },
+  {
+   "label": "MEG-7",
+   "comp": {
+    "Oil": 30,
+    "S/C": 65,
+    "Water": 3
+   },
+   "extra": {
+    "Oleic acid:Transcutol P": "10:1",
+    "(Labrasol + Span 20):Pleurol Oleic": "3:1 weight ratio"
+   },
+   "drug_loaded": true,
+   "note": "Table 2 prints 65 for S/C in both MEG-7 and MEG-8 despite their different water contents."
+  },
+  {
+   "label": "MEG-8",
+   "comp": {
+    "Oil": 30,
+    "S/C": 65,
+    "Water": 5
+   },
+   "extra": {
+    "Oleic acid:Transcutol P": "10:1",
+    "(Labrasol + Span 20):Pleurol Oleic": "3:1 weight ratio"
+   },
+   "drug_loaded": true,
+   "note": null
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro griseofulvin release across a cellulose membrane",
+   "labels": [
+    "MEG-1",
+    "MEG-2",
+    "MEG-3",
+    "MEG-4",
+    "MEG-5",
+    "MEG-6",
+    "MEG-7",
+    "MEG-8"
+   ],
+   "sample": "5g ME on cellulose membrane; contact area 3.46 cm2",
+   "medium": "Phosphate buffer solution (PBS) pH 7 and methanol (2:1 ratio)",
+   "volume_ml": 25,
+   "apparatus": "franz_cell",
+   "figure": "Fig 2"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

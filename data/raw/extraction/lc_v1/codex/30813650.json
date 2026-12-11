@@ -1,0 +1,387 @@
+{
+ "pmid": "30813650",
+ "pmcid": "PMC6427212",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "dispersion",
+  "reason": "Release was measured from aqueous colloidal LC dispersions. No bulk LC gel, precursor, or matrix was tested."
+ },
+ "system": "Monomuls or Brij 92 combined with Brij 72, Pluronic F68, Pluronic 10500, or Symperonic in aqueous dispersion.",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "fluorescein",
+   "salt_form": "hydrochloride",
+   "loading_raw": "0.03% w/v aqueous fluorescein solution; also reported as 3.75 mg/mL",
+   "src": "Sections 2.1–2.3 and 3.1"
+  }
+ ],
+ "comp_unit": "mg per preparation, as weighed before purification",
+ "formulations": [
+  {
+   "label": "1",
+   "comp": {
+    "Brij 92": 90,
+    "Pluronic F68": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL distilled water or isotonic saline solution (NaCl 0.9% w/v)"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Tables 1–2 and Section 2.2"
+  },
+  {
+   "label": "1 + FL",
+   "comp": {
+    "Brij 92": 90,
+    "Pluronic F68": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL",
+    "fluorescein": "0.03% w/v aqueous solution prepared in distilled water"
+   },
+   "drug_loaded": true,
+   "note": "Entrapment efficiency 85.2 ± 3.1%.",
+   "src": "Tables 1–2 and Section 2.2"
+  },
+  {
+   "label": "2",
+   "comp": {
+    "Monomuls": 90,
+    "Brij 72": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL distilled water or isotonic saline solution (NaCl 0.9% w/v)"
+   },
+   "drug_loaded": false,
+   "note": "Reported unstable over time.",
+   "src": "Tables 1–2 and Sections 2.2, 3.1"
+  },
+  {
+   "label": "2 + FL",
+   "comp": {
+    "Monomuls": 90,
+    "Brij 72": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL",
+    "fluorescein": "0.03% w/v aqueous solution prepared in distilled water"
+   },
+   "drug_loaded": true,
+   "note": "Entrapment efficiency 87.1 ± 2.9%.",
+   "src": "Tables 1–2 and Section 2.2"
+  },
+  {
+   "label": "3",
+   "comp": {
+    "Monomuls": 90,
+    "Symperonic": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL distilled water or isotonic saline solution (NaCl 0.9% w/v)"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Tables 1–2 and Section 2.2"
+  },
+  {
+   "label": "3 + FL",
+   "comp": {
+    "Monomuls": 90,
+    "Symperonic": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL",
+    "fluorescein": "0.03% w/v aqueous solution prepared in distilled water"
+   },
+   "drug_loaded": true,
+   "note": "Entrapment efficiency 61.9 ± 4.1%.",
+   "src": "Tables 1–2 and Section 2.2"
+  },
+  {
+   "label": "4",
+   "comp": {
+    "Monomuls": 90,
+    "Pluronic 10500": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL distilled water or isotonic saline solution (NaCl 0.9% w/v)"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Tables 1–2 and Section 2.2"
+  },
+  {
+   "label": "4 + FL",
+   "comp": {
+    "Monomuls": 90,
+    "Pluronic 10500": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL",
+    "fluorescein": "0.03% w/v aqueous solution prepared in distilled water"
+   },
+   "drug_loaded": true,
+   "note": "Entrapment efficiency 75.1 ± 5.1%.",
+   "src": "Tables 1–2 and Section 2.2"
+  },
+  {
+   "label": "5",
+   "comp": {
+    "Brij 92": 90,
+    "Symperonic": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL distilled water or isotonic saline solution (NaCl 0.9% w/v)"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Tables 1–2 and Section 2.2"
+  },
+  {
+   "label": "5 + FL",
+   "comp": {
+    "Brij 92": 90,
+    "Symperonic": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL",
+    "fluorescein": "0.03% w/v aqueous solution prepared in distilled water"
+   },
+   "drug_loaded": true,
+   "note": "Entrapment efficiency 65.9 ± 5.7%.",
+   "src": "Tables 1–2 and Section 2.2"
+  }
+ ],
+ "phase": [],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "Fluorescein release by dialysis at room temperature",
+   "labels": [
+    "1 + FL",
+    "2 + FL",
+    "3 + FL",
+    "4 + FL",
+    "5 + FL"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "1 mL formulation in a sealed regenerated cellulose membrane, 25,000 Dalton molecular cut-off",
+   "medium": "Sterile isotonic saline solution (NaCl 0.9% w/v)",
+   "medium_ph": null,
+   "volume_ml": 200,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": "Each 1 mL sample was replaced with the same volume of fresh isotonic saline solution.",
+   "duration_raw": "24 h",
+   "sampling_raw": "At different incubation times; individual times unspecified",
+   "figure": "Fig 1",
+   "src": "Sections 2.1, 2.4 and 3.2; Fig 1 caption",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "1 + FL",
+     "model": "Linear regression",
+     "params": "SS = 140, r² = 0.975",
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "1 + FL",
+     "model": "Siepman–Peppas",
+     "params": "SS = 128, r² = 0.988",
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "1 + FL",
+     "model": "Higuchi square root",
+     "params": "Fit the largest number of experimental points.",
+     "src": "Section 3.2 text and Fig 2b caption"
+    },
+    {
+     "label": "1 + FL",
+     "model": "Noyes–Whitney",
+     "params": "Release slowed after two hours of incubation.",
+     "src": "Section 3.2 text and Fig 2d caption"
+    },
+    {
+     "label": "1 + FL",
+     "model": "Weibull",
+     "params": "Higuchi and Siepman–Peppas gave better extrapolation.",
+     "src": "Section 3.2 text and Fig 2e caption"
+    },
+    {
+     "label": "2 + FL",
+     "model": "Linear regression",
+     "params": null,
+     "src": "Fig 3a caption"
+    },
+    {
+     "label": "2 + FL",
+     "model": "Higuchi square root",
+     "params": "r² = 0.993, Akaike 29.7, Schwarz 31.3, Imbimbo 0.057, F-test 0.242",
+     "src": "Section 3.2 text and Table 3"
+    },
+    {
+     "label": "2 + FL",
+     "model": "Siepman–Peppas",
+     "params": "r² = 0.991",
+     "src": "Section 3.2 text and Fig 3c caption"
+    },
+    {
+     "label": "2 + FL",
+     "model": "Noyes–Whitney",
+     "params": null,
+     "src": "Fig 3d caption"
+    },
+    {
+     "label": "2 + FL",
+     "model": "Weibull",
+     "params": "r² = 0.956, Akaike 25.8, Schwarz 25.4, Imbimbo 0.059. Akaike and Schwarz favored Weibull over 2–6 h.",
+     "src": "Section 3.2 text and Table 3"
+    },
+    {
+     "label": "3 + FL",
+     "model": "Biphasic",
+     "params": "Linear from 0–4 h, plateau from 4–24 h.",
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "3 + FL",
+     "model": "Linear regression",
+     "params": "Poor direct linear fit.",
+     "src": "Section 3.2 text and Fig 4a caption"
+    },
+    {
+     "label": "3 + FL",
+     "model": "Higuchi square root",
+     "params": "Comparable to Siepman–Peppas in the initial linear interval.",
+     "src": "Section 3.2 text and Fig 4b caption"
+    },
+    {
+     "label": "3 + FL",
+     "model": "Siepman–Peppas",
+     "params": "Fit the full time range.",
+     "src": "Section 3.2 text and Fig 4c caption"
+    },
+    {
+     "label": "3 + FL",
+     "model": "Noyes–Whitney",
+     "params": "Reported best fit.",
+     "src": "Section 3.2 text and Fig 4d caption"
+    },
+    {
+     "label": "3 + FL",
+     "model": "Weibull",
+     "params": "Fit the full time range.",
+     "src": "Section 3.2 text and Fig 4e caption"
+    },
+    {
+     "label": "4 + FL",
+     "model": "Linear regression",
+     "params": null,
+     "src": "Fig 5a caption"
+    },
+    {
+     "label": "4 + FL",
+     "model": "Higuchi square root",
+     "params": "Fit the first 3 h.",
+     "src": "Section 3.2 text and Fig 5b caption"
+    },
+    {
+     "label": "4 + FL",
+     "model": "Siepman–Peppas",
+     "params": "Fit up to 5 h.",
+     "src": "Section 3.2 text and Fig 5c caption"
+    },
+    {
+     "label": "4 + FL",
+     "model": "Noyes–Whitney",
+     "params": "Did not predict the observed release.",
+     "src": "Section 3.2 text and Fig 5d caption"
+    },
+    {
+     "label": "4 + FL",
+     "model": "Weibull",
+     "params": "Fit up to 5 h.",
+     "src": "Section 3.2 text and Fig 5e caption"
+    },
+    {
+     "label": "5 + FL",
+     "model": "Linear regression",
+     "params": null,
+     "src": "Fig 6a caption"
+    },
+    {
+     "label": "5 + FL",
+     "model": "Higuchi square root",
+     "params": "Fit up to 20 h of incubation.",
+     "src": "Section 3.2 text and Fig 6b caption"
+    },
+    {
+     "label": "5 + FL",
+     "model": "Siepman–Peppas",
+     "params": null,
+     "src": "Fig 6c caption"
+    },
+    {
+     "label": "5 + FL",
+     "model": "Noyes–Whitney",
+     "params": null,
+     "src": "Fig 6d caption"
+    },
+    {
+     "label": "5 + FL",
+     "model": "Weibull",
+     "params": null,
+     "src": "Fig 6e caption"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 1 caption and Section 3.2: five fluorescein release curves, 0 to 24 h. Some lines and symbols overlap.",
+  "Fig 2 caption: formulation 1, five model panels from one release profile. Panel time spans unspecified.",
+  "Fig 3 caption and Section 3.2: formulation 2, five model panels. Text identifies 2 h to 7 h for Higuchi, Siepman–Peppas, and Weibull.",
+  "Fig 4 caption and Section 3.2: formulation 3, five model panels. Siepman–Peppas and Weibull cover the full 0 to 24 h profile.",
+  "Fig 5 caption and Section 3.2: formulation 4, five model panels. Higuchi covers the first 3 h, Siepman–Peppas and Weibull up to 5 h.",
+  "Fig 6 caption and Section 3.2: formulation 5, five model panels. Higuchi fit extends to 20 h; other panel spans unspecified.",
+  "Supplementary Fig S1, described in Section 3.2: square-root-time regressions for five formulations. Time span unspecified."
+ ],
+ "flags": [
+  "Section 3.2 defines 100% as the amount released at 6 h. No numeric percentage of the loaded dose released at a stated time is reported.",
+  "Sections 2.3 and 3.1 equate 0.03% (w/v) with 3.75 mg/mL. These loading values are inconsistent.",
+  "Section 2.2 describes four formulations. Tables 1–2 identify five vehicle compositions, each characterized with and without fluorescein.",
+  "Section 2.2 describes Monomuls generically. Table 1 identifies Brij 92 in its place for formulations 1 and 5.",
+  "Section 2.2 gives common preparation solvent volumes. Final component concentrations after ethanol removal and dialysis are unreported.",
+  "Table 1 calls the formulation 1 copolymer Pluronic F68. Section 2.1 lists Pluronic PE 6800.",
+  "Section 3.1 gives approximate entrapment efficiencies that differ from Table 2, particularly for formulations 3 and 5. Formulation notes retain Table 2 values.",
+  "Section 2.3 reports medium viscosity as an instrument setting. No formulation rheology or specific LC phase assignment is reported.",
+  "Section 2.4 reports a 25,000 Dalton release membrane. The 50,000 Dalton membrane and 400 rpm in Section 2.2 concern purification.",
+  "Section 2.4 reports sink conditions, while Section 3.2 describes receptor-medium saturation within the first six hours.",
+  "Section 3.2 and Figs 1–6 use formulation numbers for release. These map to the fluorescein-loaded rows in Table 2.",
+  "Table 3 omits the formulation number. Section 3.2 attributes its model comparison to formulation 2.",
+  "Sections 1 and 3.2 use Higuchi for a general square-root-time model. The authors distinguish its reservoir mechanism from classical matrix release."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

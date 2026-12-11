@@ -1,0 +1,5154 @@
+{
+ "totals": {
+  "form": {
+   "A": 1000,
+   "B": 833,
+   "matched": 708,
+   "comp_agree": 596
+  },
+  "phase": {
+   "A": 636,
+   "B": 639,
+   "both": 510,
+   "agree": 492
+  },
+  "release": {
+   "A": 197,
+   "B": 213,
+   "both": 164,
+   "agree": 151
+  },
+  "invivo": {
+   "A": 455,
+   "B": 409,
+   "both": 204,
+   "agree": 201
+  },
+  "rheology": {
+   "A": 368,
+   "B": 340,
+   "both": 280,
+   "agree": 265
+  }
+ },
+ "papers": {
+  "HG5XEDH8": {
+   "form": {
+    "A": 13,
+    "B": 13,
+    "matched": 8,
+    "comp_agree": 8,
+    "only_A": [
+     "m92blank",
+     "m92pro",
+     "m99blank",
+     "m99cpm",
+     "m99guaoaseries"
+    ],
+    "only_B": [
+     "m1892blank",
+     "m1892prhcl",
+     "m1899blank",
+     "m1899cpm",
+     "m1899oagua"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 9,
+    "B": 8,
+    "both": 6,
+    "agree": 6,
+    "only_A": [
+     "('m92blank', 'n')",
+     "('m92blank', 'na')",
+     "('m99blank', 'n')"
+    ],
+    "only_B": [
+     "('m1892blank', 'n')",
+     "('m1899blank', 'n')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 1,
+    "B": 3,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('m99cpm', 12.0)"
+    ],
+    "only_B": [
+     "('m1899cpm', 12.0)",
+     "('m1899oa5prhcl6', 48.0)",
+     "('m1899oa5prhclother', 48.0)"
+    ],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "EWRMLJJW": {
+   "form": {
+    "A": 12,
+    "B": 11,
+    "matched": 11,
+    "comp_agree": 7,
+    "only_A": [
+     "gmlpplhcl130.70.3"
+    ],
+    "only_B": [],
+    "comp_conflict": [
+     "etoh20w16gml64",
+     "etoh20w16gml64pplhcl2",
+     "etoh20w16gml64pplhcl10",
+     "etoh20w16gml64ppl10"
+    ]
+   },
+   "phase": {
+    "A": 6,
+    "B": 11,
+    "both": 6,
+    "agree": 6,
+    "only_A": [],
+    "only_B": [
+     "('e', 'y')",
+     "('etoh20w16gml64ppl10', 'y')",
+     "('etoh20w16gml64pplhcl10', 'y')",
+     "('etoh20w16gml64pplhcl2', 'y')",
+     "('gmlw0.70.3pplhcl31', 'y')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 1,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('etoh20w16gml64', 'viscosity', 'precursor')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "MI6NWFC2": {
+   "form": {
+    "A": 13,
+    "B": 14,
+    "matched": 3,
+    "comp_agree": 3,
+    "only_A": [
+     "10.0micronized",
+     "10.0nonmicronized",
+     "1micronized",
+     "1nonmicronized",
+     "2.5micronized",
+     "2.5nonmicronized",
+     "2micronized",
+     "3micronized",
+     "40",
+     "4micronized"
+    ],
+    "only_B": [
+     "acv10mic",
+     "acv10nonmic",
+     "acv1mic",
+     "acv1nonmic",
+     "acv2.5mic",
+     "acv2.5nonmic",
+     "acv2mic",
+     "acv3mic",
+     "acv40mic",
+     "acv40nonmic",
+     "acv4mic"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 13,
+    "B": 14,
+    "both": 3,
+    "agree": 3,
+    "only_A": [
+     "('10.0micronized', 'y')",
+     "('10.0nonmicronized', 'y')",
+     "('1micronized', 'y')",
+     "('1nonmicronized', 'y')",
+     "('2.5micronized', 'y')",
+     "('2.5nonmicronized', 'y')",
+     "('2micronized', 'y')",
+     "('3micronized', 'y')",
+     "('40', 'y')",
+     "('4micronized', 'y')"
+    ],
+    "only_B": [
+     "('acv10mic', 'y')",
+     "('acv10nonmic', 'y')",
+     "('acv1mic', 'y')",
+     "('acv1nonmic', 'y')",
+     "('acv2.5mic', 'y')",
+     "('acv2.5nonmic', 'y')",
+     "('acv2mic', 'y')",
+     "('acv3mic', 'y')",
+     "('acv40mic', 'y')",
+     "('acv40nonmic', 'y')",
+     "('acv4mic', 'y')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 7,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [
+     "('acv1mic', 24.0)",
+     "('acv1nonmic', 24.0)",
+     "('acv2mic', 24.0)",
+     "('acv3mic', 24.0)",
+     "('acv4mic', 24.0)",
+     "('acv5mic', 24.0)",
+     "('acv5nonmic', 24.0)"
+    ],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "7XL4KIIS": {
+   "form": {
+    "A": 29,
+    "B": 27,
+    "matched": 6,
+    "comp_agree": 0,
+    "only_A": [
+     "gmoblankboundary",
+     "gmoglucose",
+     "gmoirhcl",
+     "gmopaclitaxel",
+     "gmopaclitaxelneat",
+     "ogblankboundary",
+     "ogblanktransition",
+     "ogglucose",
+     "oghistidine",
+     "ogirb",
+     "ogirhcl",
+     "ogoctreotide",
+     "ogoctreotideprecursor",
+     "ogpaclitaxel",
+     "ogpaclitaxelneat",
+     "pgblankboundary",
+     "pgblanktransition",
+     "pgglucose",
+     "pghistidine",
+     "pgirb",
+     "pgoctreotide",
+     "pgoctreotideprecursor",
+     "pgpaclitaxelneat"
+    ],
+    "only_B": [
+     "gmo",
+     "gmoglulc",
+     "gmoirhcllc",
+     "gmoptxlc",
+     "gmoptxneat",
+     "og",
+     "ogglulc",
+     "oghislc",
+     "ogirblc",
+     "ogirhcllc",
+     "ogoctl2",
+     "ogoctlc",
+     "ogptxlc",
+     "ogptxneat",
+     "pg",
+     "pgglulc",
+     "pghislc",
+     "pgirblc",
+     "pgoctl2",
+     "pgoctlc",
+     "pgptxneat"
+    ],
+    "comp_conflict": [
+     "gmoirhclneat",
+     "ogirhclneat",
+     "pgirhclneat",
+     "gmoirbneat",
+     "ogirbneat",
+     "pgirbneat"
+    ]
+   },
+   "phase": {
+    "A": 20,
+    "B": 18,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('gmoblankboundary', 'n')",
+     "('gmoglucose', 'y')",
+     "('gmoirhcl', 'y')",
+     "('gmopaclitaxel', 'y')",
+     "('ogblankboundary', 'n')",
+     "('ogblanktransition', 'n')",
+     "('ogglucose', 'y')",
+     "('oghistidine', 'y')",
+     "('ogirb', 'y')",
+     "('ogirhcl', 'y')",
+     "('ogoctreotide', 'y')",
+     "('ogoctreotideprecursor', 'y')",
+     "('ogpaclitaxel', 'y')",
+     "('pgblankboundary', 'n')",
+     "('pgblanktransition', 'n')",
+     "('pgglucose', 'y')",
+     "('pghistidine', 'y')",
+     "('pgirb', 'y')",
+     "('pgoctreotide', 'y')",
+     "('pgoctreotideprecursor', 'y')"
+    ],
+    "only_B": [
+     "('gmo', 'n')",
+     "('gmoglulc', 'y')",
+     "('gmoirhcllc', 'y')",
+     "('gmoptxlc', 'y')",
+     "('og', 'n')",
+     "('ogglulc', 'y')",
+     "('oghislc', 'y')",
+     "('ogirblc', 'y')",
+     "('ogirhcllc', 'y')",
+     "('ogoctl2', 'y')",
+     "('ogoctlc', 'y')",
+     "('ogptxlc', 'y')",
+     "('pg', 'n')",
+     "('pgglulc', 'y')",
+     "('pghislc', 'y')",
+     "('pgirblc', 'y')",
+     "('pgoctl2', 'y')",
+     "('pgoctlc', 'y')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 1,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [
+     "('ogoctl2', 96.0)"
+    ],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 4,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('ogoctreotideprecursor', 'gelation_time', 'precursor')",
+     "('ogoctreotideprecursor', 'syringeable', 'precursor')",
+     "('ogoctreotideprecursor', 'viscosity', 'precursor')",
+     "('pgoctreotideprecursor', 'viscosity', 'precursor')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "BG8D56HQ": {
+   "form": {
+    "A": 11,
+    "B": 9,
+    "matched": 7,
+    "comp_agree": 7,
+    "only_A": [
+     "1wtlcnpsst1.6mgml",
+     "1wtlcnpsst2.0mgml",
+     "1wtlcnpsst2.3mgml",
+     "1wtlcnpsst4.2mgml"
+    ],
+    "only_B": [
+     "lcnp1wtsst10min",
+     "lcnp1wtsst18h"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 28,
+    "B": 28,
+    "both": 25,
+    "agree": 25,
+    "only_A": [
+     "('lcnpsstadsorbed10min', 'relativebioavailabilityversussstinbuffer')",
+     "('lcnpsstadsorbed18h', 'relativebioavailabilityversussstinbuffer')",
+     "('lcnpsstencapsulated', 'relativebioavailabilityversussstinbuffer')"
+    ],
+    "only_B": [
+     "('lcnpsstadsorbed10min', 'relativebioavailability')",
+     "('lcnpsstadsorbed18h', 'relativebioavailability')",
+     "('lcnpsstencapsulated', 'relativebioavailability')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "BCA7A2D6": {
+   "form": {
+    "A": 16,
+    "B": 12,
+    "matched": 9,
+    "comp_agree": 0,
+    "only_A": [
+     "gmooasaxs",
+     "phytq2ref18",
+     "phytvitea10ref18",
+     "phytvitea2.5saxs",
+     "phytvitea3.5saxs",
+     "phytvitea3release",
+     "phytvitea3saxs"
+    ],
+    "only_B": [
+     "gmooa50pbs",
+     "phytvitea330pbs",
+     "phytvitea350pbs"
+    ],
+    "comp_conflict": [
+     "phytvitea3.1cplm",
+     "phytvitea3.3cplm",
+     "phytvitea3.5cplm",
+     "phytvitea3.8cplm",
+     "gmooa3cplm",
+     "gmooa5cplm",
+     "gmooa7cplm",
+     "phyt",
+     "phyt+vitea"
+    ]
+   },
+   "phase": {
+    "A": 11,
+    "B": 9,
+    "both": 7,
+    "agree": 7,
+    "only_A": [
+     "('gmooasaxs', 'n')",
+     "('phyt', 'y')",
+     "('phyt+vitea', 'y')",
+     "('phytvitea3saxs', 'n')"
+    ],
+    "only_B": [
+     "('gmooa50pbs', 'n')",
+     "('phytvitea350pbs', 'n')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 14,
+    "B": 14,
+    "both": 10,
+    "agree": 10,
+    "only_A": [
+     "('phyt', 'aucto480min')",
+     "('phyt+vitea', 'aucto480min')",
+     "('phyt+vitea', 'meanplasmaconcentrationacrosspointsafter20min')",
+     "('solution', 'aucto480min')"
+    ],
+    "only_B": [
+     "('phyt', 'auc0480min')",
+     "('phyt+vitea', 'auc0480min')",
+     "('phyt+vitea', 'meanplasmaconcafter20min')",
+     "('solution', 'auc0480min')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 2,
+    "B": 2,
+    "both": 2,
+    "agree": 2,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "P6PFEHVT": {
+   "form": {
+    "A": 21,
+    "B": 21,
+    "matched": 21,
+    "comp_agree": 18,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": [
+     "phyt",
+     "gmo",
+     "phyt+vitea"
+    ]
+   },
+   "phase": {
+    "A": 22,
+    "B": 21,
+    "both": 21,
+    "agree": 21,
+    "only_A": [
+     "('qiiphytglc', 'na')"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 4,
+    "B": 4,
+    "both": 4,
+    "agree": 4,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 17,
+    "B": 17,
+    "both": 9,
+    "agree": 9,
+    "only_A": [
+     "('hiiphyt+viteaprecursor', 'absoluteoralbioavailability')",
+     "('hiiphyt+viteaprecursor', 'auctruncatedto54h')",
+     "('qiigmoprecursor', 'absoluteoralbioavailability')",
+     "('qiigmoprecursor', 'auctruncatedto54h')",
+     "('qiiphytprecursor', 'absoluteoralbioavailability')",
+     "('qiiphytprecursor', 'auctruncatedto54h')",
+     "('solution', 'absoluteoralbioavailability')",
+     "('solution', 'auctruncatedto54h')"
+    ],
+    "only_B": [
+     "('hiiphyt+viteaprecursor', 'auc')",
+     "('hiiphyt+viteaprecursor', 'f')",
+     "('qiigmoprecursor', 'auc')",
+     "('qiigmoprecursor', 'f')",
+     "('qiiphytprecursor', 'auc')",
+     "('qiiphytprecursor', 'f')",
+     "('solution', 'auc')",
+     "('solution', 'f')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 3,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('hiiphyt+viteaprecursor', 'viscosity', 'precursor')",
+     "('qiigmoprecursor', 'viscosity', 'precursor')",
+     "('qiiphytprecursor', 'viscosity', 'precursor')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "IXMN95TU": {
+   "form": {
+    "A": 38,
+    "B": 38,
+    "matched": 35,
+    "comp_agree": 35,
+    "only_A": [
+     "gmorphic80",
+     "rylomg13",
+     "rylomg15"
+    ],
+    "only_B": [
+     "gmo80100",
+     "mg13100",
+     "mg15100"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 32,
+    "B": 35,
+    "both": 29,
+    "agree": 29,
+    "only_A": [
+     "('gmo8035w25peg40', 'na')",
+     "('mg1335w25peg40', 'na')",
+     "('mg1535w25peg40', 'na')"
+    ],
+    "only_B": [
+     "('gmo8035w25peg40', 'n')",
+     "('mg1330w102p60', 'n')",
+     "('mg1330w202p50', 'n')",
+     "('mg1330w302p40', 'n')",
+     "('mg1335w25peg40', 'n')",
+     "('mg1535w25peg40', 'n')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 1,
+    "B": 1,
+    "both": 1,
+    "agree": 1,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 18,
+    "B": 18,
+    "both": 15,
+    "agree": 12,
+    "only_A": [
+     "('gmo8085w15', 'other', 'other')",
+     "('mg1385w15', 'other', 'other')",
+     "('mg1585w15', 'other', 'other')"
+    ],
+    "only_B": [
+     "('gmo8085w15', 'other', 'gel')",
+     "('mg1385w15', 'other', 'gel')",
+     "('mg1585w15', 'other', 'gel')"
+    ],
+    "conflict": [
+     [
+      "('mg1390w10', 'other', 'other')",
+      "++",
+      "++ (Flows freely)"
+     ],
+     [
+      "('gmo8090w10', 'other', 'other')",
+      "++",
+      "++ (Flows freely)"
+     ],
+     [
+      "('mg1590w10', 'other', 'other')",
+      "++",
+      "++ (Flows freely)"
+     ]
+    ]
+   }
+  },
+  "KCSUX5UX": {
+   "form": {
+    "A": 36,
+    "B": 36,
+    "matched": 36,
+    "comp_agree": 34,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": [
+     "mo",
+     "phy"
+    ]
+   },
+   "phase": {
+    "A": 38,
+    "B": 36,
+    "both": 36,
+    "agree": 36,
+    "only_A": [
+     "('mo10', 'na')",
+     "('mo15', 'na')"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 7,
+    "B": 14,
+    "both": 7,
+    "agree": 7,
+    "only_A": [],
+    "only_B": [
+     "('mo10', 2.0)",
+     "('mo15', 2.0)",
+     "('phy2', 48.0)",
+     "('phy2d1', 48.0)",
+     "('phy2d2', 48.0)",
+     "('phy5d1', 48.0)",
+     "('phy5d2', 48.0)"
+    ],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 22,
+    "B": 22,
+    "both": 22,
+    "agree": 22,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "92RD78RD": {
+   "form": {
+    "A": 22,
+    "B": 3,
+    "matched": 3,
+    "comp_agree": 3,
+    "only_A": [
+     "smedds1+uc781",
+     "smedds1w10",
+     "smedds1w10+uc781",
+     "smedds1w20",
+     "smedds1w20+uc781",
+     "smedds1w40",
+     "smedds1w40+uc781",
+     "smedds1w60",
+     "smedds1w60+uc781",
+     "smedds2+uc781",
+     "smedds2w10",
+     "smedds2w20",
+     "smedds2w40",
+     "smedds2w60",
+     "smedds3+uc781",
+     "smedds3w10",
+     "smedds3w20",
+     "smedds3w40",
+     "smedds3w60"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 4,
+    "B": 4,
+    "both": 4,
+    "agree": 1,
+    "only_A": [],
+    "only_B": [],
+    "conflict": [
+     [
+      "('smedds1', 'n')",
+      [
+       "none"
+      ],
+      [
+       "h1",
+       "isotropic",
+       "la",
+       "randomperiodic"
+      ]
+     ],
+     [
+      "('smedds3', 'n')",
+      [
+       "none"
+      ],
+      [
+       "h1",
+       "isotropic",
+       "la"
+      ]
+     ],
+     [
+      "('smedds1', 'y')",
+      [
+       "none"
+      ],
+      [
+       "h1",
+       "isotropic",
+       "la",
+       "randomperiodic"
+      ]
+     ]
+    ]
+   },
+   "release": {
+    "A": 3,
+    "B": 3,
+    "both": 3,
+    "agree": 3,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "9IXMXQQV": {
+   "form": {
+    "A": 42,
+    "B": 42,
+    "matched": 32,
+    "comp_agree": 7,
+    "only_A": [
+     "phytantriolpbs11",
+     "phytantriolpbs16",
+     "phytantriolpbs18",
+     "phytantriolpbs2",
+     "phytantriolpbs22",
+     "phytantriolpbs27",
+     "phytantriolpbs30",
+     "phytantriolpbs35",
+     "phytantriolpbs40",
+     "phytantriolpbs7"
+    ],
+    "only_B": [
+     "phytpbs11",
+     "phytpbs16",
+     "phytpbs18",
+     "phytpbs2",
+     "phytpbs22",
+     "phytpbs27",
+     "phytpbs30",
+     "phytpbs35",
+     "phytpbs40",
+     "phytpbs7"
+    ],
+    "comp_conflict": [
+     "phytantriol",
+     "phytantriolinwater",
+     "phytantriolin39mmsaline",
+     "phytantriolin77mmsaline",
+     "phytantriolin116mmsaline",
+     "phytantriolin154mmsaline",
+     "phytantriolin39mmpbs",
+     "phytantriolin77mmpbs",
+     "phytantriolin116mmpbs",
+     "phytantriolin154mmpbs",
+     "glycerylmonooleateinwater",
+     "glycerylmonooleatein39mmsaline",
+     "glycerylmonooleatein77mmsaline",
+     "glycerylmonooleatein116mmsaline",
+     "glycerylmonooleatein154mmsaline",
+     "glycerylmonooleatein39mmpbs",
+     "glycerylmonooleatein77mmpbs",
+     "glycerylmonooleatein116mmpbs",
+     "glycerylmonooleatein154mmpbs",
+     "phytantriolinfastedsif",
+     "phytantriolinintermediatesif",
+     "phytantriolinfedsif",
+     "glycerylmonooleateinfastedsif",
+     "glycerylmonooleateinintermediatesif",
+     "glycerylmonooleateinfedsif"
+    ]
+   },
+   "phase": {
+    "A": 40,
+    "B": 42,
+    "both": 30,
+    "agree": 30,
+    "only_A": [
+     "('phytantriolpbs11', 'n')",
+     "('phytantriolpbs16', 'n')",
+     "('phytantriolpbs18', 'n')",
+     "('phytantriolpbs2', 'n')",
+     "('phytantriolpbs22', 'n')",
+     "('phytantriolpbs27', 'n')",
+     "('phytantriolpbs30', 'n')",
+     "('phytantriolpbs35', 'n')",
+     "('phytantriolpbs40', 'n')",
+     "('phytantriolpbs7', 'n')"
+    ],
+    "only_B": [
+     "('glycerylmonooleateinfedsif', 'n')",
+     "('phytantriolinfedsif', 'n')",
+     "('phytpbs11', 'n')",
+     "('phytpbs16', 'n')",
+     "('phytpbs18', 'n')",
+     "('phytpbs2', 'n')",
+     "('phytpbs22', 'n')",
+     "('phytpbs27', 'n')",
+     "('phytpbs30', 'n')",
+     "('phytpbs35', 'n')",
+     "('phytpbs40', 'n')",
+     "('phytpbs7', 'n')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "AZ7NFEXL": {
+   "form": {
+    "A": 25,
+    "B": 13,
+    "matched": 0,
+    "comp_agree": 0,
+    "only_A": [
+     "gmohd0",
+     "gmohd15",
+     "gmohd2",
+     "gmohd20",
+     "gmohd25",
+     "gmohd28",
+     "gmohd32",
+     "gmohd35",
+     "gmohd37",
+     "gmohd39",
+     "gmohd4",
+     "gmohd40",
+     "gmohd45",
+     "gmohd5",
+     "h2",
+     "i2",
+     "l2",
+     "phytantriolhd0",
+     "phytantriolhd2",
+     "phytantriolhd20",
+     "phytantriolhd25",
+     "phytantriolhd28",
+     "phytantriolhd30",
+     "phytantriolhd40",
+     "v2"
+    ],
+    "only_B": [
+     "gmohd0ew",
+     "gmohd15ew",
+     "gmohd15pbs30",
+     "gmohd2ew",
+     "gmohd2pbs30",
+     "gmohd35ew",
+     "gmohd35pbs30",
+     "gmohd50ew",
+     "gmohd50pbs30",
+     "phyhd0ew",
+     "phyhd25ew",
+     "phyhd28ew",
+     "phyhd2ew"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 23,
+    "B": 13,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('gmohd0', 'n')",
+     "('gmohd15', 'n')",
+     "('gmohd2', 'n')",
+     "('gmohd20', 'n')",
+     "('gmohd28', 'n')",
+     "('gmohd32', 'n')",
+     "('gmohd35', 'n')",
+     "('gmohd37', 'n')",
+     "('gmohd39', 'n')",
+     "('gmohd40', 'n')",
+     "('gmohd45', 'n')",
+     "('gmohd5', 'n')",
+     "('h2', 'y')",
+     "('i2', 'y')",
+     "('l2', 'y')",
+     "('phytantriolhd0', 'n')",
+     "('phytantriolhd2', 'n')",
+     "('phytantriolhd20', 'n')",
+     "('phytantriolhd25', 'n')",
+     "('phytantriolhd28', 'n')",
+     "('phytantriolhd30', 'n')",
+     "('phytantriolhd40', 'n')",
+     "('v2', 'y')"
+    ],
+    "only_B": [
+     "('gmohd0ew', 'n')",
+     "('gmohd15ew', 'n')",
+     "('gmohd15pbs30', 'y')",
+     "('gmohd2ew', 'n')",
+     "('gmohd2pbs30', 'y')",
+     "('gmohd35ew', 'n')",
+     "('gmohd35pbs30', 'y')",
+     "('gmohd50ew', 'n')",
+     "('gmohd50pbs30', 'y')",
+     "('phyhd0ew', 'n')",
+     "('phyhd25ew', 'n')",
+     "('phyhd28ew', 'n')",
+     "('phyhd2ew', 'n')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 4,
+    "B": 4,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('h2', 50.0)",
+     "('i2', 50.0)",
+     "('l2', 50.0)",
+     "('v2', 50.0)"
+    ],
+    "only_B": [
+     "('gmohd15pbs30', 50.0)",
+     "('gmohd2pbs30', 50.0)",
+     "('gmohd35pbs30', 50.0)",
+     "('gmohd50pbs30', 50.0)"
+    ],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "59AJSFMS": {
+   "form": {
+    "A": 7,
+    "B": 7,
+    "matched": 7,
+    "comp_agree": 7,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 7,
+    "B": 7,
+    "both": 7,
+    "agree": 7,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "3ZBUKA8Z": {
+   "form": {
+    "A": 15,
+    "B": 12,
+    "matched": 12,
+    "comp_agree": 12,
+    "only_A": [
+     "brij60w30",
+     "brij90w70",
+     "brij95w20"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 5,
+    "B": 8,
+    "both": 5,
+    "agree": 5,
+    "only_A": [],
+    "only_B": [
+     "('brij80ntx1', 'y')",
+     "('brij80ntx5', 'y')",
+     "('brij95ntx1', 'y')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 2,
+    "B": 2,
+    "both": 2,
+    "agree": 2,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 2,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('brij80', 'gelation_time', 'precursor')",
+     "('brij95', 'gelation_time', 'precursor')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "ZAAQAEY7": {
+   "form": {
+    "A": 6,
+    "B": 6,
+    "matched": 0,
+    "comp_agree": 0,
+    "only_A": [
+     "973ph2blank",
+     "973ph2loaded",
+     "973ph7blank",
+     "973ph7loaded",
+     "dimodanph2",
+     "dimodanph7"
+    ],
+    "only_B": [
+     "ml100ph2blank",
+     "ml100ph7blank",
+     "ml97la3ph2blank",
+     "ml97la3ph2drug",
+     "ml97la3ph7blank",
+     "ml97la3ph7drug"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 6,
+    "B": 5,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('973ph2blank', 'n')",
+     "('973ph2loaded', 'na')",
+     "('973ph2loaded', 'y')",
+     "('973ph7blank', 'n')",
+     "('973ph7loaded', 'na')",
+     "('973ph7loaded', 'y')"
+    ],
+    "only_B": [
+     "('ml97la3ph2blank', 'n')",
+     "('ml97la3ph2drug', 'y')",
+     "('ml97la3ph7blank', 'n')",
+     "('ml97la3ph7blank', 'na')",
+     "('ml97la3ph7drug', 'y')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 1,
+    "B": 2,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('973ph2loaded', 20.0)"
+    ],
+    "only_B": [
+     "('ml97la3ph2drug', 20.0)",
+     "('ml97la3ph7drug', 20.0)"
+    ],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "UFZWTNIH": {
+   "form": {
+    "A": 28,
+    "B": 15,
+    "matched": 9,
+    "comp_agree": 9,
+    "only_A": [
+     "1pbs7.4",
+     "2a",
+     "2b",
+     "2c",
+     "2d",
+     "3a",
+     "3b",
+     "3c",
+     "4apbs7.4",
+     "4b",
+     "4c",
+     "5apbs7.4",
+     "5b10pbs",
+     "5b50pbs",
+     "5c",
+     "6apbs7.4",
+     "6b",
+     "6c",
+     "6d"
+    ],
+    "only_B": [
+     "gmo100r0.02",
+     "gmo100r0.04",
+     "gmo60mct40r0.02",
+     "gmo60mct40r0.04",
+     "mct100r0",
+     "mct100r0.02"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 9,
+    "B": 13,
+    "both": 9,
+    "agree": 8,
+    "only_A": [],
+    "only_B": [
+     "('gmo100r0.04', 'y')",
+     "('gmo100r0.06', 'y')",
+     "('gmo60mct40r0.04', 'y')",
+     "('gmo60mct40r0.06', 'y')"
+    ],
+    "conflict": [
+     [
+      "('gmo100r0.02', 'y')",
+      [
+       "h2"
+      ],
+      [
+       "pn3m"
+      ]
+     ]
+    ]
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "WFP8INZ5": {
+   "form": {
+    "A": 11,
+    "B": 9,
+    "matched": 9,
+    "comp_agree": 9,
+    "only_A": [
+     "ceformingmenilered",
+     "lcformingmenilered"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 4,
+    "B": 6,
+    "both": 4,
+    "agree": 4,
+    "only_A": [],
+    "only_B": [
+     "('ceformingmeprog', 'y')",
+     "('lcformingmeprog', 'y')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 2,
+    "B": 2,
+    "both": 2,
+    "agree": 2,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 5,
+    "B": 5,
+    "both": 4,
+    "agree": 4,
+    "only_A": [
+     "('cew30', 'viscosity', 'dispersion')"
+    ],
+    "only_B": [
+     "('cew30', 'viscosity', 'other')"
+    ],
+    "conflict": []
+   }
+  },
+  "EVZZNWBL": {
+   "form": {
+    "A": 13,
+    "B": 12,
+    "matched": 12,
+    "comp_agree": 12,
+    "only_A": [
+     "soybeanoil10"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 2,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [
+     "('f10', 240.0)",
+     "('f2', 168.0)"
+    ],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 37,
+    "B": 35,
+    "both": 35,
+    "agree": 34,
+    "only_A": [
+     "('f10', 'G_double_prime', 'gel')",
+     "('f10', 'G_prime', 'gel')"
+    ],
+    "only_B": [],
+    "conflict": [
+     [
+      "('f10', 'other', 'precursor')",
+      "No crossover",
+      "No"
+     ]
+    ]
+   }
+  },
+  "8UDIPV4Z": {
+   "form": {
+    "A": 2,
+    "B": 1,
+    "matched": 1,
+    "comp_agree": 1,
+    "only_A": [
+     "lcfsvehiclesolution"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 1,
+    "B": 1,
+    "both": 1,
+    "agree": 1,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 2,
+    "B": 2,
+    "both": 2,
+    "agree": 2,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 14,
+    "B": 11,
+    "both": 5,
+    "agree": 5,
+    "only_A": [
+     "('lcfs', 'depotdiameter')",
+     "('lcfs', 'plasmaleuprolidefrom7to28d')",
+     "('lcfs', 'visuallyestimatedmesophaseremainingat28d')",
+     "('leuplindpsinjection3.75mg', 'aucinf')",
+     "('leuplindpsinjection3.75mg', 'auclast')",
+     "('leuplindpsinjection3.75mg', 'cmax')",
+     "('leuplindpsinjection3.75mg', 'plasmaleuprolidefrom7to28d')",
+     "('leuplindpsinjection3.75mg', 'thalf')",
+     "('leuplindpsinjection3.75mg', 'tmax')"
+    ],
+    "only_B": [
+     "('lcfs', 'remainingmesophase28d')",
+     "('reference', 'aucinf')",
+     "('reference', 'auclast')",
+     "('reference', 'cmax')",
+     "('reference', 'thalf')",
+     "('reference', 'tmax')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 3,
+    "B": 2,
+    "both": 2,
+    "agree": 2,
+    "only_A": [
+     "('lcfs', 'gelation_time', 'precursor')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "ZBPA855L": {
+   "form": {
+    "A": 18,
+    "B": 3,
+    "matched": 3,
+    "comp_agree": 3,
+    "only_A": [
+     "ceme+10water",
+     "ceme+15water",
+     "ceme+5water",
+     "ceme+99mtc",
+     "ceme+nilered",
+     "lcme1+10water",
+     "lcme1+15water",
+     "lcme1+5water",
+     "lcme1+99mtc",
+     "lcme1+nilered",
+     "lcme2+10water",
+     "lcme2+15water",
+     "lcme2+5water",
+     "lcme2+99mtc",
+     "lcme2+nilered"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 3,
+    "B": 3,
+    "both": 3,
+    "agree": 1,
+    "only_A": [],
+    "only_B": [],
+    "conflict": [
+     [
+      "('lcme1', 'n')",
+      [
+       "none"
+      ],
+      [
+       "birefringentlc",
+       "isotropic"
+      ]
+     ],
+     [
+      "('lcme2', 'n')",
+      [
+       "none"
+      ],
+      [
+       "birefringentlc",
+       "isotropic"
+      ]
+     ]
+    ]
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 4,
+    "B": 2,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('ceme+99mtc', 'injectionsiteradioactivitydisappearancet1/2')",
+     "('ceme+99mtc', 'movingrabbitt1/2relativetoitsgroupaverage')",
+     "('lcme2+99mtc', 'injectionsiteradioactivitydisappearancet1/2')",
+     "('lcme2+99mtc', 'movingrabbitt1/2relativetoitsgroupaverage')"
+    ],
+    "only_B": [
+     "('ceme', 'injectionsitedisappearancet1/2')",
+     "('lcme2', 'injectionsitedisappearancet1/2')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 11,
+    "B": 8,
+    "both": 5,
+    "agree": 3,
+    "only_A": [
+     "('ceme+10water', 'viscosity', 'dispersion')",
+     "('ceme+15water', 'viscosity', 'dispersion')",
+     "('ceme+5water', 'viscosity', 'dispersion')",
+     "('lcme1+10water', 'other', 'gel')",
+     "('lcme2+10water', 'other', 'gel')",
+     "('lcme2+5water', 'viscosity', 'other')"
+    ],
+    "only_B": [
+     "('ceme', 'syringeable', 'precursor')",
+     "('lcme1', 'syringeable', 'precursor')",
+     "('lcme2', 'syringeable', 'precursor')"
+    ],
+    "conflict": [
+     [
+      "('lcme1', 'viscosity', 'precursor')",
+      "unchanged",
+      "280–300"
+     ],
+     [
+      "('lcme2', 'viscosity', 'gel')",
+      "significant increase",
+      "approximately 25 times precursor"
+     ]
+    ]
+   }
+  },
+  "XH73669U": {
+   "form": {
+    "A": 12,
+    "B": 12,
+    "matched": 12,
+    "comp_agree": 8,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": [
+     "blank+nadfc",
+     "ppimalg2+nadfc",
+     "ppimalg3+nadfc",
+     "ppimalg5+nadfc"
+    ]
+   },
+   "phase": {
+    "A": 8,
+    "B": 8,
+    "both": 8,
+    "agree": 8,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 4,
+    "B": 4,
+    "both": 4,
+    "agree": 4,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "8X4P8E3A": {
+   "form": {
+    "A": 33,
+    "B": 31,
+    "matched": 31,
+    "comp_agree": 20,
+    "only_A": [
+     "gmodopcabout50",
+     "phytdopcabout50"
+    ],
+    "only_B": [],
+    "comp_conflict": [
+     "phyt",
+     "phytgnr",
+     "gmo",
+     "gmognr",
+     "sa",
+     "sagnr",
+     "me",
+     "megnr",
+     "sahexosomes",
+     "sagnrhexosomes",
+     "lysopc"
+    ]
+   },
+   "phase": {
+    "A": 29,
+    "B": 30,
+    "both": 29,
+    "agree": 29,
+    "only_A": [],
+    "only_B": [
+     "('phytdopc62.5', 'n')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "ZWMALSGT": {
+   "form": {
+    "A": 10,
+    "B": 10,
+    "matched": 10,
+    "comp_agree": 10,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 8,
+    "B": 8,
+    "both": 8,
+    "agree": 8,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 2,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('f1', 144.0)",
+     "('isv28mg', 144.0)"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 16,
+    "B": 16,
+    "both": 16,
+    "agree": 16,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "V6GD9UVW": {
+   "form": {
+    "A": 13,
+    "B": 13,
+    "matched": 13,
+    "comp_agree": 13,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 6,
+    "B": 7,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('phyt55oa15st30', 'na')",
+     "('phyt65oa20st15', 'na')",
+     "('phytoa0st0', 'na')",
+     "('phytoa10st0', 'na')",
+     "('phytoa10st30', 'na')",
+     "('phytoa5', 'na')"
+    ],
+    "only_B": [
+     "('phyt55oa15st30', 'n')",
+     "('phyt65oa20st15', 'n')",
+     "('phytoa0st0', 'n')",
+     "('phytoa10st0', 'n')",
+     "('phytoa10st30', 'n')",
+     "('phytoa25st0', 'n')",
+     "('phytoa5', 'n')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "6EJFSN76": {
+   "form": {
+    "A": 16,
+    "B": 16,
+    "matched": 16,
+    "comp_agree": 14,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": [
+     "f2",
+     "f3"
+    ]
+   },
+   "phase": {
+    "A": 6,
+    "B": 7,
+    "both": 6,
+    "agree": 6,
+    "only_A": [],
+    "only_B": [
+     "('pytw0', 'n')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 8,
+    "B": 8,
+    "both": 8,
+    "agree": 5,
+    "only_A": [],
+    "only_B": [],
+    "conflict": [
+     [
+      "('f2', 720.0)",
+      [
+       "≈",
+       65.88,
+       null
+      ],
+      [
+       "=",
+       65.88,
+       null
+      ]
+     ],
+     [
+      "('f1', 720.0)",
+      [
+       "≈",
+       89.14,
+       null
+      ],
+      [
+       "=",
+       89.14,
+       null
+      ]
+     ],
+     [
+      "('f3', 720.0)",
+      [
+       "≈",
+       60.45,
+       null
+      ],
+      [
+       "=",
+       60.45,
+       null
+      ]
+     ]
+    ]
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 14,
+    "B": 18,
+    "both": 14,
+    "agree": 14,
+    "only_A": [],
+    "only_B": [
+     "('pyt70with0.5hcpt', 'other', 'precursor')",
+     "('pyt70with0.5hcpt', 'viscosity', 'precursor')",
+     "('pyt80with0.5hcpt', 'other', 'precursor')",
+     "('pyt80with0.5hcpt', 'viscosity', 'precursor')"
+    ],
+    "conflict": []
+   }
+  },
+  "HQKRDZJN": {
+   "form": {
+    "A": 26,
+    "B": 18,
+    "matched": 18,
+    "comp_agree": 18,
+    "only_A": [
+     "15.69:0.13",
+     "15.69:0.131",
+     "15.69:1.31",
+     "7.85:0.06",
+     "7.85:0.065",
+     "7.85:0.65",
+     "mo15.69",
+     "mo7.85"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 26,
+    "B": 24,
+    "both": 24,
+    "agree": 24,
+    "only_A": [
+     "('15.69:1.31', 'na')",
+     "('7.85:0.06', 'n')"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 8,
+    "B": 10,
+    "both": 6,
+    "agree": 6,
+    "only_A": [
+     "('sirnaindepctreatedwater', 24.0)",
+     "('sirnaindepctreatedwater', 48.0)"
+    ],
+    "only_B": [
+     "('mo15.69pei0.131', 24.0)",
+     "('mo15.69pei0.131', 48.0)",
+     "('mo7.85pei0.065', 24.0)",
+     "('mo7.85pei0.065', 48.0)"
+    ],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 8,
+    "B": 9,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('15.69:1.31', 'geltracesstillvisible')",
+     "('15.69:1.31', 'granulationtissueobserved')",
+     "('mo15.69', 'gelintegritymaintained')",
+     "('mo15.69', 'novisiblegelresidueby')",
+     "('mo15.69', 'tissuerepairobservedthough')",
+     "('mo7.85', 'fibroblastsandcollagenfibersobserved')",
+     "('mo7.85', 'gelintegritymaintained')",
+     "('mo7.85', 'novisiblegelresidueby')"
+    ],
+    "only_B": [
+     "('mo15.69pei0', 'completedegradationtime')",
+     "('mo15.69pei0', 'gelintegrityduration')",
+     "('mo15.69pei0', 'tissuerepairduration')",
+     "('mo15.69pei1.31', 'depotpersistence')",
+     "('mo7.85pei0', 'completedegradationtime')",
+     "('mo7.85pei0', 'gelintegrityduration')",
+     "('mo7.85pei0', 'tissuerepairtime')",
+     "('saline', 'inflammation')",
+     "('saline+10msirna', 'inflammation')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 3,
+    "B": 3,
+    "both": 3,
+    "agree": 3,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "KFQTCTRX": {
+   "form": {
+    "A": 4,
+    "B": 4,
+    "matched": 4,
+    "comp_agree": 4,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 2,
+    "B": 2,
+    "both": 2,
+    "agree": 2,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 4,
+    "B": 2,
+    "both": 2,
+    "agree": 0,
+    "only_A": [
+     "('lc1', 'viscosity', 'gel')",
+     "('lc2', 'viscosity', 'gel')"
+    ],
+    "only_B": [],
+    "conflict": [
+     [
+      "('lc1', 'other', 'gel')",
+      "P0=0.177, P1=0.154, s1=18.677, P2=0.222, s2=2.171, P3=0.44, s3=0.22, R²=0.999",
+      0.177
+     ],
+     [
+      "('lc2', 'other', 'gel')",
+      "P0=0.286, P1=0.142, s1=18.708, P2=0.211, s2=2.032, P3=0.33, s3=0.203, R²=0.999",
+      0.286
+     ]
+    ]
+   }
+  },
+  "JHYZSQ8Z": {
+   "form": {
+    "A": 5,
+    "B": 6,
+    "matched": 5,
+    "comp_agree": 5,
+    "only_A": [],
+    "only_B": [
+     "ovacoaasc16esem"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 2,
+    "B": 2,
+    "both": 2,
+    "agree": 2,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 3,
+    "B": 1,
+    "both": 1,
+    "agree": 1,
+    "only_A": [
+     "('coaasc16', 'noduleretrievaltime')",
+     "('dyeovacoaasc16', 'injectionsiteantigenpersistence')"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "AXI548KM": {
+   "form": {
+    "A": 4,
+    "B": 2,
+    "matched": 2,
+    "comp_agree": 2,
+    "only_A": [
+     "monooleincubicparticlesbeforeloading",
+     "monooleinvesiclesbeforeloading"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 1,
+    "B": 2,
+    "both": 1,
+    "agree": 1,
+    "only_A": [],
+    "only_B": [
+     "('monooleinvesicles', 'na')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "JE6NL5WV": {
+   "form": {
+    "A": 28,
+    "B": 20,
+    "matched": 16,
+    "comp_agree": 16,
+    "only_A": [
+     "f1placebo",
+     "f2placebo",
+     "f3placebo",
+     "f4placebo",
+     "f5placebo",
+     "f6placebo",
+     "f7placebo",
+     "f8placebo",
+     "pc60ta2",
+     "pc60ta4",
+     "pc60ta6",
+     "pc60ta8"
+    ],
+    "only_B": [
+     "pc60smo32ta8",
+     "pc60smo34ta6",
+     "pc60smo36ta4",
+     "pc60smo38ta2"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 8,
+    "B": 8,
+    "both": 8,
+    "agree": 8,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 13,
+    "B": 15,
+    "both": 9,
+    "agree": 2,
+    "only_A": [
+     "('pc60ta2', 168.0)",
+     "('pc60ta4', 168.0)",
+     "('pc60ta6', 168.0)",
+     "('pc60ta8', 168.0)"
+    ],
+    "only_B": [
+     "('f113sbf', 672.0)",
+     "('f8', 168.0)",
+     "('pc60smo32ta8', 168.0)",
+     "('pc60smo34ta6', 168.0)",
+     "('pc60smo36ta4', 168.0)",
+     "('pc60smo38ta2', 168.0)"
+    ],
+    "conflict": [
+     [
+      "('f3', 672.0)",
+      [
+       "<",
+       20,
+       null
+      ],
+      [
+       "≤",
+       10,
+       null
+      ]
+     ],
+     [
+      "('f5', 672.0)",
+      [
+       "<",
+       20,
+       null
+      ],
+      [
+       "≤",
+       10,
+       null
+      ]
+     ],
+     [
+      "('f2', 672.0)",
+      [
+       "<",
+       20,
+       null
+      ],
+      [
+       "≤",
+       10,
+       null
+      ]
+     ],
+     [
+      "('f8', 672.0)",
+      [
+       ">",
+       10,
+       null
+      ],
+      [
+       ">",
+       20,
+       null
+      ]
+     ],
+     [
+      "('f7', 672.0)",
+      [
+       ">",
+       10,
+       null
+      ],
+      [
+       "between",
+       10,
+       20
+      ]
+     ],
+     [
+      "('f4', 672.0)",
+      [
+       "<",
+       20,
+       null
+      ],
+      [
+       "≤",
+       10,
+       null
+      ]
+     ],
+     [
+      "('f6', 672.0)",
+      [
+       "<",
+       20,
+       null
+      ],
+      [
+       "≤",
+       10,
+       null
+      ]
+     ]
+    ]
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 8,
+    "B": 8,
+    "both": 8,
+    "agree": 8,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "DCLWIGDF": {
+   "form": {
+    "A": 5,
+    "B": 5,
+    "matched": 0,
+    "comp_agree": 0,
+    "only_A": [
+     "10mgml",
+     "1mgml",
+     "25mgml",
+     "50mgml",
+     "5mgml"
+    ],
+    "only_B": [
+     "mocyt1",
+     "mocyt10",
+     "mocyt25",
+     "mocyt5",
+     "mocyt50"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 4,
+    "B": 5,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('10mgml', 'y')",
+     "('1mgml', 'y')",
+     "('50mgml', 'y')",
+     "('5mgml', 'y')"
+    ],
+    "only_B": [
+     "('mocyt1', 'y')",
+     "('mocyt10', 'y')",
+     "('mocyt25', 'y')",
+     "('mocyt5', 'y')",
+     "('mocyt50', 'y')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "P57J8BLZ": {
+   "form": {
+    "A": 9,
+    "B": 9,
+    "matched": 9,
+    "comp_agree": 8,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": [
+     "npps5.0ctab"
+    ]
+   },
+   "phase": {
+    "A": 7,
+    "B": 8,
+    "both": 7,
+    "agree": 7,
+    "only_A": [],
+    "only_B": [
+     "('npps5.0decanol', 'n')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "3H2XUCEA": {
+   "form": {
+    "A": 11,
+    "B": 4,
+    "matched": 4,
+    "comp_agree": 4,
+    "only_A": [
+     "pffegfrsirna",
+     "pffnssirna0.11mm",
+     "pffnssirna15mm",
+     "pffnssirna60mm",
+     "pffnssirnasilencingcontrol",
+     "pffscralexa488",
+     "pffsiluc"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 2,
+    "B": 2,
+    "both": 2,
+    "agree": 2,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 2,
+    "B": 2,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('pff', 'intratumoralgelpersistence')",
+     "('pffsirna', 'intratumoralgelpersistence')"
+    ],
+    "only_B": [
+     "('pff', 'insitugelpersistence')",
+     "('pffsirna', 'insitugelpersistence')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "JTMZFZIH": {
+   "form": {
+    "A": 10,
+    "B": 5,
+    "matched": 5,
+    "comp_agree": 5,
+    "only_A": [
+     "gmogmew641620",
+     "wgmemb",
+     "wgmepgmb",
+     "wgmogmemb",
+     "wgmopgmb"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 15,
+    "B": 14,
+    "both": 10,
+    "agree": 2,
+    "only_A": [
+     "('gmogmew641620', 'na')",
+     "('wgmemb', 'y')",
+     "('wgmepgmb', 'y')",
+     "('wgmogmemb', 'y')",
+     "('wgmopgmb', 'y')"
+    ],
+    "only_B": [
+     "('wgme', 'y')",
+     "('wgmepg', 'y')",
+     "('wgmogme', 'y')",
+     "('wgmopg', 'y')"
+    ],
+    "conflict": [
+     [
+      "('wgmepg', 'n')",
+      [
+       "none"
+      ],
+      [
+       "cubic"
+      ]
+     ],
+     [
+      "('wgmepg', 'na')",
+      [
+       "none"
+      ],
+      [
+       "cubic"
+      ]
+     ],
+     [
+      "('wgmopg', 'na')",
+      [
+       "none"
+      ],
+      [
+       "cubic"
+      ]
+     ],
+     [
+      "('wgmogme', 'n')",
+      [
+       "none"
+      ],
+      [
+       "cubic",
+       "h2"
+      ]
+     ],
+     [
+      "('wgmogme', 'na')",
+      [
+       "h2",
+       "none"
+      ],
+      [
+       "cubic"
+      ]
+     ],
+     [
+      "('wgmo', 'n')",
+      [
+       "none"
+      ],
+      [
+       "cubic"
+      ]
+     ],
+     [
+      "('wgmopg', 'n')",
+      [
+       "none"
+      ],
+      [
+       "cubic"
+      ]
+     ],
+     [
+      "('wgmo', 'na')",
+      [
+       "none"
+      ],
+      [
+       "cubic"
+      ]
+     ]
+    ]
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 10,
+    "B": 10,
+    "both": 10,
+    "agree": 8,
+    "only_A": [],
+    "only_B": [],
+    "conflict": [
+     [
+      "('wgmopg', 'other', 'gel')",
+      "Crossover below measured frequency range",
+      0.06
+     ],
+     [
+      "('wgme', 'other', 'gel')",
+      "between 0.5 and 0.4",
+      0.8
+     ]
+    ]
+   }
+  },
+  "TIHTHX4E": {
+   "form": {
+    "A": 6,
+    "B": 5,
+    "matched": 5,
+    "comp_agree": 5,
+    "only_A": [
+     "f1blank"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 5,
+    "B": 5,
+    "both": 5,
+    "agree": 5,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 2,
+    "B": 1,
+    "both": 1,
+    "agree": 1,
+    "only_A": [
+     "('periocline', 240.0)"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 36,
+    "B": 36,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('control', 'alveolarboneloss4weeks')",
+     "('control', 'gingivalindex1week')",
+     "('control', 'gingivalindex2weeks')",
+     "('control', 'gingivalindex3weeks')",
+     "('control', 'gingivalindex4weeks')",
+     "('control', 'pocketdepth1week')",
+     "('control', 'pocketdepth2weeks')",
+     "('control', 'pocketdepth3weeks')",
+     "('control', 'pocketdepth4weeks')",
+     "('f1', 'alveolarboneloss4weeks')",
+     "('f1', 'gingivalindex1week')",
+     "('f1', 'gingivalindex2weeks')",
+     "('f1', 'gingivalindex3weeks')",
+     "('f1', 'gingivalindex4weeks')",
+     "('f1', 'pocketdepth1week')",
+     "('f1', 'pocketdepth2weeks')",
+     "('f1', 'pocketdepth3weeks')",
+     "('f1', 'pocketdepth4weeks')",
+     "('model', 'alveolarboneloss4weeks')",
+     "('model', 'gingivalindex1week')",
+     "('model', 'gingivalindex2weeks')",
+     "('model', 'gingivalindex3weeks')",
+     "('model', 'gingivalindex4weeks')",
+     "('model', 'pocketdepth1week')",
+     "('model', 'pocketdepth2weeks')",
+     "('model', 'pocketdepth3weeks')",
+     "('model', 'pocketdepth4weeks')",
+     "('periocline', 'alveolarboneloss4weeks')",
+     "('periocline', 'gingivalindex1week')",
+     "('periocline', 'gingivalindex2weeks')"
+    ],
+    "only_B": [
+     "('control', 'abl4w')",
+     "('control', 'gi1w')",
+     "('control', 'gi2w')",
+     "('control', 'gi3w')",
+     "('control', 'gi4w')",
+     "('control', 'pd1w')",
+     "('control', 'pd2w')",
+     "('control', 'pd3w')",
+     "('control', 'pd4w')",
+     "('f1', 'abl4w')",
+     "('f1', 'gi1w')",
+     "('f1', 'gi2w')",
+     "('f1', 'gi3w')",
+     "('f1', 'gi4w')",
+     "('f1', 'pd1w')",
+     "('f1', 'pd2w')",
+     "('f1', 'pd3w')",
+     "('f1', 'pd4w')",
+     "('model', 'abl4w')",
+     "('model', 'gi1w')",
+     "('model', 'gi2w')",
+     "('model', 'gi3w')",
+     "('model', 'gi4w')",
+     "('model', 'pd1w')",
+     "('model', 'pd2w')",
+     "('model', 'pd3w')",
+     "('model', 'pd4w')",
+     "('periocline', 'abl4w')",
+     "('periocline', 'gi1w')",
+     "('periocline', 'gi2w')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 11,
+    "B": 8,
+    "both": 8,
+    "agree": 8,
+    "only_A": [
+     "('f1', 'other', 'gel')",
+     "('f1', 'other', 'precursor')",
+     "('f1', 'viscosity', 'precursor')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "NTBJ268B": {
+   "form": {
+    "A": 10,
+    "B": 10,
+    "matched": 10,
+    "comp_agree": 10,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 3,
+    "B": 3,
+    "both": 3,
+    "agree": 3,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 1,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('smhsolution', 1.0)"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 34,
+    "B": 31,
+    "both": 31,
+    "agree": 31,
+    "only_A": [
+     "('f6', 'viscosity', 'gel')",
+     "('f7', 'viscosity', 'gel')",
+     "('f9', 'viscosity', 'gel')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "QPI7AV85": {
+   "form": {
+    "A": 7,
+    "B": 7,
+    "matched": 6,
+    "comp_agree": 6,
+    "only_A": [
+     "bup10screen"
+    ],
+    "only_B": [
+     "bupisfg82bup10"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 2,
+    "B": 2,
+    "both": 2,
+    "agree": 2,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 2,
+    "B": 2,
+    "both": 2,
+    "agree": 2,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 26,
+    "B": 27,
+    "both": 19,
+    "agree": 19,
+    "only_A": [
+     "('bupforinjection', 'analgesiceffectdurationperinjection')",
+     "('bupforinjection', 'auc0')",
+     "('bupforinjection', 'plasmabupat24h')",
+     "('bupisfg', 'auc0')",
+     "('bupisfg', 'geldimensionsattwoweeks')",
+     "('bupisfg', 'gelvolumeremainingond14')",
+     "('bupisfg', 'initialgeldimensions')"
+    ],
+    "only_B": [
+     "('bupforinjection', 'analgesiadurationperinjection')",
+     "('bupforinjection', 'auc0inf')",
+     "('bupforinjection', 'c24h')",
+     "('bupisfg', 'auc0inf')",
+     "('bupisfg', 'depotsizeat2weeks')",
+     "('bupisfg', 'initialdepotsize')",
+     "('bupisfg', 'remaininggelvolumeatd14')",
+     "('untreatedcontrol', '50pwtpresurgery')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 5,
+    "B": 6,
+    "both": 5,
+    "agree": 5,
+    "only_A": [],
+    "only_B": [
+     "('bupisfg', 'syringeable', 'precursor')"
+    ],
+    "conflict": []
+   }
+  },
+  "6F87VI5E": {
+   "form": {
+    "A": 19,
+    "B": 18,
+    "matched": 10,
+    "comp_agree": 10,
+    "only_A": [
+     "dopcd10",
+     "dopcd2.5",
+     "dopcd2.5r20",
+     "dopcd5",
+     "dopconly",
+     "dopcrunspecified",
+     "epcd5",
+     "epconly",
+     "epcr5"
+    ],
+    "only_B": [
+     "dopc",
+     "dopc90dotap10",
+     "dopcdotap2.5",
+     "dopcdotap5",
+     "dopcmrna",
+     "epc",
+     "epcdotap5",
+     "epcmrna5"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 16,
+    "B": 18,
+    "both": 10,
+    "agree": 10,
+    "only_A": [
+     "('dopcd5', 'n')",
+     "('dopconly', 'n')",
+     "('dopcrunspecified', 'y')",
+     "('epcd5', 'n')",
+     "('epconly', 'n')",
+     "('epcr5', 'y')"
+    ],
+    "only_B": [
+     "('dopc', 'n')",
+     "('dopc90dotap10', 'n')",
+     "('dopcdotap2.5', 'n')",
+     "('dopcdotap5', 'n')",
+     "('dopcmrna', 'y')",
+     "('epc', 'n')",
+     "('epcdotap5', 'n')",
+     "('epcmrna5', 'y')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "7EPYVKN3": {
+   "form": {
+    "A": 35,
+    "B": 34,
+    "matched": 34,
+    "comp_agree": 34,
+    "only_A": [
+     "emptylcsed2o"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 35,
+    "B": 34,
+    "both": 34,
+    "agree": 34,
+    "only_A": [
+     "('emptylcsed2o', 'n')"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 4,
+    "B": 4,
+    "both": 4,
+    "agree": 4,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "VHTXFF7J": {
+   "form": {
+    "A": 8,
+    "B": 8,
+    "matched": 8,
+    "comp_agree": 8,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 4,
+    "B": 4,
+    "both": 4,
+    "agree": 4,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "RCFMX8HR": {
+   "form": {
+    "A": 6,
+    "B": 2,
+    "matched": 2,
+    "comp_agree": 0,
+    "only_A": [
+     "coumarinloadedllcpr",
+     "coumarinloadedpllcpr",
+     "llcprblank",
+     "pllcprblank"
+    ],
+    "only_B": [],
+    "comp_conflict": [
+     "llcpr",
+     "pllcpr"
+    ]
+   },
+   "phase": {
+    "A": 2,
+    "B": 2,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('llcpr', 'na')",
+     "('pllcpr', 'na')"
+    ],
+    "only_B": [
+     "('llcpr', 'y')",
+     "('pllcpr', 'y')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 1,
+    "B": 2,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('artsolution', 12.0)"
+    ],
+    "only_B": [
+     "('llcpr', 24.0)",
+     "('pllcpr', 48.0)"
+    ],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 8,
+    "B": 4,
+    "both": 4,
+    "agree": 4,
+    "only_A": [
+     "('coumarinloadedllcpr', 'gelation_time', 'precursor')",
+     "('coumarinloadedpllcpr', 'gelation_time', 'precursor')",
+     "('llcpr', 'other', 'precursor')",
+     "('pllcpr', 'other', 'precursor')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "IWQZ2J88": {
+   "form": {
+    "A": 18,
+    "B": 14,
+    "matched": 14,
+    "comp_agree": 14,
+    "only_A": [
+     "b1buf",
+     "bcebuf",
+     "c1buf",
+     "ccebuf"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 14,
+    "B": 14,
+    "both": 12,
+    "agree": 12,
+    "only_A": [
+     "('b1buf', 'y')",
+     "('c1buf', 'y')"
+    ],
+    "only_B": [
+     "('b5', 'n')",
+     "('c5', 'n')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 3,
+    "B": 2,
+    "both": 2,
+    "agree": 2,
+    "only_A": [
+     "('freebufsuspension', 12.0)"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 13,
+    "B": 10,
+    "both": 5,
+    "agree": 5,
+    "only_A": [
+     "('clcmebuf', 'auc0relativetofreebuf')",
+     "('clcmebuf', 'mrtrelativetofreebuf')",
+     "('clcmebuf', 't1/2relativetofreebuf')",
+     "('freebufsuspension', 'auc0')",
+     "('freebufsuspension', 'cmax')",
+     "('freebufsuspension', 'mrt')",
+     "('freebufsuspension', 'thalf')",
+     "('freebufsuspension', 'tmax')"
+    ],
+    "only_B": [
+     "('buf', 'auc0')",
+     "('buf', 'cmax')",
+     "('buf', 'mrt')",
+     "('buf', 'thalf')",
+     "('buf', 'tmax')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 6,
+    "B": 6,
+    "both": 4,
+    "agree": 4,
+    "only_A": [
+     "('b1', 'G_prime', 'gel')",
+     "('c1', 'G_prime', 'gel')"
+    ],
+    "only_B": [
+     "('b1', 'other', 'gel')",
+     "('c1', 'other', 'gel')"
+    ],
+    "conflict": []
+   }
+  },
+  "NCWPKCWT": {
+   "form": {
+    "A": 5,
+    "B": 5,
+    "matched": 5,
+    "comp_agree": 5,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 4,
+    "B": 8,
+    "both": 4,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [
+     "('f1', 'n')",
+     "('f2', 'n')",
+     "('f3', 'n')",
+     "('f4', 'n')"
+    ],
+    "conflict": [
+     [
+      "('f1', 'na')",
+      [
+       "pn3m"
+      ],
+      [
+       "la"
+      ]
+     ],
+     [
+      "('f3', 'na')",
+      [
+       "pn3m"
+      ],
+      [
+       "la"
+      ]
+     ],
+     [
+      "('f2', 'na')",
+      [
+       "pn3m"
+      ],
+      [
+       "la"
+      ]
+     ],
+     [
+      "('f4', 'na')",
+      [
+       "pn3m"
+      ],
+      [
+       "la"
+      ]
+     ]
+    ]
+   },
+   "release": {
+    "A": 2,
+    "B": 2,
+    "both": 2,
+    "agree": 2,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 4,
+    "B": 4,
+    "both": 1,
+    "agree": 1,
+    "only_A": [
+     "('blankllc', 'residualgelvolumeatd14')",
+     "('f4', 'maturebloodvesselsperunitareaatd14relativetocontrol')",
+     "('f4', 'residualgelvolumeatd14')"
+    ],
+    "only_B": [
+     "('blankllc', 'residualgelvolume14d')",
+     "('f4', 'maturebloodvesseldensity14dvscontrol')",
+     "('f4', 'residualgelvolume14d')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 3,
+    "B": 3,
+    "both": 3,
+    "agree": 3,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "3VQKTUG7": {
+   "form": {
+    "A": 19,
+    "B": 16,
+    "matched": 16,
+    "comp_agree": 16,
+    "only_A": [
+     "mpc48",
+     "msc48",
+     "neatmge"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 15,
+    "B": 15,
+    "both": 15,
+    "agree": 15,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 15,
+    "B": 16,
+    "both": 14,
+    "agree": 14,
+    "only_A": [
+     "('fd4solution', 'bloodconcentrationat30min')"
+    ],
+    "only_B": [
+     "('fd4solution', 'cmax')",
+     "('fd4solution', 'tmax')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 1,
+    "B": 1,
+    "both": 1,
+    "agree": 1,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "B8L5AS8H": {
+   "form": {
+    "A": 8,
+    "B": 8,
+    "matched": 8,
+    "comp_agree": 7,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": [
+     "hexagonalphasewithouttuningagent"
+    ]
+   },
+   "phase": {
+    "A": 8,
+    "B": 8,
+    "both": 8,
+    "agree": 8,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 10,
+    "B": 9,
+    "both": 9,
+    "agree": 9,
+    "only_A": [
+     "('vhclsolution', 24.0)"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "NJAI4LQU": {
+   "form": {
+    "A": 20,
+    "B": 10,
+    "matched": 10,
+    "comp_agree": 10,
+    "only_A": [
+     "mblank",
+     "mdopc12blank",
+     "mdopc24blank",
+     "mdope12blank",
+     "mdope24blank",
+     "mdopg12blank",
+     "mdopg24blank",
+     "mdspc12blank",
+     "mdspc24blank",
+     "monlyblank"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 20,
+    "B": 20,
+    "both": 20,
+    "agree": 20,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 6,
+    "B": 6,
+    "both": 6,
+    "agree": 6,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 19,
+    "B": 11,
+    "both": 3,
+    "agree": 3,
+    "only_A": [
+     "('lasolution', 'auc21d')",
+     "('lasolution', 'auc21dse')",
+     "('lasolution', 'fdiscussedafteraucextrapolation')",
+     "('lasolution', 'ffromauc21d')",
+     "('lasolution', 'ffromauc21dse')",
+     "('m', 'auc21dse')",
+     "('m', 'estimatedffromaucinfinity')",
+     "('m', 'ffromauc21d')",
+     "('m', 'ffromauc21dse')",
+     "('mdopg12', 'auc21dse')",
+     "('mdopg12', 'estimatedffromaucinfinity')",
+     "('mdopg12', 'ffromauc21d')",
+     "('mdopg12', 'ffromauc21dse')",
+     "('mdopg24', 'auc21dse')",
+     "('mdopg24', 'ffromauc21d')",
+     "('mdopg24', 'ffromauc21dse')"
+    ],
+    "only_B": [
+     "('lasolutioni.v.', 'auc21d')",
+     "('lasolutions.c.', 'auc21d')",
+     "('lasolutions.c.', 'f')",
+     "('m', 'f')",
+     "('m', 'festinfinity')",
+     "('mdopg12', 'f')",
+     "('mdopg12', 'festinfinity')",
+     "('mdopg24', 'f')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 1,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('monlyblank', 'viscosity', 'precursor')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "5MRNVQGA": {
+   "form": {
+    "A": 20,
+    "B": 15,
+    "matched": 15,
+    "comp_agree": 15,
+    "only_A": [
+     "hexadecane8w20",
+     "monodecanoate6w40",
+     "monodecanoate7w30",
+     "monolaurate7w30",
+     "tetradecane8w20"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 17,
+    "B": 15,
+    "both": 15,
+    "agree": 15,
+    "only_A": [
+     "('hexadecane8w20', 'n')",
+     "('tetradecane8w20', 'n')"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 9,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('f11', 'other', 'gel')",
+     "('f21', 'other', 'gel')",
+     "('f31', 'other', 'gel')",
+     "('f41', 'viscosity', 'other')",
+     "('f51', 'viscosity', 'other')",
+     "('f61', 'viscosity', 'other')",
+     "('fa1', 'other', 'gel')",
+     "('fb1', 'other', 'gel')",
+     "('fc1', 'other', 'gel')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "X2S3UA2A": {
+   "form": {
+    "A": 9,
+    "B": 3,
+    "matched": 1,
+    "comp_agree": 1,
+    "only_A": [
+     "sample1",
+     "sample2",
+     "sample3",
+     "sample4",
+     "sample5",
+     "sample6",
+     "samples1013",
+     "samples79"
+    ],
+    "only_B": [
+     "mo",
+     "monmp"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 5,
+    "B": 3,
+    "both": 1,
+    "agree": 1,
+    "only_A": [
+     "('sample1', 'n')",
+     "('sample2', 'n')",
+     "('sample3', 'n')",
+     "('sample4', 'n')"
+    ],
+    "only_B": [
+     "('mo', 'n')",
+     "('monmp', 'n')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "7FWM7E9N": {
+   "form": {
+    "A": 20,
+    "B": 17,
+    "matched": 13,
+    "comp_agree": 0,
+    "only_A": [
+     "gdo2.130",
+     "gdo2.230",
+     "gmo2.130",
+     "gmo2.230",
+     "gto2.130",
+     "gto2.230",
+     "optimalllcwithoutrisperidone"
+    ],
+    "only_B": [
+     "llcgdo",
+     "llcgdoblank",
+     "llcgmo",
+     "llcgto"
+    ],
+    "comp_conflict": [
+     "run1",
+     "run2",
+     "run4",
+     "run5",
+     "run6",
+     "run7",
+     "run8",
+     "run9",
+     "run10",
+     "run11",
+     "run12",
+     "run13",
+     "run14"
+    ]
+   },
+   "phase": {
+    "A": 3,
+    "B": 3,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('gdo2.230', 'y')",
+     "('gmo2.230', 'y')",
+     "('gto2.230', 'y')"
+    ],
+    "only_B": [
+     "('llcgdo', 'y')",
+     "('llcgmo', 'y')",
+     "('llcgto', 'y')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 20,
+    "B": 19,
+    "both": 13,
+    "agree": 13,
+    "only_A": [
+     "('gdo2.130', 1440.0)",
+     "('gdo2.230', 24.0)",
+     "('gmo2.130', 1248.0)",
+     "('gmo2.230', 24.0)",
+     "('gto2.130', 912.0)",
+     "('gto2.230', 24.0)",
+     "('risperdalconsta', 24.0)"
+    ],
+    "only_B": [
+     "('llcgdo', 1440.0)",
+     "('llcgdo', 24.0)",
+     "('llcgmo', 1248.0)",
+     "('llcgmo', 24.0)",
+     "('llcgto', 24.0)",
+     "('llcgto', 912.0)"
+    ],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 11,
+    "B": 10,
+    "both": 5,
+    "agree": 5,
+    "only_A": [
+     "('gdo2.230', 'auc0t')",
+     "('gdo2.230', 'cmax')",
+     "('gdo2.230', 'mrt')",
+     "('gdo2.230', 'subcutaneousgeldegradationafter60d')",
+     "('gdo2.230', 'thalf')",
+     "('gdo2.230', 'tmax')"
+    ],
+    "only_B": [
+     "('llcgdo', 'auc0t')",
+     "('llcgdo', 'cmax')",
+     "('llcgdo', 'mrt')",
+     "('llcgdo', 'thalf')",
+     "('llcgdo', 'tmax')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 3,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('gdo2.230', 'gelation_time', 'precursor')",
+     "('gmo2.230', 'gelation_time', 'precursor')",
+     "('gto2.230', 'gelation_time', 'precursor')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "GRWTYB6C": {
+   "form": {
+    "A": 6,
+    "B": 7,
+    "matched": 6,
+    "comp_agree": 6,
+    "only_A": [],
+    "only_B": [
+     "f1blank"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 5,
+    "B": 5,
+    "both": 5,
+    "agree": 5,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 8,
+    "B": 8,
+    "both": 8,
+    "agree": 8,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 17,
+    "B": 16,
+    "both": 1,
+    "agree": 1,
+    "only_A": [
+     "('f1', 'depotretentionatinjectionsite')",
+     "('f1', 'depotundetectablebyendofweek')",
+     "('f1', 'doxresidenceatinjectionsite')",
+     "('f3', 'doxresidenceatinjectionsite')",
+     "('f4', 'doxresidenceatinjectionsite')",
+     "('f4', 'tumorburdenreductionversuscontrol')",
+     "('freedoxsolution', 'lossofdetectablewholebodydoxfluorescence')",
+     "('freedoxsolution', 'mediansurvival')",
+     "('freedoxsolution', 'mortalitybyendoffirstweek')",
+     "('freedoxsolution', 'serumtroponinincreaseversuspbs')",
+     "('freedoxsolution', 'systemicdistribution')",
+     "('freedoxsolution', 'timebywhichallanimalsdied')",
+     "('icgsolution', 'reportedwholebodyelimination')",
+     "('l3cicg', 'localizedtumorfluorescenceduration')",
+     "('pbs', 'mediansurvival')",
+     "('pbs', 'tumorvolumerelativetoinitialsizeattwoweeks')"
+    ],
+    "only_B": [
+     "('f1', 'localdoxresidencetime')",
+     "('f1blank', 'depotretentiontime')",
+     "('f3', 'localdoxresidencetime')",
+     "('f4', 'localdoxresidencetime')",
+     "('f4', 'tumorburdenreductionvscontrol')",
+     "('freedoxsolutioni.t.', 'mediansurvival')",
+     "('freedoxsolutioni.t.', 'mortality1w')",
+     "('freedoxsolutioni.t.', 'timeto100pctmortality')",
+     "('freedoxsolutioni.v.', 'mediansurvival')",
+     "('freedoxsolutioni.v.', 'serumtroponinvspbs')",
+     "('freedoxsolutions.c.', 'bodyeliminationtime')",
+     "('icgsolution', 'bodyeliminationtime')",
+     "('l3cicg', 'intratumoralretentiontime')",
+     "('pbscontrol', 'mediansurvival')",
+     "('pbscontrol', 'tumorvolumefoldincrease2w')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 6,
+    "B": 5,
+    "both": 4,
+    "agree": 4,
+    "only_A": [
+     "('l3c', 'G_prime', 'gel')",
+     "('l3c', 'viscosity', 'precursor')"
+    ],
+    "only_B": [
+     "('l3cicg', 'syringeable', 'precursor')"
+    ],
+    "conflict": []
+   }
+  },
+  "FMXQ2MPR": {
+   "form": {
+    "A": 4,
+    "B": 4,
+    "matched": 4,
+    "comp_agree": 4,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 2,
+    "B": 2,
+    "both": 2,
+    "agree": 2,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 6,
+    "B": 4,
+    "both": 4,
+    "agree": 4,
+    "only_A": [
+     "('vivitrol', 24.0)",
+     "('vivitrol', 336.0)"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 44,
+    "B": 18,
+    "both": 18,
+    "agree": 18,
+    "only_A": [
+     "('control', 'allfivesubcutaneoustissuedestructionscores')",
+     "('llcgdo', 'epidermalanddermalnecrosisandinflammation')",
+     "('llcgdo', 'mesophaseerosionat35d')",
+     "('llcgdo', 'mesophaseremainingat35d')",
+     "('llcgdo', 'subcutaneousfatfibrosis')",
+     "('llcgdo', 'subcutaneousfathemorrhage')",
+     "('llcgdo', 'subcutaneousfatleukocyteinfiltration')",
+     "('llcgdo', 'subcutaneousfatnecrosis')",
+     "('llcgdowithoutntx', 'epidermalanddermalnecrosisandinflammation')",
+     "('llcgdowithoutntx', 'subcutaneousfatfibrosis')",
+     "('llcgdowithoutntx', 'subcutaneousfathemorrhage')",
+     "('llcgdowithoutntx', 'subcutaneousfatleukocyteinfiltration')",
+     "('llcgdowithoutntx', 'subcutaneousfatnecrosis')",
+     "('llcsmo', 'epidermalanddermalnecrosisandinflammation')",
+     "('llcsmo', 'mesophaseerosionat35d')",
+     "('llcsmo', 'mesophaseremainingat35d')",
+     "('llcsmo', 'subcutaneousfatfibrosis')",
+     "('llcsmo', 'subcutaneousfathemorrhage')",
+     "('llcsmo', 'subcutaneousfatleukocyteinfiltration')",
+     "('llcsmo', 'subcutaneousfatnecrosis')",
+     "('llcsmowithoutntx', 'epidermalanddermalnecrosisandinflammation')",
+     "('llcsmowithoutntx', 'subcutaneousfatfibrosis')",
+     "('llcsmowithoutntx', 'subcutaneousfathemorrhage')",
+     "('llcsmowithoutntx', 'subcutaneousfatleukocyteinfiltration')",
+     "('llcsmowithoutntx', 'subcutaneousfatnecrosis')",
+     "('nmp', 'allfivesubcutaneoustissuedestructionscores')"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 8,
+    "B": 6,
+    "both": 6,
+    "agree": 6,
+    "only_A": [
+     "('llcgdo', 'gelation_time', 'precursor')",
+     "('llcsmo', 'gelation_time', 'precursor')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "CRW4I3WL": {
+   "form": {
+    "A": 13,
+    "B": 17,
+    "matched": 13,
+    "comp_agree": 13,
+    "only_A": [],
+    "only_B": [
+     "run11",
+     "run3",
+     "run7",
+     "run8"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 1,
+    "B": 1,
+    "both": 1,
+    "agree": 1,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 14,
+    "B": 17,
+    "both": 13,
+    "agree": 12,
+    "only_A": [
+     "('risperdalconsta', 24.0)"
+    ],
+    "only_B": [
+     "('run11', 1440.0)",
+     "('run3', 1440.0)",
+     "('run7', 1440.0)",
+     "('run8', 1440.0)"
+    ],
+    "conflict": [
+     [
+      "('run2', 1440.0)",
+      [
+       "=",
+       89.77,
+       null
+      ],
+      [
+       "=",
+       93.01,
+       null
+      ]
+     ]
+    ]
+   },
+   "invivo": {
+    "A": 10,
+    "B": 10,
+    "both": 10,
+    "agree": 10,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 4,
+    "B": 2,
+    "both": 2,
+    "agree": 2,
+    "only_A": [
+     "('optimalllcrisperidone', 'gelation_time', 'precursor')",
+     "('optimalllcrisperidone', 'viscosity', 'precursor')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "J786N5UN": {
+   "form": {
+    "A": 6,
+    "B": 6,
+    "matched": 6,
+    "comp_agree": 6,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 5,
+    "B": 5,
+    "both": 5,
+    "agree": 5,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 2,
+    "B": 2,
+    "both": 2,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": [
+     [
+      "('gmo:dopg', 20.0)",
+      [
+       "=",
+       4.3,
+       null
+      ],
+      [
+       "=",
+       1.4,
+       null
+      ]
+     ],
+     [
+      "('gmo:mct', 20.0)",
+      [
+       "=",
+       5.5,
+       null
+      ],
+      [
+       "=",
+       2.6,
+       null
+      ]
+     ]
+    ]
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 1,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('gmo:mct', 'viscosity', 'precursor')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "WB8L62CV": {
+   "form": {
+    "A": 14,
+    "B": 14,
+    "matched": 14,
+    "comp_agree": 14,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 14,
+    "B": 12,
+    "both": 12,
+    "agree": 12,
+    "only_A": [
+     "('f12.5:75:12.5', 'y')",
+     "('f25:50:25', 'y')"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 10,
+    "B": 10,
+    "both": 10,
+    "agree": 10,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 5,
+    "B": 4,
+    "both": 4,
+    "agree": 4,
+    "only_A": [
+     "('lasolution', 'plasmalaatdetectionlimitat8h')"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 5,
+    "B": 15,
+    "both": 5,
+    "agree": 5,
+    "only_A": [],
+    "only_B": [
+     "('f35:25:40', 'syringeable', 'precursor')",
+     "('f45:15:40', 'syringeable', 'precursor')",
+     "('f50:25:25', 'syringeable', 'precursor')",
+     "('f55:35:10', 'syringeable', 'precursor')",
+     "('f55:5:40', 'syringeable', 'precursor')",
+     "('f60:15:25', 'syringeable', 'precursor')",
+     "('f65:25:10', 'syringeable', 'precursor')",
+     "('f70:5:25', 'syringeable', 'precursor')",
+     "('f75:15:10', 'syringeable', 'precursor')",
+     "('f85:5:10', 'syringeable', 'precursor')"
+    ],
+    "conflict": []
+   }
+  },
+  "VP6XFHKY": {
+   "form": {
+    "A": 6,
+    "B": 4,
+    "matched": 4,
+    "comp_agree": 0,
+    "only_A": [
+     "llcgdowithoutdrug",
+     "llcsmowithoutdrug"
+    ],
+    "only_B": [],
+    "comp_conflict": [
+     "llcsmo",
+     "llcgmo",
+     "llcgdo",
+     "llcgto"
+    ]
+   },
+   "phase": {
+    "A": 4,
+    "B": 4,
+    "both": 2,
+    "agree": 2,
+    "only_A": [
+     "('llcgdowithoutdrug', 'n')",
+     "('llcsmowithoutdrug', 'n')"
+    ],
+    "only_B": [
+     "('llcgdo', 'n')",
+     "('llcsmo', 'n')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 15,
+    "B": 15,
+    "both": 15,
+    "agree": 15,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 6,
+    "B": 4,
+    "both": 4,
+    "agree": 4,
+    "only_A": [
+     "('llcgdo', 'gelation_time', 'precursor')",
+     "('llcsmo', 'gelation_time', 'precursor')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "RM92IVWZ": {
+   "form": {
+    "A": 5,
+    "B": 5,
+    "matched": 5,
+    "comp_agree": 5,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 4,
+    "B": 4,
+    "both": 4,
+    "agree": 4,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 4,
+    "B": 4,
+    "both": 4,
+    "agree": 4,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 9,
+    "B": 9,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('f2', 'osteoarthitis')",
+     "('f2', 'osteoclastactivity')",
+     "('llcbase', 'osteoarthitis')",
+     "('llcbase', 'osteoclastactivity')",
+     "('nmp', 'osteoarthitis')",
+     "('nmp', 'osteoclastactivity')",
+     "('oralalendronate', 'osteoarthitis')",
+     "('oralalendronate', 'osteoclastactivity')",
+     "('shamcontrol', 'osteoarthitis')"
+    ],
+    "only_B": [
+     "('f2', 'osteoarthitisscore')",
+     "('f2', 'osteoclastactivityscore')",
+     "('llcbase', 'osteoarthitisscore')",
+     "('llcbase', 'osteoclastactivityscore')",
+     "('nmpgroup', 'osteoarthitisscore')",
+     "('nmpgroup', 'osteoclastactivityscore')",
+     "('oralalendronate', 'osteoarthitisscore')",
+     "('oralalendronate', 'osteoclastactivityscore')",
+     "('shamcontrol', 'osteoarthitisscore')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 12,
+    "B": 12,
+    "both": 12,
+    "agree": 12,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "LNQB3EUA": {
+   "form": {
+    "A": 43,
+    "B": 43,
+    "matched": 43,
+    "comp_agree": 37,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": [
+     "tapegllcgel5",
+     "tapegllcgel10",
+     "tapegllcgel20",
+     "tapegllcgel7",
+     "tapegllcgel14",
+     "tapegllcgel28"
+    ]
+   },
+   "phase": {
+    "A": 37,
+    "B": 37,
+    "both": 37,
+    "agree": 37,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 13,
+    "B": 13,
+    "both": 13,
+    "agree": 13,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 33,
+    "B": 30,
+    "both": 2,
+    "agree": 2,
+    "only_A": [
+     "('c8', 'halfliferelativetofreetap')",
+     "('c8', 'peakplasmatapat1h')",
+     "('c8', 'plasmatapat025h')",
+     "('c8', 'plasmatapat05h')",
+     "('c8', 'plasmatapat192h')",
+     "('c8', 'plasmatapat4h')",
+     "('c8', 'plasmatapfrom1hto96h')",
+     "('freetap', 'analgesicduration')",
+     "('freetap', 'pawwithdrawalthesholdauc')",
+     "('freetap', 'peakpawwithdrawalthesholdat1h')",
+     "('freetap', 'plasmatapat025h')",
+     "('freetap', 'plasmatapat6h')",
+     "('tapegllcgel10', 'aucrelativetofreetap')",
+     "('tapegllcgel10', 'pawwithdrawalthesholdat192h')",
+     "('tapegllcgel10', 'pawwithdrawalthesholdat1h')",
+     "('tapegllcgel10', 'pawwithdrawalthesholdauc')",
+     "('tapegllcgel10', 'peakpawwithdrawalthesholdat2h')",
+     "('tapegllcgel14', 'writhingcountond0')",
+     "('tapegllcgel20', 'aucrelativetofreetap')",
+     "('tapegllcgel20', 'pawwithdrawalthesholdat192h')",
+     "('tapegllcgel20', 'pawwithdrawalthesholdat1h')",
+     "('tapegllcgel20', 'pawwithdrawalthesholdauc')",
+     "('tapegllcgel20', 'peakpawwithdrawalthesholdat2h')",
+     "('tapegllcgel28', 'writhingcountond0')",
+     "('tapegllcgel28', 'writhingcountond3')",
+     "('tapegllcgel5', 'aucrelativetofreetap')",
+     "('tapegllcgel5', 'pawwithdrawalthesholdat192h')",
+     "('tapegllcgel5', 'pawwithdrawalthesholdat1h')",
+     "('tapegllcgel5', 'pawwithdrawalthesholdauc')",
+     "('tapegllcgel5', 'peakpawwithdrawalthesholdat4h')"
+    ],
+    "only_B": [
+     "('c8', 'c025h')",
+     "('c8', 'c05h')",
+     "('c8', 'c192h')",
+     "('c8', 'c1to96h')",
+     "('c8', 'c4h')",
+     "('c8', 'cmax')",
+     "('c8', 'tmax')",
+     "('freetap', 'analgesiaduration')",
+     "('freetap', 'aucpwt')",
+     "('freetap', 'c025h')",
+     "('freetap', 'c6h')",
+     "('freetap', 'pwt1h')",
+     "('tapegllcgel10', 'aucpwt')",
+     "('tapegllcgel10', 'pwt192h')",
+     "('tapegllcgel10', 'pwt1h')",
+     "('tapegllcgel10', 'pwtpeak2h')",
+     "('tapegllcgel14', 'writhingcountd0')",
+     "('tapegllcgel20', 'aucpwt')",
+     "('tapegllcgel20', 'pwt192h')",
+     "('tapegllcgel20', 'pwt1h')",
+     "('tapegllcgel20', 'pwtpeak2h')",
+     "('tapegllcgel28', 'writhingcountd0')",
+     "('tapegllcgel28', 'writhingcountd3')",
+     "('tapegllcgel5', 'aucpwt')",
+     "('tapegllcgel5', 'pwt192h')",
+     "('tapegllcgel5', 'pwt1h')",
+     "('tapegllcgel5', 'pwtpeak4h')",
+     "('tapegllcgel7', 'writhingcountd0')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 9,
+    "B": 28,
+    "both": 9,
+    "agree": 8,
+    "only_A": [],
+    "only_B": [
+     "('a4', 'syringeable', 'precursor')",
+     "('a5', 'syringeable', 'precursor')",
+     "('a6', 'syringeable', 'precursor')",
+     "('a7', 'syringeable', 'precursor')",
+     "('a8', 'syringeable', 'precursor')",
+     "('b4', 'syringeable', 'precursor')",
+     "('b5', 'syringeable', 'precursor')",
+     "('b6', 'syringeable', 'precursor')",
+     "('b7', 'syringeable', 'precursor')",
+     "('b8', 'syringeable', 'precursor')",
+     "('c4', 'syringeable', 'precursor')",
+     "('c5', 'syringeable', 'precursor')",
+     "('c6', 'syringeable', 'precursor')",
+     "('c7', 'syringeable', 'precursor')",
+     "('d4', 'syringeable', 'precursor')",
+     "('d5', 'syringeable', 'precursor')",
+     "('d6', 'syringeable', 'precursor')",
+     "('d7', 'syringeable', 'precursor')",
+     "('d8', 'syringeable', 'precursor')"
+    ],
+    "conflict": [
+     [
+      "('c8', 'syringeable', 'precursor')",
+      "Passed smoothly",
+      "passes smoothly"
+     ]
+    ]
+   }
+  },
+  "BTLG7FGC": {
+   "form": {
+    "A": 21,
+    "B": 16,
+    "matched": 16,
+    "comp_agree": 16,
+    "only_A": [
+     "ph4.0",
+     "ph4.5",
+     "ph5.0",
+     "ph6.5",
+     "ph7.0"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 1,
+    "B": 1,
+    "both": 1,
+    "agree": 1,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 46,
+    "B": 46,
+    "both": 31,
+    "agree": 31,
+    "only_A": [
+     "('blankllc', 'draizeirritationscored10')",
+     "('blankllc', 'draizeirritationscored3')",
+     "('blankllc', 'draizeirritationscored7')",
+     "('ch3cooh', 'draizeirritationscored10')",
+     "('ch3cooh', 'draizeirritationscored3')",
+     "('ch3cooh', 'draizeirritationscored7')",
+     "('h2so4etoh', 'draizeirritationscored10')",
+     "('h2so4etoh', 'draizeirritationscored3')",
+     "('h2so4etoh', 'draizeirritationscored7')",
+     "('negativecontrol', 'draizeirritationscored10')",
+     "('negativecontrol', 'draizeirritationscored3')",
+     "('negativecontrol', 'draizeirritationscored7')",
+     "('ph5.1', 'draizeirritationscored10')",
+     "('ph5.1', 'draizeirritationscored3')",
+     "('ph5.1', 'draizeirritationscored7')"
+    ],
+    "only_B": [
+     "('blankllc', 'irritationscored10')",
+     "('blankllc', 'irritationscored3')",
+     "('blankllc', 'irritationscored7')",
+     "('ch3cooh', 'irritationscored10')",
+     "('ch3cooh', 'irritationscored3')",
+     "('ch3cooh', 'irritationscored7')",
+     "('h2so4etoh', 'irritationscored10')",
+     "('h2so4etoh', 'irritationscored3')",
+     "('h2so4etoh', 'irritationscored7')",
+     "('negativecontrol', 'irritationscored10')",
+     "('negativecontrol', 'irritationscored3')",
+     "('negativecontrol', 'irritationscored7')",
+     "('ph5.1', 'irritationscored10')",
+     "('ph5.1', 'irritationscored3')",
+     "('ph5.1', 'irritationscored7')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 10,
+    "B": 10,
+    "both": 7,
+    "agree": 7,
+    "only_A": [
+     "('10etoh', 'gelation_time', 'precursor')",
+     "('15etoh', 'gelation_time', 'precursor')",
+     "('5.0etoh', 'gelation_time', 'precursor')"
+    ],
+    "only_B": [
+     "('10etoh', 'gelation_time', 'gel')",
+     "('15etoh', 'gelation_time', 'gel')",
+     "('5.0etoh', 'gelation_time', 'gel')"
+    ],
+    "conflict": []
+   }
+  },
+  "45THJF37": {
+   "form": {
+    "A": 16,
+    "B": 13,
+    "matched": 13,
+    "comp_agree": 13,
+    "only_A": [
+     "2:8luteolin",
+     "2:8methyleneblue",
+     "2:8polydatin"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 7,
+    "B": 7,
+    "both": 7,
+    "agree": 7,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 3,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('luteolinsolution', 24.0)",
+     "('methylenebluesolution', 24.0)",
+     "('polydatinsolution', 24.0)"
+    ],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 11,
+    "B": 8,
+    "both": 8,
+    "agree": 7,
+    "only_A": [
+     "('spc:gdo4:6', 'other', 'gel')",
+     "('spc:gdo6:4', 'other', 'gel')",
+     "('spc:gdo8:2', 'other', 'gel')"
+    ],
+    "only_B": [],
+    "conflict": [
+     [
+      "('spc:gdo2:8', 'gelation_time', 'precursor')",
+      "remained liquid",
+      "non-gelling"
+     ]
+    ]
+   }
+  },
+  "ISNENPG7": {
+   "form": {
+    "A": 30,
+    "B": 28,
+    "matched": 14,
+    "comp_agree": 14,
+    "only_A": [
+     "benzylalcoholscreen",
+     "ethanolscreen",
+     "gmospc1:9",
+     "gmospc2:8+rms",
+     "gmospc3:7+rms",
+     "gmospc3:7initial",
+     "gmospc5:5+rms",
+     "gmospc5:5initial",
+     "gmospc9:1",
+     "maleicacid",
+     "nmpscreen",
+     "none",
+     "peg4003+tween205",
+     "peg4005+tween205",
+     "peg4007+tween205",
+     "propyleneglycolscreen"
+    ],
+    "only_B": [
+     "gmo1spc9",
+     "gmo2spc8rm",
+     "gmo3spc7",
+     "gmo3spc7rm",
+     "gmo5spc5",
+     "gmo5spc5rm",
+     "gmo9spc1",
+     "gmospcbnoh",
+     "gmospcmaleicacid",
+     "gmospcnmp",
+     "gmospcpg",
+     "peg3tw5",
+     "peg5tw5",
+     "peg7tw5"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 10,
+    "B": 10,
+    "both": 8,
+    "agree": 8,
+    "only_A": [
+     "('maleicacid', 'y')",
+     "('none', 'y')"
+    ],
+    "only_B": [
+     "('gmospcmaleicacid', 'y')",
+     "('gmospctriacetin', 'y')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 7,
+    "B": 7,
+    "both": 6,
+    "agree": 6,
+    "only_A": [
+     "('gmospc3:7+rms', 72.0)"
+    ],
+    "only_B": [
+     "('gmo3spc7rm', 72.0)"
+    ],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 13,
+    "B": 9,
+    "both": 0,
+    "agree": 0,
+    "only_A": [
+     "('bupllc', 'completebiodegradationandclearance')",
+     "('bupllc', 'depotstructuralintegrity')",
+     "('bupllc', 'effectivelocalanalgesiaduration')",
+     "('bupllc', 'localdoseretentionat12h')",
+     "('bupllc', 'localdoseretentionat24h')",
+     "('bupllc', 'localdoseretentionat48h')",
+     "('bupllc', 'localdoseretentionat72h')",
+     "('bupllc', 'macroscopicskinappearanceond1and3')",
+     "('bupllc', 'macroscopicskinappearanceond7')",
+     "('commercialbuphclinjection', 'effectivelocalanalgesiaduration')",
+     "('commercialbuphclinjection', 'localdoseretentionat12h')",
+     "('commercialbuphclinjection', 'macroscopicskinappearanceond1and3')",
+     "('commercialbuphclinjection', 'macroscopicskinappearanceond7')"
+    ],
+    "only_B": [
+     "('buphclinjection', 'effectiveanalgesiaduration')",
+     "('buphclinjection', 'localretention12h')",
+     "('bupllc', 'completebiodegradationtime')",
+     "('bupllc', 'depotintegrityduration')",
+     "('bupllc', 'effectiveanalgesiaduration')",
+     "('bupllc', 'localretention12h')",
+     "('bupllc', 'localretention24h')",
+     "('bupllc', 'localretention48h')",
+     "('bupllc', 'localretention72h')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 5,
+    "B": 3,
+    "both": 3,
+    "agree": 3,
+    "only_A": [
+     "('bupllc', 'G_prime', 'gel')",
+     "('bupllc', 'viscosity', 'gel')"
+    ],
+    "only_B": [],
+    "conflict": []
+   }
+  },
+  "H9IBF44J": {
+   "form": {
+    "A": 33,
+    "B": 16,
+    "matched": 16,
+    "comp_agree": 16,
+    "only_A": [
+     "icgg",
+     "icgl1",
+     "icgl2",
+     "lipidsolution2lamp8",
+     "lipidsolution3lamp7",
+     "lipidsolution4lamp6",
+     "lipidsolution5lamp5",
+     "lipidsolution8lamp2",
+     "pcdgmescreen20",
+     "pcdgmescreen30",
+     "pcdgmescreen40",
+     "pcglycerolscreen20",
+     "pcglycerolscreen30",
+     "pcglycerolscreen40",
+     "pcpropyleneglycolscreen20",
+     "pcpropyleneglycolscreen30",
+     "pcpropyleneglycolscreen40"
+    ],
+    "only_B": [],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 4,
+    "B": 4,
+    "both": 4,
+    "agree": 4,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 0,
+    "B": 0,
+    "both": 0,
+    "agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 15,
+    "B": 14,
+    "both": 3,
+    "agree": 0,
+    "only_A": [
+     "('freebuphclsolution', 'cmax')",
+     "('freebuphclsolution', 'incisionalanalgesiaduration')",
+     "('freebuphclsolution', 'plasmaconcentrationat12h')",
+     "('freebuphclsolution', 'sensoryblockonset')",
+     "('freebuphclsolution', 'tmax')",
+     "('freeicg', 'localtracerclearance')",
+     "('gbup', 'continuousincisionalanalgesiathoughlastobservation')",
+     "('icgg', 'detectableinjectionsitefluorescence')",
+     "('icgl1', 'detectableinjectionsitefluorescence')",
+     "('icgl2', 'detectableinjectionsitefluorescence')",
+     "('l1bup', 'continuousincisionalanalgesiathoughlastobservation')",
+     "('l2bup', 'continuousincisionalanalgesiathoughlastobservation')"
+    ],
+    "only_B": [
+     "('freebuphcl', 'analgesicduration')",
+     "('freebuphcl', 'c12h')",
+     "('freebuphcl', 'cmax')",
+     "('freebuphcl', 'sensoryblockonset')",
+     "('freebuphcl', 'tmax')",
+     "('gbup', 'analgesicduration')",
+     "('gbup', 'cmax')",
+     "('l1bup', 'analgesicduration')",
+     "('l1bup', 'cmax')",
+     "('l2bup', 'analgesicduration')",
+     "('l2bup', 'cmax')"
+    ],
+    "conflict": [
+     [
+      "('gbup', 'sensoryblockonset')",
+      "within one",
+      "< 1"
+     ],
+     [
+      "('l1bup', 'sensoryblockonset')",
+      "within one",
+      "< 1"
+     ],
+     [
+      "('l2bup', 'sensoryblockonset')",
+      "within one",
+      "< 1"
+     ]
+    ]
+   },
+   "rheology": {
+    "A": 21,
+    "B": 18,
+    "both": 15,
+    "agree": 13,
+    "only_A": [
+     "('g', 'G_prime', 'gel')",
+     "('gbup', 'G_prime', 'gel')",
+     "('l1', 'G_prime', 'gel')",
+     "('l1bup', 'G_prime', 'gel')",
+     "('l2', 'G_prime', 'gel')",
+     "('l2bup', 'G_prime', 'gel')"
+    ],
+    "only_B": [
+     "('gbup', 'syringeable', 'precursor')",
+     "('l1bup', 'syringeable', 'precursor')",
+     "('l2bup', 'syringeable', 'precursor')"
+    ],
+    "conflict": [
+     [
+      "('l1bup', 'viscosity', 'precursor')",
+      "Low, approximately shear-independent",
+      "Newtonian, significantly lower than G_Bup (see Fig 2B)"
+     ],
+     [
+      "('l2bup', 'viscosity', 'precursor')",
+      "Low, approximately shear-independent",
+      "Newtonian, significantly lower than G_Bup (see Fig 2B)"
+     ]
+    ]
+   }
+  },
+  "5ER97CGU": {
+   "form": {
+    "A": 10,
+    "B": 10,
+    "matched": 9,
+    "comp_agree": 9,
+    "only_A": [
+     "depot101g2"
+    ],
+    "only_B": [
+     "depot101did"
+    ],
+    "comp_conflict": []
+   },
+   "phase": {
+    "A": 3,
+    "B": 3,
+    "both": 3,
+    "agree": 3,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "release": {
+    "A": 13,
+    "B": 13,
+    "both": 13,
+    "agree": 13,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 17,
+    "B": 16,
+    "both": 8,
+    "agree": 8,
+    "only_A": [
+     "('depot101', 'sustainedanalgesiabyvonfreytest')",
+     "('depot101g2', 'localizeddidfluorescencevisiblethough')",
+     "('ropivacainehclsolution', 'analgesiceffectfullydissipatedby')",
+     "('ropivacainehclsolution', 'aucinf')",
+     "('ropivacainehclsolution', 'cmax')",
+     "('ropivacainehclsolution', 'nearbaselinepawwithdrawalthesholdrecovery')",
+     "('ropivacainehclsolution', 'thalf')",
+     "('ropivacainehclsolution', 'tlast')",
+     "('ropivacainehclsolution', 'tmax')"
+    ],
+    "only_B": [
+     "('depot101', 'analgesicduration')",
+     "('depot101did', 'depotretention')",
+     "('ropivacainehcl', 'analgesicduration')",
+     "('ropivacainehcl', 'aucinf')",
+     "('ropivacainehcl', 'cmax')",
+     "('ropivacainehcl', 'thalf')",
+     "('ropivacainehcl', 'tlast')",
+     "('ropivacainehcl', 'tmax')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 8,
+    "B": 7,
+    "both": 5,
+    "agree": 4,
+    "only_A": [
+     "('depot101', 'G_prime', 'gel')",
+     "('depot102', 'G_prime', 'gel')",
+     "('depot103', 'G_prime', 'gel')"
+    ],
+    "only_B": [
+     "('depot102', 'gelation_time', 'precursor')",
+     "('depot103', 'gelation_time', 'precursor')"
+    ],
+    "conflict": [
+     [
+      "('depot101', 'gelation_time', 'precursor')",
+      "1–3",
+      "<5"
+     ]
+    ]
+   }
+  },
+  "J86BFIE7": {
+   "form": {
+    "A": 19,
+    "B": 19,
+    "matched": 19,
+    "comp_agree": 0,
+    "only_A": [],
+    "only_B": [],
+    "comp_conflict": [
+     "f1",
+     "f2",
+     "f3",
+     "f4",
+     "f5",
+     "f6",
+     "f7",
+     "f8",
+     "f9",
+     "ropf1",
+     "ropf2",
+     "ropf3",
+     "ropf4",
+     "ropf5",
+     "ropf6",
+     "roplcfsl",
+     "roplcfsm",
+     "roplcfsh",
+     "icglcfs"
+    ]
+   },
+   "phase": {
+    "A": 9,
+    "B": 9,
+    "both": 8,
+    "agree": 8,
+    "only_A": [
+     "('f1', 'na')"
+    ],
+    "only_B": [
+     "('f4', 'n')"
+    ],
+    "conflict": []
+   },
+   "release": {
+    "A": 4,
+    "B": 4,
+    "both": 4,
+    "agree": 4,
+    "only_A": [],
+    "only_B": [],
+    "conflict": []
+   },
+   "invivo": {
+    "A": 17,
+    "B": 24,
+    "both": 15,
+    "agree": 15,
+    "only_A": [
+     "('freeicg', 'nearcompletelocalfluorescenceclearancewithin')",
+     "('icglcfs', 'localfluorescencestilldetectableafter')"
+    ],
+    "only_B": [
+     "('f1', 'depotpersistence')",
+     "('f1', 'effectivemotorblockadeduration')",
+     "('f1', 'effectivesensoryblockadeduration')",
+     "('freeicg', 'localfluorescenceretention')",
+     "('freeroph', 'systemictoxicity')",
+     "('icglcfs', 'localfluorescenceretention')",
+     "('saline', 'effectiveinfiltrationblockadeduration')",
+     "('saline', 'effectivemotorblockadeduration')",
+     "('saline', 'effectivesensoryblockadeduration')"
+    ],
+    "conflict": []
+   },
+   "rheology": {
+    "A": 18,
+    "B": 14,
+    "both": 6,
+    "agree": 6,
+    "only_A": [
+     "('f1', 'G_prime', 'gel')",
+     "('f1', 'viscosity', 'precursor')",
+     "('f2', 'G_prime', 'gel')",
+     "('f2', 'viscosity', 'precursor')",
+     "('f3', 'G_prime', 'gel')",
+     "('f3', 'viscosity', 'precursor')",
+     "('f4', 'G_prime', 'gel')",
+     "('f4', 'viscosity', 'precursor')",
+     "('f5', 'G_prime', 'gel')",
+     "('f5', 'viscosity', 'precursor')",
+     "('f6', 'G_prime', 'gel')",
+     "('f6', 'viscosity', 'precursor')"
+    ],
+    "only_B": [
+     "('f1', 'gelation_time', 'precursor')",
+     "('f1', 'syringeable', 'precursor')",
+     "('f7', 'other', 'gel')",
+     "('f8', 'other', 'gel')",
+     "('f9', 'other', 'other')",
+     "('roplcfsh', 'syringeable', 'precursor')",
+     "('roplcfsl', 'syringeable', 'precursor')",
+     "('roplcfsm', 'syringeable', 'precursor')"
+    ],
+    "conflict": []
+   }
+  }
+ }
+}

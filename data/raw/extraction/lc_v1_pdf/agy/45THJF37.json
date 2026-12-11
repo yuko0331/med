@@ -1,0 +1,692 @@
+{
+ "pmid": "42685982",
+ "pmcid": null,
+ "doi": "10.1016/j.jconrel.2026.115328",
+ "year": 2026,
+ "journal": "Journal of Controlled Release",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "In situ forming SPC/GDO/NMP precursor solutions forming subcutaneous liquid crystalline depot gels upon exposure to water"
+ },
+ "system": "SPC (soya phosphatidylcholine) and GDO (glyceryl dioleate) with NMP (N-methyl-2-pyrrolidone)",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": "subcutaneous (rat, dorsal)"
+ },
+ "drugs": [
+  {
+   "name": "methylene blue",
+   "salt_form": null,
+   "loading_raw": "0.1 g added to 7 g (SPC + GDO) and 3 g NMP precursor; assayed 9.61 ± 0.37 mg/g",
+   "src": "Section 2.2.1; Section 3.4"
+  },
+  {
+   "name": "polydatin",
+   "salt_form": null,
+   "loading_raw": "0.1 g added to 7 g (SPC + GDO) and 3 g NMP precursor; assayed 10.02 ± 0.19 mg/g",
+   "src": "Section 2.2.1; Section 3.4"
+  },
+  {
+   "name": "luteolin",
+   "salt_form": null,
+   "loading_raw": "0.1 g added to 7 g (SPC + GDO) and 3 g NMP precursor; assayed 9.27 ± 0.34 mg/g",
+   "src": "Section 2.2.1; Section 3.4"
+  }
+ ],
+ "comp_unit": "w/w mass ratio parts of lipid mixture (total SPC + GDO fixed at 7 g)",
+ "formulations": [
+  {
+   "label": "SPC:GDO = 8:2",
+   "comp": {
+    "SPC": 8,
+    "GDO": 2
+   },
+   "extra": {
+    "NMP": "3 g per 7 g total (SPC + GDO)"
+   },
+   "drug_loaded": false,
+   "note": "Blank in situ gelling precursor",
+   "src": "Section 2.2.1; Section 3.1"
+  },
+  {
+   "label": "SPC:GDO = 6:4",
+   "comp": {
+    "SPC": 6,
+    "GDO": 4
+   },
+   "extra": {
+    "NMP": "3 g per 7 g total (SPC + GDO)"
+   },
+   "drug_loaded": false,
+   "note": "Blank in situ gelling precursor",
+   "src": "Section 2.2.1; Section 3.1"
+  },
+  {
+   "label": "SPC:GDO = 4:6",
+   "comp": {
+    "SPC": 4,
+    "GDO": 6
+   },
+   "extra": {
+    "NMP": "3 g per 7 g total (SPC + GDO)"
+   },
+   "drug_loaded": false,
+   "note": "Blank in situ gelling precursor",
+   "src": "Section 2.2.1; Section 3.1"
+  },
+  {
+   "label": "SPC:GDO = 2:8",
+   "comp": {
+    "SPC": 2,
+    "GDO": 8
+   },
+   "extra": {
+    "NMP": "3 g per 7 g total (SPC + GDO)"
+   },
+   "drug_loaded": false,
+   "note": "Non-gelling precursor; remained liquid in water and at s.c. injection site",
+   "src": "Section 2.2.1; Section 3.1"
+  },
+  {
+   "label": "SPC:GDO = 8:2 (MB)",
+   "comp": {
+    "SPC": 8,
+    "GDO": 2
+   },
+   "extra": {
+    "NMP": "3 g per 7 g total (SPC + GDO)",
+    "methylene blue": "0.1 g per batch (7 g SPC+GDO, 3 g NMP)"
+   },
+   "drug_loaded": true,
+   "note": "Methylene blue-loaded precursor",
+   "src": "Section 2.2.1; Section 3.5; Table 2"
+  },
+  {
+   "label": "SPC:GDO = 6:4 (MB)",
+   "comp": {
+    "SPC": 6,
+    "GDO": 4
+   },
+   "extra": {
+    "NMP": "3 g per 7 g total (SPC + GDO)",
+    "methylene blue": "0.1 g per batch (7 g SPC+GDO, 3 g NMP)"
+   },
+   "drug_loaded": true,
+   "note": "Retention after gelation > 93%",
+   "src": "Section 2.2.1; Section 3.4; Table 2"
+  },
+  {
+   "label": "SPC:GDO = 4:6 (MB)",
+   "comp": {
+    "SPC": 4,
+    "GDO": 6
+   },
+   "extra": {
+    "NMP": "3 g per 7 g total (SPC + GDO)",
+    "methylene blue": "0.1 g per batch (7 g SPC+GDO, 3 g NMP)"
+   },
+   "drug_loaded": true,
+   "note": "Methylene blue-loaded precursor",
+   "src": "Section 2.2.1; Section 3.5; Table 2"
+  },
+  {
+   "label": "SPC:GDO = 8:2 (PD)",
+   "comp": {
+    "SPC": 8,
+    "GDO": 2
+   },
+   "extra": {
+    "NMP": "3 g per 7 g total (SPC + GDO)",
+    "polydatin": "0.1 g per batch (7 g SPC+GDO, 3 g NMP)"
+   },
+   "drug_loaded": true,
+   "note": "Polydatin-loaded precursor",
+   "src": "Section 2.2.1; Section 3.5; Table 2"
+  },
+  {
+   "label": "SPC:GDO = 6:4 (PD)",
+   "comp": {
+    "SPC": 6,
+    "GDO": 4
+   },
+   "extra": {
+    "NMP": "3 g per 7 g total (SPC + GDO)",
+    "polydatin": "0.1 g per batch (7 g SPC+GDO, 3 g NMP)"
+   },
+   "drug_loaded": true,
+   "note": "Retention after gelation > 93%",
+   "src": "Section 2.2.1; Section 3.4; Table 2"
+  },
+  {
+   "label": "SPC:GDO = 4:6 (PD)",
+   "comp": {
+    "SPC": 4,
+    "GDO": 6
+   },
+   "extra": {
+    "NMP": "3 g per 7 g total (SPC + GDO)",
+    "polydatin": "0.1 g per batch (7 g SPC+GDO, 3 g NMP)"
+   },
+   "drug_loaded": true,
+   "note": "Polydatin-loaded precursor",
+   "src": "Section 2.2.1; Section 3.5; Table 2"
+  },
+  {
+   "label": "SPC:GDO = 8:2 (LUT)",
+   "comp": {
+    "SPC": 8,
+    "GDO": 2
+   },
+   "extra": {
+    "NMP": "3 g per 7 g total (SPC + GDO)",
+    "luteolin": "0.1 g per batch (7 g SPC+GDO, 3 g NMP)"
+   },
+   "drug_loaded": true,
+   "note": "Luteolin-loaded precursor",
+   "src": "Section 2.2.1; Section 3.5; Table 2"
+  },
+  {
+   "label": "SPC:GDO = 6:4 (LUT)",
+   "comp": {
+    "SPC": 6,
+    "GDO": 4
+   },
+   "extra": {
+    "NMP": "3 g per 7 g total (SPC + GDO)",
+    "luteolin": "0.1 g per batch (7 g SPC+GDO, 3 g NMP)"
+   },
+   "drug_loaded": true,
+   "note": "Retention after gelation > 93%",
+   "src": "Section 2.2.1; Section 3.4; Table 2"
+  },
+  {
+   "label": "SPC:GDO = 4:6 (LUT)",
+   "comp": {
+    "SPC": 4,
+    "GDO": 6
+   },
+   "extra": {
+    "NMP": "3 g per 7 g total (SPC + GDO)",
+    "luteolin": "0.1 g per batch (7 g SPC+GDO, 3 g NMP)"
+   },
+   "drug_loaded": true,
+   "note": "Luteolin-loaded precursor",
+   "src": "Section 2.2.1; Section 3.5; Table 2"
+  }
+ ],
+ "phase": [
+  {
+   "label": "SPC:GDO = 8:2",
+   "state": "gel equilibrated 24 h in excess water",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM + SAXS",
+   "src": "Section 2.2.1; Section 3.2; Fig 2A-B"
+  },
+  {
+   "label": "SPC:GDO = 6:4",
+   "state": "gel equilibrated 24 h in excess water",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM + SAXS",
+   "src": "Section 2.2.1; Section 3.2; Fig 2A-B"
+  },
+  {
+   "label": "SPC:GDO = 4:6",
+   "state": "gel equilibrated 24 h in excess water",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "micellar cubic+H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.2.1; Section 3.2; Fig 2B"
+  },
+  {
+   "label": "SPC:GDO = 2:8",
+   "state": "after injection into excess water (non-gelling liquid)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM + SAXS",
+   "src": "Section 3.1; Section 3.2; Fig 2A-B"
+  },
+  {
+   "label": "SPC:GDO = 6:4 (MB)",
+   "state": "gel equilibrated 24 h in excess water",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.4; Fig 4D"
+  },
+  {
+   "label": "SPC:GDO = 6:4 (PD)",
+   "state": "gel equilibrated 24 h in excess water",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.4; Fig 4D"
+  },
+  {
+   "label": "SPC:GDO = 6:4 (LUT)",
+   "state": "gel equilibrated 24 h in excess water",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.4; Fig 4D"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "SPC:GDO = 8:2",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "< 300",
+   "sd": null,
+   "unit": "cP",
+   "cond": "shear rate 10 s^-1, 25 °C, 40 mm 2° cone-plate",
+   "src": "Section 2.2.2; Section 3.1"
+  },
+  {
+   "label": "SPC:GDO = 6:4",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "< 300",
+   "sd": null,
+   "unit": "cP",
+   "cond": "shear rate 10 s^-1, 25 °C, 40 mm 2° cone-plate",
+   "src": "Section 2.2.2; Section 3.1"
+  },
+  {
+   "label": "SPC:GDO = 4:6",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "< 300",
+   "sd": null,
+   "unit": "cP",
+   "cond": "shear rate 10 s^-1, 25 °C, 40 mm 2° cone-plate",
+   "src": "Section 2.2.2; Section 3.1"
+  },
+  {
+   "label": "SPC:GDO = 2:8",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "< 300",
+   "sd": null,
+   "unit": "cP",
+   "cond": "shear rate 10 s^-1, 25 °C, 40 mm 2° cone-plate",
+   "src": "Section 2.2.2; Section 3.1"
+  },
+  {
+   "label": "SPC:GDO = 8:2",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "within seconds",
+   "sd": null,
+   "unit": "s",
+   "cond": "0.5 mL precursor + 2 mL PBS (pH 7.4) or excess water, test-tube inversion",
+   "src": "Section 2.2.1; Section 3.1"
+  },
+  {
+   "label": "SPC:GDO = 6:4",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "within seconds",
+   "sd": null,
+   "unit": "s",
+   "cond": "0.5 mL precursor + 2 mL PBS (pH 7.4) or excess water, test-tube inversion",
+   "src": "Section 2.2.1; Section 3.1"
+  },
+  {
+   "label": "SPC:GDO = 4:6",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "within seconds",
+   "sd": null,
+   "unit": "s",
+   "cond": "0.5 mL precursor + 2 mL PBS (pH 7.4) or excess water, test-tube inversion",
+   "src": "Section 2.2.1; Section 3.1"
+  },
+  {
+   "label": "SPC:GDO = 2:8",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "non-gelling",
+   "sd": null,
+   "unit": "N/A",
+   "cond": "exposure to water / PBS (pH 7.4) and s.c. injection in rats",
+   "src": "Section 3.1"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1_methylene_blue",
+   "labels": [
+    "SPC:GDO = 8:2 (MB)",
+    "SPC:GDO = 6:4 (MB)",
+    "SPC:GDO = 4:6 (MB)"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 8,
+   "sample": "0.1 g precursor solution",
+   "medium": "PBS (pH 7.4) containing 0.1% chlorobutanol",
+   "medium_ph": 7.4,
+   "volume_ml": 50,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": "10 mL withdrawn and replaced with equal volume of fresh buffer",
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": "Fig 5A",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "SPC:GDO = 8:2 (MB)",
+     "model": "first-order (best fit among zero-order, first-order, Higuchi)",
+     "params": "reported in Table S3 (Supplementary Material)",
+     "src": "Section 3.5"
+    },
+    {
+     "label": "SPC:GDO = 6:4 (MB)",
+     "model": "Higuchi (best fit for most hexagonal/cubic formulations)",
+     "params": "reported in Table S3 (Supplementary Material)",
+     "src": "Section 3.5"
+    },
+    {
+     "label": "SPC:GDO = 4:6 (MB)",
+     "model": "Higuchi (best fit for most hexagonal/cubic formulations)",
+     "params": "reported in Table S3 (Supplementary Material)",
+     "src": "Section 3.5"
+    }
+   ]
+  },
+  {
+   "test": "R2_polydatin",
+   "labels": [
+    "SPC:GDO = 8:2 (PD)",
+    "SPC:GDO = 6:4 (PD)",
+    "SPC:GDO = 4:6 (PD)"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 8,
+   "sample": "0.1 g precursor solution",
+   "medium": "PBS (pH 7.4) containing 0.1% chlorobutanol",
+   "medium_ph": 7.4,
+   "volume_ml": 50,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": "10 mL withdrawn and replaced with equal volume of fresh buffer",
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": "Fig 5B",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "SPC:GDO = 8:2 (PD)",
+     "model": "first-order (best fit among zero-order, first-order, Higuchi)",
+     "params": "reported in Table S3 (Supplementary Material)",
+     "src": "Section 3.5"
+    },
+    {
+     "label": "SPC:GDO = 6:4 (PD)",
+     "model": "Higuchi (best fit for most hexagonal/cubic formulations)",
+     "params": "reported in Table S3 (Supplementary Material)",
+     "src": "Section 3.5"
+    },
+    {
+     "label": "SPC:GDO = 4:6 (PD)",
+     "model": "Higuchi (best fit for most hexagonal/cubic formulations)",
+     "params": "reported in Table S3 (Supplementary Material)",
+     "src": "Section 3.5"
+    }
+   ]
+  },
+  {
+   "test": "R3_luteolin",
+   "labels": [
+    "SPC:GDO = 8:2 (LUT)",
+    "SPC:GDO = 6:4 (LUT)",
+    "SPC:GDO = 4:6 (LUT)"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 8,
+   "sample": "0.1 g precursor solution",
+   "medium": "PBS (pH 7.4) containing 0.1% chlorobutanol and 0.5% Tween 80",
+   "medium_ph": 7.4,
+   "volume_ml": 50,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": "10 mL withdrawn and replaced with equal volume of fresh buffer",
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": "Fig 5C",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "SPC:GDO = 8:2 (LUT)",
+     "model": "first-order (best fit among zero-order, first-order, Higuchi)",
+     "params": "reported in Table S3 (Supplementary Material)",
+     "src": "Section 3.5"
+    },
+    {
+     "label": "SPC:GDO = 6:4 (LUT)",
+     "model": "Higuchi (best fit for most hexagonal/cubic formulations)",
+     "params": "reported in Table S3 (Supplementary Material)",
+     "src": "Section 3.5"
+    },
+    {
+     "label": "SPC:GDO = 4:6 (LUT)",
+     "model": "Higuchi (best fit for most hexagonal/cubic formulations)",
+     "params": "reported in Table S3 (Supplementary Material)",
+     "src": "Section 3.5"
+    }
+   ]
+  },
+  {
+   "test": "R4_same_phase_comparison",
+   "labels": [
+    "SPC:GDO = 6:4 (MB)",
+    "SPC:GDO = 6:4 (PD)",
+    "SPC:GDO = 6:4 (LUT)"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 8,
+   "sample": "0.1 g precursor solution",
+   "medium": "PBS (pH 7.4) containing 0.5% Tween 80",
+   "medium_ph": 7.4,
+   "volume_ml": 50,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": "10 mL withdrawn and replaced with equal volume of fresh buffer",
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": "Fig 5F",
+   "points": [],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "SPC:GDO = 8:2 (MB)",
+   "is_control": false,
+   "species": "rat (Sprague Dawley, male, 6–8 weeks, 200 ± 25 g)",
+   "route": "subcutaneous (dorsal)",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Reduced Cmax and prolonged t1/2 vs solution (Table S4, not in main text)",
+   "src": "Section 2.6; Section 3.6; Fig 6A"
+  },
+  {
+   "label": "SPC:GDO = 6:4 (MB)",
+   "is_control": false,
+   "species": "rat (Sprague Dawley, male, 6–8 weeks, 200 ± 25 g)",
+   "route": "subcutaneous (dorsal)",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Reduced Cmax and prolonged t1/2 (Table S4); depot residual drug tracked (Fig 6D–E)",
+   "src": "Section 2.6; Section 3.6; Fig 6A, 6D–E"
+  },
+  {
+   "label": "SPC:GDO = 4:6 (MB)",
+   "is_control": false,
+   "species": "rat (Sprague Dawley, male, 6–8 weeks, 200 ± 25 g)",
+   "route": "subcutaneous (dorsal)",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Reduced Cmax and prolonged t1/2 vs solution (Table S4, not in main text)",
+   "src": "Section 2.6; Section 3.6; Fig 6A"
+  },
+  {
+   "label": "methylene blue solution",
+   "is_control": true,
+   "species": "rat (Sprague Dawley, male, 6–8 weeks, 200 ± 25 g)",
+   "route": "subcutaneous (dorsal)",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Rapid serum peak and decline; PK values in Table S4",
+   "src": "Section 2.6; Section 3.6; Fig 6A"
+  },
+  {
+   "label": "SPC:GDO = 8:2 (PD)",
+   "is_control": false,
+   "species": "rat (Sprague Dawley, male, 6–8 weeks, 200 ± 25 g)",
+   "route": "subcutaneous (dorsal)",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Reduced Cmax and prolonged t1/2 vs solution (Table S5, not in main text)",
+   "src": "Section 2.6; Section 3.6; Fig 6B"
+  },
+  {
+   "label": "SPC:GDO = 6:4 (PD)",
+   "is_control": false,
+   "species": "rat (Sprague Dawley, male, 6–8 weeks, 200 ± 25 g)",
+   "route": "subcutaneous (dorsal)",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Reduced Cmax and prolonged t1/2 (Table S5); depot residual drug tracked (Fig 6D–E)",
+   "src": "Section 2.6; Section 3.6; Fig 6B, 6D–E"
+  },
+  {
+   "label": "SPC:GDO = 4:6 (PD)",
+   "is_control": false,
+   "species": "rat (Sprague Dawley, male, 6–8 weeks, 200 ± 25 g)",
+   "route": "subcutaneous (dorsal)",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Reduced Cmax and prolonged t1/2 vs solution (Table S5, not in main text)",
+   "src": "Section 2.6; Section 3.6; Fig 6B"
+  },
+  {
+   "label": "polydatin solution",
+   "is_control": true,
+   "species": "rat (Sprague Dawley, male, 6–8 weeks, 200 ± 25 g)",
+   "route": "subcutaneous (dorsal)",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Rapid serum peak and decline; PK values in Table S5",
+   "src": "Section 2.6; Section 3.6; Fig 6B"
+  },
+  {
+   "label": "SPC:GDO = 8:2 (LUT)",
+   "is_control": false,
+   "species": "rat (Sprague Dawley, male, 6–8 weeks, 200 ± 25 g)",
+   "route": "subcutaneous (dorsal)",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Reduced Cmax and prolonged t1/2 vs solution (Table S6, not in main text)",
+   "src": "Section 2.6; Section 3.6; Fig 6C"
+  },
+  {
+   "label": "SPC:GDO = 6:4 (LUT)",
+   "is_control": false,
+   "species": "rat (Sprague Dawley, male, 6–8 weeks, 200 ± 25 g)",
+   "route": "subcutaneous (dorsal)",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Reduced Cmax and prolonged t1/2 (Table S6); depot residual drug tracked (Fig 6D–E)",
+   "src": "Section 2.6; Section 3.6; Fig 6C, 6D–E"
+  },
+  {
+   "label": "SPC:GDO = 4:6 (LUT)",
+   "is_control": false,
+   "species": "rat (Sprague Dawley, male, 6–8 weeks, 200 ± 25 g)",
+   "route": "subcutaneous (dorsal)",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Reduced Cmax and prolonged t1/2 vs solution (Table S6, not in main text)",
+   "src": "Section 2.6; Section 3.6; Fig 6C"
+  },
+  {
+   "label": "luteolin solution",
+   "is_control": true,
+   "species": "rat (Sprague Dawley, male, 6–8 weeks, 200 ± 25 g)",
+   "route": "subcutaneous (dorsal)",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Rapid serum peak and decline; PK values in Table S6",
+   "src": "Section 2.6; Section 3.6; Fig 6C"
+  }
+ ],
+ "digitize": [
+  "Fig 1B: viscosity vs shear rate (0.1–1000 s^-1) curves of 4 blank precursors at 25 °C",
+  "Fig 1C: water absorption (%) vs time curves of 4 blank precursors in PBS at 37 °C",
+  "Fig 1D: storage (G') and loss (G'') moduli vs frequency (0.1–100 rad/s) of 3 blank gels at 37 °C",
+  "Fig 5A: 4 release curves (methylene blue solution and 8:2, 6:4, 4:6 LLC gels); time span not in text",
+  "Fig 5B: 4 release curves (polydatin solution and 8:2, 6:4, 4:6 LLC gels); time span not in text",
+  "Fig 5C: 4 release curves (luteolin solution and 8:2, 6:4, 4:6 LLC gels); time span not in text",
+  "Fig 5F: 3 release curves (SPC:GDO = 6:4 gels with MB, PD, LUT); time span not in text",
+  "Fig 6A–C: rat serum concentration-time curves for 3 drugs (solution and LLC precursors); time span not in text",
+  "Fig 6E: residual drug vs time curves in rat s.c. depots (SPC:GDO = 6:4, 3 drugs); time span not in text"
+ ],
+ "flags": [
+  "Drug-loaded labels SPC:GDO = X:Y (MB/PD/LUT) inferred from ratio labels and drug names in Table 2 and text.",
+  "Free drug solution 24 h release (Section 3.5): methylene blue 93.2 ± 1.3%, polydatin 87.6 ± 1.0%, luteolin 42.8 ± 1.0%; solution vehicle unspecified.",
+  "Release temperature, agitation, sampling times, and total duration not stated in text; 20% medium (10/50 mL) replaced per sampling.",
+  "Release media included 0.1% chlorobutanol bacteriostat (Section 2.5) and 0.5% Tween 80 for luteolin (Fig 5C) and comparison (Fig 5F).",
+  "Dialysis bag MWCO reported as range 8–14 kDa (Section 2.1, 2.5); lower bound 8 recorded in mwco_kda.",
+  "Methylene blue salt/hydrate form unstated, but Table 1 reports MW 373.9 Da (consistent with chloride trihydrate).",
+  "Kinetic parameters (Table S3), MD compositions (Table S1), preliminary setups (Fig S5), and PK values (Tables S4–S6) only in Supplementary Material.",
+  "Table 2 reports MD-simulated drug diffusion coefficients (10^-8 cm^2/s) inside LLC matrices, not experimental release or permeation.",
+  "In SPC:GDO = 6:4, loading MB or PD shifted SAXS q lower (enlarged lattice/water channels); LUT caused minimal shift (Section 3.4)."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

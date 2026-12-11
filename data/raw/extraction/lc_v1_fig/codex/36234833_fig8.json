@@ -1,0 +1,213 @@
+{
+ "task_id": "36234833_fig8",
+ "image_size": [
+  779,
+  295
+ ],
+ "panels": [
+  {
+   "panel": "b",
+   "kind": "release",
+   "plot_bbox_px": [
+    437.5,
+    12.5,
+    773,
+    255.5
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 465.8
+     },
+     {
+      "value": 2,
+      "px": 496.2
+     },
+     {
+      "value": 4,
+      "px": 526.6
+     },
+     {
+      "value": 6,
+      "px": 557.0
+     },
+     {
+      "value": 8,
+      "px": 587.3
+     },
+     {
+      "value": 24,
+      "px": 621.4
+     },
+     {
+      "value": 48,
+      "px": 686.6
+     },
+     {
+      "value": 72,
+      "px": 751.6
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Drug Released (μg)",
+    "unit": "µg",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 240.8
+     },
+     {
+      "value": 20,
+      "px": 183.8
+     },
+     {
+      "value": 40,
+      "px": 126.7
+     },
+     {
+      "value": 60,
+      "px": 69.6
+     },
+     {
+      "value": 80,
+      "px": 12.5
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "Drug-loaded precursor solution",
+     "style": "Orange filled circles with dark outlines, joined by a thin solid gray line.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        465.8,
+        240.8
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 5.3,
+       "y_err": 1.7,
+       "px": [
+        473.5,
+        225.7
+       ]
+      },
+      {
+       "x": 1,
+       "y": 6.1,
+       "y_err": null,
+       "px": [
+        481.0,
+        223.4
+       ]
+      },
+      {
+       "x": 2,
+       "y": 12.3,
+       "y_err": null,
+       "px": [
+        496.2,
+        205.7
+       ]
+      },
+      {
+       "x": 4,
+       "y": 14.3,
+       "y_err": 4.7,
+       "px": [
+        526.6,
+        200.0
+       ]
+      },
+      {
+       "x": 6,
+       "y": 22.4,
+       "y_err": 5.5,
+       "px": [
+        557.0,
+        176.9
+       ]
+      },
+      {
+       "x": 8,
+       "y": 28.9,
+       "y_err": 7.0,
+       "px": [
+        587.3,
+        158.4
+       ]
+      },
+      {
+       "x": 24,
+       "y": 42.8,
+       "y_err": 1.2,
+       "px": [
+        621.4,
+        118.7
+       ]
+      },
+      {
+       "x": 48,
+       "y": 55.8,
+       "y_err": 2.5,
+       "px": [
+        686.6,
+        81.6
+       ]
+      },
+      {
+       "x": 72,
+       "y": 65.8,
+       "y_err": 3.0,
+       "px": [
+        751.6,
+        53.1
+       ]
+      }
+     ],
+     "note": "The formulation label comes from the supplied text for panel b. Error bars represent standard deviations from three independent experiments. At 0, 1 and 2 h, separate error-bar caps cannot be resolved. The 24 h caps nearly coincide with the marker edges."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "The time axis has a break between 8 and 24 h. Use separate linear calibrations for 0–8 h and 24–72 h."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "a",
+   "why": "Shows formulation degradation measured by weight loss over time."
+  }
+ ],
+ "flags": [],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "molecules-27-06295-g008.jpg",
+  "size": [
+   779,
+   295
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

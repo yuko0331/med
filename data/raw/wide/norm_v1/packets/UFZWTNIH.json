@@ -1,0 +1,493 @@
+{
+ "study_id": "UFZWTNIH",
+ "drug": {
+  "name": "bupivacaine",
+  "loading_raw": "R = 0.02, 0.04, or 0.06; R = mass of solubilized BUP/mass of GMO or GMO/MCT mixture",
+  "salt_form": "free base"
+ },
+ "comp_unit": "wt % in GMO/MCT lipid mixture",
+ "FORMULATIONS": [
+  {
+   "label": "1",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": null
+  },
+  {
+   "label": "2a",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.02",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "2b",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.04",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "2c",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "2d",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 7.4": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "3a",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "5 wt %"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "3b",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "10 wt %"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "3c",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "16 wt %"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "4a",
+   "comp": {
+    "GMO": 95,
+    "MCT": 5
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": null
+  },
+  {
+   "label": "4b",
+   "comp": {
+    "GMO": 95,
+    "MCT": 5
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "4c",
+   "comp": {
+    "GMO": 95,
+    "MCT": 5
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 7.4": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "4d",
+   "comp": {
+    "GMO": 90,
+    "MCT": 10
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "5a",
+   "comp": {
+    "GMO": 80,
+    "MCT": 20
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": null
+  },
+  {
+   "label": "5b_50PBS",
+   "comp": {
+    "GMO": 80,
+    "MCT": 20
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": "Printed label 5b."
+  },
+  {
+   "label": "5c",
+   "comp": {
+    "GMO": 80,
+    "MCT": 20
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "5 wt %"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "5b_10PBS",
+   "comp": {
+    "GMO": 80,
+    "MCT": 20
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "10 wt %"
+   },
+   "drug_loaded": true,
+   "note": "Printed label 5b."
+  },
+  {
+   "label": "6a",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": null
+  },
+  {
+   "label": "6b",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0.02",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "6c",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0.04",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "6d",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "1_PBS7.4",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 7.4": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": "PBS 7.4 counterpart of system 1."
+  },
+  {
+   "label": "4a_PBS7.4",
+   "comp": {
+    "GMO": 95,
+    "MCT": 5
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 7.4": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": "PBS 7.4 counterpart of system 4a."
+  },
+  {
+   "label": "5a_PBS7.4",
+   "comp": {
+    "GMO": 80,
+    "MCT": 20
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 7.4": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": "PBS 7.4 counterpart of system 5a."
+  },
+  {
+   "label": "6a_PBS7.4",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 7.4": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": "PBS 7.4 counterpart of system 6a."
+  },
+  {
+   "label": "GMO100_R0.06",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.06"
+   },
+   "drug_loaded": true,
+   "note": "Release precursor. Corresponding fully hydrated SAXS samples are 2c and 2d."
+  },
+  {
+   "label": "GMO95_MCT5_R0.06",
+   "comp": {
+    "GMO": 95,
+    "MCT": 5
+   },
+   "extra": {
+    "BUP": "R = 0.06"
+   },
+   "drug_loaded": true,
+   "note": "Release precursor. Corresponding fully hydrated SAXS samples are 4b and 4c."
+  },
+  {
+   "label": "GMO80_MCT20_R0.06",
+   "comp": {
+    "GMO": 80,
+    "MCT": 20
+   },
+   "extra": {
+    "BUP": "R = 0.06"
+   },
+   "drug_loaded": true,
+   "note": "Release precursor. Corresponding fully hydrated SAXS sample is 5b_50PBS."
+  },
+  {
+   "label": "GMO60_MCT40_R0.06",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0.06"
+   },
+   "drug_loaded": true,
+   "note": "Release precursor. Corresponding fully hydrated SAXS sample is 6d."
+  },
+  {
+   "label": "GMO100_R0.02",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.02 (mass BUP / mass lipid)"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "GMO100_R0.04",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.04 (mass BUP / mass lipid)"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "GMO60_MCT40_R0.02",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0.02 (mass BUP / mass lipid)"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "GMO60_MCT40_R0.04",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0.04 (mass BUP / mass lipid)"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "MCT100_R0",
+   "comp": {
+    "MCT": 100
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Pure MCT oil vehicle (non-LC); Kl/pH7.4 = 210 ± 7.8, Kl/pH6.0 = 13 ± 0.3 (Table 2)"
+  },
+  {
+   "label": "MCT100_R0.02",
+   "comp": {
+    "MCT": 100
+   },
+   "extra": {
+    "BUP": "R = 0.02 (mass BUP / mass lipid)"
+   },
+   "drug_loaded": true,
+   "note": "Pure MCT oil vehicle (non-LC reference)"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Rotating dialysis cell, lipid precursors at pH 6.0",
+   "labels": [
+    "GMO100_R0.06",
+    "GMO95_MCT5_R0.06",
+    "GMO80_MCT20_R0.06",
+    "GMO60_MCT40_R0.06"
+   ],
+   "sample": "1.0 mL preheated lipid precursor added to 5.0 mL donor buffer",
+   "medium": "0.14 M phosphate buffer, ionic strength 0.18 M",
+   "volume_ml": 1000,
+   "apparatus": "other",
+   "figure": "Fig 4a and 4b"
+  },
+  {
+   "test": "Rotating dialysis cell, lipid precursors at pH 7.4",
+   "labels": [
+    "GMO100_R0.06",
+    "GMO95_MCT5_R0.06"
+   ],
+   "sample": "1.0 mL preheated lipid precursor added to 5.0 mL donor buffer",
+   "medium": "0.067 M phosphate buffer, ionic strength 0.18 M",
+   "volume_ml": 1000,
+   "apparatus": "other",
+   "figure": "Fig 4a (GMO100_R0.06 only)"
+  },
+  {
+   "test": "Rotating dialysis cell, MCT oil control at pH 6.0",
+   "labels": [
+    "100 wt % MCT"
+   ],
+   "sample": "1.0 mL BUP in MCT, R = 0.02, added to 5.0 mL donor buffer",
+   "medium": "0.14 M phosphate buffer, ionic strength 0.18 M",
+   "volume_ml": 1000,
+   "apparatus": "other",
+   "figure": "Fig 4b"
+  },
+  {
+   "test": "Rotating dialysis cell, MCT oil control at pH 7.4",
+   "labels": [
+    "100 wt % MCT"
+   ],
+   "sample": "1.0 mL BUP in MCT added to 5.0 mL donor buffer",
+   "medium": "0.067 M phosphate buffer, ionic strength 0.18 M",
+   "volume_ml": 1000,
+   "apparatus": "other",
+   "figure": null
+  },
+  {
+   "test": "Rotating dialysis cell, aqueous BUP membrane transport control",
+   "labels": [
+    "Aqueous BUP solution"
+   ],
+   "sample": "5.0 mL BUP solution in PBS 6.0",
+   "medium": "0.14 M phosphate buffer, ionic strength 0.18 M",
+   "volume_ml": 1000,
+   "apparatus": "other",
+   "figure": "Fig 4a"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "100 wt % MCT",
+  "Aqueous BUP solution"
+ ],
+ "NON_PERCENT_SERIES": []
+}

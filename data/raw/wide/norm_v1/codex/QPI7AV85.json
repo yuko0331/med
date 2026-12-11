@@ -1,0 +1,252 @@
+{
+ "study_id": "QPI7AV85",
+ "formulations": [
+  {
+   "label": "GMO6_EtOH4_BUP2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 58.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 39.2,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine hydrochloride",
+     "wt_pct": 2.0,
+     "raw": "BUP 2% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "图 2A、B 的配比筛选采用图注所列的 2% 载药量。GMO 与乙醇按 6:4 分配前体总质量的 98%。"
+  },
+  {
+   "label": "GMO7_EtOH3_BUP2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 68.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 29.4,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine hydrochloride",
+     "wt_pct": 2.0,
+     "raw": "BUP 2% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "图 2A、B 中，GMO 与乙醇按 7:3 分配前体总质量的 98%。"
+  },
+  {
+   "label": "GMO8_EtOH2_BUP2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 78.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 19.6,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine hydrochloride",
+     "wt_pct": 2.0,
+     "raw": "BUP 2% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "图 2 图注指定默认处方为 GMO 与乙醇质量比 8:2、BUP 占制剂总质量 2%。"
+  },
+  {
+   "label": "GMO8_EtOH2_BUP1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 79.2,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine hydrochloride",
+     "wt_pct": 1.0,
+     "raw": "BUP 1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "图 2H 比较载药量，沿用图注的默认载体质量比 8:2。1% BUP 对应 99% 载体。"
+  },
+  {
+   "label": "BUP-ISFG",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 76.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 19.0,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine hydrochloride",
+     "wt_pct": 5.0,
+     "raw": "BUP 5% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "第 3.1 节给出全研究默认载药量 5% w/w，第 3.2 节选定 GMO 与乙醇的优化质量比 8:2。此标签对应接触水前的处方。"
+  },
+  {
+   "label": "ISFG",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 20.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体只含 GMO 和乙醇，按 8:2 质量比归一化。水化发生在前体接触水相后。"
+  },
+  {
+   "label": "BUP10_screen",
+   "state": "suspension",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine hydrochloride",
+     "wt_pct": 10.0,
+     "raw": "BUP 10% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 10.0,
+   "notes": "第 3.1 节描述该前体浑浊、外观似混悬液。GMO 与乙醇合计占 90%，该观察对应的质量比未报告。sum_wt_pct 仅计入可单独定量的 BUP。"
+  },
+  {
+   "label": "BUP-ISFG_8_2_BUP10",
+   "state": "suspension",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 72.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 18.0,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine hydrochloride",
+     "wt_pct": 10.0,
+     "raw": "BUP 10% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按输入记录明确给出的 8:2 质量比分配 90% 载体。10% 为前体中的总投药质量分数，原文未定量其中已溶解的药物。"
+  }
+ ],
+ "doses": [],
+ "flags": [
+  "原文描述 10% BUP 前体浑浊时未指明 GMO 与乙醇的质量比。BUP-ISFG_8_2_BUP10 的 8:2 来自输入记录；BUP10_screen 的配比仍未知。原文无法确认两条记录是否对应同一样品。",
+  "各体外释放试验均未报告每个容器的前体投样量或 BUP 剂量。第 2.3 节的 10 mL 指 PBS 释放介质体积，0.5 mL 和约 0.2 mL 前体分别用于凝胶化试验和吸水试验。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

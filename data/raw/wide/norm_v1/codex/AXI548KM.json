@@ -1,0 +1,162 @@
+{
+ "study_id": "AXI548KM",
+ "formulations": [
+  {
+   "label": "Monoolein vesicles (before loading)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 4.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "poloxamer 407",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 95.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "按质量计，两亲组分占分散液的 5%，其中 poloxamer 407 占 12%，monoolein 占其余 88%。水补足至 100%。"
+  },
+  {
+   "label": "Monoolein cubic particles (before loading)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 4.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "poloxamer 407",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 95.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "取同一均质分散液的一部分，经高压蒸汽加热形成立方相颗粒。按原投料组成计算，两亲组分占 5%，其中 poloxamer 407 占 12%，其余为 monoolein。水补足至 100%。"
+  },
+  {
+   "label": "Monoolein vesicles",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 4.23,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "poloxamer 407",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.58,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 91.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "methanol",
+     "canonical": "other:methanol",
+     "class": "solvent",
+     "wt_pct": 3.76,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "5,10,15,20-tetrakis (4-hydroxyphenyl)-21H, 23H-porphine (porphyrin)",
+     "wt_pct": 0.05,
+     "raw": "500 µl of a porphyrin stock solution in methanol (10 mg/ml) to 10 ml of the monoolein dispersions",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "假设载药前水性分散液密度为 1.00 g/mL，甲醇储备液密度近似取 0.792 g/mL。10 mL 分散液含 monoolein 0.440 g、poloxamer 407 0.060 g 和水 9.500 g。加入的 0.500 mL 储备液约重 0.396 g，其中卟啉 0.005 g、甲醇 0.391 g。按甲醇保留计算，整批总质量约为 10.396 g。"
+  },
+  {
+   "label": "Monoolein cubic particles",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 4.23,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "poloxamer 407",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.58,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 91.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "methanol",
+     "canonical": "other:methanol",
+     "class": "solvent",
+     "wt_pct": 3.76,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "5,10,15,20-tetrakis (4-hydroxyphenyl)-21H, 23H-porphine (porphyrin)",
+     "wt_pct": 0.05,
+     "raw": "500 µl of a porphyrin stock solution in methanol (10 mg/ml) to 10 ml of the monoolein dispersions",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "立方相颗粒在载药前经热处理。假设载药前分散液密度为 1.00 g/mL，甲醇储备液密度近似取 0.792 g/mL。向 10.000 g 分散液加入约 0.396 g 储备液，其中卟啉 0.005 g、甲醇 0.391 g。按甲醇保留计算，整批总质量约为 10.396 g。"
+  }
+ ],
+ "doses": [],
+ "flags": [
+  "图 3–6 均以卟啉转移百分比报告结果。每批载药使用 5 mg 卟啉，但各试验均未报告每管加入的供体分散液质量或体积，因此无法确定每管剂量。600 µL 是受体 MLV 的体积，12 µL 是流式检测时从转移混合液中取出的体积。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

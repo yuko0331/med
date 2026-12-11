@@ -1,0 +1,1206 @@
+{
+ "study_id": "UFZWTNIH",
+ "formulations": [
+  {
+   "label": "1",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 50.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。无药，充分水化后形成 Pn3m 立方相。"
+  },
+  {
+   "label": "2a",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 49.02,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 0.98,
+     "raw": "R = 0.02",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。Pn3m 立方相。每 50 g 非水组分含 50 × 0.02 / 1.02 g BUP。"
+  },
+  {
+   "label": "2b",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 48.08,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 1.92,
+     "raw": "R = 0.04",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。充分水化的 Pn3m 立方相。"
+  },
+  {
+   "label": "2c",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 47.17,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 2.83,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。充分水化后 Pn3m 与反六方相 H2 共存。"
+  },
+  {
+   "label": "2d",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 47.17,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 7.4",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 2.83,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。pH 7.4 下充分水化后形成 H2 相。"
+  },
+  {
+   "label": "3a",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 89.62,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 5.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 5.38,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。含 5 wt% PBS 的单相反胶束体系（L2），按 SAXS 实测样品组成计。"
+  },
+  {
+   "label": "3b",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 84.91,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 5.09,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。含 10 wt% PBS 的单相反胶束体系（L2）。"
+  },
+  {
+   "label": "3c",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 79.25,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 16.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 4.75,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。含 16 wt% PBS 时形成 H2 相。"
+  },
+  {
+   "label": "4a",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 47.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 2.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。无药 H2 相，脂质混合物占总质量的 50%。"
+  },
+  {
+   "label": "4b",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 44.81,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 2.36,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 2.83,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。H2 相。每 100 g 样品含 50 / 1.06 g 脂质，其中 GMO 占 95%，MCT 占 5%。"
+  },
+  {
+   "label": "4c",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 44.81,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 2.36,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 7.4",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 2.83,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。pH 7.4 下充分水化的 H2 相。"
+  },
+  {
+   "label": "4d",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 42.45,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 4.72,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 2.83,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。H2 相，MCT 占脂质混合物的 10%。"
+  },
+  {
+   "label": "5a",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 40.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 10.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。无药反相微乳（L2），组成包含加入的全部 PBS。"
+  },
+  {
+   "label": "5b_50PBS",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 37.74,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 9.43,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 2.83,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1 中印为 5b，含 50 wt% PBS，L2 相的特征间距为 4.07 nm。"
+  },
+  {
+   "label": "5c",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 71.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 17.92,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 5.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 5.38,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。含 5 wt% PBS 的 L2 相。"
+  },
+  {
+   "label": "5b_10PBS",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 67.92,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 16.98,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 5.09,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "表1 中也印为 5b，含 10 wt% PBS，L2 相的特征间距为 4.00 nm。各组分独立舍入后合计为 99.99 wt%。"
+  },
+  {
+   "label": "6a",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 30.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 20.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。无药 L2 反相微乳。"
+  },
+  {
+   "label": "6b",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 29.41,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 19.61,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 0.98,
+     "raw": "R = 0.02",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。充分水化的 L2 反相微乳，脂质中 MCT 占 40%。"
+  },
+  {
+   "label": "6c",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 28.85,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 19.23,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 1.92,
+     "raw": "R = 0.04",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。充分水化的 L2 反相微乳，脂质中 MCT 占 40%。"
+  },
+  {
+   "label": "6d",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 28.3,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 18.87,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 2.83,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1。充分水化的 L2 反相微乳，脂质中 MCT 占 40%。"
+  },
+  {
+   "label": "1_PBS7.4",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 50.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 7.4",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表1 脚注 a、b。体系 1 的 PBS 7.4 对应样品，形成 Pn3m 相。"
+  },
+  {
+   "label": "4a_PBS7.4",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 47.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 2.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 7.4",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表1 脚注 a、b。体系 4a 的 PBS 7.4 对应样品，形成 H2 相。"
+  },
+  {
+   "label": "5a_PBS7.4",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 40.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 10.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 7.4",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表1 脚注 a、b。体系 5a 的 PBS 7.4 对应样品，形成 L2 相。"
+  },
+  {
+   "label": "6a_PBS7.4",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 30.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 20.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS 7.4",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表1 脚注 a、b。体系 6a 的 PBS 7.4 对应样品，形成 L2 相。"
+  },
+  {
+   "label": "GMO100_R0.06",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 94.34,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 5.66,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "释放用无水前体。每 100 g GMO 溶入 6 g BUP，前体总质量为 106 g。"
+  },
+  {
+   "label": "GMO95_MCT5_R0.06",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 89.62,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 4.72,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 5.66,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "释放用无水前体。95 g GMO、5 g MCT 和 6 g BUP 共 106 g。"
+  },
+  {
+   "label": "GMO80_MCT20_R0.06",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.47,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 18.87,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 5.66,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "释放用无水前体。80 g GMO、20 g MCT 和 6 g BUP 共 106 g。"
+  },
+  {
+   "label": "GMO60_MCT40_R0.06",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 56.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 37.74,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 5.66,
+     "raw": "R = 0.06",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "释放用无水前体。60 g GMO、40 g MCT 和 6 g BUP 共 106 g。"
+  },
+  {
+   "label": "GMO100_R0.02",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 98.04,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 1.96,
+     "raw": "R = 0.02 (mass BUP / mass lipid)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "体系 2a 加入 PBS 前的脂质药液，每 100 g GMO 含 2 g BUP。"
+  },
+  {
+   "label": "GMO100_R0.04",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 96.15,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 3.85,
+     "raw": "R = 0.04 (mass BUP / mass lipid)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "体系 2b 加入 PBS 前的脂质药液，每 100 g GMO 含 4 g BUP。"
+  },
+  {
+   "label": "GMO60_MCT40_R0.02",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 58.82,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 39.22,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 1.96,
+     "raw": "R = 0.02 (mass BUP / mass lipid)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "体系 6b 加入 PBS 前的脂质药液，60 g GMO、40 g MCT 和 2 g BUP 共 102 g。"
+  },
+  {
+   "label": "GMO60_MCT40_R0.04",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 57.69,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 38.46,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 3.85,
+     "raw": "R = 0.04 (mass BUP / mass lipid)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "体系 6c 加入 PBS 前的脂质药液，60 g GMO、40 g MCT 和 4 g BUP 共 104 g。"
+  },
+  {
+   "label": "MCT100_R0",
+   "state": "other",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 100.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "纯 MCT 油载体。分配实验中的含药水相单独配制。"
+  },
+  {
+   "label": "MCT100_R0.02",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 98.04,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 1.96,
+     "raw": "R = 0.02 (mass BUP / mass lipid)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "BUP 的 MCT 油溶液。100 g MCT 与 2 g BUP 共 102 g。"
+  },
+  {
+   "label": "100 wt % MCT",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 98.04,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": 1.96,
+     "raw": "100 wt % MCT (R = 0.02)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "图4b 的 pH 6.0 油对照。标签中的 100 wt% 指脂质部分全部为 MCT。该配方与 MCT100_R0.02 相同。表2 中 pH 7.4 油对照的载药比未单独注明。"
+  },
+  {
+   "label": "Aqueous BUP solution",
+   "state": "solution",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PBS 6.0",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine",
+     "wt_pct": null,
+     "raw": "5.0 mL buffer solution (PBS 6.0) of BUP",
+     "how": "inferred_from_text"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "膜转运对照仅给出溶液体积和缓冲液 pH。缺少 BUP 浓度或质量，药物和 PBS 的质量分数均无法确定。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Rotating dialysis cell, lipid precursors at pH 6.0",
+   "label": "GMO100_R0.06",
+   "dose_mg": 53.39,
+   "sample_amount": "1.0 mL preheated lipid precursor added to 5.0 mL donor buffer",
+   "area_cm2": 22.0,
+   "how": "按理想体积加和估算。以 1 g 脂质为基准，1.0 mL × 60 mg / (1.00/0.94 + 0.06/1.00) mL。",
+   "evidence": "1.0 mL of the lipid preformulation of BUP added to 5.0 mL buffer"
+  },
+  {
+   "test": "Rotating dialysis cell, lipid precursors at pH 6.0",
+   "label": "GMO95_MCT5_R0.06",
+   "dose_mg": 53.42,
+   "sample_amount": "1.0 mL preheated lipid precursor added to 5.0 mL donor buffer",
+   "area_cm2": 22.0,
+   "how": "按理想体积加和估算。1.0 mL × 60 mg / (0.95/0.94 + 0.05/0.95 + 0.06/1.00) mL。",
+   "evidence": "5 wt % MCT (R = 0.06)"
+  },
+  {
+   "test": "Rotating dialysis cell, lipid precursors at pH 6.0",
+   "label": "GMO80_MCT20_R0.06",
+   "dose_mg": 53.5,
+   "sample_amount": "1.0 mL preheated lipid precursor added to 5.0 mL donor buffer",
+   "area_cm2": 22.0,
+   "how": "按理想体积加和估算。1.0 mL × 60 mg / (0.80/0.94 + 0.20/0.95 + 0.06/1.00) mL。",
+   "evidence": "20 wt % MCT (R = 0.06)"
+  },
+  {
+   "test": "Rotating dialysis cell, lipid precursors at pH 6.0",
+   "label": "GMO60_MCT40_R0.06",
+   "dose_mg": 53.6,
+   "sample_amount": "1.0 mL preheated lipid precursor added to 5.0 mL donor buffer",
+   "area_cm2": 22.0,
+   "how": "按理想体积加和估算。1.0 mL × 60 mg / (0.60/0.94 + 0.40/0.95 + 0.06/1.00) mL。",
+   "evidence": "40 wt % MCT (R = 0.06)"
+  },
+  {
+   "test": "Rotating dialysis cell, lipid precursors at pH 7.4",
+   "label": "GMO100_R0.06",
+   "dose_mg": 53.39,
+   "sample_amount": "1.0 mL preheated lipid precursor added to 5.0 mL donor buffer",
+   "area_cm2": 22.0,
+   "how": "按理想体积加和估算。1.0 mL × 60 mg / (1.00/0.94 + 0.06/1.00) mL。",
+   "evidence": "GMO-based formulations (R = 0.06) at pH 6.0 (red triangles) and 7.4 (blue diamonds)"
+  },
+  {
+   "test": "Rotating dialysis cell, lipid precursors at pH 7.4",
+   "label": "GMO95_MCT5_R0.06",
+   "dose_mg": 53.42,
+   "sample_amount": "1.0 mL preheated lipid precursor added to 5.0 mL donor buffer",
+   "area_cm2": 22.0,
+   "how": "按给定释放记录的 R = 0.06 和表2 的 5% MCT 脂质配比估算。1.0 mL × 60 mg / (0.95/0.94 + 0.05/0.95 + 0.06/1.00) mL。",
+   "evidence": "1.0 mL of the lipid preformulation of BUP added to 5.0 mL buffer (PBS 6.0 or PBS 7.4)"
+  },
+  {
+   "test": "Rotating dialysis cell, MCT oil control at pH 6.0",
+   "label": "100 wt % MCT",
+   "dose_mg": 18.65,
+   "sample_amount": "1.0 mL BUP in MCT, R = 0.02, added to 5.0 mL donor buffer",
+   "area_cm2": 22.0,
+   "how": "按理想体积加和估算。1.0 mL × 20 mg / (1.00/0.95 + 0.02/1.00) mL。",
+   "evidence": "100 wt % MCT (R = 0.02)"
+  },
+  {
+   "test": "Rotating dialysis cell, MCT oil control at pH 7.4",
+   "label": "100 wt % MCT",
+   "dose_mg": null,
+   "sample_amount": "1.0 mL BUP in MCT added to 5.0 mL donor buffer",
+   "area_cm2": 22.0,
+   "how": "表2 给出该条件的释放速率常数，未给出载药比。图4b 的 R = 0.02 明确对应 pH 6.0。",
+   "evidence": "100        210 (7.8)        13 (0.3)        0.027 (0.001)        0.27 (0.003)"
+  },
+  {
+   "test": "Rotating dialysis cell, aqueous BUP membrane transport control",
+   "label": "Aqueous BUP solution",
+   "dose_mg": null,
+   "sample_amount": "5.0 mL BUP solution in PBS 6.0",
+   "area_cm2": 22.0,
+   "how": "给出了 5.0 mL 供体溶液体积，缺少将该体积换算成 BUP 质量所需的浓度。",
+   "evidence": "the dialysis cell contained 5.0 mL buffer solution (PBS 6.0) of BUP"
+  }
+ ],
+ "flags": [
+  "所有 BUP 质量均按投料的布比卡因游离碱计。GMO 按原文所用商品原料 Myverol 18−99K 的总质量计，其中单油酸甘油酯约占 60%。",
+  "表1 的 PBS wt% 以整个 SAXS 样品为分母，包含加入的全部缓冲液。若 PBS 含量为 P wt%，则每 100 g 样品含 (100−P)/(1+R) g 脂质和 R×(100−P)/(1+R) g BUP。充分水化样品的数值描述整体投料组成，单独分离出的介相含水量未知。",
+  "释放前体的质量百分数直接由称量比得到。每池剂量使用 1.0 mL 含药前体的理想混合密度估算，GMO、MCT 和 BUP 的密度分别取 0.94、0.95 和 1.00 g/mL，BUP 使用题定缺省值。原文未实测前体密度或报告每池药物质量。",
+  "22 cm² 为图1所给的透析膜面积。脂质制剂与供体缓冲液之间的接触面积在试验中可变。供体的 5.0 mL PBS 和受体的 1000 mL 介质均单独计量。",
+  "pH 7.4 的 5% MCT 前体和纯 MCT 油对照在表2中有释放速率常数。前者的 R = 0.06 取自给定释放标签，后者缺少该 pH 条件专属的载药比。",
+  "约 1 mM BUP 属于脂质分配实验。水溶液膜转运对照的 BUP 浓度未报告。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1+prompt_norm_v1b_addendum.md"
+}

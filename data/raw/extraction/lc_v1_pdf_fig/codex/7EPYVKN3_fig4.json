@@ -1,0 +1,292 @@
+{
+ "task_id": "7EPYVKN3_fig4",
+ "image_size": [
+  680,
+  676
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    101,
+    42.5,
+    638,
+    572.5
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 101
+     },
+     {
+      "value": 4,
+      "px": 191.5
+     },
+     {
+      "value": 8,
+      "px": 280.5
+     },
+     {
+      "value": 12,
+      "px": 369.5
+     },
+     {
+      "value": 16,
+      "px": 459
+     },
+     {
+      "value": 20,
+      "px": 549
+     },
+     {
+      "value": 24,
+      "px": 638
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "% cumulative LYZ released",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 572.5
+     },
+     {
+      "value": 5,
+      "px": 440
+     },
+     {
+      "value": 10,
+      "px": 307
+     },
+     {
+      "value": 15,
+      "px": 175.5
+     },
+     {
+      "value": 20,
+      "px": 42.5
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "LCSE",
+     "label": "LYZ loaded LCSE-PBS",
+     "style": "Filled black circles with a black dashed curve.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        101,
+        572.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 1.34,
+       "y_err": null,
+       "px": [
+        123.5,
+        537
+       ]
+      },
+      {
+       "x": 2,
+       "y": 2.04,
+       "y_err": null,
+       "px": [
+        146,
+        518.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 4.21,
+       "y_err": 0.23,
+       "px": [
+        191.5,
+        461
+       ]
+      },
+      {
+       "x": 6,
+       "y": 4.6,
+       "y_err": 0.25,
+       "px": [
+        236,
+        450.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 5.11,
+       "y_err": 0.26,
+       "px": [
+        280,
+        437
+       ]
+      },
+      {
+       "x": 24,
+       "y": 12,
+       "y_err": 0.62,
+       "px": [
+        637.5,
+        254.5
+       ]
+      }
+     ],
+     "note": "The zero-time position is shared. At 1 and 2 h, error-bar caps cannot be distinguished from the filled markers."
+    },
+    {
+     "legend": "Agar",
+     "label": "Agar gel",
+     "style": "Open black circles with a black dashed curve.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        101,
+        572.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 2.28,
+       "y_err": null,
+       "px": [
+        123.5,
+        512
+       ]
+      },
+      {
+       "x": 2,
+       "y": 3.66,
+       "y_err": 0.18,
+       "px": [
+        146,
+        475.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 7.17,
+       "y_err": 0.36,
+       "px": [
+        191.5,
+        382.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 8.66,
+       "y_err": 0.45,
+       "px": [
+        236,
+        343
+       ]
+      },
+      {
+       "x": 8,
+       "y": 8.87,
+       "y_err": 0.45,
+       "px": [
+        280,
+        337.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 18.19,
+       "y_err": 0.92,
+       "px": [
+        637.5,
+        90.5
+       ]
+      }
+     ],
+     "note": "The zero-time position is shared. The error-bar estimate at 2 h is uncertain because the caps overlap the circle."
+    },
+    {
+     "legend": "Lamellar phase",
+     "label": null,
+     "style": "Open black squares with a black dashed curve.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        101,
+        572.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 0.4,
+       "y_err": null,
+       "px": [
+        146.5,
+        562
+       ]
+      },
+      {
+       "x": 6,
+       "y": 1.98,
+       "y_err": null,
+       "px": [
+        236.5,
+        520
+       ]
+      },
+      {
+       "x": 24,
+       "y": 1.77,
+       "y_err": null,
+       "px": [
+        638,
+        525.5
+       ]
+      }
+     ],
+     "note": "The zero-time square overlaps the axes and the other series. The supplied caption and text do not explicitly identify the formulation represented by the squares."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "All three dashed curves meet at the origin, where individual marker centres cannot be resolved. Subsequent values were read at the marker centres, including where the curves diverge from them."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "7EPYVKN3_fig4.png",
+  "size": [
+   680,
+   676
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

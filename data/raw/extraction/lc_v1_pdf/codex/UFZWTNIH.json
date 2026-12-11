@@ -1,0 +1,905 @@
+{
+ "pmid": "22247936",
+ "pmcid": null,
+ "doi": "10.1021/la203577v",
+ "year": 2012,
+ "journal": "Langmuir",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable lipid precursors formed bulk cubic, hexagonal, or inverse microemulsion depots upon exposure to phosphate buffer."
+ },
+ "system": "Myverol 18−99K (GMO), medium chain triglycerides (MCT), bupivacaine (BUP), and phosphate buffer (PBS)",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "bupivacaine",
+   "salt_form": "free base",
+   "loading_raw": "R = 0.02, 0.04, or 0.06; R = mass of solubilized BUP/mass of GMO or GMO/MCT mixture",
+   "src": "Section 2, Materials and Preparation; Table 1; Fig 4 caption"
+  }
+ ],
+ "comp_unit": "wt % in GMO/MCT lipid mixture",
+ "formulations": [
+  {
+   "label": "1",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "2a",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.02",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "2b",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.04",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "2c",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "2d",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 7.4": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "3a",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "5 wt %"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "3b",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "10 wt %"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "3c",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "16 wt %"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "4a",
+   "comp": {
+    "GMO": 95,
+    "MCT": 5
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "4b",
+   "comp": {
+    "GMO": 95,
+    "MCT": 5
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "4c",
+   "comp": {
+    "GMO": 95,
+    "MCT": 5
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 7.4": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "4d",
+   "comp": {
+    "GMO": 90,
+    "MCT": 10
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "5a",
+   "comp": {
+    "GMO": 80,
+    "MCT": 20
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "5b_50PBS",
+   "comp": {
+    "GMO": 80,
+    "MCT": 20
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": "Printed label 5b.",
+   "src": "Table 1"
+  },
+  {
+   "label": "5c",
+   "comp": {
+    "GMO": 80,
+    "MCT": 20
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "5 wt %"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "5b_10PBS",
+   "comp": {
+    "GMO": 80,
+    "MCT": 20
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "10 wt %"
+   },
+   "drug_loaded": true,
+   "note": "Printed label 5b.",
+   "src": "Table 1"
+  },
+  {
+   "label": "6a",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "6b",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0.02",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "6c",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0.04",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "6d",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0.06",
+    "PBS 6.0": "50 wt %"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "1_PBS7.4",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 7.4": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": "PBS 7.4 counterpart of system 1.",
+   "src": "Table 1, footnotes a and b"
+  },
+  {
+   "label": "4a_PBS7.4",
+   "comp": {
+    "GMO": 95,
+    "MCT": 5
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 7.4": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": "PBS 7.4 counterpart of system 4a.",
+   "src": "Table 1, footnotes a and b; Fig 3a caption"
+  },
+  {
+   "label": "5a_PBS7.4",
+   "comp": {
+    "GMO": 80,
+    "MCT": 20
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 7.4": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": "PBS 7.4 counterpart of system 5a.",
+   "src": "Table 1, footnotes a and b"
+  },
+  {
+   "label": "6a_PBS7.4",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0",
+    "PBS 7.4": "50 wt %"
+   },
+   "drug_loaded": false,
+   "note": "PBS 7.4 counterpart of system 6a.",
+   "src": "Table 1, footnotes a and b"
+  },
+  {
+   "label": "GMO100_R0.06",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.06"
+   },
+   "drug_loaded": true,
+   "note": "Release precursor. Corresponding fully hydrated SAXS samples are 2c and 2d.",
+   "src": "Section 3.2; Fig 4 caption; Table 1"
+  },
+  {
+   "label": "GMO95_MCT5_R0.06",
+   "comp": {
+    "GMO": 95,
+    "MCT": 5
+   },
+   "extra": {
+    "BUP": "R = 0.06"
+   },
+   "drug_loaded": true,
+   "note": "Release precursor. Corresponding fully hydrated SAXS samples are 4b and 4c.",
+   "src": "Section 3.2; Fig 4b caption; Tables 1 and 2"
+  },
+  {
+   "label": "GMO80_MCT20_R0.06",
+   "comp": {
+    "GMO": 80,
+    "MCT": 20
+   },
+   "extra": {
+    "BUP": "R = 0.06"
+   },
+   "drug_loaded": true,
+   "note": "Release precursor. Corresponding fully hydrated SAXS sample is 5b_50PBS.",
+   "src": "Section 3.2; Fig 4b caption; Table 1"
+  },
+  {
+   "label": "GMO60_MCT40_R0.06",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0.06"
+   },
+   "drug_loaded": true,
+   "note": "Release precursor. Corresponding fully hydrated SAXS sample is 6d.",
+   "src": "Section 3.2; Fig 4b caption; Table 1"
+  }
+ ],
+ "phase": [
+  {
+   "label": "1",
+   "state": "fully hydrated, 50 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 8.4,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "2a",
+   "state": "fully hydrated, 50 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 8.27,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "2b",
+   "state": "fully hydrated, 50 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 8.01,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "2c",
+   "state": "fully hydrated, 50 wt % PBS 6.0; Pn3m lattice",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m+H2",
+   "spacing_value": 7.92,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Pn3m component"
+  },
+  {
+   "label": "2c",
+   "state": "fully hydrated, 50 wt % PBS 6.0; H2 lattice",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m+H2",
+   "spacing_value": 5.75,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, H2 component"
+  },
+  {
+   "label": "2d",
+   "state": "fully hydrated, 50 wt % PBS 7.4",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.61,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "3a",
+   "state": "5 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 3.38,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "3b",
+   "state": "10 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 3.74,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "3c",
+   "state": "16 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.11,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "4a",
+   "state": "fully hydrated, 50 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 5.85,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "4b",
+   "state": "fully hydrated, 50 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.52,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "4c",
+   "state": "fully hydrated, 50 wt % PBS 7.4",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.31,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "4d",
+   "state": "fully hydrated, 50 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.11,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "5a",
+   "state": "fully hydrated, 50 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": 4.63,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "5b_50PBS",
+   "state": "fully hydrated, 50 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 4.07,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "5c",
+   "state": "5 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 3.46,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "5b_10PBS",
+   "state": "10 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 4.0,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "6a",
+   "state": "fully hydrated, 50 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": 4.16,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "6b",
+   "state": "fully hydrated, 50 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 4.03,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "6c",
+   "state": "fully hydrated, 50 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 3.91,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "6d",
+   "state": "fully hydrated, 50 wt % PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 3.69,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "1_PBS7.4",
+   "state": "fully hydrated, 50 wt % PBS 7.4",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1, footnote a; Section 3.1"
+  },
+  {
+   "label": "4a_PBS7.4",
+   "state": "fully hydrated, 50 wt % PBS 7.4",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1, footnote a; Fig 3a caption"
+  },
+  {
+   "label": "5a_PBS7.4",
+   "state": "fully hydrated, 50 wt % PBS 7.4",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1, footnote a; Section 3.1"
+  },
+  {
+   "label": "6a_PBS7.4",
+   "state": "fully hydrated, 50 wt % PBS 7.4",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1, footnote a; Section 3.1"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "Rotating dialysis cell, lipid precursors at pH 6.0",
+   "labels": [
+    "GMO100_R0.06",
+    "GMO95_MCT5_R0.06",
+    "GMO80_MCT20_R0.06",
+    "GMO60_MCT40_R0.06"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "1.0 mL preheated lipid precursor added to 5.0 mL donor buffer",
+   "medium": "0.14 M phosphate buffer, ionic strength 0.18 M",
+   "medium_ph": 6.0,
+   "volume_ml": 1000,
+   "temp_c": 37,
+   "agitation": "50 rpm",
+   "replacement": null,
+   "duration_raw": "until equilibrium or more than 60% of BUP was released",
+   "sampling_raw": "1.5 mL from acceptor at appropriate time intervals",
+   "figure": "Fig 4a and 4b",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "GMO100_R0.06",
+     "model": "apparent first-order approach to equilibrium",
+     "params": "k = 0.093 ± 0.011 h−1; t1/2 = 7.5 h",
+     "src": "Table 2; Section 3.2"
+    },
+    {
+     "label": "GMO95_MCT5_R0.06",
+     "model": "apparent first-order approach to equilibrium",
+     "params": "k = 0.13 ± 0.01 h−1",
+     "src": "Table 2; Fig 4b caption"
+    },
+    {
+     "label": "GMO80_MCT20_R0.06",
+     "model": "apparent first-order approach to equilibrium",
+     "params": "k = 0.17 ± 0.01 h−1",
+     "src": "Table 2; Fig 4b caption"
+    },
+    {
+     "label": "GMO60_MCT40_R0.06",
+     "model": "apparent first-order approach to equilibrium",
+     "params": "k = 0.19 ± 0.01 h−1",
+     "src": "Table 2; Fig 4b caption"
+    }
+   ],
+   "src": "Section 2, Materials and In Vitro Release Experiments; Fig 1 caption; Fig 4 caption; Table 2"
+  },
+  {
+   "test": "Rotating dialysis cell, lipid precursors at pH 7.4",
+   "labels": [
+    "GMO100_R0.06",
+    "GMO95_MCT5_R0.06"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "1.0 mL preheated lipid precursor added to 5.0 mL donor buffer",
+   "medium": "0.067 M phosphate buffer, ionic strength 0.18 M",
+   "medium_ph": 7.4,
+   "volume_ml": 1000,
+   "temp_c": 37,
+   "agitation": "50 rpm",
+   "replacement": null,
+   "duration_raw": "until equilibrium or more than 60% of BUP was released",
+   "sampling_raw": "1.5 mL from acceptor at appropriate time intervals",
+   "figure": "Fig 4a (GMO100_R0.06 only)",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "GMO100_R0.06",
+     "model": "apparent first-order approach to equilibrium",
+     "params": "k = 0.028 ± 0.014 h−1; t1/2 = 25 h",
+     "src": "Table 2; Section 3.2"
+    },
+    {
+     "label": "GMO95_MCT5_R0.06",
+     "model": "apparent first-order approach to equilibrium",
+     "params": "k = 0.022 ± 0.001 h−1",
+     "src": "Table 2"
+    }
+   ],
+   "src": "Section 2, Materials and In Vitro Release Experiments; Fig 1 caption; Fig 4a caption; Table 2"
+  },
+  {
+   "test": "Rotating dialysis cell, MCT oil control at pH 6.0",
+   "labels": [
+    "100 wt % MCT"
+   ],
+   "is_control": true,
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "1.0 mL BUP in MCT, R = 0.02, added to 5.0 mL donor buffer",
+   "medium": "0.14 M phosphate buffer, ionic strength 0.18 M",
+   "medium_ph": 6.0,
+   "volume_ml": 1000,
+   "temp_c": 37,
+   "agitation": "50 rpm",
+   "replacement": null,
+   "duration_raw": "until equilibrium or more than 60% of BUP was released",
+   "sampling_raw": "1.5 mL from acceptor at appropriate time intervals",
+   "figure": "Fig 4b",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "100 wt % MCT",
+     "model": "apparent first-order approach to equilibrium",
+     "params": "k = 0.27 ± 0.003 h−1",
+     "src": "Table 2; Fig 4b caption"
+    }
+   ],
+   "src": "Section 2, Materials and In Vitro Release Experiments; Fig 4b caption; Table 2"
+  },
+  {
+   "test": "Rotating dialysis cell, MCT oil control at pH 7.4",
+   "labels": [
+    "100 wt % MCT"
+   ],
+   "is_control": true,
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "1.0 mL BUP in MCT added to 5.0 mL donor buffer",
+   "medium": "0.067 M phosphate buffer, ionic strength 0.18 M",
+   "medium_ph": 7.4,
+   "volume_ml": 1000,
+   "temp_c": 37,
+   "agitation": "50 rpm",
+   "replacement": null,
+   "duration_raw": "until equilibrium or more than 60% of BUP was released",
+   "sampling_raw": "1.5 mL from acceptor at appropriate time intervals",
+   "figure": null,
+   "points": [],
+   "kinetics": [
+    {
+     "label": "100 wt % MCT",
+     "model": "apparent first-order approach to equilibrium",
+     "params": "k = 0.027 ± 0.001 h−1",
+     "src": "Table 2"
+    }
+   ],
+   "src": "Section 2, Materials and In Vitro Release Experiments; Table 2"
+  },
+  {
+   "test": "Rotating dialysis cell, aqueous BUP membrane transport control",
+   "labels": [
+    "Aqueous BUP solution"
+   ],
+   "is_control": true,
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "5.0 mL BUP solution in PBS 6.0",
+   "medium": "0.14 M phosphate buffer, ionic strength 0.18 M",
+   "medium_ph": 6.0,
+   "volume_ml": 1000,
+   "temp_c": 37,
+   "agitation": "50 rpm",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "1.5 mL from acceptor at appropriate time intervals",
+   "figure": "Fig 4a",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "Aqueous BUP solution",
+     "model": "first-order membrane transport under sink conditions",
+     "params": "k = 1.01 h−1, S.D. = 0.04, n = 3",
+     "src": "Section 3.2; Fig 4a caption"
+    }
+   ],
+   "src": "Section 2, Materials and In Vitro Release Experiments; Section 3.2; Fig 4a caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 4a: 3 release curves, GMO at pH 6.0 and 7.4 plus aqueous BUP at pH 6.0. Time span unspecified.",
+  "Fig 4b: 5 release curves at pH 6.0 for 100, 40, 20, 5, and 0 wt % MCT. Time span unspecified."
+ ],
+ "flags": [
+  "Table 1 prints 5b twice. Label suffixes distinguish 50 wt % and 10 wt % PBS.",
+  "Table 1 footnote a reports identical blank phases in PBS 7.4. Separate numerical spacings are not tabulated.",
+  "Fig 3c–d caption assigns L2 to 95/5 and H2 to 80/20, conflicting with Table 1 and Section 3.1. Phase entries follow Table 1.",
+  "Section 2: SAXS samples equilibrated at 37 °C for 1−2 weeks. Release used lipid stocks hydrated directly inside the rotating dialysis cell.",
+  "Section 2: membrane cutoff was 12−14 kDa, membrane area 22 cm2, and release temperature 37 ± 0.5 °C.",
+  "Section 3.2: M∞ denotes fitted equilibrium release. The reported half-times do not establish 50% release of the loaded dose.",
+  "Section 3.2: apparent first-order fits had R2 > 0.98. Acceptor appearance includes depot release and dialysis membrane transit.",
+  "Table 2 omits R. The 5 wt % MCT release precursor at pH 7.4 was matched using Table 1 and Fig 4b.",
+  "Fig 4b specifies R = 0.02 for pure MCT at pH 6.0. Table 2 does not specify its loading at pH 7.4.",
+  "Table 2: Kl/pH 6.0 at 0, 5, 20, 40, 100 wt % MCT respectively: 21 (0.3), 19 (0.7), 21 (0.5), 18 (0.1), 13 (0.3).",
+  "Table 2: Kl/pH 7.4 at 0, 5, 20, 40, 100 wt % MCT respectively: 212 (3.6), 214 (4.0), n.d., n.d., 210 (7.8).",
+  "Table 2: partition coefficient parentheses and release rate uncertainties denote S.D.; n = 3−9.",
+  "Section 3.3 describes viscous cubic and hexagonal phases and low-viscosity microemulsions qualitatively. Section 3.2 attributes the approximate formation time to prior work."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

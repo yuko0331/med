@@ -1,0 +1,434 @@
+{
+ "study_id": "P6PFEHVT",
+ "drug": {
+  "name": "¹⁴C-glucose; Allura Red AC; FITC-dextran 4 (FD-4); FITC-dextran 20 (FD-20); FITC-dextran 70 (FD-70)",
+  "loading_raw": "15.0 mg/mL in aqueous solution for release. Precursors used 167 mg/mL glucose solution with 1 µCi radiolabel mixed with unlabeled glucose.; 15.0 mg/mL in PBS before incorporation; 15.0 mg/mL in PBS before incorporation; 15.0 mg/mL in PBS before incorporation; 15.0 mg/mL in PBS before incorporation",
+  "salt_form": "disodium salt"
+ },
+ "comp_unit": "% of formulation; precursors explicitly % (w/w). Lipid-blend percentages and aqueous drug concentrations are recorded separately.",
+ "FORMULATIONS": [
+  {
+   "label": "QII GMO glucose",
+   "comp": {
+    "GMO": 75,
+    "aqueous drug solution": 25
+   },
+   "extra": {
+    "¹⁴C-glucose": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Preformed release matrix. GMO denotes Myverol 18–99 K.",
+   "comp_alias": {
+    "GMO": 75,
+    "PBS": 25
+   }
+  },
+  {
+   "label": "QII PHYT glucose",
+   "comp": {
+    "phytantriol": 75,
+    "aqueous drug solution": 25
+   },
+   "extra": {
+    "¹⁴C-glucose": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Preformed release matrix.",
+   "comp_alias": {
+    "phytantriol": 75,
+    "PBS": 25
+   }
+  },
+  {
+   "label": "HII PHYT+VitEA glucose",
+   "comp": {
+    "phytantriol + vitamin E acetate": 75,
+    "aqueous drug solution": 25
+   },
+   "extra": {
+    "vitamin E acetate": "5% (w/w) in lipid blend",
+    "¹⁴C-glucose": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Preformed release matrix.",
+   "comp_alias": {
+    "lipid (phytantriol + vitamin E acetate)": 75,
+    "PBS": 25
+   }
+  },
+  {
+   "label": "QII GMO Allura Red",
+   "comp": {
+    "GMO": 75,
+    "aqueous drug solution": 25
+   },
+   "extra": {
+    "Allura Red AC": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "comp_alias": {
+    "GMO": 75,
+    "PBS": 25
+   }
+  },
+  {
+   "label": "QII PHYT Allura Red",
+   "comp": {
+    "phytantriol": 75,
+    "aqueous drug solution": 25
+   },
+   "extra": {
+    "Allura Red AC": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "comp_alias": {
+    "phytantriol": 75,
+    "PBS": 25
+   }
+  },
+  {
+   "label": "HII PHYT+VitEA Allura Red",
+   "comp": {
+    "phytantriol + vitamin E acetate": 75,
+    "aqueous drug solution": 25
+   },
+   "extra": {
+    "vitamin E acetate": "5% (w/w) in lipid blend",
+    "Allura Red AC": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "comp_alias": {
+    "lipid (phytantriol + vitamin E acetate)": 75,
+    "PBS": 25
+   }
+  },
+  {
+   "label": "QII GMO FD-4",
+   "comp": {
+    "GMO": 75,
+    "aqueous drug solution": 25
+   },
+   "extra": {
+    "FD-4": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "comp_alias": {
+    "GMO": 75,
+    "PBS": 25
+   }
+  },
+  {
+   "label": "QII PHYT FD-4",
+   "comp": {
+    "phytantriol": 75,
+    "aqueous drug solution": 25
+   },
+   "extra": {
+    "FD-4": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "comp_alias": {
+    "phytantriol": 75,
+    "PBS": 25
+   }
+  },
+  {
+   "label": "HII PHYT+VitEA FD-4",
+   "comp": {
+    "phytantriol + vitamin E acetate": 75,
+    "aqueous drug solution": 25
+   },
+   "extra": {
+    "vitamin E acetate": "5% (w/w) in lipid blend",
+    "FD-4": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Release quantifiable in fewer than three replicates.",
+   "comp_alias": {
+    "lipid (phytantriol + vitamin E acetate)": 75,
+    "PBS": 25
+   }
+  },
+  {
+   "label": "QII GMO FD-20",
+   "comp": {
+    "GMO": 75,
+    "aqueous drug solution": 25
+   },
+   "extra": {
+    "FD-20": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "comp_alias": {
+    "GMO": 75,
+    "PBS": 25
+   }
+  },
+  {
+   "label": "QII PHYT FD-20",
+   "comp": {
+    "phytantriol": 75,
+    "aqueous drug solution": 25
+   },
+   "extra": {
+    "FD-20": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Release quantifiable in fewer than three replicates.",
+   "comp_alias": {
+    "phytantriol": 75,
+    "PBS": 25
+   }
+  },
+  {
+   "label": "HII PHYT+VitEA FD-20",
+   "comp": {
+    "phytantriol + vitamin E acetate": 75,
+    "aqueous drug solution": 25
+   },
+   "extra": {
+    "vitamin E acetate": "5% (w/w) in lipid blend",
+    "FD-20": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Release below quantitation within twelve days.",
+   "comp_alias": {
+    "lipid (phytantriol + vitamin E acetate)": 75,
+    "PBS": 25
+   }
+  },
+  {
+   "label": "QII GMO FD-70",
+   "comp": {
+    "GMO": 75,
+    "aqueous drug solution": 25
+   },
+   "extra": {
+    "FD-70": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Only quantifiable individual data shown.",
+   "comp_alias": {
+    "GMO": 75,
+    "PBS": 25
+   }
+  },
+  {
+   "label": "QII PHYT FD-70",
+   "comp": {
+    "phytantriol": 75,
+    "aqueous drug solution": 25
+   },
+   "extra": {
+    "FD-70": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Release too slow for quantitation.",
+   "comp_alias": {
+    "phytantriol": 75,
+    "PBS": 25
+   }
+  },
+  {
+   "label": "HII PHYT+VitEA FD-70",
+   "comp": {
+    "phytantriol + vitamin E acetate": 75,
+    "aqueous drug solution": 25
+   },
+   "extra": {
+    "vitamin E acetate": "5% (w/w) in lipid blend",
+    "FD-70": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Release too slow for quantitation.",
+   "comp_alias": {
+    "lipid (phytantriol + vitamin E acetate)": 75,
+    "PBS": 25
+   }
+  },
+  {
+   "label": "QII GMO precursor",
+   "comp": {
+    "Myverol 18–99 K": 90,
+    "aqueous glucose solution": 10
+   },
+   "extra": {
+    "glucose": "167 mg/mL in aqueous solution",
+    "¹⁴C-glucose": "1 µCi mixed with unlabeled glucose"
+   },
+   "drug_loaded": true,
+   "note": "Low-viscosity oral dosing formulation.",
+   "comp_alias": {
+    "GMO": 90,
+    "aqueous glucose solution": 10
+   }
+  },
+  {
+   "label": "QII PHYT precursor",
+   "comp": {
+    "phytantriol": 90,
+    "aqueous glucose solution": 10
+   },
+   "extra": {
+    "glucose": "167 mg/mL in aqueous solution",
+    "¹⁴C-glucose": "1 µCi mixed with unlabeled glucose"
+   },
+   "drug_loaded": true,
+   "note": "Low-viscosity oral dosing formulation."
+  },
+  {
+   "label": "HII PHYT+VitEA precursor",
+   "comp": {
+    "phytantriol": 85.5,
+    "vitamin E acetate": 4.5,
+    "aqueous glucose solution": 10
+   },
+   "extra": {
+    "glucose": "167 mg/mL in aqueous solution",
+    "¹⁴C-glucose": "1 µCi mixed with unlabeled glucose"
+   },
+   "drug_loaded": true,
+   "note": "Low-viscosity oral dosing formulation."
+  },
+  {
+   "label": "PHYT",
+   "comp": {
+    "phytantriol": 100
+   },
+   "extra": {
+    "phytantriol": "phytantriol alone"
+   },
+   "drug_loaded": false,
+   "note": "Lipid flooded with each Table 1 medium. Aqueous fraction unreported.",
+   "comp_sources": {
+    "codex": {},
+    "agy": {
+     "phytantriol": 100
+    }
+   }
+  },
+  {
+   "label": "GMO",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "GMO": "Myverol 18–99 K alone"
+   },
+   "drug_loaded": false,
+   "note": "Lipid flooded with each Table 1 medium. Aqueous fraction unreported.",
+   "comp_sources": {
+    "codex": {},
+    "agy": {
+     "GMO": 100
+    }
+   }
+  },
+  {
+   "label": "PHYT + VitEA",
+   "comp": {
+    "vitamin E acetate": 10
+   },
+   "extra": {
+    "phytantriol": "base lipid",
+    "vitamin E acetate": "10% in lipid mixture for flooding observations"
+   },
+   "drug_loaded": false,
+   "note": "Lipid blend flooded with each Table 1 medium. Aqueous fraction unreported.",
+   "comp_sources": {
+    "codex": {},
+    "agy": {
+     "vitamin E acetate": 10
+    }
+   }
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Glucose release into PBS",
+   "labels": [
+    "QII GMO glucose",
+    "QII PHYT glucose",
+    "HII PHYT+VitEA glucose"
+   ],
+   "sample": "Matrix in approximately 400 µL glass micro-beaker, single exposed face of 50.2 mm²",
+   "medium": "PBS containing 3 mM NaN₃",
+   "volume_ml": 300,
+   "apparatus": "USP_basket",
+   "figure": "Fig 3A and Fig 3F"
+  },
+  {
+   "test": "Allura Red release into PBS",
+   "labels": [
+    "QII GMO Allura Red",
+    "QII PHYT Allura Red",
+    "HII PHYT+VitEA Allura Red"
+   ],
+   "sample": "Matrix in approximately 400 µL glass micro-beaker, single exposed face of 50.2 mm²",
+   "medium": "PBS containing 3 mM NaN₃",
+   "volume_ml": 300,
+   "apparatus": "USP_basket",
+   "figure": "Fig 3B"
+  },
+  {
+   "test": "FD-4 release into PBS",
+   "labels": [
+    "QII GMO FD-4",
+    "QII PHYT FD-4",
+    "HII PHYT+VitEA FD-4"
+   ],
+   "sample": "Matrix in approximately 400 µL glass micro-beaker, single exposed face of 50.2 mm²",
+   "medium": "PBS containing 3 mM NaN₃",
+   "volume_ml": 300,
+   "apparatus": "USP_basket",
+   "figure": "Fig 3C"
+  },
+  {
+   "test": "FD-20 release into PBS",
+   "labels": [
+    "QII GMO FD-20",
+    "QII PHYT FD-20",
+    "HII PHYT+VitEA FD-20"
+   ],
+   "sample": "Matrix in approximately 400 µL glass micro-beaker, single exposed face of 50.2 mm²",
+   "medium": "PBS containing 3 mM NaN₃",
+   "volume_ml": 300,
+   "apparatus": "USP_basket",
+   "figure": "Fig 3D"
+  },
+  {
+   "test": "FD-70 release into PBS",
+   "labels": [
+    "QII GMO FD-70",
+    "QII PHYT FD-70",
+    "HII PHYT+VitEA FD-70"
+   ],
+   "sample": "Matrix in approximately 400 µL glass micro-beaker, single exposed face of 50.2 mm²",
+   "medium": "PBS containing 3 mM NaN₃",
+   "volume_ml": 300,
+   "apparatus": "USP_basket",
+   "figure": "Fig 3E"
+  },
+  {
+   "test": "Glucose release into hydrochloric acid",
+   "labels": [
+    "QII GMO glucose",
+    "QII PHYT glucose",
+    "HII PHYT+VitEA glucose"
+   ],
+   "sample": "Matrix in approximately 400 µL glass micro-beaker, single exposed face of 50.2 mm²",
+   "medium": "0.1 M HCl",
+   "volume_ml": null,
+   "apparatus": "USP_basket",
+   "figure": "Fig 3F"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

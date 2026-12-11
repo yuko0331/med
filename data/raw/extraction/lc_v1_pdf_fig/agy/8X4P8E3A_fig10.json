@@ -1,0 +1,1109 @@
+{
+ "task_id": "8X4P8E3A_fig10",
+ "image_size": [
+  1828,
+  717
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    266,
+    153,
+    882,
+    597
+   ],
+   "x_axis": {
+    "title": "lysoPC concentration in PHYT (mol%)",
+    "unit": "mol%",
+    "scale": "categorical",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 368
+     },
+     {
+      "value": 10.8,
+      "px": 471
+     },
+     {
+      "value": 19.7,
+      "px": 574
+     },
+     {
+      "value": 28.3,
+      "px": 676
+     },
+     {
+      "value": 100,
+      "px": 779
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 30,
+      "px": 588
+     },
+     {
+      "value": 40,
+      "px": 501
+     },
+     {
+      "value": 50,
+      "px": 414
+     },
+     {
+      "value": 60,
+      "px": 327
+     },
+     {
+      "value": 70,
+      "px": 240
+     },
+     {
+      "value": 80,
+      "px": 153
+     }
+    ]
+   },
+   "series": [],
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "L2",
+     "phase": "L2",
+     "polygon_px": [
+      [
+       320,
+       154
+      ],
+      [
+       368,
+       154
+      ],
+      [
+       417,
+       154
+      ],
+      [
+       417,
+       200
+      ],
+      [
+       417,
+       245
+      ],
+      [
+       368,
+       245
+      ],
+      [
+       320,
+       245
+      ],
+      [
+       320,
+       200
+      ]
+     ],
+     "note": "0% lysoPC column (69.5 to 80 °C)"
+    },
+    {
+     "raw": "H2+L2",
+     "phase": "H2+L2",
+     "polygon_px": [
+      [
+       320,
+       245
+      ],
+      [
+       368,
+       245
+      ],
+      [
+       417,
+       245
+      ],
+      [
+       417,
+       257
+      ],
+      [
+       417,
+       269
+      ],
+      [
+       368,
+       269
+      ],
+      [
+       320,
+       269
+      ],
+      [
+       320,
+       257
+      ]
+     ],
+     "note": "0% lysoPC column (66.7 to 69.5 °C)"
+    },
+    {
+     "raw": "H2",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       320,
+       269
+      ],
+      [
+       368,
+       269
+      ],
+      [
+       417,
+       269
+      ],
+      [
+       417,
+       337
+      ],
+      [
+       417,
+       405
+      ],
+      [
+       368,
+       405
+      ],
+      [
+       320,
+       405
+      ],
+      [
+       320,
+       337
+      ]
+     ],
+     "note": "0% lysoPC column (51.0 to 66.7 °C)"
+    },
+    {
+     "raw": "V2D+H2",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       320,
+       405
+      ],
+      [
+       368,
+       405
+      ],
+      [
+       417,
+       405
+      ],
+      [
+       417,
+       425
+      ],
+      [
+       417,
+       445
+      ],
+      [
+       368,
+       445
+      ],
+      [
+       320,
+       445
+      ],
+      [
+       320,
+       425
+      ]
+     ],
+     "note": "0% lysoPC column (46.5 to 51.0 °C); V2D = diamond bicontinuous cubic (Pn3m)"
+    },
+    {
+     "raw": "V2D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       320,
+       445
+      ],
+      [
+       368,
+       445
+      ],
+      [
+       417,
+       445
+      ],
+      [
+       417,
+       521
+      ],
+      [
+       417,
+       597
+      ],
+      [
+       368,
+       597
+      ],
+      [
+       320,
+       597
+      ],
+      [
+       320,
+       521
+      ]
+     ],
+     "note": "0% lysoPC column (bottom axis to 46.5 °C); V2D = Pn3m"
+    },
+    {
+     "raw": "H2",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       423,
+       154
+      ],
+      [
+       472,
+       154
+      ],
+      [
+       520,
+       154
+      ],
+      [
+       520,
+       232
+      ],
+      [
+       520,
+       309
+      ],
+      [
+       472,
+       309
+      ],
+      [
+       423,
+       309
+      ],
+      [
+       423,
+       232
+      ]
+     ],
+     "note": "10.8% lysoPC column (62.1 to 80 °C)"
+    },
+    {
+     "raw": "V2G+H2",
+     "phase": "Ia3d+H2",
+     "polygon_px": [
+      [
+       423,
+       309
+      ],
+      [
+       472,
+       309
+      ],
+      [
+       520,
+       309
+      ],
+      [
+       520,
+       338
+      ],
+      [
+       520,
+       367
+      ],
+      [
+       472,
+       367
+      ],
+      [
+       423,
+       367
+      ],
+      [
+       423,
+       338
+      ]
+     ],
+     "note": "10.8% lysoPC column (55.4 to 62.1 °C); V2G = gyroid bicontinuous cubic (Ia3d)"
+    },
+    {
+     "raw": "V2G",
+     "phase": "Ia3d",
+     "polygon_px": [
+      [
+       423,
+       367
+      ],
+      [
+       472,
+       367
+      ],
+      [
+       520,
+       367
+      ],
+      [
+       520,
+       386
+      ],
+      [
+       520,
+       405
+      ],
+      [
+       472,
+       405
+      ],
+      [
+       423,
+       405
+      ],
+      [
+       423,
+       386
+      ]
+     ],
+     "note": "10.8% lysoPC column (51.0 to 55.4 °C); V2G = Ia3d"
+    },
+    {
+     "raw": "V2D+V2G",
+     "phase": "Pn3m+Ia3d",
+     "polygon_px": [
+      [
+       423,
+       405
+      ],
+      [
+       472,
+       405
+      ],
+      [
+       520,
+       405
+      ],
+      [
+       520,
+       415
+      ],
+      [
+       520,
+       425
+      ],
+      [
+       472,
+       425
+      ],
+      [
+       423,
+       425
+      ],
+      [
+       423,
+       415
+      ]
+     ],
+     "note": "10.8% lysoPC column (48.7 to 51.0 °C)"
+    },
+    {
+     "raw": "V2D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       423,
+       425
+      ],
+      [
+       472,
+       425
+      ],
+      [
+       520,
+       425
+      ],
+      [
+       520,
+       511
+      ],
+      [
+       520,
+       597
+      ],
+      [
+       472,
+       597
+      ],
+      [
+       423,
+       597
+      ],
+      [
+       423,
+       511
+      ]
+     ],
+     "note": "10.8% lysoPC column (bottom axis to 48.7 °C); V2D = Pn3m"
+    },
+    {
+     "raw": "V2G+H2",
+     "phase": "Ia3d+H2",
+     "polygon_px": [
+      [
+       525,
+       154
+      ],
+      [
+       574,
+       154
+      ],
+      [
+       623,
+       154
+      ],
+      [
+       623,
+       173
+      ],
+      [
+       623,
+       192
+      ],
+      [
+       574,
+       192
+      ],
+      [
+       525,
+       192
+      ],
+      [
+       525,
+       173
+      ]
+     ],
+     "note": "19.7% lysoPC column, upper region (75.5 to 80 °C)"
+    },
+    {
+     "raw": "V2G",
+     "phase": "Ia3d",
+     "polygon_px": [
+      [
+       525,
+       192
+      ],
+      [
+       574,
+       192
+      ],
+      [
+       623,
+       192
+      ],
+      [
+       623,
+       289
+      ],
+      [
+       623,
+       386
+      ],
+      [
+       574,
+       386
+      ],
+      [
+       525,
+       386
+      ],
+      [
+       525,
+       289
+      ]
+     ],
+     "note": "19.7% lysoPC column (53.2 to 75.5 °C); V2G = Ia3d"
+    },
+    {
+     "raw": "V2G+H2",
+     "phase": "Ia3d+H2",
+     "polygon_px": [
+      [
+       525,
+       386
+      ],
+      [
+       574,
+       386
+      ],
+      [
+       623,
+       386
+      ],
+      [
+       623,
+       492
+      ],
+      [
+       623,
+       597
+      ],
+      [
+       574,
+       597
+      ],
+      [
+       525,
+       597
+      ],
+      [
+       525,
+       492
+      ]
+     ],
+     "note": "19.7% lysoPC column, lower region (bottom axis to 53.2 °C)"
+    },
+    {
+     "raw": "Lα",
+     "phase": "Lalpha",
+     "polygon_px": [
+      [
+       628,
+       154
+      ],
+      [
+       676,
+       154
+      ],
+      [
+       725,
+       154
+      ],
+      [
+       725,
+       376
+      ],
+      [
+       725,
+       597
+      ],
+      [
+       676,
+       597
+      ],
+      [
+       628,
+       597
+      ],
+      [
+       628,
+       376
+      ]
+     ],
+     "note": "28.3% lysoPC column (bottom axis to 80 °C)"
+    },
+    {
+     "raw": "Vesicles+H2",
+     "phase": "other+H2",
+     "polygon_px": [
+      [
+       730,
+       154
+      ],
+      [
+       779,
+       154
+      ],
+      [
+       828,
+       154
+      ],
+      [
+       828,
+       232
+      ],
+      [
+       828,
+       309
+      ],
+      [
+       779,
+       309
+      ],
+      [
+       730,
+       309
+      ],
+      [
+       730,
+       232
+      ]
+     ],
+     "note": "100% lysoPC column (62.1 to 80 °C); Vesicles mapped to other"
+    },
+    {
+     "raw": "Vesicles",
+     "phase": "other",
+     "polygon_px": [
+      [
+       730,
+       309
+      ],
+      [
+       779,
+       309
+      ],
+      [
+       828,
+       309
+      ],
+      [
+       828,
+       453
+      ],
+      [
+       828,
+       597
+      ],
+      [
+       779,
+       597
+      ],
+      [
+       730,
+       597
+      ],
+      [
+       730,
+       453
+      ]
+     ],
+     "note": "100% lysoPC column (bottom axis to 62.1 °C); Vesicles mapped to other"
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "Panel title: 'A. PHYT + lysoPC'. Stacked-column temperature-composition diagram with categorical x-axis (equally spaced columns for 0%, 10.8%, 19.7%, 28.3%, 100% mol%; intermediate lamellar compositions omitted). Columns extend from 80 °C (y=154) down to the x-axis baseline at y=597 (~29 °C, 9 px below the 30 °C tick at y=588). V2D = diamond bicontinuous cubic (Pn3m); V2G = gyroid bicontinuous cubic (Ia3d); Vesicles = other."
+  },
+  {
+   "panel": "B",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    1043,
+    154,
+    1654,
+    594
+   ],
+   "x_axis": {
+    "title": "lysoPC concentration in GMO (mol%)",
+    "unit": "mol%",
+    "scale": "categorical",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1165
+     },
+     {
+      "value": 11.1,
+      "px": 1288
+     },
+     {
+      "value": 19.7,
+      "px": 1410
+     },
+     {
+      "value": 30.0,
+      "px": 1531
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 30,
+      "px": 585
+     },
+     {
+      "value": 40,
+      "px": 499
+     },
+     {
+      "value": 50,
+      "px": 413
+     },
+     {
+      "value": 60,
+      "px": 327
+     },
+     {
+      "value": 70,
+      "px": 241
+     },
+     {
+      "value": 80,
+      "px": 154
+     }
+    ]
+   },
+   "series": [],
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "H2",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       1110,
+       155
+      ],
+      [
+       1165,
+       155
+      ],
+      [
+       1220,
+       155
+      ],
+      [
+       1220,
+       250
+      ],
+      [
+       1220,
+       344
+      ],
+      [
+       1165,
+       344
+      ],
+      [
+       1110,
+       344
+      ],
+      [
+       1110,
+       250
+      ]
+     ],
+     "note": "0% lysoPC column (58.0 to 80 °C)"
+    },
+    {
+     "raw": "V2D+H2",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       1110,
+       344
+      ],
+      [
+       1165,
+       344
+      ],
+      [
+       1220,
+       344
+      ],
+      [
+       1220,
+       378
+      ],
+      [
+       1220,
+       413
+      ],
+      [
+       1165,
+       413
+      ],
+      [
+       1110,
+       413
+      ],
+      [
+       1110,
+       378
+      ]
+     ],
+     "note": "0% lysoPC column (50.0 to 58.0 °C); V2D = diamond bicontinuous cubic (Pn3m)"
+    },
+    {
+     "raw": "V2D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       1110,
+       413
+      ],
+      [
+       1165,
+       413
+      ],
+      [
+       1220,
+       413
+      ],
+      [
+       1220,
+       503
+      ],
+      [
+       1220,
+       593
+      ],
+      [
+       1165,
+       593
+      ],
+      [
+       1110,
+       593
+      ],
+      [
+       1110,
+       503
+      ]
+     ],
+     "note": "0% lysoPC column (bottom axis to 50.0 °C); V2D = Pn3m"
+    },
+    {
+     "raw": "V2D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       1233,
+       155
+      ],
+      [
+       1288,
+       155
+      ],
+      [
+       1342,
+       155
+      ],
+      [
+       1342,
+       374
+      ],
+      [
+       1342,
+       593
+      ],
+      [
+       1288,
+       593
+      ],
+      [
+       1233,
+       593
+      ],
+      [
+       1233,
+       374
+      ]
+     ],
+     "note": "11.1% lysoPC column (bottom axis to 80 °C); V2D = Pn3m"
+    },
+    {
+     "raw": "Vesicles",
+     "phase": "other",
+     "polygon_px": [
+      [
+       1355,
+       155
+      ],
+      [
+       1410,
+       155
+      ],
+      [
+       1465,
+       155
+      ],
+      [
+       1465,
+       232
+      ],
+      [
+       1465,
+       308
+      ],
+      [
+       1410,
+       308
+      ],
+      [
+       1355,
+       308
+      ],
+      [
+       1355,
+       232
+      ]
+     ],
+     "note": "19.7% lysoPC column (62.1 to 80 °C); Vesicles mapped to other"
+    },
+    {
+     "raw": "Lα",
+     "phase": "Lalpha",
+     "polygon_px": [
+      [
+       1355,
+       308
+      ],
+      [
+       1410,
+       308
+      ],
+      [
+       1465,
+       308
+      ],
+      [
+       1465,
+       318
+      ],
+      [
+       1465,
+       328
+      ],
+      [
+       1410,
+       328
+      ],
+      [
+       1355,
+       328
+      ],
+      [
+       1355,
+       318
+      ]
+     ],
+     "note": "19.7% lysoPC column (60.0 to 62.1 °C)"
+    },
+    {
+     "raw": "V2D+Lα",
+     "phase": "Pn3m+Lalpha",
+     "polygon_px": [
+      [
+       1355,
+       328
+      ],
+      [
+       1410,
+       328
+      ],
+      [
+       1465,
+       328
+      ],
+      [
+       1465,
+       460
+      ],
+      [
+       1465,
+       593
+      ],
+      [
+       1410,
+       593
+      ],
+      [
+       1355,
+       593
+      ],
+      [
+       1355,
+       460
+      ]
+     ],
+     "note": "19.7% lysoPC column (bottom axis to 60.0 °C); V2D = Pn3m"
+    },
+    {
+     "raw": "Lα",
+     "phase": "Lalpha",
+     "polygon_px": [
+      [
+       1477,
+       155
+      ],
+      [
+       1532,
+       155
+      ],
+      [
+       1586,
+       155
+      ],
+      [
+       1586,
+       374
+      ],
+      [
+       1586,
+       593
+      ],
+      [
+       1532,
+       593
+      ],
+      [
+       1477,
+       593
+      ],
+      [
+       1477,
+       374
+      ]
+     ],
+     "note": "30.0% lysoPC column (bottom axis to 80 °C)"
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "Panel title: 'B. GMO + lysoPC'. Stacked-column temperature-composition diagram with categorical x-axis (equally spaced columns for 0%, 11.1%, 19.7%, 30.0% mol%; higher lamellar compositions omitted). Columns extend from 80 °C (y=155) down to the x-axis baseline at y=593..594 (~29 °C, ~8.6 px below the 30 °C tick at y=585). V2D = diamond bicontinuous cubic (Pn3m); Vesicles = other."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "8X4P8E3A_fig10.png",
+  "size": [
+   1828,
+   717
+  ],
+  "scale": 1,
+  "step": 200,
+  "minor": 40,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

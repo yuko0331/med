@@ -1,0 +1,362 @@
+{
+ "pmid": null,
+ "pmcid": null,
+ "doi": "10.1039/c1sm05854a",
+ "year": 2011,
+ "journal": "Soft Matter",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "In situ forming injectable L2 and H2 lipid precursors transitioning to bulk H2/Pn3m depot phases upon hydration (plus equilibrium controls)"
+ },
+ "system": "Myverol 18-99 K (distilled monooleate) with PBS pH 7.4 (0.067 M) or PBS pH 6.0 (0.14 M), ionic strength 0.18 M",
+ "route": {
+  "intended": "injectable",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "bupivacaine",
+   "salt_form": "free base",
+   "loading_raw": "R = 0.06 (solubilised drug to lipid weight ratio)",
+   "src": "Experimental section: Materials; Preparation of BUP-loaded precursors"
+  }
+ ],
+ "comp_unit": "wt%",
+ "formulations": [
+  {
+   "label": "precursor A",
+   "comp": {
+    "PBS 7.4": 5
+   },
+   "extra": {
+    "Myverol 18-99 K": "balance",
+    "BUP": "R = 0.06 (drug to lipid weight ratio)"
+   },
+   "drug_loaded": true,
+   "note": "L2 phase precursor containing 5 wt% PBS 7.4",
+   "src": "Experimental section: Preparation of BUP-loaded precursors; Results and discussion; Fig 1 caption"
+  },
+  {
+   "label": "precursor B",
+   "comp": {
+    "PBS 6.0": 5
+   },
+   "extra": {
+    "Myverol 18-99 K": "balance",
+    "BUP": "R = 0.06 (drug to lipid weight ratio)"
+   },
+   "drug_loaded": true,
+   "note": "L2 phase precursor containing 5 wt% PBS 6.0",
+   "src": "Experimental section: Preparation of BUP-loaded precursors; Results and discussion; Fig 1 caption"
+  },
+  {
+   "label": "precursor C",
+   "comp": {
+    "PBS 6.0": 16
+   },
+   "extra": {
+    "Myverol 18-99 K": "balance",
+    "BUP": "R = 0.06 (drug to lipid weight ratio)"
+   },
+   "drug_loaded": true,
+   "note": "H2 phase precursor containing 16 wt% PBS 6.0",
+   "src": "Experimental section: Preparation of BUP-loaded precursors; Results and discussion; Fig 3 caption"
+  },
+  {
+   "label": "FH_PBS7.4_blank",
+   "comp": {
+    "PBS 7.4": 50
+   },
+   "extra": {
+    "Myverol 18-99 K": "balance"
+   },
+   "drug_loaded": false,
+   "note": "BUP-free fully hydrated equilibrium sample with 50 wt% PBS 7.4",
+   "src": "Experimental section: Preparation of BUP-loaded precursors; Results and discussion; Fig 2 caption"
+  },
+  {
+   "label": "FH_PBS6.0_blank",
+   "comp": {
+    "PBS 6.0": 50
+   },
+   "extra": {
+    "Myverol 18-99 K": "balance"
+   },
+   "drug_loaded": false,
+   "note": "BUP-free fully hydrated equilibrium sample with 50 wt% PBS 6.0",
+   "src": "Experimental section: Preparation of BUP-loaded precursors; Results and discussion; Fig 2 caption"
+  },
+  {
+   "label": "FH_PBS7.4_BUP",
+   "comp": {
+    "PBS 7.4": 50
+   },
+   "extra": {
+    "Myverol 18-99 K": "balance",
+    "BUP": "R = 0.06 (drug to lipid weight ratio)"
+   },
+   "drug_loaded": true,
+   "note": "BUP-loaded fully hydrated equilibrium sample with 50 wt% PBS 7.4",
+   "src": "Experimental section: Preparation of BUP-loaded precursors; Results and discussion; Fig 2 caption"
+  },
+  {
+   "label": "FH_PBS6.0_BUP",
+   "comp": {
+    "PBS 6.0": 50
+   },
+   "extra": {
+    "Myverol 18-99 K": "balance",
+    "BUP": "R = 0.06 (drug to lipid weight ratio)"
+   },
+   "drug_loaded": true,
+   "note": "BUP-loaded fully hydrated equilibrium sample with 50 wt% PBS 6.0",
+   "src": "Experimental section: Preparation of BUP-loaded precursors; Results and discussion; Fig 2 caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "precursor A",
+   "state": "precursor before hydration (5 wt% PBS 7.4)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 3.59,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 1a-c"
+  },
+  {
+   "label": "precursor A",
+   "state": "first few seconds after PBS 7.4 arrival (Pn3m in L2+Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2+Pn3m",
+   "spacing_value": 7.86,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 1a-c"
+  },
+  {
+   "label": "precursor A",
+   "state": "intermediate upon PBS 7.4 hydration before 200-300 s",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 7.86,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 1a-c"
+  },
+  {
+   "label": "precursor A",
+   "state": "intermediate coexistence in PBS 7.4 (~200-800 s, Pn3m in H2+Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": 7.86,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 1a-c"
+  },
+  {
+   "label": "precursor A",
+   "state": "in situ hydrated in excess PBS 7.4 (from 1000 s onwards)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.71,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 1a-c"
+  },
+  {
+   "label": "precursor B",
+   "state": "precursor before hydration (5 wt% PBS 6.0)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 3.59,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 1d-f"
+  },
+  {
+   "label": "precursor B",
+   "state": "first few seconds after PBS 7.4 arrival (Pn3m in L2+Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2+Pn3m",
+   "spacing_value": 7.86,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 1d-f"
+  },
+  {
+   "label": "precursor B",
+   "state": "intermediate upon PBS 7.4 hydration before 200-300 s",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 7.86,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 1d-f"
+  },
+  {
+   "label": "precursor B",
+   "state": "intermediate coexistence in PBS 7.4 (~200-800 s, Pn3m in H2+Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": 7.86,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 1d-f"
+  },
+  {
+   "label": "precursor B",
+   "state": "in situ hydrated in excess PBS 7.4 (from 1000 s onwards)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.71,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 1d-f"
+  },
+  {
+   "label": "precursor B",
+   "state": "excess PBS 7.4 under equilibrium conditions (final pH 7.1)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and discussion text (data not shown)"
+  },
+  {
+   "label": "precursor C",
+   "state": "precursor before hydration (16 wt% PBS 6.0)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.11,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 3a"
+  },
+  {
+   "label": "precursor C",
+   "state": "~6000 s after PBS 7.4 injection (Pn3m in two-H2+Pn3m coexistence)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": 7.79,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 3b caption"
+  },
+  {
+   "label": "precursor C",
+   "state": "~6000 s after PBS 7.4 injection (initial H2 in two-H2+Pn3m coexistence)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": 5.11,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 3b"
+  },
+  {
+   "label": "FH_PBS7.4_blank",
+   "state": "50 wt% PBS 7.4, equilibrated 1-2 weeks",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 8.4,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 2"
+  },
+  {
+   "label": "FH_PBS6.0_blank",
+   "state": "50 wt% PBS 6.0, equilibrated 1-2 weeks",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 8.4,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 2"
+  },
+  {
+   "label": "FH_PBS7.4_BUP",
+   "state": "50 wt% PBS 7.4, equilibrated 1-2 weeks",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.71,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 2"
+  },
+  {
+   "label": "FH_PBS6.0_BUP",
+   "state": "50 wt% PBS 6.0, equilibrated 1-2 weeks (Pn3m in H2+Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": 7.92,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 2"
+  },
+  {
+   "label": "FH_PBS6.0_BUP",
+   "state": "50 wt% PBS 6.0, equilibrated 1-2 weeks (H2 in H2+Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": 5.75,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and discussion text; Fig 2"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [],
+ "flags": [
+  "Study reports only synchrotron SAXS structural characterization; no drug release, rheology, permeation, or in vivo experiments were performed.",
+  "Myverol 18-99 K wt% is not explicitly stated; only PBS wt% (5, 16, 50 wt%) and drug-to-lipid weight ratio (R = 0.06) are given.",
+  "Labels FH_PBS7.4_blank, FH_PBS6.0_blank, FH_PBS7.4_BUP, and FH_PBS6.0_BUP were inferred for the four unnamed 50 wt% PBS equilibrium samples in Fig 2.",
+  "Equilibrium 50 wt% PBS 6.0 samples with R varied over 0-0.06 showed Pn3m to Pn3m+H2 transition (data not shown; intermediate R values unreported).",
+  "Precursor C is called an 'isotropic H2 phase' in text, meaning unoriented bulk H2 phase confirmed by SAXS.",
+  "For multiphase states (L2+Pn3m, H2+Pn3m), separate phase entries record the individual lattice parameters reported for each coexisting subphase."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

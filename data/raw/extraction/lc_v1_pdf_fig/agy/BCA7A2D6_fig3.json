@@ -1,0 +1,1210 @@
+{
+ "task_id": "BCA7A2D6_fig3",
+ "image_size": [
+  807,
+  1151
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    237,
+    135,
+    739,
+    502
+   ],
+   "x_axis": {
+    "title": "vitamin E acetate added to phytantriol (% w/w)",
+    "unit": "wt%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 2.4,
+      "px": 236
+     },
+     {
+      "value": 2.6,
+      "px": 321
+     },
+     {
+      "value": 2.8,
+      "px": 404
+     },
+     {
+      "value": 3.0,
+      "px": 488
+     },
+     {
+      "value": 3.2,
+      "px": 572
+     },
+     {
+      "value": 3.4,
+      "px": 655
+     },
+     {
+      "value": 3.6,
+      "px": 739
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 30,
+      "px": 502
+     },
+     {
+      "value": 32,
+      "px": 456
+     },
+     {
+      "value": 34,
+      "px": 410
+     },
+     {
+      "value": 36,
+      "px": 365
+     },
+     {
+      "value": 38,
+      "px": 319
+     },
+     {
+      "value": 40,
+      "px": 273
+     },
+     {
+      "value": 42,
+      "px": 227
+     },
+     {
+      "value": 44,
+      "px": 181
+     },
+     {
+      "value": 46,
+      "px": 135
+     }
+    ]
+   },
+   "series": null,
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "Q2 + PBS",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       248,
+       289
+      ],
+      [
+       281,
+       310
+      ],
+      [
+       317,
+       331
+      ],
+      [
+       353,
+       353
+      ],
+      [
+       389,
+       374
+      ],
+      [
+       425,
+       397
+      ],
+      [
+       461,
+       418
+      ],
+      [
+       500,
+       442
+      ],
+      [
+       545,
+       469
+      ],
+      [
+       581,
+       491
+      ],
+      [
+       581,
+       502
+      ],
+      [
+       248,
+       502
+      ]
+     ],
+     "note": "Q2 is identified as Pn3m in the paper text and caption; equilibrated in excess PBS. Drawn lower phase-boundary curve spans [248, 289] to [581, 491]."
+    },
+    {
+     "raw": "Q2 + H2 +PBS",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       249,
+       260
+      ],
+      [
+       281,
+       265
+      ],
+      [
+       317,
+       270
+      ],
+      [
+       353,
+       275
+      ],
+      [
+       389,
+       282
+      ],
+      [
+       425,
+       291
+      ],
+      [
+       461,
+       303
+      ],
+      [
+       500,
+       317
+      ],
+      [
+       545,
+       336
+      ],
+      [
+       581,
+       352
+      ],
+      [
+       617,
+       369
+      ],
+      [
+       653,
+       387
+      ],
+      [
+       689,
+       406
+      ],
+      [
+       713,
+       420
+      ],
+      [
+       729,
+       433
+      ],
+      [
+       729,
+       502
+      ],
+      [
+       581,
+       502
+      ],
+      [
+       581,
+       491
+      ],
+      [
+       545,
+       469
+      ],
+      [
+       500,
+       442
+      ],
+      [
+       461,
+       418
+      ],
+      [
+       425,
+       397
+      ],
+      [
+       389,
+       374
+      ],
+      [
+       353,
+       353
+      ],
+      [
+       317,
+       331
+      ],
+      [
+       281,
+       310
+      ],
+      [
+       248,
+       289
+      ]
+     ],
+     "note": "Pn3m + H2 coexistence in excess PBS, bounded between the upper curve ([249, 260] to [729, 433]) and lower curve ([248, 289] to [581, 491])."
+    },
+    {
+     "raw": "H2 + PBS",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       249,
+       135
+      ],
+      [
+       729,
+       135
+      ],
+      [
+       729,
+       433
+      ],
+      [
+       713,
+       420
+      ],
+      [
+       689,
+       406
+      ],
+      [
+       653,
+       387
+      ],
+      [
+       617,
+       369
+      ],
+      [
+       581,
+       352
+      ],
+      [
+       545,
+       336
+      ],
+      [
+       500,
+       317
+      ],
+      [
+       461,
+       303
+      ],
+      [
+       425,
+       291
+      ],
+      [
+       389,
+       282
+      ],
+      [
+       353,
+       275
+      ],
+      [
+       317,
+       270
+      ],
+      [
+       281,
+       265
+      ],
+      [
+       249,
+       260
+      ]
+     ],
+     "note": "H2 in excess PBS above the upper phase-boundary curve ([249, 260] to [729, 433])."
+    }
+   ],
+   "marks": [
+    {
+     "phase_raw": "Q2 + PBS",
+     "phase": "Pn3m",
+     "px": [
+      283,
+      479
+     ]
+    },
+    {
+     "phase_raw": "Q2 + PBS",
+     "phase": "Pn3m",
+     "px": [
+      283,
+      433
+     ]
+    },
+    {
+     "phase_raw": "Q2 + PBS",
+     "phase": "Pn3m",
+     "px": [
+      283,
+      387
+     ]
+    },
+    {
+     "phase_raw": "Q2 + PBS",
+     "phase": "Pn3m",
+     "px": [
+      283,
+      341
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      282,
+      296
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      282,
+      250
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      283,
+      204
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      283,
+      158
+     ]
+    },
+    {
+     "phase_raw": "Q2 + PBS",
+     "phase": "Pn3m",
+     "px": [
+      396,
+      479
+     ]
+    },
+    {
+     "phase_raw": "Q2 + PBS",
+     "phase": "Pn3m",
+     "px": [
+      396,
+      433
+     ]
+    },
+    {
+     "phase_raw": "Q2 + PBS",
+     "phase": "Pn3m",
+     "px": [
+      396,
+      387
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      396,
+      341
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      396,
+      295
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      396,
+      250
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      396,
+      204
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      396,
+      158
+     ]
+    },
+    {
+     "phase_raw": "Q2 + PBS",
+     "phase": "Pn3m",
+     "px": [
+      500,
+      479
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      500,
+      434
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      500,
+      387
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      500,
+      341
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      500,
+      296
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      500,
+      250
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      500,
+      204
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      500,
+      158
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      626,
+      479
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      626,
+      433
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      626,
+      387
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      626,
+      342
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      626,
+      296
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      626,
+      250
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      626,
+      204
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      626,
+      158
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      718,
+      479
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      718,
+      433
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      718,
+      388
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      718,
+      342
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      718,
+      296
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      718,
+      250
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      718,
+      204
+     ]
+    },
+    {
+     "phase_raw": "H2 + PBS",
+     "phase": "H2",
+     "px": [
+      718,
+      158
+     ]
+    }
+   ],
+   "quality": "good",
+   "note": "Title: 'Phytantriol + vitamin E acetate'. Symbols correspond to regions: filled black circles = Q2 + PBS (Pn3m), filled black circles with open white downward triangles = Q2 + H2 +PBS (Pn3m+H2), open downward triangles = H2 + PBS (H2). A dashed highlight box (x=474..523, y=272..502) encloses the ~3.03% w/w column from 30 to 40 °C."
+  },
+  {
+   "panel": "B",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    238,
+    671,
+    744,
+    1034
+   ],
+   "x_axis": {
+    "title": "oleic acid added to GMO (% w/w)",
+    "unit": "wt%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 2.0,
+      "px": 280
+     },
+     {
+      "value": 2.2,
+      "px": 364
+     },
+     {
+      "value": 2.4,
+      "px": 448
+     },
+     {
+      "value": 2.6,
+      "px": 533
+     },
+     {
+      "value": 2.8,
+      "px": 617
+     },
+     {
+      "value": 3.0,
+      "px": 701
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 30,
+      "px": 1034
+     },
+     {
+      "value": 32,
+      "px": 989
+     },
+     {
+      "value": 34,
+      "px": 944
+     },
+     {
+      "value": 36,
+      "px": 898
+     },
+     {
+      "value": 38,
+      "px": 853
+     },
+     {
+      "value": 40,
+      "px": 807
+     },
+     {
+      "value": 42,
+      "px": 762
+     },
+     {
+      "value": 44,
+      "px": 716
+     },
+     {
+      "value": 46,
+      "px": 671
+     }
+    ]
+   },
+   "series": null,
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       245,
+       738
+      ],
+      [
+       300,
+       763
+      ],
+      [
+       360,
+       789
+      ],
+      [
+       420,
+       816
+      ],
+      [
+       480,
+       842
+      ],
+      [
+       540,
+       869
+      ],
+      [
+       600,
+       896
+      ],
+      [
+       660,
+       922
+      ],
+      [
+       721,
+       949
+      ],
+      [
+       725,
+       949
+      ],
+      [
+       725,
+       1034
+      ],
+      [
+       245,
+       1034
+      ]
+     ],
+     "note": "Q2 is identified as Pn3m in the paper text and caption; labelled '+ H2O' on the plot (context notes excess PBS/aqueous medium). Drawn boundary line spans [245, 738] to [721, 949]."
+    },
+    {
+     "raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       245,
+       671
+      ],
+      [
+       725,
+       671
+      ],
+      [
+       725,
+       949
+      ],
+      [
+       721,
+       949
+      ],
+      [
+       660,
+       922
+      ],
+      [
+       600,
+       896
+      ],
+      [
+       540,
+       869
+      ],
+      [
+       480,
+       842
+      ],
+      [
+       420,
+       816
+      ],
+      [
+       360,
+       789
+      ],
+      [
+       300,
+       763
+      ],
+      [
+       245,
+       738
+      ]
+     ],
+     "note": "Broad Pn3m + H2 coexistence region above the drawn boundary line ([245, 738] to [721, 949])."
+    }
+   ],
+   "marks": [
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      280,
+      1011
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      280,
+      966
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      280,
+      920
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      280,
+      875
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      280,
+      830
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      280,
+      784
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      280,
+      739
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      280,
+      693
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      406,
+      1011
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      406,
+      966
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      406,
+      920
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      406,
+      875
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      406,
+      830
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      406,
+      784
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      406,
+      739
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      406,
+      693
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      503,
+      1011
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      503,
+      966
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      503,
+      920
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      503,
+      875
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      503,
+      830
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      503,
+      784
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      503,
+      739
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      503,
+      693
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      604,
+      1011
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      604,
+      966
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      604,
+      920
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      604,
+      875
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      604,
+      830
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      604,
+      784
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      604,
+      739
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      604,
+      693
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      714,
+      1011
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2O",
+     "phase": "Pn3m",
+     "px": [
+      714,
+      966
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      714,
+      920
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      714,
+      875
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      714,
+      830
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      714,
+      784
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      714,
+      739
+     ]
+    },
+    {
+     "phase_raw": "Q2 + H2 +H2O",
+     "phase": "Pn3m+H2",
+     "px": [
+      714,
+      693
+     ]
+    }
+   ],
+   "quality": "good",
+   "note": "Title: 'GMO + oleic acid'. Symbols correspond to regions: filled black circles = Q2 + H2O (Pn3m), filled black circles with open white downward triangles = Q2 + H2 +H2O (Pn3m+H2)."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "BCA7A2D6_fig3.png",
+  "size": [
+   807,
+   1151
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

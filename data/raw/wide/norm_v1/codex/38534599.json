@@ -1,0 +1,231 @@
+{
+ "study_id": "38534599",
+ "formulations": [
+  {
+   "label": "LLC 30",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "P123",
+     "canonical": "other:Pluronic P123",
+     "class": "surfactant",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "H2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 70.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表5给出完整凝胶的质量百分比。该配方在测试温度下为低黏度立方相凝胶。"
+  },
+  {
+   "label": "LLC 40",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "P123",
+     "canonical": "other:Pluronic P123",
+     "class": "surfactant",
+     "wt_pct": 40.0,
+     "how": "reported"
+    },
+    {
+     "raw": "H2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 60.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表5给出完整六方相凝胶的质量百分比。"
+  },
+  {
+   "label": "LLC 45",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "P123",
+     "canonical": "other:Pluronic P123",
+     "class": "surfactant",
+     "wt_pct": 45.0,
+     "how": "reported"
+    },
+    {
+     "raw": "H2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 55.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表5给出完整六方相凝胶的质量百分比。"
+  },
+  {
+   "label": "LLC 30/CA",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "P123",
+     "canonical": "other:Pluronic P123",
+     "class": "surfactant",
+     "wt_pct": 29.85,
+     "how": "reported"
+    },
+    {
+     "raw": "H2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 69.65,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "caffeic acid",
+     "wt_pct": 0.5,
+     "raw": "CA 0.5 wt%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表5以最终载药凝胶总质量为基准，直接给出各组分的质量百分比。"
+  },
+  {
+   "label": "LLC 40/CA",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "P123",
+     "canonical": "other:Pluronic P123",
+     "class": "surfactant",
+     "wt_pct": 39.8,
+     "how": "reported"
+    },
+    {
+     "raw": "H2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 59.7,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "caffeic acid",
+     "wt_pct": 0.5,
+     "raw": "CA 0.5 wt%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表5以最终载药凝胶总质量为基准，直接给出各组分的质量百分比。"
+  },
+  {
+   "label": "LLC 45/CA",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "P123",
+     "canonical": "other:Pluronic P123",
+     "class": "surfactant",
+     "wt_pct": 44.78,
+     "how": "reported"
+    },
+    {
+     "raw": "H2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 54.72,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "caffeic acid",
+     "wt_pct": 0.5,
+     "raw": "CA 0.5 wt%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表5以最终载药凝胶总质量为基准，直接给出各组分的质量百分比。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Cellulose membrane diffusion at 32 °C",
+   "label": "LLC 30/CA",
+   "dose_mg": 2.0,
+   "sample_amount": "0.4 g of CA-LLC gel",
+   "area_cm2": null,
+   "how": "0.4 g 凝胶 × 1000 mg/g × 0.50% = 2.00 mg 咖啡酸",
+   "evidence": "For all formulated mesophases, 0.4 g of CA-LLC gel was loaded and covered with parafilm to prevent water loss."
+  },
+  {
+   "test": "Cellulose membrane diffusion at 32 °C",
+   "label": "LLC 40/CA",
+   "dose_mg": 2.0,
+   "sample_amount": "0.4 g of CA-LLC gel",
+   "area_cm2": null,
+   "how": "0.4 g 凝胶 × 1000 mg/g × 0.50% = 2.00 mg 咖啡酸",
+   "evidence": "For all formulated mesophases, 0.4 g of CA-LLC gel was loaded and covered with parafilm to prevent water loss."
+  },
+  {
+   "test": "Cellulose membrane diffusion at 32 °C",
+   "label": "LLC 45/CA",
+   "dose_mg": 2.0,
+   "sample_amount": "0.4 g of CA-LLC gel",
+   "area_cm2": null,
+   "how": "0.4 g 凝胶 × 1000 mg/g × 0.50% = 2.00 mg 咖啡酸",
+   "evidence": "For all formulated mesophases, 0.4 g of CA-LLC gel was loaded and covered with parafilm to prevent water loss."
+  },
+  {
+   "test": "Cellulose membrane diffusion at 40 °C",
+   "label": "LLC 30/CA",
+   "dose_mg": 2.0,
+   "sample_amount": "0.4 g of CA-LLC gel",
+   "area_cm2": null,
+   "how": "0.4 g 凝胶 × 1000 mg/g × 0.50% = 2.00 mg 咖啡酸",
+   "evidence": "For all formulated mesophases, 0.4 g of CA-LLC gel was loaded and covered with parafilm to prevent water loss."
+  },
+  {
+   "test": "Cellulose membrane diffusion at 40 °C",
+   "label": "LLC 40/CA",
+   "dose_mg": 2.0,
+   "sample_amount": "0.4 g of CA-LLC gel",
+   "area_cm2": null,
+   "how": "0.4 g 凝胶 × 1000 mg/g × 0.50% = 2.00 mg 咖啡酸",
+   "evidence": "For all formulated mesophases, 0.4 g of CA-LLC gel was loaded and covered with parafilm to prevent water loss."
+  },
+  {
+   "test": "Cellulose membrane diffusion at 40 °C",
+   "label": "LLC 45/CA",
+   "dose_mg": 2.0,
+   "sample_amount": "0.4 g of CA-LLC gel",
+   "area_cm2": null,
+   "how": "0.4 g 凝胶 × 1000 mg/g × 0.50% = 2.00 mg 咖啡酸",
+   "evidence": "For all formulated mesophases, 0.4 g of CA-LLC gel was loaded and covered with parafilm to prevent water loss."
+  }
+ ],
+ "flags": [
+  "图7以 µg/cm² 报告累计扩散量。原文未给出 Franz 扩散池的有效膜面积，因此无法将曲线换算为释放百分比。换算公式为：累计扩散量（µg/cm²）× 有效膜面积（cm²）÷ 2000 µg × 100%。",
+  "32 °C 的 LLC 40/CA 列于 RELEASE_TESTS 和表2，但 NON_PERCENT_SERIES 中缺少对应曲线记录。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

@@ -1,0 +1,125 @@
+{
+ "study_id": "TIHTHX4E",
+ "drug": {
+  "name": "minocycline",
+  "loading_raw": "20 mg·g-1",
+  "salt_form": "hydrochloride"
+ },
+ "comp_unit": "percentage by weight of vehicle",
+ "FORMULATIONS": [
+  {
+   "label": "F1",
+   "comp": {
+    "PT": 56,
+    "PG": 27,
+    "VitEA": 7,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg·g-1"
+   },
+   "drug_loaded": true,
+   "note": "Optimal formulation. Homogeneous, transparent fluid after 72 h. pH 5.37±0.06."
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "PT": 54,
+    "PG": 27,
+    "VitEA": 9,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg·g-1"
+   },
+   "drug_loaded": true,
+   "note": "Homogeneous, transparent fluid after 72 h. pH 5.25±0.05."
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "PT": 52,
+    "PG": 27,
+    "VitEA": 11,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg·g-1"
+   },
+   "drug_loaded": true,
+   "note": "Homogeneous, transparent fluid after 72 h. pH 5.30±0.04."
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "PT": 50,
+    "PG": 27,
+    "VitEA": 13,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg·g-1"
+   },
+   "drug_loaded": true,
+   "note": "Homogeneous, transparent fluid after 72 h. pH 5.18±0.07."
+  },
+  {
+   "label": "F5",
+   "comp": {
+    "PT": 48,
+    "PG": 27,
+    "VitEA": 15,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg·g-1"
+   },
+   "drug_loaded": true,
+   "note": "Separated into two phases after 72 h. Phase identities were unreported."
+  },
+  {
+   "label": "F1_blank",
+   "comp": {
+    "PT": 56,
+    "PG": 27,
+    "VitEA": 7,
+    "water": 10
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Drug-free F1 comparator for SAXS."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Effect of VitEA content",
+   "labels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "sample": "0.5 g per 6-cm dialysis bag, 14,000 Da MWCO, in triplicate",
+   "medium": "0.01 M PBS",
+   "volume_ml": 6,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig. 7a"
+  },
+  {
+   "test": "Optimized ISH2 versus marketed ointment",
+   "labels": [
+    "F1",
+    "Periocline®"
+   ],
+   "sample": "0.5 g per 6-cm dialysis bag, 14,000 Da MWCO, in triplicate",
+   "medium": "0.01 M PBS",
+   "volume_ml": 6,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig. 7b"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "Periocline®"
+ ],
+ "NON_PERCENT_SERIES": []
+}

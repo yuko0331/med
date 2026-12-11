@@ -1,0 +1,85 @@
+{
+ "study_id": "22837957",
+ "drug": {
+  "name": "gentamicin",
+  "loading_raw": "",
+  "salt_form": "sulfate"
+ },
+ "comp_unit": "%, w/w",
+ "FORMULATIONS": [
+  {
+   "label": "Implant 0%",
+   "comp": {
+    "hydroxyapatite": 0
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Translucent gel without visible particles."
+  },
+  {
+   "label": "Implant 2.5%",
+   "comp": {
+    "hydroxyapatite": 2.5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "Implant 5%",
+   "comp": {
+    "hydroxyapatite": 5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "Implant 10%",
+   "comp": {
+    "hydroxyapatite": 10
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "Implant 20%",
+   "comp": {
+    "hydroxyapatite": 20
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "Blank implant",
+   "comp": {
+    "hydroxyapatite": 2.5,
+    "water": 19.5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Prepared without gentamicin sulfate."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro dissolution in triplicate",
+   "labels": [
+    "Implant 0%",
+    "Implant 2.5%",
+    "Implant 5%",
+    "Implant 10%",
+    "Implant 20%"
+   ],
+   "sample": "About 1.6 g of implant in a topical dissolution cell",
+   "medium": "acetate-phosphate buffer containing Polysorbate 20",
+   "volume_ml": 500,
+   "apparatus": "USP_paddle",
+   "figure": "Fig 4"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

@@ -1,0 +1,381 @@
+{
+ "pmid": "32935235",
+ "pmcid": "PMC8096769",
+ "doi": "10.1007/s13346-020-00851-z",
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Oral bulk phytantriol and selachyl alcohol precursors (with delamanid) that self-assemble in situ into Pn3m and H2 phases in gastrointestinal fluids"
+ },
+ "system": "Bulk phytantriol (PHY) or selachyl alcohol (SA) non-digestible lipid precursors with delamanid, compared with reconstituted milk and aqueous suspension",
+ "route": {
+  "intended": "oral",
+  "in_vivo": "oral gavage (rat)"
+ },
+ "drugs": [
+  {
+   "name": "delamanid",
+   "salt_form": null,
+   "loading_raw": "drug/lipid ratio of 1:10 w/w",
+   "src": "Materials and methods: SAXS studies; Preparation of formulations"
+  }
+ ],
+ "comp_unit": "wt% of lipid vehicle (drug added at 1:10 w/w drug/lipid)",
+ "formulations": [
+  {
+   "label": "PHY",
+   "comp": {
+    "phytantriol": 100
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Neat bulk phytantriol (95% purity)",
+   "src": "Table 1; Materials and methods: SAXS studies"
+  },
+  {
+   "label": "PHY + delamanid",
+   "comp": {
+    "phytantriol": 100
+   },
+   "extra": {
+    "delamanid": "1:10 w/w drug/lipid"
+   },
+   "drug_loaded": true,
+   "note": "Bulk phytantriol with delamanid (excess drug in suspension); labelled 'Phytantriol' in Table 2",
+   "src": "Table 1; Table 2; Materials and methods"
+  },
+  {
+   "label": "SA",
+   "comp": {
+    "selachyl alcohol": 100
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Neat bulk selachyl alcohol (99% purity)",
+   "src": "Table 1; Materials and methods: SAXS studies"
+  },
+  {
+   "label": "SA + delamanid",
+   "comp": {
+    "selachyl alcohol": 100
+   },
+   "extra": {
+    "delamanid": "1:10 w/w drug/lipid"
+   },
+   "drug_loaded": true,
+   "note": "Bulk selachyl alcohol with delamanid (excess drug in suspension); labelled 'Selachyl alcohol' in Table 2",
+   "src": "Table 1; Table 2; Materials and methods"
+  }
+ ],
+ "phase": [
+  {
+   "label": "PHY",
+   "state": "excess water (~30 mg lipid in 1 mL water), incubated 48 h",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 64,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHY",
+   "state": "simulated gastric fluid (~30 mg lipid in 1 mL 0.1 M HCl), incubated 48 h",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 65,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHY",
+   "state": "simulated intestinal fluid (~30 mg lipid in 1 mL pH 6.5 Tris buffer with 4.70 mM NaTDC and 0.98 mM DOPC), 48 h",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 87,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHY + delamanid",
+   "state": "excess water (~30 mg lipid in 1 mL water), incubated 48 h",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 64,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHY + delamanid",
+   "state": "simulated gastric fluid (~30 mg lipid in 1 mL 0.1 M HCl), incubated 48 h",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 65,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHY + delamanid",
+   "state": "simulated intestinal fluid (~30 mg lipid in 1 mL pH 6.5 Tris buffer with 4.70 mM NaTDC and 0.98 mM DOPC), 48 h",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 92,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "SA",
+   "state": "excess water (~30 mg lipid in 1 mL water), incubated 48 h",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 55,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "SA",
+   "state": "simulated gastric fluid (~30 mg lipid in 1 mL 0.1 M HCl), incubated 48 h",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 56,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "SA",
+   "state": "simulated intestinal fluid (~30 mg lipid in 1 mL pH 6.5 Tris buffer with 4.70 mM NaTDC and 0.98 mM DOPC), 48 h",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 95,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "SA + delamanid",
+   "state": "excess water (~30 mg lipid in 1 mL water), incubated 48 h",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 56,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "SA + delamanid",
+   "state": "simulated gastric fluid (~30 mg lipid in 1 mL 0.1 M HCl), incubated 48 h",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 56,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "SA + delamanid",
+   "state": "simulated intestinal fluid (~30 mg lipid in 1 mL pH 6.5 Tris buffer with 4.70 mM NaTDC and 0.98 mM DOPC), 48 h",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 94,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "PHY + delamanid",
+   "is_control": false,
+   "species": "rat (Sprague Dawley, male, 280–320 g)",
+   "route": "oral gavage",
+   "dose_raw": "10 mg/kg (225 μL gavage)",
+   "sampling_raw": "0.5, 1, 1.5, 2, 3, 4, 6, 8, 24, 36, 48, 60, 72, 96 h",
+   "metrics": [
+    {
+     "name": "Tmax",
+     "value": 27.0,
+     "sd": 3.0,
+     "unit": "hr"
+    },
+    {
+     "name": "Cmax",
+     "value": 1055,
+     "sd": 29,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "AUC0-last",
+     "value": 31600,
+     "sd": 2230,
+     "unit": "hr ng/mL"
+    },
+    {
+     "name": "Relative bioavailability",
+     "value": 556,
+     "sd": null,
+     "unit": "% (printed unitless, suspension = 100)"
+    }
+   ],
+   "note": "Labelled 'Phytantriol' in Table 2; AUC0-last to 96 h; sd holds SEM (n = 4)",
+   "src": "Table 2"
+  },
+  {
+   "label": "SA + delamanid",
+   "is_control": false,
+   "species": "rat (Sprague Dawley, male, 280–320 g)",
+   "route": "oral gavage",
+   "dose_raw": "10 mg/kg (225 μL gavage)",
+   "sampling_raw": "0.5, 1, 1.5, 2, 3, 4, 6, 8, 24, 36, 48, 60, 72, 96 h",
+   "metrics": [
+    {
+     "name": "Tmax",
+     "value": 20.0,
+     "sd": 4.0,
+     "unit": "hr"
+    },
+    {
+     "name": "Cmax",
+     "value": 1586,
+     "sd": 93,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "AUC0-last",
+     "value": 36600,
+     "sd": 5080,
+     "unit": "hr ng/mL"
+    },
+    {
+     "name": "Relative bioavailability",
+     "value": 645,
+     "sd": null,
+     "unit": "% (printed unitless, suspension = 100)"
+    }
+   ],
+   "note": "Labelled 'Selachyl alcohol' in Table 2; AUC0-last to 96 h; sd holds SEM (n = 4)",
+   "src": "Table 2"
+  },
+  {
+   "label": "Milk",
+   "is_control": true,
+   "species": "rat (Sprague Dawley, male, 280–320 g)",
+   "route": "oral gavage",
+   "dose_raw": "10 mg/kg (225 μL gavage)",
+   "sampling_raw": "0.5, 1, 1.5, 2, 3, 4, 6, 8, 24, 36, 48 h",
+   "metrics": [
+    {
+     "name": "Tmax",
+     "value": 6.5,
+     "sd": 1.0,
+     "unit": "hr"
+    },
+    {
+     "name": "Cmax",
+     "value": 412,
+     "sd": 38,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "AUC0-last",
+     "value": 9170,
+     "sd": 613,
+     "unit": "hr ng/mL"
+    },
+    {
+     "name": "Relative bioavailability",
+     "value": 162,
+     "sd": null,
+     "unit": "% (printed unitless, suspension = 100)"
+    }
+   ],
+   "note": "Digestible comparator (9% fat reconstituted milk in Tris buffer, 1:10 w/w drug/lipid); AUC0-last to 48 h; sd holds SEM (n = 4)",
+   "src": "Table 2"
+  },
+  {
+   "label": "Aqueous saline suspension",
+   "is_control": true,
+   "species": "rat (Sprague Dawley, male, 280–320 g)",
+   "route": "oral gavage",
+   "dose_raw": "10 mg/kg (225 μL gavage)",
+   "sampling_raw": "0.5, 1, 1.5, 2, 3, 4, 6, 8, 24, 36, 48, 60, 72, 96 h",
+   "metrics": [
+    {
+     "name": "Tmax",
+     "value": 3.4,
+     "sd": 1.0,
+     "unit": "hr"
+    },
+    {
+     "name": "Cmax",
+     "value": 256,
+     "sd": 45,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "AUC0-last",
+     "value": 5680,
+     "sd": 2530,
+     "unit": "hr ng/mL"
+    },
+    {
+     "name": "Relative bioavailability",
+     "value": 100,
+     "sd": null,
+     "unit": "% (printed unitless, suspension = 100)"
+    }
+   ],
+   "note": "Control (0.5% v/v sodium carboxymethylcellulose, 0.4% v/v Tween 80 in saline); AUC0-last to 96 h; sd holds SEM (n = 4)",
+   "src": "Table 2"
+  }
+ ],
+ "digitize": [
+  "Fig 3: mean dose-normalised plasma concentration-time profiles of 4 groups over 96 h (48 h for milk)"
+ ],
+ "flags": [
+  "No in vitro release or rheology data reported; study reports SAXS phase behaviour, lipid equilibrium solubility, milk lipolysis (Fig S1), and rat oral PK",
+  "Table 2 calls drug-loaded formulations 'Phytantriol' and 'Selachyl alcohol'; mapped to 'PHY + delamanid' and 'SA + delamanid' from Table 1",
+  "Delamanid loading (1:10 w/w drug/lipid) exceeds solubility in PHY (~0.14 ± 0.01 mg/g) and SA (0.41 ± 0.03 mg/g); excess drug crystals suspended",
+  "Table 2 reports error values as SEM (n = 4), recorded in sd field without converting to SD",
+  "Milk (9% fat reconstituted milk, 1:10 w/w drug/lipid) treated as non-LC comparator control in invivo; sampled to 48 h vs 96 h",
+  "Minor SAXS peaks from coexisting Ia3d cubic phases (Table S1, unavailable) and non-equilibrium Pn3m/H2 spacings were noted alongside Table 1 predominant phases",
+  "Methods state 10 mg/kg dose at 1:10 w/w drug/lipid and 225 µL oral gavage; actual dose weighed via syringe and normalised to 10 mg/kg"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

@@ -1,0 +1,195 @@
+{
+ "study_id": "31544551",
+ "formulations": [
+  {
+   "label": "FQ",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 67.96,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.13,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "pilocarpine nitrate",
+     "wt_pct": 2.91,
+     "raw": "3 wt%, with respect to PYT/water binary system",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank Q2 vehicle is PYT/water 70/30 w/w with 3 wt% pilocarpine nitrate (PN) added with respect to the PYT/water binary system (100 + 3 = 103 parts; scaled by 100/103). Note that release and animal sections state 50 mg gel contained 1.50 mg PN (3.00 wt% of final gel, which would give 67.90% PYT, 29.10% water, 3.00% PN)."
+  },
+  {
+   "label": "FH",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 69.08,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 3.74,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.27,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "pilocarpine nitrate",
+     "wt_pct": 2.91,
+     "raw": "3 wt%",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank H2 vehicle is PYT/TAG/water 71.15:3.85:25 w/w/w (summing to 100) prepared by the same method as FQ with 3 wt% PN relative to the ternary vehicle (100 + 3 = 103 parts; scaled by 100/103). TAG is described in Section 2.2.2 as TAG containing medium-chain fatty acids and mapped to MCT. Note that release and animal sections state 50 mg gel contained 1.50 mg PN (3.00 wt% of final gel, which would give 69.02% PYT, 3.73% TAG, 24.25% water, 3.00% PN)."
+  },
+  {
+   "label": "FQ_fluorescein",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 69.31,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.7,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "sodium fluorescein",
+     "canonical": "other:sodium_fluorescein",
+     "class": "dye",
+     "wt_pct": 0.99,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Drug-free fluorescent tracer Q2 gel where PN was replaced by 1 wt% sodium fluorescein (dissolved in the aqueous phase) using the same preparation method as FQ (1 part tracer per 100 parts 70:30 PYT/water vehicle = 0.99 wt%, giving 0.495 mg ≈ 0.50 mg per 50 mg gel; if taken directly as 0.50 mg per 50 mg final gel = 1.00 wt%, components are 69.30% PYT, 29.70% water, 1.00% sodium fluorescein)."
+  },
+  {
+   "label": "FH_fluorescein",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 70.45,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 3.81,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.75,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "sodium fluorescein",
+     "canonical": "other:sodium_fluorescein",
+     "class": "dye",
+     "wt_pct": 0.99,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Drug-free fluorescent tracer H2 gel where PN was replaced by 1 wt% sodium fluorescein (dissolved in the aqueous phase) using the same preparation method as FH (1 part tracer per 100 parts 71.15:3.85:25 PYT/TAG/water vehicle = 0.99 wt%, giving 0.495 mg ≈ 0.50 mg per 50 mg gel; if taken directly as 0.50 mg per 50 mg final gel = 1.00 wt%, components are 70.44% PYT, 3.81% TAG, 24.75% water, 1.00% sodium fluorescein)."
+  },
+  {
+   "label": "Eye drops",
+   "state": "solution",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "pilocarpine nitrate",
+     "wt_pct": 1.0,
+     "raw": "1.50 mg PN in 150 μL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 1.0,
+   "notes": "Commercial PN eye drops purchased from Shandong Doctor Lunfruida Pharmaceutical Co., Ltd. Article states 150 μL contains 1.50 mg PN (10 mg/mL = 1.00 wt% assuming aqueous density of 1.00 g/mL). Marked complete: false because the commercial vehicle/excipient composition (water, buffers, tonicity agents, preservatives, or viscosity modifiers) is not stated in the article."
+  }
+ ],
+ "doses": [
+  {
+   "test": "PN release into simulated tear fluid",
+   "label": "FQ",
+   "dose_mg": 1.5,
+   "sample_amount": "50 mg",
+   "area_cm2": null,
+   "how": "reported directly (50 mg gel containing 1.50 mg PN; note 50 mg x 2.91 wt% = 1.46 mg on strict 3/103 basis)",
+   "evidence": "50 mg of each of the LC gels containing 1.50 mg PN was placed in the dialysis membrane"
+  },
+  {
+   "test": "PN release into simulated tear fluid",
+   "label": "FH",
+   "dose_mg": 1.5,
+   "sample_amount": "50 mg",
+   "area_cm2": null,
+   "how": "reported directly (50 mg gel containing 1.50 mg PN; note 50 mg x 2.91 wt% = 1.46 mg on strict 3/103 basis)",
+   "evidence": "50 mg of each of the LC gels containing 1.50 mg PN was placed in the dialysis membrane"
+  },
+  {
+   "test": "PN release into simulated tear fluid",
+   "label": "Eye drops",
+   "dose_mg": 1.5,
+   "sample_amount": "150 μL",
+   "area_cm2": null,
+   "how": "reported directly (150 μL eye drops containing 1.50 mg PN)",
+   "evidence": "Meanwhile, 150 μL of eye drops containing 1.50 mg PN was used as the control group."
+  }
+ ],
+ "flags": [
+  "Minor drug-loading basis discrepancy in FQ and FH: preparation section states PN was added at '3 wt%, with respect to PYT/water binary system' (giving 3/103 = 2.91 wt% PN, i.e., 1.46 mg per 50 mg gel), whereas release, permeation, PK, and PD sections state 50 mg gel contained 1.50 mg PN (3.00 wt% of final gel).",
+  "Ambiguous phrasing in FQ_fluorescein and FH_fluorescein preparation: text states PN was replaced by '1 wt% sodium fluorescein in the aqueous phase', but immediately clarifies '50 mg LC gels ... all contain 0.50 mg of sodium fluorescein', confirming ~1 wt% of the whole gel (dissolved via the aqueous phase) rather than 1 wt% of the water fraction alone.",
+  "TAG chemical specificity: Materials lists 'triglyceride (TAG, purity > 99.0%)' without naming a specific triglyceride, while Section 2.2.2 describes it as 'TAG containing medium-chain fatty acids' (citing Libster et al., 2007, which used tricaprylin); mapped to MCT rather than tricaprylin since tricaprylin is not explicitly named in this article.",
+  "Commercial control 'Eye drops' has unstated excipients: only the drug concentration (1.50 mg PN per 150 μL = 10 mg/mL) and manufacturer are reported, so complete is set to false."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

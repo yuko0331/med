@@ -1,0 +1,907 @@
+{
+ "task_id": "32521610_fig4",
+ "image_size": [
+  739,
+  1220
+ ],
+ "panels": [
+  {
+   "panel": "a",
+   "kind": "release",
+   "plot_bbox_px": [
+    94,
+    26,
+    712,
+    472
+   ],
+   "x_axis": {
+    "title": "Time (min)",
+    "unit": "min",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 94
+     },
+     {
+      "value": 500,
+      "px": 197
+     },
+     {
+      "value": 1000,
+      "px": 300
+     },
+     {
+      "value": 1500,
+      "px": 403
+     },
+     {
+      "value": 2000,
+      "px": 506
+     },
+     {
+      "value": 2500,
+      "px": 609
+     },
+     {
+      "value": 3000,
+      "px": 712
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Vancomycin released (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 472
+     },
+     {
+      "value": 20,
+      "px": 383
+     },
+     {
+      "value": 40,
+      "px": 293
+     },
+     {
+      "value": 60,
+      "px": 204
+     },
+     {
+      "value": 80,
+      "px": 115
+     },
+     {
+      "value": 100,
+      "px": 26
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "Hexagonal phase without the triblock copolymer",
+     "label": null,
+     "style": "filled black circles, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        94,
+        472
+       ]
+      },
+      {
+       "x": 5,
+       "y": 0.15,
+       "y_err": null,
+       "px": [
+        95,
+        471
+       ]
+      },
+      {
+       "x": 10,
+       "y": 0.19,
+       "y_err": null,
+       "px": [
+        96,
+        471
+       ]
+      },
+      {
+       "x": 30,
+       "y": 0.3,
+       "y_err": null,
+       "px": [
+        100,
+        471
+       ]
+      },
+      {
+       "x": 60,
+       "y": 0.37,
+       "y_err": null,
+       "px": [
+        106,
+        470
+       ]
+      },
+      {
+       "x": 120,
+       "y": 0.71,
+       "y_err": null,
+       "px": [
+        119,
+        469
+       ]
+      },
+      {
+       "x": 180,
+       "y": 0.98,
+       "y_err": null,
+       "px": [
+        131,
+        468
+       ]
+      },
+      {
+       "x": 360,
+       "y": 1.36,
+       "y_err": null,
+       "px": [
+        168,
+        466
+       ]
+      },
+      {
+       "x": 600,
+       "y": 2.03,
+       "y_err": null,
+       "px": [
+        218,
+        463
+       ]
+      },
+      {
+       "x": 1440,
+       "y": 2.74,
+       "y_err": 0.39,
+       "px": [
+        391,
+        460
+       ]
+      },
+      {
+       "x": 2880,
+       "y": 4.03,
+       "y_err": 0.67,
+       "px": [
+        688,
+        454
+       ]
+      }
+     ],
+     "note": "Early markers at 0-60 min overlap horizontally near the origin; at 360 and 600 min the filled black circles are partially overlapped from above by the 1% w/w open circles. Small error bar caps protrude slightly beyond the circle diameter at 1440 and 2880 min."
+    },
+    {
+     "legend": "Liquid crystalline phases with the triblock copolymer, 1% w/w",
+     "label": "TC1",
+     "style": "open white circles with black outline, solid black line",
+     "points": [
+      {
+       "x": 360,
+       "y": 2.06,
+       "y_err": null,
+       "px": [
+        168,
+        463
+       ]
+      },
+      {
+       "x": 600,
+       "y": 2.4,
+       "y_err": 1.17,
+       "px": [
+        218,
+        461
+       ]
+      },
+      {
+       "x": 1440,
+       "y": 4.43,
+       "y_err": 1.75,
+       "px": [
+        391,
+        452
+       ]
+      },
+      {
+       "x": 2880,
+       "y": 6.97,
+       "y_err": 2.08,
+       "px": [
+        688,
+        441
+       ]
+      }
+     ],
+     "note": "Only plotted from 360 min onward (no markers or connecting lines below 360 min). At 360 min no separate error bar cap is visible on the open circle (the cap above it belongs to the lower error bar of the 5% w/w series)."
+    },
+    {
+     "legend": "Liquid crystalline phases with the triblock copolymer, 5% w/w",
+     "label": "TC5",
+     "style": "filled black downward-pointing triangles, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 5.26,
+       "y_err": null,
+       "px": [
+        94,
+        448
+       ]
+      },
+      {
+       "x": 5,
+       "y": 3.02,
+       "y_err": null,
+       "px": [
+        95,
+        458
+       ]
+      },
+      {
+       "x": 10,
+       "y": 4.07,
+       "y_err": null,
+       "px": [
+        96,
+        454
+       ]
+      },
+      {
+       "x": 60,
+       "y": 4.18,
+       "y_err": null,
+       "px": [
+        106,
+        453
+       ]
+      },
+      {
+       "x": 120,
+       "y": 3.69,
+       "y_err": 2.49,
+       "px": [
+        119,
+        456
+       ]
+      },
+      {
+       "x": 180,
+       "y": 3.31,
+       "y_err": 2.4,
+       "px": [
+        131,
+        457
+       ]
+      },
+      {
+       "x": 360,
+       "y": 7.2,
+       "y_err": 2.58,
+       "px": [
+        168,
+        440
+       ]
+      },
+      {
+       "x": 600,
+       "y": 13.13,
+       "y_err": 3.27,
+       "px": [
+        218,
+        413
+       ]
+      },
+      {
+       "x": 1440,
+       "y": 19.68,
+       "y_err": 3.43,
+       "px": [
+        391,
+        384
+       ]
+      },
+      {
+       "x": 2880,
+       "y": 23.82,
+       "y_err": 4.47,
+       "px": [
+        688,
+        366
+       ]
+      }
+     ],
+     "note": "No 30 min point is drawn for the 5% w/w series (confirmed by the gap in panel b). Early markers at 0, 5 and 10 min overlap tightly near x=94-96."
+    },
+    {
+     "legend": "Liquid crystalline phases with the triblock copolymer, 10% w/w",
+     "label": "TC10",
+     "style": "open white upward-pointing triangles with black outline, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 7.16,
+       "y_err": null,
+       "px": [
+        94,
+        440
+       ]
+      },
+      {
+       "x": 5,
+       "y": 7.84,
+       "y_err": null,
+       "px": [
+        95,
+        437
+       ]
+      },
+      {
+       "x": 10,
+       "y": 9.81,
+       "y_err": null,
+       "px": [
+        96,
+        428
+       ]
+      },
+      {
+       "x": 30,
+       "y": 13.28,
+       "y_err": null,
+       "px": [
+        100,
+        413
+       ]
+      },
+      {
+       "x": 60,
+       "y": 13.62,
+       "y_err": null,
+       "px": [
+        106,
+        411
+       ]
+      },
+      {
+       "x": 120,
+       "y": 8.85,
+       "y_err": 10.71,
+       "px": [
+        119,
+        432
+       ]
+      },
+      {
+       "x": 180,
+       "y": 9.92,
+       "y_err": 10.84,
+       "px": [
+        131,
+        428
+       ]
+      },
+      {
+       "x": 360,
+       "y": 11.27,
+       "y_err": 14.89,
+       "px": [
+        168,
+        422
+       ]
+      },
+      {
+       "x": 600,
+       "y": 16.74,
+       "y_err": 19.92,
+       "px": [
+        218,
+        397
+       ]
+      },
+      {
+       "x": 1440,
+       "y": 26.48,
+       "y_err": 18.36,
+       "px": [
+        391,
+        354
+       ]
+      },
+      {
+       "x": 2880,
+       "y": 41.15,
+       "y_err": 7.98,
+       "px": [
+        688,
+        288
+       ]
+      }
+     ],
+     "note": "Early markers at 0, 5 and 10 min overlap near x=94-96. At 120-600 min, lower error bars extend below 0% and are clipped at the x-axis; y_err is read from the unclipped upper error bar."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Sampling points at 0, 5, 10, 30 and 60 min are tightly clustered near x=94-106 px, causing partial marker overlap, and vertical error bars overlap across series at 120-1440 min."
+  },
+  {
+   "panel": "b",
+   "kind": "release",
+   "plot_bbox_px": [
+    95,
+    655,
+    711,
+    1099
+   ],
+   "x_axis": {
+    "title": "Time^1/2 (min^1/2)",
+    "unit": "sqrt_min",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 95
+     },
+     {
+      "value": 10,
+      "px": 197
+     },
+     {
+      "value": 20,
+      "px": 300
+     },
+     {
+      "value": 30,
+      "px": 403
+     },
+     {
+      "value": 40,
+      "px": 506
+     },
+     {
+      "value": 50,
+      "px": 608
+     },
+     {
+      "value": 60,
+      "px": 711
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Vancomycin released (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1099
+     },
+     {
+      "value": 20,
+      "px": 1010
+     },
+     {
+      "value": 40,
+      "px": 921
+     },
+     {
+      "value": 60,
+      "px": 833
+     },
+     {
+      "value": 80,
+      "px": 744
+     },
+     {
+      "value": 100,
+      "px": 655
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "Hexagonal phase without the triblock copolymer",
+     "label": null,
+     "style": "filled black circles, solid black line",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        95,
+        1099
+       ]
+      },
+      {
+       "x": 2.24,
+       "y": 0.16,
+       "y_err": null,
+       "px": [
+        118,
+        1098
+       ]
+      },
+      {
+       "x": 3.16,
+       "y": 0.18,
+       "y_err": null,
+       "px": [
+        127,
+        1098
+       ]
+      },
+      {
+       "x": 5.48,
+       "y": 0.23,
+       "y_err": null,
+       "px": [
+        151,
+        1098
+       ]
+      },
+      {
+       "x": 7.75,
+       "y": 0.25,
+       "y_err": null,
+       "px": [
+        174,
+        1098
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 0.45,
+       "y_err": null,
+       "px": [
+        207,
+        1097
+       ]
+      },
+      {
+       "x": 13.42,
+       "y": 0.5,
+       "y_err": null,
+       "px": [
+        233,
+        1097
+       ]
+      },
+      {
+       "x": 18.97,
+       "y": 0.74,
+       "y_err": null,
+       "px": [
+        290,
+        1096
+       ]
+      },
+      {
+       "x": 24.49,
+       "y": 1.01,
+       "y_err": null,
+       "px": [
+        346,
+        1094
+       ]
+      },
+      {
+       "x": 37.95,
+       "y": 1.33,
+       "y_err": null,
+       "px": [
+        485,
+        1093
+       ]
+      },
+      {
+       "x": 53.67,
+       "y": 2.03,
+       "y_err": null,
+       "px": [
+        646,
+        1090
+       ]
+      }
+     ],
+     "note": "At x=18.97 and 24.49 min^1/2 the filled black circles are partially overlapped from above by the 1% w/w open circles. Notably, the drawn y-values of this control curve in panel b are approximately half of those drawn in panel a (reaching ~2.0% vs ~4.0% at 2880 min) and show no visible error bars."
+    },
+    {
+     "legend": "Liquid crystalline phases with the triblock copolymer, 1% w/w",
+     "label": "TC1",
+     "style": "open white circles with black outline, solid black line",
+     "points": [
+      {
+       "x": 18.97,
+       "y": 2.03,
+       "y_err": null,
+       "px": [
+        290,
+        1090
+       ]
+      },
+      {
+       "x": 24.49,
+       "y": 2.4,
+       "y_err": 1.17,
+       "px": [
+        346,
+        1088
+       ]
+      },
+      {
+       "x": 37.95,
+       "y": 4.35,
+       "y_err": 1.85,
+       "px": [
+        485,
+        1080
+       ]
+      },
+      {
+       "x": 53.67,
+       "y": 7.02,
+       "y_err": 2.01,
+       "px": [
+        646,
+        1068
+       ]
+      }
+     ],
+     "note": "Only plotted from x=18.97 min^1/2 (360 min) onward. At x=18.97 min^1/2 no separate error bar cap is visible on the open circle (the cap above it belongs to the lower error bar of the 5% w/w series)."
+    },
+    {
+     "legend": "Liquid crystalline phases with the triblock copolymer, 5% w/w",
+     "label": "TC5",
+     "style": "filled black downward-pointing triangles, solid black line",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 5.24,
+       "y_err": null,
+       "px": [
+        95,
+        1076
+       ]
+      },
+      {
+       "x": 2.24,
+       "y": 2.99,
+       "y_err": null,
+       "px": [
+        118,
+        1086
+       ]
+      },
+      {
+       "x": 3.16,
+       "y": 4.1,
+       "y_err": null,
+       "px": [
+        127,
+        1081
+       ]
+      },
+      {
+       "x": 7.75,
+       "y": 4.21,
+       "y_err": null,
+       "px": [
+        174,
+        1080
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 3.69,
+       "y_err": 2.48,
+       "px": [
+        207,
+        1083
+       ]
+      },
+      {
+       "x": 13.42,
+       "y": 3.31,
+       "y_err": 2.4,
+       "px": [
+        233,
+        1084
+       ]
+      },
+      {
+       "x": 18.97,
+       "y": 7.2,
+       "y_err": 2.58,
+       "px": [
+        290,
+        1067
+       ]
+      },
+      {
+       "x": 24.49,
+       "y": 13.17,
+       "y_err": 3.34,
+       "px": [
+        346,
+        1040
+       ]
+      },
+      {
+       "x": 37.95,
+       "y": 19.66,
+       "y_err": 3.43,
+       "px": [
+        485,
+        1012
+       ]
+      },
+      {
+       "x": 53.67,
+       "y": 23.79,
+       "y_err": 4.47,
+       "px": [
+        646,
+        993
+       ]
+      }
+     ],
+     "note": "Discontinuous between x=3.16 and x=7.75 min^1/2 (no marker or line segment at x=5.48 min^1/2)."
+    },
+    {
+     "legend": "Liquid crystalline phases with the triblock copolymer, 10% w/w",
+     "label": "TC10",
+     "style": "open white upward-pointing triangles with black outline, solid black line",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 7.2,
+       "y_err": null,
+       "px": [
+        95,
+        1067
+       ]
+      },
+      {
+       "x": 2.24,
+       "y": 7.83,
+       "y_err": null,
+       "px": [
+        118,
+        1064
+       ]
+      },
+      {
+       "x": 3.16,
+       "y": 9.83,
+       "y_err": null,
+       "px": [
+        127,
+        1055
+       ]
+      },
+      {
+       "x": 5.48,
+       "y": 13.28,
+       "y_err": null,
+       "px": [
+        151,
+        1040
+       ]
+      },
+      {
+       "x": 7.75,
+       "y": 13.62,
+       "y_err": null,
+       "px": [
+        174,
+        1038
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 8.84,
+       "y_err": 10.67,
+       "px": [
+        207,
+        1060
+       ]
+      },
+      {
+       "x": 13.42,
+       "y": 9.95,
+       "y_err": 10.8,
+       "px": [
+        233,
+        1055
+       ]
+      },
+      {
+       "x": 18.97,
+       "y": 11.3,
+       "y_err": 14.87,
+       "px": [
+        290,
+        1049
+       ]
+      },
+      {
+       "x": 24.49,
+       "y": 16.72,
+       "y_err": 19.9,
+       "px": [
+        346,
+        1025
+       ]
+      },
+      {
+       "x": 37.95,
+       "y": 26.44,
+       "y_err": 18.37,
+       "px": [
+        485,
+        982
+       ]
+      },
+      {
+       "x": 53.67,
+       "y": 41.12,
+       "y_err": 7.96,
+       "px": [
+        646,
+        916
+       ]
+      }
+     ],
+     "note": "At x=10.95-24.49 min^1/2, lower error bars extend below 0% and are clipped at the x-axis; y_err is read from the unclipped upper error bar."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Replots the full 0-2880 min release dataset (0 to 53.67 min^1/2) against square-root time, clearly resolving the early time points; vertical error bars overlap across series at 10.95-37.95 min^1/2."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "In panel b, the control series ('Hexagonal phase without the triblock copolymer') is drawn at approximately half the y-values shown in panel a (~2.0% vs ~4.0% at 2880 min), whereas the three TC series match closely between panels a and b."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "pharmaceutics-12-00521-g004.jpg",
+  "size": [
+   739,
+   1220
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

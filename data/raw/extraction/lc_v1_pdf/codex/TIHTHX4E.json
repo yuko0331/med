@@ -1,0 +1,720 @@
+{
+ "pmid": "unknown",
+ "pmcid": null,
+ "doi": "10.1691/ph.2017.6190",
+ "year": 2017,
+ "journal": "Pharmazie",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "An injectable liquid precursor forms a reversed hexagonal gel upon hydration and sustains local minocycline hydrochloride release."
+ },
+ "system": "Phytantriol (PT), propylene glycol (PG), vitamin E acetate (VitEA), and water",
+ "route": {
+  "intended": "local periodontal pocket injection",
+  "in_vivo": "periodontal pocket injection in rats"
+ },
+ "drugs": [
+  {
+   "name": "minocycline",
+   "salt_form": "hydrochloride",
+   "loading_raw": "20 mg·g-1",
+   "src": "Table 1"
+  }
+ ],
+ "comp_unit": "percentage by weight of vehicle",
+ "formulations": [
+  {
+   "label": "F1",
+   "comp": {
+    "PT": 56,
+    "PG": 27,
+    "VitEA": 7,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg·g-1"
+   },
+   "drug_loaded": true,
+   "note": "Optimal formulation. Homogeneous, transparent fluid after 72 h. pH 5.37±0.06.",
+   "src": "Tables 1 and 2; Sections 2.1 and 2.5.1"
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "PT": 54,
+    "PG": 27,
+    "VitEA": 9,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg·g-1"
+   },
+   "drug_loaded": true,
+   "note": "Homogeneous, transparent fluid after 72 h. pH 5.25±0.05.",
+   "src": "Tables 1 and 2; Section 2.1"
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "PT": 52,
+    "PG": 27,
+    "VitEA": 11,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg·g-1"
+   },
+   "drug_loaded": true,
+   "note": "Homogeneous, transparent fluid after 72 h. pH 5.30±0.04.",
+   "src": "Tables 1 and 2; Section 2.1"
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "PT": 50,
+    "PG": 27,
+    "VitEA": 13,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg·g-1"
+   },
+   "drug_loaded": true,
+   "note": "Homogeneous, transparent fluid after 72 h. pH 5.18±0.07.",
+   "src": "Tables 1 and 2; Section 2.1"
+  },
+  {
+   "label": "F5",
+   "comp": {
+    "PT": 48,
+    "PG": 27,
+    "VitEA": 15,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg·g-1"
+   },
+   "drug_loaded": true,
+   "note": "Separated into two phases after 72 h. Phase identities were unreported.",
+   "src": "Table 1; Section 2.1"
+  },
+  {
+   "label": "F1_blank",
+   "comp": {
+    "PT": 56,
+    "PG": 27,
+    "VitEA": 7,
+    "water": 10
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Drug-free F1 comparator for SAXS.",
+   "src": "Fig. 4 caption; Table 1"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F1",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Fig. 2a caption; Sections 2.1 and 3.3"
+  },
+  {
+   "label": "F1",
+   "state": "gel formed in excess water",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Fig. 3 caption; Sections 2.1 and 3.3"
+  },
+  {
+   "label": "F2",
+   "state": "gel formed in excess water",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Fig. 3 caption; Sections 2.1 and 3.3"
+  },
+  {
+   "label": "F3",
+   "state": "gel formed in excess water",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Fig. 3 caption; Sections 2.1 and 3.3"
+  },
+  {
+   "label": "F4",
+   "state": "gel formed in excess water",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Fig. 3 caption; Sections 2.1 and 3.3"
+  },
+  {
+   "label": "F1",
+   "state": "gel after 72 h in excess water",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS, relative peak positions 1:√3:√4",
+   "src": "Fig. 4 caption; Sections 2.2 and 3.4"
+  },
+  {
+   "label": "F1_blank",
+   "state": "gel after 72 h in excess water",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig. 4 caption; Sections 2.2 and 3.4"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "PT/PG/water phase diagram from a previous study, cited as the basis for precursor selection.",
+   "src": "Sections 2.1 and 3.2"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": null,
+   "cond": "Dental syringe, 0.5 mm inner diameter, room temperature, n=3.",
+   "src": "Table 2; Section 3.6.1"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": null,
+   "cond": "Dental syringe, 0.5 mm inner diameter, room temperature, n=3.",
+   "src": "Table 2; Section 3.6.1"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": null,
+   "cond": "Dental syringe, 0.5 mm inner diameter, room temperature, n=3.",
+   "src": "Table 2; Section 3.6.1"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": null,
+   "cond": "Dental syringe, 0.5 mm inner diameter, room temperature, n=3.",
+   "src": "Table 2; Section 3.6.1"
+  },
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "≤15",
+   "sd": null,
+   "unit": "min",
+   "cond": "Rat periodontal pocket after injection. A probe confirmed formation of a cohesive mass.",
+   "src": "Table 2; Section 3.6.2"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "≤15",
+   "sd": null,
+   "unit": "min",
+   "cond": "Rat periodontal pocket after injection. A probe confirmed formation of a cohesive mass.",
+   "src": "Table 2; Section 3.6.2"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "≤30",
+   "sd": null,
+   "unit": "min",
+   "cond": "Rat periodontal pocket after injection. A probe confirmed formation of a cohesive mass.",
+   "src": "Table 2; Section 3.6.2"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "≤60",
+   "sd": null,
+   "unit": "min",
+   "cond": "Rat periodontal pocket after injection. A probe confirmed formation of a cohesive mass.",
+   "src": "Table 2; Section 3.6.2"
+  },
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "other",
+   "value": "G″ > G′ throughout the frequency sweep",
+   "sd": null,
+   "unit": null,
+   "cond": "25 °C, 0.1% strain, 0.01-100 rad·s-1.",
+   "src": "Fig. 5a; Sections 2.3 and 3.5"
+  },
+  {
+   "label": "F1",
+   "sample": "gel",
+   "test": "other",
+   "value": "Both moduli increased with frequency. G″ > G′ at low frequencies and G′ > G″ above crossover.",
+   "sd": null,
+   "unit": null,
+   "cond": "Excess water, 37 °C, 0.5% strain, 0.01-100 rad·s-1.",
+   "src": "Fig. 5b; Sections 2.3 and 3.5"
+  },
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "Viscosity was independent of shear rate. Flow was Newtonian-like.",
+   "sd": null,
+   "unit": null,
+   "cond": "Steady flow, 25 °C, shear rate 1-200 s-1.",
+   "src": "Fig. 6; Sections 2.3 and 3.5"
+  }
+ ],
+ "release": [
+  {
+   "test": "Effect of VitEA content",
+   "labels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "0.5 g per 6-cm dialysis bag, 14,000 Da MWCO, in triplicate",
+   "medium": "0.01 M PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 6,
+   "temp_c": 37.0,
+   "agitation": "Horizontal shaker, 60 rpm, 37.0±0.5 °C",
+   "replacement": "All release medium was withdrawn and replaced with fresh medium at each sampling.",
+   "duration_raw": "240 h",
+   "sampling_raw": "0.5, 1, 2, 4, 6, 8, 12, 24, 48, 72, 96, 120, 144, 168, 192, 216, and 240 h",
+   "figure": "Fig. 7a",
+   "points": [
+    {
+     "label": "F1",
+     "t_raw": 240,
+     "t_unit": "h",
+     "op": ">",
+     "pct": 95,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.5.1"
+    }
+   ],
+   "kinetics": [],
+   "src": "Sections 2.5.1, 3.1 and 3.7; Fig. 7a caption"
+  },
+  {
+   "test": "Optimized ISH2 versus marketed ointment",
+   "labels": [
+    "F1",
+    "Periocline®"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "0.5 g per 6-cm dialysis bag, 14,000 Da MWCO, in triplicate",
+   "medium": "0.01 M PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 6,
+   "temp_c": 37.0,
+   "agitation": "Horizontal shaker, 60 rpm, 37.0±0.5 °C",
+   "replacement": "All release medium was withdrawn and replaced with fresh medium at each sampling.",
+   "duration_raw": "240 h",
+   "sampling_raw": "0.5, 1, 2, 4, 6, 8, 12, 24, 48, 72, 96, 120, 144, 168, 192, 216, and 240 h",
+   "figure": "Fig. 7b",
+   "points": [
+    {
+     "label": "F1",
+     "t_raw": 240,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 90,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.5.2"
+    },
+    {
+     "label": "Periocline®",
+     "is_control": true,
+     "t_raw": 240,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 70,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.5.2"
+    }
+   ],
+   "kinetics": [],
+   "src": "Sections 2.5.2, 3.1 and 3.7; Fig. 7b caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "F1",
+   "is_control": false,
+   "species": "male SPF rat",
+   "route": "periodontal pocket injection",
+   "dose_raw": "ISH2 containing 10 mg MH every week for 28 days",
+   "sampling_raw": "Gingival index and pocket depth at 1, 2, 3, and 4 weeks. Alveolar bone loss after 4 weeks.",
+   "metrics": [
+    {
+     "name": "Gingival index, 1 week",
+     "value": 2.8,
+     "sd": 0.092,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Gingival index, 2 weeks",
+     "value": 2.062,
+     "sd": 0.112,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Gingival index, 3 weeks",
+     "value": 1.281,
+     "sd": 0.046,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Gingival index, 4 weeks",
+     "value": 0.567,
+     "sd": 0.033,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Pocket depth, 1 week",
+     "value": 1.619,
+     "sd": 0.09,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Pocket depth, 2 weeks",
+     "value": 1.493,
+     "sd": 0.07,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Pocket depth, 3 weeks",
+     "value": 1.168,
+     "sd": 0.089,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Pocket depth, 4 weeks",
+     "value": 0.747,
+     "sd": 0.069,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Alveolar bone loss, 4 weeks",
+     "value": 0.51,
+     "sd": 0.005,
+     "unit": null,
+     "src": "Table 5; Section 3.8"
+    }
+   ],
+   "note": "At 4 weeks, gingival index, pocket depth, and alveolar bone loss showed no significant difference from Periocline® (p > 0.05).",
+   "src": "Abstract; Sections 2.6, 3.1 and 3.8; Tables 3–5"
+  },
+  {
+   "label": "Periocline®",
+   "is_control": true,
+   "species": "male SPF rat",
+   "route": "periodontal pocket injection",
+   "dose_raw": "0.5 g Periocline® every week for 28 days",
+   "sampling_raw": "Gingival index and pocket depth at 1, 2, 3, and 4 weeks. Alveolar bone loss after 4 weeks.",
+   "metrics": [
+    {
+     "name": "Gingival index, 1 week",
+     "value": 2.8,
+     "sd": 0.1,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Gingival index, 2 weeks",
+     "value": 2.067,
+     "sd": 0.251,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Gingival index, 3 weeks",
+     "value": 1.267,
+     "sd": 0.057,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Gingival index, 4 weeks",
+     "value": 0.633,
+     "sd": 0.058,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Pocket depth, 1 week",
+     "value": 1.67,
+     "sd": 0.032,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Pocket depth, 2 weeks",
+     "value": 1.494,
+     "sd": 0.067,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Pocket depth, 3 weeks",
+     "value": 1.121,
+     "sd": 0.047,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Pocket depth, 4 weeks",
+     "value": 0.724,
+     "sd": 0.018,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Alveolar bone loss, 4 weeks",
+     "value": 0.507,
+     "sd": 0.007,
+     "unit": null,
+     "src": "Table 5; Section 3.8"
+    }
+   ],
+   "note": "Marketed minocycline hydrochloride ointment, labeled Reference in the tables.",
+   "src": "Sections 2.5.2, 3.1 and 3.8; Tables 3–5"
+  },
+  {
+   "label": "Control",
+   "is_control": true,
+   "species": "male SPF rat",
+   "route": null,
+   "dose_raw": null,
+   "sampling_raw": "Gingival index and pocket depth at 1, 2, 3, and 4 weeks. Alveolar bone loss after 4 weeks.",
+   "metrics": [
+    {
+     "name": "Gingival index, 1 week",
+     "value": 0.5,
+     "sd": 0.1,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Gingival index, 2 weeks",
+     "value": 0.4,
+     "sd": 0.0,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Gingival index, 3 weeks",
+     "value": 0.433,
+     "sd": 0.058,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Gingival index, 4 weeks",
+     "value": 0.467,
+     "sd": 0.058,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Pocket depth, 1 week",
+     "value": 0.629,
+     "sd": 0.021,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Pocket depth, 2 weeks",
+     "value": 0.653,
+     "sd": 0.027,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Pocket depth, 3 weeks",
+     "value": 0.669,
+     "sd": 0.031,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Pocket depth, 4 weeks",
+     "value": 0.659,
+     "sd": 0.029,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Alveolar bone loss, 4 weeks",
+     "value": 0.437,
+     "sd": 0.051,
+     "unit": null,
+     "src": "Table 5; Section 3.8"
+    }
+   ],
+   "note": "Healthy control group.",
+   "src": "Sections 2.6, 3.1 and 3.8; Tables 3–5"
+  },
+  {
+   "label": "Model",
+   "is_control": true,
+   "species": "male SPF rat",
+   "route": null,
+   "dose_raw": null,
+   "sampling_raw": "Gingival index and pocket depth at 1, 2, 3, and 4 weeks. Alveolar bone loss after 4 weeks.",
+   "metrics": [
+    {
+     "name": "Gingival index, 1 week",
+     "value": 3.0,
+     "sd": 0.1,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Gingival index, 2 weeks",
+     "value": 2.267,
+     "sd": 0.058,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Gingival index, 3 weeks",
+     "value": 1.5,
+     "sd": 0.1,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Gingival index, 4 weeks",
+     "value": 1.1,
+     "sd": 0.1,
+     "unit": "score",
+     "src": "Table 3"
+    },
+    {
+     "name": "Pocket depth, 1 week",
+     "value": 1.873,
+     "sd": 0.06,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Pocket depth, 2 weeks",
+     "value": 1.756,
+     "sd": 0.048,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Pocket depth, 3 weeks",
+     "value": 1.667,
+     "sd": 0.017,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Pocket depth, 4 weeks",
+     "value": 1.516,
+     "sd": 0.032,
+     "unit": "mm",
+     "src": "Table 4; Section 3.8"
+    },
+    {
+     "name": "Alveolar bone loss, 4 weeks",
+     "value": 1.812,
+     "sd": 0.076,
+     "unit": null,
+     "src": "Table 5; Section 3.8"
+    }
+   ],
+   "note": "Periodontitis induced by ligature and sucrose solution over 10 weeks. Ligatures were removed before follow-up.",
+   "src": "Sections 2.6, 3.1 and 3.8; Tables 3–5"
+  }
+ ],
+ "digitize": [
+  "Fig. 7a: four inferred release curves for F1–F4 through 240 h, with a 0–12 h inset. Sections 2.5.1 and 3.7.",
+  "Fig. 7b: two release curves for optimized ISH2 and Periocline® through 240 h, with a 0–12 h inset. Sections 2.5.2 and 3.7."
+ ],
+ "flags": [
+  "The article title page gives DOI 10.1691/ph.2017.6190. The supplied handoff gives 10.31083/ph.2017.6190.",
+  "Table 1 reports vehicle components by weight and MH separately in mg·g-1. The abstract identifies PG as propylene glycol.",
+  "F1 attribution for Figs. 2 and 5 is inferred. Their captions omit the formulation code. Fig. 6 explicitly gives the F1 composition.",
+  "The abstract identifies the pharmacodynamic formulation as optimal F1. Tables 3–5 label it 2%MH-loaded ISH2.",
+  "Section 2.5.1 reports F1 at >95% of the released amount at 240 h. Section 2.5.2 reports approximately 90% at 240 h.",
+  "Section 2.5.1 leaves the denominator for >95% ambiguous. The two F1 endpoints are retained under their respective comparisons.",
+  "Section 2.5.1 reports faster initial release with increasing VitEA during 0–12 h and slower release with increasing VitEA after 48 h.",
+  "Section 3.7 reports the membrane cutoff in Da. The original value is retained in sample.",
+  "Table 5 omits the alveolar bone loss unit and reports n=5 per group. Section 3.8 states four animals per group were analyzed."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

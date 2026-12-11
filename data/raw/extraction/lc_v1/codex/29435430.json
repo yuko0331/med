@@ -1,0 +1,565 @@
+{
+ "pmid": "29435430",
+ "pmcid": "PMC5801534",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Four GMO-based gels were prepared by coacervation, set overnight, and tested for transdermal delivery. The bulk mesophase was unconfirmed."
+ },
+ "system": "GMO, Tween 80 or Pluronic® F127, distilled water, glycerol, and cholesterol",
+ "route": {
+  "intended": "transdermal",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "exemestane",
+   "salt_form": null,
+   "loading_raw": "200 μg/mL",
+   "src": "Methods, Exemestane-loaded LLC gel preparation"
+  }
+ ],
+ "comp_unit": "mL",
+ "formulations": [
+  {
+   "label": "A1",
+   "comp": {
+    "GMO": 1.0,
+    "Tween 80": 2.0,
+    "water": 1.5
+   },
+   "extra": {
+    "exemestane": "200 μg/mL",
+    "cholesterol": "1% w/v",
+    "glycerol": "present, amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "Translucent, viscous. Encapsulation efficiency 87 ± 2.36%.",
+   "src": "Tables 1 and 2, Methods, Exemestane-loaded LLC gel preparation"
+  },
+  {
+   "label": "A2",
+   "comp": {
+    "GMO": 1.0,
+    "Tween 80": 1.5,
+    "water": 2.0
+   },
+   "extra": {
+    "exemestane": "200 μg/mL",
+    "cholesterol": "1% w/v",
+    "glycerol": "present, amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "Translucent, viscous. Encapsulation efficiency 92 ± 4.57%.",
+   "src": "Tables 1 and 2, Methods, Exemestane-loaded LLC gel preparation"
+  },
+  {
+   "label": "B1",
+   "comp": {
+    "GMO": 1.0,
+    "F127": 1.5,
+    "water": 2.0
+   },
+   "extra": {
+    "exemestane": "200 μg/mL",
+    "cholesterol": "1% w/v",
+    "glycerol": "present, amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "Opaque, more viscous. Encapsulation efficiency 89 ± 1.63%.",
+   "src": "Tables 1 and 2, Methods, Exemestane-loaded LLC gel preparation"
+  },
+  {
+   "label": "B2",
+   "comp": {
+    "GMO": 1.5,
+    "F127": 1.0,
+    "water": 2.0
+   },
+   "extra": {
+    "exemestane": "200 μg/mL",
+    "cholesterol": "1% w/v",
+    "glycerol": "present, amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "Opaque, more viscous. Encapsulation efficiency 85 ± 2.30%.",
+   "src": "Tables 1 and 2, Methods, Exemestane-loaded LLC gel preparation"
+  }
+ ],
+ "phase": [],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "A1",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "viscous",
+   "sd": null,
+   "unit": null,
+   "cond": "Visual assessment after setting overnight at room temperature",
+   "src": "Table 1 and note, Methods, Exemestane-loaded LLC gel preparation"
+  },
+  {
+   "label": "A2",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "viscous",
+   "sd": null,
+   "unit": null,
+   "cond": "Visual assessment after setting overnight at room temperature",
+   "src": "Table 1 and note, Methods, Exemestane-loaded LLC gel preparation"
+  },
+  {
+   "label": "B1",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "more viscous",
+   "sd": null,
+   "unit": null,
+   "cond": "Visual assessment after setting overnight at room temperature",
+   "src": "Table 1 and note, Methods, Exemestane-loaded LLC gel preparation"
+  },
+  {
+   "label": "B2",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "more viscous",
+   "sd": null,
+   "unit": null,
+   "cond": "Visual assessment after setting overnight at room temperature",
+   "src": "Table 1 and note, Methods, Exemestane-loaded LLC gel preparation"
+  },
+  {
+   "label": "A1",
+   "sample": "gel",
+   "test": "other",
+   "value": 3.53,
+   "sd": 0.42,
+   "unit": "cm",
+   "cond": "Spreadability, diameter increase of 0.1 g gel between glass plates under 500 g for 5 minutes",
+   "src": "Table 2, Methods, pH measurement, spreadability, and drug stability studies"
+  },
+  {
+   "label": "A2",
+   "sample": "gel",
+   "test": "other",
+   "value": 3.47,
+   "sd": 0.06,
+   "unit": "cm",
+   "cond": "Spreadability, diameter increase of 0.1 g gel between glass plates under 500 g for 5 minutes",
+   "src": "Table 2, Methods, pH measurement, spreadability, and drug stability studies"
+  },
+  {
+   "label": "B1",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.93,
+   "sd": 0.12,
+   "unit": "cm",
+   "cond": "Spreadability, diameter increase of 0.1 g gel between glass plates under 500 g for 5 minutes",
+   "src": "Table 2, Methods, pH measurement, spreadability, and drug stability studies"
+  },
+  {
+   "label": "B2",
+   "sample": "gel",
+   "test": "other",
+   "value": 1.03,
+   "sd": 0.06,
+   "unit": "cm",
+   "cond": "Spreadability, diameter increase of 0.1 g gel between glass plates under 500 g for 5 minutes",
+   "src": "Table 2, Methods, pH measurement, spreadability, and drug stability studies"
+  }
+ ],
+ "release": [
+  {
+   "test": "In vitro release across Strat-MTM membrane",
+   "labels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": null,
+   "sample": "1 g gel on a 2.5 cm diameter Strat-MTM membrane",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 18,
+   "temp_c": 32,
+   "agitation": "40-50 rpm, magnetic stirrer",
+   "replacement": "1.0 mL aliquot immediately replaced with fresh PBS solution",
+   "duration_raw": "8 hours",
+   "sampling_raw": "1.0 mL every hour",
+   "figure": "Fig. 3A",
+   "src": "Methods, In vitro release studies, Table 3, Fig. 3A",
+   "points": [
+    {
+     "label": "A1",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 26.24,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 3, Strat-MTM membrane"
+    },
+    {
+     "label": "A2",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 31.12,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 3, Strat-MTM membrane"
+    },
+    {
+     "label": "B1",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 52.08,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 3, Strat-MTM membrane"
+    },
+    {
+     "label": "B2",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 66.42,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 3, Strat-MTM membrane"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "A1",
+     "model": "Zero-order",
+     "params": "r² = 0.942, K0 = 2.367 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "A1",
+     "model": "First order",
+     "params": "r² = 0.889, K1 = 1.678 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "A1",
+     "model": "Higuchi",
+     "params": "r² = 0.962, KH = 11.54",
+     "src": "Table 3"
+    },
+    {
+     "label": "A2",
+     "model": "Zero-order",
+     "params": "r² = 0.921, K0 = 2.591 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "A2",
+     "model": "First order",
+     "params": "r² = 0.873, K1 = 1.540 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "A2",
+     "model": "Higuchi",
+     "params": "r² = 0.979, KH = 13.61",
+     "src": "Table 3"
+    },
+    {
+     "label": "B1",
+     "model": "Zero-order",
+     "params": "r² = 0.910, K0 = 6.642 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "B1",
+     "model": "First order",
+     "params": "r² = 0.806, K1 = 2.026 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "B1",
+     "model": "Higuchi",
+     "params": "r² = 0.968, KH = 21.55",
+     "src": "Table 3"
+    },
+    {
+     "label": "B2",
+     "model": "Zero-order",
+     "params": "r² = 0.937, K0 = 4.698 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "B2",
+     "model": "First order",
+     "params": "r² = 0.837, K1 = 1.354 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "B2",
+     "model": "Higuchi",
+     "params": "r² = 0.990, KH = 25.27",
+     "src": "Table 3"
+    }
+   ]
+  },
+  {
+   "test": "In vitro release across cellulose acetate membrane",
+   "labels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": null,
+   "sample": "1 g gel on a 2.5 cm diameter cellulose acetate membrane",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 18,
+   "temp_c": 32,
+   "agitation": "40-50 rpm, magnetic stirrer",
+   "replacement": "1.0 mL aliquot immediately replaced with fresh PBS solution",
+   "duration_raw": "8 hours",
+   "sampling_raw": "1.0 mL every hour",
+   "figure": "Fig. 3B",
+   "src": "Methods, In vitro release studies, Table 3, Fig. 3B",
+   "points": [
+    {
+     "label": "A1",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 15.09,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 3, cellulose acetate membrane"
+    },
+    {
+     "label": "A2",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 55.91,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 3, cellulose acetate membrane"
+    },
+    {
+     "label": "B1",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 80.87,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 3, cellulose acetate membrane"
+    },
+    {
+     "label": "B2",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 88.95,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 3, cellulose acetate membrane"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "A1",
+     "model": "Zero-order",
+     "params": "r² = 0.914, K0 = 2.097 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "A1",
+     "model": "First order",
+     "params": "r² = 0.851, K1 = 2.451 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "A1",
+     "model": "Higuchi",
+     "params": "r² = 0.942, KH = 5.70",
+     "src": "Table 3"
+    },
+    {
+     "label": "A2",
+     "model": "Zero-order",
+     "params": "r² = 0.935, K0 = 2.949 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "A2",
+     "model": "First order",
+     "params": "r² = 0.836, K1 = 1.671 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "A2",
+     "model": "Higuchi",
+     "params": "r² = 0.969, KH = 19.41",
+     "src": "Table 3"
+    },
+    {
+     "label": "B1",
+     "model": "Zero-order",
+     "params": "r² = 0.875, K0 = 3.148 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "B1",
+     "model": "First order",
+     "params": "r² = 0.817, K1 = 1.067 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "B1",
+     "model": "Higuchi",
+     "params": "r² = 0.936, KH = 28.36",
+     "src": "Table 3"
+    },
+    {
+     "label": "B2",
+     "model": "Zero-order",
+     "params": "r² = 0.861, K0 = 3.590 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "B2",
+     "model": "First order",
+     "params": "r² = 0.838, K1 = 1.972 h⁻¹",
+     "src": "Table 3"
+    },
+    {
+     "label": "B2",
+     "model": "Higuchi",
+     "params": "r² = 0.985, KH = 34.32",
+     "src": "Table 3"
+    }
+   ]
+  }
+ ],
+ "permeation": [
+  {
+   "label": "A1",
+   "membrane": "Female Sprague-Dawley rat abdominal skin",
+   "metric": "Initial permeation rate",
+   "value": 52.2,
+   "sd": null,
+   "unit": "μg/cm2/h",
+   "src": "Results, Ex vivo permeation studies"
+  },
+  {
+   "label": "A2",
+   "membrane": "Female Sprague-Dawley rat abdominal skin",
+   "metric": "Initial permeation rate",
+   "value": 53.87,
+   "sd": null,
+   "unit": "μg/cm2/h",
+   "src": "Results, Ex vivo permeation studies"
+  },
+  {
+   "label": "B1",
+   "membrane": "Female Sprague-Dawley rat abdominal skin",
+   "metric": "Initial permeation rate",
+   "value": 105.4,
+   "sd": null,
+   "unit": "μg/cm2/h",
+   "src": "Results, Ex vivo permeation studies"
+  },
+  {
+   "label": "B2",
+   "membrane": "Female Sprague-Dawley rat abdominal skin",
+   "metric": "Initial permeation rate",
+   "value": 105.06,
+   "sd": null,
+   "unit": "μg/cm2/h",
+   "src": "Results, Ex vivo permeation studies"
+  },
+  {
+   "label": "A2",
+   "membrane": "Female Sprague-Dawley rat abdominal skin",
+   "metric": "Cumulative permeation at 8 hours",
+   "value": 61.9,
+   "sd": null,
+   "unit": "%",
+   "src": "Results, Ex vivo permeation studies"
+  },
+  {
+   "label": "B2",
+   "membrane": "Female Sprague-Dawley rat abdominal skin",
+   "metric": "Cumulative permeation at 8 hours",
+   "value": 63.01,
+   "sd": null,
+   "unit": "%",
+   "src": "Results, Ex vivo permeation studies"
+  },
+  {
+   "label": "A1",
+   "membrane": "Female Sprague-Dawley rat abdominal skin",
+   "metric": "Lag time",
+   "value": "Not observed",
+   "sd": null,
+   "unit": null,
+   "src": "Discussion, Ex vivo permeation studies"
+  },
+  {
+   "label": "A2",
+   "membrane": "Female Sprague-Dawley rat abdominal skin",
+   "metric": "Lag time",
+   "value": "Not observed",
+   "sd": null,
+   "unit": null,
+   "src": "Discussion, Ex vivo permeation studies"
+  },
+  {
+   "label": "B1",
+   "membrane": "Female Sprague-Dawley rat abdominal skin",
+   "metric": "Lag time",
+   "value": "Not observed",
+   "sd": null,
+   "unit": null,
+   "src": "Discussion, Ex vivo permeation studies"
+  },
+  {
+   "label": "B2",
+   "membrane": "Female Sprague-Dawley rat abdominal skin",
+   "metric": "Lag time",
+   "value": "Not observed",
+   "sd": null,
+   "unit": null,
+   "src": "Discussion, Ex vivo permeation studies"
+  }
+ ],
+ "invivo": [],
+ "digitize": [
+  "Fig. 3A, four Strat-MTM cumulative release curves versus square root of time over 8 hours. Table 3 provides endpoints.",
+  "Fig. 3B, four cellulose acetate cumulative release curves versus square root of time over 8 hours. Table 3 provides endpoints.",
+  "Fig. 4, four rat-skin cumulative permeation curves versus time over 8 hours. Results text provides endpoints for A2 and B2."
+ ],
+ "flags": [
+  "Table 1 lists only four selected formulations. Compositions of the other screened gels are unreported.",
+  "Table 1 reports F127 in mL. Its concentration and physical form during volume measurement are unspecified.",
+  "Fig. 2 and microscopy text describe spherical-to-rod transitions in PBS-diluted A2 and B2. Normal versus reversed hexagonal organization remained unresolved.",
+  "Discussion, In vitro release studies, proposes hexagonal or cubic bulk phases from release behavior. No diffraction confirmation or lattice spacing was reported.",
+  "Methods, In vitro release studies, reports 32 ± 0.5°C for both membranes. The ex vivo assay used the same receptor temperature.",
+  "Table 3, Strat-MTM release rates at the eighth hour (μg/cm2/h): A1 6.61, A2 7.83, B1 13.12, B2 16.73.",
+  "Table 3, cellulose acetate release rates at the eighth hour (μg/cm2/h): A1 3.80, A2 14.08, B1 20.37, B2 22.41.",
+  "Table 3 gives the highest r² for Higuchi throughout and omits KH units. The discussion also describes zero-order and mixed-order release.",
+  "Abstract reports ex vivo permeation of 37.09-63% without assigning the lower endpoint to a formulation.",
+  "Methods, Histopathological studies, used excised rat skin with drug-free and exemestane-loaded L-HPC controls."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

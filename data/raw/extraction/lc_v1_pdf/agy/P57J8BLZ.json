@@ -1,0 +1,411 @@
+{
+ "pmid": "27518452",
+ "pmcid": null,
+ "doi": "10.1016/j.colsurfb.2016.08.003",
+ "year": 2016,
+ "journal": "Colloids and Surfaces B: Biointerfaces",
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "dispersion",
+  "reason": "Only drug-free LLC nanoparticle dispersions (cubosomes/hexosomes) with no bulk phase or drug release"
+ },
+ "system": "Phytantriol with polysorbate 80 and decyl betainate chloride (DBC) dispersed in water",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "mg/ml",
+ "formulations": [
+  {
+   "label": "NP-PS0.2",
+   "comp": {
+    "phytantriol": 20,
+    "polysorbate 80": 0.2
+   },
+   "extra": {
+    "water": "to 10 mL final dispersion"
+   },
+   "drug_loaded": false,
+   "note": "Screened out due to macroscopic agglomerates; lowest concentration in 0.2–9.0 mg/ml series",
+   "src": "Section 3 text"
+  },
+  {
+   "label": "NP-PS5.0",
+   "comp": {
+    "phytantriol": 20,
+    "polysorbate 80": 5.0
+   },
+   "extra": {
+    "water": "to 10 mL final dispersion"
+   },
+   "drug_loaded": false,
+   "note": "Standard cubosome formulation without DBC",
+   "src": "Section 2.2 text, Section 3 text, Table 1"
+  },
+  {
+   "label": "NP-PS9.0",
+   "comp": {
+    "phytantriol": 20,
+    "polysorbate 80": 9.0
+   },
+   "extra": {
+    "water": "to 10 mL final dispersion"
+   },
+   "drug_loaded": false,
+   "note": "Highest polysorbate 80 concentration tested",
+   "src": "Section 3 text, Fig 2b caption"
+  },
+  {
+   "label": "NP-PS5.0-B0.12",
+   "comp": {
+    "polysorbate 80": 5.0,
+    "DBC": 0.12
+   },
+   "extra": {
+    "phytantriol": "to 20 mg/ml total lipid (phytantriol + DBC); DBC:phytantriol 0.6:99.4 w/w",
+    "water": "to 10 mL final dispersion"
+   },
+   "drug_loaded": false,
+   "note": "Bimodal size distribution including >1000 nm particles",
+   "src": "Section 2.2 text, Section 3 text, Table 1"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "comp": {
+    "polysorbate 80": 5.0,
+    "DBC": 0.24
+   },
+   "extra": {
+    "phytantriol": "to 20 mg/ml total lipid (phytantriol + DBC)",
+    "water": "to 10 mL final dispersion"
+   },
+   "drug_loaded": false,
+   "note": "Selected cationic cubosome formulation for lipase studies",
+   "src": "Section 2.2 text, Section 3 text, Table 1"
+  },
+  {
+   "label": "NP-PS5.0-B0.48",
+   "comp": {
+    "polysorbate 80": 5.0,
+    "DBC": 0.48
+   },
+   "extra": {
+    "phytantriol": "to 20 mg/ml total lipid (phytantriol + DBC)",
+    "water": "to 10 mL final dispersion"
+   },
+   "drug_loaded": false,
+   "note": "Screened out due to loss of cubic liquid crystalline order",
+   "src": "Section 2.2 text, Section 3 text, Table 1"
+  },
+  {
+   "label": "NP-PS5.0-B0.72",
+   "comp": {
+    "polysorbate 80": 5.0,
+    "DBC": 0.72
+   },
+   "extra": {
+    "phytantriol": "to 20 mg/ml total lipid (phytantriol + DBC); DBC:phytantriol 3.6:96.4 w/w",
+    "water": "to 10 mL final dispersion"
+   },
+   "drug_loaded": false,
+   "note": "Screened out due to loss of cubic liquid crystalline order",
+   "src": "Section 2.2 text, Section 3 text, Table 1"
+  },
+  {
+   "label": "NP-PS5.0-decanol",
+   "comp": {
+    "polysorbate 80": 5.0
+   },
+   "extra": {
+    "1-decanol": "same molar ratio as DBC in NP-PS5.0-B0.24 (Table S1)",
+    "phytantriol": "base lipid as in NP-PS5.0-B0.24 (exact amount in Table S1)",
+    "water": "to 10 mL final dispersion"
+   },
+   "drug_loaded": false,
+   "note": "Control replacing DBC with hydrolysis product 1-decanol",
+   "src": "Section 2.2 text, Section 3 text"
+  },
+  {
+   "label": "NP-PS5.0-CTAB",
+   "comp": {},
+   "extra": {
+    "phytantriol": "base lipid (exact amount in Fig. S3)",
+    "polysorbate 80": "stabilizer (exact amount in Fig. S3)",
+    "CTAB": "replaces DBC (exact amount in Fig. S3)",
+    "water": "aqueous dispersion"
+   },
+   "drug_loaded": false,
+   "note": "Control replacing DBC with non-cleavable cationic surfactant CTAB",
+   "src": "Section 4 text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "NP-PS5.0",
+   "state": "aqueous nanoparticle dispersion",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 12.1,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3 text, Fig 2a"
+  },
+  {
+   "label": "NP-PS5.0",
+   "state": "aqueous nanoparticle dispersion",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 11.2,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3 text, Fig 2a, Fig 4a"
+  },
+  {
+   "label": "NP-PS9.0",
+   "state": "aqueous nanoparticle dispersion (broadened peaks, loss of long-range order)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3 text, Fig 2b"
+  },
+  {
+   "label": "NP-PS5.0",
+   "state": "diluted 1:1 v/v with water, 360 min",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3 text, Fig 3a"
+  },
+  {
+   "label": "NP-PS5.0",
+   "state": "diluted 1:1 v/v with 0.07 U/mL CALB, 360 min (spacing is for H2)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2+Im3m",
+   "spacing_value": 4.7,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3 text, Fig 3b"
+  },
+  {
+   "label": "NP-PS5.0",
+   "state": "diluted 1:1 v/v with 0.02 U/mL RMML, 360 min",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3 text, Fig 3c"
+  },
+  {
+   "label": "NP-PS5.0-B0.12",
+   "state": "aqueous nanoparticle dispersion (two Im3m domains)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3 text, Fig 4b"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "state": "aqueous nanoparticle dispersion",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3 text, Fig 4c"
+  },
+  {
+   "label": "NP-PS5.0-B0.48",
+   "state": "aqueous nanoparticle dispersion",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3 text, Fig 4d"
+  },
+  {
+   "label": "NP-PS5.0-B0.72",
+   "state": "aqueous nanoparticle dispersion",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3 text, Fig 4e"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "state": "diluted 1:1 v/v with water, 10 min",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3 text, Fig 5a"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "state": "diluted 1:1 v/v with water, 360 min",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3 text, Fig 5a"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "state": "diluted 1:1 v/v with 0.07 U/mL CALB, 10 min",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 4 text, Fig 5b, Fig 6a"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "state": "diluted 1:1 v/v with 0.07 U/mL CALB, 360 min (spacing is for H2)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2+Im3m",
+   "spacing_value": 4.8,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3 text, Fig 5b, Fig 6a"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "state": "diluted 1:1 v/v with 0.02 U/mL RMML, 10 min",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 4 text, Fig 5c, Fig 6b"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "state": "diluted 1:1 v/v with 0.02 U/mL RMML, 240 min",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3 text, Fig 6b"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "state": "diluted 1:1 v/v with 0.02 U/mL RMML, 360 min",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 4.8,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3 text, Fig 5c, Fig 6b"
+  },
+  {
+   "label": "NP-PS5.0-decanol",
+   "state": "aqueous nanoparticle dispersion",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3 text (Fig. S2)"
+  },
+  {
+   "label": "NP-PS5.0-CTAB",
+   "state": "before lipase exposure",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 4 text (Fig. S3)"
+  },
+  {
+   "label": "NP-PS5.0-CTAB",
+   "state": "exposed to CALB",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 4 text (Fig. S3)"
+  },
+  {
+   "label": "NP-PS5.0-CTAB",
+   "state": "exposed to RMML",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 4 text (Fig. S3)"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [],
+ "flags": [
+  "Only drug-free nanoparticle dispersions studied; no bulk LC phase, drug loading, rheology, or drug release reported",
+  "Exact phytantriol, 1-decanol, and CTAB amounts for modified formulations are in Supplementary Table S1 and Fig. S3",
+  "Table 1 reports DLS mean sizes (165–375 nm), polydispersity (0.12–0.40), and electrophoretic mobility (-2.6 to -0.3 mcm/Vs) at 25 °C",
+  "Labels NP-PS0.2, NP-PS5.0-decanol, and NP-PS5.0-CTAB were inferred for unnamed formulations described in text",
+  "Sasfit modeling of NP-PS5.0-B0.24 gave broad form-factor peaks at d = 3.8 and 5.9 nm (inhomogeneity distances, not Bragg lattice spacing)"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

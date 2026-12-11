@@ -1,0 +1,258 @@
+{
+ "pmid": "36234833",
+ "pmcid": "PMC9571072",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "In situ swelling GMO/water precursor solution forming bulk cubic LLC gel upon vaginal fluid absorption"
+ },
+ "system": "Glycerol monooleate (GMO) and water",
+ "route": {
+  "intended": "vaginal",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "sertaconazole",
+   "salt_form": "nitrate",
+   "loading_raw": "0.5% w/w",
+   "src": "Section 2.1 and 3.2 text"
+  }
+ ],
+ "comp_unit": "% w/w of GMO:water vehicle",
+ "formulations": [
+  {
+   "label": "GMO80_W20",
+   "comp": {
+    "GMO": 80,
+    "water": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Empty precursor solution (also reported as 8:2 w/w GMO:water)",
+   "src": "Section 2.1 and 3.2 text"
+  },
+  {
+   "label": "GMO80_W20_SN",
+   "comp": {
+    "GMO": 80,
+    "water": 20
+   },
+   "extra": {
+    "sertaconazole nitrate": "0.5% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Drug-loaded precursor solution; 0.5% w/w drug added to GMO before hydration at 80:20 % w/w (8:2 w/w) GMO:water",
+   "src": "Section 2.1 and 3.2 text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "GMO80_W20_SN",
+   "state": "precursor before hydration (80:20 % w/w GMO:water)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha+isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Section 2.2 text; Fig 4a-b"
+  },
+  {
+   "label": "GMO80_W20_SN",
+   "state": "fully swollen in excess SVF (pH 4.2)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM, vial inversion, rheology",
+   "src": "Section 2.1 and 2.2 text; Fig 4c"
+  },
+  {
+   "label": "GMO80_W20",
+   "state": "fully swollen in excess SVF (pH 4.2)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM, vial inversion, rheology",
+   "src": "Section 2.1, 2.3.2, and 3.4 text"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "GMO80_W20_SN",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "yes",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "1 mL insulin syringe with 25G needle, injected into SVF",
+   "src": "Section 2.1 and 3.1 text; Fig 2g"
+  },
+  {
+   "label": "GMO80_W20_SN",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 211,
+   "sd": 18,
+   "unit": "kPa",
+   "cond": "fully swollen in SVF, frequency 0.1 Hz, shear stress 1.0 Pa, plate-plate (20 mm, 1.2 mm gap)",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO80_W20_SN",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 373,
+   "sd": 6,
+   "unit": "kPa",
+   "cond": "fully swollen in SVF, frequency 1 Hz, shear stress 1.0 Pa, plate-plate (20 mm, 1.2 mm gap)",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO80_W20_SN",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 396,
+   "sd": 4,
+   "unit": "kPa",
+   "cond": "fully swollen in SVF, frequency 10 Hz, shear stress 1.0 Pa, plate-plate (20 mm, 1.2 mm gap)",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO80_W20_SN",
+   "sample": "other",
+   "test": "G_prime",
+   "value": 406,
+   "sd": 17,
+   "unit": "kPa",
+   "cond": "mucoadhesion mixture with PSM 4% (w/w) after full swelling in SVF, frequency 0.1 Hz, shear stress 1.0 Pa",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO80_W20_SN",
+   "sample": "other",
+   "test": "G_prime",
+   "value": 402,
+   "sd": 8,
+   "unit": "kPa",
+   "cond": "mucoadhesion mixture with PSM 4% (w/w) after full swelling in SVF, frequency 1 Hz, shear stress 1.0 Pa",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO80_W20_SN",
+   "sample": "other",
+   "test": "G_prime",
+   "value": 410,
+   "sd": 6,
+   "unit": "kPa",
+   "cond": "mucoadhesion mixture with PSM 4% (w/w) after full swelling in SVF, frequency 10 Hz, shear stress 1.0 Pa",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO80_W20_SN",
+   "sample": "other",
+   "test": "other",
+   "value": 194,
+   "sd": 2,
+   "unit": "kPa",
+   "cond": "mucoadhesion interaction term ΔG' with PSM 4% (w/w) after swelling in SVF, frequency 0.1 Hz, shear stress 1.0 Pa",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO80_W20_SN",
+   "sample": "other",
+   "test": "other",
+   "value": 29,
+   "sd": 1,
+   "unit": "kPa",
+   "cond": "mucoadhesion interaction term ΔG' with PSM 4% (w/w) after swelling in SVF, frequency 1 Hz, shear stress 1.0 Pa",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO80_W20_SN",
+   "sample": "other",
+   "test": "other",
+   "value": 15,
+   "sd": 2,
+   "unit": "kPa",
+   "cond": "mucoadhesion interaction term ΔG' with PSM 4% (w/w) after swelling in SVF, frequency 10 Hz, shear stress 1.0 Pa",
+   "src": "Table 1"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "GMO80_W20_SN"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 50,
+   "sample": "drug-loaded precursor solution (amount not reported)",
+   "medium": "SVF: methanol 75:25 v/v",
+   "medium_ph": 4.2,
+   "volume_ml": 100,
+   "temp_c": 37,
+   "agitation": "continuous stirring",
+   "replacement": "1 mL withdrawn; remaining medium completely replaced with fresh medium",
+   "duration_raw": "72 h",
+   "sampling_raw": "0, 0.5, 1, 2, 4, 6, 8, 24, 48 and 72 h",
+   "figure": "Fig 8b",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "GMO80_W20_SN",
+     "model": "Zero Order",
+     "params": "slope = 0.1897, intercept = 2.4178, R2 = 0.8836",
+     "src": "Table 2"
+    },
+    {
+     "label": "GMO80_W20_SN",
+     "model": "First Order",
+     "params": "slope = -0.0009, intercept = 1.9894, R2 = 0.8962",
+     "src": "Table 2"
+    },
+    {
+     "label": "GMO80_W20_SN",
+     "model": "Higuchi",
+     "params": "slope (KH) = 1.7521, intercept = 0.1747, R2 = 0.9859",
+     "src": "Table 2"
+    },
+    {
+     "label": "GMO80_W20_SN",
+     "model": "Korsmeyer-Peppas",
+     "params": "slope (n) = 0.5646, intercept (log Kkp) = 0.1754, R2 = 0.9587",
+     "src": "Table 2"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 8b: drug release curve of 1 formulation (GMO80_W20_SN) over 72 h",
+  "Fig 8a: degradation weight loss (%) curves of 2 formulations in SVF over 72 h",
+  "Fig 6: shear viscosity curves of 2 formulations (precursor and gel) at 25 and 37 °C (0.01-10 s^-1)",
+  "Fig 7a: oscillatory frequency sweep G' curves of drug-loaded gel with and without 4% PSM (0.1-10 Hz)",
+  "Fig 3: medium uptake (%) bar chart of 2 formulations in PBS and SVF after 30 min"
+ ],
+ "flags": [
+  "Labels GMO80_W20 (empty) and GMO80_W20_SN (drug-loaded) were inferred; article uses descriptive names only.",
+  "Drug loading (0.5% w/w) is stated alongside fixed 80:20 (% w/w) GMO:water ratio without clarifying whether basis is GMO or total mass.",
+  "Cubic phase assignment relies on CPLM dark field, vial inversion, and rheology; no SAXS or XRD was performed.",
+  "Release medium contained 25% v/v methanol (SVF:methanol 75:25 v/v, Section 3.7), non-physiological and potentially altering GMO LLC phase.",
+  "Precursor sample amount in dialysis bag (Section 3.7) is unreported; Fig 8b caption says 'amount' whereas Table 2 uses '% release'.",
+  "Section 2.1 states >75% medium uptake relative to initial weight (M1), whereas Eq. 1 divides (M2 - M1) by swollen weight M2."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

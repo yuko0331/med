@@ -1,0 +1,3583 @@
+{
+ "task_id": "34547899_fig6",
+ "image_size": [
+  626,
+  1709
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    54,
+    6,
+    614,
+    338
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 54
+     },
+     {
+      "value": 120,
+      "px": 334
+     },
+     {
+      "value": 240,
+      "px": 614
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative % Release",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 338
+     },
+     {
+      "value": 50,
+      "px": 187
+     },
+     {
+      "value": 100,
+      "px": 36
+     },
+     {
+      "value": 110,
+      "px": 6
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "sFaSSGF (pH 1.6)",
+     "label": "MO_DPH_bulk",
+     "style": "MO, solid red line with filled red circles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        54,
+        338
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.5,
+       "y_err": null,
+       "px": [
+        56.5,
+        270
+       ]
+      },
+      {
+       "x": 2,
+       "y": 38.8,
+       "y_err": 1.7,
+       "px": [
+        58.7,
+        221
+       ]
+      },
+      {
+       "x": 4,
+       "y": 51.2,
+       "y_err": null,
+       "px": [
+        63.3,
+        183.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 63.3,
+       "y_err": 1.6,
+       "px": [
+        72.7,
+        147
+       ]
+      },
+      {
+       "x": 24,
+       "y": 78.5,
+       "y_err": 2.3,
+       "px": [
+        110,
+        101
+       ]
+      },
+      {
+       "x": 48,
+       "y": 85.8,
+       "y_err": 2.6,
+       "px": [
+        166,
+        79
+       ]
+      },
+      {
+       "x": 72,
+       "y": 90.3,
+       "y_err": 1.7,
+       "px": [
+        222,
+        65.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 92.9,
+       "y_err": 1.6,
+       "px": [
+        334,
+        57.5
+       ]
+      },
+      {
+       "x": 144,
+       "y": 94.4,
+       "y_err": null,
+       "px": [
+        390,
+        53
+       ]
+      },
+      {
+       "x": 216,
+       "y": 95.6,
+       "y_err": null,
+       "px": [
+        558.5,
+        49.5
+       ]
+      }
+     ],
+     "note": "The red series nearly coincide from 48 h onward. At 144 and 216 h the green squares also cover parts of the red markers."
+    },
+    {
+     "legend": "sFaSSGF (pH 1.6)",
+     "label": "MPL_DPH_bulk",
+     "style": "MPL, dashed red line with filled red circles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        54,
+        338
+       ]
+      },
+      {
+       "x": 1,
+       "y": 24.8,
+       "y_err": null,
+       "px": [
+        56.5,
+        263
+       ]
+      },
+      {
+       "x": 2,
+       "y": 42.7,
+       "y_err": 2.5,
+       "px": [
+        58.7,
+        209
+       ]
+      },
+      {
+       "x": 4,
+       "y": 57.5,
+       "y_err": 3,
+       "px": [
+        63.3,
+        164.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 69.7,
+       "y_err": 3,
+       "px": [
+        72.7,
+        127.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 79.8,
+       "y_err": 3.1,
+       "px": [
+        110,
+        97
+       ]
+      },
+      {
+       "x": 48,
+       "y": 86.3,
+       "y_err": 3,
+       "px": [
+        166,
+        77.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 90.3,
+       "y_err": 2.8,
+       "px": [
+        222,
+        65.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 92.9,
+       "y_err": 2.5,
+       "px": [
+        334,
+        57.5
+       ]
+      },
+      {
+       "x": 144,
+       "y": 94.4,
+       "y_err": 2.7,
+       "px": [
+        390,
+        53
+       ]
+      },
+      {
+       "x": 216,
+       "y": 95.9,
+       "y_err": null,
+       "px": [
+        558.5,
+        48.5
+       ]
+      }
+     ],
+     "note": "Late centers and the assignment of overlapping red error bars are approximate."
+    },
+    {
+     "legend": "SNF (pH 6.5)",
+     "label": "MO_DPH_bulk",
+     "style": "MO, solid light-green line with filled green squares",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        54,
+        338
+       ]
+      },
+      {
+       "x": 1,
+       "y": 18.4,
+       "y_err": null,
+       "px": [
+        56.5,
+        282.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 32.1,
+       "y_err": null,
+       "px": [
+        58.7,
+        241
+       ]
+      },
+      {
+       "x": 4,
+       "y": 44.6,
+       "y_err": null,
+       "px": [
+        63.3,
+        203.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 55.8,
+       "y_err": null,
+       "px": [
+        72.7,
+        169.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 66.6,
+       "y_err": 2.2,
+       "px": [
+        110,
+        137
+       ]
+      },
+      {
+       "x": 48,
+       "y": 78.7,
+       "y_err": 1.9,
+       "px": [
+        166,
+        100.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 85.6,
+       "y_err": 1.9,
+       "px": [
+        222,
+        79.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 90.8,
+       "y_err": 1.7,
+       "px": [
+        334,
+        64
+       ]
+      },
+      {
+       "x": 144,
+       "y": 94.9,
+       "y_err": null,
+       "px": [
+        390,
+        51.5
+       ]
+      },
+      {
+       "x": 216,
+       "y": 97.7,
+       "y_err": null,
+       "px": [
+        558.5,
+        43
+       ]
+      }
+     ],
+     "note": "The two green markers overlap through 24 h. Early assignments were checked against the inset."
+    },
+    {
+     "legend": "SNF (pH 6.5)",
+     "label": "MPL_DPH_bulk",
+     "style": "MPL, dashed light-green line with filled green squares",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        54,
+        338
+       ]
+      },
+      {
+       "x": 1,
+       "y": 16.9,
+       "y_err": null,
+       "px": [
+        56.5,
+        287
+       ]
+      },
+      {
+       "x": 2,
+       "y": 29.5,
+       "y_err": null,
+       "px": [
+        58.7,
+        249
+       ]
+      },
+      {
+       "x": 4,
+       "y": 41.9,
+       "y_err": null,
+       "px": [
+        63.3,
+        211.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 54.7,
+       "y_err": null,
+       "px": [
+        72.7,
+        173
+       ]
+      },
+      {
+       "x": 24,
+       "y": 66.4,
+       "y_err": null,
+       "px": [
+        110,
+        137.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 74.5,
+       "y_err": 2.1,
+       "px": [
+        166,
+        113
+       ]
+      },
+      {
+       "x": 72,
+       "y": 81.5,
+       "y_err": 2.2,
+       "px": [
+        222,
+        92
+       ]
+      },
+      {
+       "x": 120,
+       "y": 86.6,
+       "y_err": 2.5,
+       "px": [
+        334,
+        76.5
+       ]
+      },
+      {
+       "x": 144,
+       "y": 90,
+       "y_err": 2.8,
+       "px": [
+        390,
+        66.5
+       ]
+      },
+      {
+       "x": 216,
+       "y": 92.4,
+       "y_err": 2.9,
+       "px": [
+        558.5,
+        59
+       ]
+      }
+     ],
+     "note": "The marker and error bar at 24 h are superimposed on the solid green series."
+    },
+    {
+     "legend": "PBS (pH 7.4)",
+     "label": "MO_DPH_bulk",
+     "style": "MO, solid dark-blue line with filled upward triangles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        54,
+        338
+       ]
+      },
+      {
+       "x": 1,
+       "y": 13.8,
+       "y_err": null,
+       "px": [
+        56.5,
+        296.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 22.2,
+       "y_err": 1.8,
+       "px": [
+        58.7,
+        271
+       ]
+      },
+      {
+       "x": 4,
+       "y": 31.8,
+       "y_err": 1.1,
+       "px": [
+        63.3,
+        242
+       ]
+      },
+      {
+       "x": 8,
+       "y": 39.8,
+       "y_err": 1.1,
+       "px": [
+        72.7,
+        218
+       ]
+      },
+      {
+       "x": 24,
+       "y": 47.4,
+       "y_err": 1,
+       "px": [
+        110,
+        195
+       ]
+      },
+      {
+       "x": 48,
+       "y": 55.3,
+       "y_err": 1.5,
+       "px": [
+        166,
+        171
+       ]
+      },
+      {
+       "x": 72,
+       "y": 60.6,
+       "y_err": 1,
+       "px": [
+        222,
+        155
+       ]
+      },
+      {
+       "x": 120,
+       "y": 68.3,
+       "y_err": 0.8,
+       "px": [
+        334,
+        132
+       ]
+      },
+      {
+       "x": 144,
+       "y": 71.7,
+       "y_err": null,
+       "px": [
+        390,
+        121.5
+       ]
+      },
+      {
+       "x": 216,
+       "y": 74.5,
+       "y_err": 0.8,
+       "px": [
+        558.5,
+        113
+       ]
+      }
+     ],
+     "note": "Most caps touch the triangular markers."
+    },
+    {
+     "legend": "PBS (pH 7.4)",
+     "label": "MPL_DPH_bulk",
+     "style": "MPL, dashed dark-blue line with filled upward triangles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        54,
+        338
+       ]
+      },
+      {
+       "x": 1,
+       "y": 15.4,
+       "y_err": null,
+       "px": [
+        56.5,
+        291.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 27,
+       "y_err": null,
+       "px": [
+        58.7,
+        256.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 38.4,
+       "y_err": 1.6,
+       "px": [
+        63.3,
+        222
+       ]
+      },
+      {
+       "x": 8,
+       "y": 48.2,
+       "y_err": 1.6,
+       "px": [
+        72.7,
+        192.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 55.8,
+       "y_err": 1.6,
+       "px": [
+        110,
+        169.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 62,
+       "y_err": 1.3,
+       "px": [
+        166,
+        151
+       ]
+      },
+      {
+       "x": 72,
+       "y": 67.4,
+       "y_err": 1.4,
+       "px": [
+        222,
+        134.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 74.2,
+       "y_err": 1.6,
+       "px": [
+        334,
+        114
+       ]
+      },
+      {
+       "x": 144,
+       "y": 77.4,
+       "y_err": 1.6,
+       "px": [
+        390,
+        104.5
+       ]
+      },
+      {
+       "x": 216,
+       "y": 79.7,
+       "y_err": 1.7,
+       "px": [
+        558.5,
+        97.5
+       ]
+      }
+     ],
+     "note": "Early blue markers overlap near the vertical axis."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Diphenhydramine hydrochloride (DPH). The inset resolves the early sampling times. All six series share the origin."
+  },
+  {
+   "panel": "A-inset",
+   "kind": "release",
+   "plot_bbox_px": [
+    365.5,
+    147,
+    601,
+    298.5
+   ],
+   "x_axis": {
+    "title": null,
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 365.5
+     },
+     {
+      "value": 4,
+      "px": 483
+     },
+     {
+      "value": 8,
+      "px": 601
+     }
+    ]
+   },
+   "y_axis": {
+    "title": null,
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 298.5
+     },
+     {
+      "value": 40,
+      "px": 222.5
+     },
+     {
+      "value": 80,
+      "px": 147
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "sFaSSGF (pH 1.6)",
+     "label": "MO_DPH_bulk",
+     "style": "MO, solid red line with filled circles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        365.5,
+        298.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.7,
+       "y_err": null,
+       "px": [
+        395,
+        255.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 38.5,
+       "y_err": null,
+       "px": [
+        424.5,
+        225.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 51.7,
+       "y_err": null,
+       "px": [
+        483,
+        200.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 63.4,
+       "y_err": 1.6,
+       "px": [
+        601,
+        178.5
+       ]
+      }
+     ],
+     "note": "The 1 h red circles partially overlap."
+    },
+    {
+     "legend": "sFaSSGF (pH 1.6)",
+     "label": "MPL_DPH_bulk",
+     "style": "MPL, short-dashed red line with filled circles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        365.5,
+        298.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 24.8,
+       "y_err": 1.4,
+       "px": [
+        395,
+        251.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 43,
+       "y_err": 2.4,
+       "px": [
+        424.5,
+        217
+       ]
+      },
+      {
+       "x": 4,
+       "y": 57.8,
+       "y_err": 3.1,
+       "px": [
+        483,
+        189
+       ]
+      },
+      {
+       "x": 8,
+       "y": 70.2,
+       "y_err": 3,
+       "px": [
+        601,
+        165.5
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "legend": "SNF (pH 6.5)",
+     "label": "MO_DPH_bulk",
+     "style": "MO, solid light-green line with filled squares",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        365.5,
+        298.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 18.7,
+       "y_err": null,
+       "px": [
+        395,
+        263
+       ]
+      },
+      {
+       "x": 2,
+       "y": 32.2,
+       "y_err": null,
+       "px": [
+        424.5,
+        237.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 44.4,
+       "y_err": null,
+       "px": [
+        483,
+        214.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 56,
+       "y_err": null,
+       "px": [
+        601,
+        192.5
+       ]
+      }
+     ],
+     "note": "Both green markers touch at 8 h."
+    },
+    {
+     "legend": "SNF (pH 6.5)",
+     "label": "MPL_DPH_bulk",
+     "style": "MPL, short-dashed light-green line with filled squares",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        365.5,
+        298.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 17.2,
+       "y_err": null,
+       "px": [
+        395,
+        266
+       ]
+      },
+      {
+       "x": 2,
+       "y": 29.8,
+       "y_err": null,
+       "px": [
+        424.5,
+        242
+       ]
+      },
+      {
+       "x": 4,
+       "y": 42.2,
+       "y_err": null,
+       "px": [
+        483,
+        218.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 54.7,
+       "y_err": null,
+       "px": [
+        601,
+        195
+       ]
+      }
+     ],
+     "note": "Both green markers touch at 8 h."
+    },
+    {
+     "legend": "PBS (pH 7.4)",
+     "label": "MO_DPH_bulk",
+     "style": "MO, solid dark-blue line with filled upward triangles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        365.5,
+        298.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 13.7,
+       "y_err": null,
+       "px": [
+        395,
+        272.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 23,
+       "y_err": 2,
+       "px": [
+        424.5,
+        255
+       ]
+      },
+      {
+       "x": 4,
+       "y": 32.2,
+       "y_err": null,
+       "px": [
+        483,
+        237.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 40.4,
+       "y_err": null,
+       "px": [
+        601,
+        222
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "legend": "PBS (pH 7.4)",
+     "label": "MPL_DPH_bulk",
+     "style": "MPL, short-dashed dark-blue line with filled upward triangles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        365.5,
+        298.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 15.3,
+       "y_err": null,
+       "px": [
+        395,
+        269.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 27.7,
+       "y_err": null,
+       "px": [
+        424.5,
+        246
+       ]
+      },
+      {
+       "x": 4,
+       "y": 39.1,
+       "y_err": 1.4,
+       "px": [
+        483,
+        224.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 48.8,
+       "y_err": 1.5,
+       "px": [
+        601,
+        206
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Magnified 0–8 h portion of panel A. The axis units and legend are inherited from the main plot. These are repeat readings of the same observations."
+  },
+  {
+   "panel": "B",
+   "kind": "release",
+   "plot_bbox_px": [
+    52,
+    439.5,
+    612,
+    776.5
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 52
+     },
+     {
+      "value": 120,
+      "px": 332
+     },
+     {
+      "value": 240,
+      "px": 612
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative % Release",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 776.5
+     },
+     {
+      "value": 50,
+      "px": 623.5
+     },
+     {
+      "value": 100,
+      "px": 470
+     },
+     {
+      "value": 110,
+      "px": 439.5
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "sFaSSGF (pH 1.6)",
+     "label": "MO_CBX_bulk",
+     "style": "MO, solid red line with filled circles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        52,
+        776.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 47.5,
+       "y_err": 2.3,
+       "px": [
+        54.3,
+        631
+       ]
+      },
+      {
+       "x": 2,
+       "y": 70.7,
+       "y_err": 3.1,
+       "px": [
+        56.7,
+        560
+       ]
+      },
+      {
+       "x": 4,
+       "y": 86.2,
+       "y_err": 1.8,
+       "px": [
+        61.3,
+        512.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 96,
+       "y_err": null,
+       "px": [
+        70.7,
+        482.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        108,
+        470
+       ]
+      },
+      {
+       "x": 48,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        164,
+        470
+       ]
+      },
+      {
+       "x": 72,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        220,
+        470
+       ]
+      },
+      {
+       "x": 120,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        332,
+        470
+       ]
+      },
+      {
+       "x": 144,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        388,
+        470
+       ]
+      },
+      {
+       "x": 216,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        556,
+        470
+       ]
+      }
+     ],
+     "note": "The plateau markers coincide with MPL from 24 through 216 h."
+    },
+    {
+     "legend": "sFaSSGF (pH 1.6)",
+     "label": "MPL_CBX_bulk",
+     "style": "MPL, dashed red line with filled circles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        52,
+        776.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 49.8,
+       "y_err": 1.9,
+       "px": [
+        54.3,
+        624
+       ]
+      },
+      {
+       "x": 2,
+       "y": 74.3,
+       "y_err": null,
+       "px": [
+        56.7,
+        549
+       ]
+      },
+      {
+       "x": 4,
+       "y": 89.1,
+       "y_err": 1.5,
+       "px": [
+        61.3,
+        503.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 97.4,
+       "y_err": null,
+       "px": [
+        70.7,
+        478
+       ]
+      },
+      {
+       "x": 24,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        108,
+        470
+       ]
+      },
+      {
+       "x": 48,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        164,
+        470
+       ]
+      },
+      {
+       "x": 72,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        220,
+        470
+       ]
+      },
+      {
+       "x": 120,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        332,
+        470
+       ]
+      },
+      {
+       "x": 144,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        388,
+        470
+       ]
+      },
+      {
+       "x": 216,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        556,
+        470
+       ]
+      }
+     ],
+     "note": "The dashed red line reaches the common plateau at 24 h. Its later markers are hidden by the coincident red series."
+    },
+    {
+     "legend": "SNF (pH 6.5)",
+     "label": "MO_CBX_bulk",
+     "style": "MO, solid light-green line with filled square markers",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        52,
+        776.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 15.7,
+       "y_err": null,
+       "px": [
+        54.3,
+        728.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 28.1,
+       "y_err": null,
+       "px": [
+        56.7,
+        690.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 38.5,
+       "y_err": null,
+       "px": [
+        61.3,
+        658.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 47.5,
+       "y_err": 1.6,
+       "px": [
+        70.7,
+        631
+       ]
+      },
+      {
+       "x": 24,
+       "y": 54.8,
+       "y_err": 3.1,
+       "px": [
+        108,
+        608.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 65,
+       "y_err": 2.4,
+       "px": [
+        164,
+        577.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 73.3,
+       "y_err": 4.5,
+       "px": [
+        220,
+        552
+       ]
+      },
+      {
+       "x": 120,
+       "y": 78.8,
+       "y_err": 4.9,
+       "px": [
+        332,
+        535
+       ]
+      },
+      {
+       "x": 144,
+       "y": 82.6,
+       "y_err": 5.1,
+       "px": [
+        388,
+        523.5
+       ]
+      },
+      {
+       "x": 216,
+       "y": 86.3,
+       "y_err": 5.7,
+       "px": [
+        556,
+        512
+       ]
+      }
+     ],
+     "note": "Blue markers partly hide the green centers and caps at 120 and 144 h."
+    },
+    {
+     "legend": "SNF (pH 6.5)",
+     "label": "MPL_CBX_bulk",
+     "style": "MPL, dashed light-green line; filled markers appear round where separated",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        52,
+        776.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 14,
+       "y_err": null,
+       "px": [
+        54.3,
+        733.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 24.2,
+       "y_err": null,
+       "px": [
+        56.7,
+        702.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 33.6,
+       "y_err": null,
+       "px": [
+        61.3,
+        673.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 43.4,
+       "y_err": 1.5,
+       "px": [
+        70.7,
+        643.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 53,
+       "y_err": 2,
+       "px": [
+        108,
+        614
+       ]
+      },
+      {
+       "x": 48,
+       "y": 64.5,
+       "y_err": 3.3,
+       "px": [
+        164,
+        579
+       ]
+      },
+      {
+       "x": 72,
+       "y": 71.2,
+       "y_err": 4.2,
+       "px": [
+        220,
+        558.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 75.6,
+       "y_err": 5.8,
+       "px": [
+        332,
+        545
+       ]
+      },
+      {
+       "x": 144,
+       "y": 79.6,
+       "y_err": 6,
+       "px": [
+        388,
+        532.5
+       ]
+      },
+      {
+       "x": 216,
+       "y": 84.2,
+       "y_err": 6.1,
+       "px": [
+        556,
+        518.5
+       ]
+      }
+     ],
+     "note": "The 216 h marker is largely covered by blue. Its position is estimated from the approaching green dashes and visible caps."
+    },
+    {
+     "legend": "PBS (pH 7.4)",
+     "label": "MO_CBX_bulk",
+     "style": "MO, solid dark-blue line with filled upward triangles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        52,
+        776.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 18.4,
+       "y_err": null,
+       "px": [
+        54.3,
+        720
+       ]
+      },
+      {
+       "x": 2,
+       "y": 30.2,
+       "y_err": null,
+       "px": [
+        56.7,
+        684
+       ]
+      },
+      {
+       "x": 4,
+       "y": 41.6,
+       "y_err": null,
+       "px": [
+        61.3,
+        649
+       ]
+      },
+      {
+       "x": 8,
+       "y": 52.2,
+       "y_err": 2.3,
+       "px": [
+        70.7,
+        616.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 62.8,
+       "y_err": 2.9,
+       "px": [
+        108,
+        584
+       ]
+      },
+      {
+       "x": 48,
+       "y": 70.3,
+       "y_err": 3.1,
+       "px": [
+        164,
+        561
+       ]
+      },
+      {
+       "x": 72,
+       "y": 75.7,
+       "y_err": 2.5,
+       "px": [
+        220,
+        544.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 79.5,
+       "y_err": 3.5,
+       "px": [
+        332,
+        533
+       ]
+      },
+      {
+       "x": 144,
+       "y": 82.1,
+       "y_err": 3.9,
+       "px": [
+        388,
+        525
+       ]
+      },
+      {
+       "x": 216,
+       "y": 82.9,
+       "y_err": 2.6,
+       "px": [
+        556,
+        522.5
+       ]
+      }
+     ],
+     "note": "The two blue markers and their error bars overlap at several times, especially 120 and 144 h. Individual error-bar assignments are approximate."
+    },
+    {
+     "legend": "PBS (pH 7.4)",
+     "label": "MPL_CBX_bulk",
+     "style": "MPL, dashed dark-blue line; filled markers appear round where separated",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        52,
+        776.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 19.3,
+       "y_err": null,
+       "px": [
+        54.3,
+        717.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 31.2,
+       "y_err": null,
+       "px": [
+        56.7,
+        681
+       ]
+      },
+      {
+       "x": 4,
+       "y": 43.2,
+       "y_err": null,
+       "px": [
+        61.3,
+        644
+       ]
+      },
+      {
+       "x": 8,
+       "y": 54.5,
+       "y_err": 1.5,
+       "px": [
+        70.7,
+        609.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 64.5,
+       "y_err": 1.7,
+       "px": [
+        108,
+        579
+       ]
+      },
+      {
+       "x": 48,
+       "y": 71.6,
+       "y_err": 1.9,
+       "px": [
+        164,
+        557
+       ]
+      },
+      {
+       "x": 72,
+       "y": 76.5,
+       "y_err": 2.5,
+       "px": [
+        220,
+        542
+       ]
+      },
+      {
+       "x": 120,
+       "y": 79.5,
+       "y_err": null,
+       "px": [
+        332,
+        533
+       ]
+      },
+      {
+       "x": 144,
+       "y": 81.6,
+       "y_err": null,
+       "px": [
+        388,
+        526.5
+       ]
+      },
+      {
+       "x": 216,
+       "y": 84.4,
+       "y_err": 3.9,
+       "px": [
+        556,
+        518
+       ]
+      }
+     ],
+     "note": "From 120 to 144 h the two blue curves are nearly coincident. The dashed endpoint at 216 h is above the solid endpoint."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Carbinoxamine maleate (CBX). The inset resolves the early sampling times. All six series share the origin."
+  },
+  {
+   "panel": "B-inset",
+   "kind": "release",
+   "plot_bbox_px": [
+    352.5,
+    578,
+    591,
+    742
+   ],
+   "x_axis": {
+    "title": null,
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 352.5
+     },
+     {
+      "value": 4,
+      "px": 472
+     },
+     {
+      "value": 8,
+      "px": 591
+     }
+    ]
+   },
+   "y_axis": {
+    "title": null,
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 742
+     },
+     {
+      "value": 60,
+      "px": 660
+     },
+     {
+      "value": 120,
+      "px": 578
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "sFaSSGF (pH 1.6)",
+     "label": "MO_CBX_bulk",
+     "style": "MO, solid red line with filled circles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        352.5,
+        742
+       ]
+      },
+      {
+       "x": 1,
+       "y": 47.2,
+       "y_err": 2.5,
+       "px": [
+        382.5,
+        677.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 69.9,
+       "y_err": 2.6,
+       "px": [
+        412,
+        646.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 86,
+       "y_err": 1.8,
+       "px": [
+        472,
+        624.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 95.5,
+       "y_err": null,
+       "px": [
+        591,
+        611.5
+       ]
+      }
+     ],
+     "note": "The paired red markers and caps overlap."
+    },
+    {
+     "legend": "sFaSSGF (pH 1.6)",
+     "label": "MPL_CBX_bulk",
+     "style": "MPL, short-dashed red line with filled circles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        352.5,
+        742
+       ]
+      },
+      {
+       "x": 1,
+       "y": 49.8,
+       "y_err": null,
+       "px": [
+        382.5,
+        674
+       ]
+      },
+      {
+       "x": 2,
+       "y": 73.2,
+       "y_err": 2.2,
+       "px": [
+        412,
+        642
+       ]
+      },
+      {
+       "x": 4,
+       "y": 88.5,
+       "y_err": null,
+       "px": [
+        472,
+        621
+       ]
+      },
+      {
+       "x": 8,
+       "y": 97.3,
+       "y_err": null,
+       "px": [
+        591,
+        609
+       ]
+      }
+     ],
+     "note": "The paired red markers and caps overlap."
+    },
+    {
+     "legend": "SNF (pH 6.5)",
+     "label": "MO_CBX_bulk",
+     "style": "MO, solid light-green line with filled square markers",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        352.5,
+        742
+       ]
+      },
+      {
+       "x": 1,
+       "y": 16.1,
+       "y_err": null,
+       "px": [
+        382.5,
+        720
+       ]
+      },
+      {
+       "x": 2,
+       "y": 28.2,
+       "y_err": null,
+       "px": [
+        412,
+        703.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 38.4,
+       "y_err": null,
+       "px": [
+        472,
+        689.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 47.2,
+       "y_err": null,
+       "px": [
+        591,
+        677.5
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "legend": "SNF (pH 6.5)",
+     "label": "MPL_CBX_bulk",
+     "style": "MPL, short-dashed light-green line with small filled markers",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        352.5,
+        742
+       ]
+      },
+      {
+       "x": 1,
+       "y": 14.3,
+       "y_err": null,
+       "px": [
+        382.5,
+        722.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 24.1,
+       "y_err": null,
+       "px": [
+        412,
+        709
+       ]
+      },
+      {
+       "x": 4,
+       "y": 33.7,
+       "y_err": null,
+       "px": [
+        472,
+        696
+       ]
+      },
+      {
+       "x": 8,
+       "y": 43.2,
+       "y_err": 1.5,
+       "px": [
+        591,
+        683
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "legend": "PBS (pH 7.4)",
+     "label": "MO_CBX_bulk",
+     "style": "MO, solid dark-blue line with small filled upward triangles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        352.5,
+        742
+       ]
+      },
+      {
+       "x": 1,
+       "y": 18.3,
+       "y_err": null,
+       "px": [
+        382.5,
+        717
+       ]
+      },
+      {
+       "x": 2,
+       "y": 30,
+       "y_err": null,
+       "px": [
+        412,
+        701
+       ]
+      },
+      {
+       "x": 4,
+       "y": 41.7,
+       "y_err": null,
+       "px": [
+        472,
+        685
+       ]
+      },
+      {
+       "x": 8,
+       "y": 52.3,
+       "y_err": 2.2,
+       "px": [
+        591,
+        670.5
+       ]
+      }
+     ],
+     "note": "Early blue symbols overlap."
+    },
+    {
+     "legend": "PBS (pH 7.4)",
+     "label": "MPL_CBX_bulk",
+     "style": "MPL, short-dashed dark-blue line with small filled markers",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        352.5,
+        742
+       ]
+      },
+      {
+       "x": 1,
+       "y": 19,
+       "y_err": null,
+       "px": [
+        382.5,
+        716
+       ]
+      },
+      {
+       "x": 2,
+       "y": 31.1,
+       "y_err": null,
+       "px": [
+        412,
+        699.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 43.5,
+       "y_err": null,
+       "px": [
+        472,
+        682.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 54.5,
+       "y_err": null,
+       "px": [
+        591,
+        667.5
+       ]
+      }
+     ],
+     "note": "Early blue symbols overlap."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Magnified 0–8 h portion of panel B, with a 0–120% vertical scale. Units and legend are inherited from the main plot. These are repeat readings of the same observations."
+  },
+  {
+   "panel": "C",
+   "kind": "release",
+   "plot_bbox_px": [
+    56,
+    860,
+    613,
+    1194
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 56
+     },
+     {
+      "value": 120,
+      "px": 334.5
+     },
+     {
+      "value": 240,
+      "px": 613
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative % Release",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1194
+     },
+     {
+      "value": 50,
+      "px": 1042.5
+     },
+     {
+      "value": 100,
+      "px": 890.5
+     },
+     {
+      "value": 110,
+      "px": 860
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "sFaSSGF (pH 1.6)",
+     "label": "MO_CZH_bulk",
+     "style": "MO, solid red line with filled circles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        56,
+        1194
+       ]
+      },
+      {
+       "x": 1,
+       "y": 9.2,
+       "y_err": null,
+       "px": [
+        58.3,
+        1166
+       ]
+      },
+      {
+       "x": 2,
+       "y": 17.1,
+       "y_err": null,
+       "px": [
+        60.6,
+        1142
+       ]
+      },
+      {
+       "x": 4,
+       "y": 24.9,
+       "y_err": null,
+       "px": [
+        65.3,
+        1118.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 32.4,
+       "y_err": null,
+       "px": [
+        74.5,
+        1095.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 40.2,
+       "y_err": null,
+       "px": [
+        111.7,
+        1072
+       ]
+      },
+      {
+       "x": 48,
+       "y": 46.8,
+       "y_err": null,
+       "px": [
+        167.4,
+        1052
+       ]
+      },
+      {
+       "x": 72,
+       "y": 52.5,
+       "y_err": 1.3,
+       "px": [
+        223,
+        1034.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 57.3,
+       "y_err": 1.4,
+       "px": [
+        334.5,
+        1020
+       ]
+      },
+      {
+       "x": 144,
+       "y": 61.1,
+       "y_err": 1.6,
+       "px": [
+        390,
+        1008.5
+       ]
+      },
+      {
+       "x": 216,
+       "y": 67.4,
+       "y_err": 1.8,
+       "px": [
+        557,
+        989.5
+       ]
+      }
+     ],
+     "note": "The first two nonzero markers coincide with MPL. Several lower red caps touch the marker edges."
+    },
+    {
+     "legend": "sFaSSGF (pH 1.6)",
+     "label": "MPL_CZH_bulk",
+     "style": "MPL, dashed red line with filled circles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        56,
+        1194
+       ]
+      },
+      {
+       "x": 1,
+       "y": 9.2,
+       "y_err": null,
+       "px": [
+        58.3,
+        1166
+       ]
+      },
+      {
+       "x": 2,
+       "y": 17.1,
+       "y_err": null,
+       "px": [
+        60.6,
+        1142
+       ]
+      },
+      {
+       "x": 4,
+       "y": 25.5,
+       "y_err": null,
+       "px": [
+        65.3,
+        1116.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 33.9,
+       "y_err": 1.5,
+       "px": [
+        74.5,
+        1091
+       ]
+      },
+      {
+       "x": 24,
+       "y": 42.2,
+       "y_err": 1.7,
+       "px": [
+        111.7,
+        1066
+       ]
+      },
+      {
+       "x": 48,
+       "y": 48.9,
+       "y_err": 2.2,
+       "px": [
+        167.4,
+        1045.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 55.3,
+       "y_err": 2,
+       "px": [
+        223,
+        1026
+       ]
+      },
+      {
+       "x": 120,
+       "y": 59.9,
+       "y_err": 2,
+       "px": [
+        334.5,
+        1012
+       ]
+      },
+      {
+       "x": 144,
+       "y": 63.6,
+       "y_err": 1.9,
+       "px": [
+        390,
+        1001
+       ]
+      },
+      {
+       "x": 216,
+       "y": 70.6,
+       "y_err": 2,
+       "px": [
+        557,
+        979.5
+       ]
+      }
+     ],
+     "note": "The earliest red markers overlap MO."
+    },
+    {
+     "legend": "SNF (pH 6.5)",
+     "label": "MO_CZH_bulk",
+     "style": "MO, solid light-green line with filled squares",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        56,
+        1194
+       ]
+      },
+      {
+       "x": 1,
+       "y": 1.3,
+       "y_err": null,
+       "px": [
+        58.3,
+        1190
+       ]
+      },
+      {
+       "x": 2,
+       "y": 2.6,
+       "y_err": null,
+       "px": [
+        60.6,
+        1186
+       ]
+      },
+      {
+       "x": 4,
+       "y": 4.1,
+       "y_err": null,
+       "px": [
+        65.3,
+        1181.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 5.1,
+       "y_err": null,
+       "px": [
+        74.5,
+        1178.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 6.4,
+       "y_err": null,
+       "px": [
+        111.7,
+        1174.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 7.9,
+       "y_err": null,
+       "px": [
+        167.4,
+        1170
+       ]
+      },
+      {
+       "x": 72,
+       "y": 9.1,
+       "y_err": null,
+       "px": [
+        223,
+        1166.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 10.4,
+       "y_err": null,
+       "px": [
+        334.5,
+        1162.5
+       ]
+      },
+      {
+       "x": 144,
+       "y": 11.4,
+       "y_err": null,
+       "px": [
+        390,
+        1159.5
+       ]
+      },
+      {
+       "x": 216,
+       "y": 13.5,
+       "y_err": null,
+       "px": [
+        557,
+        1153
+       ]
+      }
+     ],
+     "note": "The two green squares overlap at nearly every time. The earliest centers are estimates from the visible portions below the blue triangles."
+    },
+    {
+     "legend": "SNF (pH 6.5)",
+     "label": "MPL_CZH_bulk",
+     "style": "MPL, dashed light-green line with filled squares",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        56,
+        1194
+       ]
+      },
+      {
+       "x": 1,
+       "y": 1.5,
+       "y_err": null,
+       "px": [
+        58.3,
+        1189.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 3,
+       "y_err": null,
+       "px": [
+        60.6,
+        1185
+       ]
+      },
+      {
+       "x": 4,
+       "y": 4.6,
+       "y_err": null,
+       "px": [
+        65.3,
+        1180
+       ]
+      },
+      {
+       "x": 8,
+       "y": 5.9,
+       "y_err": null,
+       "px": [
+        74.5,
+        1176
+       ]
+      },
+      {
+       "x": 24,
+       "y": 7.2,
+       "y_err": null,
+       "px": [
+        111.7,
+        1172
+       ]
+      },
+      {
+       "x": 48,
+       "y": 8.4,
+       "y_err": null,
+       "px": [
+        167.4,
+        1168.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 9.4,
+       "y_err": null,
+       "px": [
+        223,
+        1165.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 10.4,
+       "y_err": null,
+       "px": [
+        334.5,
+        1162.5
+       ]
+      },
+      {
+       "x": 144,
+       "y": 11.5,
+       "y_err": null,
+       "px": [
+        390,
+        1159
+       ]
+      },
+      {
+       "x": 216,
+       "y": 15.3,
+       "y_err": null,
+       "px": [
+        557,
+        1147.5
+       ]
+      }
+     ],
+     "note": "Overlapping green markers make the small differences between formulations uncertain, particularly at 1–4 and 72–144 h."
+    },
+    {
+     "legend": "PBS (pH 7.4)",
+     "label": "MO_CZH_bulk",
+     "style": "MO, solid dark-blue line with filled upward triangles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        56,
+        1194
+       ]
+      },
+      {
+       "x": 1,
+       "y": 2.6,
+       "y_err": null,
+       "px": [
+        58.3,
+        1186
+       ]
+      },
+      {
+       "x": 2,
+       "y": 5.6,
+       "y_err": null,
+       "px": [
+        60.6,
+        1177
+       ]
+      },
+      {
+       "x": 4,
+       "y": 8.4,
+       "y_err": null,
+       "px": [
+        65.3,
+        1168.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 11.2,
+       "y_err": null,
+       "px": [
+        74.5,
+        1160
+       ]
+      },
+      {
+       "x": 24,
+       "y": 13.3,
+       "y_err": null,
+       "px": [
+        111.7,
+        1153.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 16,
+       "y_err": null,
+       "px": [
+        167.4,
+        1145.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 18.1,
+       "y_err": null,
+       "px": [
+        223,
+        1139
+       ]
+      },
+      {
+       "x": 120,
+       "y": 21.4,
+       "y_err": null,
+       "px": [
+        334.5,
+        1129
+       ]
+      },
+      {
+       "x": 144,
+       "y": 23.4,
+       "y_err": null,
+       "px": [
+        390,
+        1123
+       ]
+      },
+      {
+       "x": 216,
+       "y": 25.2,
+       "y_err": null,
+       "px": [
+        557,
+        1117.5
+       ]
+      }
+     ],
+     "note": "The early pairs of triangles overlap. Error-bar lengths cannot be separated reliably from the marker edges."
+    },
+    {
+     "legend": "PBS (pH 7.4)",
+     "label": "MPL_CZH_bulk",
+     "style": "MPL, dashed dark-blue line with filled upward triangles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        56,
+        1194
+       ]
+      },
+      {
+       "x": 1,
+       "y": 3.3,
+       "y_err": null,
+       "px": [
+        58.3,
+        1184
+       ]
+      },
+      {
+       "x": 2,
+       "y": 6.6,
+       "y_err": null,
+       "px": [
+        60.6,
+        1174
+       ]
+      },
+      {
+       "x": 4,
+       "y": 9.6,
+       "y_err": null,
+       "px": [
+        65.3,
+        1165
+       ]
+      },
+      {
+       "x": 8,
+       "y": 12.7,
+       "y_err": null,
+       "px": [
+        74.5,
+        1155.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 15,
+       "y_err": null,
+       "px": [
+        111.7,
+        1148.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 17.9,
+       "y_err": null,
+       "px": [
+        167.4,
+        1139.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 20.4,
+       "y_err": null,
+       "px": [
+        223,
+        1132
+       ]
+      },
+      {
+       "x": 120,
+       "y": 24.2,
+       "y_err": null,
+       "px": [
+        334.5,
+        1120.5
+       ]
+      },
+      {
+       "x": 144,
+       "y": 26.3,
+       "y_err": null,
+       "px": [
+        390,
+        1114
+       ]
+      },
+      {
+       "x": 216,
+       "y": 28.3,
+       "y_err": null,
+       "px": [
+        557,
+        1108
+       ]
+      }
+     ],
+     "note": "The early pairs of triangles overlap. Error-bar lengths cannot be separated reliably from the marker edges."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Cetirizine dihydrochloride (CZH). All six series share the origin. The first four nonzero sampling times are crowded into the leftmost 19 pixels."
+  },
+  {
+   "panel": "D",
+   "kind": "release",
+   "plot_bbox_px": [
+    61,
+    1279,
+    614,
+    1613
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 61
+     },
+     {
+      "value": 120,
+      "px": 337.5
+     },
+     {
+      "value": 240,
+      "px": 614
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative % Release",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1613
+     },
+     {
+      "value": 50,
+      "px": 1461
+     },
+     {
+      "value": 100,
+      "px": 1309.5
+     },
+     {
+      "value": 110,
+      "px": 1279
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "sFaSSGF (pH 1.6)",
+     "label": "MO_AZL_bulk",
+     "style": "MO, solid red line with filled circles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        61,
+        1613
+       ]
+      },
+      {
+       "x": 1,
+       "y": 4.9,
+       "y_err": null,
+       "px": [
+        63.3,
+        1598
+       ]
+      },
+      {
+       "x": 2,
+       "y": 9.2,
+       "y_err": null,
+       "px": [
+        65.6,
+        1585
+       ]
+      },
+      {
+       "x": 4,
+       "y": 14.8,
+       "y_err": null,
+       "px": [
+        70.2,
+        1568
+       ]
+      },
+      {
+       "x": 8,
+       "y": 20.7,
+       "y_err": null,
+       "px": [
+        79.4,
+        1550
+       ]
+      },
+      {
+       "x": 24,
+       "y": 26.8,
+       "y_err": null,
+       "px": [
+        116.3,
+        1531.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 31.8,
+       "y_err": null,
+       "px": [
+        171.6,
+        1516.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 35.9,
+       "y_err": 1.4,
+       "px": [
+        227,
+        1504
+       ]
+      },
+      {
+       "x": 120,
+       "y": 39.9,
+       "y_err": 1.7,
+       "px": [
+        337.5,
+        1492
+       ]
+      },
+      {
+       "x": 144,
+       "y": 44,
+       "y_err": 2.6,
+       "px": [
+        393,
+        1479.5
+       ]
+      },
+      {
+       "x": 216,
+       "y": 50.2,
+       "y_err": 2.4,
+       "px": [
+        559,
+        1460.5
+       ]
+      }
+     ],
+     "note": "The red marker at 1 h is mostly hidden. Red marker pairs overlap through 48 h."
+    },
+    {
+     "legend": "sFaSSGF (pH 1.6)",
+     "label": "MPL_AZL_bulk",
+     "style": "MPL, dashed red line with filled circles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        61,
+        1613
+       ]
+      },
+      {
+       "x": 1,
+       "y": 4.9,
+       "y_err": null,
+       "px": [
+        63.3,
+        1598
+       ]
+      },
+      {
+       "x": 2,
+       "y": 10.2,
+       "y_err": null,
+       "px": [
+        65.6,
+        1582
+       ]
+      },
+      {
+       "x": 4,
+       "y": 16.1,
+       "y_err": null,
+       "px": [
+        70.2,
+        1564
+       ]
+      },
+      {
+       "x": 8,
+       "y": 22.1,
+       "y_err": 1.3,
+       "px": [
+        79.4,
+        1546
+       ]
+      },
+      {
+       "x": 24,
+       "y": 27.8,
+       "y_err": null,
+       "px": [
+        116.3,
+        1528.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 33.1,
+       "y_err": null,
+       "px": [
+        171.6,
+        1512.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 38,
+       "y_err": 1.9,
+       "px": [
+        227,
+        1497.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 42.5,
+       "y_err": 2.1,
+       "px": [
+        337.5,
+        1484
+       ]
+      },
+      {
+       "x": 144,
+       "y": 46.6,
+       "y_err": 2,
+       "px": [
+        393,
+        1471.5
+       ]
+      },
+      {
+       "x": 216,
+       "y": 53.5,
+       "y_err": 3,
+       "px": [
+        559,
+        1450.5
+       ]
+      }
+     ],
+     "note": "The red marker at 1 h is mostly hidden. Early MO and MPL centers are approximate."
+    },
+    {
+     "legend": "SNF (pH 6.5)",
+     "label": "MO_AZL_bulk",
+     "style": "MO, solid light-green line; filled green markers appear round at the separated endpoint",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        61,
+        1613
+       ]
+      },
+      {
+       "x": 1,
+       "y": 3,
+       "y_err": null,
+       "px": [
+        63.3,
+        1604
+       ]
+      },
+      {
+       "x": 2,
+       "y": 5.9,
+       "y_err": null,
+       "px": [
+        65.6,
+        1595
+       ]
+      },
+      {
+       "x": 4,
+       "y": 8.7,
+       "y_err": null,
+       "px": [
+        70.2,
+        1586.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 10.7,
+       "y_err": null,
+       "px": [
+        79.4,
+        1580.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 12.7,
+       "y_err": null,
+       "px": [
+        116.3,
+        1574.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 15.8,
+       "y_err": null,
+       "px": [
+        171.6,
+        1565
+       ]
+      },
+      {
+       "x": 72,
+       "y": 17,
+       "y_err": 1.8,
+       "px": [
+        227,
+        1561.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 18.9,
+       "y_err": 2.6,
+       "px": [
+        337.5,
+        1555.5
+       ]
+      },
+      {
+       "x": 144,
+       "y": 21.6,
+       "y_err": 2.7,
+       "px": [
+        393,
+        1547.5
+       ]
+      },
+      {
+       "x": 216,
+       "y": 24.9,
+       "y_err": 3.6,
+       "px": [
+        559,
+        1537.5
+       ]
+      }
+     ],
+     "note": "Blue triangles cover parts of the green markers from 24 through 144 h. The final three error estimates use the visible upper caps."
+    },
+    {
+     "legend": "SNF (pH 6.5)",
+     "label": "MPL_AZL_bulk",
+     "style": "MPL, dashed light-green line with filled green square markers",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        61,
+        1613
+       ]
+      },
+      {
+       "x": 1,
+       "y": 3,
+       "y_err": null,
+       "px": [
+        63.3,
+        1604
+       ]
+      },
+      {
+       "x": 2,
+       "y": 6.6,
+       "y_err": null,
+       "px": [
+        65.6,
+        1593
+       ]
+      },
+      {
+       "x": 4,
+       "y": 9.6,
+       "y_err": null,
+       "px": [
+        70.2,
+        1584
+       ]
+      },
+      {
+       "x": 8,
+       "y": 12.7,
+       "y_err": null,
+       "px": [
+        79.4,
+        1574.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 16.1,
+       "y_err": null,
+       "px": [
+        116.3,
+        1564
+       ]
+      },
+      {
+       "x": 48,
+       "y": 18.9,
+       "y_err": null,
+       "px": [
+        171.6,
+        1555.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 22.7,
+       "y_err": null,
+       "px": [
+        227,
+        1544
+       ]
+      },
+      {
+       "x": 120,
+       "y": 26,
+       "y_err": null,
+       "px": [
+        337.5,
+        1534
+       ]
+      },
+      {
+       "x": 144,
+       "y": 29.3,
+       "y_err": null,
+       "px": [
+        393,
+        1524
+       ]
+      },
+      {
+       "x": 216,
+       "y": 34.9,
+       "y_err": null,
+       "px": [
+        559,
+        1507
+       ]
+      }
+     ],
+     "note": "Early markers overlap the solid green series. No error-bar length is clearly separable from the later green squares."
+    },
+    {
+     "legend": "PBS (pH 7.4)",
+     "label": "MO_AZL_bulk",
+     "style": "MO, solid dark-blue line with filled upward triangles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        61,
+        1613
+       ]
+      },
+      {
+       "x": 1,
+       "y": 1,
+       "y_err": null,
+       "px": [
+        63.3,
+        1610
+       ]
+      },
+      {
+       "x": 2,
+       "y": 3,
+       "y_err": null,
+       "px": [
+        65.6,
+        1604
+       ]
+      },
+      {
+       "x": 4,
+       "y": 5.8,
+       "y_err": null,
+       "px": [
+        70.2,
+        1595.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 8.9,
+       "y_err": null,
+       "px": [
+        79.4,
+        1586
+       ]
+      },
+      {
+       "x": 24,
+       "y": 12,
+       "y_err": null,
+       "px": [
+        116.3,
+        1576.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 12.8,
+       "y_err": 2.1,
+       "px": [
+        171.6,
+        1574
+       ]
+      },
+      {
+       "x": 72,
+       "y": 14.8,
+       "y_err": 2.8,
+       "px": [
+        227,
+        1568
+       ]
+      },
+      {
+       "x": 120,
+       "y": 15.5,
+       "y_err": 3.6,
+       "px": [
+        337.5,
+        1566
+       ]
+      },
+      {
+       "x": 144,
+       "y": 17.3,
+       "y_err": 4,
+       "px": [
+        393,
+        1560.5
+       ]
+      },
+      {
+       "x": 216,
+       "y": 17.9,
+       "y_err": 4.6,
+       "px": [
+        559,
+        1558.5
+       ]
+      }
+     ],
+     "note": "The blue triangles nearly coincide through 24 h. Later error estimates use the visible lower caps."
+    },
+    {
+     "legend": "PBS (pH 7.4)",
+     "label": "MPL_AZL_bulk",
+     "style": "MPL, dashed dark-blue line with filled upward triangles",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        61,
+        1613
+       ]
+      },
+      {
+       "x": 1,
+       "y": 1.3,
+       "y_err": null,
+       "px": [
+        63.3,
+        1609
+       ]
+      },
+      {
+       "x": 2,
+       "y": 3.6,
+       "y_err": null,
+       "px": [
+        65.6,
+        1602
+       ]
+      },
+      {
+       "x": 4,
+       "y": 6.3,
+       "y_err": null,
+       "px": [
+        70.2,
+        1594
+       ]
+      },
+      {
+       "x": 8,
+       "y": 8.9,
+       "y_err": null,
+       "px": [
+        79.4,
+        1586
+       ]
+      },
+      {
+       "x": 24,
+       "y": 12.2,
+       "y_err": null,
+       "px": [
+        116.3,
+        1576
+       ]
+      },
+      {
+       "x": 48,
+       "y": 14.8,
+       "y_err": null,
+       "px": [
+        171.6,
+        1568
+       ]
+      },
+      {
+       "x": 72,
+       "y": 17.3,
+       "y_err": null,
+       "px": [
+        227,
+        1560.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 19.3,
+       "y_err": null,
+       "px": [
+        337.5,
+        1554.5
+       ]
+      },
+      {
+       "x": 144,
+       "y": 20.9,
+       "y_err": null,
+       "px": [
+        393,
+        1549.5
+       ]
+      },
+      {
+       "x": 216,
+       "y": 20.9,
+       "y_err": 1.5,
+       "px": [
+        559,
+        1549.5
+       ]
+      }
+     ],
+     "note": "Early blue markers overlap. At 72–144 h the solid green series obscures parts of the dashed blue series."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Azelastine hydrochloride (AZL). All six series share the origin. The 1–4 h centers are especially uncertain because several markers cover one another."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "A through D identify the four main plots from top to bottom. The published plots are headed by drug name.",
+  "The printed legend has two keys. The legend field copies the medium key, and style records the formulation key: MO is solid and MPL is dashed.",
+  "The printed legend reads SNF (pH 6.5), while the supplied caption says pH 6.4. The legend spelling sFaSSGF (pH 1.6) is also retained.",
+  "A-inset and B-inset duplicate early observations in their parent plots and should be excluded when counting independent measurements.",
+  "Error half-lengths are approximate SDs in percentage points. A null y_err means that no separate bar length could be read, including bars hidden by markers or other series. It does not establish zero SD."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "mp1c00279_0006.jpg",
+  "size": [
+   626,
+   1709
+  ],
+  "scale": 1,
+  "step": 200,
+  "minor": 40,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

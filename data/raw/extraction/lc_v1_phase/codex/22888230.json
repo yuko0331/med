@@ -1,0 +1,329 @@
+{
+ "pmid": "22888230",
+ "pmcid": "PMC3414211",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "mixed",
+  "reason": "Blank and paclitaxel-loaded bulk matrices were characterized before dispersion. Release and oral pharmacokinetics were measured using the resulting nanoparticles."
+ },
+ "system": "Soy phosphatidylcholine, glycerol dioleate, polysorbate 80, ethanol, and HEPES solution",
+ "route": {
+  "intended": "oral",
+  "in_vivo": "oral LCNPs and Taxol; intravenous Taxol reference"
+ },
+ "drugs": [
+  {
+   "name": "paclitaxel",
+   "salt_form": null,
+   "loading_raw": "0.5% in the total additives of the bulk matrix; LCNP loading capacity 0.45%; encapsulating efficiency 75%",
+   "src": "Discussion; Results, Encapsulating efficiency, loading capacity, and in vitro drug release"
+  }
+ ],
+ "comp_unit": "% to total additives, w/w, during bulk matrix preparation",
+ "formulations": [
+  {
+   "label": "blank liquid crystalline matrix",
+   "comp": {
+    "ethanol": 10
+   },
+   "extra": {
+    "HEPES solution": "20% to lipid, w/w; 20 mM HEPES, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Contains soy phosphatidylcholine, glycerol dioleate, and polysorbate 80.",
+   "src": "Methods, Preparation of LCNPs; Fig 1 caption"
+  },
+  {
+   "label": "paclitaxel-loaded liquid crystalline matrix",
+   "comp": {
+    "ethanol": 10
+   },
+   "extra": {
+    "HEPES solution": "20% to lipid, w/w; 20 mM HEPES, pH 7.4",
+    "paclitaxel": "0.5% in the total additives"
+   },
+   "drug_loaded": true,
+   "note": "Contains soy phosphatidylcholine, glycerol dioleate, and polysorbate 80.",
+   "src": "Methods, Preparation of LCNPs; Discussion; Fig 1 caption"
+  },
+  {
+   "label": "blank LCNPs",
+   "comp": {},
+   "extra": {
+    "HEPES solution": "Additional dispersion medium; amount unreported"
+   },
+   "drug_loaded": false,
+   "note": "Blank liquid crystalline matrix dispersed in HEPES solution at 60°C and homogenized.",
+   "src": "Methods, Preparation of LCNPs; Results, Particle size and morphology of LCNPs"
+  },
+  {
+   "label": "PTX-loaded LCNPs",
+   "comp": {},
+   "extra": {
+    "HEPES solution": "Additional dispersion medium; amount unreported",
+    "paclitaxel": "0.45% loading capacity by nanoparticle weight"
+   },
+   "drug_loaded": true,
+   "note": "Paclitaxel-loaded liquid crystalline matrix dispersed in HEPES solution at 60°C and homogenized.",
+   "src": "Methods, Preparation of LCNPs; Results, Encapsulating efficiency, loading capacity, and in vitro drug release; Table 2"
+  },
+  {
+   "label": "Nile red-labeled LCNPs",
+   "comp": {},
+   "extra": {
+    "Nile red": "Fluorescent probe; single-label loading unreported"
+   },
+   "drug_loaded": false,
+   "note": "Used for cellular association and endocytosis assays.",
+   "src": "Methods, Preparation of LCNPs; Methods, Cellular association of Nile red-labeled LCNPs"
+  },
+  {
+   "label": "dual-labeled LCNPs",
+   "comp": {},
+   "extra": {
+    "Nile red": "0.1%",
+    "NBD-PE": "1%"
+   },
+   "drug_loaded": false,
+   "note": "Fluorescent probes used for confocal microscopy; percentage basis unreported.",
+   "src": "Methods, Intracellular behavior of LCNPs"
+  }
+ ],
+ "phase": [
+  {
+   "label": "blank liquid crystalline matrix",
+   "state": "Bulk matrix after HEPES addition and stirring at room temperature for at least 24 hours, before dispersion",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2+micellar cubic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Crossed polarized light microscopy and SAXS",
+   "src": "Methods, Preparation of LCNPs; Results, Phase behavior of the bulk liquid crystalline matrix; Discussion; Fig 1"
+  },
+  {
+   "label": "paclitaxel-loaded liquid crystalline matrix",
+   "state": "Bulk matrix after HEPES addition and stirring at room temperature for at least 24 hours, before dispersion",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2+micellar cubic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Crossed polarized light microscopy and SAXS",
+   "src": "Methods, Preparation of LCNPs; Results, Phase behavior of the bulk liquid crystalline matrix; Discussion; Fig 1"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "In vitro paclitaxel release by equilibrium dialysis",
+   "labels": [
+    "PTX-loaded LCNPs",
+    "Taxol"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 9,
+   "sample": "0.03 mg paclitaxel per sample; initial paclitaxel concentration 30 mg/L per Fig 4 caption",
+   "medium": "HEPES solution with 0.1% v/v polysorbate 80",
+   "medium_ph": 6.8,
+   "volume_ml": 30,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "Immediately replaced each 0.2 mL sample with an equal volume of fresh release medium.",
+   "duration_raw": "96 hours",
+   "sampling_raw": "0, 0.5, 1, 2, 3, 4, 6, 8, 16, 24, 48, 72, and 96 hours",
+   "figure": "Fig 4",
+   "points": [
+    {
+     "label": "PTX-loaded LCNPs",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, Encapsulating efficiency, loading capacity, and in vitro drug release"
+    },
+    {
+     "label": "PTX-loaded LCNPs",
+     "t_raw": 96,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 70,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, Encapsulating efficiency, loading capacity, and in vitro drug release; Methods, final scheduled sample"
+    },
+    {
+     "label": "Taxol",
+     "is_control": true,
+     "t_raw": 16,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, Encapsulating efficiency, loading capacity, and in vitro drug release: complete release after 16 hours"
+    }
+   ],
+   "kinetics": [],
+   "src": "Methods and Results, Encapsulating efficiency, loading capacity, and in vitro drug release; Fig 4 caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "PTX-loaded LCNPs",
+   "is_control": false,
+   "species": "male Sprague Dawley rats",
+   "route": "oral",
+   "dose_raw": "5 mg/kg paclitaxel",
+   "sampling_raw": "0.083, 0.25, 0.5, 1, 1.5, 2, 4, 6, 8, 12, and 24 hours",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 33.5,
+     "sd": 5.46,
+     "unit": "μg/L"
+    },
+    {
+     "name": "Tmax",
+     "value": 0.8,
+     "sd": 0.27,
+     "unit": "h"
+    },
+    {
+     "name": "T1/2",
+     "value": 5.65,
+     "sd": 1.05,
+     "unit": "h"
+    },
+    {
+     "name": "AUC(0–24h)",
+     "value": 169.07,
+     "sd": 52.69,
+     "unit": "μg/L · h"
+    },
+    {
+     "name": "AUC(0–∞)",
+     "value": 178.24,
+     "sd": 52.84,
+     "unit": "μg/L · h"
+    },
+    {
+     "name": "Absolute bioavailability",
+     "value": 13.16,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "n = 5",
+   "src": "Table 2; Methods, Materials and animals; Methods, In vivo pharmacokinetics"
+  },
+  {
+   "label": "Taxol",
+   "is_control": true,
+   "species": "male Sprague Dawley rats",
+   "route": "oral",
+   "dose_raw": "5 mg/kg paclitaxel",
+   "sampling_raw": "0.083, 0.25, 0.5, 1, 1.5, 2, 4, 6, 8, 12, and 24 hours",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 12.65,
+     "sd": 3.52,
+     "unit": "μg/L"
+    },
+    {
+     "name": "Tmax",
+     "value": 0.9,
+     "sd": 0.42,
+     "unit": "h"
+    },
+    {
+     "name": "T1/2",
+     "value": 5.22,
+     "sd": 0.76,
+     "unit": "h"
+    },
+    {
+     "name": "AUC(0–24h)",
+     "value": 82.01,
+     "sd": 19.68,
+     "unit": "μg/L · h"
+    },
+    {
+     "name": "AUC(0–∞)",
+     "value": 86.54,
+     "sd": 18.15,
+     "unit": "μg/L · h"
+    },
+    {
+     "name": "Absolute bioavailability",
+     "value": 6.39,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "n = 5",
+   "src": "Table 2; Methods, Materials and animals; Methods, In vivo pharmacokinetics"
+  },
+  {
+   "label": "Taxol",
+   "is_control": true,
+   "species": "male Sprague Dawley rats",
+   "route": "intravenous",
+   "dose_raw": "5 mg/kg paclitaxel",
+   "sampling_raw": "0.083, 0.25, 0.5, 1, 1.5, 2, 4, 6, 8, 12, and 24 hours",
+   "metrics": [
+    {
+     "name": "C5min",
+     "value": 1183.6,
+     "sd": 156.02,
+     "unit": "μg/L"
+    },
+    {
+     "name": "T1/2",
+     "value": 5.1,
+     "sd": 0.79,
+     "unit": "h"
+    },
+    {
+     "name": "AUC(0–24h)",
+     "value": 1333.3,
+     "sd": 182.45,
+     "unit": "μg/L · h"
+    },
+    {
+     "name": "AUC(0–∞)",
+     "value": 1354.31,
+     "sd": 193.06,
+     "unit": "μg/L · h"
+    }
+   ],
+   "note": "n = 5; intravenous reference for absolute bioavailability.",
+   "src": "Table 2; Methods, Materials and animals; Methods, In vivo pharmacokinetics"
+  }
+ ],
+ "digitize": [
+  "Fig 1B: Two SAXS profiles, blank and 0.5% paclitaxel-loaded bulk matrices. Three peaks per profile; numerical peak positions unreported in text.",
+  "Fig 4: Two cumulative paclitaxel release curves, PTX-loaded LCNPs and Taxol, sampled from 0 to 96 hours (n = 3).",
+  "Fig 11: Three plasma paclitaxel profiles through 24 hours. Panel A shows intravenous Taxol; panel B shows oral Taxol and PTX-loaded LCNPs."
+ ],
+ "flags": [
+  "Methods report release medium pH 6.8; Fig 4 caption reports pH 7.4. The structured pH follows Methods.",
+  "Discussion assigns coexisting reversed hexagonal and reversed micellar cubic phases. Three SAXS peaks did not establish a cubic space group.",
+  "Fig 3 shows ball-like and hexagonal particles by cryo-FESEM. The caption does not identify the drug-loading status.",
+  "Background attributes equal lipid proportions and 10%–30% water to reference 16. Methods omit lipid proportions and polysorbate 80 content for this study.",
+  "Results describe 70% total release after the following 72 hours. The endpoint is mapped to the final 96-hour sample listed in Methods.",
+  "Results describe Taxol release as complete after 16 hours; 100% represents that wording.",
+  "Table 1 lists blank LCNP exposure concentrations of 10 μg/mL, 100 μg/mL, 1 mg/mL, and 10 mg/mL for cell membrane anisotropy."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1+prompt_v1_phase_addendum.md"
+}

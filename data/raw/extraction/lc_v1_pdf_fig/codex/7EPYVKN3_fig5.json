@@ -1,0 +1,156 @@
+{
+ "task_id": "7EPYVKN3_fig5",
+ "image_size": [
+  681,
+  657
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    114,
+    41.5,
+    639.5,
+    566
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 114
+     },
+     {
+      "value": 5,
+      "px": 289
+     },
+     {
+      "value": 10,
+      "px": 464.5
+     },
+     {
+      "value": 15,
+      "px": 639.5
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "% cumulative caffeine released",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 566
+     },
+     {
+      "value": 20,
+      "px": 435
+     },
+     {
+      "value": 40,
+      "px": 304
+     },
+     {
+      "value": 60,
+      "px": 172.5
+     },
+     {
+      "value": 80,
+      "px": 41.5
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "Caffeine loaded LCSE-PBS",
+     "style": "Filled black circles with vertical error bars and a dashed diagonal reference line.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        114,
+        566
+       ]
+      },
+      {
+       "x": 2,
+       "y": 14.2,
+       "y_err": null,
+       "px": [
+        184,
+        473
+       ]
+      },
+      {
+       "x": 4,
+       "y": 20.3,
+       "y_err": 1.1,
+       "px": [
+        254,
+        433
+       ]
+      },
+      {
+       "x": 6,
+       "y": 30.8,
+       "y_err": 1.7,
+       "px": [
+        324,
+        364
+       ]
+      },
+      {
+       "x": 8,
+       "y": 43.2,
+       "y_err": 2.3,
+       "px": [
+        394,
+        282.5
+       ]
+      },
+      {
+       "x": 15,
+       "y": 79.9,
+       "y_err": 4.1,
+       "px": [
+        639.5,
+        42
+       ]
+      }
+     ],
+     "note": "The 0 h marker overlaps the axes. At 2 h, a separate error bar cannot be resolved. At 15 h, only the lower error-bar arm is visible, so y_err is the distance from the marker centre to the lower cap."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "The figure has one unlabelled panel and one series. The formulation label comes from the supplied context."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "7EPYVKN3_fig5.png",
+  "size": [
+   681,
+   657
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

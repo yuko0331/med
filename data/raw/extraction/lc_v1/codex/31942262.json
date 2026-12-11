@@ -1,0 +1,202 @@
+{
+ "pmid": "31942262",
+ "pmcid": "PMC6961842",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "mixed",
+  "reason": "Review of supported LLC films, bulk phases, and dispersed particles. It reproduces release profiles from a cited study without reporting quantitative formulation recipes."
+ },
+ "system": "Supported lipid films, hybrid lipid–block-copolymer films, and dispersed lipid–nucleic acid complexes",
+ "route": {
+  "intended": "Local substrate-mediated delivery or delivery to cells from suspension",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "paclitaxel",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Hybrid lipid-polymer membranes text; Fig 6 caption"
+  },
+  {
+   "name": "siRNA",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Lipid-drug/gene films text; Table 1"
+  },
+  {
+   "name": "DNA",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Liposomes and lipoplexes text; Hexagonal phase text"
+  },
+  {
+   "name": "doxorubicin",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Lipid-drug/gene films text, ref 12"
+  },
+  {
+   "name": "dextran",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Lipid-drug/gene films text, ref 12"
+  }
+ ],
+ "comp_unit": null,
+ "formulations": [
+  {
+   "label": "Supported 1D-lamellar siRNA complex",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Supported lipid film; lipid identities and amounts unspecified.",
+   "src": "Table 1"
+  },
+  {
+   "label": "Supported 3D-bicontinuous cubic siRNA complex",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Supported lipid film; lipid identities and amounts unspecified.",
+   "src": "Table 1"
+  },
+  {
+   "label": "Lipoplex",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Dispersed liposome–siRNA complex.",
+   "src": "Table 1 caption and lamellar row"
+  },
+  {
+   "label": "Cuboplex",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Dispersed cubosome–siRNA complex.",
+   "src": "Table 1 caption and non-lamellar row"
+  },
+  {
+   "label": "Hybrid films",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Paclitaxel in films containing lipid-rich and block-copolymer-rich domains; component amounts unspecified.",
+   "src": "Hybrid lipid-polymer membranes text; Fig 6A,D caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "Supported 1D-lamellar siRNA complex",
+   "state": "supported film",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "X-ray scattering",
+   "src": "Table 1; Lipid-drug/gene films text, ref 13; Fig 4B caption"
+  },
+  {
+   "label": "Supported 3D-bicontinuous cubic siRNA complex",
+   "state": "wet supported film",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "X-ray scattering",
+   "src": "Table 1; Lipid-drug/gene films text, ref 13; Fig 4B caption"
+  },
+  {
+   "label": "Lipoplex",
+   "state": "dispersed siRNA complex",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Cryo-EM",
+   "src": "Table 1; Liposomes and lipoplexes text; Fig 9C caption"
+  },
+  {
+   "label": "Hybrid films",
+   "state": "lipid-rich domains in stacked hybrid films",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "Lalpha",
+   "spacing_value": 5.6,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "X-ray scattering",
+   "src": "Hybrid lipid-polymer membranes text, Fig 6B"
+  },
+  {
+   "label": "Hybrid films",
+   "state": "BCP-rich domains in stacked hybrid films",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "Lalpha",
+   "spacing_value": 12.4,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "X-ray scattering",
+   "src": "Hybrid lipid-polymer membranes text, Fig 6B"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "With and without siRNA, lamellar phases occurred in dry films, wet films, and bulk solution. H2 occurred only dry; gyroid occurred wet or in bulk.",
+   "src": "Lipid-drug/gene films text, ref 13"
+  },
+  {
+   "what": "Schematic of reversible supported-film phase changes with composition and environment, including hydration at 37 °C.",
+   "src": "Fig 5 caption"
+  }
+ ],
+ "rheology": [],
+ "release": [
+  {
+   "test": "Cumulative paclitaxel release from hybrid films",
+   "labels": [
+    "Hybrid films"
+   ],
+   "apparatus": null,
+   "mwco_kda": null,
+   "sample": "Paclitaxel-loaded hybrid films",
+   "medium": null,
+   "medium_ph": null,
+   "volume_ml": null,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": "Fig 6D",
+   "points": [],
+   "kinetics": [],
+   "src": "Hybrid lipid-polymer membranes text; Fig 6D caption, ref 10"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 6D: cumulative paclitaxel release profiles from hybrid films, reproduced from ref 10. Curve count and time span are unspecified in the caption."
+ ],
+ "flags": [
+  "Table 1 classifies structural examples. Lipid identities, amounts, and composition differences between the two supported siRNA films are unspecified.",
+  "Lipid-drug/gene films, ref 13: encapsulation efficiency beyond 97% and gene knockdown around 50% are distinct from cumulative release.",
+  "Fig 9A: 73.6% and 35.8% are maximum gene knockdown efficiencies for cuboplexes and lipoplexes, respectively.",
+  "Fig 7C identifies a primitive cubosome. Fig 8 and Table 1 do not explicitly assign that space group to the siRNA-loaded cuboplex.",
+  "Fig 6B: repeat spacings are domain-specific. Paclitaxel loading during the scattering measurement is unspecified.",
+  "Lipid-drug/gene films, ref 12: 41.5 °C is the membrane phase-transition temperature. No time-matched cumulative release percentage is reported."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

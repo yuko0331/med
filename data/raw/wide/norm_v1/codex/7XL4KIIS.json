@@ -1,0 +1,1402 @@
+{
+ "study_id": "7XL4KIIS",
+ "formulations": [
+  {
+   "label": "OG_blank_boundary",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 70.1,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.9,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "去除游离水后，HII 相的实测含水量为 29.9 ± 1.1 wt%，余量为 OG。"
+  },
+  {
+   "label": "PG_blank_boundary",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 61.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 39.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "去除游离水后，HII 相的实测含水量为 39.0 ± 2.7 wt%，余量为 PG。"
+  },
+  {
+   "label": "GMO_blank_boundary",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO (Myverol)",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 65.1,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.9,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "去除游离水后，立方相的实测含水量为 34.9 ± 4.4 wt%，余量为 Myverol 18-99。"
+  },
+  {
+   "label": "OG_blank_transition",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 93.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 7.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "水化时首次观察到 HII 相的边界为 7 ± 1 wt% 水，余量为 OG。gel 表示 HII 相刚开始形成。"
+  },
+  {
+   "label": "PG_blank_transition",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 93.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 7.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "水化时首次观察到 HII 相的边界为 7 ± 1 wt% 水，余量为 PG。gel 表示 HII 相刚开始形成。"
+  },
+  {
+   "label": "GMO_paclitaxel_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO (Myverol)",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 99.19,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.81,
+     "raw": "8.2 ± 0.4 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按每 1000 mg Myverol 溶解 8.2 mg 紫杉醇计算。"
+  },
+  {
+   "label": "OG_paclitaxel_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 99.17,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.83,
+     "raw": "8.4 ± 0.2 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按每 1000 mg OG 溶解 8.4 mg 紫杉醇计算。"
+  },
+  {
+   "label": "PG_paclitaxel_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 99.5,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.5,
+     "raw": "5.0 ± 0.7 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按每 1000 mg PG 溶解 5.0 mg 紫杉醇计算。"
+  },
+  {
+   "label": "GMO_IrHCl_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO (Myverol)",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 99.79,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan hydrochloride",
+     "wt_pct": 0.21,
+     "raw": "2.12 ± 0.01 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按每 1000 mg Myverol 溶解 2.12 mg 盐酸伊立替康计算。"
+  },
+  {
+   "label": "OG_IrHCl_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 99.04,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan hydrochloride",
+     "wt_pct": 0.96,
+     "raw": "9.7 ± 0.7 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按每 1000 mg OG 溶解 9.7 mg 盐酸伊立替康计算。"
+  },
+  {
+   "label": "PG_IrHCl_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 99.57,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan hydrochloride",
+     "wt_pct": 0.43,
+     "raw": "4.3 ± 0.4 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按每 1000 mg PG 溶解 4.3 mg 盐酸伊立替康计算。"
+  },
+  {
+   "label": "GMO_IrB_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO (Myverol)",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 99.31,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan base",
+     "wt_pct": 0.69,
+     "raw": "6.9 ± 0.2 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按每 1000 mg Myverol 溶解 6.9 mg 伊立替康游离碱计算。"
+  },
+  {
+   "label": "OG_IrB_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 96.55,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan base",
+     "wt_pct": 3.45,
+     "raw": "35.7 ± 1.3 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按每 1000 mg OG 溶解 35.7 mg 伊立替康游离碱计算。"
+  },
+  {
+   "label": "PG_IrB_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 93.93,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan base",
+     "wt_pct": 6.07,
+     "raw": "64.6 ± 1.7 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按每 1000 mg PG 溶解 64.6 mg 伊立替康游离碱计算。"
+  },
+  {
+   "label": "GMO_paclitaxel",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO (Myverol)",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 74.39,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.61,
+     "raw": "8.2 ± 0.4 mg/g surfactant",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按第 2.4 节的标称配方计算，饱和载药 Myverol 占凝胶质量的 75%。"
+  },
+  {
+   "label": "OG_paclitaxel",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 74.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.62,
+     "raw": "8.4 ± 0.2 mg/g surfactant",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按第 2.4 节的标称配方计算，饱和载药 OG 占凝胶质量的 75%。"
+  },
+  {
+   "label": "GMO_IrHCl",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO (Myverol)",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 74.84,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan hydrochloride",
+     "wt_pct": 0.16,
+     "raw": "2.12 ± 0.01 mg/g surfactant",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按第 2.4 节的标称配方计算，饱和载药 Myverol 占凝胶质量的 75%。"
+  },
+  {
+   "label": "OG_IrHCl",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 74.28,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan hydrochloride",
+     "wt_pct": 0.72,
+     "raw": "9.7 ± 0.7 mg/g surfactant",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "图 4 和图 5 对应同一配方。按第 2.4 节计算，饱和载药 OG 占凝胶质量的 75%。"
+  },
+  {
+   "label": "OG_IrB",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 72.41,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan base",
+     "wt_pct": 2.59,
+     "raw": "35.7 ± 1.3 mg/g surfactant",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按第 2.4 节的标称配方计算，饱和载药 OG 占凝胶质量的 75%。"
+  },
+  {
+   "label": "PG_IrB",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 70.45,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan base",
+     "wt_pct": 4.55,
+     "raw": "64.6 ± 1.7 mg/g surfactant",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按第 2.4 节的标称配方计算，饱和载药 PG 占凝胶质量的 75%。"
+  },
+  {
+   "label": "OG_glucose",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "glucose",
+     "wt_pct": null,
+     "raw": "glucose in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按含糖水相占 25 wt% 计算 OG 余量。原文未给葡萄糖浓度，水和葡萄糖各自的质量分数未知。"
+  },
+  {
+   "label": "PG_glucose",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "glucose",
+     "wt_pct": null,
+     "raw": "glucose in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按含糖水相占 25 wt% 计算 PG 余量。原文未给葡萄糖浓度，水和葡萄糖各自的质量分数未知。"
+  },
+  {
+   "label": "GMO_glucose",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO (Myverol)",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "glucose",
+     "wt_pct": null,
+     "raw": "glucose in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按含糖水相占 25 wt% 计算 Myverol 余量。原文未给葡萄糖浓度，水和葡萄糖各自的质量分数未知。"
+  },
+  {
+   "label": "OG_histidine",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "histidine",
+     "wt_pct": null,
+     "raw": "histidine in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按载药水相占 25 wt% 计算 OG 余量。原文未给组氨酸浓度，水和组氨酸各自的质量分数未知。"
+  },
+  {
+   "label": "PG_histidine",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "histidine",
+     "wt_pct": null,
+     "raw": "histidine in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按载药水相占 25 wt% 计算 PG 余量。原文未给组氨酸浓度，水和组氨酸各自的质量分数未知。"
+  },
+  {
+   "label": "OG_octreotide",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "octreotide acetate in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按载药水相占 25 wt% 计算 OG 余量。原文未给醋酸奥曲肽浓度，水和药物各自的质量分数未知。"
+  },
+  {
+   "label": "PG_octreotide",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "octreotide acetate in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按载药水相占 25 wt% 计算 PG 余量。原文未给醋酸奥曲肽浓度，水和药物各自的质量分数未知。"
+  },
+  {
+   "label": "OG_octreotide_precursor",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 93.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "octreotide acetate in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "注入前的 L2 前体按 93 份 OG 与 7 份载药水相计算。缺少醋酸奥曲肽浓度，无法拆分这 7 份。"
+  },
+  {
+   "label": "PG_octreotide_precursor",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 93.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "octreotide acetate in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "注入前的 L2 前体按 93 份 PG 与 7 份载药水相计算。缺少醋酸奥曲肽浓度，无法拆分这 7 份。"
+  },
+  {
+   "label": "OG",
+   "state": "other",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 100.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "相行为实验使用未加水的 OG 原料，按投料质量计。原料的 HPLC 纯度为 99%。"
+  },
+  {
+   "label": "PG",
+   "state": "other",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 100.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "相行为实验使用未加水的 PG 原料，按投料质量计。原料的 HPLC 纯度为 96%。"
+  },
+  {
+   "label": "GMO",
+   "state": "other",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "相行为实验使用未加水的 Myverol 18-99，100 wt% 指该商品原料的投料比例。"
+  },
+  {
+   "label": "GMO_PTX_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 99.19,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.81,
+     "raw": "8.2 ± 0.4 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "与 GMO_paclitaxel_neat 对应同一项 37 °C 饱和溶解度测定。"
+  },
+  {
+   "label": "OG_PTX_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 99.17,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.83,
+     "raw": "8.4 ± 0.2 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "与 OG_paclitaxel_neat 对应同一项 37 °C 饱和溶解度测定。"
+  },
+  {
+   "label": "PG_PTX_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 99.5,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.5,
+     "raw": "5.0 ± 0.7 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "与 PG_paclitaxel_neat 对应同一项 37 °C 饱和溶解度测定。"
+  },
+  {
+   "label": "GMO_PTX_LC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 74.39,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.61,
+     "raw": "8.2 ± 0.4 mg/g surfactant (saturation)",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "与 GMO_paclitaxel 对应同一第 2.4 节标称配方。"
+  },
+  {
+   "label": "OG_PTX_LC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 74.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.62,
+     "raw": "8.4 ± 0.2 mg/g surfactant (saturation)",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "与 OG_paclitaxel 对应同一第 2.4 节标称配方。"
+  },
+  {
+   "label": "GMO_IrHCl_LC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 74.84,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan hydrochloride",
+     "wt_pct": 0.16,
+     "raw": "2.12 ± 0.01 mg/g surfactant (saturation)",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "与 GMO_IrHCl 对应同一第 2.4 节标称配方。"
+  },
+  {
+   "label": "OG_IrHCl_LC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 74.28,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan hydrochloride",
+     "wt_pct": 0.72,
+     "raw": "9.7 ± 0.7 mg/g surfactant (saturation)",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "与 OG_IrHCl 对应同一第 2.4 节标称配方。"
+  },
+  {
+   "label": "OG_IrB_LC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 72.41,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan base",
+     "wt_pct": 2.59,
+     "raw": "35.7 ± 1.3 mg/g surfactant (saturation)",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "与 OG_IrB 对应同一第 2.4 节标称配方。"
+  },
+  {
+   "label": "PG_IrB_LC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 70.45,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan base",
+     "wt_pct": 4.55,
+     "raw": "64.6 ± 1.7 mg/g surfactant (saturation)",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "与 PG_IrB 对应同一第 2.4 节标称配方。"
+  },
+  {
+   "label": "OG_Glu_LC",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "glucose",
+     "wt_pct": null,
+     "raw": "glucose in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "与 OG_glucose 相同。25 wt% 按含糖水相计，葡萄糖浓度未知。"
+  },
+  {
+   "label": "PG_Glu_LC",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "glucose",
+     "wt_pct": null,
+     "raw": "glucose in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "与 PG_glucose 相同。25 wt% 按含糖水相计，葡萄糖浓度未知。"
+  },
+  {
+   "label": "GMO_Glu_LC",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "glucose",
+     "wt_pct": null,
+     "raw": "glucose in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "与 GMO_glucose 相同。25 wt% 按含糖水相计，葡萄糖浓度未知。"
+  },
+  {
+   "label": "OG_His_LC",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "histidine",
+     "wt_pct": null,
+     "raw": "histidine in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "与 OG_histidine 相同。25 wt% 按载药水相计，组氨酸浓度未知。"
+  },
+  {
+   "label": "PG_His_LC",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "histidine",
+     "wt_pct": null,
+     "raw": "histidine in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "与 PG_histidine 相同。25 wt% 按载药水相计，组氨酸浓度未知。"
+  },
+  {
+   "label": "OG_Oct_LC",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "octreotide acetate in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "与 OG_octreotide 相同。25 wt% 按载药水相计，醋酸奥曲肽浓度未知。"
+  },
+  {
+   "label": "PG_Oct_LC",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "octreotide acetate in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "与 PG_octreotide 相同。25 wt% 按载药水相计，醋酸奥曲肽浓度未知。"
+  },
+  {
+   "label": "OG_Oct_L2",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 93.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "octreotide acetate in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "与 OG_octreotide_precursor 相同。注入前含 7 wt% 载药水相，醋酸奥曲肽浓度未知。"
+  },
+  {
+   "label": "PG_Oct_L2",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl glycerate",
+     "class": "surfactant",
+     "wt_pct": 93.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "octreotide acetate in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "与 PG_octreotide_precursor 相同。注入前含 7 wt% 载药水相，醋酸奥曲肽浓度未知。"
+  }
+ ],
+ "doses": [],
+ "flags": [
+  "表 1 的列标题仅写作 Solubility (mg/g)。依照输入记录，统一按每克未载药表面活性剂溶解 s mg 药物解释。饱和液药物 wt% = 100 × s/(1000+s)，标称含水 25 wt% 的凝胶药物 wt% = 75 × s/(1000+s)。均使用表 1 均值，在最后一步舍入。",
+  "第 2.4 节明确给出预制液晶的标称含水量 25%。第 2.5 节另述用约 300–400 mg 脂质相与 500–1000 mg 水相平衡 4 天后取出部分液晶。文中未测定该载药取样的实际含水量或保留药量，因此预制凝胶的数值代表第 2.4 节配方，实际释放试样的组成仍待核实。三个空白相界的含水量只适用于对应的空白样品。",
+  "对亲水药物，第 2.4 节写作 25% 或 7% 水，同时说明先将药物溶于水相再混合。这里将相应百分数解释为载药水相的标称投料比例。前体的解释另有第 4 节所述 7 份水相与 93 份表面活性剂支持。若 25% 严格指纯水，则亲水药物凝胶的表面活性剂质量分数也需药物含量才能确定。",
+  "NON_PERCENT_SERIES 为空。文中未报告任一释放容器的实际投样质量、单容器药物剂量或暴露面积。约 500 mg 为微烧杯容量，50 mL 为前体试验用管容量，100 µL 为释放介质取样量。表 2 的数值为释放百分比对时间平方根的斜率。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

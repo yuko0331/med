@@ -1,0 +1,601 @@
+{
+ "pmid": "30970708",
+ "pmcid": "PMC6431852",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Pre-formed bulk lyotropic liquid crystalline systems for topical skin delivery of green tea extract"
+ },
+ "system": "Polyoxypropylene (5) polyoxyethylene (20) cetyl alcohol (PPG-5-Ceteth-20), avocado oil, and water",
+ "route": {
+  "intended": "topical (skin)",
+  "in_vivo": "topical (mouse paw)"
+ },
+ "drugs": [
+  {
+   "name": "green tea extract",
+   "salt_form": null,
+   "loading_raw": "0.206 mg/mL (Section 3.2.1); 300 mg·g−1 (Fig 7 caption)",
+   "src": "Section 2.2.1, Section 3.2.1, Fig 7 caption"
+  }
+ ],
+ "comp_unit": "% (base formulation)",
+ "formulations": [
+  {
+   "label": "F25",
+   "comp": {
+    "polyoxypropylene (5) polyoxyethylene (20) cetyl alcohol": 40.0,
+    "avocado oil": 40.0,
+    "water": 20.0
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Table 1 mislabels surfactant column as 'Oleic acid (%)'; O:S ratio 1.00",
+   "src": "Table 1"
+  },
+  {
+   "label": "F29",
+   "comp": {
+    "polyoxypropylene (5) polyoxyethylene (20) cetyl alcohol": 50.0,
+    "avocado oil": 30.0,
+    "water": 20.0
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Table 1 mislabels surfactant column as 'Oleic acid (%)'; O:S ratio reported as 0.67",
+   "src": "Table 1"
+  },
+  {
+   "label": "F32",
+   "comp": {
+    "polyoxypropylene (5) polyoxyethylene (20) cetyl alcohol": 60.0,
+    "avocado oil": 20.0,
+    "water": 20.0
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Table 1 mislabels surfactant column as 'Oleic acid (%)'; O:S ratio 0.33; phase separated on centrifugation",
+   "src": "Table 1, Section 3.3"
+  },
+  {
+   "label": "F25E",
+   "comp": {
+    "polyoxypropylene (5) polyoxyethylene (20) cetyl alcohol": 40.0,
+    "avocado oil": 40.0,
+    "water": 20.0
+   },
+   "extra": {
+    "green tea glycolic extract": "0.206 mg/mL (Section 3.2.1); 300 mg·g−1 (Fig 7 caption)"
+   },
+   "drug_loaded": true,
+   "note": "GTE-loaded F25; basis of GTE incorporation into base vehicle not specified",
+   "src": "Table 1, Section 2.2.5, Section 3.2.1, Fig 7 caption"
+  },
+  {
+   "label": "F29E",
+   "comp": {
+    "polyoxypropylene (5) polyoxyethylene (20) cetyl alcohol": 50.0,
+    "avocado oil": 30.0,
+    "water": 20.0
+   },
+   "extra": {
+    "green tea glycolic extract": "0.206 mg/mL (Section 3.2.1); 300 mg·g−1 (Fig 7 caption)"
+   },
+   "drug_loaded": true,
+   "note": "GTE-loaded F29; basis of GTE incorporation into base vehicle not specified",
+   "src": "Table 1, Section 2.2.5, Section 3.2.1, Fig 7 caption"
+  },
+  {
+   "label": "F32E",
+   "comp": {
+    "polyoxypropylene (5) polyoxyethylene (20) cetyl alcohol": 60.0,
+    "avocado oil": 20.0,
+    "water": 20.0
+   },
+   "extra": {
+    "green tea glycolic extract": "0.206 mg/mL (Section 3.2.1); 300 mg·g−1 (Fig 7 caption)"
+   },
+   "drug_loaded": true,
+   "note": "GTE-loaded F32; basis of GTE incorporation into base vehicle not specified",
+   "src": "Table 1, Section 2.2.5, Section 3.2.1, Fig 7 caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F25",
+   "state": "as prepared (20.0% water)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "hexagonal",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2.3, Section 3.2.1, Fig 2 caption"
+  },
+  {
+   "label": "F29",
+   "state": "as prepared (20.0% water)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2.3, Section 3.2.1, Fig 2 caption"
+  },
+  {
+   "label": "F32",
+   "state": "as prepared (20.0% water)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2.3, Section 3.2.1, Fig 2 caption"
+  },
+  {
+   "label": "F25E",
+   "state": "as prepared with GTE",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2.3, Section 3.2.1, Fig 2 caption"
+  },
+  {
+   "label": "F29E",
+   "state": "as prepared with GTE",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2.3, Section 3.2.1, Fig 2 caption"
+  },
+  {
+   "label": "F32E",
+   "state": "as prepared with GTE",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2.3, Section 3.2.1, Fig 2 caption"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Ternary phase diagram of PPG-5-Ceteth-20, avocado oil, and water at 30.0 ± 0.5 °C classified macroscopically",
+   "src": "Section 2.2.2, Section 3.1, Fig 1"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "F25",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.52,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "consistency index K (power law), shear rate 0-100 s−1, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 2"
+  },
+  {
+   "label": "F25",
+   "sample": "gel",
+   "test": "other",
+   "value": 1.63,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "flow behavior index n (power law), shear rate 0-100 s−1, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Section 3.2.2, Table 2"
+  },
+  {
+   "label": "F29",
+   "sample": "gel",
+   "test": "other",
+   "value": 1168.21,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "consistency index K (power law), shear rate 0-100 s−1, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 2"
+  },
+  {
+   "label": "F29",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.49,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "flow behavior index n (power law), shear rate 0-100 s−1, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Section 3.2.2, Table 2"
+  },
+  {
+   "label": "F32",
+   "sample": "other",
+   "test": "other",
+   "value": 0.98,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "consistency index K (power law), bulk lamellar liquid, 0-100 s−1, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 2"
+  },
+  {
+   "label": "F32",
+   "sample": "other",
+   "test": "other",
+   "value": 1.0,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "flow behavior index n (power law), bulk lamellar liquid, 0-100 s−1, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Section 3.2.2, Table 2"
+  },
+  {
+   "label": "F25E",
+   "sample": "gel",
+   "test": "other",
+   "value": 3455.21,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "consistency index K (power law), shear rate 0-100 s−1, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 2"
+  },
+  {
+   "label": "F25E",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.1,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "flow behavior index n (power law), shear rate 0-100 s−1, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 2"
+  },
+  {
+   "label": "F29E",
+   "sample": "gel",
+   "test": "other",
+   "value": 5504.35,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "consistency index K (power law), shear rate 0-100 s−1, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 2"
+  },
+  {
+   "label": "F29E",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.06,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "flow behavior index n (power law), shear rate 0-100 s−1, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 2"
+  },
+  {
+   "label": "F32E",
+   "sample": "gel",
+   "test": "other",
+   "value": 3213.89,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "consistency index K (power law), shear rate 0-100 s−1, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 2"
+  },
+  {
+   "label": "F32E",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.007,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "flow behavior index n (power law), shear rate 0-100 s−1, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 2"
+  },
+  {
+   "label": "F25",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 1567.08,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "oscillatory sweep 1-10 Hz (exact frequency not stated), 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F25",
+   "sample": "gel",
+   "test": "other",
+   "value": 466.32,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "formulation strength S (G' = S·ω^n), 1-10 Hz, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F25",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.39,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "viscoelastic exponent n (G' = S·ω^n), 1-10 Hz, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F29",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 69432.9,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "oscillatory sweep 1-10 Hz (exact frequency not stated), 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F29",
+   "sample": "gel",
+   "test": "other",
+   "value": 62048.6,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "formulation strength S (G' = S·ω^n), 1-10 Hz, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F29",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.04,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "viscoelastic exponent n (G' = S·ω^n), 1-10 Hz, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F32",
+   "sample": "other",
+   "test": "G_prime",
+   "value": 2.77,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "bulk lamellar liquid, oscillatory sweep 1-10 Hz, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F32",
+   "sample": "other",
+   "test": "other",
+   "value": 0.0,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "formulation strength S (G' = S·ω^n), bulk lamellar liquid, 1-10 Hz, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F32",
+   "sample": "other",
+   "test": "other",
+   "value": 0.0,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "viscoelastic exponent n (G' = S·ω^n), bulk lamellar liquid, 1-10 Hz, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F25E",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 63430.82,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "oscillatory sweep 1-10 Hz (exact frequency not stated), 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F25E",
+   "sample": "gel",
+   "test": "other",
+   "value": 46021.71,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "formulation strength S (G' = S·ω^n), 1-10 Hz, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F25E",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.11,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "viscoelastic exponent n (G' = S·ω^n), 1-10 Hz, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F29E",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 101038.9,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "oscillatory sweep 1-10 Hz (exact frequency not stated), 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F29E",
+   "sample": "gel",
+   "test": "other",
+   "value": 86767.83,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "formulation strength S (G' = S·ω^n), 1-10 Hz, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F29E",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.05,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "viscoelastic exponent n (G' = S·ω^n), 1-10 Hz, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F32E",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 86293.23,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "oscillatory sweep 1-10 Hz (exact frequency not stated), 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F32E",
+   "sample": "gel",
+   "test": "other",
+   "value": 86651.92,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "formulation strength S (G' = S·ω^n), 1-10 Hz, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  },
+  {
+   "label": "F32E",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.001,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "viscoelastic exponent n (G' = S·ω^n), 1-10 Hz, 32.0 ± 0.1 °C",
+   "src": "Section 2.2.3, Table 3"
+  }
+ ],
+ "release": [],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "F25E",
+   "is_control": false,
+   "species": "mouse (Swiss, male, 25-30 g)",
+   "route": "topical (paw)",
+   "dose_raw": "100 mg formulation (GTE 300 mg·g−1 in Fig 7; 0.206 mg/mL in Section 3.2.1)",
+   "sampling_raw": "1 h and 4 h",
+   "metrics": [
+    {
+     "name": "paw_edema_inhibition_4h",
+     "value": 9.5,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Carrageenan-induced paw edema; not significantly different from dexamethasone at 4 h",
+   "src": "Section 2.2.5, Section 3.4, Fig 7 caption"
+  },
+  {
+   "label": "F29E",
+   "is_control": false,
+   "species": "mouse (Swiss, male, 25-30 g)",
+   "route": "topical (paw)",
+   "dose_raw": "100 mg formulation (GTE 300 mg·g−1 in Fig 7; 0.206 mg/mL in Section 3.2.1)",
+   "sampling_raw": "1 h and 4 h",
+   "metrics": [
+    {
+     "name": "paw_edema_inhibition_4h",
+     "value": 7.1,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Carrageenan-induced paw edema; lower inhibition attributed to high viscosity and elasticity",
+   "src": "Section 2.2.5, Section 3.4, Fig 7 caption"
+  },
+  {
+   "label": "F32E",
+   "is_control": false,
+   "species": "mouse (Swiss, male, 25-30 g)",
+   "route": "topical (paw)",
+   "dose_raw": "100 mg formulation (GTE 300 mg·g−1 in Fig 7; 0.206 mg/mL in Section 3.2.1)",
+   "sampling_raw": "1 h and 4 h",
+   "metrics": [
+    {
+     "name": "paw_edema_inhibition_4h",
+     "value": 11,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Carrageenan-induced paw edema; not significantly different from dexamethasone at 4 h",
+   "src": "Section 2.2.5, Section 3.4, Fig 7 caption"
+  },
+  {
+   "label": "dexamethasone cream",
+   "is_control": true,
+   "species": "mouse (Swiss, male, 25-30 g)",
+   "route": "topical (paw)",
+   "dose_raw": "100 mg cream (1 mg/g dexamethasone acetate)",
+   "sampling_raw": "1 h and 4 h",
+   "metrics": [
+    {
+     "name": "paw_edema_inhibition_4h",
+     "value": 18.3,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Positive control commercial dermatological cream",
+   "src": "Section 2.1, Section 2.2.5, Section 3.4, Fig 7 caption"
+  },
+  {
+   "label": "GTE diluted in water",
+   "is_control": true,
+   "species": "mouse (Swiss, male, 25-30 g)",
+   "route": "topical (paw)",
+   "dose_raw": "100 mg",
+   "sampling_raw": "1 h and 4 h",
+   "metrics": [
+    {
+     "name": "paw_edema_inhibition_4h",
+     "value": 3.4,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Unloaded free GTE control; statistically different from dexamethasone (p <= 0.01)",
+   "src": "Section 2.2.5, Section 3.4"
+  }
+ ],
+ "digitize": [
+  "Fig 3: flow curves (shear stress vs shear rate, 0-100 s−1) of 6 formulations",
+  "Fig 4: oscillatory frequency sweep profiles (G' and G'', 1-10 Hz) of 6 formulations",
+  "Fig 5: TPA parameters (hardness, compressibility, adhesiveness, cohesiveness) of 6 formulations",
+  "Fig 6: in vitro porcine skin bioadhesive detachment force (N) of 6 formulations",
+  "Fig 7: mouse paw thickness (mm) at 1 h and 4 h across treatment and control groups"
+ ],
+ "flags": [
+  "No in vitro drug release or skin permeation experiments were performed in this article",
+  "Table 1 mislabels the surfactant (PPG-5-Ceteth-20) column as 'Oleic acid (%)', confirmed by text, Fig 1, and O:S ratios",
+  "Conflicting GTE loading reported: 0.206 mg/mL in Section 3.2.1 versus 300 mg·g−1 in Fig 7 caption; incorporation method not stated",
+  "Cubic phases for F29, F25E, F29E, F32E were inferred from PLM dark field and viscosity without SAXS; recorded as isotropic (PLM)",
+  "PLM streaks for F25 do not distinguish normal (H1) vs reverse (H2) hexagonal phase; SAXS was not performed",
+  "Units for rheological parameters K (Table 2) and G', S (Table 3), and frequency for G' in Table 3, are omitted",
+  "In vivo methods state 8 groups of 7 mice, list only 6 groups, while Fig 7 caption reports n = 5 mice",
+  "Section 3.4 states F25E, F29E, F32E inhibition (9.5%, 7.1%, 11%) was 'slightly higher' despite reporting 18.3% for dexamethasone",
+  "Addition of glycolic GTE lowered formulation pH from 6.15-6.67 to 3.94-4.20 (Table 4)"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

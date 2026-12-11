@@ -1,0 +1,588 @@
+{
+ "study_id": "40087294",
+ "formulations": [
+  {
+   "label": "TW ME",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 60.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表1给出空白载体的质量组成。该载体在10 °C呈凝胶，在22–25 °C呈液晶，在释放试验温度32 °C呈油包水微乳。"
+  },
+  {
+   "label": "TW-Ethanol ME",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 30.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表1所列空白油包水微乳。乙醇在配方中充当助表面活性剂。"
+  },
+  {
+   "label": "TW-PG ME",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 30.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表1所列空白油包水微乳。丙二醇在配方中充当助表面活性剂。"
+  },
+  {
+   "label": "TW ME (finasteride)",
+   "state": "suspension",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 59.4,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "finasteride",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "载体占成品质量的99%。非那雄胺总载量为10 mg/g，超过其在该单药微乳中的溶解度8.82 mg/g，故有药物晶体悬浮。"
+  },
+  {
+   "label": "TW-Ethanol ME (finasteride)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "finasteride",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "载体占成品质量的99%。非那雄胺溶解于澄清的油包水微乳中。"
+  },
+  {
+   "label": "TW-PG ME (finasteride)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "finasteride",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "载体占成品质量的99%。非那雄胺溶解于澄清的油包水微乳中。"
+  },
+  {
+   "label": "TW ME (silodosin)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 59.4,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "silodosin",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "载体占成品质量的99%。文中将微乳中的1%西洛多辛描述为未饱和。"
+  },
+  {
+   "label": "TW-Ethanol ME (silodosin)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "silodosin",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1的含乙醇载体占成品质量的99%。"
+  },
+  {
+   "label": "TW-PG ME (silodosin)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "silodosin",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表1的含丙二醇载体占成品质量的99%。"
+  },
+  {
+   "label": "TW ME (combination)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 58.8,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "finasteride",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    },
+    {
+     "name": "silodosin",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "载体占成品质量的98%。加入1%西洛多辛后，文中测得非那雄胺溶解度为14.14 mg/g，高于其10 mg/g载量。"
+  },
+  {
+   "label": "TW-Ethanol ME (combination)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 29.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 29.4,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "finasteride",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    },
+    {
+     "name": "silodosin",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "两药各占成品质量的1%，表1的含乙醇载体占98%。"
+  },
+  {
+   "label": "TW-PG ME (combination)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 29.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 29.4,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "finasteride",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    },
+    {
+     "name": "silodosin",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "两药各占成品质量的1%，表1的含丙二醇载体占98%。"
+  },
+  {
+   "label": "Aqueous control (combination)",
+   "state": "suspension",
+   "complete": false,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "finasteride",
+     "wt_pct": null,
+     "raw": "saturated aqueous solutions of individual drugs and their combination",
+     "how": null
+    },
+    {
+     "name": "silodosin",
+     "wt_pct": null,
+     "raw": "saturated aqueous solutions of individual drugs and their combination",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按图6图注的“simple aqueous suspension”归为混悬液。方法部分称其为饱和水溶液。文中未给出对照中任一药物的总投料量，水的质量分数也无法由差额求得。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Finasteride and silodosin release through cellulose membrane",
+   "label": "Aqueous control (combination)",
+   "dose_mg": null,
+   "sample_amount": "2 ml",
+   "area_cm2": 2.27,
+   "how": "每种药物的剂量等于2 mL乘以该药在供体样品中的总质量浓度（mg/mL，含悬浮药物）。文中未报告这两个浓度。",
+   "evidence": "the selected formulation (2 ml) was introduced to the donor chamber"
+  },
+  {
+   "test": "Finasteride and silodosin release through cellulose membrane",
+   "label": "TW-PG ME (combination)",
+   "dose_mg": null,
+   "sample_amount": "2 ml",
+   "area_cm2": 2.27,
+   "how": "每种药物的剂量为2 mL × 成品密度（g/mL）× 10 mg/g。文中未报告该微乳的密度或供体样品质量。",
+   "evidence": "the selected formulation (2 ml) was introduced to the donor chamber"
+  },
+  {
+   "test": "Finasteride and silodosin release through cellulose membrane",
+   "label": "TW-Ethanol ME (combination)",
+   "dose_mg": null,
+   "sample_amount": "2 ml",
+   "area_cm2": 2.27,
+   "how": "每种药物的剂量为2 mL × 成品密度（g/mL）× 10 mg/g。文中未报告该微乳的密度或供体样品质量。",
+   "evidence": "the selected formulation (2 ml) was introduced to the donor chamber"
+  },
+  {
+   "test": "Finasteride and silodosin release through cellulose membrane",
+   "label": "TW ME (combination)",
+   "dose_mg": null,
+   "sample_amount": "2 ml",
+   "area_cm2": 2.27,
+   "how": "每种药物的剂量为2 mL × 成品密度（g/mL）× 10 mg/g。文中未报告该微乳的密度或供体样品质量。",
+   "evidence": "the selected formulation (2 ml) was introduced to the donor chamber"
+  }
+ ],
+ "flags": [
+  "四条输入曲线的单位均为µg/cm²。各时间点的纵坐标乘以2.27 cm²再除以1000，可得每池累计释放量（mg）。换算释放百分比还需除以对应药物的初始剂量，再乘以100。",
+  "三种联合载药微乳均为油包水体系，成品含水19.60 wt%。将2 mL直接按2 g计算会引入未经验证的成品密度假设。",
+  "每种药物1% w/w的制备说明适用于微乳。水性对照的饱和状态无法确定含过量晶体样品的总载药量。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

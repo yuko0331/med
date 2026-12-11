@@ -1,0 +1,386 @@
+{
+ "task_id": "EWRMLJJW_fig13",
+ "image_size": [
+  815,
+  657
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "release",
+   "plot_bbox_px": [
+    165,
+    79,
+    770,
+    540
+   ],
+   "x_axis": {
+    "title": "time, h",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 165
+     },
+     {
+      "value": 3,
+      "px": 317
+     },
+     {
+      "value": 6,
+      "px": 468
+     },
+     {
+      "value": 9,
+      "px": 619
+     },
+     {
+      "value": 12,
+      "px": 770
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "drug released, %",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 540
+     },
+     {
+      "value": 20,
+      "px": 447
+     },
+     {
+      "value": 40,
+      "px": 355
+     },
+     {
+      "value": 60,
+      "px": 263
+     },
+     {
+      "value": 80,
+      "px": 171
+     },
+     {
+      "value": 100,
+      "px": 79
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "10 %",
+     "label": "EtOH20_W16_GML64_PPLHCl10",
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        165,
+        540
+       ]
+      },
+      {
+       "x": 1,
+       "y": 60.7,
+       "y_err": null,
+       "px": [
+        215,
+        260
+       ]
+      },
+      {
+       "x": 2,
+       "y": 72.2,
+       "y_err": null,
+       "px": [
+        265,
+        207
+       ]
+      },
+      {
+       "x": 4,
+       "y": 86.5,
+       "y_err": null,
+       "px": [
+        367,
+        141
+       ]
+      },
+      {
+       "x": 6,
+       "y": 92.4,
+       "y_err": null,
+       "px": [
+        468,
+        114
+       ]
+      },
+      {
+       "x": 8,
+       "y": 94.6,
+       "y_err": null,
+       "px": [
+        569,
+        104
+       ]
+      },
+      {
+       "x": 12,
+       "y": 97.0,
+       "y_err": null,
+       "px": [
+        770,
+        93
+       ]
+      }
+     ],
+     "note": "At t = 0 h, all four series overlap at (0, 0)."
+    },
+    {
+     "legend": "7 %",
+     "label": null,
+     "style": "open white squares with black outline, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        165,
+        540
+       ]
+      },
+      {
+       "x": 1,
+       "y": 41.8,
+       "y_err": null,
+       "px": [
+        215,
+        347
+       ]
+      },
+      {
+       "x": 2,
+       "y": 62.0,
+       "y_err": null,
+       "px": [
+        266,
+        254
+       ]
+      },
+      {
+       "x": 4,
+       "y": 77.2,
+       "y_err": null,
+       "px": [
+        367,
+        184
+       ]
+      },
+      {
+       "x": 6,
+       "y": 85.9,
+       "y_err": null,
+       "px": [
+        468,
+        144
+       ]
+      },
+      {
+       "x": 8,
+       "y": 89.6,
+       "y_err": null,
+       "px": [
+        569,
+        127
+       ]
+      },
+      {
+       "x": 12,
+       "y": 91.5,
+       "y_err": null,
+       "px": [
+        770,
+        118
+       ]
+      }
+     ],
+     "note": "7% propranolol HCl loading has no matching formulation label in the provided context. At t = 0 h, marker is hidden behind the 10 % filled square."
+    },
+    {
+     "legend": "5 %",
+     "label": null,
+     "style": "filled black upward triangles, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        165,
+        540
+       ]
+      },
+      {
+       "x": 1,
+       "y": 48.3,
+       "y_err": null,
+       "px": [
+        215,
+        317
+       ]
+      },
+      {
+       "x": 2,
+       "y": 57.0,
+       "y_err": null,
+       "px": [
+        265,
+        277
+       ]
+      },
+      {
+       "x": 4,
+       "y": 70.5,
+       "y_err": null,
+       "px": [
+        367,
+        215
+       ]
+      },
+      {
+       "x": 6,
+       "y": 79.4,
+       "y_err": null,
+       "px": [
+        468,
+        174
+       ]
+      },
+      {
+       "x": 8,
+       "y": 84.8,
+       "y_err": null,
+       "px": [
+        568,
+        149
+       ]
+      },
+      {
+       "x": 12,
+       "y": 85.4,
+       "y_err": null,
+       "px": [
+        770,
+        146
+       ]
+      }
+     ],
+     "note": "5% propranolol HCl loading has no matching formulation label in the provided context. At t = 0 h, marker is hidden behind the 10 % filled square; at t = 4 h, it overlaps the 2 % open triangle."
+    },
+    {
+     "legend": "2 %",
+     "label": "EtOH20_W16_GML64_PPLHCl2",
+     "style": "open white upward triangles with black outline, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        165,
+        540
+       ]
+      },
+      {
+       "x": 1,
+       "y": 43.5,
+       "y_err": null,
+       "px": [
+        215,
+        339
+       ]
+      },
+      {
+       "x": 2,
+       "y": 54.8,
+       "y_err": null,
+       "px": [
+        266,
+        287
+       ]
+      },
+      {
+       "x": 4,
+       "y": 70.5,
+       "y_err": null,
+       "px": [
+        367,
+        215
+       ]
+      },
+      {
+       "x": 6,
+       "y": 76.1,
+       "y_err": null,
+       "px": [
+        468,
+        189
+       ]
+      },
+      {
+       "x": 8,
+       "y": 83.1,
+       "y_err": null,
+       "px": [
+        568,
+        157
+       ]
+      },
+      {
+       "x": 12,
+       "y": 82.8,
+       "y_err": null,
+       "px": [
+        770,
+        158
+       ]
+      }
+     ],
+     "note": "Marker is hidden behind 10 % at t = 0 h, partially occluded at its base by the 7 % open square at t = 1 h (apex clearly visible above it), completely hidden behind the 5 % filled triangle at t = 4 h (confirmed by incoming and outgoing line segments), and its apex touches the base of the 5 % triangle at t = 8 h."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Single unlabelled release panel in ethanol-water-Myverol 18-92 (20:16:64) vehicle in 0.1 M pH 7.4 buffer. No error bars are drawn. Scan has a negligible counterclockwise tilt (~0.25 degrees, x-axis rises from y = 540 px at x = 165 to y = 537 px at x = 770)."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "EWRMLJJW_fig13.png",
+  "size": [
+   815,
+   657
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

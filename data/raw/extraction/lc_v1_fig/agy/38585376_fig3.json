@@ -1,0 +1,504 @@
+{
+ "task_id": "38585376_fig3",
+ "image_size": [
+  664,
+  380
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    78,
+    0,
+    654,
+    313
+   ],
+   "x_axis": {
+    "title": "Water content, %(w/w)",
+    "unit": "wt%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 78
+     },
+     {
+      "value": 20,
+      "px": 222
+     },
+     {
+      "value": 40,
+      "px": 366
+     },
+     {
+      "value": 60,
+      "px": 510
+     },
+     {
+      "value": 80,
+      "px": 654
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature, °C",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": -5,
+      "px": 313
+     },
+     {
+      "value": 25,
+      "px": 238
+     },
+     {
+      "value": 55,
+      "px": 163
+     },
+     {
+      "value": 85,
+      "px": 88
+     },
+     {
+      "value": 115,
+      "px": 13
+     }
+    ]
+   },
+   "series": [],
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "Lc",
+     "phase": "crystal",
+     "polygon_px": [
+      [
+       78,
+       222
+      ],
+      [
+       93,
+       227
+      ],
+      [
+       109,
+       233
+      ],
+      [
+       109,
+       273
+      ],
+      [
+       109,
+       313
+      ],
+      [
+       93,
+       313
+      ],
+      [
+       78,
+       313
+      ],
+      [
+       78,
+       268
+      ]
+     ],
+     "note": "Lamellar crystalline (Lc) phase at low hydration."
+    },
+    {
+     "raw": "Lc*",
+     "phase": "crystal",
+     "polygon_px": [
+      [
+       214,
+       270
+      ],
+      [
+       222,
+       270
+      ],
+      [
+       229,
+       270
+      ],
+      [
+       229,
+       292
+      ],
+      [
+       229,
+       313
+      ],
+      [
+       222,
+       313
+      ],
+      [
+       214,
+       313
+      ],
+      [
+       214,
+       292
+      ]
+     ],
+     "note": "Red dashed region inside the Lalpha domain at 20 %(w/w) water (~12 to -5 °C) indicating spontaneous transition from undercooled Lalpha to Lc."
+    },
+    {
+     "raw": "Lα",
+     "phase": "Lalpha",
+     "polygon_px": [
+      [
+       109,
+       233
+      ],
+      [
+       135,
+       193
+      ],
+      [
+       160,
+       155
+      ],
+      [
+       184,
+       118
+      ],
+      [
+       203,
+       176
+      ],
+      [
+       222,
+       234
+      ],
+      [
+       263,
+       234
+      ],
+      [
+       263,
+       274
+      ],
+      [
+       263,
+       313
+      ],
+      [
+       229,
+       313
+      ],
+      [
+       214,
+       313
+      ],
+      [
+       109,
+       313
+      ],
+      [
+       109,
+       273
+      ]
+     ],
+     "note": "Encloses the red dashed Lc* subregion around 20 %(w/w) water below ~12 °C."
+    },
+    {
+     "raw": "FI",
+     "phase": "isotropic",
+     "polygon_px": [
+      [
+       78,
+       0
+      ],
+      [
+       200,
+       0
+      ],
+      [
+       323,
+       0
+      ],
+      [
+       323,
+       29
+      ],
+      [
+       328,
+       42
+      ],
+      [
+       334,
+       57
+      ],
+      [
+       312,
+       57
+      ],
+      [
+       267,
+       70
+      ],
+      [
+       223,
+       84
+      ],
+      [
+       184,
+       118
+      ],
+      [
+       146,
+       176
+      ],
+      [
+       109,
+       233
+      ],
+      [
+       78,
+       222
+      ],
+      [
+       78,
+       110
+      ]
+     ],
+     "note": "Fluid isotropic (FI) phase; the dashed boundary with FI + water terminates at [323, 29] (~108 °C) and is closed vertically to the top axis."
+    },
+    {
+     "raw": "FI + water",
+     "phase": "isotropic+other",
+     "polygon_px": [
+      [
+       323,
+       0
+      ],
+      [
+       488,
+       0
+      ],
+      [
+       654,
+       0
+      ],
+      [
+       654,
+       29
+      ],
+      [
+       654,
+       57
+      ],
+      [
+       494,
+       57
+      ],
+      [
+       334,
+       57
+      ],
+      [
+       328,
+       42
+      ],
+      [
+       323,
+       29
+      ]
+     ],
+     "note": "Fluid isotropic phase in coexistence with excess water (normalised as other); left dashed boundary is estimated maximum hydration and ends at [323, 29]."
+    },
+    {
+     "raw": "Ia3d",
+     "phase": "Ia3d",
+     "polygon_px": [
+      [
+       184,
+       118
+      ],
+      [
+       223,
+       84
+      ],
+      [
+       267,
+       70
+      ],
+      [
+       312,
+       57
+      ],
+      [
+       320,
+       130
+      ],
+      [
+       329,
+       206
+      ],
+      [
+       339,
+       260
+      ],
+      [
+       349,
+       313
+      ],
+      [
+       306,
+       313
+      ],
+      [
+       263,
+       313
+      ],
+      [
+       263,
+       234
+      ],
+      [
+       222,
+       234
+      ],
+      [
+       203,
+       176
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "raw": "Pn3m",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       312,
+       57
+      ],
+      [
+       334,
+       57
+      ],
+      [
+       339,
+       105
+      ],
+      [
+       345,
+       155
+      ],
+      [
+       350,
+       205
+      ],
+      [
+       356,
+       260
+      ],
+      [
+       362,
+       313
+      ],
+      [
+       349,
+       313
+      ],
+      [
+       339,
+       260
+      ],
+      [
+       329,
+       206
+      ],
+      [
+       320,
+       130
+      ]
+     ],
+     "note": "Right boundary is the dashed estimated maximum hydration line."
+    },
+    {
+     "raw": "Pn3m + Aq.",
+     "phase": "Pn3m+other",
+     "polygon_px": [
+      [
+       334,
+       57
+      ],
+      [
+       494,
+       57
+      ],
+      [
+       654,
+       57
+      ],
+      [
+       654,
+       185
+      ],
+      [
+       654,
+       313
+      ],
+      [
+       508,
+       313
+      ],
+      [
+       362,
+       313
+      ],
+      [
+       356,
+       260
+      ],
+      [
+       350,
+       205
+      ],
+      [
+       345,
+       155
+      ],
+      [
+       339,
+       105
+      ]
+     ],
+     "note": "Cubic-Pn3m in coexistence with excess aqueous phase (Aq., normalised as other); left boundary is the dashed estimated maximum hydration line."
+    }
+   ],
+   "marks": [],
+   "quality": "fair",
+   "note": "Axes and drawn phase boundaries are crisp and readable to ~1 px, including the horizontal dashed ~25 °C scan-origin line (y=238). However, ~770 faint light-grey SAXS/WAXS temperature-scan markers along 14 vertical isopleths (0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, and 70 %(w/w) water, spaced every ~2 °C / ~5 px) overlap vertically and superimpose multiple symbols in coexistence zones at 664x380 px resolution, so individual symbols cannot be reliably resolved and marks is left empty."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "Dense faint-grey temperature-scan symbols (~770 overlapping points across 14 vertical isopleths at ~5 px vertical pitch, with superimposed coexistence markers) cannot be individually resolved at image resolution; phase domains are captured via drawn region polygons."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "cg4c00087_0003.jpg",
+  "size": [
+   664,
+   380
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "pmid": "41182298",
+ "pmcid": "PMC12632182",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "dispersion",
+  "reason": "Drug-free LF-stabilized Pickering LLC nanoparticle dispersions (mesosomes, 187-239 nm); no bulk depot or drug release"
+ },
+ "system": "GMO and oleic acid (OA) Pickering mesosomes stabilized by lactoferrin (LF) in water at pH 4",
+ "route": {
+  "intended": "gastrointestinal tract (mucosal)",
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "wt% of GMO/OA lipid mixture (δ = GMO / (GMO + OA) × 100)",
+ "formulations": [
+  {
+   "label": "LF_delta100",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "LF": "9 g of 1 wt% LF solution (0.1 g LF in 10 mL water, pH 4) per 1 g lipid",
+    "water": "in 9 g of 1 wt% LF solution at pH 4 (10 wt% initial lipid-water dispersion)"
+   },
+   "drug_loaded": false,
+   "note": "Bicontinuous cubic (Pn3m) lactoferrosomes; stabilized lipid: 9.45 wt% (Table 1) or 8.7 wt% (Stability text); d_H 187 ± 2 nm",
+   "src": "Methods: Fabrication of Pickering Mesosomes; Table 1; Stability of Lactoferrosomes"
+  },
+  {
+   "label": "LF_delta90",
+   "comp": {
+    "GMO": 90
+   },
+   "extra": {
+    "OA": "in 1 g GMO/OA mixture at δ = 90",
+    "LF": "9 g of 1 wt% LF solution (0.1 g LF in 10 mL water, pH 4) per 1 g lipid",
+    "water": "in 9 g of 1 wt% LF solution at pH 4 (10 wt% initial lipid-water dispersion)"
+   },
+   "drug_loaded": false,
+   "note": "Hexosomes (H2) lactoferrosomes; stabilized lipid: 9.65 wt% (Table 1) or 9.5 wt% (Stability text); d_H 201 ± 3 nm",
+   "src": "Methods: Fabrication of Pickering Mesosomes; Table 1; Stability of Lactoferrosomes"
+  },
+  {
+   "label": "LF_delta60",
+   "comp": {
+    "GMO": 60
+   },
+   "extra": {
+    "OA": "in 1 g GMO/OA mixture at δ = 60",
+    "LF": "9 g of 1 wt% LF solution (0.1 g LF in 10 mL water, pH 4) per 1 g lipid",
+    "water": "in 9 g of 1 wt% LF solution at pH 4 (10 wt% initial lipid-water dispersion)"
+   },
+   "drug_loaded": false,
+   "note": "Micelle cubic (Fd3m) lactoferrosomes; stabilized lipid: 10 wt% (Table 1); d_H 239 ± 3 nm",
+   "src": "Methods: Fabrication of Pickering Mesosomes; Table 1"
+  },
+  {
+   "label": "LF_delta54",
+   "comp": {
+    "GMO": 54
+   },
+   "extra": {
+    "OA": "in 1 g GMO/OA mixture at δ = 54",
+    "LF": "9 g of 1 wt% LF solution (0.1 g LF in 10 mL water, pH 4) per 1 g lipid",
+    "water": "in 9 g of 1 wt% LF solution at pH 4 (10 wt% initial lipid-water dispersion)"
+   },
+   "drug_loaded": false,
+   "note": "Microemulsion (ME) lactoferrosomes; stabilized lipid: 10 wt% (Table 1); d_H 221 ± 2 nm",
+   "src": "Methods: Fabrication of Pickering Mesosomes; Table 1"
+  },
+  {
+   "label": "Bulk_delta100",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "water": "excess water"
+   },
+   "drug_loaded": false,
+   "note": "Unstabilized bulk pure GMO (δ = 100) before LF homogenization",
+   "src": "Abstract; Methods: Fabrication of Pickering Mesosomes"
+  },
+  {
+   "label": "Bulk_delta90",
+   "comp": {
+    "GMO": 90
+   },
+   "extra": {
+    "OA": "in GMO/OA mixture at δ = 90",
+    "water": "excess water"
+   },
+   "drug_loaded": false,
+   "note": "Unstabilized bulk GMO/OA mixture (δ = 90) before LF homogenization",
+   "src": "Abstract; Methods: Fabrication of Pickering Mesosomes"
+  },
+  {
+   "label": "Bulk_delta60",
+   "comp": {
+    "GMO": 60
+   },
+   "extra": {
+    "OA": "in GMO/OA mixture at δ = 60",
+    "water": "excess water"
+   },
+   "drug_loaded": false,
+   "note": "Unstabilized bulk GMO/OA mixture (δ = 60) before LF homogenization",
+   "src": "Abstract; Methods: Fabrication of Pickering Mesosomes"
+  },
+  {
+   "label": "Bulk_delta54",
+   "comp": {
+    "GMO": 54
+   },
+   "extra": {
+    "OA": "in GMO/OA mixture at δ = 54",
+    "water": "excess water"
+   },
+   "drug_loaded": false,
+   "note": "Unstabilized bulk GMO/OA mixture (δ = 54) before LF homogenization",
+   "src": "Abstract; Methods: Fabrication of Pickering Mesosomes"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LF_delta100",
+   "state": "10 wt% Pickering mesosome dispersion in 1 wt% LF solution (pH 4)",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.5,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Methods: SAXS; Fig 6"
+  },
+  {
+   "label": "LF_delta90",
+   "state": "10 wt% Pickering mesosome dispersion in 1 wt% LF solution (pH 4)",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 4.5,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Methods: SAXS; Fig 6"
+  },
+  {
+   "label": "LF_delta60",
+   "state": "10 wt% Pickering mesosome dispersion in 1 wt% LF solution (pH 4)",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Fd3m",
+   "spacing_value": 14.9,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Methods: SAXS; Fig 6"
+  },
+  {
+   "label": "LF_delta54",
+   "state": "10 wt% Pickering mesosome dispersion in 1 wt% LF solution (pH 4)",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": 4.19,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1; Methods: SAXS; Fig 6"
+  },
+  {
+   "label": "Bulk_delta100",
+   "state": "bulk mixture in excess water before LF stabilization",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS / literature phase diagram",
+   "src": "Abstract; Methods: Fabrication of Pickering Mesosomes"
+  },
+  {
+   "label": "Bulk_delta90",
+   "state": "bulk mixture in excess water before LF stabilization",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS / literature phase diagram",
+   "src": "Abstract; Methods: Fabrication of Pickering Mesosomes"
+  },
+  {
+   "label": "Bulk_delta60",
+   "state": "bulk mixture in excess water before LF stabilization",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Fd3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS / literature phase diagram",
+   "src": "Abstract; Methods: Fabrication of Pickering Mesosomes"
+  },
+  {
+   "label": "Bulk_delta54",
+   "state": "bulk mixture in excess water before LF stabilization",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS / literature phase diagram",
+   "src": "Abstract; Methods: Fabrication of Pickering Mesosomes"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [],
+ "flags": [
+  "Drug-free colloidal study of LF-stabilized Pickering mesosome dispersions (d_H 187-239 nm, zeta potential ~+30 mV at pH 4); no drug release tested.",
+  "Labels LF_delta* and Bulk_delta* inferred from δ = GMO/(GMO+OA)×100; OA wt% not printed separately so recorded via δ in extra.",
+  "Stabilized lipid wt% differs within article: 9.45 (Pn3m) and 9.65 (H2) in Methods/Table 1 vs 8.7 (Pn3m) and 9.5 (H2) in Stability text.",
+  "Table 1 reports H2 lattice parameter as 4.5 nm (q_10 = 1.38 nm^-1); this equals d_10 (2π/q_10), missing hexagonal 2/√3 factor.",
+  "Microemulsion (ME, δ = 54) mapped to phase L2; bulk GMO/OA phases before LF stabilization have no separate SAXS data table."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1+prompt_v1_phase_addendum.md"
+}

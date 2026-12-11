@@ -1,0 +1,184 @@
+{
+ "task_id": "KFQTCTRX_fig1",
+ "image_size": [
+  1184,
+  621
+ ],
+ "panels": [
+  {
+   "panel": "Fig. 1",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    598,
+    119,
+    1068,
+    527
+   ],
+   "x_axis": null,
+   "y_axis": null,
+   "series": null,
+   "ternary": {
+    "components": [
+     "Surfactant mix",
+     "PVA solution",
+     "Sesame oil"
+    ],
+    "calib": [
+     {
+      "px": [
+       598,
+       527
+      ],
+      "comp": {
+       "Surfactant mix": 0,
+       "PVA solution": 100,
+       "Sesame oil": 0
+      }
+     },
+     {
+      "px": [
+       1068,
+       527
+      ],
+      "comp": {
+       "Surfactant mix": 100,
+       "PVA solution": 0,
+       "Sesame oil": 0
+      }
+     },
+     {
+      "px": [
+       833,
+       119
+      ],
+      "comp": {
+       "Surfactant mix": 0,
+       "PVA solution": 0,
+       "Sesame oil": 100
+      }
+     }
+    ]
+   },
+   "regions": [
+    {
+     "raw": "Gels",
+     "phase": "gel",
+     "polygon_px": [
+      [
+       833,
+       404
+      ],
+      [
+       856,
+       404
+      ],
+      [
+       868,
+       384
+      ],
+      [
+       881,
+       384
+      ],
+      [
+       894,
+       406
+      ],
+      [
+       881,
+       406
+      ],
+      [
+       881,
+       447
+      ],
+      [
+       858,
+       487
+      ],
+      [
+       876,
+       518
+      ],
+      [
+       804,
+       518
+      ],
+      [
+       805,
+       514
+      ],
+      [
+       816,
+       495
+      ],
+      [
+       831,
+       448
+      ],
+      [
+       820,
+       426
+      ]
+     ],
+     "note": "Outer boundary of the connected blue area. The yellow LC2 marker overlaps its lower portion."
+    }
+   ],
+   "marks": [
+    {
+     "phase_raw": "Gels",
+     "phase": "gel",
+     "px": [
+      839,
+      354
+     ]
+    },
+    {
+     "phase_raw": "LLC gels",
+     "phase": "LC_unspecified",
+     "px": [
+      797,
+      507
+     ]
+    },
+    {
+     "phase_raw": "LLC gels",
+     "phase": "LC_unspecified",
+     "px": [
+      822,
+      507
+     ]
+    }
+   ],
+   "quality": "fair",
+   "note": "The axes show fractions from 0.00 to 1.00. Calibration compositions are expressed on a 0–100 scale. The isolated blue hexagon has a clear centre. Individual centres within the connected blue area cannot be distinguished. The inset arrows identify the left yellow circle as LC1 and the right as LC2."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "LC1 inset",
+   "why": "Sample photograph."
+  },
+  {
+   "panel": "LC2 inset",
+   "why": "Sample photograph."
+  }
+ ],
+ "flags": [],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "KFQTCTRX_fig1.png",
+  "size": [
+   1184,
+   621
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

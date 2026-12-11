@@ -1,0 +1,548 @@
+{
+ "pmid": "42668512",
+ "pmcid": "PMC13524639",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "The rectal phospholipid oil forms a bioadhesive lamellar gel film upon hydration and sustains budesonide release."
+ },
+ "system": "Soybean phosphatidylcholine (PC-98), glyceryl dioleate (GDO), propylene glycol and anhydrous ethanol",
+ "route": {
+  "intended": "rectal enema",
+  "in_vivo": "rectal enema via catheter inserted 4 cm into the mouse rectum"
+ },
+ "drugs": [
+  {
+   "name": "budesonide",
+   "salt_form": null,
+   "loading_raw": "35 mg in 1 g PG oil; also reported as 35 mg/mL",
+   "src": "Preparation of PG oil; Characteristics of PG oils; Fig. 2H caption"
+  }
+ ],
+ "comp_unit": "g per prepared batch of PG oil vehicle",
+ "formulations": [
+  {
+   "label": "PG",
+   "comp": {
+    "PC-98": 4,
+    "GDO": 5
+   },
+   "extra": {
+    "anhydrous ethanol": "1 mL",
+    "propylene glycol": "1 mL"
+   },
+   "drug_loaded": false,
+   "note": "Blank PG oil; PC-98 purity 98%.",
+   "src": "Preparation of PG oil; Experimental regimen of BUD-PG oil on colitis mice"
+  },
+  {
+   "label": "BUD-PG",
+   "comp": {
+    "PC-98": 4,
+    "GDO": 5
+   },
+   "extra": {
+    "anhydrous ethanol": "1 mL",
+    "propylene glycol": "1 mL",
+    "budesonide": "35 mg dissolved in 1 g PG oil"
+   },
+   "drug_loaded": true,
+   "note": "Results describe the loaded oil as containing 35 mg/mL BUD.",
+   "src": "Preparation of PG oil; Characteristics of PG oils; Fig. 2H caption"
+  },
+  {
+   "label": "DIO-labeled PG oil",
+   "comp": {
+    "PC-98": 4,
+    "GDO": 5
+   },
+   "extra": {
+    "anhydrous ethanol": "1 mL",
+    "propylene glycol": "1 mL",
+    "DIO": "fluorescent label; amount unreported"
+   },
+   "drug_loaded": false,
+   "note": "Microscopy sample; 500 μL of oil was spread on distilled water.",
+   "src": "Preparation of PG oil; In situ sol-gel transition of PG oil; Fig. 2D caption"
+  },
+  {
+   "label": "BUD/PG gel physical mixture",
+   "comp": {
+    "PC-98": 4,
+    "GDO": 5
+   },
+   "extra": {
+    "anhydrous ethanol": "1 mL",
+    "propylene glycol": "1 mL",
+    "water": "amount unreported",
+    "budesonide": "physically mixed with PG gel; amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "Microscopy comparator. Numeric amounts describe the PG vehicle batch.",
+   "src": "Preparation of PG oil; Fig. 2I caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "PG",
+   "state": "gel-like film formed at the water interface",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Polarized light microscopy; authors assigned lamellar structure from optical anisotropy.",
+   "src": "Characteristics of PG oils; Fig. 2C,E"
+  },
+  {
+   "label": "BUD-PG",
+   "state": "after water-triggered gelation",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Author inference from PG film structure; optical microscopy examined the loaded gel for BUD crystals.",
+   "src": "Characteristics of PG oils; Fig. 2E,I"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Increasing water relative to PG oil produced oil-like solution, W/O emulsion, semisolid gel (33% to 500%), then O/W emulsion.",
+   "src": "Characteristics of PG oils; Fig. 2A,B"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "PG",
+   "sample": "gel",
+   "test": "other",
+   "value": 30,
+   "sd": null,
+   "unit": "g",
+   "cond": "Weight sustained in the colonic mucosa adhesive strength test.",
+   "src": "Characteristics of PG oils; Fig. S2A"
+  }
+ ],
+ "release": [
+  {
+   "test": "In vitro BUD release from hydrated PG gel",
+   "labels": [
+    "BUD-PG"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "0.3 g BUD-PG oil gelled on distilled-water-prewetted filter paper, 2 cm in diameter, at the vessel bottom",
+   "medium": "phosphate-buffered saline",
+   "medium_ph": 7.4,
+   "volume_ml": 200,
+   "temp_c": 37,
+   "agitation": "thermostatic shaker at 100 rpm",
+   "replacement": "1 mL withdrawn and immediately replaced with an equal volume of fresh medium",
+   "duration_raw": "48 h",
+   "sampling_raw": "predetermined time points; individual times unreported",
+   "figure": "Fig. 2J",
+   "points": [],
+   "kinetics": [],
+   "src": "In vitro release of BUD from PG gel; Fig. 2J caption; Conclusion"
+  },
+  {
+   "test": "BUD suspension comparator in the same release experiment",
+   "labels": [
+    "BUD"
+   ],
+   "is_control": true,
+   "apparatus": null,
+   "mwco_kda": null,
+   "sample": "BUD suspension",
+   "medium": "phosphate-buffered saline",
+   "medium_ph": 7.4,
+   "volume_ml": 200,
+   "temp_c": 37,
+   "agitation": "thermostatic shaker at 100 rpm",
+   "replacement": "1 mL withdrawn and immediately replaced with an equal volume of fresh medium",
+   "duration_raw": "48 h",
+   "sampling_raw": null,
+   "figure": "Fig. 2J",
+   "points": [],
+   "kinetics": [],
+   "src": "In vitro release of BUD from PG gel; Characteristics of PG oils; Fig. 2J caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "BUD-PG",
+   "is_control": false,
+   "species": "male ICR mice with DSS-induced colitis",
+   "route": "rectal enema",
+   "dose_raw": "0.3 mg/kg body weight; 0.2 mL per mouse daily for six days",
+   "sampling_raw": "daily clinical monitoring; endpoint day 14",
+   "metrics": [
+    {
+     "name": "Body weight relative to baseline",
+     "value": 89.9,
+     "sd": 0.6,
+     "unit": "%",
+     "src": "The therapeutic effect of BUD-PG on colitis mice"
+    },
+    {
+     "name": "Disease activity index",
+     "value": 6.7,
+     "sd": 0.5,
+     "unit": "score",
+     "src": "The therapeutic effect of BUD-PG on colitis mice"
+    },
+    {
+     "name": "Colon length",
+     "value": 7.8,
+     "sd": 0.5,
+     "unit": "cm",
+     "src": "The therapeutic effect of BUD-PG on colitis mice"
+    },
+    {
+     "name": "Spleen index",
+     "value": 4.3,
+     "sd": 0.3,
+     "unit": null,
+     "src": "The therapeutic effect of BUD-PG on colitis mice"
+    },
+    {
+     "name": "IL-6 expression",
+     "value": "6.2 ± 1.7",
+     "sd": null,
+     "unit": "%",
+     "src": "Alleviating the inflammatory response; Fig. 4B caption (SEM)"
+    },
+    {
+     "name": "MCP-1 expression",
+     "value": "7.8 ± 0.1",
+     "sd": null,
+     "unit": "%",
+     "src": "Alleviating the inflammatory response; Fig. 4C caption (SEM)"
+    },
+    {
+     "name": "IL-1β expression",
+     "value": "6.5 ± 1.5",
+     "sd": null,
+     "unit": "%",
+     "src": "Alleviating the inflammatory response; Fig. 4D caption (SEM)"
+    },
+    {
+     "name": "TNF-α expression",
+     "value": "7.8 ± 1.8",
+     "sd": null,
+     "unit": "%",
+     "src": "Alleviating the inflammatory response; Fig. 4E caption (SEM)"
+    },
+    {
+     "name": "H&E histological score",
+     "value": "1.7 ± 0.5",
+     "sd": null,
+     "unit": "score",
+     "src": "Reduction of collagen deposition and improvement of colonic architecture; Fig. 5D caption (SEM)"
+    },
+    {
+     "name": "Masson's trichrome collagen-positive area",
+     "value": "16.7 ± 0.9",
+     "sd": null,
+     "unit": "%",
+     "src": "Reduction of collagen deposition and improvement of colonic architecture; Fig. 5E caption (SEM)"
+    },
+    {
+     "name": "Sirius red collagen-positive area",
+     "value": "17.8 ± 2.1",
+     "sd": null,
+     "unit": "%",
+     "src": "Reduction of collagen deposition and improvement of colonic architecture; Fig. 5F caption (SEM)"
+    },
+    {
+     "name": "Goblet cell density",
+     "value": "35.2 ± 0.4",
+     "sd": null,
+     "unit": "% cells/field",
+     "src": "Repairing gut mucus and epithelial tight junction; Fig. 6C caption (SEM)"
+    },
+    {
+     "name": "ZO-1 expression",
+     "value": "23.6 ± 0.6",
+     "sd": null,
+     "unit": "%",
+     "src": "Repairing gut mucus and epithelial tight junction; Fig. 6E caption (SEM)"
+    },
+    {
+     "name": "Occludin-1 expression",
+     "value": "24.8 ± 0.1",
+     "sd": null,
+     "unit": "%",
+     "src": "Repairing gut mucus and epithelial tight junction; Fig. 6F caption (SEM)"
+    },
+    {
+     "name": "Claudin-5 expression",
+     "value": "29.5 ± 2",
+     "sd": null,
+     "unit": "%",
+     "src": "Repairing gut mucus and epithelial tight junction; Fig. 6G caption (SEM)"
+    }
+   ],
+   "note": "n = 5. Serum FITC-dextran decreased relative to free BUD and untreated colitis controls.",
+   "src": "Experimental regimen of BUD-PG oil on colitis mice; Results and discussion; Fig. S4"
+  },
+  {
+   "label": "PG",
+   "is_control": true,
+   "species": "male ICR mice with DSS-induced colitis",
+   "route": "rectal enema",
+   "dose_raw": "0.2 mL per mouse daily for six days",
+   "sampling_raw": "daily clinical monitoring; endpoint day 14",
+   "metrics": [
+    {
+     "name": "Colon length",
+     "value": 7.0,
+     "sd": 0.6,
+     "unit": "cm",
+     "src": "The therapeutic effect of BUD-PG on colitis mice"
+    },
+    {
+     "name": "H&E histological score",
+     "value": "3.0 ± 0.8",
+     "sd": null,
+     "unit": "score",
+     "src": "Reduction of collagen deposition and improvement of colonic architecture; Fig. 5D caption (SEM)"
+    }
+   ],
+   "note": "Drug-free vehicle control; n = 5.",
+   "src": "Animal experiments; Experimental regimen of BUD-PG oil on colitis mice; Figs. 3, 5"
+  },
+  {
+   "label": "BUD",
+   "is_control": true,
+   "species": "male ICR mice with DSS-induced colitis",
+   "route": "rectal enema",
+   "dose_raw": "0.3 mg/kg body weight; 0.2 mL per mouse daily for six days",
+   "sampling_raw": "daily clinical monitoring; endpoint day 14",
+   "metrics": [
+    {
+     "name": "Body weight relative to baseline",
+     "value": 85.5,
+     "sd": 0.4,
+     "unit": "%",
+     "src": "The therapeutic effect of BUD-PG on colitis mice"
+    },
+    {
+     "name": "Disease activity index",
+     "value": 8,
+     "sd": null,
+     "unit": "score",
+     "src": "The therapeutic effect of BUD-PG on colitis mice"
+    },
+    {
+     "name": "Colon length",
+     "value": 7.1,
+     "sd": 0.5,
+     "unit": "cm",
+     "src": "The therapeutic effect of BUD-PG on colitis mice"
+    },
+    {
+     "name": "Spleen index",
+     "value": 4.9,
+     "sd": 0.8,
+     "unit": null,
+     "src": "The therapeutic effect of BUD-PG on colitis mice"
+    },
+    {
+     "name": "IL-6 expression",
+     "value": "18.7 ± 0.5",
+     "sd": null,
+     "unit": "%",
+     "src": "Alleviating the inflammatory response; Fig. 4B caption (SEM)"
+    },
+    {
+     "name": "MCP-1 expression",
+     "value": "26.1 ± 1.9",
+     "sd": null,
+     "unit": "%",
+     "src": "Alleviating the inflammatory response; Fig. 4C caption (SEM)"
+    },
+    {
+     "name": "IL-1β expression",
+     "value": "18.11 ± 0.1",
+     "sd": null,
+     "unit": "%",
+     "src": "Alleviating the inflammatory response; Fig. 4D caption (SEM)"
+    },
+    {
+     "name": "TNF-α expression",
+     "value": "17.9 ± 1.2",
+     "sd": null,
+     "unit": "%",
+     "src": "Alleviating the inflammatory response; Fig. 4E caption (SEM)"
+    },
+    {
+     "name": "H&E histological score",
+     "value": "2.7 ± 0.5",
+     "sd": null,
+     "unit": "score",
+     "src": "Reduction of collagen deposition and improvement of colonic architecture; Fig. 5D caption (SEM)"
+    },
+    {
+     "name": "Masson's trichrome collagen-positive area",
+     "value": "32.5 ± 1.7",
+     "sd": null,
+     "unit": "%",
+     "src": "Reduction of collagen deposition and improvement of colonic architecture; Fig. 5E caption (SEM)"
+    },
+    {
+     "name": "Sirius red collagen-positive area",
+     "value": "22.5 ± 1.4",
+     "sd": null,
+     "unit": "%",
+     "src": "Reduction of collagen deposition and improvement of colonic architecture; Fig. 5F caption (SEM)"
+    },
+    {
+     "name": "Goblet cell density",
+     "value": "15.3 ± 0.1",
+     "sd": null,
+     "unit": "%",
+     "src": "Repairing gut mucus and epithelial tight junction; Fig. 6C caption (SEM)"
+    },
+    {
+     "name": "ZO-1 expression",
+     "value": "17.7 ± 0.4",
+     "sd": null,
+     "unit": "%",
+     "src": "Repairing gut mucus and epithelial tight junction; Fig. 6E caption (SEM)"
+    },
+    {
+     "name": "Occludin-1 expression",
+     "value": "19.5 ± 1.6",
+     "sd": null,
+     "unit": "%",
+     "src": "Repairing gut mucus and epithelial tight junction; Fig. 6F caption (SEM)"
+    },
+    {
+     "name": "Claudin-5 expression",
+     "value": "19.8 ± 0.7",
+     "sd": null,
+     "unit": "%",
+     "src": "Repairing gut mucus and epithelial tight junction; Fig. 6G caption (SEM)"
+    }
+   ],
+   "note": "Positive control; BUD suspended in 0.5% carboxymethylcellulose sodium solution; n = 5.",
+   "src": "Experimental regimen of BUD-PG oil on colitis mice; Results and discussion; Figs. 3–6"
+  },
+  {
+   "label": "Control",
+   "is_control": true,
+   "species": "male ICR mice with DSS-induced colitis",
+   "route": null,
+   "dose_raw": null,
+   "sampling_raw": "daily clinical monitoring; endpoint day 14",
+   "metrics": [
+    {
+     "name": "Disease activity index",
+     "value": 9.0,
+     "sd": 0.8,
+     "unit": "score",
+     "src": "The therapeutic effect of BUD-PG on colitis mice"
+    },
+    {
+     "name": "IL-6 expression",
+     "value": "25.3 ± 1.7",
+     "sd": null,
+     "unit": "%",
+     "src": "Alleviating the inflammatory response; Fig. 4B caption (SEM)"
+    },
+    {
+     "name": "MCP-1 expression",
+     "value": "33.1 ± 4.4",
+     "sd": null,
+     "unit": "%",
+     "src": "Alleviating the inflammatory response; Fig. 4C caption (SEM)"
+    },
+    {
+     "name": "IL-1β expression",
+     "value": "26.6 ± 1.2",
+     "sd": null,
+     "unit": "%",
+     "src": "Alleviating the inflammatory response; Fig. 4D caption (SEM)"
+    },
+    {
+     "name": "TNF-α expression",
+     "value": "27.7 ± 4.9",
+     "sd": null,
+     "unit": "%",
+     "src": "Alleviating the inflammatory response; Fig. 4E caption (SEM)"
+    },
+    {
+     "name": "H&E histological score",
+     "value": "4.3 ± 0.5",
+     "sd": null,
+     "unit": "score",
+     "src": "Reduction of collagen deposition and improvement of colonic architecture; Fig. 5D caption (SEM)"
+    },
+    {
+     "name": "Masson's trichrome collagen-positive area",
+     "value": "43.8 ± 3.4",
+     "sd": null,
+     "unit": "%",
+     "src": "Reduction of collagen deposition and improvement of colonic architecture; Fig. 5E caption (SEM)"
+    }
+   ],
+   "note": "Untreated disease control; 4% DSS in drinking water for 7 consecutive days; n = 5.",
+   "src": "Experimental regimen of BUD-PG oil on colitis mice; Results and discussion; Figs. 3–5"
+  },
+  {
+   "label": "Normal",
+   "is_control": true,
+   "species": "healthy male ICR mice",
+   "route": null,
+   "dose_raw": null,
+   "sampling_raw": "daily clinical monitoring; endpoint day 14",
+   "metrics": [
+    {
+     "name": "Average daily food intake",
+     "value": 3.34,
+     "sd": null,
+     "unit": "g",
+     "src": "The therapeutic effect of BUD-PG on colitis mice"
+    },
+    {
+     "name": "Masson's trichrome collagen-positive area",
+     "value": "6.1 ± 0.1",
+     "sd": null,
+     "unit": "%",
+     "src": "Reduction of collagen deposition and improvement of colonic architecture; Fig. 5E caption (SEM)"
+    }
+   ],
+   "note": "Healthy control; vehicle described as both PBS and saline; n = 5.",
+   "src": "Animal experiments; Experimental regimen of BUD-PG oil on colitis mice; Figs. 3, 5"
+  }
+ ],
+ "digitize": [
+  "Fig. 2J: two cumulative BUD release curves over 48 h, BUD-PG gel and BUD suspension (n = 3)."
+ ],
+ "flags": [
+  "Preparation reports 35 mg BUD in 1 g oil. Characteristics of PG oils reports 35 mg/mL for loading and equilibrium solubility. Density is unreported.",
+  "Experimental regimen reports 0.3 mg/kg BUD and 0.2 mL per mouse. It gives no dilution linking the administered enema to 35 mg/mL oil.",
+  "Conclusion separately reports GDO at 50% w/w. Preparation reports the vehicle recipe in g and mL.",
+  "Characteristics of PG oils assigns lamellar structure from polarized microscopy of PG film. No SAXS or lattice spacing is reported.",
+  "Fig. 2I shows no visible BUD crystals in loaded gel. Its lamellar assignment is inferred from the PG film.",
+  "Fig. 2B expresses water percentage relative to PG oil; the mass or volume basis is unspecified.",
+  "In situ sol-gel transition defines gelation by no flow within 1 min after inversion. This interval is the observation criterion.",
+  "Fig. S2A reports supported weight in g. The article gives no measured viscosity, modulus, or gelation time.",
+  "Characteristics of PG oils reports brittle precipitates for the PC-98/ethanol comparator without GDO. Its component amounts are unspecified.",
+  "Fig. 2J compares both samples. Release methods specify the filter-paper setup for BUD-PG only; shared medium and incubation conditions are inferred for BUD.",
+  "Characteristics of PG oils describes suspension release as dissolution-dominated. No cumulative percentages or fitted kinetic parameters are stated for either curve.",
+  "Statistical analysis specifies SD generally; Figs. 4–6 specify SEM. Their reported uncertainties are retained in value strings with sd null.",
+  "Abstract gives 48.5% initial Masson's collagen deposition. Detailed results give 43.8 ± 3.4% for untreated colitis.",
+  "Alleviating the inflammatory response gives 2.4 ± 0.5% for normal mice without identifying a specific cytokine.",
+  "Fig. S4 measures intestinal barrier permeability using FITC-dextran. Budesonide mucosal permeation and retention were not quantified."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

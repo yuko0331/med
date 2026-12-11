@@ -1,0 +1,501 @@
+{
+ "study_id": "ISNENPG7",
+ "drug": {
+  "name": "bupivacaine",
+  "loading_raw": "100, 130 and 160 mg/g in the release screen; 130 mg/g optimized",
+  "salt_form": "free base"
+ },
+ "comp_unit": "% w/w",
+ "FORMULATIONS": [
+  {
+   "label": "GMO/SPC",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "GMO and SPC lipid-screen formulation; amounts unspecified."
+  },
+  {
+   "label": "GTO/SPC",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Triolein and SPC; amounts unspecified."
+  },
+  {
+   "label": "SMO/SPC",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Sorbitan monooleate and SPC; amounts unspecified."
+  },
+  {
+   "label": "GMO/PC",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "GMO and egg yolk phosphatidylcholine, Lipoid E80; amounts unspecified."
+  },
+  {
+   "label": "Ethanol screen",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": null,
+   "note": "Ethanol precursor remained physically stable for several weeks at room temperature and gelled almost instantaneously in aqueous medium."
+  },
+  {
+   "label": "Benzyl alcohol screen",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": null,
+   "note": "Benzyl alcohol produced fragile, discontinuous gels."
+  },
+  {
+   "label": "Propylene glycol screen",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": null,
+   "note": "Propylene glycol gave inadequate lipid solvency and precipitation."
+  },
+  {
+   "label": "NMP screen",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": null,
+   "note": "N-methyl-2-pyrrolidone precursor solidified on standing."
+  },
+  {
+   "label": "GMO/SPC 1:9",
+   "comp": {},
+   "extra": {
+    "GMO:SPC": "1:9 mass ratio"
+   },
+   "drug_loaded": null,
+   "note": "Mixture solidified during feasibility screening."
+  },
+  {
+   "label": "GMO/SPC 9:1",
+   "comp": {},
+   "extra": {
+    "GMO:SPC": "9:1 mass ratio"
+   },
+   "drug_loaded": null,
+   "note": "Macroscopic phase separation with excessive GMO partition."
+  },
+  {
+   "label": "GMO/SPC 3:7 initial",
+   "comp": {},
+   "extra": {
+    "GMO:SPC": "3:7 mass ratio"
+   },
+   "drug_loaded": true,
+   "note": "Initial ratio screen before release-modifier optimization."
+  },
+  {
+   "label": "GMO/SPC 5:5 initial",
+   "comp": {},
+   "extra": {
+    "GMO:SPC": "5:5 mass ratio"
+   },
+   "drug_loaded": true,
+   "note": "Initial ratio screen before release-modifier optimization."
+  },
+  {
+   "label": "Ethanol 20%",
+   "comp": {
+    "ethanol": 20
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "GMO/SPC ethanol-content screen."
+  },
+  {
+   "label": "Ethanol 30%",
+   "comp": {
+    "ethanol": 30
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Selected ethanol content for injectability and shelf stability."
+  },
+  {
+   "label": "Ethanol 40%",
+   "comp": {
+    "ethanol": 40
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "GMO/SPC ethanol-content screen."
+  },
+  {
+   "label": "None",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "GMO/SPC system without release modifier."
+  },
+  {
+   "label": "MCT",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Medium-chain triglycerides as release modifier."
+  },
+  {
+   "label": "Triacetin",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Triacetin as release modifier; hydrated system showed a mixed phase of unspecified composition."
+  },
+  {
+   "label": "PEG400",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "PEG400 as sole release modifier; concentration unspecified for this screen."
+  },
+  {
+   "label": "Maleic acid",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Acid name follows the figure caption and results."
+  },
+  {
+   "label": "Tween 20",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Tween 20 as sole release modifier; concentration unspecified for this screen."
+  },
+  {
+   "label": "PEG400 3% + Tween 20 5%",
+   "comp": {
+    "PEG400": 3,
+    "Tween 20": 5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Mixed-modifier concentration screen."
+  },
+  {
+   "label": "PEG400 5% + Tween 20 5%",
+   "comp": {
+    "PEG400": 5,
+    "Tween 20": 5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Mixed-modifier screen; lipid ratio and loading unspecified at this stage."
+  },
+  {
+   "label": "PEG400 7% + Tween 20 5%",
+   "comp": {
+    "PEG400": 7,
+    "Tween 20": 5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Mixed-modifier concentration screen."
+  },
+  {
+   "label": "GMO/SPC 2:8 + RMs",
+   "comp": {
+    "PEG400": 5,
+    "Tween 20": 5
+   },
+   "extra": {
+    "GMO:SPC": "2:8 mass ratio"
+   },
+   "drug_loaded": true,
+   "note": "Final lipid-ratio screen; BUP loading unspecified."
+  },
+  {
+   "label": "GMO/SPC 3:7 + RMs",
+   "comp": {
+    "PEG400": 5,
+    "Tween 20": 5
+   },
+   "extra": {
+    "GMO:SPC": "3:7 mass ratio"
+   },
+   "drug_loaded": true,
+   "note": "Final lipid-ratio screen; BUP loading unspecified."
+  },
+  {
+   "label": "GMO/SPC 5:5 + RMs",
+   "comp": {
+    "PEG400": 5,
+    "Tween 20": 5
+   },
+   "extra": {
+    "GMO:SPC": "5:5 mass ratio"
+   },
+   "drug_loaded": true,
+   "note": "Final lipid-ratio screen; BUP loading unspecified."
+  },
+  {
+   "label": "BUP-LLC 100 mg/g",
+   "comp": {
+    "absolute ethanol": 30,
+    "PEG400": 5,
+    "Tween 20": 5
+   },
+   "extra": {
+    "GMO:SPC": "3:7 mass ratio",
+    "BUP": "100 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Finalized matrix with lower BUP loading."
+  },
+  {
+   "label": "BUP-LLC",
+   "comp": {
+    "absolute ethanol": 30,
+    "PEG400": 5,
+    "Tween 20": 5
+   },
+   "extra": {
+    "GMO:SPC": "3:7 mass ratio",
+    "BUP": "130 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Optimized precursor; pH 6.9. Selected sterilization at 121 °C for 15 min."
+  },
+  {
+   "label": "BUP-LLC 160 mg/g",
+   "comp": {
+    "absolute ethanol": 30,
+    "PEG400": 5,
+    "Tween 20": 5
+   },
+   "extra": {
+    "GMO:SPC": "3:7 mass ratio",
+    "BUP": "160 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Finalized matrix with higher BUP loading and slower release."
+  },
+  {
+   "label": "GMO2_SPC8_RM",
+   "comp": {
+    "ethanol": 30,
+    "Tween 20": 5,
+    "PEG400": 5
+   },
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 2:8",
+    "SPC": "GMO:SPC mass ratio 2:8",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Final ratio screening with 5% PEG400 and 5% Tween 20"
+  },
+  {
+   "label": "GMO3_SPC7_RM",
+   "comp": {
+    "ethanol": 30,
+    "Tween 20": 5,
+    "PEG400": 5
+   },
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 3:7",
+    "SPC": "GMO:SPC mass ratio 3:7",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "3:7 ratio in Fig 3H screening prior to drug-loading optimization in Fig 3I"
+  },
+  {
+   "label": "GMO5_SPC5_RM",
+   "comp": {
+    "ethanol": 30,
+    "Tween 20": 5,
+    "PEG400": 5
+   },
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 5:5",
+    "SPC": "GMO:SPC mass ratio 5:5",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Final ratio screening with 5% PEG400 and 5% Tween 20"
+  },
+  {
+   "label": "PEG3_TW5",
+   "comp": {
+    "ethanol": 30,
+    "Tween 20": 5,
+    "PEG400": 3
+   },
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "PEG400 concentration screening with 5% Tween 20"
+  },
+  {
+   "label": "PEG5_TW5",
+   "comp": {
+    "ethanol": 30,
+    "Tween 20": 5,
+    "PEG400": 5
+   },
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Mixed release-modifier screening with 5% PEG400 and 5% Tween 20"
+  },
+  {
+   "label": "PEG7_TW5",
+   "comp": {
+    "ethanol": 30,
+    "Tween 20": 5,
+    "PEG400": 7
+   },
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "PEG400 concentration screening with 5% Tween 20"
+  },
+  {
+   "label": "GMO/SPC_MaleicAcid",
+   "comp": {},
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "ethanol": "amount not stated",
+    "maleic acid": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Listed as malic acid in Section 2.1 and maleic acid in Fig 2E and text"
+  },
+  {
+   "label": "GMO3_SPC7",
+   "comp": {},
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 3:7",
+    "SPC": "GMO:SPC mass ratio 3:7",
+    "ethanol": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Initial GMO:SPC 3:7 ratio screening without release modifiers"
+  },
+  {
+   "label": "GMO5_SPC5",
+   "comp": {},
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 5:5",
+    "SPC": "GMO:SPC mass ratio 5:5",
+    "ethanol": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Initial GMO:SPC 5:5 ratio screening without release modifiers"
+  },
+  {
+   "label": "GMO1_SPC9",
+   "comp": {},
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 1:9",
+    "SPC": "GMO:SPC mass ratio 1:9",
+    "ethanol": "amount not stated"
+   },
+   "drug_loaded": false,
+   "note": "Screened out due to solidification; drug presence not stated"
+  },
+  {
+   "label": "GMO9_SPC1",
+   "comp": {},
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 9:1",
+    "SPC": "GMO:SPC mass ratio 9:1",
+    "ethanol": "amount not stated"
+   },
+   "drug_loaded": false,
+   "note": "Screened out due to macroscopic phase separation; drug presence not stated"
+  },
+  {
+   "label": "GMO/SPC_BnOH",
+   "comp": {},
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "benzyl alcohol": "amount not stated"
+   },
+   "drug_loaded": false,
+   "note": "Screened out; gelled poorly into fragile discontinuous structures"
+  },
+  {
+   "label": "GMO/SPC_PG",
+   "comp": {},
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "propylene glycol": "amount not stated"
+   },
+   "drug_loaded": false,
+   "note": "Screened out; inadequate lipid solvency and precipitation"
+  },
+  {
+   "label": "GMO/SPC_NMP",
+   "comp": {},
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "NMP": "amount not stated"
+   },
+   "drug_loaded": false,
+   "note": "Screened out; spontaneously solidified upon standing"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro BUP release during formulation optimization",
+   "labels": [
+    "GMO/SPC",
+    "GTO/SPC",
+    "SMO/SPC",
+    "GMO/PC",
+    "GMO/SPC 3:7 initial",
+    "GMO/SPC 5:5 initial",
+    "Ethanol 20%",
+    "Ethanol 30%",
+    "Ethanol 40%",
+    "None",
+    "MCT",
+    "Triacetin",
+    "PEG400",
+    "Maleic acid",
+    "Tween 20",
+    "PEG400 3% + Tween 20 5%",
+    "PEG400 5% + Tween 20 5%",
+    "PEG400 7% + Tween 20 5%",
+    "GMO/SPC 2:8 + RMs",
+    "GMO/SPC 3:7 + RMs",
+    "GMO/SPC 5:5 + RMs",
+    "BUP-LLC 100 mg/g",
+    "BUP-LLC",
+    "BUP-LLC 160 mg/g",
+    "GMO3_SPC7_RM"
+   ],
+   "sample": "0.5 mL of BUP-LLC precursor",
+   "medium": "PBS containing 0.3% (w/v) sodium dodecyl sulfate",
+   "volume_ml": 40,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig. 3A–I; Fig. 4A–D"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

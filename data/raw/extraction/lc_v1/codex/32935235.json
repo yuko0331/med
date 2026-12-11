@@ -1,0 +1,453 @@
+{
+ "pmid": "32935235",
+ "pmcid": "PMC8096769",
+ "doi": "10.1007/s13346-020-00851-z",
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Orally administered bulk lipid suspensions formed lyotropic liquid crystalline phases upon hydration in simulated gastrointestinal media."
+ },
+ "system": "Delamanid suspended in bulk phytantriol (PHY) or selachyl alcohol (SA)",
+ "route": {
+  "intended": "oral",
+  "in_vivo": "oral gavage"
+ },
+ "drugs": [
+  {
+   "name": "delamanid",
+   "salt_form": null,
+   "loading_raw": "drug/lipid ratio of 1:10 w/w",
+   "src": "Methods, SAXS studies and Preparation of formulations for oral administration"
+  }
+ ],
+ "comp_unit": "parts by weight in the reported drug/lipid ratio",
+ "formulations": [
+  {
+   "label": "PHY",
+   "comp": {},
+   "extra": {
+    "phytantriol": "bulk PHY, about 30 mg for SAXS"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free bulk lipid before hydration.",
+   "src": "Table 1 and Methods, SAXS studies"
+  },
+  {
+   "label": "PHY + delamanid",
+   "comp": {
+    "phytantriol": 10
+   },
+   "extra": {
+    "delamanid": "drug/lipid ratio of 1:10 w/w"
+   },
+   "drug_loaded": true,
+   "note": "Excess drug crystals were present in the bulk lipid.",
+   "src": "Table 1, Methods, Preparation of formulations for oral administration, and Results, Pharmacokinetic studies of delamanid"
+  },
+  {
+   "label": "SA",
+   "comp": {},
+   "extra": {
+    "selachyl alcohol": "bulk SA, about 30 mg for SAXS"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free bulk lipid before hydration.",
+   "src": "Table 1 and Methods, SAXS studies"
+  },
+  {
+   "label": "SA + delamanid",
+   "comp": {
+    "selachyl alcohol": 10
+   },
+   "extra": {
+    "delamanid": "drug/lipid ratio of 1:10 w/w"
+   },
+   "drug_loaded": true,
+   "note": "Excess drug crystals were present in the bulk lipid.",
+   "src": "Table 1, Methods, Preparation of formulations for oral administration, and Results, Pharmacokinetic studies of delamanid"
+  }
+ ],
+ "phase": [
+  {
+   "label": "PHY",
+   "state": "48 h in 1 mL water",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 64,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 and Methods, SAXS studies"
+  },
+  {
+   "label": "PHY",
+   "state": "48 h in 1 mL of 0.1 M HCl",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 65,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 and Methods, SAXS studies"
+  },
+  {
+   "label": "PHY",
+   "state": "48 h in 1 mL bile salt micelle solution at pH 6.5",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 87,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 and Methods, SAXS studies"
+  },
+  {
+   "label": "PHY + delamanid",
+   "state": "48 h in 1 mL water",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 64,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 and Methods, SAXS studies"
+  },
+  {
+   "label": "PHY + delamanid",
+   "state": "48 h in 1 mL of 0.1 M HCl",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 65,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 and Methods, SAXS studies"
+  },
+  {
+   "label": "PHY + delamanid",
+   "state": "48 h in 1 mL bile salt micelle solution at pH 6.5",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 92,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 and Methods, SAXS studies"
+  },
+  {
+   "label": "SA",
+   "state": "48 h in 1 mL water",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 55,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 and Methods, SAXS studies"
+  },
+  {
+   "label": "SA",
+   "state": "48 h in 1 mL of 0.1 M HCl",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 56,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 and Methods, SAXS studies"
+  },
+  {
+   "label": "SA",
+   "state": "48 h in 1 mL bile salt micelle solution at pH 6.5",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 95,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 and Methods, SAXS studies"
+  },
+  {
+   "label": "SA + delamanid",
+   "state": "48 h in 1 mL water",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 56,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 and Methods, SAXS studies"
+  },
+  {
+   "label": "SA + delamanid",
+   "state": "48 h in 1 mL of 0.1 M HCl",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 56,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 and Methods, SAXS studies"
+  },
+  {
+   "label": "SA + delamanid",
+   "state": "48 h in 1 mL bile salt micelle solution at pH 6.5",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 94,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 and Methods, SAXS studies"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "PHY + delamanid",
+   "is_control": false,
+   "species": "male Sprague Dawley rats (280–320 g)",
+   "route": "oral gavage (225 μL)",
+   "dose_raw": "10 mg delamanid per kilogram of rat",
+   "sampling_raw": "0.5, 1, 1.5, 2, 3, 4, 6, 8, 24, 36, 48, 60, 72 and 96 h",
+   "metrics": [
+    {
+     "name": "Tmax",
+     "value": 27.0,
+     "sd": null,
+     "unit": "hr"
+    },
+    {
+     "name": "Tmax SEM",
+     "value": 3.0,
+     "sd": null,
+     "unit": "hr"
+    },
+    {
+     "name": "Cmax",
+     "value": 1055,
+     "sd": null,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Cmax SEM",
+     "value": 29,
+     "sd": null,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "AUC0-last",
+     "value": 31600,
+     "sd": null,
+     "unit": "hr ng/mL"
+    },
+    {
+     "name": "AUC0-last SEM",
+     "value": 2230,
+     "sd": null,
+     "unit": "hr ng/mL"
+    },
+    {
+     "name": "Relative bioavailability (to suspension)",
+     "value": 556,
+     "sd": null,
+     "unit": null
+    }
+   ],
+   "note": "Table 2 labels this group Phytantriol. AUC was truncated at 96 h.",
+   "src": "Table 2 and Methods, Animal procedures and sample collection"
+  },
+  {
+   "label": "SA + delamanid",
+   "is_control": false,
+   "species": "male Sprague Dawley rats (280–320 g)",
+   "route": "oral gavage (225 μL)",
+   "dose_raw": "10 mg delamanid per kilogram of rat",
+   "sampling_raw": "0.5, 1, 1.5, 2, 3, 4, 6, 8, 24, 36, 48, 60, 72 and 96 h",
+   "metrics": [
+    {
+     "name": "Tmax",
+     "value": 20.0,
+     "sd": null,
+     "unit": "hr"
+    },
+    {
+     "name": "Tmax SEM",
+     "value": 4.0,
+     "sd": null,
+     "unit": "hr"
+    },
+    {
+     "name": "Cmax",
+     "value": 1586,
+     "sd": null,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Cmax SEM",
+     "value": 93,
+     "sd": null,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "AUC0-last",
+     "value": 36600,
+     "sd": null,
+     "unit": "hr ng/mL"
+    },
+    {
+     "name": "AUC0-last SEM",
+     "value": 5080,
+     "sd": null,
+     "unit": "hr ng/mL"
+    },
+    {
+     "name": "Relative bioavailability (to suspension)",
+     "value": 645,
+     "sd": null,
+     "unit": null
+    }
+   ],
+   "note": "Table 2 labels this group Selachyl alcohol. AUC was truncated at 96 h.",
+   "src": "Table 2 and Methods, Animal procedures and sample collection"
+  },
+  {
+   "label": "Aqueous saline suspension",
+   "is_control": true,
+   "species": "male Sprague Dawley rats (280–320 g)",
+   "route": "oral gavage (225 μL)",
+   "dose_raw": "10 mg delamanid per kilogram of rat",
+   "sampling_raw": "0.5, 1, 1.5, 2, 3, 4, 6, 8, 24, 36, 48, 60, 72 and 96 h",
+   "metrics": [
+    {
+     "name": "Tmax",
+     "value": 3.4,
+     "sd": null,
+     "unit": "hr"
+    },
+    {
+     "name": "Tmax SEM",
+     "value": 1.0,
+     "sd": null,
+     "unit": "hr"
+    },
+    {
+     "name": "Cmax",
+     "value": 256,
+     "sd": null,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Cmax SEM",
+     "value": 45,
+     "sd": null,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "AUC0-last",
+     "value": 5680,
+     "sd": null,
+     "unit": "hr ng/mL"
+    },
+    {
+     "name": "AUC0-last SEM",
+     "value": 2530,
+     "sd": null,
+     "unit": "hr ng/mL"
+    },
+    {
+     "name": "Relative bioavailability (to suspension)",
+     "value": 100,
+     "sd": null,
+     "unit": null
+    }
+   ],
+   "note": "Vehicle contained 0.5% v/v sodium carboxymethylcellulose and 0.4% v/v Tween 80 in saline.",
+   "src": "Table 2 and Methods, Bioavailability of delamanid in rats"
+  },
+  {
+   "label": "Milk",
+   "is_control": true,
+   "species": "male Sprague Dawley rats (280–320 g)",
+   "route": "oral gavage (225 μL)",
+   "dose_raw": "10 mg delamanid per kilogram of rat",
+   "sampling_raw": "0.5, 1, 1.5, 2, 3, 4, 6, 8, 24, 36 and 48 h",
+   "metrics": [
+    {
+     "name": "Tmax",
+     "value": 6.5,
+     "sd": null,
+     "unit": "hr"
+    },
+    {
+     "name": "Tmax SEM",
+     "value": 1.0,
+     "sd": null,
+     "unit": "hr"
+    },
+    {
+     "name": "Cmax",
+     "value": 412,
+     "sd": null,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Cmax SEM",
+     "value": 38,
+     "sd": null,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "AUC0-last",
+     "value": 9170,
+     "sd": null,
+     "unit": "hr ng/mL"
+    },
+    {
+     "name": "AUC0-last SEM",
+     "value": 613,
+     "sd": null,
+     "unit": "hr ng/mL"
+    },
+    {
+     "name": "Relative bioavailability (to suspension)",
+     "value": 162,
+     "sd": null,
+     "unit": null
+    }
+   ],
+   "note": "Reconstituted milk contained 9% w/v fat. Drug/lipid ratio was 1:10 w/w. AUC was truncated at 48 h.",
+   "src": "Table 2 and Methods, Solubility of delamanid in lipid-based formulations and Bioavailability of delamanid in rats"
+  }
+ ],
+ "digitize": [
+  "Fig. 3: Four dose-normalised plasma concentration curves; PHY, SA and aqueous saline suspension through 96 h, milk through 48 h (Table 2 note)."
+ ],
+ "flags": [
+  "Table 1 reports predominant phases. Its footnote refers minor Ia3d lattice parameters to Table S1, which is unavailable in the supplied text.",
+  "Self-assembly results describe additional non-equilibrium H2 structures with smaller lattice parameters in SA hydrated with water.",
+  "Methods, SAXS studies: intestinal medium contained 4.70 mM NaTDC and 0.98 mM DOPC in Tris buffer at pH 6.5.",
+  "Methods, oral formulation preparation: all dosing formulations were equilibrated for 24 h at 37 °C.",
+  "Table 2 reports mean ± SEM (n = 4). Relative bioavailability uses suspension as 100 without a printed unit.",
+  "Results, Pharmacokinetic studies: sustained absorption was assessed from plasma concentrations. No cumulative drug-release measurements were reported.",
+  "Fig. S1 and milk lipolysis methods: delamanid partitioning was measured before digestion and after 60 min."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

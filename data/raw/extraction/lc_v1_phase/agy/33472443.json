@@ -1,0 +1,342 @@
+{
+ "pmid": "33472443",
+ "pmcid": "PMC7832990",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Pre-formed GMO/ethanol/water lamellar liquid crystalline gel for topical ocular delivery of resveratrol"
+ },
+ "system": "Glyceryl monooleate (GMO), ethanol, and water",
+ "route": {
+  "intended": "ocular (topical corneal)",
+  "in_vivo": "ocular (topical onto rat cornea)"
+ },
+ "drugs": [
+  {
+   "name": "resveratrol",
+   "salt_form": null,
+   "loading_raw": "42 mg in 6 g GMO + 0.6 g ethanol + 3 g water (4.4 mg/g)",
+   "src": "Abstract; Methods: Preparation of ROLGs; Results: Formulation and characteristics of ROLGs"
+  }
+ ],
+ "comp_unit": "g (batch mass of vehicle; equivalent to 6:0.6:3 weight ratio)",
+ "formulations": [
+  {
+   "label": "ROLG",
+   "comp": {
+    "GMO": 6,
+    "ethanol": 0.6,
+    "water": 3
+   },
+   "extra": {
+    "resveratrol": "42 mg per batch (4.4 mg/g in gel)"
+   },
+   "drug_loaded": true,
+   "note": "Homogeneous lamellar crystal gel prepared at 55 °C by hot solution dispersing method",
+   "src": "Methods: Preparation of ROLGs; Results: Formulation and characteristics of ROLGs"
+  },
+  {
+   "label": "blank LCG",
+   "comp": {
+    "GMO": 6,
+    "ethanol": 0.6,
+    "water": 3
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Drug-free lamellar crystal gel vehicle at GMO/ethanol/purified water ratio 6:0.6:3",
+   "src": "Methods: Establishment of the alkaline injury rat cornea model; Results: Formulation and characteristics of ROLGs"
+  }
+ ],
+ "phase": [
+  {
+   "label": "ROLG",
+   "state": "as-prepared sealed gel",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Formulation and characteristics of ROLGs; Fig 2A caption"
+  },
+  {
+   "label": "ROLG",
+   "state": "as-prepared gel wrapped in tinfoil",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Methods: Characterization of ROLGs; Results: Formulation and characteristics of ROLGs; Fig 2B"
+  },
+  {
+   "label": "blank LCG",
+   "state": "as-prepared gel",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual / unspecified",
+   "src": "Results: Formulation and characteristics of ROLGs"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "ROLG",
+   "sample": "gel",
+   "test": "other",
+   "value": "< 100",
+   "sd": null,
+   "unit": "% strain (linear viscoelastic region limit)",
+   "cond": "oscillatory strain sweep at 1 Hz, 32 ± 0.1 °C, 20 mm 1° cone-plate, 28 μm gap; collapses > 100% strain",
+   "src": "Methods: Characterization of ROLGs; Results: Formulation and characteristics of ROLGs"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "ROLG"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "1 g ROLG (reported as 4 mg resveratrol)",
+   "medium": "saline",
+   "medium_ph": null,
+   "volume_ml": 200,
+   "temp_c": 37,
+   "agitation": "oscillated at 300 rpm",
+   "replacement": "1 ml fresh saline (withdrawn aliquot passed through 0.22-μm filter)",
+   "duration_raw": "7 h",
+   "sampling_raw": "pre-determined time points (1 ml aliquot)",
+   "figure": "Fig 5A",
+   "points": [
+    {
+     "label": "ROLG",
+     "t_raw": 30,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 10,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: Sustained-release of resveratrol from ROLGs"
+    },
+    {
+     "label": "ROLG",
+     "t_raw": 7,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 67,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Abstract; Results: Sustained-release of resveratrol from ROLGs"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "ROLG",
+     "model": "Zero-order",
+     "params": "k = 0.036, r = .840",
+     "src": "Table 3"
+    },
+    {
+     "label": "ROLG",
+     "model": "Higuchi",
+     "params": "k = 0.192, r = .955",
+     "src": "Table 3"
+    },
+    {
+     "label": "ROLG",
+     "model": "Ritger-Peppas",
+     "params": "k = 0.630, r = .980 (n not reported)",
+     "src": "Table 3"
+    }
+   ]
+  }
+ ],
+ "permeation": [
+  {
+   "label": "ROLG",
+   "membrane": "excised rabbit cornea (0.5 cm2; receptor: 15 ml 30% ethanol/physiological saline, 37 °C, 300 rpm)",
+   "metric": "cumulative permeated amount at 3 h",
+   "value": 412,
+   "sd": null,
+   "unit": "μg",
+   "src": "Results: Improved resveratrol permeation across the cornea by ROLGs"
+  },
+  {
+   "label": "ROLG",
+   "membrane": "excised rabbit cornea (0.5 cm2; receptor: 15 ml 30% ethanol/physiological saline, 37 °C, 300 rpm)",
+   "metric": "cumulative permeated amount at 5 h",
+   "value": 845,
+   "sd": null,
+   "unit": "μg",
+   "src": "Results: Improved resveratrol permeation across the cornea by ROLGs"
+  },
+  {
+   "label": "ROLG",
+   "membrane": "excised rabbit cornea (0.5 cm2; receptor: 15 ml 30% ethanol/physiological saline, 37 °C, 300 rpm)",
+   "metric": "cumulative permeated amount at 11 h",
+   "value": 1557,
+   "sd": null,
+   "unit": "μg",
+   "src": "Results: Improved resveratrol permeation across the cornea by ROLGs"
+  },
+  {
+   "label": "ROLG",
+   "membrane": "excised rabbit cornea (0.5 cm2; receptor: 15 ml 30% ethanol/physiological saline, 37 °C, 300 rpm)",
+   "metric": "Jss (steady-state flux, termed diffusion coefficient)",
+   "value": 115,
+   "sd": 48,
+   "unit": "μg/cm2/h",
+   "src": "Results: Improved resveratrol permeation across the cornea by ROLGs"
+  }
+ ],
+ "invivo": [
+  {
+   "label": "ROLG",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 200 ± 20 g)",
+   "route": "ocular (topical corneal)",
+   "dose_raw": "40 μl (Methods) or 50 μl (Results)",
+   "sampling_raw": "every 15 min up to 90 min",
+   "metrics": [
+    {
+     "name": "mean corneal gel thickness at 0 min",
+     "value": 1000,
+     "sd": null,
+     "unit": "μm"
+    },
+    {
+     "name": "mean corneal gel thickness at 90 min",
+     "value": 50,
+     "sd": null,
+     "unit": "μm"
+    }
+   ],
+   "note": "Thin layer of ROLG remained on rat cornea after 90 min",
+   "src": "Methods: Optical coherence tomography; Results: Long-term retention of ROLGs on the ocular surface"
+  },
+  {
+   "label": "RHS",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 200 ± 20 g)",
+   "route": "ocular (topical corneal)",
+   "dose_raw": "40 μl (Methods) or 50 μl (Results)",
+   "sampling_raw": "every 15 min up to 90 min",
+   "metrics": [
+    {
+     "name": "clearance time",
+     "value": "< 30",
+     "sd": null,
+     "unit": "min"
+    }
+   ],
+   "note": "Cleared within 30 min and no longer observable at 90 min",
+   "src": "Results: Long-term retention of ROLGs on the ocular surface"
+  },
+  {
+   "label": "ROLG",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 200 ± 20 g, alkaline corneal burn)",
+   "route": "ocular (topical corneal)",
+   "dose_raw": "200 μl once daily for 14 days",
+   "sampling_raw": "days 7, 10, and 14",
+   "metrics": [
+    {
+     "name": "CNV area reduction vs control/RHS/blank LCG at day 14",
+     "value": "statistically significant (p < .05)",
+     "sd": null,
+     "unit": "qualitative"
+    }
+   ],
+   "note": "Promoted complete corneal epidermal recovery and reduced VEGF expression",
+   "src": "Methods: Establishment of the alkaline injury rat cornea model; Results: Efficacy of ROLGs on CNV"
+  },
+  {
+   "label": "blank LCG",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 200 ± 20 g, alkaline corneal burn)",
+   "route": "ocular (topical corneal)",
+   "dose_raw": "200 μl once daily for 14 days",
+   "sampling_raw": "days 7, 10, and 14",
+   "metrics": [],
+   "note": "Did not inhibit CNV or reduce VEGF expression; cornea showed edema and vessel nets",
+   "src": "Methods: Establishment of the alkaline injury rat cornea model; Results: Efficacy of ROLGs on CNV"
+  },
+  {
+   "label": "RHS",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 200 ± 20 g, alkaline corneal burn)",
+   "route": "ocular (topical corneal)",
+   "dose_raw": "200 μl once daily for 14 days",
+   "sampling_raw": "days 7, 10, and 14",
+   "metrics": [],
+   "note": "Resveratrol hyaluronic acid suspension; failed to inhibit CNV or reduce VEGF expression",
+   "src": "Methods: Establishment of the alkaline injury rat cornea model; Results: Efficacy of ROLGs on CNV"
+  },
+  {
+   "label": "saline",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 200 ± 20 g, alkaline corneal burn)",
+   "route": "ocular (topical corneal)",
+   "dose_raw": "once daily for 14 days",
+   "sampling_raw": "days 7, 10, and 14",
+   "metrics": [],
+   "note": "Negative control; severe CNV, edema, inflammation, and elevated VEGF expression",
+   "src": "Methods: Establishment of the alkaline injury rat cornea model; Results: Efficacy of ROLGs on CNV"
+  },
+  {
+   "label": "ROLG",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 200 ± 20 g)",
+   "route": "ocular (topical corneal)",
+   "dose_raw": "once daily for 14 days",
+   "sampling_raw": "day 15",
+   "metrics": [],
+   "note": "No fluorescein staining; intact corneal epithelium and neatly arranged cell layers",
+   "src": "Methods: In vivo safety evaluation; Results: In vivo safety of ROLGs"
+  },
+  {
+   "label": "resveratrol aqueous solution in 6% ethanol",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 200 ± 20 g)",
+   "route": "ocular (topical corneal)",
+   "dose_raw": "applied on day 14",
+   "sampling_raw": "day 15",
+   "metrics": [],
+   "note": "Damaged corneal epithelium and disordered stromal layer due to ethanol exposure",
+   "src": "Methods: In vivo safety evaluation; Results: In vivo safety of ROLGs"
+  }
+ ],
+ "digitize": [
+  "Fig 2B: SAXS diffraction pattern of ROLG (scattering intensity vs reciprocal spacing)",
+  "Fig 2C: G' and G'' moduli of ROLG (caption: vs angular frequency; text: vs strain)",
+  "Fig 5A: in vitro cumulative release curve of ROLG (1 curve, at least 7 h)",
+  "Fig 5B: in vitro corneal permeation curves of ROLG and RHS over 24 h (2 curves)",
+  "Fig 6G: rat corneal gel thickness vs time by OCT for ROLG and RHS over 90 min (2 curves)",
+  "Fig 7B: mean corneal neovascularization area for 4 groups at day 14"
+ ],
+ "flags": [
+  "Release methods state 1 g ROLG contained 0.6 g ethanol and 4 mg resveratrol; 0.6 g ethanol is whole-batch mass (~0.06 g/g in ROLG).",
+  "SAXS Lalpha assignment cites 'two typical lamellar peaks with a defined 3:4 spacing ratio', which is atypical for lamellar Bragg reflections (normally 1:2).",
+  "Fig 2C caption states G' and G'' vs angular frequency, whereas text cites Fig 2C for oscillatory strain sweep showing collapse above 100% strain.",
+  "Table 3 omits Ritger-Peppas exponent n (reports k = 0.630, r = .980); text states release was linear with third power of time.",
+  "Release used 200 ml pure saline (potential sink limitation for 4 mg hydrophobic resveratrol); permeation receptor used 30% ethanol in saline.",
+  "Non-LC control RHS (hyaluronic acid suspension, composition unreported) permeated 59, 213, 807 μg at 3, 5, 11 h; Jss = 56 ± 11 μg/cm2/h.",
+  "Other GMO/ethanol ratios at constant water were screened without numbers: lower ethanol gave stiff transparent gel; higher ethanol gave opaque low-viscosity liquid.",
+  "In vivo OCT retention dose is reported as 40 μl in Methods but 50 μl in Results.",
+  "Lyophilized water-free GMO/resveratrol powders (weight ratios 4, 8, 16; Table 1) tested only for solid crystallinity (PXRD) and H-bonding (FTIR), excluded from formulations."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1+prompt_v1_phase_addendum.md"
+}

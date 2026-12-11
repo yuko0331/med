@@ -1,0 +1,370 @@
+{
+ "pmid": "24617448",
+ "pmcid": null,
+ "doi": "10.1021/jp4125974",
+ "year": 2014,
+ "journal": "The Journal of Physical Chemistry B",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Preformed bulk reverse hexagonal mesophases were tested for sustained sodium diclofenac release into PBS."
+ },
+ "system": "GMO, tricaprylin and water with optional open-shell maltose-modified poly(propylene imine) glycodendrimers (PPI-Mal-G2, G3 or G5).",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "diclofenac",
+   "salt_form": "sodium",
+   "loading_raw": "0.25 wt % of the total formulation",
+   "src": "Sample Preparation; Impact of PPI-Maltose Generation on the Release of Na-DFC"
+  }
+ ],
+ "comp_unit": "wt % as reported",
+ "formulations": [
+  {
+   "label": "blank",
+   "comp": {
+    "GMO": 72,
+    "TAG": 8,
+    "water": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Sample Preparation; Table 1; Fig 2 caption"
+  },
+  {
+   "label": "PPI-Mal-G2",
+   "comp": {
+    "GMO": 72,
+    "TAG": 8,
+    "water": 20,
+    "PPI-Mal-G2": 0.5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Sample Preparation; Table 1; Fig 2 caption"
+  },
+  {
+   "label": "PPI-Mal-G3",
+   "comp": {
+    "GMO": 72,
+    "TAG": 8,
+    "water": 20,
+    "PPI-Mal-G3": 0.5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Sample Preparation; Table 1; Fig 2 caption"
+  },
+  {
+   "label": "PPI-Mal-G5",
+   "comp": {
+    "GMO": 72,
+    "TAG": 8,
+    "water": 20,
+    "PPI-Mal-G5": 0.5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Sample Preparation; Table 1; Fig 2 caption"
+  },
+  {
+   "label": "blank +Na-DFC",
+   "comp": {
+    "GMO": 71.775,
+    "TAG": 7.975,
+    "water": 20
+   },
+   "extra": {
+    "Na-DFC": "0.25 wt % of the total formulation"
+   },
+   "drug_loaded": true,
+   "note": "Dendrimer-free release reference.",
+   "src": "Sample Preparation; Table 1; Release Experiments"
+  },
+  {
+   "label": "PPI-Mal-G2 +Na-DFC",
+   "comp": {
+    "GMO": 71.775,
+    "TAG": 7.975,
+    "water": 20,
+    "PPI-Mal-G2": 0.5
+   },
+   "extra": {
+    "Na-DFC": "0.25 wt % of the total formulation"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Sample Preparation; Table 1"
+  },
+  {
+   "label": "PPI-Mal-G3 +Na-DFC",
+   "comp": {
+    "GMO": 71.775,
+    "TAG": 7.975,
+    "water": 20,
+    "PPI-Mal-G3": 0.5
+   },
+   "extra": {
+    "Na-DFC": "0.25 wt % of the total formulation"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Sample Preparation; Table 1"
+  },
+  {
+   "label": "PPI-Mal-G5 +Na-DFC",
+   "comp": {
+    "GMO": 71.775,
+    "TAG": 7.975,
+    "water": 20,
+    "PPI-Mal-G5": 0.5
+   },
+   "extra": {
+    "Na-DFC": "0.25 wt % of the total formulation"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Sample Preparation; Table 1"
+  },
+  {
+   "label": "blank (D2O)",
+   "comp": {
+    "GMO": 72,
+    "TAG": 8,
+    "D2O": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "ATR-FTIR sample.",
+   "src": "Table 2; Fig 3 caption"
+  },
+  {
+   "label": "PPI-Mal-G2 (D2O)",
+   "comp": {
+    "GMO": 72,
+    "TAG": 8,
+    "D2O": 20,
+    "PPI-Mal-G2": 0.5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "ATR-FTIR sample.",
+   "src": "Table 2; Fig 3 caption"
+  },
+  {
+   "label": "PPI-Mal-G3 (D2O)",
+   "comp": {
+    "GMO": 72,
+    "TAG": 8,
+    "D2O": 20,
+    "PPI-Mal-G3": 0.5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "ATR-FTIR sample.",
+   "src": "Table 2; Fig 3 caption"
+  },
+  {
+   "label": "PPI-Mal-G5 (D2O)",
+   "comp": {
+    "GMO": 72,
+    "TAG": 8,
+    "D2O": 20,
+    "PPI-Mal-G5": 0.5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "ATR-FTIR sample.",
+   "src": "Table 2; Fig 3 caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "blank",
+   "state": "as prepared, before PBS exposure",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 57.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "PPI-Mal-G2",
+   "state": "as prepared, before PBS exposure",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 56,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "PPI-Mal-G3",
+   "state": "as prepared, before PBS exposure",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 54.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "PPI-Mal-G5",
+   "state": "as prepared, before PBS exposure",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 53,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "blank +Na-DFC",
+   "state": "as prepared, before PBS exposure",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 54,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "PPI-Mal-G2 +Na-DFC",
+   "state": "as prepared, before PBS exposure",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 51.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "PPI-Mal-G3 +Na-DFC",
+   "state": "as prepared, before PBS exposure",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 52.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Small-Angle X-ray Scattering"
+  },
+  {
+   "label": "PPI-Mal-G5 +Na-DFC",
+   "state": "as prepared, before PBS exposure",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 53.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Small-Angle X-ray Scattering"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "Cumulative Na-DFC release into PBS",
+   "labels": [
+    "blank +Na-DFC",
+    "PPI-Mal-G2 +Na-DFC",
+    "PPI-Mal-G3 +Na-DFC",
+    "PPI-Mal-G5 +Na-DFC"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "500 mg of LLC containing 0.25 wt % Na-DFC",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 10,
+   "temp_c": 25,
+   "agitation": "Vials gently shaken before each sampling.",
+   "replacement": "2 mL of fresh PBS after each 2 mL withdrawal.",
+   "duration_raw": "24 h",
+   "sampling_raw": "2 mL collected at constant times; individual intervals unspecified.",
+   "figure": "Fig 5",
+   "points": [
+    {
+     "label": "blank +Na-DFC",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 8,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Impact of PPI-Maltose Generation on the Release of Na-DFC, p. 4021"
+    },
+    {
+     "label": "PPI-Mal-G2 +Na-DFC",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 9,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Impact of PPI-Maltose Generation on the Release of Na-DFC, p. 4021"
+    },
+    {
+     "label": "PPI-Mal-G3 +Na-DFC",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 14,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Impact of PPI-Maltose Generation on the Release of Na-DFC, p. 4021"
+    },
+    {
+     "label": "PPI-Mal-G5 +Na-DFC",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 17,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Impact of PPI-Maltose Generation on the Release of Na-DFC, p. 4021"
+    }
+   ],
+   "kinetics": [],
+   "src": "Release Experiments; Fig 5 caption; Impact of PPI-Maltose Generation on the Release of Na-DFC"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 5: four cumulative Na-DFC release curves in PBS, with 24 h values reported in the text; intermediate points appear only in the figure."
+ ],
+ "flags": [
+  "Sample Preparation reports 0.5 wt % PPI-Mal dissolved in water. Its allocation within the stated 20 wt % aqueous phase is unclear.",
+  "Fig 5 quotes the base composition. Sample Preparation gives 71.775 wt % GMO and 7.975 wt % TAG for Na-DFC formulations.",
+  "Fig 5 uses “empty” for the Na-DFC formulation without PPI-Mal.",
+  "Table 1 reports ± 0.5 Å for both lattice-parameter columns. The release discussion gives 51 Å for drug-loaded G2 versus 51.5 Å in Table 1.",
+  "Release discussion, p. 4021: G2 released 9 ± 0.3% and G5 released 17 ± 0.3% at 24 h. The uncertainty type is unspecified.",
+  "Release discussion, p. 4021: drug-free G2 released 2% of its PPI-Mal after 24 h. G3 and G5 showed practically no dendrimer release."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

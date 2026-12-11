@@ -1,0 +1,152 @@
+{
+ "study_id": "8UDIPV4Z",
+ "formulations": [
+  {
+   "label": "LCFS vehicle solution",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 33.0,
+     "how": "reported"
+    },
+    {
+     "raw": "phosphatidyl choline",
+     "canonical": "PC",
+     "class": "phospholipid",
+     "wt_pct": 45.0,
+     "how": "reported"
+    },
+    {
+     "raw": "tocopherol acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "第 2.2 节直接给出无药载体的质量百分比。文章将 SMO 定义为山梨坦单油酸酯，未注明磷脂酰胆碱的生物来源。"
+  },
+  {
+   "label": "LCFS",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "phosphatidyl choline",
+     "canonical": "PC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "tocopherol acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "leuprolide acetate",
+     "wt_pct": null,
+     "raw": "3.75 mg of leuprolide acetate in 90 μl",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "每 90 μl 接触水前的成品含 3.75 mg 醋酸亮丙瑞林。配制时使用 5 μl DMSO，按题给密度 1.10 g/ml 折合 5.50 mg。若每剂加入的无药载体质量为 m mg，则成品总质量为 (m + 9.25) mg，载体内五种组分的质量比为 33∶45∶10∶2∶10。文章未给出 m、每剂成品总质量或成品密度，因此无法确定各组分的最终 wt%。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "0% Tween 80",
+   "label": "LCFS",
+   "dose_mg": 3.75,
+   "sample_amount": "每篮一份由 90 μl LCFS 在 3 ml 纯化水中预先形成的液晶介相",
+   "area_cm2": null,
+   "how": "第 2.4 节直接报告每份样品的醋酸亮丙瑞林投料量。",
+   "evidence": "The LCFS containing 3.75 mg of leuprolide acetate was loaded in 3 ml of purified water to form a liquid crystalline mesophase."
+  },
+  {
+   "test": "0.02% Tween 80",
+   "label": "LCFS",
+   "dose_mg": 3.75,
+   "sample_amount": "每篮一份由 90 μl LCFS 在 3 ml 纯化水中预先形成的液晶介相",
+   "area_cm2": null,
+   "how": "第 2.4 节直接报告每份样品的醋酸亮丙瑞林投料量。",
+   "evidence": "The LCFS containing 3.75 mg of leuprolide acetate was loaded in 3 ml of purified water to form a liquid crystalline mesophase."
+  },
+  {
+   "test": "0.2% Tween 80",
+   "label": "LCFS",
+   "dose_mg": 3.75,
+   "sample_amount": "每篮一份由 90 μl LCFS 在 3 ml 纯化水中预先形成的液晶介相",
+   "area_cm2": null,
+   "how": "第 2.4 节直接报告每份样品的醋酸亮丙瑞林投料量。",
+   "evidence": "The LCFS containing 3.75 mg of leuprolide acetate was loaded in 3 ml of purified water to form a liquid crystalline mesophase."
+  },
+  {
+   "test": "2.0% Tween 80",
+   "label": "LCFS",
+   "dose_mg": 3.75,
+   "sample_amount": "每篮一份由 90 μl LCFS 在 3 ml 纯化水中预先形成的液晶介相",
+   "area_cm2": null,
+   "how": "第 2.4 节直接报告每份样品的醋酸亮丙瑞林投料量。",
+   "evidence": "The LCFS containing 3.75 mg of leuprolide acetate was loaded in 3 ml of purified water to form a liquid crystalline mesophase."
+  }
+ ],
+ "flags": [
+  "90 μl 是含药非水前体的最终体积。5 μl 是溶解药物所用的 DMSO 体积，两者之差不能确定载体用量。",
+  "释放试验中的 3 ml 纯化水用于预形成介相。文中 21.4% 的含水量来自另一项在 PBS 中孵育 240 h 的测定，释放试验起始介相的含水量未报告。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

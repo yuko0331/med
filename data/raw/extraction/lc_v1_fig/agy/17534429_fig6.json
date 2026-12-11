@@ -1,0 +1,601 @@
+{
+ "task_id": "17534429_fig6",
+ "image_size": [
+  446,
+  241
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    33,
+    1,
+    237,
+    204
+   ],
+   "x_axis": {
+    "title": "A6D concentration",
+    "unit": "ratio",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0.0,
+      "px": 54
+     },
+     {
+      "value": 0.05,
+      "px": 94
+     },
+     {
+      "value": 0.1,
+      "px": 135
+     },
+     {
+      "value": 0.15,
+      "px": 176
+     },
+     {
+      "value": 0.2,
+      "px": 216
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 30,
+      "px": 170
+     },
+     {
+      "value": 40,
+      "px": 133
+     },
+     {
+      "value": 50,
+      "px": 95
+     },
+     {
+      "value": 60,
+      "px": 57
+     },
+     {
+      "value": 70,
+      "px": 20
+     }
+    ]
+   },
+   "series": [],
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "Pn3m",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       33,
+       1
+      ],
+      [
+       71,
+       1
+      ],
+      [
+       72,
+       20
+      ],
+      [
+       73,
+       57
+      ],
+      [
+       75,
+       95
+      ],
+      [
+       76,
+       133
+      ],
+      [
+       82,
+       150
+      ],
+      [
+       88,
+       170
+      ],
+      [
+       95,
+       189
+      ],
+      [
+       101,
+       204
+      ],
+      [
+       33,
+       204
+      ],
+      [
+       33,
+       100
+      ]
+     ],
+     "note": "Light grey shaded region defined as Pn3m in the caption; unshaded area is not explicitly bounded at high R where no compositions were tested."
+    }
+   ],
+   "marks": [
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      54,
+      20
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      62,
+      20
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      94,
+      20
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      135,
+      20
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      54,
+      57
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      62,
+      57
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      94,
+      57
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      135,
+      57
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      54,
+      133
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      62,
+      133
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      94,
+      133
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      135,
+      133
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      54,
+      189
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      62,
+      189
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      94,
+      189
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      94,
+      186
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      135,
+      189
+     ]
+    }
+   ],
+   "quality": "good",
+   "note": "X-axis concentration corresponds to molar ratio R (0.00 to 0.20). Tested compositions are at R = 0.00, 0.01, 0.05, 0.10 and T = 25, 40, 60, 70 °C. At R = 0.05, T = 25 °C (coexistence Pn3m+H2, annotated 90/64 Å), both a filled circle (Pn3m at [94, 189]) and an open circle shifted slightly upward for visibility (H2 at [94, 186]) are drawn. Printed lattice parameters a (Å): (0.01, 70)=78; (0.05, 70)=51; (0.01, 60)=82; (0.05, 60)=57; (0.01, 40)=94; (0.05, 40)=62; (0.05, 25)=90/64."
+  },
+  {
+   "panel": "B",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    241,
+    1,
+    444,
+    204
+   ],
+   "x_axis": {
+    "title": "KA6 concentration",
+    "unit": "ratio",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0.0,
+      "px": 262
+     },
+     {
+      "value": 0.05,
+      "px": 302
+     },
+     {
+      "value": 0.1,
+      "px": 343
+     },
+     {
+      "value": 0.15,
+      "px": 383
+     },
+     {
+      "value": 0.2,
+      "px": 424
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 30,
+      "px": 170
+     },
+     {
+      "value": 40,
+      "px": 133
+     },
+     {
+      "value": 50,
+      "px": 95
+     },
+     {
+      "value": 60,
+      "px": 57
+     },
+     {
+      "value": 70,
+      "px": 20
+     }
+    ]
+   },
+   "series": [],
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "Pn3m",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       241,
+       1
+      ],
+      [
+       279,
+       1
+      ],
+      [
+       282,
+       20
+      ],
+      [
+       288,
+       57
+      ],
+      [
+       294,
+       95
+      ],
+      [
+       305,
+       136
+      ],
+      [
+       316,
+       150
+      ],
+      [
+       329,
+       170
+      ],
+      [
+       348,
+       188
+      ],
+      [
+       387,
+       194
+      ],
+      [
+       409,
+       198
+      ],
+      [
+       440,
+       204
+      ],
+      [
+       241,
+       204
+      ],
+      [
+       241,
+       100
+      ]
+     ],
+     "note": "Light grey shaded region defined as Pn3m in the caption."
+    }
+   ],
+   "marks": [
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      262,
+      20
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      270,
+      20
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      302,
+      20
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      343,
+      20
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      262,
+      57
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      270,
+      57
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      302,
+      57
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      343,
+      57
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      424,
+      57
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      262,
+      133
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      270,
+      133
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      302,
+      133
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      302,
+      129
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      343,
+      133
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      424,
+      133
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      262,
+      189
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      270,
+      189
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      302,
+      189
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      343,
+      189
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      343,
+      186
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      424,
+      189
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      424,
+      186
+     ]
+    }
+   ],
+   "quality": "good",
+   "note": "Shares y-axis title and numeric labels with panel A; tick marks are drawn on both panels. X-axis concentration corresponds to molar ratio R (0.00 to 0.20). Tested compositions are at R = 0.00, 0.01, 0.05, 0.10, 0.20 and T = 25, 40, 60, 70 °C (no marker at R = 0.20, T = 70 °C where label B sits). At coexistence points (0.05, 40 °C), (0.10, 25 °C), and (0.20, 25 °C), both a filled circle (Pn3m) on the temperature line and an open circle shifted ~3.5 px upward for visibility (H2) are drawn. Printed lattice parameters a (Å): (0.01, 70)=76; (0.05, 70)=59; (0.01, 60)=81; (0.05, 60)=62; (0.05, 40)=91/64; (0.10, 25)=96/65; (0.20, 25)=trace/64."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "pone.0000479.g006.jpg",
+  "size": [
+   446,
+   241
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

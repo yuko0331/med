@@ -1,0 +1,165 @@
+{
+ "study_id": "AXI548KM",
+ "formulations": [
+  {
+   "label": "Monoolein vesicles (before loading)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 4.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "poloxamer 407",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 95.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Unloaded nonautoclaved dispersion prepared with 5% total amphiphile (monoolein GMOrphic-80 + poloxamer 407) in purified water, where poloxamer 407 is 12% of total amphiphile (0.6 wt%) and monoolein is 88% of total amphiphile (4.4 wt%), with purified water as the 95.0 wt% remainder. Percentages are taken as % w/w (equivalent to % w/v assuming an aqueous dispersion density of 1.00 g/mL)."
+  },
+  {
+   "label": "Monoolein cubic particles (before loading)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 4.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "poloxamer 407",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 95.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Unloaded dispersion homogenized and autoclaved at 121°C for 15 min (plus 5 min equilibration) to convert vesicles into cubic nanoparticles (cubosomes). Composition is 5% total amphiphile (88% monoolein = 4.4 wt%; 12% poloxamer 407 = 0.6 wt%) and 95.0 wt% purified water as remainder, taking percentages as % w/w (equivalent to % w/v at 1.00 g/mL dispersion density)."
+  },
+  {
+   "label": "Monoolein vesicles",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 4.23,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "poloxamer 407",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.58,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 91.39,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "methanol",
+     "canonical": "other:methanol",
+     "class": "solvent",
+     "wt_pct": 3.76,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "5,10,15,20-tetrakis (4-hydroxyphenyl)-21H, 23H-porphine (porphyrin)",
+     "wt_pct": 0.05,
+     "raw": "500 µl of a porphyrin stock solution in methanol (10 mg/ml) to 10 ml of the monoolein dispersions",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "Prepared by adding 500 µL (0.5 mL) of 10 mg/mL porphyrin stock solution in methanol to 10 mL of nonautoclaved monoolein dispersion and shaking for 3 days at 25°C (no solvent removal step reported). Assuming density 1.00 g/mL for the 5% aqueous dispersion (10 mL = 10,000 mg: 440 mg GMO, 60 mg F127, 9,500 mg water) and standard methanol density 0.791 g/mL for the dilute methanolic stock solution (0.5 mL = 395.5 mg total: 5.0 mg porphyrin and 390.5 mg methanol), total mass is 10,395.5 mg; unloaded dispersion components are scaled by 10,000/10,395.5 = 0.961955."
+  },
+  {
+   "label": "Monoolein cubic particles",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 4.23,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "poloxamer 407",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.58,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 91.39,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "methanol",
+     "canonical": "other:methanol",
+     "class": "solvent",
+     "wt_pct": 3.76,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "5,10,15,20-tetrakis (4-hydroxyphenyl)-21H, 23H-porphine (porphyrin)",
+     "wt_pct": 0.05,
+     "raw": "500 µl of a porphyrin stock solution in methanol (10 mg/ml) to 10 ml of the monoolein dispersions",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "Prepared by adding 500 µL (0.5 mL) of 10 mg/mL porphyrin stock solution in methanol to 10 mL of autoclaved monoolein cubic dispersion and shaking for 3 days at 25°C (no solvent removal step reported). Assuming density 1.00 g/mL for the 5% aqueous dispersion (10 mL = 10,000 mg: 440 mg GMO, 60 mg F127, 9,500 mg water) and standard methanol density 0.791 g/mL for the dilute methanolic stock solution (0.5 mL = 395.5 mg total: 5.0 mg porphyrin and 390.5 mg methanol), total mass is 10,395.5 mg; unloaded dispersion components are scaled by 10,000/10,395.5 = 0.961955."
+  }
+ ],
+ "doses": [],
+ "flags": [
+  "Methanol retention in loaded dispersions: Porphyrin was loaded by adding 500 µL of a 10 mg/mL methanolic stock solution to 10 mL of aqueous dispersion and shaking for 3 days at 25°C without any reported evaporation or purification step; methanol (3.76 wt%, assuming 0.791 g/mL stock density) is therefore included in the tested dispersion. If methanol had been completely evaporated (not stated), compositions would be 4.40 wt% GMO, 0.60 wt% F127, 94.95 wt% water, and 0.05 wt% porphyrin.",
+  "Concentration basis of unloaded dispersion: '5% amphiphile concentration' and '12% poloxamer (related to the total amphiphile amount)' do not explicitly state w/w in the text, though gravimetric (% w/w) preparation is standard for molten monoolein/poloxamer dispersions and matches % w/v at an assumed aqueous dispersion density of 1.00 g/mL.",
+  "Monoolein grade: Text lists 'GMOrphic-801' (OCR artifact for GMOrphic-80®), mapped to canonical GMO.",
+  "No release doses reported: All transfer curves (Figs 3–6) are already reported as % transferred (NON_PERCENT_SERIES is empty), and the article does not state the exact volume or mass of loaded donor dispersion added to the 600 µL acceptor MLV suspension ('different amounts of the loaded donor monoolein dispersions' to achieve 1:25 and 1:100 donor:acceptor lipid molar ratios; post-wash MLV lipid recovery is also unstated)."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

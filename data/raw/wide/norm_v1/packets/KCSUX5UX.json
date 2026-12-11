@@ -1,0 +1,584 @@
+{
+ "study_id": "KCSUX5UX",
+ "drug": {
+  "name": "propranolol",
+  "loading_raw": "2, 5, 10, 15, or 20 wt.% PHCl",
+  "salt_form": "hydrochloride"
+ },
+ "comp_unit": "wt.% for PHCl; separate lipid:water and lipid:DO weight ratios are recorded in extra",
+ "FORMULATIONS": [
+  {
+   "label": "MO",
+   "comp": {
+    "PHCl": 0,
+    "MO": 65,
+    "water": 35
+   },
+   "extra": {
+    "MO:water": "65:35"
+   },
+   "drug_loaded": false,
+   "note": "Blank; pH 5.5.",
+   "comp_sources": {
+    "codex": {
+     "PHCl": 0
+    },
+    "agy": {
+     "MO": 65,
+     "water": 35,
+     "PHCl": 0
+    }
+   }
+  },
+  {
+   "label": "MO2",
+   "comp": {
+    "PHCl": 2
+   },
+   "extra": {
+    "MO:water": "65:35"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.5."
+  },
+  {
+   "label": "MO5",
+   "comp": {
+    "PHCl": 5
+   },
+   "extra": {
+    "MO:water": "65:35"
+   },
+   "drug_loaded": true,
+   "note": "Rejected: phase separation."
+  },
+  {
+   "label": "MO10",
+   "comp": {
+    "PHCl": 10
+   },
+   "extra": {
+    "MO:water": "65:35"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.7."
+  },
+  {
+   "label": "MO15",
+   "comp": {
+    "PHCl": 15
+   },
+   "extra": {
+    "MO:water": "65:35"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.8."
+  },
+  {
+   "label": "MO20",
+   "comp": {
+    "PHCl": 20
+   },
+   "extra": {
+    "MO:water": "65:35"
+   },
+   "drug_loaded": true,
+   "note": "Rejected: incompletely solubilized PHCl."
+  },
+  {
+   "label": "MOD1",
+   "comp": {
+    "PHCl": 0
+   },
+   "extra": {
+    "MO:water": "65:35",
+    "MO:DO": "92:8"
+   },
+   "drug_loaded": false,
+   "note": "Blank; pH 5.2."
+  },
+  {
+   "label": "MO2D1",
+   "comp": {
+    "PHCl": 2
+   },
+   "extra": {
+    "MO:water": "65:35",
+    "MO:DO": "92:8"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.3."
+  },
+  {
+   "label": "MO5D1",
+   "comp": {
+    "PHCl": 5
+   },
+   "extra": {
+    "MO:water": "65:35",
+    "MO:DO": "92:8"
+   },
+   "drug_loaded": true,
+   "note": "Rejected: phase separation."
+  },
+  {
+   "label": "MO10D1",
+   "comp": {
+    "PHCl": 10
+   },
+   "extra": {
+    "MO:water": "65:35",
+    "MO:DO": "92:8"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.5."
+  },
+  {
+   "label": "MO15D1",
+   "comp": {
+    "PHCl": 15
+   },
+   "extra": {
+    "MO:water": "65:35",
+    "MO:DO": "92:8"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.6."
+  },
+  {
+   "label": "MO20D1",
+   "comp": {
+    "PHCl": 20
+   },
+   "extra": {
+    "MO:water": "65:35",
+    "MO:DO": "92:8"
+   },
+   "drug_loaded": true,
+   "note": "Rejected: incompletely solubilized PHCl."
+  },
+  {
+   "label": "MOD2",
+   "comp": {
+    "PHCl": 0
+   },
+   "extra": {
+    "MO:water": "65:35",
+    "MO:DO": "88:12"
+   },
+   "drug_loaded": false,
+   "note": "Blank; pH 5.1."
+  },
+  {
+   "label": "MO2D2",
+   "comp": {
+    "PHCl": 2
+   },
+   "extra": {
+    "MO:water": "65:35",
+    "MO:DO": "88:12"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.2."
+  },
+  {
+   "label": "MO5D2",
+   "comp": {
+    "PHCl": 5
+   },
+   "extra": {
+    "MO:water": "65:35",
+    "MO:DO": "88:12"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.3."
+  },
+  {
+   "label": "MO10D2",
+   "comp": {
+    "PHCl": 10
+   },
+   "extra": {
+    "MO:water": "65:35",
+    "MO:DO": "88:12"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.5."
+  },
+  {
+   "label": "MO15D2",
+   "comp": {
+    "PHCl": 15
+   },
+   "extra": {
+    "MO:water": "65:35",
+    "MO:DO": "88:12"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.6."
+  },
+  {
+   "label": "MO20D2",
+   "comp": {
+    "PHCl": 20
+   },
+   "extra": {
+    "MO:water": "65:35",
+    "MO:DO": "88:12"
+   },
+   "drug_loaded": true,
+   "note": "Rejected: incompletely solubilized PHCl."
+  },
+  {
+   "label": "PHY",
+   "comp": {
+    "PHCl": 0,
+    "PHY": 73,
+    "water": 27
+   },
+   "extra": {
+    "PHY:water": "73:27"
+   },
+   "drug_loaded": false,
+   "note": "Blank; pH 5.6.",
+   "comp_sources": {
+    "codex": {
+     "PHCl": 0
+    },
+    "agy": {
+     "PHY": 73,
+     "water": 27,
+     "PHCl": 0
+    }
+   }
+  },
+  {
+   "label": "PHY2",
+   "comp": {
+    "PHCl": 2
+   },
+   "extra": {
+    "PHY:water": "73:27"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.6."
+  },
+  {
+   "label": "PHY5",
+   "comp": {
+    "PHCl": 5
+   },
+   "extra": {
+    "PHY:water": "73:27"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.7."
+  },
+  {
+   "label": "PHY10",
+   "comp": {
+    "PHCl": 10
+   },
+   "extra": {
+    "PHY:water": "73:27"
+   },
+   "drug_loaded": true,
+   "note": "Rejected: phase separation."
+  },
+  {
+   "label": "PHY15",
+   "comp": {
+    "PHCl": 15
+   },
+   "extra": {
+    "PHY:water": "73:27"
+   },
+   "drug_loaded": true,
+   "note": "Rejected: phase separation."
+  },
+  {
+   "label": "PHY20",
+   "comp": {
+    "PHCl": 20
+   },
+   "extra": {
+    "PHY:water": "73:27"
+   },
+   "drug_loaded": true,
+   "note": "Rejected: incompletely solubilized PHCl."
+  },
+  {
+   "label": "PHYD1",
+   "comp": {
+    "PHCl": 0
+   },
+   "extra": {
+    "PHY:water": "73:27",
+    "PHY:DO": "92:8"
+   },
+   "drug_loaded": false,
+   "note": "Blank; pH 5.4."
+  },
+  {
+   "label": "PHY2D1",
+   "comp": {
+    "PHCl": 2
+   },
+   "extra": {
+    "PHY:water": "73:27",
+    "PHY:DO": "92:8"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.5."
+  },
+  {
+   "label": "PHY5D1",
+   "comp": {
+    "PHCl": 5
+   },
+   "extra": {
+    "PHY:water": "73:27",
+    "PHY:DO": "92:8"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.6."
+  },
+  {
+   "label": "PHY10D1",
+   "comp": {
+    "PHCl": 10
+   },
+   "extra": {
+    "PHY:water": "73:27",
+    "PHY:DO": "92:8"
+   },
+   "drug_loaded": true,
+   "note": "Rejected: phase separation."
+  },
+  {
+   "label": "PHY15D1",
+   "comp": {
+    "PHCl": 15
+   },
+   "extra": {
+    "PHY:water": "73:27",
+    "PHY:DO": "92:8"
+   },
+   "drug_loaded": true,
+   "note": "Rejected: phase separation."
+  },
+  {
+   "label": "PHY20D1",
+   "comp": {
+    "PHCl": 20
+   },
+   "extra": {
+    "PHY:water": "73:27",
+    "PHY:DO": "92:8"
+   },
+   "drug_loaded": true,
+   "note": "Rejected: incompletely solubilized PHCl."
+  },
+  {
+   "label": "PHYD2",
+   "comp": {
+    "PHCl": 0
+   },
+   "extra": {
+    "PHY:water": "73:27",
+    "PHY:DO": "88:12"
+   },
+   "drug_loaded": false,
+   "note": "Blank; pH 5.2."
+  },
+  {
+   "label": "PHY2D2",
+   "comp": {
+    "PHCl": 2
+   },
+   "extra": {
+    "PHY:water": "73:27",
+    "PHY:DO": "88:12"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.4."
+  },
+  {
+   "label": "PHY5D2",
+   "comp": {
+    "PHCl": 5
+   },
+   "extra": {
+    "PHY:water": "73:27",
+    "PHY:DO": "88:12"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.5."
+  },
+  {
+   "label": "PHY10D2",
+   "comp": {
+    "PHCl": 10
+   },
+   "extra": {
+    "PHY:water": "73:27",
+    "PHY:DO": "88:12"
+   },
+   "drug_loaded": true,
+   "note": "Rejected: phase separation."
+  },
+  {
+   "label": "PHY15D2",
+   "comp": {
+    "PHCl": 15
+   },
+   "extra": {
+    "PHY:water": "73:27",
+    "PHY:DO": "88:12"
+   },
+   "drug_loaded": true,
+   "note": "Rejected: phase separation."
+  },
+  {
+   "label": "PHY20D2",
+   "comp": {
+    "PHCl": 20
+   },
+   "extra": {
+    "PHY:water": "73:27",
+    "PHY:DO": "88:12"
+   },
+   "drug_loaded": true,
+   "note": "Rejected: incompletely solubilized PHCl."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "PHCl dissolution from pre-equilibrated bulk formulations",
+   "labels": [
+    "MO2",
+    "MO10",
+    "MO15",
+    "MO2D1",
+    "MO10D1",
+    "MO15D1",
+    "MO2D2",
+    "MO5D2",
+    "MO10D2",
+    "MO15D2",
+    "PHY2",
+    "PHY5",
+    "PHY2D1",
+    "PHY5D1",
+    "PHY2D2",
+    "PHY5D2"
+   ],
+   "sample": "Bulk formulation on Teflon support, surface area 63.6 mm2 and height 2 mm",
+   "medium": "deionized water",
+   "volume_ml": 900,
+   "apparatus": "USP_paddle",
+   "figure": "Figs 5a–b, 6a–b, 8a–b"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": [
+  {
+   "test": "PHCl dissolution from pre-equilibrated bulk formulations",
+   "label": "MO10",
+   "unit": "other",
+   "n_points": 11,
+   "max_value": 0.87
+  },
+  {
+   "test": "PHCl dissolution from pre-equilibrated bulk formulations",
+   "label": "MO15",
+   "unit": "other",
+   "n_points": 11,
+   "max_value": 1.07
+  },
+  {
+   "test": "PHCl dissolution from pre-equilibrated bulk formulations",
+   "label": "MO10D1",
+   "unit": "other",
+   "n_points": 11,
+   "max_value": 2.145
+  },
+  {
+   "test": "PHCl dissolution from pre-equilibrated bulk formulations",
+   "label": "MO15D1",
+   "unit": "other",
+   "n_points": 11,
+   "max_value": 2.42
+  },
+  {
+   "test": "PHCl dissolution from pre-equilibrated bulk formulations",
+   "label": "MO10D2",
+   "unit": "other",
+   "n_points": 11,
+   "max_value": 3.19
+  },
+  {
+   "test": "PHCl dissolution from pre-equilibrated bulk formulations",
+   "label": "MO2",
+   "unit": "other",
+   "n_points": 11,
+   "max_value": 5.76
+  },
+  {
+   "test": "PHCl dissolution from pre-equilibrated bulk formulations",
+   "label": "MO2D2",
+   "unit": "other",
+   "n_points": 11,
+   "max_value": 12.48
+  },
+  {
+   "test": "PHCl dissolution from pre-equilibrated bulk formulations",
+   "label": "MO2D1",
+   "unit": "other",
+   "n_points": 11,
+   "max_value": 11.83
+  },
+  {
+   "test": "PHCl dissolution from pre-equilibrated bulk formulations",
+   "label": "PHY2",
+   "unit": "other",
+   "n_points": 11,
+   "max_value": 13.425
+  },
+  {
+   "test": "PHCl dissolution from pre-equilibrated bulk formulations",
+   "label": "PHY5",
+   "unit": "other",
+   "n_points": 11,
+   "max_value": 11.595
+  },
+  {
+   "test": "PHCl dissolution from pre-equilibrated bulk formulations",
+   "label": "PHY5D2",
+   "unit": "other",
+   "n_points": 11,
+   "max_value": 11.395
+  },
+  {
+   "test": "PHCl dissolution from pre-equilibrated bulk formulations",
+   "label": "PHY5D1",
+   "unit": "other",
+   "n_points": 11,
+   "max_value": 14.31
+  },
+  {
+   "test": "PHCl dissolution from pre-equilibrated bulk formulations",
+   "label": "PHY2D1",
+   "unit": "other",
+   "n_points": 11,
+   "max_value": 14.4
+  },
+  {
+   "test": "PHCl dissolution from pre-equilibrated bulk formulations",
+   "label": "PHY2D2",
+   "unit": "other",
+   "n_points": 11,
+   "max_value": 13.65
+  }
+ ]
+}

@@ -1,0 +1,960 @@
+{
+ "task_id": "32521610_fig3",
+ "image_size": [
+  730,
+  1210
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    89,
+    18,
+    708,
+    464
+   ],
+   "x_axis": {
+    "title": "Time (min)",
+    "unit": "min",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 89
+     },
+     {
+      "value": 1500,
+      "px": 398.5
+     },
+     {
+      "value": 3000,
+      "px": 708
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Vancomycin released (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 464.3
+     },
+     {
+      "value": 60,
+      "px": 196.7
+     },
+     {
+      "value": 100,
+      "px": 18.3
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "Hexagonal phase without the polyglycerol ester",
+     "label": null,
+     "style": "Filled black circles joined by a solid black line.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        89,
+        464.3
+       ]
+      },
+      {
+       "x": 5,
+       "y": 0.2,
+       "y_err": null,
+       "px": [
+        90,
+        463.6
+       ]
+      },
+      {
+       "x": 10,
+       "y": 0.2,
+       "y_err": null,
+       "px": [
+        91,
+        463.2
+       ]
+      },
+      {
+       "x": 30,
+       "y": 0.3,
+       "y_err": null,
+       "px": [
+        95.2,
+        462.8
+       ]
+      },
+      {
+       "x": 60,
+       "y": 0.4,
+       "y_err": null,
+       "px": [
+        101.4,
+        462.4
+       ]
+      },
+      {
+       "x": 120,
+       "y": 0.7,
+       "y_err": null,
+       "px": [
+        113.8,
+        461.2
+       ]
+      },
+      {
+       "x": 180,
+       "y": 1.0,
+       "y_err": null,
+       "px": [
+        126.2,
+        459.8
+       ]
+      },
+      {
+       "x": 360,
+       "y": 1.4,
+       "y_err": 0.5,
+       "px": [
+        163.3,
+        458
+       ]
+      },
+      {
+       "x": 600,
+       "y": 2.0,
+       "y_err": 0.8,
+       "px": [
+        212.8,
+        455.3
+       ]
+      },
+      {
+       "x": 1440,
+       "y": 2.8,
+       "y_err": 0.4,
+       "px": [
+        386.1,
+        451.8
+       ]
+      },
+      {
+       "x": 2880,
+       "y": 4.0,
+       "y_err": 0.7,
+       "px": [
+        683.2,
+        446.3
+       ]
+      }
+     ],
+     "note": "The earliest circles merge with one another and the horizontal axis. Their centers are approximate. Small error caps are distinguishable from 360 min onward."
+    },
+    {
+     "legend": "Liquid crystalline phases with the polyglycerol ester, 20% w/w",
+     "label": "PE20",
+     "style": "Open circles joined by a solid black line, with capped vertical error bars.",
+     "points": [
+      {
+       "x": 0,
+       "y": 3.7,
+       "y_err": null,
+       "px": [
+        89,
+        447.7
+       ]
+      },
+      {
+       "x": 5,
+       "y": 4.3,
+       "y_err": null,
+       "px": [
+        90,
+        445.2
+       ]
+      },
+      {
+       "x": 10,
+       "y": 3.8,
+       "y_err": null,
+       "px": [
+        91.1,
+        447.4
+       ]
+      },
+      {
+       "x": 30,
+       "y": 5.5,
+       "y_err": 2.5,
+       "px": [
+        95.2,
+        439.8
+       ]
+      },
+      {
+       "x": 60,
+       "y": 6.0,
+       "y_err": 3.3,
+       "px": [
+        101.4,
+        437.7
+       ]
+      },
+      {
+       "x": 120,
+       "y": 8.7,
+       "y_err": 3.7,
+       "px": [
+        113.8,
+        425.6
+       ]
+      },
+      {
+       "x": 180,
+       "y": 10.4,
+       "y_err": 4.1,
+       "px": [
+        126.2,
+        418
+       ]
+      },
+      {
+       "x": 360,
+       "y": 16.0,
+       "y_err": 4.5,
+       "px": [
+        163.3,
+        393
+       ]
+      },
+      {
+       "x": 600,
+       "y": 20.5,
+       "y_err": 4.9,
+       "px": [
+        212.8,
+        373
+       ]
+      },
+      {
+       "x": 1440,
+       "y": 25.2,
+       "y_err": 5.0,
+       "px": [
+        386.1,
+        352
+       ]
+      },
+      {
+       "x": 2880,
+       "y": 29.8,
+       "y_err": 3.2,
+       "px": [
+        683.2,
+        331.3
+       ]
+      }
+     ],
+     "note": "The 0–10 min centers are estimates from overlapping symbols, using panel B to distinguish the open circles. Their individual error caps cannot be resolved."
+    },
+    {
+     "legend": "Liquid crystalline phases with the polyglycerol ester, 25% w/w",
+     "label": "PE25",
+     "style": "Filled black downward-pointing triangles joined by a solid black line, with capped vertical error bars.",
+     "points": [
+      {
+       "x": 5,
+       "y": 2.9,
+       "y_err": 1.4,
+       "px": [
+        90,
+        451.5
+       ]
+      },
+      {
+       "x": 10,
+       "y": 3.8,
+       "y_err": null,
+       "px": [
+        91.1,
+        447.3
+       ]
+      },
+      {
+       "x": 30,
+       "y": 6.4,
+       "y_err": 3.0,
+       "px": [
+        95.2,
+        435.7
+       ]
+      },
+      {
+       "x": 60,
+       "y": 9.9,
+       "y_err": 4.5,
+       "px": [
+        101.4,
+        420
+       ]
+      },
+      {
+       "x": 120,
+       "y": 13.9,
+       "y_err": 5.5,
+       "px": [
+        113.8,
+        402.2
+       ]
+      },
+      {
+       "x": 180,
+       "y": 15.9,
+       "y_err": 6.0,
+       "px": [
+        126.2,
+        393.6
+       ]
+      },
+      {
+       "x": 360,
+       "y": 27.0,
+       "y_err": 9.0,
+       "px": [
+        163.3,
+        343.7
+       ]
+      },
+      {
+       "x": 600,
+       "y": 36.4,
+       "y_err": 10.3,
+       "px": [
+        212.8,
+        302.1
+       ]
+      },
+      {
+       "x": 1440,
+       "y": 42.3,
+       "y_err": 10.2,
+       "px": [
+        386.1,
+        275.8
+       ]
+      },
+      {
+       "x": 2880,
+       "y": 38.9,
+       "y_err": 8.2,
+       "px": [
+        683.2,
+        290.9
+       ]
+      }
+     ],
+     "note": "The 5 and 10 min triangles overlap other symbols. Their centers and the 5 min error estimate are uncertain. A separate zero-time triangle cannot be distinguished."
+    },
+    {
+     "legend": "Liquid crystalline phases with the polyglycerol ester, 30% w/w",
+     "label": "PE30",
+     "style": "Open upward-pointing triangles joined by a solid black line, with capped vertical error bars.",
+     "points": [
+      {
+       "x": 5,
+       "y": 3.3,
+       "y_err": 1.4,
+       "px": [
+        90,
+        449.5
+       ]
+      },
+      {
+       "x": 10,
+       "y": 5.5,
+       "y_err": 1.9,
+       "px": [
+        91.1,
+        439.7
+       ]
+      },
+      {
+       "x": 30,
+       "y": 11.1,
+       "y_err": 0.4,
+       "px": [
+        95.2,
+        414.6
+       ]
+      },
+      {
+       "x": 60,
+       "y": 18.3,
+       "y_err": 1.0,
+       "px": [
+        101.4,
+        382.6
+       ]
+      },
+      {
+       "x": 120,
+       "y": 25.8,
+       "y_err": 2.2,
+       "px": [
+        113.8,
+        349.2
+       ]
+      },
+      {
+       "x": 180,
+       "y": 31.2,
+       "y_err": 4.4,
+       "px": [
+        126.2,
+        325
+       ]
+      },
+      {
+       "x": 360,
+       "y": 46.1,
+       "y_err": 4.0,
+       "px": [
+        163.3,
+        258.6
+       ]
+      },
+      {
+       "x": 600,
+       "y": 56.7,
+       "y_err": 3.0,
+       "px": [
+        212.8,
+        211.3
+       ]
+      },
+      {
+       "x": 1440,
+       "y": 65.6,
+       "y_err": 5.9,
+       "px": [
+        386.1,
+        171.6
+       ]
+      },
+      {
+       "x": 2880,
+       "y": 63.2,
+       "y_err": 11.8,
+       "px": [
+        683.2,
+        182.6
+       ]
+      }
+     ],
+     "note": "The 5 and 10 min markers and caps overlap near the vertical axis. Their readings are approximate. A separate zero-time triangle cannot be distinguished."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "The 0, 5 and 10 min positions span only about two original-image pixels. The sampling times and the wider spacing in panel B help identify the early markers."
+  },
+  {
+   "panel": "B",
+   "kind": "release",
+   "plot_bbox_px": [
+    90,
+    647,
+    706,
+    1091
+   ],
+   "x_axis": {
+    "title": "Time¹⁄² (min¹⁄²)",
+    "unit": "sqrt_min",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 90
+     },
+     {
+      "value": 30,
+      "px": 398
+     },
+     {
+      "value": 60,
+      "px": 706
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Vancomycin released (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1091.2
+     },
+     {
+      "value": 60,
+      "px": 824.6
+     },
+     {
+      "value": 100,
+      "px": 646.8
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "Hexagonal phase without the polyglycerol ester",
+     "label": null,
+     "style": "Filled black circles joined by a solid black line.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        90,
+        1091.2
+       ]
+      },
+      {
+       "x": 2.24,
+       "y": 0.1,
+       "y_err": null,
+       "px": [
+        113,
+        1090.8
+       ]
+      },
+      {
+       "x": 3.16,
+       "y": 0.1,
+       "y_err": null,
+       "px": [
+        122.5,
+        1090.7
+       ]
+      },
+      {
+       "x": 5.48,
+       "y": 0.2,
+       "y_err": null,
+       "px": [
+        146.3,
+        1090.4
+       ]
+      },
+      {
+       "x": 7.75,
+       "y": 0.2,
+       "y_err": null,
+       "px": [
+        169.6,
+        1090.1
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 0.3,
+       "y_err": null,
+       "px": [
+        202.5,
+        1089.7
+       ]
+      },
+      {
+       "x": 13.42,
+       "y": 0.5,
+       "y_err": 0.2,
+       "px": [
+        227.8,
+        1089
+       ]
+      },
+      {
+       "x": 18.97,
+       "y": 0.7,
+       "y_err": 0.2,
+       "px": [
+        284.9,
+        1088
+       ]
+      },
+      {
+       "x": 24.49,
+       "y": 1.0,
+       "y_err": 0.5,
+       "px": [
+        341.5,
+        1086.8
+       ]
+      },
+      {
+       "x": 37.95,
+       "y": 1.4,
+       "y_err": 0.2,
+       "px": [
+        479.6,
+        1085
+       ]
+      },
+      {
+       "x": 53.67,
+       "y": 2.0,
+       "y_err": 0.4,
+       "px": [
+        641.2,
+        1082.3
+       ]
+      }
+     ],
+     "note": "The early circles lie on the horizontal axis. Later error caps project only slightly beyond the circles. The final point reads about 2.0% in this panel and about 4.0% in panel A."
+    },
+    {
+     "legend": "Liquid crystalline phases with the polyglycerol ester, 20% w/w",
+     "label": "PE20",
+     "style": "Open circles joined by a solid black line, with capped vertical error bars.",
+     "points": [
+      {
+       "x": 0,
+       "y": 3.7,
+       "y_err": null,
+       "px": [
+        90,
+        1074.6
+       ]
+      },
+      {
+       "x": 2.24,
+       "y": 4.4,
+       "y_err": null,
+       "px": [
+        113,
+        1071.8
+       ]
+      },
+      {
+       "x": 3.16,
+       "y": 4.0,
+       "y_err": null,
+       "px": [
+        122.5,
+        1073.4
+       ]
+      },
+      {
+       "x": 5.48,
+       "y": 5.5,
+       "y_err": 2.5,
+       "px": [
+        146.3,
+        1066.6
+       ]
+      },
+      {
+       "x": 7.75,
+       "y": 6.0,
+       "y_err": 3.3,
+       "px": [
+        169.6,
+        1064.4
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 8.6,
+       "y_err": 3.7,
+       "px": [
+        202.5,
+        1053
+       ]
+      },
+      {
+       "x": 13.42,
+       "y": 10.4,
+       "y_err": 4.1,
+       "px": [
+        227.8,
+        1045.1
+       ]
+      },
+      {
+       "x": 18.97,
+       "y": 15.9,
+       "y_err": 4.6,
+       "px": [
+        284.9,
+        1020.4
+       ]
+      },
+      {
+       "x": 24.49,
+       "y": 20.5,
+       "y_err": 4.9,
+       "px": [
+        341.5,
+        1000.1
+       ]
+      },
+      {
+       "x": 37.95,
+       "y": 25.2,
+       "y_err": 5.0,
+       "px": [
+        479.6,
+        979.4
+       ]
+      },
+      {
+       "x": 53.67,
+       "y": 29.7,
+       "y_err": 3.2,
+       "px": [
+        641.2,
+        959
+       ]
+      }
+     ],
+     "note": "An open circle is visible on the vertical axis at about 3.7%. At 2.24 and 3.16 sqrt_min, triangles and caps overlap the circles, especially the latter center."
+    },
+    {
+     "legend": "Liquid crystalline phases with the polyglycerol ester, 25% w/w",
+     "label": "PE25",
+     "style": "Filled black downward-pointing triangles joined by a solid black line, with capped vertical error bars.",
+     "points": [
+      {
+       "x": 2.24,
+       "y": 2.7,
+       "y_err": 1.4,
+       "px": [
+        113,
+        1079
+       ]
+      },
+      {
+       "x": 3.16,
+       "y": 3.7,
+       "y_err": null,
+       "px": [
+        122.5,
+        1074.8
+       ]
+      },
+      {
+       "x": 5.48,
+       "y": 6.3,
+       "y_err": 3.0,
+       "px": [
+        146.3,
+        1063.3
+       ]
+      },
+      {
+       "x": 7.75,
+       "y": 9.9,
+       "y_err": 4.5,
+       "px": [
+        169.6,
+        1047
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 13.9,
+       "y_err": 5.5,
+       "px": [
+        202.5,
+        1029.5
+       ]
+      },
+      {
+       "x": 13.42,
+       "y": 15.9,
+       "y_err": 5.9,
+       "px": [
+        227.8,
+        1020.7
+       ]
+      },
+      {
+       "x": 18.97,
+       "y": 27.0,
+       "y_err": 9.0,
+       "px": [
+        284.9,
+        971.3
+       ]
+      },
+      {
+       "x": 24.49,
+       "y": 36.3,
+       "y_err": 10.3,
+       "px": [
+        341.5,
+        929.9
+       ]
+      },
+      {
+       "x": 37.95,
+       "y": 42.1,
+       "y_err": 10.2,
+       "px": [
+        479.6,
+        904
+       ]
+      },
+      {
+       "x": 53.67,
+       "y": 38.8,
+       "y_err": 8.2,
+       "px": [
+        641.2,
+        918.6
+       ]
+      }
+     ],
+     "note": "The first two triangles overlap other markers. The first error estimate is approximate, and the second pair of caps cannot be assigned reliably."
+    },
+    {
+     "legend": "Liquid crystalline phases with the polyglycerol ester, 30% w/w",
+     "label": "PE30",
+     "style": "Open upward-pointing triangles joined by a solid black line, with capped vertical error bars.",
+     "points": [
+      {
+       "x": 2.24,
+       "y": 3.2,
+       "y_err": 1.4,
+       "px": [
+        113,
+        1076.8
+       ]
+      },
+      {
+       "x": 3.16,
+       "y": 5.5,
+       "y_err": 1.9,
+       "px": [
+        122.5,
+        1066.8
+       ]
+      },
+      {
+       "x": 5.48,
+       "y": 11.1,
+       "y_err": 0.4,
+       "px": [
+        146.3,
+        1041.8
+       ]
+      },
+      {
+       "x": 7.75,
+       "y": 18.3,
+       "y_err": 1.0,
+       "px": [
+        169.6,
+        1009.8
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 25.7,
+       "y_err": 2.2,
+       "px": [
+        202.5,
+        976.8
+       ]
+      },
+      {
+       "x": 13.42,
+       "y": 31.2,
+       "y_err": 4.4,
+       "px": [
+        227.8,
+        952.5
+       ]
+      },
+      {
+       "x": 18.97,
+       "y": 46.0,
+       "y_err": 4.0,
+       "px": [
+        284.9,
+        886.6
+       ]
+      },
+      {
+       "x": 24.49,
+       "y": 56.6,
+       "y_err": 3.0,
+       "px": [
+        341.5,
+        839.5
+       ]
+      },
+      {
+       "x": 37.95,
+       "y": 65.5,
+       "y_err": 5.9,
+       "px": [
+        479.6,
+        800
+       ]
+      },
+      {
+       "x": 53.67,
+       "y": 63.1,
+       "y_err": 11.8,
+       "px": [
+        641.2,
+        810.8
+       ]
+      }
+     ],
+     "note": "The first two triangles overlap other series; their error-cap assignments are approximate."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "The horizontal axis is linear in square-root minutes. The plotted positions match the square roots of the reported sampling times. Overlap mainly affects the first two positive sampling times."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "Both panels depict release test I. They should not be counted as independent experiments.",
+  "The filled-circle control has different plotted release values in the two panels. The readings are retained separately."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "pharmaceutics-12-00521-g003.jpg",
+  "size": [
+   730,
+   1210
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

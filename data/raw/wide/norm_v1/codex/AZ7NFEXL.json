@@ -1,0 +1,1355 @@
+{
+ "study_id": "AZ7NFEXL",
+ "formulations": [
+  {
+   "label": "V2",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 68.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": 1.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS at pH 7.4",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 13.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "D-glucose",
+     "wt_pct": 17.0,
+     "raw": "170 mg non-radiolabelled glucose per gram of matrix",
+     "how": "loading_converted"
+    },
+    {
+     "name": "14C-glucose",
+     "wt_pct": 0.0,
+     "raw": "approximately 10 µCi (10 ng) 14C-glucose per gram of matrix",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "脂质混合物占基质的70%，其中HD占2%。含糖水相占30%，扣除两种葡萄糖后得到PBS。按文中质量计算，示踪剂约占0.000001 wt%。"
+  },
+  {
+   "label": "H2",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 59.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": 10.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS at pH 7.4",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 13.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "D-glucose",
+     "wt_pct": 17.0,
+     "raw": "170 mg non-radiolabelled glucose per gram of matrix",
+     "how": "loading_converted"
+    },
+    {
+     "name": "14C-glucose",
+     "wt_pct": 0.0,
+     "raw": "approximately 10 µCi (10 ng) 14C-glucose per gram of matrix",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "脂质混合物占基质的70%，其中HD占15%。PBS为30%含糖水相扣除两种葡萄糖后的余量。示踪剂约占0.000001 wt%。"
+  },
+  {
+   "label": "I2",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 45.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": 24.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS at pH 7.4",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 13.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "D-glucose",
+     "wt_pct": 17.0,
+     "raw": "170 mg non-radiolabelled glucose per gram of matrix",
+     "how": "loading_converted"
+    },
+    {
+     "name": "14C-glucose",
+     "wt_pct": 0.0,
+     "raw": "approximately 10 µCi (10 ng) 14C-glucose per gram of matrix",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "脂质混合物占基质的70%，其中HD占35%。PBS为30%含糖水相扣除两种葡萄糖后的余量。示踪剂约占0.000001 wt%。"
+  },
+  {
+   "label": "L2",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 35.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": 35.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS at pH 7.4",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 13.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "D-glucose",
+     "wt_pct": 17.0,
+     "raw": "170 mg non-radiolabelled glucose per gram of matrix",
+     "how": "loading_converted"
+    },
+    {
+     "name": "14C-glucose",
+     "wt_pct": 0.0,
+     "raw": "approximately 10 µCi (10 ng) 14C-glucose per gram of matrix",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "预制反胶束体相。GMO与HD各占70%脂质混合物的一半。PBS为30%含糖水相扣除两种葡萄糖后的余量。示踪剂约占0.000001 wt%。"
+  },
+  {
+   "label": "GMO_HD0",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": 0.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "脂质原料全部为GMO。未报告平衡后SAXS体相的含水量。"
+  },
+  {
+   "label": "GMO_HD2",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为98∶2。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD4",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为96∶4。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD5",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为95∶5。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD15",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为85∶15。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD20",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为80∶20。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD25",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为75∶25。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD28",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为72∶28。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD32",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为68∶32。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD35",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为65∶35。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD37",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为63∶37。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD39",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为61∶39。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD40",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为60∶40。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD45",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为55∶45。平衡后体相含水量未知。"
+  },
+  {
+   "label": "Phytantriol_HD0",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": 0.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "脂质原料全部为phytantriol。平衡后体相含水量未知。"
+  },
+  {
+   "label": "Phytantriol_HD2",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "phytantriol与HD投料质量比为98∶2。平衡后体相含水量未知。"
+  },
+  {
+   "label": "Phytantriol_HD20",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "phytantriol与HD投料质量比为80∶20。平衡后体相含水量未知。"
+  },
+  {
+   "label": "Phytantriol_HD25",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "phytantriol与HD投料质量比为75∶25。平衡后体相含水量未知。"
+  },
+  {
+   "label": "Phytantriol_HD28",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "phytantriol与HD投料质量比为72∶28。平衡后体相含水量未知。"
+  },
+  {
+   "label": "Phytantriol_HD30",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "phytantriol与HD投料质量比为70∶30。平衡后体相含水量未知。"
+  },
+  {
+   "label": "Phytantriol_HD40",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HD",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "phytantriol与HD投料质量比为60∶40。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD0_EW",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "脂质原料全部为GMO。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD2_EW",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "hexadecane",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为98∶2。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD15_EW",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "hexadecane",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为85∶15。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD35_EW",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "hexadecane",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为65∶35。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD50_EW",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "hexadecane",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "GMO与HD投料质量比为50∶50。平衡后体相含水量未知。"
+  },
+  {
+   "label": "PHY_HD0_EW",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "脂质原料全部为phytantriol。平衡后体相含水量未知。"
+  },
+  {
+   "label": "PHY_HD2_EW",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "hexadecane",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "phytantriol与HD投料质量比为98∶2。平衡后体相含水量未知。"
+  },
+  {
+   "label": "PHY_HD25_EW",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "hexadecane",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "phytantriol与HD投料质量比为75∶25。平衡后体相含水量未知。"
+  },
+  {
+   "label": "PHY_HD28_EW",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "hexadecane",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "phytantriol与HD投料质量比为72∶28。平衡后体相含水量未知。"
+  },
+  {
+   "label": "GMO_HD2_PBS30",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 68.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "hexadecane",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": 1.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS pH 7.4",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 13.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "D-glucose",
+     "wt_pct": 17.0,
+     "raw": "170 mg per g matrix",
+     "how": "loading_converted"
+    },
+    {
+     "name": "14C-glucose",
+     "wt_pct": 0.0,
+     "raw": "approximately 10 µCi (10 ng) 14C-glucose per gram of matrix",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "对应V2。30%为含糖PBS溶液的总质量分数，扣除葡萄糖后PBS约占13%。示踪剂约占0.000001 wt%。"
+  },
+  {
+   "label": "GMO_HD15_PBS30",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 59.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "hexadecane",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": 10.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS pH 7.4",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 13.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "D-glucose",
+     "wt_pct": 17.0,
+     "raw": "170 mg per g matrix",
+     "how": "loading_converted"
+    },
+    {
+     "name": "14C-glucose",
+     "wt_pct": 0.0,
+     "raw": "approximately 10 µCi (10 ng) 14C-glucose per gram of matrix",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "对应H2。30%为含糖PBS溶液的总质量分数，扣除葡萄糖后PBS约占13%。示踪剂约占0.000001 wt%。"
+  },
+  {
+   "label": "GMO_HD35_PBS30",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 45.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "hexadecane",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": 24.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS pH 7.4",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 13.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "D-glucose",
+     "wt_pct": 17.0,
+     "raw": "170 mg per g matrix",
+     "how": "loading_converted"
+    },
+    {
+     "name": "14C-glucose",
+     "wt_pct": 0.0,
+     "raw": "approximately 10 µCi (10 ng) 14C-glucose per gram of matrix",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "对应I2。30%为含糖PBS溶液的总质量分数，扣除葡萄糖后PBS约占13%。示踪剂约占0.000001 wt%。"
+  },
+  {
+   "label": "GMO_HD50_PBS30",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 35.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "hexadecane",
+     "canonical": "other:hexadecane",
+     "class": "oil",
+     "wt_pct": 35.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS pH 7.4",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 13.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "D-glucose",
+     "wt_pct": 17.0,
+     "raw": "170 mg per g matrix",
+     "how": "loading_converted"
+    },
+    {
+     "name": "14C-glucose",
+     "wt_pct": 0.0,
+     "raw": "approximately 10 µCi (10 ng) 14C-glucose per gram of matrix",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "对应L2预制反胶束体相。30%为含糖PBS溶液的总质量分数，扣除葡萄糖后PBS约占13%。示踪剂约占0.000001 wt%。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Single-sided glucose release from bulk GMO matrices, n = 3",
+   "label": "V2",
+   "dose_mg": 34.0,
+   "sample_amount": "Approximately 200 mg of bulk liquid crystal phase",
+   "area_cm2": 0.6362,
+   "how": "每杯约0.200 g × 170 mg/g = 34 mg未标记葡萄糖。按报告质量另含约2 ng示踪剂。",
+   "evidence": "Approximately 200 mg of bulk liquid crystal phase was loaded into a cylindrical micro beaker with a surface area of 0.6362 cm2"
+  },
+  {
+   "test": "Single-sided glucose release from bulk GMO matrices, n = 3",
+   "label": "H2",
+   "dose_mg": 34.0,
+   "sample_amount": "Approximately 200 mg of bulk liquid crystal phase",
+   "area_cm2": 0.6362,
+   "how": "每杯约0.200 g × 170 mg/g = 34 mg未标记葡萄糖。按报告质量另含约2 ng示踪剂。",
+   "evidence": "Approximately 200 mg of bulk liquid crystal phase was loaded into a cylindrical micro beaker with a surface area of 0.6362 cm2"
+  },
+  {
+   "test": "Single-sided glucose release from bulk GMO matrices, n = 3",
+   "label": "I2",
+   "dose_mg": 34.0,
+   "sample_amount": "Approximately 200 mg of bulk liquid crystal phase",
+   "area_cm2": 0.6362,
+   "how": "每杯约0.200 g × 170 mg/g = 34 mg未标记葡萄糖。按报告质量另含约2 ng示踪剂。",
+   "evidence": "Approximately 200 mg of bulk liquid crystal phase was loaded into a cylindrical micro beaker with a surface area of 0.6362 cm2"
+  },
+  {
+   "test": "Single-sided glucose release from bulk GMO matrices, n = 3",
+   "label": "L2",
+   "dose_mg": 34.0,
+   "sample_amount": "Approximately 200 mg of bulk liquid crystal phase",
+   "area_cm2": 0.6362,
+   "how": "每杯约0.200 g × 170 mg/g = 34 mg未标记葡萄糖。按报告质量另含约2 ng示踪剂。",
+   "evidence": "Approximately 200 mg of bulk liquid crystal phase was loaded into a cylindrical micro beaker with a surface area of 0.6362 cm2"
+  },
+  {
+   "test": "Single-sided glucose release from bulk GMO matrices, n = 3",
+   "label": "GMO_HD2_PBS30",
+   "dose_mg": 34.0,
+   "sample_amount": "Approximately 200 mg of bulk liquid crystal phase",
+   "area_cm2": 0.6362,
+   "how": "同V2，每杯约0.200 g × 170 mg/g = 34 mg未标记葡萄糖，另含约2 ng示踪剂。",
+   "evidence": "Approximately 200 mg of bulk liquid crystal phase was loaded into a cylindrical micro beaker with a surface area of 0.6362 cm2"
+  },
+  {
+   "test": "Single-sided glucose release from bulk GMO matrices, n = 3",
+   "label": "GMO_HD50_PBS30",
+   "dose_mg": 34.0,
+   "sample_amount": "Approximately 200 mg of bulk liquid crystal phase",
+   "area_cm2": 0.6362,
+   "how": "同L2，每杯约0.200 g × 170 mg/g = 34 mg未标记葡萄糖，另含约2 ng示踪剂。",
+   "evidence": "Approximately 200 mg of bulk liquid crystal phase was loaded into a cylindrical micro beaker with a surface area of 0.6362 cm2"
+  },
+  {
+   "test": "Single-sided glucose release from bulk GMO matrices, n = 3",
+   "label": "GMO_HD15_PBS30",
+   "dose_mg": 34.0,
+   "sample_amount": "Approximately 200 mg of bulk liquid crystal phase",
+   "area_cm2": 0.6362,
+   "how": "同H2，每杯约0.200 g × 170 mg/g = 34 mg未标记葡萄糖，另含约2 ng示踪剂。",
+   "evidence": "Approximately 200 mg of bulk liquid crystal phase was loaded into a cylindrical micro beaker with a surface area of 0.6362 cm2"
+  },
+  {
+   "test": "Single-sided glucose release from bulk GMO matrices, n = 3",
+   "label": "GMO_HD35_PBS30",
+   "dose_mg": 34.0,
+   "sample_amount": "Approximately 200 mg of bulk liquid crystal phase",
+   "area_cm2": 0.6362,
+   "how": "同I2，每杯约0.200 g × 170 mg/g = 34 mg未标记葡萄糖，另含约2 ng示踪剂。",
+   "evidence": "Approximately 200 mg of bulk liquid crystal phase was loaded into a cylindrical micro beaker with a surface area of 0.6362 cm2"
+  }
+ ],
+ "flags": [
+  "第2.2节的0.25 mL脂质混合物与2 mL水只确定了制备瓶的总投料量。样品在过量水中平衡后转入SAXS样品池，文章未测定取样体相保留的水量。即使已知各组分密度，也只能换算整瓶投料组成。",
+  "第2.3节另行制备了含30 wt%葡萄糖水溶液的释放基质。20 mL PBS为每杯外部释放介质。8个释放标签对应图7中的4种基质，每种各有3个平行样，别名不应重复计数。",
+  "文中同时报告示踪剂负载量约10 µCi/g、质量约10 ng/g及比活度262 mCi/mmol，三者不相符。质量分数和每杯约2 ng的示踪剂剂量均采用文中直接报告的质量。图7已用百分比表示释放量。",
+  "GMO的质量分数按实际称取的商品原料Rylo MG19 Pharma计。文中报告该原料含98%单酯，其中GMO超过80%。",
+  "state中的gel按预先形成的含水体相归类，包括文中描述为反胶束体相的L2。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

@@ -1,0 +1,656 @@
+{
+ "task_id": "HG5XEDH8_fig5",
+ "image_size": [
+  722,
+  1058
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    129,
+    131,
+    600,
+    489
+   ],
+   "x_axis": {
+    "title": "time, h",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 129
+     },
+     {
+      "value": 5,
+      "px": 223
+     },
+     {
+      "value": 10,
+      "px": 317
+     },
+     {
+      "value": 15,
+      "px": 411
+     },
+     {
+      "value": 20,
+      "px": 505
+     },
+     {
+      "value": 25,
+      "px": 600
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "drug released, %",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 489
+     },
+     {
+      "value": 20,
+      "px": 417
+     },
+     {
+      "value": 40,
+      "px": 345
+     },
+     {
+      "value": 60,
+      "px": 274
+     },
+     {
+      "value": 80,
+      "px": 203
+     },
+     {
+      "value": 100,
+      "px": 131
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "0%",
+     "label": null,
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        129,
+        489
+       ]
+      },
+      {
+       "x": 1,
+       "y": 15.0,
+       "y_err": null,
+       "px": [
+        147,
+        435
+       ]
+      },
+      {
+       "x": 2,
+       "y": 21.1,
+       "y_err": 4.3,
+       "px": [
+        166,
+        413
+       ]
+      },
+      {
+       "x": 4,
+       "y": 30.7,
+       "y_err": 3.8,
+       "px": [
+        204,
+        379
+       ]
+      },
+      {
+       "x": 6,
+       "y": 34.9,
+       "y_err": null,
+       "px": [
+        242,
+        364
+       ]
+      },
+      {
+       "x": 9,
+       "y": 39.9,
+       "y_err": null,
+       "px": [
+        298,
+        346
+       ]
+      },
+      {
+       "x": 12,
+       "y": 46.9,
+       "y_err": null,
+       "px": [
+        355,
+        321
+       ]
+      },
+      {
+       "x": 24,
+       "y": 68.1,
+       "y_err": null,
+       "px": [
+        581,
+        245
+       ]
+      }
+     ],
+     "note": "Overlaps with 7% and 14% at t=0 h and nearly overlaps behind 7% at t=24 h (where a single ±5.9% error bar is visible across the overlapping 0% and 7% markers)."
+    },
+    {
+     "legend": "7%",
+     "label": null,
+     "style": "open white squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        129,
+        489
+       ]
+      },
+      {
+       "x": 2,
+       "y": 19.2,
+       "y_err": null,
+       "px": [
+        166,
+        420
+       ]
+      },
+      {
+       "x": 4,
+       "y": 22.8,
+       "y_err": 2.1,
+       "px": [
+        204,
+        407
+       ]
+      },
+      {
+       "x": 6,
+       "y": 31.5,
+       "y_err": 7.6,
+       "px": [
+        242,
+        376
+       ]
+      },
+      {
+       "x": 9,
+       "y": 36.5,
+       "y_err": 4.1,
+       "px": [
+        298,
+        358
+       ]
+      },
+      {
+       "x": 12,
+       "y": 45.2,
+       "y_err": 6.8,
+       "px": [
+        355,
+        327
+       ]
+      },
+      {
+       "x": 24,
+       "y": 68.4,
+       "y_err": 5.9,
+       "px": [
+        581,
+        244
+       ]
+      }
+     ],
+     "note": "No open-square marker is drawn at t=1 h (the curve connects 0 h directly to 2 h, passing near [147, 442]). At t=24 h, 7% nearly overlaps with 0%, so the ±5.9% error bar could belong to 7% or both overlapping series."
+    },
+    {
+     "legend": "14%",
+     "label": null,
+     "style": "filled black upward triangles, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        129,
+        489
+       ]
+      },
+      {
+       "x": 1,
+       "y": 18.1,
+       "y_err": null,
+       "px": [
+        147,
+        424
+       ]
+      },
+      {
+       "x": 2,
+       "y": 20.3,
+       "y_err": null,
+       "px": [
+        166,
+        416
+       ]
+      },
+      {
+       "x": 4,
+       "y": 26.5,
+       "y_err": null,
+       "px": [
+        204,
+        394
+       ]
+      },
+      {
+       "x": 6,
+       "y": 38.8,
+       "y_err": null,
+       "px": [
+        242,
+        350
+       ]
+      },
+      {
+       "x": 9,
+       "y": 45.8,
+       "y_err": null,
+       "px": [
+        298,
+        325
+       ]
+      },
+      {
+       "x": 12,
+       "y": 53.6,
+       "y_err": null,
+       "px": [
+        355,
+        297
+       ]
+      },
+      {
+       "x": 24,
+       "y": 94.4,
+       "y_err": null,
+       "px": [
+        581,
+        151
+       ]
+      }
+     ],
+     "note": "Marker at t=2 h is obscured between the 0% and 7% square markers; its position [166, 416] is read from the entering and exiting curve segments. No error bars are drawn for 14%."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Series 0%, 7% and 14% represent oleic acid concentrations within the umbrella group M99_GUA_OA_series, so individual formulation labels are set to null. Some markers and opposite-side error bar caps overlap at early time points and at 24 h."
+  },
+  {
+   "panel": "B",
+   "kind": "release",
+   "plot_bbox_px": [
+    131,
+    602,
+    602,
+    960
+   ],
+   "x_axis": {
+    "title": "time, h",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 131
+     },
+     {
+      "value": 5,
+      "px": 225
+     },
+     {
+      "value": 10,
+      "px": 319
+     },
+     {
+      "value": 15,
+      "px": 413
+     },
+     {
+      "value": 20,
+      "px": 507
+     },
+     {
+      "value": 25,
+      "px": 602
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "drug released, %",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 960
+     },
+     {
+      "value": 20,
+      "px": 889
+     },
+     {
+      "value": 40,
+      "px": 817
+     },
+     {
+      "value": 60,
+      "px": 746
+     },
+     {
+      "value": 80,
+      "px": 674
+     },
+     {
+      "value": 100,
+      "px": 602
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "0%",
+     "label": null,
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        131,
+        960
+       ]
+      },
+      {
+       "x": 1,
+       "y": 16.3,
+       "y_err": null,
+       "px": [
+        149,
+        902
+       ]
+      },
+      {
+       "x": 2,
+       "y": 18.8,
+       "y_err": 3.1,
+       "px": [
+        168,
+        893
+       ]
+      },
+      {
+       "x": 4,
+       "y": 22.7,
+       "y_err": 5.4,
+       "px": [
+        206,
+        879
+       ]
+      },
+      {
+       "x": 6,
+       "y": 30.8,
+       "y_err": 3.6,
+       "px": [
+        244,
+        850
+       ]
+      },
+      {
+       "x": 9,
+       "y": 35.3,
+       "y_err": 7.1,
+       "px": [
+        300,
+        834
+       ]
+      },
+      {
+       "x": 12,
+       "y": 43.1,
+       "y_err": 6.7,
+       "px": [
+        356,
+        806
+       ]
+      },
+      {
+       "x": 24,
+       "y": 68.5,
+       "y_err": 7.1,
+       "px": [
+        582,
+        715
+       ]
+      }
+     ],
+     "note": "Partially occluded behind 7% at t=0, 1 and 2 h, and overlaps with 14% at t=4 and 6 h."
+    },
+    {
+     "legend": "7%",
+     "label": null,
+     "style": "open white squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        131,
+        960
+       ]
+      },
+      {
+       "x": 1,
+       "y": 15.7,
+       "y_err": null,
+       "px": [
+        149,
+        904
+       ]
+      },
+      {
+       "x": 2,
+       "y": 19.6,
+       "y_err": null,
+       "px": [
+        168,
+        890
+       ]
+      },
+      {
+       "x": 4,
+       "y": 28.9,
+       "y_err": null,
+       "px": [
+        206,
+        857
+       ]
+      },
+      {
+       "x": 6,
+       "y": 36.7,
+       "y_err": null,
+       "px": [
+        244,
+        829
+       ]
+      },
+      {
+       "x": 9,
+       "y": 50.1,
+       "y_err": 2.2,
+       "px": [
+        300,
+        781
+       ]
+      },
+      {
+       "x": 12,
+       "y": 56.8,
+       "y_err": 2.2,
+       "px": [
+        356,
+        757
+       ]
+      },
+      {
+       "x": 24,
+       "y": 83.1,
+       "y_err": 3.5,
+       "px": [
+        582,
+        663
+       ]
+      }
+     ],
+     "note": "Overlaps with 0% at t=0, 1 and 2 h; short error bar caps protrude slightly beyond the square borders at t=9 and 12 h."
+    },
+    {
+     "legend": "14%",
+     "label": null,
+     "style": "filled black upward triangles, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        131,
+        960
+       ]
+      },
+      {
+       "x": 1,
+       "y": 9.3,
+       "y_err": null,
+       "px": [
+        149,
+        927
+       ]
+      },
+      {
+       "x": 2,
+       "y": 14.1,
+       "y_err": null,
+       "px": [
+        168,
+        910
+       ]
+      },
+      {
+       "x": 4,
+       "y": 23.8,
+       "y_err": null,
+       "px": [
+        206,
+        875
+       ]
+      },
+      {
+       "x": 6,
+       "y": 29.4,
+       "y_err": null,
+       "px": [
+        244,
+        855
+       ]
+      },
+      {
+       "x": 9,
+       "y": 38.1,
+       "y_err": null,
+       "px": [
+        300,
+        824
+       ]
+      },
+      {
+       "x": 12,
+       "y": 49.8,
+       "y_err": null,
+       "px": [
+        356,
+        782
+       ]
+      },
+      {
+       "x": 24,
+       "y": 71.3,
+       "y_err": null,
+       "px": [
+        582,
+        705
+       ]
+      }
+     ],
+     "note": "Partially overlaps with 0% at t=4 and 6 h and t=24 h. No error bars are drawn for 14%."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Series 0%, 7% and 14% represent oleic acid concentrations within the umbrella group M99_GUA_OA_series, so individual formulation labels are set to null. Minor marker overlaps occur at t=0, 1, 2, 4, 6 and 24 h."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "HG5XEDH8_fig5.png",
+  "size": [
+   722,
+   1058
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

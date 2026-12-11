@@ -1,0 +1,470 @@
+{
+ "pmid": "26901183",
+ "pmcid": "PMC6273544",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Topical lamellar and hexagonal liquid crystalline bulk gels and microemulsion for skin delivery of methotrexate"
+ },
+ "system": "Polyether functional siloxane (PFS), silicone glycol copolymer fluid (SFGC), and aqueous Carbopol 971P (C971) dispersion",
+ "route": {
+  "intended": "topical (skin)",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "methotrexate",
+   "salt_form": null,
+   "loading_raw": "1.25% wt/wt",
+   "src": "Section 3.2 text; Table 5"
+  }
+ ],
+ "comp_unit": "% w/w",
+ "formulations": [
+  {
+   "label": "F1",
+   "comp": {
+    "C971 dispersion": 30,
+    "SFGC": 40,
+    "PFS": 30
+   },
+   "extra": {
+    "C971": "0.5% wt/wt aqueous dispersion (pH adjusted to 6.0 with triethanolamine)"
+   },
+   "drug_loaded": false,
+   "note": "Microemulsion (O:S ratio 1.33); final pH 5.5",
+   "src": "Table 5; Section 3.2 text"
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "C971 dispersion": 30,
+    "SFGC": 30,
+    "PFS": 40
+   },
+   "extra": {
+    "C971": "0.5% wt/wt aqueous dispersion (pH adjusted to 6.0 with triethanolamine)"
+   },
+   "drug_loaded": false,
+   "note": "Lamellar LCS (O:S ratio 0.75); final pH 5.5",
+   "src": "Table 5; Section 3.2 text"
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "C971 dispersion": 30,
+    "SFGC": 10,
+    "PFS": 60
+   },
+   "extra": {
+    "C971": "0.5% wt/wt aqueous dispersion (pH adjusted to 6.0 with triethanolamine)"
+   },
+   "drug_loaded": false,
+   "note": "Hexagonal LCS (O:S ratio 0.17); final pH 5.5",
+   "src": "Table 5; Section 3.2 text"
+  },
+  {
+   "label": "F1M",
+   "comp": {
+    "C971 dispersion": 30,
+    "SFGC": 40,
+    "PFS": 30,
+    "methotrexate": 1.25
+   },
+   "extra": {
+    "C971": "0.5% wt/wt aqueous dispersion (pH adjusted to 6.0 with triethanolamine)"
+   },
+   "drug_loaded": true,
+   "note": "MTX added to oil phase of F1 (O:S ratio 1.33)",
+   "src": "Table 5; Section 3.2 text"
+  },
+  {
+   "label": "F2M",
+   "comp": {
+    "C971 dispersion": 30,
+    "SFGC": 30,
+    "PFS": 40,
+    "methotrexate": 1.25
+   },
+   "extra": {
+    "C971": "0.5% wt/wt aqueous dispersion (pH adjusted to 6.0 with triethanolamine)"
+   },
+   "drug_loaded": true,
+   "note": "MTX added to oil phase of F2 (O:S ratio 0.75)",
+   "src": "Table 5; Section 3.2 text"
+  },
+  {
+   "label": "F3M",
+   "comp": {
+    "C971 dispersion": 30,
+    "SFGC": 10,
+    "PFS": 60,
+    "methotrexate": 1.25
+   },
+   "extra": {
+    "C971": "0.5% wt/wt aqueous dispersion (pH adjusted to 6.0 with triethanolamine)"
+   },
+   "drug_loaded": true,
+   "note": "MTX added to oil phase of F3 (O:S ratio 0.17)",
+   "src": "Table 5; Section 3.2 text"
+  },
+  {
+   "label": "EM",
+   "comp": {
+    "C971 dispersion": 60,
+    "SFGC": 10,
+    "PFS": 30
+   },
+   "extra": {
+    "C971": "0.5% wt/wt aqueous dispersion (pH adjusted to 6.0 with triethanolamine)",
+    "methotrexate": "loaded as release control (exact % not repeated; 1.25% wt/wt in F1M–F3M)"
+   },
+   "drug_loaded": true,
+   "note": "Emulsion control used in drug release study",
+   "src": "Section 3.3.6 text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F1",
+   "state": "equilibrated as-prepared formulation (30% w/w aqueous phase, 24 h)",
+   "temp_raw": "25 °C (SAXS); 25 ± 0.5 °C (PLM)",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM + SAXS",
+   "src": "Section 2.2.1 text; Section 3.3.1–3.3.2 text; Fig 3; Table 1"
+  },
+  {
+   "label": "F1M",
+   "state": "equilibrated as-prepared formulation (30% w/w aqueous phase, 24 h)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.2.1 text; Section 3.3.2 text; Table 1"
+  },
+  {
+   "label": "F2",
+   "state": "equilibrated as-prepared formulation (30% w/w aqueous phase, 24 h)",
+   "temp_raw": "25 °C (SAXS); 25 ± 0.5 °C (PLM)",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM + SAXS",
+   "src": "Section 2.2.1 text; Section 3.3.1–3.3.2 text; Fig 3; Table 1"
+  },
+  {
+   "label": "F2M",
+   "state": "equilibrated as-prepared formulation (30% w/w aqueous phase, 24 h)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.2.1 text; Section 3.3.2 text; Table 1"
+  },
+  {
+   "label": "F3",
+   "state": "equilibrated as-prepared formulation (30% w/w aqueous phase, 24 h)",
+   "temp_raw": "25 °C (SAXS); 25 ± 0.5 °C (PLM)",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM + SAXS",
+   "src": "Section 2.2.1 text; Section 3.3.1–3.3.2 text; Fig 3; Table 1"
+  },
+  {
+   "label": "F3M",
+   "state": "equilibrated as-prepared formulation (30% w/w aqueous phase, 24 h)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.2.1 text; Section 3.3.2 text; Table 1"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Ternary phase diagram of PFS, SFGC, and 0.5% C971 dispersion (36 mixtures, 25 ± 0.5 °C) showing LC, ME, EM regions",
+   "src": "Section 2.1 text; Section 3.2 text; Fig 2"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "F1",
+   "sample": "other",
+   "test": "other",
+   "value": 1.034,
+   "sd": 0.094,
+   "unit": "dimensionless",
+   "cond": "Power-law flow index (η), 32 ± 0.1 °C, shear rate 0.01–110 s^-1, 40 mm cone-plate",
+   "src": "Table 2; Section 3.3.3 text"
+  },
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.921,
+   "sd": 0.024,
+   "unit": "dimensionless",
+   "cond": "Power-law flow index (η), 32 ± 0.1 °C, shear rate 0.01–110 s^-1, 40 mm cone-plate",
+   "src": "Table 2; Section 3.3.3 text"
+  },
+  {
+   "label": "F3",
+   "sample": "gel",
+   "test": "other",
+   "value": 2.59,
+   "sd": 0.292,
+   "unit": "dimensionless",
+   "cond": "Power-law flow index (η), 32 ± 0.1 °C, shear rate 0.01–110 s^-1, 40 mm cone-plate",
+   "src": "Table 2; Section 3.3.3 text"
+  },
+  {
+   "label": "F1",
+   "sample": "other",
+   "test": "other",
+   "value": 0.019,
+   "sd": 0.002,
+   "unit": "N",
+   "cond": "TPA hardness, 25 ± 0.5 °C, 10 mm probe, 0.5 mm/s, 10 mm depth",
+   "src": "Table 3; Section 3.3.4 text"
+  },
+  {
+   "label": "F1",
+   "sample": "other",
+   "test": "other",
+   "value": 0.3,
+   "sd": 0.027,
+   "unit": "N∙s",
+   "cond": "TPA compressibility, 25 ± 0.5 °C, 10 mm probe, 0.5 mm/s, 10 mm depth",
+   "src": "Table 3; Section 3.3.4 text"
+  },
+  {
+   "label": "F1",
+   "sample": "other",
+   "test": "other",
+   "value": 0.036,
+   "sd": 0.019,
+   "unit": "N∙s",
+   "cond": "TPA adhesiveness, 25 ± 0.5 °C, 10 mm probe, 0.5 mm/s, 10 mm depth",
+   "src": "Table 3; Section 3.3.4 text"
+  },
+  {
+   "label": "F1",
+   "sample": "other",
+   "test": "other",
+   "value": 0.798,
+   "sd": 0.048,
+   "unit": "Dimensionless",
+   "cond": "TPA cohesiveness, 25 ± 0.5 °C, 10 mm probe, 0.5 mm/s, 10 mm depth",
+   "src": "Table 3; Section 3.3.4 text"
+  },
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.016,
+   "sd": 0.001,
+   "unit": "N",
+   "cond": "TPA hardness, 25 ± 0.5 °C, 10 mm probe, 0.5 mm/s, 10 mm depth",
+   "src": "Table 3; Section 3.3.4 text"
+  },
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.255,
+   "sd": 0.02,
+   "unit": "N∙s",
+   "cond": "TPA compressibility, 25 ± 0.5 °C, 10 mm probe, 0.5 mm/s, 10 mm depth",
+   "src": "Table 3; Section 3.3.4 text"
+  },
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.029,
+   "sd": 0.026,
+   "unit": "N∙s",
+   "cond": "TPA adhesiveness, 25 ± 0.5 °C, 10 mm probe, 0.5 mm/s, 10 mm depth",
+   "src": "Table 3; Section 3.3.4 text"
+  },
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.8,
+   "sd": 0.057,
+   "unit": "Dimensionless",
+   "cond": "TPA cohesiveness, 25 ± 0.5 °C, 10 mm probe, 0.5 mm/s, 10 mm depth",
+   "src": "Table 3; Section 3.3.4 text"
+  },
+  {
+   "label": "F3",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.056,
+   "sd": 0.008,
+   "unit": "N",
+   "cond": "TPA hardness, 25 ± 0.5 °C, 10 mm probe, 0.5 mm/s, 10 mm depth",
+   "src": "Table 3; Section 3.3.4 text"
+  },
+  {
+   "label": "F3",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.84,
+   "sd": 0.008,
+   "unit": "N∙s",
+   "cond": "TPA compressibility, 25 ± 0.5 °C, 10 mm probe, 0.5 mm/s, 10 mm depth",
+   "src": "Table 3; Section 3.3.4 text"
+  },
+  {
+   "label": "F3",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.766,
+   "sd": 0.363,
+   "unit": "N∙s",
+   "cond": "TPA adhesiveness, 25 ± 0.5 °C, 10 mm probe, 0.5 mm/s, 10 mm depth",
+   "src": "Table 3; Section 3.3.4 text"
+  },
+  {
+   "label": "F3",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.792,
+   "sd": 0.014,
+   "unit": "Dimensionless",
+   "cond": "TPA cohesiveness, 25 ± 0.5 °C, 10 mm probe, 0.5 mm/s, 10 mm depth",
+   "src": "Table 3; Section 3.3.4 text"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "F1M",
+    "F2M",
+    "F3M",
+    "EM"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": 12,
+   "sample": "about 300 mg formulation on 1.77 cm2 cellulose acetate membrane",
+   "medium": "0.2 M phosphate buffer",
+   "medium_ph": 7.4,
+   "volume_ml": 7,
+   "temp_c": 32,
+   "agitation": "300 rpm constant stirring",
+   "replacement": "2 mL replaced with equal volume of fresh medium",
+   "duration_raw": "12 h",
+   "sampling_raw": "0.5, 1, 2, 4, 6, 8, 10, 12 h (Section 2.2.5); 30 min, 1, 2, 3, 4, 10, 12 h (Section 3.3.6)",
+   "figure": "Fig 6",
+   "points": [
+    {
+     "label": "F1M",
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 37.23,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.2.5 text"
+    },
+    {
+     "label": "F2M",
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 32.68,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.2.5 text"
+    },
+    {
+     "label": "F3M",
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 35.78,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.2.5 text"
+    },
+    {
+     "label": "EM",
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 52.17,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.2.5 text"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "F1M",
+     "model": "Weibull",
+     "params": "R2_adjusted = 0.9994, b = 1.36",
+     "src": "Section 2.2.5 text; Table 4"
+    },
+    {
+     "label": "F2M",
+     "model": "Weibull",
+     "params": "R2_adjusted = 0.9979, b = 1.17",
+     "src": "Section 2.2.5 text; Table 4"
+    },
+    {
+     "label": "F3M",
+     "model": "Weibull",
+     "params": "R2_adjusted = 0.9998, b = 1.48",
+     "src": "Section 2.2.5 text; Table 4"
+    },
+    {
+     "label": "EM",
+     "model": "Weibull",
+     "params": "R2_adjusted = 0.9989, b = 2.63",
+     "src": "Section 2.2.5 text; Table 4"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 6: cumulative MTX release curves of 4 formulations (F1M, F2M, F3M, EM) over 12 h",
+  "Fig 4: flow rheograms (up and down shear curves, 0.01–110 s^-1) of 3 formulations (F1, F2, F3)",
+  "Fig 5: peak bioadhesion parameters of 3 formulations (F1, F2, F3) on porcine ear skin"
+ ],
+ "flags": [
+  "Table 5 components for F1M, F2M, F3M sum to 101.25% w/w (1.25% w/w MTX added to 100% vehicle).",
+  "C971 concentration discrepancy: text/Fig 2 state 0.5% wt/wt dispersion as aqueous phase (from 5% stock), whereas Table 5 title states 5% wt/wt C971 dispersion.",
+  "F1/F1M are microemulsions mapped to 'isotropic'; F3/F3M are reported as 'Hexagonal' without H1/H2 distinction and mapped to 'H2'.",
+  "Table 1 gives SAXS qmax values without units and mislabels dimensionless peak ratios d1/d2 and d1/d3 as (Å); d-spacings not reported.",
+  "EM control composition given in Section 3.3.6 without explicit MTX % (presumed 1.25% wt/wt); Fig 6 caption mislabels F1M–F3M as FM1–FM3.",
+  "Release sampling schedule differs between Section 2.2.5 (includes 6, 8 h) and Section 3.3.6 (includes 3 h, omits 6, 8 h).",
+  "Membrane MWCO reported as 12–14 kDa (recorded as 12); Fig 5 caption says 'in vivo' for ex vivo porcine ear skin bioadhesion test."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

@@ -1,0 +1,217 @@
+{
+ "study_id": "40838067",
+ "drug": {
+  "name": "leuprolide",
+  "loading_raw": "3.75 mg per 100 µL of the obtaining lipid solution",
+  "salt_form": "acetate"
+ },
+ "comp_unit": "% by weight of SPC/DOPG/Span 85 mixture",
+ "FORMULATIONS": [
+  {
+   "label": "F85:5:10",
+   "comp": {
+    "SPC": 85,
+    "DOPG": 5,
+    "Span 85": 10
+   },
+   "extra": {
+    "ethanol": "50 μL added to 85 mg SPC"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "F70:5:25",
+   "comp": {
+    "SPC": 70,
+    "DOPG": 5,
+    "Span 85": 25
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "F55:5:40",
+   "comp": {
+    "SPC": 55,
+    "DOPG": 5,
+    "Span 85": 40
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "F75:15:10",
+   "comp": {
+    "SPC": 75,
+    "DOPG": 15,
+    "Span 85": 10
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "F60:15:25",
+   "comp": {
+    "SPC": 60,
+    "DOPG": 15,
+    "Span 85": 25
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "F45:15:40",
+   "comp": {
+    "SPC": 45,
+    "DOPG": 15,
+    "Span 85": 40
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "F65:25:10",
+   "comp": {
+    "SPC": 65,
+    "DOPG": 25,
+    "Span 85": 10
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "F50:25:25",
+   "comp": {
+    "SPC": 50,
+    "DOPG": 25,
+    "Span 85": 25
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "F35:25:40",
+   "comp": {
+    "SPC": 35,
+    "DOPG": 25,
+    "Span 85": 40
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "F25:25:50",
+   "comp": {
+    "SPC": 25,
+    "DOPG": 25,
+    "Span 85": 50
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC"
+   },
+   "drug_loaded": true,
+   "note": "No polarization after hydration."
+  },
+  {
+   "label": "F12.5:25:62.5",
+   "comp": {
+    "SPC": 12.5,
+    "DOPG": 25,
+    "Span 85": 62.5
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC"
+   },
+   "drug_loaded": true,
+   "note": "No polarization after hydration."
+  },
+  {
+   "label": "F55:35:10",
+   "comp": {
+    "SPC": 55,
+    "DOPG": 35,
+    "Span 85": 10
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "F25:50:25",
+   "comp": {
+    "SPC": 25,
+    "DOPG": 50,
+    "Span 85": 25
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC"
+   },
+   "drug_loaded": true,
+   "note": "High viscosity made passage through a 23 G needle difficult."
+  },
+  {
+   "label": "F12.5:75:12.5",
+   "comp": {
+    "SPC": 12.5,
+    "DOPG": 75,
+    "Span 85": 12.5
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC"
+   },
+   "drug_loaded": true,
+   "note": "High viscosity made passage through a 23 G needle difficult."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Cumulative LA release by dialysis",
+   "labels": [
+    "F85:5:10",
+    "F75:15:10",
+    "F65:25:10",
+    "F55:35:10",
+    "F55:5:40",
+    "F45:15:40",
+    "F35:25:40",
+    "F70:5:25",
+    "F60:15:25",
+    "F50:25:25"
+   ],
+   "sample": "100 μL formulation in Pur-A-Lyzer Mini dialysis tubing",
+   "medium": "PBS",
+   "volume_ml": 20,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 3A–C"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

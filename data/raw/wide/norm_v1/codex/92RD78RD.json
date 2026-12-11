@@ -1,0 +1,729 @@
+{
+ "study_id": "92RD78RD",
+ "formulations": [
+  {
+   "label": "SMEDDS 1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": 25.3,
+     "how": "reported"
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 74.7,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 1 的无水空白前体。PGDCDC 为丙二醇与辛酸、癸酸形成的单酯和二酯混合物。"
+  },
+  {
+   "label": "SMEDDS 2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": 19.8,
+     "how": "reported"
+    },
+    {
+     "raw": "P40HC",
+     "canonical": "other:polyoxyl 40 hydrogenated castor oil",
+     "class": "surfactant",
+     "wt_pct": 80.2,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 1 的无水空白前体。P40HC 为聚氧乙烯（40）氢化蓖麻油。"
+  },
+  {
+   "label": "SMEDDS 3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": 22.7,
+     "how": "reported"
+    },
+    {
+     "raw": "TPGS 1000",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 77.3,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 1 的无水空白前体。"
+  },
+  {
+   "label": "SMEDDS 1 +UC 781",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": null,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "UC 781",
+     "wt_pct": null,
+     "raw": "25% of its solubility in the corresponding SMEDDS formulation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按第 3.2 节所列单位，载药浓度为 6.34 mg/L × 0.25 = 1.585 mg/L。缺少无水前体密度或每份样品总质量。若 d 为载药前体中 UC 781 的 wt% 数值，则 PGDCDC 和 P80 的 wt% 分别为 0.253 × (100 − d) 和 0.747 × (100 − d)。"
+  },
+  {
+   "label": "SMEDDS 2 +UC 781",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": null,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P40HC",
+     "canonical": "other:polyoxyl 40 hydrogenated castor oil",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "UC 781",
+     "wt_pct": null,
+     "raw": "25% of its solubility in the corresponding SMEDDS formulation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按第 3.2 节所列单位，载药浓度为 6.91 mg/L × 0.25 = 1.7275 mg/L。缺少无水前体密度或每份样品总质量。若 d 为载药前体中 UC 781 的 wt% 数值，则 PGDCDC 和 P40HC 的 wt% 分别为 0.198 × (100 − d) 和 0.802 × (100 − d)。"
+  },
+  {
+   "label": "SMEDDS 3 +UC 781",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": null,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TPGS 1000",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "UC 781",
+     "wt_pct": null,
+     "raw": "25% of its solubility in the corresponding SMEDDS formulation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按第 3.2 节所列单位，载药浓度为 4.53 mg/L × 0.25 = 1.1325 mg/L。缺少无水前体密度或每份样品总质量。若 d 为载药前体中 UC 781 的 wt% 数值，则 PGDCDC 和 TPGS 1000 的 wt% 分别为 0.227 × (100 − d) 和 0.773 × (100 − d)。"
+  },
+  {
+   "label": "SMEDDS 1 W10",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": 22.77,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 67.23,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体占样品质量的 90%。SAXS 宽峰与随机周期结构或高度扭曲的层状结构均相容。"
+  },
+  {
+   "label": "SMEDDS 1 W20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": 20.24,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 59.76,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体占 80%。SAXS 显示层状液晶相。"
+  },
+  {
+   "label": "SMEDDS 1 W40",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": 15.18,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 44.82,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 40.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体占 60%。SAXS 显示六方液晶相。"
+  },
+  {
+   "label": "SMEDDS 1 W60",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": 10.12,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 29.88,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 60.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体占 40%。作者将 SAXS 宽峰归因于囊泡或胶束。"
+  },
+  {
+   "label": "SMEDDS 1 W10 +UC 781",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": null,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "UC 781",
+     "wt_pct": null,
+     "raw": "25% of its solubility in the corresponding SMEDDS formulation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "表 2 给出最终水分。载药前体占 90%。设 d 为未稀释前体中 UC 781 的 wt% 数值，则最终药物为 0.90 × d wt%，其余 90 − 0.90 × d 个质量百分点由 PGDCDC 和 P80 按 25.3∶74.7 分配。缺少确定 d 所需的前体密度或取样质量。"
+  },
+  {
+   "label": "SMEDDS 1 W20 +UC 781",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": null,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "UC 781",
+     "wt_pct": null,
+     "raw": "25% of its solubility in the corresponding SMEDDS formulation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "层状液晶相。载药前体占 80%。设 d 为未稀释前体中 UC 781 的 wt% 数值，则最终药物为 0.80 × d wt%，其余 80 − 0.80 × d 个质量百分点由 PGDCDC 和 P80 按 25.3∶74.7 分配。缺少确定 d 所需的前体密度或取样质量。"
+  },
+  {
+   "label": "SMEDDS 1 W40 +UC 781",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": null,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 40.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "UC 781",
+     "wt_pct": null,
+     "raw": "25% of its solubility in the corresponding SMEDDS formulation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "六方液晶相。载药前体占 60%。设 d 为未稀释前体中 UC 781 的 wt% 数值，则最终药物为 0.60 × d wt%，其余 60 − 0.60 × d 个质量百分点由 PGDCDC 和 P80 按 25.3∶74.7 分配。缺少确定 d 所需的前体密度或取样质量。"
+  },
+  {
+   "label": "SMEDDS 1 W60 +UC 781",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": null,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 60.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "UC 781",
+     "wt_pct": null,
+     "raw": "25% of its solubility in the corresponding SMEDDS formulation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "载药前体占 40%。设 d 为未稀释前体中 UC 781 的 wt% 数值，则最终药物为 0.40 × d wt%，其余 40 − 0.40 × d 个质量百分点由 PGDCDC 和 P80 按 25.3∶74.7 分配。缺少确定 d 所需的前体密度或取样质量。"
+  },
+  {
+   "label": "SMEDDS 2 W10",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": 17.82,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P40HC",
+     "canonical": "other:polyoxyl 40 hydrogenated castor oil",
+     "class": "surfactant",
+     "wt_pct": 72.18,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体占 90%。作者将该稀释样品归为随机周期结构。"
+  },
+  {
+   "label": "SMEDDS 2 W20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": 15.84,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P40HC",
+     "canonical": "other:polyoxyl 40 hydrogenated castor oil",
+     "class": "surfactant",
+     "wt_pct": 64.16,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体占 80%。SAXS 显示层状液晶相。"
+  },
+  {
+   "label": "SMEDDS 2 W40",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": 11.88,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P40HC",
+     "canonical": "other:polyoxyl 40 hydrogenated castor oil",
+     "class": "surfactant",
+     "wt_pct": 48.12,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 40.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体占 60%。SAXS 显示有序度较低的层状液晶相。"
+  },
+  {
+   "label": "SMEDDS 2 W60",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": 7.92,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P40HC",
+     "canonical": "other:polyoxyl 40 hydrogenated castor oil",
+     "class": "surfactant",
+     "wt_pct": 32.08,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 60.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体占 40%。作者将该样品鉴定为水包油微乳。"
+  },
+  {
+   "label": "SMEDDS 3 W10",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": 20.43,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TPGS 1000",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 69.57,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体占 90%。SAXS 在此含水量已显示层状液晶相。"
+  },
+  {
+   "label": "SMEDDS 3 W20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": 18.16,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TPGS 1000",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 61.84,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "数值为整份层状液晶样品的配方。25 °C 时还可见额外衍射峰，作者将其归因于局部未与水充分混合的结晶前体，升至 37 °C 后该峰消失。"
+  },
+  {
+   "label": "SMEDDS 3 W40",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": 13.62,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TPGS 1000",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 46.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 40.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体占 60%。第 3.1.1 节和图 2C 均将此样品标为含水 40% 的六方液晶相。"
+  },
+  {
+   "label": "SMEDDS 3 W60",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PGDCDC",
+     "class": "oil",
+     "wt_pct": 9.08,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TPGS 1000",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 30.92,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 60.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体占 40%。作者认为 SAXS 宽峰最可能来自胶束或囊泡。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "UC 781 dissolution, USP29 paddle method A",
+   "label": "SMEDDS 1 +UC 781",
+   "dose_mg": 2.15,
+   "sample_amount": "Freshly prepared SMEDDS containing 2.15 mg UC 781",
+   "area_cm2": null,
+   "how": "第 2.2.4 节直接报告每个溶出杯的 UC 781 投药量。",
+   "evidence": "an amount of SMEDDS containing 2.15 mg UC781 was added to the dissolution vessel."
+  },
+  {
+   "test": "UC 781 dissolution, USP29 paddle method A",
+   "label": "SMEDDS 2 +UC 781",
+   "dose_mg": 2.15,
+   "sample_amount": "Freshly prepared SMEDDS containing 2.15 mg UC 781",
+   "area_cm2": null,
+   "how": "第 2.2.4 节直接报告每个溶出杯的 UC 781 投药量。",
+   "evidence": "an amount of SMEDDS containing 2.15 mg UC781 was added to the dissolution vessel."
+  },
+  {
+   "test": "UC 781 dissolution, USP29 paddle method A",
+   "label": "SMEDDS 3 +UC 781",
+   "dose_mg": 2.15,
+   "sample_amount": "Freshly prepared SMEDDS containing 2.15 mg UC 781",
+   "area_cm2": null,
+   "how": "第 2.2.4 节直接报告每个溶出杯的 UC 781 投药量。",
+   "evidence": "an amount of SMEDDS containing 2.15 mg UC781 was added to the dissolution vessel."
+  }
+ ],
+ "flags": [
+  "建议核对原版图 6 的溶解度纵轴单位。按所给正文的 mg/L 和 25% 饱和度计算，每杯投入 2.15 mg UC 781 需要约 1.24–1.90 L 未稀释前体，与每杯 1 L 水的实验描述难以协调。每杯药物剂量有独立原文依据。",
+  "四个含药 W 系列样品均按第 2.2.1 节的制备顺序处理：先给无水前体载药，再加水至指定最终质量分数。计算载药量所需的基准是对应无水前体的溶解度。",
+  "图 3 图注将标为 40% 的样品也写成含水 60%。SMEDDS 3 W40 采用第 3.1.1 节及图 2C 一致给出的 40% 水。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

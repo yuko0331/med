@@ -1,0 +1,535 @@
+{
+ "study_id": "33668475",
+ "formulations": [
+  {
+   "label": "M1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 33.76,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Epikuron® 200",
+     "canonical": "lecithin",
+     "class": "phospholipid",
+     "wt_pct": 23.73,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 26.32,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 16.18,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 99.99,
+   "notes": "按表 3 的 927 mg 总质量折算，取水稀释形成层状液晶前的油包水微乳。"
+  },
+  {
+   "label": "M2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 34.17,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Epikuron® 200",
+     "canonical": "lecithin",
+     "class": "phospholipid",
+     "wt_pct": 24.02,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 25.44,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Avastin® diluted with vehicle, aqueous vehicle portion",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 16.24,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": 0.14,
+     "raw": "150 µL × 8.33 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "取稀释前的油包水微乳。按水溶液密度 1.00 g/mL，150 µL 稀释药液含 BVZ 1.2495 mg、水性载体 148.7505 mg，整批质量为 916 mg。water 项合并计入载体中的水和溶解辅料。"
+  },
+  {
+   "label": "LC1",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 26.78,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Epikuron® 200",
+     "canonical": "lecithin",
+     "class": "phospholipid",
+     "wt_pct": 18.82,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 24.47,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.94,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.01,
+   "notes": "预制层状液晶的总质量为 1169 mg，其中含水 350 mg。"
+  },
+  {
+   "label": "LC2",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 28.2,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Epikuron® 200",
+     "canonical": "lecithin",
+     "class": "phospholipid",
+     "wt_pct": 20.45,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 22.52,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Water + aqueous vehicle from diluted Avastin®",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 28.72,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": 0.11,
+     "raw": "150 µL × 8.33 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按药液密度 1.00 g/mL，预制液晶总质量为 1110 mg。水相包括单独加入的 170 mg 水及药液中的 148.7505 mg 水性载体。药液另贡献 1.2495 mg BVZ。"
+  },
+  {
+   "label": "PL1",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 1.36,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Labrasol®",
+     "canonical": "Labrasol",
+     "class": "surfactant",
+     "wt_pct": 2.4,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 21.22,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Pluronic® F-127 solution, F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 15.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Pluronic® F-127 solution, aqueous phase",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 60.02,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "整批水包油微乳为 1249 mg。937 mg 聚合物溶液按 20% w/w 拆分为 187.4 mg F127 和 749.6 mg 水性载体。"
+  },
+  {
+   "label": "PL2",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 1.4,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Labrasol®",
+     "canonical": "Labrasol",
+     "class": "surfactant",
+     "wt_pct": 2.46,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 26.11,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Pluronic® F-127 solution, F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 12.69,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Pluronic® F-127 solution + Avastin®, aqueous vehicle portions",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 57.18,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": 0.16,
+     "raw": "80 µL Avastin® containing 2 mg BVZ",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "第 2.4 节明确 80 µL Avastin® 含 2 mg BVZ。按药液密度 1.00 g/mL，整批为 1218 mg。773 mg 聚合物溶液含 154.6 mg F127 和 618.4 mg 水性载体，Avastin® 另贡献 78 mg 水性载体。"
+  },
+  {
+   "label": "PL2 BVZ–AOT (1:150)",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Labrasol®",
+     "canonical": "Labrasol",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Pluronic® F-127 solution, F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Pluronic® F-127 solution, aqueous vehicle",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "dioctyl sodium sulfosuccinate (AOT)",
+     "canonical": "other:dioctyl sodium sulfosuccinate",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": 0.16,
+     "raw": "1.6 mg/mL in O/W ME",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按文中水包油微乳的标称 BVZ 浓度和水性分散体假定密度 1.00 g/mL 估算药物 wt%。1:150 是制备离子对的投料摩尔比。沉淀分离后加入油相，文中未给出沉淀中的 AOT 质量及该变体各辅料用量。"
+  },
+  {
+   "label": "PL2 BVZ–CEF (1:150)",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Labrasol®",
+     "canonical": "Labrasol",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Pluronic® F-127 solution, F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Pluronic® F-127 solution, aqueous vehicle",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "cefuroxime (CEF)",
+     "canonical": "other:cefuroxime",
+     "class": "counterion",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": 0.16,
+     "raw": "1.6 mg/mL in O/W ME",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按文中水包油微乳的标称 BVZ 浓度和水性分散体假定密度 1.00 g/mL 估算药物 wt%。头孢呋辛在释放试验中用作 BVZ 的反离子。1:150 是投料摩尔比，文中未给出沉淀中的头孢呋辛质量及该变体各辅料用量。"
+  },
+  {
+   "label": "Pluronic F127 gel",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Pluronic F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous solution, vehicle portion",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 80.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白温敏凝胶参比使用 20% w/w F127 水溶液，余量为水性载体。"
+  },
+  {
+   "label": "Pluronic F127 + BVZ",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Pluronic F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "aqueous vehicle + Avastin® vehicle",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": null,
+     "raw": "free BVZ incorporated as Avastin®",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "20% w/w 是所述 F127 基液的浓度。文中未给出该参比加入的 Avastin® 量、混合后 F127 浓度或最终 BVZ 浓度。"
+  },
+  {
+   "label": "Pluronic® F127 + BVZ",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Pluronic® F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "aqueous vehicle + Avastin® vehicle",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": null,
+     "raw": "free BVZ incorporated as Avastin®",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "表 5 中同一载药聚合物参比的标签。F127 基液为 20% w/w，加入 Avastin® 的比例及最终药物浓度均未报告。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "O/W microemulsion release at 32 °C",
+   "label": "PL2",
+   "dose_mg": 1.6,
+   "sample_amount": "1 mL ME in a test tube",
+   "area_cm2": null,
+   "how": "1.00 mL 微乳 × 1.60 mg/mL BVZ。",
+   "evidence": "“test tubes were filled with 1 mL ME” / “The final BVZ concentration in O/W ME was 1.6 mg/mL.”"
+  },
+  {
+   "test": "O/W microemulsion release at 32 °C",
+   "label": "PL2 BVZ–AOT (1:150)",
+   "dose_mg": 1.6,
+   "sample_amount": "1 mL ME in a test tube",
+   "area_cm2": null,
+   "how": "1.00 mL × 水包油微乳标称 BVZ 浓度 1.60 mg/mL。文中未另报 AOT 变体的实测装管剂量。",
+   "evidence": "“test tubes were filled with 1 mL ME” / “The final BVZ concentration in O/W ME was 1.6 mg/mL.”"
+  },
+  {
+   "test": "O/W microemulsion release at 32 °C",
+   "label": "PL2 BVZ–CEF (1:150)",
+   "dose_mg": 1.6,
+   "sample_amount": "1 mL ME in a test tube",
+   "area_cm2": null,
+   "how": "1.00 mL × 水包油微乳标称 BVZ 浓度 1.60 mg/mL。文中未另报 CEF 变体的实测装管剂量。",
+   "evidence": "“test tubes were filled with 1 mL ME” / “The final BVZ concentration in O/W ME was 1.6 mg/mL.”"
+  },
+  {
+   "test": "O/W microemulsion release at 18 °C",
+   "label": "PL2 BVZ–AOT (1:150)",
+   "dose_mg": 1.6,
+   "sample_amount": "1 mL ME in a test tube",
+   "area_cm2": null,
+   "how": "沿用第 2.11 节每管 1.00 mL 的微乳取样量，乘以标称 BVZ 浓度 1.60 mg/mL。",
+   "evidence": "“test tubes were filled with 1 mL ME” / “The release of BVZ as an ion pair from O/W ME was also investigated at 18 °C ± 0.5 °C.”"
+  },
+  {
+   "test": "O/W microemulsion release at 18 °C",
+   "label": "PL2 BVZ–CEF (1:150)",
+   "dose_mg": 1.6,
+   "sample_amount": "1 mL ME in a test tube",
+   "area_cm2": null,
+   "how": "沿用第 2.11 节每管 1.00 mL 的微乳取样量，乘以标称 BVZ 浓度 1.60 mg/mL。",
+   "evidence": "“test tubes were filled with 1 mL ME” / “The release of BVZ as an ion pair from O/W ME was also investigated at 18 °C ± 0.5 °C.”"
+  },
+  {
+   "test": "Polymer reference release at 32 °C",
+   "label": "Pluronic® F127 + BVZ",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": null,
+   "how": null,
+   "evidence": "“The percentage of released BVZ over time from PL2 compared to Pluronic® F127 solution at 32 °C is reported in Table 5.”"
+  }
+ ],
+ "flags": [
+  "按题定缓冲液归类规则，water 项表示水或扣除已单列药物、聚合物后的水性载体总量。第 2.2 节列出载体含海藻糖二水合物、磷酸二氢钠、磷酸氢二钠和聚山梨酯 20，各自浓度未报告。涉及载体的 water 数值不能解释为纯水含量。",
+  "两种离子对微乳的 0.16 wt% 和 1.60 mg/管均基于第 2.6 节对水包油微乳统一报告的 1.6 mg/mL。表 2 的 91.7% 和 76.0% 分别为 AOT、CEF 离子对制备时的 BVZ 沉淀收率，无法单独确定最终每管的实际 BVZ 量。",
+  "聚合物参比的两个原始标签指向同一表 5 对照。文中仅对微乳明确给出 1 mL 取样量，未单独给出聚合物参比的取样量或载药浓度。",
+  "表 5 的释放结果均为百分数。第 2.13 节的 0.63 cm² 属于离体角膜渗透试验，无膜试管释放试验未报告界面面积。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1+prompt_norm_v1b_addendum.md"
+}

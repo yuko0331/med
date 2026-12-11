@@ -1,0 +1,716 @@
+{
+ "pmid": "35191706",
+ "pmcid": null,
+ "doi": "10.1021/acs.molpharmaceut.1c00782",
+ "year": 2022,
+ "journal": "Molecular Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable low-viscosity lamellar LLC precursor transforming in situ into a hexagonal mesophase depot upon hydration"
+ },
+ "system": "monoolein, phosphatidylcholine (egg lecithin), tocopherol acetate (TA), TPGS, ethanol, and ammonium chloride",
+ "route": {
+  "intended": "intratumoral",
+  "in_vivo": "intratumoral (mouse 4T1 tumor, 26G) and subcutaneous (rat and mouse hind limb)"
+ },
+ "drugs": [
+  {
+   "name": "doxorubicin",
+   "salt_form": "hydrochloride",
+   "loading_raw": "6 mg/mL in L3C vehicle",
+   "src": "Introduction; Experimental Section: Preparation of the L3C Formulation System"
+  },
+  {
+   "name": "indocyanine green",
+   "salt_form": null,
+   "loading_raw": "5 mg kg−1 equivalent in 0.05 mL",
+   "src": "Experimental Section: Preparation of the L3C Formulation System; In Vivo Fluorescence Imaging"
+  }
+ ],
+ "comp_unit": "% w/w of vehicle (drug added on top)",
+ "formulations": [
+  {
+   "label": "F1",
+   "comp": {
+    "monoolein": 30,
+    "phosphatidylcholine": 40,
+    "TA": 20,
+    "TPGS": 0,
+    "ethanol": 10
+   },
+   "extra": {
+    "ammonium chloride": "1 mg/mL dissolved in ethanol",
+    "DOX": "6 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": "L3C-DOX batch F1",
+   "src": "Experimental Section: Preparation of the L3C Formulation System; Table 1"
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "monoolein": 30,
+    "phosphatidylcholine": 40,
+    "TA": 17.5,
+    "TPGS": 2.5,
+    "ethanol": 10
+   },
+   "extra": {
+    "ammonium chloride": "1 mg/mL dissolved in ethanol",
+    "DOX": "6 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": "L3C-DOX batch F2",
+   "src": "Experimental Section: Preparation of the L3C Formulation System; Table 1"
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "monoolein": 30,
+    "phosphatidylcholine": 40,
+    "TA": 15,
+    "TPGS": 5,
+    "ethanol": 10
+   },
+   "extra": {
+    "ammonium chloride": "1 mg/mL dissolved in ethanol",
+    "DOX": "6 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": "L3C-DOX batch F3",
+   "src": "Experimental Section: Preparation of the L3C Formulation System; Table 1"
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "monoolein": 30,
+    "phosphatidylcholine": 40,
+    "TA": 10,
+    "TPGS": 10,
+    "ethanol": 10
+   },
+   "extra": {
+    "ammonium chloride": "1 mg/mL dissolved in ethanol",
+    "DOX": "6 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": "L3C-DOX batch F4 (1:1 TA:TPGS mass ratio)",
+   "src": "Experimental Section: Preparation of the L3C Formulation System; Table 1"
+  },
+  {
+   "label": "F1_blank",
+   "comp": {
+    "monoolein": 30,
+    "phosphatidylcholine": 40,
+    "TA": 20,
+    "TPGS": 0,
+    "ethanol": 10
+   },
+   "extra": {
+    "ammonium chloride": "1 mg/mL dissolved in ethanol"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free F1 vehicle used in rat s.c. biodegradation study",
+   "src": "Experimental Section: Preparation of the L3C Formulation System; In Vivo Biodegradation Study"
+  },
+  {
+   "label": "L3C-ICG",
+   "comp": {
+    "monoolein": 30,
+    "phosphatidylcholine": 40,
+    "TA": 10,
+    "TPGS": 10,
+    "ethanol": 10
+   },
+   "extra": {
+    "ammonium chloride": "1 mg/mL dissolved in ethanol",
+    "ICG": "5 mg kg−1 equivalent in 0.05 mL"
+   },
+   "drug_loaded": true,
+   "note": "ICG-loaded F4 formulation for intratumoral localization imaging",
+   "src": "Experimental Section: In Vivo Fluorescence Imaging; Results: Live Animal Imaging"
+  },
+  {
+   "label": "L3C",
+   "comp": {
+    "monoolein": 30,
+    "phosphatidylcholine": 40,
+    "ethanol": 10
+   },
+   "extra": {
+    "TA": "10−20% w/w",
+    "TPGS": "0−10% w/w",
+    "ammonium chloride": "1 mg/mL dissolved in ethanol"
+   },
+   "drug_loaded": false,
+   "note": "Representative L3C formulation; specific batch among F1–F4 not stated in Figs 2–3",
+   "src": "Experimental Section: Preparation of the L3C Formulation System"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F1",
+   "state": "precursor before hydration",
+   "temp_raw": "37 °C",
+   "with_drug": null,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, SAXS",
+   "src": "Table 1; Experimental Section: Phase Behavior Study"
+  },
+  {
+   "label": "F2",
+   "state": "precursor before hydration",
+   "temp_raw": "37 °C",
+   "with_drug": null,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, SAXS",
+   "src": "Table 1; Experimental Section: Phase Behavior Study"
+  },
+  {
+   "label": "F3",
+   "state": "precursor before hydration",
+   "temp_raw": "37 °C",
+   "with_drug": null,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, SAXS",
+   "src": "Table 1; Experimental Section: Phase Behavior Study"
+  },
+  {
+   "label": "F4",
+   "state": "precursor before hydration",
+   "temp_raw": "37 °C",
+   "with_drug": null,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, SAXS",
+   "src": "Table 1; Experimental Section: Phase Behavior Study"
+  },
+  {
+   "label": "F1",
+   "state": "hydrated",
+   "temp_raw": "37 °C",
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": 6.336,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Experimental Section: Phase Behavior Study"
+  },
+  {
+   "label": "F2",
+   "state": "hydrated",
+   "temp_raw": "37 °C",
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": 7.409,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Experimental Section: Phase Behavior Study"
+  },
+  {
+   "label": "F3",
+   "state": "hydrated",
+   "temp_raw": "37 °C",
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": 10.026,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Experimental Section: Phase Behavior Study"
+  },
+  {
+   "label": "F4",
+   "state": "hydrated",
+   "temp_raw": "37 °C",
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": 10.721,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Experimental Section: Phase Behavior Study"
+  },
+  {
+   "label": "L3C",
+   "state": "precursor before hydration",
+   "temp_raw": "37 °C",
+   "with_drug": null,
+   "phase": "Lalpha",
+   "spacing_value": 3.7,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS, PLM",
+   "src": "Results: Phase Behavior Study (Fig 3A-i, Fig 3C)"
+  },
+  {
+   "label": "L3C",
+   "state": "after 30 s hydration in excess deionized water",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": null,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Phase Behavior Study; Fig 3A-ii caption"
+  },
+  {
+   "label": "L3C",
+   "state": "after 5 min hydration in excess deionized water",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Phase Behavior Study; Fig 3A-iii caption"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "L3C",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable via 26G syringe",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "0.05 mL injected into PBS pH 7.4 at 37 °C",
+   "src": "Experimental Section: In Vitro Injections and Depot Formation"
+  },
+  {
+   "label": "L3C-ICG",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable via 26G needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "0.05 mL intratumoral injection in mice",
+   "src": "Experimental Section: In Vivo Fluorescence Imaging"
+  },
+  {
+   "label": "L3C",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": ">100-fold increase vs precursor",
+   "sd": null,
+   "unit": "fold",
+   "cond": "shear rate 10 s−1, hydrated at 37 °C vs precursor at 25 °C (1° cone, 60 mm)",
+   "src": "Results: Rheology Study (Fig 2B)"
+  },
+  {
+   "label": "L3C",
+   "sample": "gel",
+   "test": "other",
+   "value": 21,
+   "sd": null,
+   "unit": "%",
+   "cond": "G' = G'' crossover critical strain (gel-sol transition), amplitude sweep at 37 °C",
+   "src": "Results: Rheology Study (Fig 2C)"
+  },
+  {
+   "label": "L3C",
+   "sample": "gel",
+   "test": "gelation_time",
+   "value": 2,
+   "sd": null,
+   "unit": "h",
+   "cond": "complete surface-to-core depot maturation in PBS pH 7.4 at 37 °C (surface gelation immediate)",
+   "src": "Results: Mesophase Matrix Formation Kinetics"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "0.5 mL L3C-DOX",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 10,
+   "temp_c": 37,
+   "agitation": "continuous shaking at 50 rpm",
+   "replacement": "1 mL collected and replenished with fresh PBS",
+   "duration_raw": null,
+   "sampling_raw": "regular time points",
+   "figure": "Fig 4C",
+   "points": [
+    {
+     "label": "F1",
+     "t_raw": 1,
+     "t_unit": "week",
+     "op": "<",
+     "pct": 25,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In Vitro Drug Release Study"
+    },
+    {
+     "label": "F2",
+     "t_raw": 1,
+     "t_unit": "week",
+     "op": "<",
+     "pct": 25,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In Vitro Drug Release Study"
+    },
+    {
+     "label": "F3",
+     "t_raw": 1,
+     "t_unit": "week",
+     "op": "<",
+     "pct": 25,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In Vitro Drug Release Study"
+    },
+    {
+     "label": "F4",
+     "t_raw": 1,
+     "t_unit": "week",
+     "op": "<",
+     "pct": 25,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In Vitro Drug Release Study"
+    },
+    {
+     "label": "F1",
+     "t_raw": 2,
+     "t_unit": "week",
+     "op": "=",
+     "pct": 4.86,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 1"
+    },
+    {
+     "label": "F2",
+     "t_raw": 2,
+     "t_unit": "week",
+     "op": "=",
+     "pct": 14.05,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 1"
+    },
+    {
+     "label": "F3",
+     "t_raw": 2,
+     "t_unit": "week",
+     "op": "=",
+     "pct": 21.64,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 1"
+    },
+    {
+     "label": "F4",
+     "t_raw": 2,
+     "t_unit": "week",
+     "op": "=",
+     "pct": 35.42,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 1"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "F1",
+     "model": "linear fit (phase 3)",
+     "params": "slope = 0.0064 (unit not stated)",
+     "src": "Table 1"
+    },
+    {
+     "label": "F2",
+     "model": "linear fit (phase 3)",
+     "params": "slope = 0.0222 (unit not stated)",
+     "src": "Table 1"
+    },
+    {
+     "label": "F3",
+     "model": "linear fit (phase 3)",
+     "params": "slope = 0.0359 (unit not stated)",
+     "src": "Table 1"
+    },
+    {
+     "label": "F4",
+     "model": "linear fit (phase 3)",
+     "params": "slope = 0.0477 (unit not stated)",
+     "src": "Table 1"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "F1_blank",
+   "is_control": false,
+   "species": "rat (Sprague Dawley)",
+   "route": "subcutaneous (hind limb)",
+   "dose_raw": "0.5 mL (Methods) or 0.1 mL (Results)",
+   "sampling_raw": "weekly up to 5 weeks",
+   "metrics": [
+    {
+     "name": "depot_retention_time",
+     "value": ">4 (vanished by week 5)",
+     "sd": null,
+     "unit": "week"
+    }
+   ],
+   "note": "No apparent irritation, inflammation, or toxicity vs PBS control",
+   "src": "Experimental Section & Results: In Vivo Biodegradation Study"
+  },
+  {
+   "label": "F1",
+   "is_control": false,
+   "species": "mouse (nude BALB/c)",
+   "route": "subcutaneous (hind limb)",
+   "dose_raw": "0.05 mL",
+   "sampling_raw": "6 weeks",
+   "metrics": [
+    {
+     "name": "local_DOX_residence_time",
+     "value": ">30",
+     "sd": null,
+     "unit": "day"
+    }
+   ],
+   "note": "No depot detected at end of week 6; minimal or no systemic distribution",
+   "src": "Experimental Section: In Vivo Fluorescence Imaging; Results: Live Animal Imaging (Fig 5A-B)"
+  },
+  {
+   "label": "F3",
+   "is_control": false,
+   "species": "mouse (nude BALB/c)",
+   "route": "subcutaneous (hind limb)",
+   "dose_raw": "0.05 mL",
+   "sampling_raw": "6 weeks",
+   "metrics": [
+    {
+     "name": "local_DOX_residence_time",
+     "value": ">19",
+     "sd": null,
+     "unit": "day"
+    }
+   ],
+   "note": "No depot detected at end of week 6; minimal or no systemic distribution",
+   "src": "Experimental Section: In Vivo Fluorescence Imaging; Results: Live Animal Imaging (Fig 5A-B)"
+  },
+  {
+   "label": "F4",
+   "is_control": false,
+   "species": "mouse (nude BALB/c)",
+   "route": "subcutaneous (hind limb)",
+   "dose_raw": "0.05 mL",
+   "sampling_raw": "6 weeks",
+   "metrics": [
+    {
+     "name": "local_DOX_residence_time",
+     "value": "up to 14",
+     "sd": null,
+     "unit": "day"
+    }
+   ],
+   "note": "No fluorescence after day 14; minimal or no systemic distribution",
+   "src": "Experimental Section: In Vivo Fluorescence Imaging; Results: Live Animal Imaging (Fig 5A-B)"
+  },
+  {
+   "label": "free DOX solution (s.c.)",
+   "is_control": true,
+   "species": "mouse (nude BALB/c)",
+   "route": "subcutaneous (hind limb)",
+   "dose_raw": "normal saline DOX solution",
+   "sampling_raw": "6 weeks",
+   "metrics": [
+    {
+     "name": "body_elimination_time",
+     "value": 4,
+     "sd": null,
+     "unit": "day"
+    }
+   ],
+   "note": "Systemic distribution within 24 h; no fluorescence detected after day 4",
+   "src": "Experimental Section: In Vivo Fluorescence Imaging; Results: Live Animal Imaging (Fig 5A-B)"
+  },
+  {
+   "label": "L3C-ICG",
+   "is_control": false,
+   "species": "mouse (BALB/c, 4T1 mammary tumor)",
+   "route": "intratumoral (26G)",
+   "dose_raw": "0.05 mL (5 mg kg−1 ICG equivalent)",
+   "sampling_raw": "7 days",
+   "metrics": [
+    {
+     "name": "intratumoral_retention_time",
+     "value": ">1",
+     "sd": null,
+     "unit": "week"
+    }
+   ],
+   "note": "Localized in tumor only; no fluorescence in systemic circulation or noncancerous organs at day 7",
+   "src": "Experimental Section: In Vivo Fluorescence Imaging; Results: Live Animal Imaging (Fig 5C-F)"
+  },
+  {
+   "label": "ICG solution",
+   "is_control": true,
+   "species": "mouse (BALB/c, 4T1 mammary tumor)",
+   "route": "intratumoral (26G)",
+   "dose_raw": "0.05 mL (5 mg kg−1 ICG in saline)",
+   "sampling_raw": "4 days",
+   "metrics": [
+    {
+     "name": "body_elimination_time",
+     "value": "within 4",
+     "sd": null,
+     "unit": "day"
+    }
+   ],
+   "note": "Leached to systemic circulation; accumulated mainly in liver and kidneys",
+   "src": "Experimental Section: In Vivo Fluorescence Imaging; Results: Live Animal Imaging (Fig 5C-F)"
+  },
+  {
+   "label": "F4",
+   "is_control": false,
+   "species": "mouse (BALB/c, female, 5–7 weeks, 4T1 tumor)",
+   "route": "intratumoral",
+   "dose_raw": "50 μL single injection (12 mg/kg DOX)",
+   "sampling_raw": "2 weeks (tumor/toxicity); >28 days (survival)",
+   "metrics": [
+    {
+     "name": "tumor_burden_reduction_vs_control",
+     "value": ">10",
+     "sd": null,
+     "unit": "fold"
+    },
+    {
+     "name": "median_survival",
+     "value": ">28",
+     "sd": null,
+     "unit": "day"
+    }
+   ],
+   "note": "Nonsignificant serum troponin change vs PBS; gradual body weight gain",
+   "src": "Abstract; Experimental Section & Results: In Vivo Antitumor Activity (Fig 6)"
+  },
+  {
+   "label": "PBS control",
+   "is_control": true,
+   "species": "mouse (BALB/c, female, 5–7 weeks, 4T1 tumor)",
+   "route": "intratumoral",
+   "dose_raw": "50 μL PBS",
+   "sampling_raw": "2 weeks (tumor/toxicity); survival Kaplan-Meier",
+   "metrics": [
+    {
+     "name": "tumor_volume_fold_increase_2w",
+     "value": ">3",
+     "sd": null,
+     "unit": "fold"
+    },
+    {
+     "name": "median_survival",
+     "value": 14,
+     "sd": null,
+     "unit": "day"
+    }
+   ],
+   "note": "Negative control group",
+   "src": "Experimental Section & Results: In Vivo Antitumor Activity (Fig 6)"
+  },
+  {
+   "label": "free DOX solution (i.v.)",
+   "is_control": true,
+   "species": "mouse (BALB/c, female, 5–7 weeks, 4T1 tumor)",
+   "route": "intravenous",
+   "dose_raw": "3 mg/kg twice weekly for 2 weeks (total 12 mg/kg)",
+   "sampling_raw": "2 weeks (tumor/toxicity); survival Kaplan-Meier",
+   "metrics": [
+    {
+     "name": "serum_troponin_vs_PBS",
+     "value": ">2",
+     "sd": null,
+     "unit": "fold"
+    },
+    {
+     "name": "median_survival",
+     "value": 18,
+     "sd": null,
+     "unit": "day"
+    }
+   ],
+   "note": "Body weight loss and cardiotoxicity observed",
+   "src": "Experimental Section & Results: In Vivo Antitumor Activity (Fig 6)"
+  },
+  {
+   "label": "free DOX solution (i.t.)",
+   "is_control": true,
+   "species": "mouse (BALB/c, female, 5–7 weeks, 4T1 tumor)",
+   "route": "intratumoral",
+   "dose_raw": "12 mg/kg single bolus",
+   "sampling_raw": "10 days (all animals died)",
+   "metrics": [
+    {
+     "name": "mortality_1w",
+     "value": ">50",
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "median_survival",
+     "value": 4,
+     "sd": null,
+     "unit": "day"
+    },
+    {
+     "name": "time_to_100pct_mortality",
+     "value": "<=10",
+     "sd": null,
+     "unit": "day"
+    }
+   ],
+   "note": "High systemic toxicity due to leakage from tumor; excluded from 2-week tumor comparison",
+   "src": "Experimental Section & Results: In Vivo Antitumor Activity (Fig 6)"
+  }
+ ],
+ "digitize": [
+  "Fig 2A-D: viscosity vs shear rate (2 curves), hydration viscosity bar, amplitude sweep and frequency sweep G'/G'' curves",
+  "Fig 4C: cumulative in vitro DOX release curves of 4 formulations (F1, F2, F3, F4; total time span not stated in text)",
+  "Fig 4D: in vitro DOX burst release curves comparing L3C-DOX with vs without ammonium chloride (2 curves)",
+  "Fig 5B: subcutaneous DOX fluorescence dissipation curves of 4 groups (F1, F3, F4, free DOX) over ~5 weeks",
+  "Fig 5D: intratumoral ICG fluorescence signal vs time of 2 groups (L3C-ICG, free ICG) over 7 days"
+ ],
+ "flags": [
+  "Figs 2 and 3 do not specify which batch among F1–F4 was tested or whether DOX was loaded; mapped to label L3C",
+  "Fig 4D compares burst release with vs without ammonium chloride (>3-fold reduction), without specifying which batch (F1–F4) was used",
+  "Table 1 footnote says % w/w of total formulation, whereas Methods says DOX (6 mg/mL) was added to the 100% w/w L3C vehicle",
+  "Table 1 reports third-phase linear release slopes without units; Table S1 kinetic fits (comparable r2 across 5 models) are in SI",
+  "Rat s.c. biodegradation dose of F1 is stated as 0.5 mL in Experimental Section (page C) but 0.1 mL in Results (page G)",
+  "Transient cubic phase at 30 s hydration (Fig 3A-ii) was inferred only from dark PLM texture without SAXS; recorded as isotropic (PLM)"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

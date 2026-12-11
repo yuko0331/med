@@ -1,0 +1,1023 @@
+{
+ "pmid": "33668475",
+ "pmcid": "PMC7918509",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "mixed",
+  "reason": "W/O microemulsion precursor forming lamellar LC upon dilution, pre-formed lamellar LC gel, and thermosensitive Pluronic F127 O/W microemulsion"
+ },
+ "system": "Ethyl oleate, Epikuron 200, polysorbate 80, water (W/O ME and LC); ethyl oleate, Labrasol, polysorbate 80, Pluronic F127 (O/W ME)",
+ "route": {
+  "intended": "topical ophthalmic (corneal)",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "bevacizumab",
+   "salt_form": null,
+   "loading_raw": "1.25 mg/mL in W/O ME, 1.6 mg/mL in O/W ME",
+   "src": "Section 2.6; Table 3"
+  },
+  {
+   "name": "bevacizumab",
+   "salt_form": "dioctyl sodium sulfosuccinate (AOT) hydrophobic ion pair (1:150 molar ratio)",
+   "loading_raw": "1.6 mg/mL BVZ equivalent in O/W ME",
+   "src": "Section 2.4; Section 2.6; Table 5"
+  },
+  {
+   "name": "bevacizumab",
+   "salt_form": "cefuroxime (CEF) hydrophobic ion pair (1:150 molar ratio)",
+   "loading_raw": "1.6 mg/mL BVZ equivalent in O/W ME",
+   "src": "Section 2.4; Section 2.6; Table 5"
+  }
+ ],
+ "comp_unit": "mg",
+ "formulations": [
+  {
+   "label": "M1",
+   "comp": {
+    "ethyl oleate": 313,
+    "Epikuron 200": 220,
+    "polysorbate 80": 244,
+    "water": 150
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank W/O microemulsion (~16% w/w aqueous phase)",
+   "src": "Table 3"
+  },
+  {
+   "label": "M2",
+   "comp": {
+    "ethyl oleate": 313,
+    "Epikuron 200": 220,
+    "polysorbate 80": 233
+   },
+   "extra": {
+    "Avastin": "150 µL (diluted to 8.33 mg/mL BVZ with vehicle; final BVZ 1.25 mg/mL)"
+   },
+   "drug_loaded": true,
+   "note": "BVZ-loaded W/O microemulsion",
+   "src": "Table 3; Section 2.6"
+  },
+  {
+   "label": "LC1",
+   "comp": {
+    "ethyl oleate": 313,
+    "Epikuron 200": 220,
+    "polysorbate 80": 286,
+    "water": 350
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank lamellar liquid crystal (~30% w/w aqueous phase)",
+   "src": "Table 3"
+  },
+  {
+   "label": "LC2",
+   "comp": {
+    "ethyl oleate": 313,
+    "Epikuron 200": 227,
+    "polysorbate 80": 250,
+    "water": 170
+   },
+   "extra": {
+    "Avastin": "150 µL (diluted to 8.33 mg/mL BVZ with vehicle)"
+   },
+   "drug_loaded": true,
+   "note": "BVZ-loaded lamellar liquid crystal",
+   "src": "Table 3"
+  },
+  {
+   "label": "PL1",
+   "comp": {
+    "ethyl oleate": 17,
+    "Labrasol": 30,
+    "polysorbate 80": 265,
+    "Pluronic F-127 solution": 937
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank O/W ME; Pluronic F-127 solution is 20% w/w aqueous solution",
+   "src": "Table 3; Section 3.4"
+  },
+  {
+   "label": "PL2",
+   "comp": {
+    "ethyl oleate": 17,
+    "Labrasol": 30,
+    "polysorbate 80": 318,
+    "Pluronic F-127 solution": 773
+   },
+   "extra": {
+    "Avastin": "80 µL undiluted Avastin (2 mg BVZ; final BVZ 1.6 mg/mL)"
+   },
+   "drug_loaded": true,
+   "note": "Free BVZ O/W ME (PL2 Free BVZ in Table 5); Pluronic F-127 solution is 20% w/w in vehicle",
+   "src": "Table 3; Section 2.6"
+  },
+  {
+   "label": "PL2 BVZ-AOT (1:150)",
+   "comp": {},
+   "extra": {
+    "O/W ME vehicle": "ethyl oleate, Labrasol, polysorbate 80, 20% w/w Pluronic F127 solution",
+    "BVZ-AOT (1:150)": "dried ion pair in oil phase (final BVZ 1.6 mg/mL)"
+   },
+   "drug_loaded": true,
+   "note": "Exact mg of components not tabulated in Table 3",
+   "src": "Section 2.4; Section 2.6; Section 3.4; Table 5"
+  },
+  {
+   "label": "PL2 BVZ-CEF (1:150)",
+   "comp": {},
+   "extra": {
+    "O/W ME vehicle": "ethyl oleate, Labrasol, polysorbate 80, 20% w/w Pluronic F127 solution",
+    "BVZ-CEF (1:150)": "dried ion pair in oil phase (final BVZ 1.6 mg/mL)"
+   },
+   "drug_loaded": true,
+   "note": "Exact mg of components not tabulated in Table 3",
+   "src": "Section 2.4; Section 2.6; Section 3.4; Table 5"
+  },
+  {
+   "label": "Pluronic F127 gel",
+   "comp": {},
+   "extra": {
+    "Pluronic F127": "20% w/w in aqueous solution"
+   },
+   "drug_loaded": false,
+   "note": "Blank thermoreversible polymer gel reference",
+   "src": "Section 2.9; Section 3.5; Table 4"
+  },
+  {
+   "label": "Pluronic F127 + BVZ",
+   "comp": {},
+   "extra": {
+    "Pluronic F127": "20% w/w in aqueous/vehicle solution",
+    "BVZ": "incorporated as Avastin"
+   },
+   "drug_loaded": true,
+   "note": "BVZ-loaded thermoreversible polymer gel reference",
+   "src": "Section 3.7; Table 5"
+  }
+ ],
+ "phase": [
+  {
+   "label": "M1",
+   "state": "precursor as prepared (16% w/w water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual inspection and polarized lenses",
+   "src": "Section 2.7; Section 3.3; Section 3.4"
+  },
+  {
+   "label": "M1",
+   "state": "upon water dilution",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual inspection and polarized lenses",
+   "src": "Section 2.7; Section 3.3; Fig 3A"
+  },
+  {
+   "label": "M2",
+   "state": "precursor as prepared",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual inspection and polarized lenses",
+   "src": "Section 2.7; Section 3.3; Section 3.4"
+  },
+  {
+   "label": "M2",
+   "state": "upon aqueous dilution",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual inspection and polarized lenses",
+   "src": "Section 2.7; Section 3.3; Fig 3B"
+  },
+  {
+   "label": "LC1",
+   "state": "as prepared (30% w/w water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual inspection and polarized lenses",
+   "src": "Section 3.3; Section 3.4"
+  },
+  {
+   "label": "LC2",
+   "state": "as prepared",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual inspection and polarized lenses",
+   "src": "Section 3.3; Section 3.4"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Pseudo-ternary phase diagram of ethyl oleate, Epikuron 200:polysorbate 80 (1:1.1 w/w), and water at 25 °C without BVZ (ME and LC regions)",
+   "src": "Fig 3A; Section 2.7; Section 3.3"
+  },
+  {
+   "what": "Pseudo-ternary phase diagram of ethyl oleate, Epikuron 200:polysorbate 80 (1:1.1 w/w), and diluted Avastin (8.33 mg/mL BVZ) at 25 °C (ME and LC regions)",
+   "src": "Fig 3B; Section 2.7; Section 3.3"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "M1",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 0.89,
+   "sd": 0.11,
+   "unit": "× 10^3 mPa·s",
+   "cond": "25 °C, shear rate 0.08 s−1 (Brookfield DV-III+, SC4-25)",
+   "src": "Table 4; Section 2.8"
+  },
+  {
+   "label": "LC1",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 105.58,
+   "sd": 3.5,
+   "unit": "× 10^3 mPa·s",
+   "cond": "25 °C, shear rate 0.08 s−1 (Brookfield DV-III+, SC4-25)",
+   "src": "Table 4; Section 2.8"
+  },
+  {
+   "label": "PL1",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 1.25,
+   "sd": 0.1,
+   "unit": "× 10^3 mPa·s",
+   "cond": "18 °C, shear rate 0.08 s−1 (Brookfield DV-III+, SC4-25)",
+   "src": "Table 4; Section 2.8"
+  },
+  {
+   "label": "PL1",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 3604.03,
+   "sd": 197.28,
+   "unit": "× 10^3 mPa·s",
+   "cond": "32 °C, shear rate 0.08 s−1 (Brookfield DV-III+, SC4-25)",
+   "src": "Table 4; Section 2.8"
+  },
+  {
+   "label": "Pluronic F127 gel",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 1.2,
+   "sd": 0.12,
+   "unit": "× 10^3 mPa·s",
+   "cond": "18 °C, shear rate 0.08 s−1 (Brookfield DV-III+, SC4-25)",
+   "src": "Table 4; Section 2.8"
+  },
+  {
+   "label": "Pluronic F127 gel",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 3647.22,
+   "sd": 231.0,
+   "unit": "× 10^3 mPa·s",
+   "cond": "32 °C, shear rate 0.08 s−1 (Brookfield DV-III+, SC4-25)",
+   "src": "Table 4; Section 2.8"
+  },
+  {
+   "label": "Pluronic F127 gel",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 1,
+   "sd": null,
+   "unit": "min",
+   "cond": "around body temperature, test tube inversion",
+   "src": "Section 3.5 text"
+  },
+  {
+   "label": "PL2",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 3,
+   "sd": null,
+   "unit": "min",
+   "cond": "around body temperature, test tube inversion",
+   "src": "Section 3.5 text"
+  },
+  {
+   "label": "PL2 BVZ-AOT (1:150)",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "1 min, 47 s",
+   "sd": null,
+   "unit": "min, s",
+   "cond": "around body temperature, test tube inversion",
+   "src": "Section 3.5 text"
+  },
+  {
+   "label": "M2",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.08,
+   "sd": 0.02,
+   "unit": "cm·s−1",
+   "cond": "adhesion flow rate (0.1 mL on 18° sloped tear-simulant gel, 10 cm)",
+   "src": "Table 8; Section 2.14"
+  },
+  {
+   "label": "LC2",
+   "sample": "gel",
+   "test": "other",
+   "value": "Not Detectable",
+   "sd": null,
+   "unit": "cm·s−1",
+   "cond": "adhesion flow rate (0.1 mL on 18° sloped tear-simulant gel, stopped halfway)",
+   "src": "Table 8; Section 2.14; Section 3.10"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1_32C",
+   "labels": [
+    "Pluronic F127 + BVZ",
+    "PL2",
+    "PL2 BVZ-AOT (1:150)",
+    "PL2 BVZ-CEF (1:150)"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "1 mL",
+   "medium": "0.1 M phosphate buffer",
+   "medium_ph": 7.2,
+   "volume_ml": 1,
+   "temp_c": 32,
+   "agitation": null,
+   "replacement": "total volume of receiving phase withdrawn at fixed times",
+   "duration_raw": "24 h",
+   "sampling_raw": "0, 0.25, 0.5, 0.75, 1, 2, 4, 7, 24 h",
+   "figure": null,
+   "points": [
+    {
+     "label": "Pluronic F127 + BVZ",
+     "t_raw": 0,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "Pluronic F127 + BVZ",
+     "t_raw": 0.25,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 12.1,
+     "pct_hi": null,
+     "sd": 0.51,
+     "src": "Table 5"
+    },
+    {
+     "label": "Pluronic F127 + BVZ",
+     "t_raw": 0.5,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 21.85,
+     "pct_hi": null,
+     "sd": 0.7,
+     "src": "Table 5"
+    },
+    {
+     "label": "Pluronic F127 + BVZ",
+     "t_raw": 0.75,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 30.45,
+     "pct_hi": null,
+     "sd": 1.32,
+     "src": "Table 5"
+    },
+    {
+     "label": "Pluronic F127 + BVZ",
+     "t_raw": 1,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 44.4,
+     "pct_hi": null,
+     "sd": 0.93,
+     "src": "Table 5"
+    },
+    {
+     "label": "Pluronic F127 + BVZ",
+     "t_raw": 2,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 51.85,
+     "pct_hi": null,
+     "sd": 1.7,
+     "src": "Table 5"
+    },
+    {
+     "label": "Pluronic F127 + BVZ",
+     "t_raw": 4,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 69.55,
+     "pct_hi": null,
+     "sd": 1.95,
+     "src": "Table 5"
+    },
+    {
+     "label": "Pluronic F127 + BVZ",
+     "t_raw": 7,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 78.62,
+     "pct_hi": null,
+     "sd": 1.18,
+     "src": "Table 5"
+    },
+    {
+     "label": "Pluronic F127 + BVZ",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 91.23,
+     "pct_hi": null,
+     "sd": 1.81,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2",
+     "t_raw": 0,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2",
+     "t_raw": 0.25,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 7.05,
+     "pct_hi": null,
+     "sd": 0.24,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2",
+     "t_raw": 0.5,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 14.1,
+     "pct_hi": null,
+     "sd": 0.46,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2",
+     "t_raw": 0.75,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 21.25,
+     "pct_hi": null,
+     "sd": 0.31,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2",
+     "t_raw": 1,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 30.15,
+     "pct_hi": null,
+     "sd": 1.68,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2",
+     "t_raw": 2,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 41.95,
+     "pct_hi": null,
+     "sd": 1.21,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2",
+     "t_raw": 4,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 52.85,
+     "pct_hi": null,
+     "sd": 1.45,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2",
+     "t_raw": 7,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 70.35,
+     "pct_hi": null,
+     "sd": 1.48,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 89.2,
+     "pct_hi": null,
+     "sd": 1.5,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 0,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 0.25,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 0.5,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 0.75,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 1,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 2,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 5.15,
+     "pct_hi": null,
+     "sd": 0.75,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 4,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 7.4,
+     "pct_hi": null,
+     "sd": 0.76,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 7,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 9.05,
+     "pct_hi": null,
+     "sd": 0.88,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 14.5,
+     "pct_hi": null,
+     "sd": 1.12,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 0,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 0.25,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 0.5,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 0.75,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 1,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 2.03,
+     "pct_hi": null,
+     "sd": 0.28,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 2,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 14.17,
+     "pct_hi": null,
+     "sd": 0.9,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 4,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 16.85,
+     "pct_hi": null,
+     "sd": 1.1,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 7,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 21.65,
+     "pct_hi": null,
+     "sd": 0.91,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 25.15,
+     "pct_hi": null,
+     "sd": 1.43,
+     "src": "Table 5"
+    }
+   ],
+   "kinetics": []
+  },
+  {
+   "test": "R2_18C",
+   "labels": [
+    "PL2 BVZ-AOT (1:150)",
+    "PL2 BVZ-CEF (1:150)"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "1 mL",
+   "medium": "0.1 M phosphate buffer",
+   "medium_ph": 7.2,
+   "volume_ml": 1,
+   "temp_c": 18,
+   "agitation": null,
+   "replacement": "total volume of receiving phase withdrawn at fixed times",
+   "duration_raw": "24 h",
+   "sampling_raw": "0, 0.25, 0.5, 0.75, 1, 2, 4, 7, 24 h",
+   "figure": null,
+   "points": [
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 0,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 0.25,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 0.5,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 0.75,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 1,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 2,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 5.05,
+     "pct_hi": null,
+     "sd": 0.7,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 4,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 13.75,
+     "pct_hi": null,
+     "sd": 1.43,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 7,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 19.85,
+     "pct_hi": null,
+     "sd": 1.27,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-AOT (1:150)",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 24.4,
+     "pct_hi": null,
+     "sd": 1.41,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 0,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 0.25,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 0.5,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 0.75,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 1,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 7.36,
+     "pct_hi": null,
+     "sd": 0.58,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 2,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 28.83,
+     "pct_hi": null,
+     "sd": 0.87,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 4,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 45.23,
+     "pct_hi": null,
+     "sd": 1.93,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 7,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 59.69,
+     "pct_hi": null,
+     "sd": 1.57,
+     "src": "Table 5"
+    },
+    {
+     "label": "PL2 BVZ-CEF (1:150)",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 68.5,
+     "pct_hi": null,
+     "sd": 1.86,
+     "src": "Table 5"
+    }
+   ],
+   "kinetics": []
+  }
+ ],
+ "permeation": [
+  {
+   "label": "M2",
+   "membrane": "excised rabbit cornea (0.63 cm2, 32 °C)",
+   "metric": "diffused BVZ in 24 h",
+   "value": 0.56,
+   "sd": 0.09,
+   "unit": "%",
+   "src": "Table 7; Section 2.13"
+  },
+  {
+   "label": "M2",
+   "membrane": "excised rabbit cornea (0.63 cm2, 32 °C)",
+   "metric": "accumulated BVZ in 24 h",
+   "value": 15.24,
+   "sd": 0.95,
+   "unit": "%",
+   "src": "Table 7; Section 2.13"
+  },
+  {
+   "label": "LC2",
+   "membrane": "excised rabbit cornea (0.63 cm2, 32 °C)",
+   "metric": "diffused BVZ in 24 h",
+   "value": 0.7,
+   "sd": 0.11,
+   "unit": "%",
+   "src": "Table 7; Section 2.13"
+  },
+  {
+   "label": "LC2",
+   "membrane": "excised rabbit cornea (0.63 cm2, 32 °C)",
+   "metric": "accumulated BVZ in 24 h",
+   "value": 19.89,
+   "sd": 0.83,
+   "unit": "%",
+   "src": "Table 7; Section 2.13"
+  },
+  {
+   "label": "PL2",
+   "membrane": "excised rabbit cornea (0.63 cm2, 32 °C)",
+   "metric": "diffused BVZ in 24 h",
+   "value": 1.56,
+   "sd": 0.09,
+   "unit": "%",
+   "src": "Table 7; Section 2.13"
+  },
+  {
+   "label": "PL2",
+   "membrane": "excised rabbit cornea (0.63 cm2, 32 °C)",
+   "metric": "accumulated BVZ in 24 h",
+   "value": 4.08,
+   "sd": 0.37,
+   "unit": "%",
+   "src": "Table 7; Section 2.13"
+  }
+ ],
+ "invivo": [],
+ "digitize": [
+  "Fig 3A-B: pseudo-ternary phase diagram boundaries (ME and LC regions) without and with BVZ",
+  "Fig 4A-B: rheograms (shear stress vs shear rate) of M1 and LC1 at 25 °C, PL1 at 18 °C"
+ ],
+ "flags": [
+  "Table 4 reports viscosity in × 10^3 mPa·s (confirmed by Abstract: 1 × 10^3 to >100 × 10^3 mPa·s).",
+  "Lamellar LC phase (Lalpha) for W/O ME dilution and LC1/LC2 was assigned via polarized lenses without SAXS.",
+  "Exact mg composition of PL2 BVZ-AOT (1:150) and PL2 BVZ-CEF (1:150) O/W MEs is not tabulated in Table 3.",
+  "In Table 3, M2 and LC2 use 150 µL diluted Avastin (8.33 mg/mL), whereas PL2 uses 80 µL undiluted Avastin.",
+  "Pluronic F127 gel and Pluronic F127 + BVZ are oil-free 20% w/w poloxamer reference gels included for Table 4/5 comparisons.",
+  "Table 7 non-LC control: BVZ solution (Avastin) showed 0.40 ± 0.11% diffused and 5.16 ± 0.66% corneal accumulation at 24 h.",
+  "Abstract states '0.76–1.56% BVZ diffused', conflicting with Table 7 M2 value of 0.56 ± 0.09%.",
+  "Table 8 non-LC control: distilled water flow rate was 4.81 ± 0.20 cm·s−1 on sloped tear-simulant gel.",
+  "Section 2.16 defines 'mean ± SD' unusually as '(standard deviation/number of replicate)'."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

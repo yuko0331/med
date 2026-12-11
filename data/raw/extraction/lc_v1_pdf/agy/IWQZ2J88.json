@@ -1,0 +1,671 @@
+{
+ "pmid": "30296646",
+ "pmcid": null,
+ "doi": "10.1016/j.colsurfb.2018.09.023",
+ "year": 2019,
+ "journal": "Colloids and Surfaces B: Biointerfaces",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Low-viscosity microemulsion precursors undergoing in situ transition to lamellar LC phase upon aqueous dilution"
+ },
+ "system": "MCT / Solutol HS 15 - Span 80 / water (with ethanol for drug loading)",
+ "route": {
+  "intended": "parenteral",
+  "in_vivo": "parenteral (Section 2.8) / intragastric (Section 3.3)"
+ },
+ "drugs": [
+  {
+   "name": "bufalin",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Section 2.1, Section 2.2, Section 3.2 (Table S2 in ESI)"
+  }
+ ],
+ "comp_unit": "% w/w (exact mass ratios in Table S1, ESI)",
+ "formulations": [
+  {
+   "label": "B",
+   "comp": {},
+   "extra": {
+    "MCT": "reported in Table S1 (ESI)",
+    "Solutol HS 15": "reported in Table S1 (ESI)",
+    "Span 80": "reported in Table S1 (ESI)",
+    "water": "reported in Table S1 (ESI)"
+   },
+   "drug_loaded": false,
+   "note": "Starting microemulsion precursor (higher MCT content than C); exact mass ratio in Table S1 (ESI)",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "B1",
+   "comp": {},
+   "extra": {
+    "MCT": "reported in Table S1 (ESI)",
+    "Solutol HS 15": "reported in Table S1 (ESI)",
+    "Span 80": "reported in Table S1 (ESI)",
+    "water": "reported in Table S1 (ESI)"
+   },
+   "drug_loaded": false,
+   "note": "Water-diluted from B along dilution line (lamellar LC region); exact ratio in Table S1 (ESI)",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "B2",
+   "comp": {},
+   "extra": {
+    "MCT": "reported in Table S1 (ESI)",
+    "Solutol HS 15": "reported in Table S1 (ESI)",
+    "Span 80": "reported in Table S1 (ESI)",
+    "water": "reported in Table S1 (ESI)"
+   },
+   "drug_loaded": false,
+   "note": "Water-diluted from B along dilution line (higher water than B1); exact ratio in Table S1 (ESI)",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "B3",
+   "comp": {},
+   "extra": {
+    "MCT": "reported in Table S1 (ESI)",
+    "Solutol HS 15": "reported in Table S1 (ESI)",
+    "Span 80": "reported in Table S1 (ESI)",
+    "water": "reported in Table S1 (ESI)"
+   },
+   "drug_loaded": false,
+   "note": "Water-diluted from B along dilution line (higher water than B2); exact ratio in Table S1 (ESI)",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "B4",
+   "comp": {},
+   "extra": {
+    "MCT": "reported in Table S1 (ESI)",
+    "Solutol HS 15": "reported in Table S1 (ESI)",
+    "Span 80": "reported in Table S1 (ESI)",
+    "water": "reported in Table S1 (ESI)"
+   },
+   "drug_loaded": false,
+   "note": "Water-diluted from B near LC phase boundary (higher water than B3); exact ratio in Table S1 (ESI)",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "B5",
+   "comp": {},
+   "extra": {
+    "MCT": "reported in Table S1 (ESI)",
+    "Solutol HS 15": "reported in Table S1 (ESI)",
+    "Span 80": "reported in Table S1 (ESI)",
+    "water": "~90% w/w"
+   },
+   "drug_loaded": false,
+   "note": "High-water dilution of B in CE region (~90% w/w water); exact ratio in Table S1 (ESI)",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "C",
+   "comp": {},
+   "extra": {
+    "MCT": "reported in Table S1 (ESI)",
+    "Solutol HS 15": "reported in Table S1 (ESI)",
+    "Span 80": "reported in Table S1 (ESI)",
+    "water": "reported in Table S1 (ESI)"
+   },
+   "drug_loaded": false,
+   "note": "Starting microemulsion precursor (lower MCT content than B); exact mass ratio in Table S1 (ESI)",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "C1",
+   "comp": {},
+   "extra": {
+    "MCT": "reported in Table S1 (ESI)",
+    "Solutol HS 15": "reported in Table S1 (ESI)",
+    "Span 80": "reported in Table S1 (ESI)",
+    "water": "reported in Table S1 (ESI)"
+   },
+   "drug_loaded": false,
+   "note": "Water-diluted from C (lamellar LC region, same hydration as B1); exact ratio in Table S1 (ESI)",
+   "src": "Section 2.2, Section 3.1, Section 3.2"
+  },
+  {
+   "label": "C2",
+   "comp": {},
+   "extra": {
+    "MCT": "reported in Table S1 (ESI)",
+    "Solutol HS 15": "reported in Table S1 (ESI)",
+    "Span 80": "reported in Table S1 (ESI)",
+    "water": "reported in Table S1 (ESI)"
+   },
+   "drug_loaded": false,
+   "note": "Water-diluted from C along dilution line (higher water than C1); exact ratio in Table S1 (ESI)",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "C3",
+   "comp": {},
+   "extra": {
+    "MCT": "reported in Table S1 (ESI)",
+    "Solutol HS 15": "reported in Table S1 (ESI)",
+    "Span 80": "reported in Table S1 (ESI)",
+    "water": "reported in Table S1 (ESI)"
+   },
+   "drug_loaded": false,
+   "note": "Water-diluted from C along dilution line (higher water than C2); exact ratio in Table S1 (ESI)",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "C4",
+   "comp": {},
+   "extra": {
+    "MCT": "reported in Table S1 (ESI)",
+    "Solutol HS 15": "reported in Table S1 (ESI)",
+    "Span 80": "reported in Table S1 (ESI)",
+    "water": "reported in Table S1 (ESI)"
+   },
+   "drug_loaded": false,
+   "note": "Water-diluted from C near LC phase boundary (higher water than C3); exact ratio in Table S1 (ESI)",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "C5",
+   "comp": {},
+   "extra": {
+    "MCT": "reported in Table S1 (ESI)",
+    "Solutol HS 15": "reported in Table S1 (ESI)",
+    "Span 80": "reported in Table S1 (ESI)",
+    "water": "~90% w/w"
+   },
+   "drug_loaded": false,
+   "note": "High-water dilution of C in CE region (~90% w/w water); exact ratio in Table S1 (ESI)",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "B-LC-ME-BUF",
+   "comp": {},
+   "extra": {
+    "MCT": "reported in Table S1 (ESI)",
+    "Solutol HS 15": "reported in Table S1 (ESI)",
+    "Span 80": "reported in Table S1 (ESI)",
+    "water": "reported in Table S1 (ESI)",
+    "ethanol": "≤7.8% (max content)",
+    "bufalin": "reported in Table S2 (ESI), EE >90%"
+   },
+   "drug_loaded": true,
+   "note": "BUF-loaded B carrier containing ethanol (max 7.8%); transitions from ME to lamellar LC upon hydration",
+   "src": "Section 2.2, Section 3.1, Section 3.2"
+  },
+  {
+   "label": "C-LC-ME-BUF",
+   "comp": {},
+   "extra": {
+    "MCT": "reported in Table S1 (ESI)",
+    "Solutol HS 15": "reported in Table S1 (ESI)",
+    "Span 80": "reported in Table S1 (ESI)",
+    "water": "reported in Table S1 (ESI)",
+    "ethanol": "≤7.8% (max content)",
+    "bufalin": "reported in Table S2 (ESI), EE >90%"
+   },
+   "drug_loaded": true,
+   "note": "BUF-loaded C carrier containing ethanol (max 7.8%); transitions from ME to lamellar LC upon hydration",
+   "src": "Section 2.2, Section 3.1, Section 3.2"
+  }
+ ],
+ "phase": [
+  {
+   "label": "B",
+   "state": "undiluted precursor (ME region)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 1c"
+  },
+  {
+   "label": "B1",
+   "state": "hydrated along B dilution line (LC region)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 14.9,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 1c, Fig 2a"
+  },
+  {
+   "label": "B2",
+   "state": "hydrated along B dilution line (LC region)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 1c"
+  },
+  {
+   "label": "B3",
+   "state": "hydrated along B dilution line near LC phase boundary",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha+isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 1c"
+  },
+  {
+   "label": "B4",
+   "state": "hydrated along B dilution line near LC phase boundary",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha+isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 1c"
+  },
+  {
+   "label": "B5",
+   "state": "water content ~90% w/w (CE region, spherical microemulsion droplets)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS, DLS, Cryo-TEM",
+   "src": "Section 3.1, Fig 2b-c"
+  },
+  {
+   "label": "C",
+   "state": "undiluted precursor (ME region)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 1d"
+  },
+  {
+   "label": "C1",
+   "state": "hydrated along C dilution line (LC region)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 1d, Fig 2a"
+  },
+  {
+   "label": "C2",
+   "state": "hydrated along C dilution line (LC region)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 1d"
+  },
+  {
+   "label": "C3",
+   "state": "hydrated along C dilution line near LC phase boundary",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha+isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 1d"
+  },
+  {
+   "label": "C4",
+   "state": "hydrated along C dilution line near LC phase boundary",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha+isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 1d"
+  },
+  {
+   "label": "C5",
+   "state": "water content ~90% w/w (CE region, spherical microemulsion droplets)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS, DLS, Cryo-TEM",
+   "src": "Section 3.1, Fig 2b, Fig 2d"
+  },
+  {
+   "label": "B-LC-ME-BUF",
+   "state": "ME region (undiluted precursor, corresponding to B)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 3a"
+  },
+  {
+   "label": "B-LC-ME-BUF",
+   "state": "LC region (hydrated, corresponding to B1; repeat spacing > 14.9 nm)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 3b"
+  },
+  {
+   "label": "B-LC-ME-BUF",
+   "state": "CE region (water-diluted coarse emulsion)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 3c"
+  },
+  {
+   "label": "C-LC-ME-BUF",
+   "state": "ME region (undiluted precursor, corresponding to C)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 3a"
+  },
+  {
+   "label": "C-LC-ME-BUF",
+   "state": "LC region (hydrated, corresponding to C1)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 3b"
+  },
+  {
+   "label": "C-LC-ME-BUF",
+   "state": "CE region (water-diluted coarse emulsion)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1, Fig 3c"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Pseudo-ternary MCT / Solutol HS 15-Span 80 / water phase diagram at 37 °C with dilution lines B and C",
+   "src": "Fig 1b, Section 2.2"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "B",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "few",
+   "sd": null,
+   "unit": "mPa-s",
+   "cond": "steady shear at 37 °C (Newtonian fluid)",
+   "src": "Section 2.3, Section 3.2, Fig 5a"
+  },
+  {
+   "label": "C",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "few",
+   "sd": null,
+   "unit": "mPa-s",
+   "cond": "steady shear at 37 °C (Newtonian fluid)",
+   "src": "Section 2.3, Section 3.2, Fig 5a"
+  },
+  {
+   "label": "B1",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "shear-thinning (higher than B, lower than C1)",
+   "sd": null,
+   "unit": "not reported",
+   "cond": "steady shear at 37 °C",
+   "src": "Section 2.3, Section 3.2, Fig 5a"
+  },
+  {
+   "label": "C1",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "shear-thinning at low shear rates, slight shear-thickening at higher shear rates (higher than B1)",
+   "sd": null,
+   "unit": "not reported",
+   "cond": "steady shear at 37 °C",
+   "src": "Section 2.3, Section 3.2, Fig 5a"
+  },
+  {
+   "label": "B1",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' at low shear stresses",
+   "sd": null,
+   "unit": "not reported",
+   "cond": "oscillatory frequency sweep at 37 °C",
+   "src": "Section 2.3, Section 3.2, Fig 5b"
+  },
+  {
+   "label": "C1",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' at low shear stresses; G' similar to B1 at higher stresses",
+   "sd": null,
+   "unit": "not reported",
+   "cond": "oscillatory frequency sweep at 37 °C",
+   "src": "Section 2.3, Section 3.2, Fig 5b"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "B-LC-ME-BUF",
+    "C-LC-ME-BUF"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 14,
+   "sample": null,
+   "medium": "PBS buffer (phosphate buffer saline)",
+   "medium_ph": 7.4,
+   "volume_ml": 150,
+   "temp_c": 37,
+   "agitation": null,
+   "replacement": "4 mL replaced with same volume of fresh medium",
+   "duration_raw": "96 h",
+   "sampling_raw": "4 mL at predetermined time points",
+   "figure": "Fig 4",
+   "points": [
+    {
+     "label": "C-LC-ME-BUF",
+     "t_raw": 96,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 48.3,
+     "pct_hi": null,
+     "sd": 2.8,
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "B-LC-ME-BUF",
+     "t_raw": 96,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 67.9,
+     "pct_hi": null,
+     "sd": 3.1,
+     "src": "Section 3.2 text"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "B-LC-ME-BUF",
+     "model": "cumulative release vs square root of time (non-linear due to in situ phase transition)",
+     "params": "not reported (shown in Fig S2, ESI)",
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "C-LC-ME-BUF",
+     "model": "cumulative release vs square root of time (non-linear due to in situ phase transition)",
+     "params": "not reported (shown in Fig S2, ESI)",
+     "src": "Section 3.2 text"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "C-LC-ME-BUF",
+   "is_control": false,
+   "species": "rat (Wistar, n=6)",
+   "route": "parenteral (Section 2.8) / intragastric (Section 3.3)",
+   "dose_raw": "10 mg/kg",
+   "sampling_raw": "5, 15, 30, 45, 60, 90, 120, 240, 360 and 600 min",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 4.1,
+     "sd": null,
+     "unit": "μg/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 1,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 7.87,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 11.11,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "AUC 0-τ",
+     "value": 22.28,
+     "sd": null,
+     "unit": "μg/mL∙h"
+    },
+    {
+     "name": "AUC 0-∞",
+     "value": 27.6,
+     "sd": null,
+     "unit": "μg/mL∙h"
+    }
+   ],
+   "note": "Route inconsistently stated as parenteral in Section 2.8 and intragastric in Section 3.3",
+   "src": "Section 2.8, Section 3.3, Table 2"
+  },
+  {
+   "label": "BUF",
+   "is_control": true,
+   "species": "rat (Wistar, n=6)",
+   "route": "parenteral (Section 2.8) / intragastric (Section 3.3)",
+   "dose_raw": "10 mg/kg",
+   "sampling_raw": "5, 15, 30, 45, 60, 90, 120, 240, 360 and 600 min",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 3.71,
+     "sd": null,
+     "unit": "μg/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 0.25,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 3.66,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 6.05,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "AUC 0-τ",
+     "value": 15.97,
+     "sd": null,
+     "unit": "μg/mL∙h"
+    },
+    {
+     "name": "AUC 0-∞",
+     "value": 27.44,
+     "sd": null,
+     "unit": "μg/mL∙h"
+    }
+   ],
+   "note": "Pure/free BUF control; route inconsistently stated in text",
+   "src": "Section 2.8, Section 3.3, Table 2"
+  }
+ ],
+ "digitize": [
+  "Fig 4: cumulative release curves of 3 groups (BUF suspension, B-LC-ME-BUF, C-LC-ME-BUF) over 96 h at 37 °C",
+  "Fig 6b: rat plasma concentration-time curves of 2 groups (C-LC-ME-BUF and free BUF) over 600 min",
+  "Fig 5a: steady shear viscosity vs shear rate curves of 4 samples (B, B1, C, C1) at 37 °C",
+  "Fig 5b: oscillatory frequency sweep (G', G'') curves of lamellar LC samples (B1, C1) at 37 °C"
+ ],
+ "flags": [
+  "Exact formulation mass ratios (Table S1) and drug loading/EE values (Table S2, except EE >90%) are in ESI, not in text",
+  "In vivo route is contradictory: Section 2.8 states 'parenteral administration', whereas Section 3.3 states 'intragastric administration'",
+  "Control in vitro release (pure BUF aqueous suspension): >90% released within 12 h (Section 3.2, Fig 4)",
+  "Drug-loaded carriers contain ethanol (max 7.8%) used to dissolve BUF, unlike blank B and C series (Section 2.2, 3.1)",
+  "DLS droplet diameters in CE region (~90% w/w water): B5 dH = 24.3 ± 0.8 nm, C5 dH = 18.6 ± 0.5 nm (Section 3.1)",
+  "Water contents along dilution lines B–B4 and C–C4 were indicated only inside Fig 1c–d plots (not in text)"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

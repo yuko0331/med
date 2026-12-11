@@ -1,0 +1,713 @@
+{
+ "task_id": "40087294_fig7",
+ "image_size": [
+  642,
+  1112
+ ],
+ "panels": [
+  {
+   "panel": "a",
+   "kind": "release",
+   "plot_bbox_px": [
+    78,
+    26,
+    610,
+    438
+   ],
+   "x_axis": {
+    "title": "Time (hr)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 78
+     },
+     {
+      "value": 4,
+      "px": 166
+     },
+     {
+      "value": 8,
+      "px": 255
+     },
+     {
+      "value": 12,
+      "px": 344
+     },
+     {
+      "value": 16,
+      "px": 432
+     },
+     {
+      "value": 20,
+      "px": 521
+     },
+     {
+      "value": 24,
+      "px": 609
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative amount permeated (µg cm⁻²)",
+    "unit": "µg/cm2",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 438
+     },
+     {
+      "value": 20,
+      "px": 387
+     },
+     {
+      "value": 40,
+      "px": 335
+     },
+     {
+      "value": 60,
+      "px": 284
+     },
+     {
+      "value": 80,
+      "px": 232
+     },
+     {
+      "value": 100,
+      "px": 181
+     },
+     {
+      "value": 120,
+      "px": 129
+     },
+     {
+      "value": 140,
+      "px": 78
+     },
+     {
+      "value": 160,
+      "px": 26
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "TW-Ethanol ME",
+     "label": null,
+     "style": "filled black upward triangles, solid black line",
+     "points": [
+      {
+       "x": 2,
+       "y": 5.68,
+       "y_err": 2.7,
+       "px": [
+        122,
+        423
+       ]
+      },
+      {
+       "x": 4,
+       "y": 17.27,
+       "y_err": null,
+       "px": [
+        166,
+        394
+       ]
+      },
+      {
+       "x": 6,
+       "y": 31.92,
+       "y_err": null,
+       "px": [
+        211,
+        356
+       ]
+      },
+      {
+       "x": 8,
+       "y": 44.77,
+       "y_err": null,
+       "px": [
+        255,
+        323
+       ]
+      },
+      {
+       "x": 10,
+       "y": 55.4,
+       "y_err": null,
+       "px": [
+        299,
+        295
+       ]
+      },
+      {
+       "x": 24,
+       "y": 145.61,
+       "y_err": 6.24,
+       "px": [
+        609,
+        63
+       ]
+      }
+     ],
+     "note": "Lower error bar cap at 2 h is obscured by lower overlapping markers; upper half-length reported. Error bars at 4–10 h are smaller than the markers and not visible."
+    },
+    {
+     "legend": "TW-PG ME",
+     "label": null,
+     "style": "filled green squares, solid green line",
+     "points": [
+      {
+       "x": 2,
+       "y": 2.88,
+       "y_err": null,
+       "px": [
+        122,
+        431
+       ]
+      },
+      {
+       "x": 4,
+       "y": 10.46,
+       "y_err": null,
+       "px": [
+        166,
+        411
+       ]
+      },
+      {
+       "x": 6,
+       "y": 19.41,
+       "y_err": 2.41,
+       "px": [
+        211,
+        388
+       ]
+      },
+      {
+       "x": 8,
+       "y": 29.49,
+       "y_err": 3.23,
+       "px": [
+        255,
+        362
+       ]
+      },
+      {
+       "x": 10,
+       "y": 40.58,
+       "y_err": 3.83,
+       "px": [
+        299,
+        334
+       ]
+      },
+      {
+       "x": 24,
+       "y": 111.89,
+       "y_err": 5.25,
+       "px": [
+        609,
+        150
+       ]
+      }
+     ],
+     "note": "Marker at 2 h partially overlaps adjacent series."
+    },
+    {
+     "legend": "TW ME",
+     "label": null,
+     "style": "orange asterisks, solid orange line",
+     "points": [
+      {
+       "x": 2,
+       "y": 0.96,
+       "y_err": null,
+       "px": [
+        122,
+        435
+       ]
+      },
+      {
+       "x": 4,
+       "y": 4.36,
+       "y_err": null,
+       "px": [
+        166,
+        427
+       ]
+      },
+      {
+       "x": 6,
+       "y": 9.54,
+       "y_err": null,
+       "px": [
+        211,
+        413
+       ]
+      },
+      {
+       "x": 8,
+       "y": 15.87,
+       "y_err": null,
+       "px": [
+        255,
+        397
+       ]
+      },
+      {
+       "x": 10,
+       "y": 23.16,
+       "y_err": null,
+       "px": [
+        299,
+        378
+       ]
+      },
+      {
+       "x": 24,
+       "y": 88.06,
+       "y_err": null,
+       "px": [
+        609,
+        211
+       ]
+      }
+     ],
+     "note": "Markers at 2 h and 4 h partially overlap Finasteride suspension markers; no error bars extend beyond the markers."
+    },
+    {
+     "legend": "Finasteride suspension",
+     "label": null,
+     "style": "filled blue circles, solid blue line",
+     "points": [
+      {
+       "x": 2,
+       "y": 0.34,
+       "y_err": null,
+       "px": [
+        122,
+        437
+       ]
+      },
+      {
+       "x": 4,
+       "y": 1.28,
+       "y_err": null,
+       "px": [
+        166,
+        435
+       ]
+      },
+      {
+       "x": 6,
+       "y": 2.19,
+       "y_err": null,
+       "px": [
+        211,
+        432
+       ]
+      },
+      {
+       "x": 8,
+       "y": 3.22,
+       "y_err": null,
+       "px": [
+        255,
+        430
+       ]
+      },
+      {
+       "x": 10,
+       "y": 4.1,
+       "y_err": null,
+       "px": [
+        299,
+        427
+       ]
+      },
+      {
+       "x": 24,
+       "y": 12.1,
+       "y_err": null,
+       "px": [
+        609,
+        407
+       ]
+      }
+     ],
+     "note": "Markers at 2 h and 4 h partially overlap TW ME markers; no error bars extend beyond the markers."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Finasteride permeation alone. Markers near 2 h partially overlap near the baseline, but line trajectories and marker geometries allow precise centre readings."
+  },
+  {
+   "panel": "b",
+   "kind": "release",
+   "plot_bbox_px": [
+    86,
+    625,
+    631,
+    1037
+   ],
+   "x_axis": {
+    "title": "Time (hr)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 86
+     },
+     {
+      "value": 4,
+      "px": 176
+     },
+     {
+      "value": 8,
+      "px": 267
+     },
+     {
+      "value": 12,
+      "px": 358
+     },
+     {
+      "value": 16,
+      "px": 449
+     },
+     {
+      "value": 20,
+      "px": 540
+     },
+     {
+      "value": 24,
+      "px": 631
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative amount permeated (µg cm⁻²)",
+    "unit": "µg/cm2",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1037
+     },
+     {
+      "value": 20,
+      "px": 985
+     },
+     {
+      "value": 40,
+      "px": 934
+     },
+     {
+      "value": 60,
+      "px": 882
+     },
+     {
+      "value": 80,
+      "px": 831
+     },
+     {
+      "value": 100,
+      "px": 779
+     },
+     {
+      "value": 120,
+      "px": 728
+     },
+     {
+      "value": 140,
+      "px": 677
+     },
+     {
+      "value": 160,
+      "px": 625
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "TW-Ethanol ME",
+     "label": null,
+     "style": "filled black upward triangles, solid black line",
+     "points": [
+      {
+       "x": 2,
+       "y": 3.27,
+       "y_err": null,
+       "px": [
+        131,
+        1028
+       ]
+      },
+      {
+       "x": 4,
+       "y": 11.94,
+       "y_err": null,
+       "px": [
+        176,
+        1006
+       ]
+      },
+      {
+       "x": 6,
+       "y": 20.68,
+       "y_err": null,
+       "px": [
+        222,
+        983
+       ]
+      },
+      {
+       "x": 8,
+       "y": 31.84,
+       "y_err": null,
+       "px": [
+        267,
+        955
+       ]
+      },
+      {
+       "x": 10,
+       "y": 41.41,
+       "y_err": null,
+       "px": [
+        313,
+        930
+       ]
+      },
+      {
+       "x": 24,
+       "y": 101.25,
+       "y_err": 3.38,
+       "px": [
+        631,
+        776
+       ]
+      }
+     ],
+     "note": "Marker at 2 h is partially obscured behind TW-PG ME and Finasteride suspension markers."
+    },
+    {
+     "legend": "TW-PG ME",
+     "label": null,
+     "style": "filled green squares, solid green line",
+     "points": [
+      {
+       "x": 2,
+       "y": 2.65,
+       "y_err": null,
+       "px": [
+        131,
+        1030
+       ]
+      },
+      {
+       "x": 4,
+       "y": 8.74,
+       "y_err": null,
+       "px": [
+        176,
+        1014
+       ]
+      },
+      {
+       "x": 6,
+       "y": 16.65,
+       "y_err": null,
+       "px": [
+        222,
+        994
+       ]
+      },
+      {
+       "x": 8,
+       "y": 23.86,
+       "y_err": 3.03,
+       "px": [
+        267,
+        975
+       ]
+      },
+      {
+       "x": 10,
+       "y": 32.41,
+       "y_err": 3.87,
+       "px": [
+        313,
+        953
+       ]
+      },
+      {
+       "x": 24,
+       "y": 92.81,
+       "y_err": 9.15,
+       "px": [
+        631,
+        798
+       ]
+      }
+     ],
+     "note": "Upper error bar cap at 24 h extends behind the TW-Ethanol ME marker; lower half-length reported. Marker at 2 h overlaps adjacent markers."
+    },
+    {
+     "legend": "TW-ME",
+     "label": null,
+     "style": "orange asterisks, solid orange line",
+     "points": [
+      {
+       "x": 2,
+       "y": 0.81,
+       "y_err": null,
+       "px": [
+        131,
+        1034
+       ]
+      },
+      {
+       "x": 4,
+       "y": 2.69,
+       "y_err": null,
+       "px": [
+        176,
+        1030
+       ]
+      },
+      {
+       "x": 6,
+       "y": 5.4,
+       "y_err": 2.06,
+       "px": [
+        222,
+        1023
+       ]
+      },
+      {
+       "x": 8,
+       "y": 9.43,
+       "y_err": 2.76,
+       "px": [
+        267,
+        1012
+       ]
+      },
+      {
+       "x": 10,
+       "y": 14.41,
+       "y_err": 3.7,
+       "px": [
+        313,
+        999
+       ]
+      },
+      {
+       "x": 24,
+       "y": 61.11,
+       "y_err": 3.19,
+       "px": [
+        631,
+        879
+       ]
+      }
+     ],
+     "note": "Markers at 2 h and 4 h are largely behind the Finasteride suspension blue circles; positions read from visible asterisk arms and line intercepts."
+    },
+    {
+     "legend": "Finasteride suspension",
+     "label": null,
+     "style": "filled blue circles, solid blue line",
+     "points": [
+      {
+       "x": 2,
+       "y": 1.0,
+       "y_err": null,
+       "px": [
+        131,
+        1034
+       ]
+      },
+      {
+       "x": 4,
+       "y": 1.81,
+       "y_err": null,
+       "px": [
+        176,
+        1032
+       ]
+      },
+      {
+       "x": 6,
+       "y": 3.44,
+       "y_err": null,
+       "px": [
+        222,
+        1028
+       ]
+      },
+      {
+       "x": 8,
+       "y": 4.91,
+       "y_err": null,
+       "px": [
+        267,
+        1024
+       ]
+      },
+      {
+       "x": 10,
+       "y": 6.41,
+       "y_err": null,
+       "px": [
+        313,
+        1020
+       ]
+      },
+      {
+       "x": 24,
+       "y": 14.15,
+       "y_err": null,
+       "px": [
+        631,
+        1000
+       ]
+      }
+     ],
+     "note": "Markers at 2 h and 4 h overlap TW-ME markers; no error bars extend beyond the markers."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Finasteride permeation after mixing with silodosin. Legend prints 'TW-ME' with a hyphen in panel b (versus 'TW ME' in panel a)."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "41598_2024_81453_Fig7_HTML.jpg",
+  "size": [
+   642,
+   1112
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "study_id": "42893475",
+ "drug": {
+  "name": "Vpr-derived antitumor peptide (VDAP); semaglutide",
+  "loading_raw": "10 mg g−1; 10 mg g−1; same peptide loading concentration as VDAP",
+  "salt_form": ""
+ },
+ "comp_unit": "wt.% of basal matrix plus OA, before peptide loading",
+ "FORMULATIONS": [
+  {
+   "label": "F0",
+   "comp": {
+    "OA": 0,
+    "SPC": 35,
+    "SMO": 35,
+    "ethanol": 10,
+    "DMSO": 10
+   },
+   "extra": {
+    "SPC:SMO:ethanol:DMSO": "35:35:10:10 relative mass ratio in basal matrix"
+   },
+   "drug_loaded": false,
+   "note": "OA-free screening matrix lost macroscopic integrity upon hydration.",
+   "comp_sources": {
+    "codex": {
+     "OA": 0
+    },
+    "agy": {
+     "SPC": 35,
+     "SMO": 35,
+     "ethanol": 10,
+     "DMSO": 10
+    }
+   }
+  },
+  {
+   "label": "F1",
+   "comp": {
+    "OA": 2,
+    "SPC": 35,
+    "SMO": 35,
+    "ethanol": 10,
+    "DMSO": 10
+   },
+   "extra": {
+    "SPC:SMO:ethanol:DMSO": "35:35:10:10 relative mass ratio in basal matrix"
+   },
+   "drug_loaded": false,
+   "note": "Low-OA screening formulation.",
+   "comp_sources": {
+    "codex": {
+     "OA": 2
+    },
+    "agy": {
+     "SPC": 35,
+     "SMO": 35,
+     "ethanol": 10,
+     "DMSO": 10
+    }
+   }
+  },
+  {
+   "label": "Blank LLC",
+   "comp": {
+    "OA": 5
+   },
+   "extra": {
+    "SPC:SMO:ethanol:DMSO": "35:35:10:10 relative mass ratio in basal matrix"
+   },
+   "drug_loaded": false,
+   "note": "F2, the selected peptide-free matrix."
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "OA": 10,
+    "SPC": 35,
+    "SMO": 35,
+    "ethanol": 10,
+    "DMSO": 10
+   },
+   "extra": {
+    "SPC:SMO:ethanol:DMSO": "35:35:10:10 relative mass ratio in basal matrix"
+   },
+   "drug_loaded": false,
+   "note": "Further OA addition gave no significant plateau storage modulus difference versus F2.",
+   "comp_sources": {
+    "codex": {
+     "OA": 10
+    },
+    "agy": {
+     "SPC": 35,
+     "SMO": 35,
+     "ethanol": 10,
+     "DMSO": 10
+    }
+   }
+  },
+  {
+   "label": "VDAP-LLC",
+   "comp": {
+    "OA": 5,
+    "SPC": 35,
+    "SMO": 35,
+    "ethanol": 10,
+    "DMSO": 10
+   },
+   "extra": {
+    "SPC:SMO:ethanol:DMSO": "35:35:10:10 relative mass ratio in basal matrix",
+    "VDAP": "10 mg g−1 final peptide concentration"
+   },
+   "drug_loaded": true,
+   "note": "VDAP-loaded F2.",
+   "comp_sources": {
+    "codex": {
+     "OA": 5
+    },
+    "agy": {
+     "SPC": 35,
+     "SMO": 35,
+     "ethanol": 10,
+     "DMSO": 10
+    }
+   }
+  },
+  {
+   "label": "semaglutide-loaded LLC",
+   "comp": {
+    "OA": 5,
+    "SPC": 35,
+    "SMO": 35,
+    "ethanol": 10,
+    "DMSO": 10
+   },
+   "extra": {
+    "SPC:SMO:ethanol:DMSO": "35:35:10:10 relative mass ratio in basal matrix",
+    "semaglutide": "10 mg g−1 final peptide concentration, matched to VDAP"
+   },
+   "drug_loaded": true,
+   "note": "Non-cationic peptide comparator in the same F2 vehicle.",
+   "comp_sources": {
+    "codex": {
+     "OA": 5
+    },
+    "agy": {
+     "SPC": 35,
+     "SMO": 35,
+     "ethanol": 10,
+     "DMSO": 10
+    }
+   }
+  },
+  {
+   "label": "Cy5.5-labeled VDAP-LLC",
+   "comp": {
+    "OA": 5,
+    "SPC": 35,
+    "SMO": 35,
+    "ethanol": 10,
+    "DMSO": 10
+   },
+   "extra": {
+    "SPC:SMO:ethanol:DMSO": "35:35:10:10 relative mass ratio in basal matrix",
+    "Cy5.5-labeled VDAP": "Cy5.5-SE conjugation at 1:1 feed molar ratio; final labeled-peptide loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Fluorescence-tracking variant. Vehicle composition mapped from VDAP-LLC.",
+   "comp_sources": {
+    "codex": {
+     "OA": 5
+    },
+    "agy": {
+     "SPC": 35,
+     "SMO": 35,
+     "ethanol": 10,
+     "DMSO": 10
+    }
+   }
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "SPC": 35,
+    "SMO": 35,
+    "ethanol": 10,
+    "DMSO": 10
+   },
+   "extra": {
+    "OA": "5 wt.% (W_OA / (W_basal + W_OA) × 100%)"
+   },
+   "drug_loaded": false,
+   "note": "Optimal blank matrix; also denoted as Blank LLC or Blank-LLC"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Fixed pH 7.4",
+   "labels": [
+    "VDAP-LLC",
+    "semaglutide-loaded LLC"
+   ],
+   "sample": "0.1 mL VDAP-LLC precursor injected directly into medium; semaglutide comparator matched for depot mass",
+   "medium": "PBS",
+   "volume_ml": 10,
+   "apparatus": "membraneless",
+   "figure": "Fig 4A (VDAP); Fig S5 (semaglutide)"
+  },
+  {
+   "test": "Fixed pH 6.5",
+   "labels": [
+    "VDAP-LLC",
+    "semaglutide-loaded LLC"
+   ],
+   "sample": "0.1 mL VDAP-LLC precursor injected directly into medium; semaglutide comparator matched for depot mass",
+   "medium": "MES buffer",
+   "volume_ml": 10,
+   "apparatus": "membraneless",
+   "figure": "Fig 4A (VDAP); Fig S5 (semaglutide)"
+  },
+  {
+   "test": "Fixed pH 5.0",
+   "labels": [
+    "VDAP-LLC",
+    "semaglutide-loaded LLC"
+   ],
+   "sample": "0.1 mL VDAP-LLC precursor injected directly into medium; semaglutide comparator matched for depot mass",
+   "medium": "acetate buffer",
+   "volume_ml": 10,
+   "apparatus": "membraneless",
+   "figure": "Fig 4A (VDAP); Fig S5 (semaglutide)"
+  },
+  {
+   "test": "Stepwise pH challenge",
+   "labels": [
+    "VDAP-LLC"
+   ],
+   "sample": "0.1 mL precursor injected directly into medium",
+   "medium": "PBS at pH 7.4 for 24 h, then acetate buffer at pH 5.0",
+   "volume_ml": 10,
+   "apparatus": "membraneless",
+   "figure": "Fig 4B"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

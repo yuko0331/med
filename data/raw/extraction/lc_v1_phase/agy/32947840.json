@@ -1,0 +1,281 @@
+{
+ "pmid": "32947840",
+ "pmcid": "PMC7558674",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Bulk cubic and hexagonal LLC gel phases of GMO, PHYT, and DOPE (with Pluronic F127) encapsulating anticancer gold(I) complexes in excess water"
+ },
+ "system": "GMO, PHYT, or DOPE with Pluronic F127 in excess water",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "((triphenylphosphine)-gold(I)-(4,5-dichloroimidazolyl-1H-1yl)) (C-I)",
+   "salt_form": null,
+   "loading_raw": "2 mg per 20 mg lipid (with Pluronic F127 10% w/w of lipid and 200 μL water)",
+   "src": "Abstract; Section 2 (Sample Preparation)"
+  },
+  {
+   "name": "((triphenylphosphine)-gold(I)-(4,5-dicyanoimidazolyl-1H-1yl)) (C-II)",
+   "salt_form": null,
+   "loading_raw": "2 mg per 20 mg lipid (with Pluronic F127 10% w/w of lipid and 200 μL water)",
+   "src": "Abstract; Section 2 (Sample Preparation)"
+  }
+ ],
+ "comp_unit": "mg",
+ "formulations": [
+  {
+   "label": "GMO",
+   "comp": {
+    "GMO": 20
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2 (Sample Preparation); Table 1"
+  },
+  {
+   "label": "GMO/C-I",
+   "comp": {
+    "GMO": 20,
+    "C-I": 2
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Section 2 (Sample Preparation); Table 1"
+  },
+  {
+   "label": "GMO/C-II",
+   "comp": {
+    "GMO": 20,
+    "C-II": 2
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Section 2 (Sample Preparation); Table 1"
+  },
+  {
+   "label": "PHYT",
+   "comp": {
+    "PHYT": 20
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2 (Sample Preparation); Table 1"
+  },
+  {
+   "label": "PHYT/C-I",
+   "comp": {
+    "PHYT": 20,
+    "C-I": 2
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Section 2 (Sample Preparation); Table 1"
+  },
+  {
+   "label": "PHYT/C-II",
+   "comp": {
+    "PHYT": 20,
+    "C-II": 2
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Section 2 (Sample Preparation); Table 1"
+  },
+  {
+   "label": "DOPE",
+   "comp": {
+    "DOPE": 20
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2 (Sample Preparation); Table 1"
+  },
+  {
+   "label": "DOPE/C-I",
+   "comp": {
+    "DOPE": 20,
+    "C-I": 2
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Section 2 (Sample Preparation); Table 1"
+  },
+  {
+   "label": "DOPE/C-II",
+   "comp": {
+    "DOPE": 20,
+    "C-II": 2
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Section 2 (Sample Preparation); Table 1"
+  }
+ ],
+ "phase": [
+  {
+   "label": "GMO",
+   "state": "equilibrated 24 h in excess water (200 μL)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 13.24,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Section 2 (SAXS)"
+  },
+  {
+   "label": "GMO/C-I",
+   "state": "equilibrated 24 h in excess water (200 μL)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.09,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Section 2 (SAXS)"
+  },
+  {
+   "label": "GMO/C-II",
+   "state": "equilibrated 24 h in excess water (200 μL)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.13,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Section 2 (SAXS)"
+  },
+  {
+   "label": "PHYT",
+   "state": "equilibrated 24 h in excess water (200 μL)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 6.54,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Section 2 (SAXS)"
+  },
+  {
+   "label": "PHYT/C-I",
+   "state": "equilibrated 24 h in excess water (200 μL)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 4.9,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Section 2 (SAXS)"
+  },
+  {
+   "label": "PHYT/C-II",
+   "state": "equilibrated 24 h in excess water (200 μL)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.01,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Section 2 (SAXS)"
+  },
+  {
+   "label": "DOPE",
+   "state": "equilibrated 24 h in excess water (200 μL)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 7.31,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Section 2 (SAXS)"
+  },
+  {
+   "label": "DOPE/C-I",
+   "state": "equilibrated 24 h in excess water (200 μL)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 7.03,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Section 2 (SAXS)"
+  },
+  {
+   "label": "DOPE/C-II",
+   "state": "equilibrated 24 h in excess water (200 μL)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 7.25,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Section 2 (SAXS)"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [],
+ "flags": [
+  "Table 1 vs Section 3.1 text lattice parameter discrepancy: DOPE is 7.31 vs 7.39 nm; DOPE/C-I is 7.03 vs 7.02 nm",
+  "All samples in Table 1 (including GMO, PHYT, DOPE) contain Pluronic F127 (10% w/w of lipid), shifting GMO from Pn3m to Im3m",
+  "Structural characterization study only (SAXS, UVRR, ATR-FTIR); no drug release, rheology, permeation, or in vivo data reported",
+  "Section 2 NMR integrity test used separate D2O suspensions (20 mg GMO, about 2 mg F127, 2 mg drug, 0.7 mL D2O)",
+  "Figure 6 caption reverses label order (e.g. C-I/GMO vs GMO/C-I in Table 1) for the same formulations"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1+prompt_v1_phase_addendum.md"
+}

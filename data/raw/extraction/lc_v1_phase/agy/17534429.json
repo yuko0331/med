@@ -1,0 +1,797 @@
+{
+ "pmid": "17534429",
+ "pmcid": "PMC1868779",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "bulk_gel",
+  "reason": "Biophysical SAXS study of bulk hydrated MO/peptide-surfactant mesophases; no drug or dosage form tested, though carrier functionalization is proposed"
+ },
+ "system": "Monoolein (MO) with designer lipid-like peptide surfactants (A6D, DA6, A6K, KA6) in excess PBS buffer (pH 7.4)",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "molar ratio relative to MO (R = moles of surfactant peptide / mole of MO)",
+ "formulations": [
+  {
+   "label": "MO_R0",
+   "comp": {
+    "MO": 1
+   },
+   "extra": {
+    "total lipid": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Unloaded MO-water reference in excess PBS (R = 0)",
+   "src": "Table 1; Materials and Methods"
+  },
+  {
+   "label": "MO_A6D_R0.01",
+   "comp": {
+    "MO": 1,
+    "A6D": 0.01
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Anionic peptide surfactant A6D (C-terminus headgroup)",
+   "src": "Table 1; Table 2; Materials and Methods"
+  },
+  {
+   "label": "MO_A6D_R0.05",
+   "comp": {
+    "MO": 1,
+    "A6D": 0.05
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Anionic peptide surfactant A6D (C-terminus headgroup)",
+   "src": "Table 1; Table 2; Materials and Methods"
+  },
+  {
+   "label": "MO_A6D_R0.10",
+   "comp": {
+    "MO": 1,
+    "A6D": 0.1
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Anionic peptide surfactant A6D (C-terminus headgroup)",
+   "src": "Table 1; Table 2; Materials and Methods"
+  },
+  {
+   "label": "MO_A6K_R0.01",
+   "comp": {
+    "MO": 1,
+    "A6K": 0.01
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Cationic peptide surfactant A6K (C-terminus headgroup)",
+   "src": "Table 1; Materials and Methods"
+  },
+  {
+   "label": "MO_A6K_R0.05",
+   "comp": {
+    "MO": 1,
+    "A6K": 0.05
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Cationic peptide surfactant A6K (C-terminus headgroup)",
+   "src": "Table 1; Materials and Methods"
+  },
+  {
+   "label": "MO_A6K_R0.08",
+   "comp": {
+    "MO": 1,
+    "A6K": 0.08
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Cationic peptide surfactant A6K (C-terminus headgroup)",
+   "src": "Table 1; Materials and Methods"
+  },
+  {
+   "label": "MO_A6K_R0.10",
+   "comp": {
+    "MO": 1,
+    "A6K": 0.1
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Cationic peptide surfactant A6K (C-terminus headgroup)",
+   "src": "Table 1; Materials and Methods"
+  },
+  {
+   "label": "MO_A6K_R0.20",
+   "comp": {
+    "MO": 1,
+    "A6K": 0.2
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Cationic peptide surfactant A6K (C-terminus headgroup)",
+   "src": "Table 1; Materials and Methods"
+  },
+  {
+   "label": "MO_DA6_R0.006",
+   "comp": {
+    "MO": 1,
+    "DA6": 0.006
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Anionic peptide surfactant DA6 (N-terminus headgroup)",
+   "src": "Table 1; Materials and Methods"
+  },
+  {
+   "label": "MO_DA6_R0.01",
+   "comp": {
+    "MO": 1,
+    "DA6": 0.01
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Anionic peptide surfactant DA6 (N-terminus headgroup)",
+   "src": "Table 1; Materials and Methods"
+  },
+  {
+   "label": "MO_DA6_R0.05",
+   "comp": {
+    "MO": 1,
+    "DA6": 0.05
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Anionic peptide surfactant DA6 (N-terminus headgroup)",
+   "src": "Table 1; Materials and Methods"
+  },
+  {
+   "label": "MO_DA6_R0.08",
+   "comp": {
+    "MO": 1,
+    "DA6": 0.08
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Anionic peptide surfactant DA6 (N-terminus headgroup)",
+   "src": "Table 1; Materials and Methods"
+  },
+  {
+   "label": "MO_DA6_R0.10",
+   "comp": {
+    "MO": 1,
+    "DA6": 0.1
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Anionic peptide surfactant DA6 (N-terminus headgroup)",
+   "src": "Table 1; Materials and Methods"
+  },
+  {
+   "label": "MO_KA6_R0.01",
+   "comp": {
+    "MO": 1,
+    "KA6": 0.01
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Cationic peptide surfactant KA6 (N-terminus headgroup)",
+   "src": "Table 1; Table 2; Materials and Methods"
+  },
+  {
+   "label": "MO_KA6_R0.05",
+   "comp": {
+    "MO": 1,
+    "KA6": 0.05
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Cationic peptide surfactant KA6 (N-terminus headgroup)",
+   "src": "Table 1; Table 2; Materials and Methods"
+  },
+  {
+   "label": "MO_KA6_R0.10",
+   "comp": {
+    "MO": 1,
+    "KA6": 0.1
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Cationic peptide surfactant KA6 (N-terminus headgroup)",
+   "src": "Table 1; Table 2; Materials and Methods"
+  },
+  {
+   "label": "MO_KA6_R0.20",
+   "comp": {
+    "MO": 1,
+    "KA6": 0.2
+   },
+   "extra": {
+    "total lipid mixture (MO & peptide surfactant)": "18 wt%",
+    "PBS": "excess water, pH 7.4 (20 mM NaPi, 130 mM NaCl)"
+   },
+   "drug_loaded": false,
+   "note": "Cationic peptide surfactant KA6 (N-terminus headgroup)",
+   "src": "Table 1; Table 2; Materials and Methods"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MO_R0",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 97.75,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "MO_A6D_R0.01",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 104.19,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Table 2"
+  },
+  {
+   "label": "MO_A6D_R0.01",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 93.96,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_A6D_R0.01",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 81.97,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_A6D_R0.01",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 78.04,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_A6D_R0.05",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m+H2",
+   "spacing_value": 89.65,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Table 2 (a of Pn3m in Pn3m & H2 mixture)"
+  },
+  {
+   "label": "MO_A6D_R0.05",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m+H2",
+   "spacing_value": 64.41,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Table 2 (a of H2 in Pn3m & H2 mixture)"
+  },
+  {
+   "label": "MO_A6D_R0.05",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 61.57,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_A6D_R0.05",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 57.28,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_A6D_R0.05",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 55.17,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_A6D_R0.10",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 60.02,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Table 2"
+  },
+  {
+   "label": "MO_A6D_R0.10",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 56.95,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_A6D_R0.10",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 52.99,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_A6D_R0.10",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 51.44,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_A6K_R0.01",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 104.03,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "MO_A6K_R0.05",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 104.03,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "MO_A6K_R0.08",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 106.56,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "MO_A6K_R0.10",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 109.26,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "MO_A6K_R0.20",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 104.42,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "MO_DA6_R0.006",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 98.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "MO_DA6_R0.01",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 104.14,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "MO_DA6_R0.05",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 106.53,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "MO_DA6_R0.08",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 103.85,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "MO_DA6_R0.10",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 60.25,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "MO_KA6_R0.01",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 104.53,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Table 2"
+  },
+  {
+   "label": "MO_KA6_R0.01",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 94.39,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_KA6_R0.01",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 80.88,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_KA6_R0.01",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 75.55,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_KA6_R0.05",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 99.22,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Table 2"
+  },
+  {
+   "label": "MO_KA6_R0.05",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "Pn3m+H2",
+   "spacing_value": 90.52,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2 (a of Pn3m in Pn3m & H2 mixture)"
+  },
+  {
+   "label": "MO_KA6_R0.05",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "Pn3m+H2",
+   "spacing_value": 64.33,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2 (a of H2 in Pn3m & H2 mixture)"
+  },
+  {
+   "label": "MO_KA6_R0.05",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 61.61,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_KA6_R0.05",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 59.33,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_KA6_R0.10",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m+H2",
+   "spacing_value": 95.55,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Table 2 (a of Pn3m in Pn3m & H2 mixture)"
+  },
+  {
+   "label": "MO_KA6_R0.10",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m+H2",
+   "spacing_value": 65.18,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Table 2 (a of H2 in Pn3m & H2 mixture)"
+  },
+  {
+   "label": "MO_KA6_R0.10",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 63.72,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_KA6_R0.10",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 59.82,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_KA6_R0.10",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 57.04,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_KA6_R0.20",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m+H2",
+   "spacing_value": 63.86,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Table 2 (a of H2; traces of Pn3m had undetected a)"
+  },
+  {
+   "label": "MO_KA6_R0.20",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 60.95,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  },
+  {
+   "label": "MO_KA6_R0.20",
+   "state": "fully hydrated in excess PBS (pH 7.4, 18 wt% lipid mixture), incubated 2-3 weeks at RT, equilibrated >=600 s",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 57.06,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 2"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Temperature vs molar ratio R (0–0.2, 25–70 °C) diagram for MO/A6D/PBS (18 wt% lipid); Pn3m and H2 regions with lattice parameters",
+   "src": "Fig 6A"
+  },
+  {
+   "what": "Temperature vs molar ratio R (0–0.2, 25–70 °C) diagram for MO/KA6/PBS (18 wt% lipid); Pn3m and H2 regions with lattice parameters",
+   "src": "Fig 6B"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 6A: T vs R (0–0.2) phase diagram of MO/A6D/PBS (25–70 °C), Pn3m and H2 boundaries and lattice parameters a (Å)",
+  "Fig 6B: T vs R (0–0.2) phase diagram of MO/KA6/PBS (25–70 °C), Pn3m and H2 boundaries and lattice parameters a (Å)",
+  "Fig 7A: Pn3m lattice parameter a vs temperature heating curves (3 curves: binary MO/water [26], MO/A6D/PBS R=0.01, MO/KA6/PBS R=0.01)",
+  "Fig 7B: H2 lattice parameter a vs temperature heating curves (3 curves: binary MO/water [26], MO/A6D/PBS R=0.1, MO/KA6/PBS R=0.1)"
+ ],
+ "flags": [
+  "A6D, DA6, A6K, and KA6 are synthetic lipid-like peptide surfactants (functionalizing amphiphiles), not therapeutic drugs; no active drug was loaded",
+  "Formulation labels (e.g., MO_A6D_R0.01) were inferred from system names and peptide/MO molar ratios R in Tables 1 and 2",
+  "Systems labelled MO-water and MO-peptide-water in Tables 1–2 used excess PBS (20 mM NaPi, 130 mM NaCl, pH 7.4) at 18 wt% lipid",
+  "Coexisting Pn3m+H2 samples with two reported unit-cell parameters a (Pn3m and H2) are recorded as two phase entries distinguished in src",
+  "Text states 52 Å (A6D) and 58 Å (KA6) at R=0.1, 70 °C, whereas Table 2 reports 51.44 Å and 57.04 Å",
+  "Table 1 reports identical Pn3m lattice parameters (104.03 Å) for MO-A6K-water at R=0.01 and R=0.05",
+  "Binary MO/water values at 90–100 °C (H2, 54–52 Å) and >100 °C (L2) in Fig 7/text are from refs [26, 27, 32]",
+  "All peptide-loaded samples showed diffuse low-q SAXS scattering, possibly from coexisting peptide surfactant nanotubes/nanovesicles in excess buffer"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1+prompt_v1_phase_addendum.md"
+}

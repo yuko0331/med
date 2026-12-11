@@ -1,0 +1,491 @@
+{
+ "pmid": "38579106",
+ "pmcid": "PMC11040581",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Drug-free bulk MO/OA lyotropic LC coatings (excess buffer) and 60/40 w/w pastes undergoing pH-programmed phase transitions"
+ },
+ "system": "Monoolein (MO) doped with oleic acid (OA) in buffers with urea–urease and methyl formate pH triggers",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "wt% of OA/MO lipid matrix (as reported)",
+ "formulations": [
+  {
+   "label": "MO",
+   "comp": {
+    "oleic acid": 0
+   },
+   "extra": {
+    "monoolein": "neat MO (absence of OA)"
+   },
+   "drug_loaded": false,
+   "note": "Hydrated in excess pH buffer",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers; Fig 2a"
+  },
+  {
+   "label": "5%OA/MO",
+   "comp": {
+    "oleic acid": 5
+   },
+   "extra": {
+    "monoolein": "balance of OA/MO lipid matrix"
+   },
+   "drug_loaded": false,
+   "note": "1st SAXS peak q ~ 0.92 nm–1 at pH 10",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers (Fig S2)"
+  },
+  {
+   "label": "10%OA/MO",
+   "comp": {
+    "oleic acid": 10
+   },
+   "extra": {
+    "monoolein": "balance (200 μL 50/50 w/w MO/EtOH + 20 μL 50/50 w/w OA/EtOH, dried 48 h)"
+   },
+   "drug_loaded": false,
+   "note": "Tested as ~61 nm capillary coating in excess solution (SAXS) and 100 μL under 1 mL solution (viscosity)",
+   "src": "Methods: Preparation of a 10%OA/MO (w/w) Matrix"
+  },
+  {
+   "label": "15%OA/MO",
+   "comp": {
+    "oleic acid": 15
+   },
+   "extra": {
+    "monoolein": "balance of OA/MO lipid matrix"
+   },
+   "drug_loaded": false,
+   "note": "Inert toward pH across pH 4, 7, and 10",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers (Fig S2)"
+  },
+  {
+   "label": "20%OA/MO",
+   "comp": {
+    "oleic acid": 20
+   },
+   "extra": {
+    "monoolein": "balance of OA/MO lipid matrix"
+   },
+   "drug_loaded": false,
+   "note": "Inert toward pH across pH 4, 7, and 10",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers (Fig S2)"
+  },
+  {
+   "label": "10%OA/MO_60_40_paste",
+   "comp": {
+    "oleic acid": 10
+   },
+   "extra": {
+    "monoolein": "balance of OA/MO lipid matrix",
+    "lipid_to_aqueous": "60/40 (w/w, lipid/aqueous)",
+    "aqueous_trigger": "3.18 mL urease (0.254 mg/mL) + 0.8 mL pH 4 water + 200 μL methyl formate + 20 μL 2 M urea"
+   },
+   "drug_loaded": false,
+   "note": "Bulk paste for PLM and optical transparency cycle",
+   "src": "Methods: Polarized Light Microscopy and Optical Transparency Study"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MO",
+   "state": "soaked in excess pH 3 buffer",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers"
+  },
+  {
+   "label": "MO",
+   "state": "soaked in excess pH 4 buffer",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 2a caption; Results: SAXS of 10%OA/MO in Varying pH Buffers"
+  },
+  {
+   "label": "MO",
+   "state": "soaked in excess pH 7 buffer",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 2a caption; Results: SAXS of 10%OA/MO in Varying pH Buffers"
+  },
+  {
+   "label": "MO",
+   "state": "soaked in excess pH 10 buffer",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 2a caption; Results: SAXS of 10%OA/MO in Varying pH Buffers"
+  },
+  {
+   "label": "5%OA/MO",
+   "state": "soaked in excess pH 4 buffer",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers (Fig S2)"
+  },
+  {
+   "label": "5%OA/MO",
+   "state": "soaked in excess pH 7 buffer",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "H2+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers (Fig S2)"
+  },
+  {
+   "label": "5%OA/MO",
+   "state": "soaked in excess pH 10 buffer (1st peak q ~ 0.92 nm–1)",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers (Fig S2)"
+  },
+  {
+   "label": "10%OA/MO",
+   "state": "soaked in excess pH 4 buffer",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers; Fig 2b"
+  },
+  {
+   "label": "10%OA/MO",
+   "state": "soaked in excess pH 7 buffer",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers; Fig 2b"
+  },
+  {
+   "label": "10%OA/MO",
+   "state": "soaked in excess pH 10 buffer (1st peak q ~ 0.72 nm–1)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers; Fig 2b"
+  },
+  {
+   "label": "15%OA/MO",
+   "state": "soaked in excess pH 4 buffer",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers (Fig S2)"
+  },
+  {
+   "label": "15%OA/MO",
+   "state": "soaked in excess pH 7 buffer",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers (Fig S2)"
+  },
+  {
+   "label": "15%OA/MO",
+   "state": "soaked in excess pH 10 buffer",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers (Fig S2)"
+  },
+  {
+   "label": "20%OA/MO",
+   "state": "soaked in excess pH 4 buffer",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers (Fig S2)"
+  },
+  {
+   "label": "20%OA/MO",
+   "state": "soaked in excess pH 7 buffer",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers (Fig S2)"
+  },
+  {
+   "label": "20%OA/MO",
+   "state": "soaked in excess pH 10 buffer",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS of 10%OA/MO in Varying pH Buffers (Fig S2)"
+  },
+  {
+   "label": "10%OA/MO",
+   "state": "5% (v/v) methyl formate reaction (initial pH 10), 0–60 min",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Pn3m to HII Transition Triggered by Methyl Formate Hydrolysis"
+  },
+  {
+   "label": "10%OA/MO",
+   "state": "5% (v/v) methyl formate reaction, 260–300 min onward (pH 4 down to >3)",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "H2+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Pn3m to HII Transition Triggered by Methyl Formate Hydrolysis"
+  },
+  {
+   "label": "10%OA/MO",
+   "state": "5% (v/v) methyl formate reaction, end of reaction (~16 h, pH ≤ 3)",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Pn3m to HII Transition Triggered by Methyl Formate Hydrolysis"
+  },
+  {
+   "label": "10%OA/MO",
+   "state": "urea–urease reaction (initial pH < 4), 0–5 min (and at pH 7)",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: HII to Im3m Transition Triggered by Urea–Urease"
+  },
+  {
+   "label": "10%OA/MO",
+   "state": "urea–urease reaction, >5 to 20 min (pH 8 to <8.2)",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "H2+Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: HII to Im3m Transition Triggered by Urea–Urease"
+  },
+  {
+   "label": "10%OA/MO",
+   "state": "urea–urease reaction, >20 min (pH ≥ 8.2)",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: HII to Im3m Transition Triggered by Urea–Urease"
+  },
+  {
+   "label": "10%OA/MO",
+   "state": "combined urea–urease + methyl formate reaction (initial pH < 4), 0–9 min",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: HII to Im3m to HII Transition Triggered by Combining Reactions"
+  },
+  {
+   "label": "10%OA/MO",
+   "state": "combined urea–urease + methyl formate reaction, ~10 min to 2 h (pH ~8)",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: HII to Im3m to HII Transition Triggered by Combining Reactions"
+  },
+  {
+   "label": "10%OA/MO",
+   "state": "combined urea–urease + methyl formate reaction, 2 h to 300 min",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "H2+Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: HII to Im3m to HII Transition Triggered by Combining Reactions"
+  },
+  {
+   "label": "10%OA/MO",
+   "state": "combined urea–urease + methyl formate reaction, 300 min to 16 h (pH 6.8)",
+   "temp_raw": "25–27 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: HII to Im3m to HII Transition Triggered by Combining Reactions"
+  },
+  {
+   "label": "10%OA/MO_60_40_paste",
+   "state": "60/40 (w/w) paste with combined trigger, 0 min (initial pH 4)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and optical transparency",
+   "src": "Results: Optical Transparency and Viscosity Study (Fig 6a, Fig S8)"
+  },
+  {
+   "label": "10%OA/MO_60_40_paste",
+   "state": "60/40 (w/w) paste with combined trigger, 20 min",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2+isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and optical transparency",
+   "src": "Results: Optical Transparency and Viscosity Study (Fig 6a, Fig S8)"
+  },
+  {
+   "label": "10%OA/MO_60_40_paste",
+   "state": "60/40 (w/w) paste with combined trigger, 60 min",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and optical transparency",
+   "src": "Results: Optical Transparency and Viscosity Study (Fig 6a, Fig S8)"
+  },
+  {
+   "label": "10%OA/MO_60_40_paste",
+   "state": "60/40 (w/w) paste with combined trigger, after pH decrease (up to 15 h)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and optical transparency",
+   "src": "Results: Optical Transparency and Viscosity Study (Fig 6a, Fig S8)"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "10%OA/MO",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "increases as cubic phase forms, then drops near initial value as H2 reforms (values in Fig 6b)",
+   "sd": null,
+   "unit": "not reported in text",
+   "cond": "CP25 cone-plate, 0.047 mm gap, shear rate 1 × 10 s–1, room temperature, 100 μL lipid under 1 mL trigger solution",
+   "src": "Methods: Viscosity Measurements; Results: Optical Transparency and Viscosity Study; Fig 6b"
+  }
+ ],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 2a–b: 1D SAXS patterns of MO and 10%OA/MO in pH 4, 7, and 10 buffers at 25 °C (3 curves each)",
+  "Fig 3b,d: time-resolved SAXS patterns and pH, phase identity, and lattice parameter vs time for 10%OA/MO in 5% methyl formate (~16 h)",
+  "Fig 4b,d: time-resolved SAXS patterns and pH, phase identity, and lattice parameter vs time for 10%OA/MO in urea–urease solution (>20 min)",
+  "Fig 5b,d: time-resolved SAXS patterns and pH, phase identity, and lattice parameter vs time for 10%OA/MO in combined triggers (~16 h)",
+  "Fig 6b: viscosity and pH vs time curves for 10%OA/MO during combined urea–urease and methyl formate reaction"
+ ],
+ "flags": [
+  "Drug-free materials study: no drug loaded and no release experiment performed",
+  "10%OA/MO prepared from 20 μL 50%OA/EtOH + 200 μL 50%MO/EtOH (1:10 stock ratio, ~9.1 wt% OA); MO wt% not computed",
+  "Pure MO pH buffer test is stated as pH 3, 7, and 10 in text, but pH 4, 7, and 10 in Fig 2a caption",
+  "Lattice parameters are plotted only in Figs 3d, 4d, and 5d (mislabelled 3c, 4c, 5c in text); only q peak positions in text",
+  "Methods state trigger solutions used pH-adjusted water, whereas Materials and Fig 3–4 captions state 100 mM sodium phosphate buffer",
+  "Urease stock concentration is printed as 0.253 mg/mL in one sentence and 0.254 mg/mL in subsequent sentences in Methods",
+  "PLM/transparency time points printed as '0, 20, 60, and 15 h' and '0, 8, 20, 60, 180, and 15 h' likely mix minutes and hours",
+  "SAXS lipid coating thickness is printed with missing uncertainty value as '61 ± nm' in Methods"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1+prompt_v1_phase_addendum.md"
+}

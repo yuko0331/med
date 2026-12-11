@@ -1,0 +1,157 @@
+{
+ "study_id": "35214184",
+ "formulations": [
+  {
+   "label": "Empty",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "In situ cubic-phase forming lamellar precursor (80:20 % w/w GMO:10 mM PBS) as administered in vivo and loaded into dialysis bags before exposure to excess aqueous medium. Commercial GMO grade reported as 98 wt% monoglycerides, 1.5 wt% diglycerides, and 0.4 wt% free fatty acids."
+  },
+  {
+   "label": "Fluorescein Disodium Salt",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 79.96,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.99,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fluorescein disodium salt",
+     "wt_pct": 0.05,
+     "raw": "0.5 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Lamellar precursor (vehicle 80:20 w/w GMO:10 mM PBS) loaded with 0.5 mg/g fluorescein disodium salt dissolved in the aqueous medium; vehicle components scaled by 0.9995 (note: treating 0.5 mg as added per 1 g of vehicle yields identical rounded wt% values)."
+  },
+  {
+   "label": "Methylene Blue",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 79.96,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.99,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methylene blue",
+     "wt_pct": 0.05,
+     "raw": "0.5 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Lamellar precursor (vehicle 80:20 w/w GMO:10 mM PBS) loaded with 0.5 mg/g methylene blue dissolved in the aqueous medium; vehicle components scaled by 0.9995 (Table 2 gives MW 319.85 g/mol, corresponding to anhydrous methylene blue chloride)."
+  },
+  {
+   "label": "Nile Red",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 79.96,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.99,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "nile red",
+     "wt_pct": 0.05,
+     "raw": "0.5 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Lamellar precursor (vehicle 80:20 w/w GMO:10 mM PBS) loaded with 0.5 mg/g nile red solubilized in preheated GMO; vehicle components scaled by 0.9995."
+  }
+ ],
+ "doses": [
+  {
+   "test": "Dialysis into PBS",
+   "label": "Fluorescein Disodium Salt",
+   "dose_mg": 0.48,
+   "sample_amount": "1 mL of each LLC lamellar phase formulation",
+   "area_cm2": null,
+   "how": "1 mL x 0.9514 g/mL (precursor density estimated from 80:20 w/w GMO:PBS using 0.94 g/mL for GMO and 1.00 g/mL for PBS) x 0.5 mg/g = 0.476 mg",
+   "evidence": "A volume of 1 mL of each LLC lamellar phase formulation was placed in a cellulose acetate dialysis bag (molecular cut-off of 50 kDa) and closed with suitable clips."
+  },
+  {
+   "test": "Dialysis into PBS",
+   "label": "Methylene Blue",
+   "dose_mg": 0.48,
+   "sample_amount": "1 mL of each LLC lamellar phase formulation",
+   "area_cm2": null,
+   "how": "1 mL x 0.9514 g/mL (precursor density estimated from 80:20 w/w GMO:PBS using 0.94 g/mL for GMO and 1.00 g/mL for PBS) x 0.5 mg/g = 0.476 mg",
+   "evidence": "A volume of 1 mL of each LLC lamellar phase formulation was placed in a cellulose acetate dialysis bag (molecular cut-off of 50 kDa) and closed with suitable clips."
+  },
+  {
+   "test": "Dialysis into hydroalcoholic medium",
+   "label": "Nile Red",
+   "dose_mg": 0.48,
+   "sample_amount": "1 mL of each LLC lamellar phase formulation",
+   "area_cm2": null,
+   "how": "1 mL x 0.9514 g/mL (precursor density estimated from 80:20 w/w GMO:PBS using 0.94 g/mL for GMO and 1.00 g/mL for PBS) x 0.5 mg/g = 0.476 mg",
+   "evidence": "A volume of 1 mL of each LLC lamellar phase formulation was placed in a cellulose acetate dialysis bag (molecular cut-off of 50 kDa) and closed with suitable clips."
+  }
+ ],
+ "flags": [
+  "In Section 2.6, the release sample is specified by volume (1 mL lamellar phase) whereas drug loading is specified by mass (0.5 mg/g in Section 2.2 and Fig. 7), and experimental precursor density is not reported; dose_mg (0.48 mg, unrounded 0.476 mg) was computed using ideal volume additivity from canonical densities (GMO 0.94 g/mL, PBS 1.00 g/mL -> 0.9514 g/mL), whereas assuming 1.00 g/mL would give 0.50 mg (release in Fig. 8 is already reported in %).",
+  "Figure 8 caption states release of all three compounds was measured in pH 7.4 buffer solution, whereas Section 2.6 specifies that Nile Red release was measured in 80:20 H2O:EtOH with 1% Tween 80.",
+  "Input article-level drug metadata lists salt_form as 'disodium salt', which applies only to fluorescein disodium salt; methylene blue (MW 319.85 g/mol in Table 2, corresponding to the chloride salt) and nile red (MW 318.4 g/mol, neutral) are not disodium salts."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

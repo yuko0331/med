@@ -1,0 +1,755 @@
+{
+ "pmid": "42685982",
+ "pmcid": null,
+ "doi": "10.1016/j.jconrel.2026.115328",
+ "year": 2026,
+ "journal": "Journal of Controlled Release",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable SPC/GDO/NMP precursors formed bulk LLC depots upon hydration. Lipid ratio determined phase structure and influenced drug release."
+ },
+ "system": "Soya phosphatidylcholine (SPC) and glyceryl dioleate (GDO) dissolved in N-methyl-2-pyrrolidone (NMP)",
+ "route": {
+  "intended": "subcutaneous injection",
+  "in_vivo": "subcutaneous injection into the dorsal region of rats"
+ },
+ "drugs": [
+  {
+   "name": "methylene blue",
+   "salt_form": null,
+   "loading_raw": "0.1 g added per batch; measured precursor content 9.61 ± 0.37 mg/g",
+   "src": "Sections 2.2.1 and 3.4"
+  },
+  {
+   "name": "polydatin",
+   "salt_form": null,
+   "loading_raw": "0.1 g added per batch; measured precursor content 10.02 ± 0.19 mg/g",
+   "src": "Sections 2.2.1 and 3.4"
+  },
+  {
+   "name": "luteolin",
+   "salt_form": null,
+   "loading_raw": "0.1 g added per batch; measured precursor content 9.27 ± 0.34 mg/g",
+   "src": "Sections 2.2.1 and 3.4"
+  }
+ ],
+ "comp_unit": "SPC:GDO mass ratio (w/w)",
+ "formulations": [
+  {
+   "label": "8:2 blank",
+   "comp": {
+    "SPC": 8,
+    "GDO": 2
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g"
+   },
+   "drug_loaded": false,
+   "note": "Formed a lamellar gel.",
+   "src": "Sections 2.2.1 and 3.2; Fig. 2"
+  },
+  {
+   "label": "6:4 blank",
+   "comp": {
+    "SPC": 6,
+    "GDO": 4
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g"
+   },
+   "drug_loaded": false,
+   "note": "Formed a hexagonal gel.",
+   "src": "Sections 2.2.1 and 3.2; Fig. 2"
+  },
+  {
+   "label": "4:6 blank",
+   "comp": {
+    "SPC": 4,
+    "GDO": 6
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g"
+   },
+   "drug_loaded": false,
+   "note": "Formed a predominantly micellar cubic gel with a trace hexagonal component.",
+   "src": "Sections 2.2.1 and 3.2; Fig. 2"
+  },
+  {
+   "label": "2:8 blank",
+   "comp": {
+    "SPC": 2,
+    "GDO": 8
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g"
+   },
+   "drug_loaded": false,
+   "note": "Remained liquid after hydration and at the subcutaneous injection site.",
+   "src": "Sections 2.2.1, 3.1 and 3.2"
+  },
+  {
+   "label": "8:2 methylene blue",
+   "comp": {
+    "SPC": 8,
+    "GDO": 2
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g",
+    "methylene blue": "0.1 g"
+   },
+   "drug_loaded": true,
+   "note": "MD intramatrix diffusion coefficient 7.3 ± 2.3 (10⁻⁸ cm²/s).",
+   "src": "Sections 2.2.1 and 3.5; Table 2"
+  },
+  {
+   "label": "6:4 methylene blue",
+   "comp": {
+    "SPC": 6,
+    "GDO": 4
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g",
+    "methylene blue": "0.1 g"
+   },
+   "drug_loaded": true,
+   "note": "MD intramatrix diffusion coefficient 4.4 ± 1.2 (10⁻⁸ cm²/s).",
+   "src": "Sections 2.2.1 and 3.5; Table 2"
+  },
+  {
+   "label": "4:6 methylene blue",
+   "comp": {
+    "SPC": 4,
+    "GDO": 6
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g",
+    "methylene blue": "0.1 g"
+   },
+   "drug_loaded": true,
+   "note": "MD intramatrix diffusion coefficient 5.7 ± 0.1 (10⁻⁸ cm²/s).",
+   "src": "Sections 2.2.1 and 3.5; Table 2"
+  },
+  {
+   "label": "8:2 polydatin",
+   "comp": {
+    "SPC": 8,
+    "GDO": 2
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g",
+    "polydatin": "0.1 g"
+   },
+   "drug_loaded": true,
+   "note": "MD intramatrix diffusion coefficient 2.4 ± 0.9 (10⁻⁸ cm²/s).",
+   "src": "Sections 2.2.1 and 3.5; Table 2"
+  },
+  {
+   "label": "6:4 polydatin",
+   "comp": {
+    "SPC": 6,
+    "GDO": 4
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g",
+    "polydatin": "0.1 g"
+   },
+   "drug_loaded": true,
+   "note": "MD intramatrix diffusion coefficient 0.7 ± 0.3 (10⁻⁸ cm²/s).",
+   "src": "Sections 2.2.1 and 3.5; Table 2"
+  },
+  {
+   "label": "4:6 polydatin",
+   "comp": {
+    "SPC": 4,
+    "GDO": 6
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g",
+    "polydatin": "0.1 g"
+   },
+   "drug_loaded": true,
+   "note": "MD intramatrix diffusion coefficient 0.9 ± 0.3 (10⁻⁸ cm²/s).",
+   "src": "Sections 2.2.1 and 3.5; Table 2"
+  },
+  {
+   "label": "8:2 luteolin",
+   "comp": {
+    "SPC": 8,
+    "GDO": 2
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g",
+    "luteolin": "0.1 g"
+   },
+   "drug_loaded": true,
+   "note": "MD intramatrix diffusion coefficient 4.6 ± 0.7 (10⁻⁸ cm²/s).",
+   "src": "Sections 2.2.1 and 3.5; Table 2"
+  },
+  {
+   "label": "6:4 luteolin",
+   "comp": {
+    "SPC": 6,
+    "GDO": 4
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g",
+    "luteolin": "0.1 g"
+   },
+   "drug_loaded": true,
+   "note": "MD intramatrix diffusion coefficient 2.8 ± 0.8 (10⁻⁸ cm²/s).",
+   "src": "Sections 2.2.1 and 3.5; Table 2"
+  },
+  {
+   "label": "4:6 luteolin",
+   "comp": {
+    "SPC": 4,
+    "GDO": 6
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g",
+    "luteolin": "0.1 g"
+   },
+   "drug_loaded": true,
+   "note": "MD intramatrix diffusion coefficient 1.6 ± 0.2 (10⁻⁸ cm²/s).",
+   "src": "Sections 2.2.1 and 3.5; Table 2"
+  },
+  {
+   "label": "2:8 methylene blue",
+   "comp": {
+    "SPC": 2,
+    "GDO": 8
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g",
+    "methylene blue": "0.1 g"
+   },
+   "drug_loaded": true,
+   "note": "Nominal combination implied by preparation protocol. Drug-specific preparation and testing at 2:8 were unconfirmed.",
+   "src": "Section 2.2.1"
+  },
+  {
+   "label": "2:8 polydatin",
+   "comp": {
+    "SPC": 2,
+    "GDO": 8
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g",
+    "polydatin": "0.1 g"
+   },
+   "drug_loaded": true,
+   "note": "Nominal combination implied by preparation protocol. Drug-specific preparation and testing at 2:8 were unconfirmed.",
+   "src": "Section 2.2.1"
+  },
+  {
+   "label": "2:8 luteolin",
+   "comp": {
+    "SPC": 2,
+    "GDO": 8
+   },
+   "extra": {
+    "SPC + GDO": "7 g",
+    "NMP": "3 g",
+    "luteolin": "0.1 g"
+   },
+   "drug_loaded": true,
+   "note": "Nominal combination implied by preparation protocol. Drug-specific preparation and testing at 2:8 were unconfirmed.",
+   "src": "Section 2.2.1"
+  }
+ ],
+ "phase": [
+  {
+   "label": "8:2 blank",
+   "state": "after 24 h static equilibration in excess water",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and SAXS",
+   "src": "Sections 2.2.1 and 3.2; Fig. 2A–B"
+  },
+  {
+   "label": "6:4 blank",
+   "state": "after 24 h static equilibration in excess water",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and SAXS",
+   "src": "Sections 2.2.1, 3.2 and 3.3; Fig. 2A–B"
+  },
+  {
+   "label": "4:6 blank",
+   "state": "after 24 h static equilibration in excess water",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "micellar cubic+H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS; trace H2 detected only by SAXS",
+   "src": "Sections 2.2.1 and 3.2; Fig. 2B"
+  },
+  {
+   "label": "2:8 blank",
+   "state": "non-gelling liquid after exposure to excess water",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and SAXS; nearly dark field and broad scattering peak",
+   "src": "Sections 3.1 and 3.2; Fig. 2A–B"
+  },
+  {
+   "label": "6:4 methylene blue",
+   "state": "hydrated drug-loaded gel",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.4; Fig. 4D"
+  },
+  {
+   "label": "6:4 polydatin",
+   "state": "hydrated drug-loaded gel",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.4; Fig. 4D"
+  },
+  {
+   "label": "6:4 luteolin",
+   "state": "hydrated drug-loaded gel",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.4; Fig. 4D"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "8:2 blank",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "<300",
+   "sd": null,
+   "unit": "cP",
+   "cond": "10 s⁻¹ at 25 °C, cone–plate flow sweep",
+   "src": "Sections 2.2.2 and 3.1; Fig. 1B"
+  },
+  {
+   "label": "6:4 blank",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "<300",
+   "sd": null,
+   "unit": "cP",
+   "cond": "10 s⁻¹ at 25 °C, cone–plate flow sweep",
+   "src": "Sections 2.2.2 and 3.1; Fig. 1B"
+  },
+  {
+   "label": "4:6 blank",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "<300",
+   "sd": null,
+   "unit": "cP",
+   "cond": "10 s⁻¹ at 25 °C, cone–plate flow sweep",
+   "src": "Sections 2.2.2 and 3.1; Fig. 1B"
+  },
+  {
+   "label": "2:8 blank",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "<300",
+   "sd": null,
+   "unit": "cP",
+   "cond": "10 s⁻¹ at 25 °C, cone–plate flow sweep",
+   "src": "Sections 2.2.2 and 3.1; Fig. 1B"
+  },
+  {
+   "label": "8:2 blank",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "within seconds",
+   "sd": null,
+   "unit": "seconds",
+   "cond": "Test-tube inversion, 0.5 mL precursor and 2 mL PBS, pH 7.4",
+   "src": "Sections 2.2.1 and 3.1; Fig. 1A"
+  },
+  {
+   "label": "6:4 blank",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "within seconds",
+   "sd": null,
+   "unit": "seconds",
+   "cond": "Test-tube inversion, 0.5 mL precursor and 2 mL PBS, pH 7.4",
+   "src": "Sections 2.2.1 and 3.1; Fig. 1A"
+  },
+  {
+   "label": "4:6 blank",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "within seconds",
+   "sd": null,
+   "unit": "seconds",
+   "cond": "Test-tube inversion, 0.5 mL precursor and 2 mL PBS, pH 7.4",
+   "src": "Sections 2.2.1 and 3.1; Fig. 1A"
+  },
+  {
+   "label": "2:8 blank",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "remained liquid",
+   "sd": null,
+   "unit": null,
+   "cond": "Test-tube inversion, 0.5 mL precursor and 2 mL PBS, pH 7.4",
+   "src": "Sections 2.2.1 and 3.1; Fig. 1A"
+  },
+  {
+   "label": "8:2 blank",
+   "sample": "gel",
+   "test": "other",
+   "value": "G′ > G′′",
+   "sd": null,
+   "unit": null,
+   "cond": "Frequency sweep, 0.1–100 rad/s at 37 °C, 20-mm flat plate",
+   "src": "Sections 2.2.2 and 3.1; Fig. 1D"
+  },
+  {
+   "label": "6:4 blank",
+   "sample": "gel",
+   "test": "other",
+   "value": "G′ > G′′",
+   "sd": null,
+   "unit": null,
+   "cond": "Frequency sweep, 0.1–100 rad/s at 37 °C, 20-mm flat plate",
+   "src": "Sections 2.2.2 and 3.1; Fig. 1D"
+  },
+  {
+   "label": "4:6 blank",
+   "sample": "gel",
+   "test": "other",
+   "value": "G′ > G′′",
+   "sd": null,
+   "unit": null,
+   "cond": "Frequency sweep, 0.1–100 rad/s at 37 °C, 20-mm flat plate",
+   "src": "Sections 2.2.2 and 3.1; Fig. 1D"
+  }
+ ],
+ "release": [
+  {
+   "test": "Methylene blue release by lipid ratio",
+   "labels": [
+    "8:2 methylene blue",
+    "6:4 methylene blue",
+    "4:6 methylene blue",
+    "methylene blue solution"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "0.1 g precursor or drug solution; dialysis bag MWCO 8–14 kDa",
+   "medium": "PBS containing 0.1% chlorobutanol",
+   "medium_ph": 7.4,
+   "volume_ml": 50,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": "10 mL withdrawn and replaced immediately with an equal volume of fresh buffer",
+   "duration_raw": null,
+   "sampling_raw": "Predetermined intervals; 24 h reported",
+   "figure": "Fig. 5A",
+   "points": [
+    {
+     "label": "methylene blue solution",
+     "is_control": true,
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 93.2,
+     "pct_hi": null,
+     "sd": 1.3,
+     "src": "Section 3.5"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "8:2 methylene blue",
+     "model": "first-order",
+     "params": "Higher correlation coefficient; numerical parameters unavailable",
+     "src": "Section 3.5, citing Table S3"
+    },
+    {
+     "label": "methylene blue solution",
+     "is_control": true,
+     "model": "first-order",
+     "params": "Higher correlation coefficient; numerical parameters unavailable",
+     "src": "Section 3.5, citing Table S3"
+    }
+   ],
+   "src": "Sections 2.5 and 3.5; Fig. 5A"
+  },
+  {
+   "test": "Polydatin release by lipid ratio",
+   "labels": [
+    "8:2 polydatin",
+    "6:4 polydatin",
+    "4:6 polydatin",
+    "polydatin solution"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "0.1 g precursor or drug solution; dialysis bag MWCO 8–14 kDa",
+   "medium": "PBS containing 0.1% chlorobutanol",
+   "medium_ph": 7.4,
+   "volume_ml": 50,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": "10 mL withdrawn and replaced immediately with an equal volume of fresh buffer",
+   "duration_raw": null,
+   "sampling_raw": "Predetermined intervals; 24 h reported",
+   "figure": "Fig. 5B",
+   "points": [
+    {
+     "label": "polydatin solution",
+     "is_control": true,
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 87.6,
+     "pct_hi": null,
+     "sd": 1.0,
+     "src": "Section 3.5"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "8:2 polydatin",
+     "model": "first-order",
+     "params": "Higher correlation coefficient; numerical parameters unavailable",
+     "src": "Section 3.5, citing Table S3"
+    },
+    {
+     "label": "polydatin solution",
+     "is_control": true,
+     "model": "first-order",
+     "params": "Higher correlation coefficient; numerical parameters unavailable",
+     "src": "Section 3.5, citing Table S3"
+    }
+   ],
+   "src": "Sections 2.5 and 3.5; Fig. 5B"
+  },
+  {
+   "test": "Luteolin release by lipid ratio",
+   "labels": [
+    "8:2 luteolin",
+    "6:4 luteolin",
+    "4:6 luteolin",
+    "luteolin solution"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "0.1 g precursor or drug solution; dialysis bag MWCO 8–14 kDa",
+   "medium": "PBS containing 0.1% chlorobutanol with 0.5% Tween 80 added",
+   "medium_ph": 7.4,
+   "volume_ml": 50,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": "10 mL withdrawn and replaced immediately with an equal volume of fresh buffer",
+   "duration_raw": null,
+   "sampling_raw": "Predetermined intervals; 24 h reported",
+   "figure": "Fig. 5C",
+   "points": [
+    {
+     "label": "luteolin solution",
+     "is_control": true,
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 42.8,
+     "pct_hi": null,
+     "sd": 1.0,
+     "src": "Section 3.5"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "8:2 luteolin",
+     "model": "first-order",
+     "params": "Higher correlation coefficient; numerical parameters unavailable",
+     "src": "Section 3.5, citing Table S3"
+    },
+    {
+     "label": "luteolin solution",
+     "is_control": true,
+     "model": "first-order",
+     "params": "Higher correlation coefficient; numerical parameters unavailable",
+     "src": "Section 3.5, citing Table S3"
+    }
+   ],
+   "src": "Sections 2.5 and 3.5; Fig. 5C"
+  },
+  {
+   "test": "Cross-drug comparison at fixed SPC:GDO ratio of 6:4",
+   "labels": [
+    "6:4 methylene blue",
+    "6:4 polydatin",
+    "6:4 luteolin"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "0.1 g precursor; dialysis bag MWCO 8–14 kDa",
+   "medium": "PBS containing 0.5% Tween 80",
+   "medium_ph": 7.4,
+   "volume_ml": 50,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": "10 mL withdrawn and replaced immediately with an equal volume of fresh buffer",
+   "duration_raw": null,
+   "sampling_raw": "Predetermined intervals",
+   "figure": "Fig. 5F",
+   "points": [],
+   "kinetics": [],
+   "src": "Sections 2.5 and 3.5; Fig. 5F"
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "2:8 blank",
+   "is_control": false,
+   "species": "male Sprague Dawley rat",
+   "route": "subcutaneous",
+   "dose_raw": "0.5 mL precursor",
+   "sampling_raw": "10 min post-injection",
+   "metrics": [],
+   "note": "Remained liquid at the injection site.",
+   "src": "Sections 2.1, 2.2.1 and 3.1; Fig. 1F caption"
+  },
+  {
+   "label": "6:4 methylene blue",
+   "is_control": false,
+   "species": "male Sprague Dawley rat",
+   "route": "dorsal subcutaneous",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": "Predetermined time points; six rats per depot time point",
+   "metrics": [],
+   "note": "Residual methylene blue decreased over time. The 6:4 assignment follows the adjacent depot photograph caption.",
+   "src": "Sections 2.6 and 3.6; Fig. 6D–E"
+  },
+  {
+   "label": "6:4 polydatin",
+   "is_control": false,
+   "species": "male Sprague Dawley rat",
+   "route": "dorsal subcutaneous",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": "Predetermined time points; six rats per depot time point",
+   "metrics": [],
+   "note": "Residual polydatin decreased over time. The 6:4 assignment follows the adjacent depot photograph caption.",
+   "src": "Sections 2.6 and 3.6; Fig. 6D–E"
+  },
+  {
+   "label": "6:4 luteolin",
+   "is_control": false,
+   "species": "male Sprague Dawley rat",
+   "route": "dorsal subcutaneous",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": "Predetermined time points; six rats per depot time point",
+   "metrics": [],
+   "note": "Residual luteolin decreased over time. The 6:4 assignment follows the adjacent depot photograph caption.",
+   "src": "Sections 2.6 and 3.6; Fig. 6D–E"
+  },
+  {
+   "label": "methylene blue solution",
+   "is_control": true,
+   "species": "male Sprague Dawley rat",
+   "route": "dorsal subcutaneous",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": "1 h specified for statistical comparison; full schedule unavailable",
+   "metrics": [],
+   "note": "Rapid concentration peak and decline; longest elimination half-life among solution controls.",
+   "src": "Sections 2.6 and 3.6; Fig. 6A caption"
+  },
+  {
+   "label": "polydatin solution",
+   "is_control": true,
+   "species": "male Sprague Dawley rat",
+   "route": "dorsal subcutaneous",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": "1 h specified for statistical comparison; full schedule unavailable",
+   "metrics": [],
+   "note": "Rapid concentration peak and decline; highest Cmax among solution controls.",
+   "src": "Sections 2.6 and 3.6; Fig. 6B caption"
+  },
+  {
+   "label": "luteolin solution",
+   "is_control": true,
+   "species": "male Sprague Dawley rat",
+   "route": "dorsal subcutaneous",
+   "dose_raw": "25 mg/kg",
+   "sampling_raw": "1 h specified for statistical comparison; full schedule unavailable",
+   "metrics": [],
+   "note": "Rapid concentration peak and decline; intermediate elimination half-life among solution controls.",
+   "src": "Sections 2.6 and 3.6; Fig. 6C caption"
+  }
+ ],
+ "digitize": [
+  "Fig. 5A: four methylene blue release curves, three lipid ratios and solution. Text reports 24 h for solution; full time span unavailable.",
+  "Fig. 5B: four polydatin release curves, three lipid ratios and solution. Text reports 24 h for solution; full time span unavailable.",
+  "Fig. 5C: four luteolin release curves, three lipid ratios and solution. Text reports 24 h for solution; full time span unavailable.",
+  "Fig. 5F: three drug release curves at SPC:GDO 6:4 in PBS containing 0.5% Tween 80; time span unavailable.",
+  "Fig. S5, cited in Section 3.5: preliminary dialysis, membraneless and Franz-cell release comparisons; curve count and time span unavailable.",
+  "Fig. 6A–C: serum concentration profiles for each drug after solution or precursor injection; curve counts and full time spans unavailable.",
+  "Fig. 6E: residual drug in subcutaneous depots over time for three model compounds; time span unavailable."
+ ],
+ "flags": [
+  "Sections 3.1–3.4: blank labels are inferred from baseline characterization preceding the separate drug-loading study.",
+  "Section 3.5: experimental release-rate order was 8:2 > 4:6 > 6:4 for each drug. Loaded-gel SAXS was explicitly shown only at 6:4.",
+  "Section 3.4 and Fig. 4C: retention after gelation exceeded 93% for each drug at 6:4. This endpoint measures encapsulation after gelation.",
+  "Section 3.4 and Fig. 4D: methylene blue and polydatin increased lattice parameters at 6:4; luteolin produced minimal shifts. Numerical spacings were unavailable.",
+  "Section 2.5: dialysis MWCO was a range, 8–14 kDa. Release temperature and agitation were unspecified.",
+  "Section 2.5: chlorobutanol in the luteolin medium is inferred from Tween 80 addition. The fixed-phase comparison explicitly specifies only PBS and Tween 80.",
+  "Section 3.5: dialysis adds diffusional resistance; replacing 20% of the medium per sample may perturb absolute release kinetics.",
+  "Section 3.5: most hexagonal and cubic formulations favored Higuchi fits. Individual assignments and coefficients require Table S3.",
+  "Section 3.5 and Fig. 5F: at fixed 6:4 in the common medium, release-rate order was methylene blue > luteolin > polydatin.",
+  "Table 2: simulated luteolin diffusion was higher at 6:4 than 4:6, reversing their experimental release-rate order reported in Section 3.5.",
+  "Section 3.6: loaded precursors reduced Cmax and prolonged elimination half-life versus solutions. Numerical parameters were confined to unavailable Tables S4–S6.",
+  "Fig. 6A–D caption: the 6:4 ratio explicitly identifies depot photographs. Lipid ratios for individual pharmacokinetic curves were unspecified.",
+  "Sections 2.6 and 3.6: methods and Fig. 6 caption specify serum, while the pharmacokinetic discussion uses plasma."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

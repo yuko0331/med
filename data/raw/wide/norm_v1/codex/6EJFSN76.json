@@ -1,0 +1,521 @@
+{
+ "study_id": "6EJFSN76",
+ "formulations": [
+  {
+   "label": "PYT-80",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 20.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体。正文明确给出 PYT 与 NMP 的质量比为 80∶20。"
+  },
+  {
+   "label": "PYT-70",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 70.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 30.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体。正文明确给出 PYT 与 NMP 的质量比为 70∶30，图 5A 标明 HCPT 为 0%。"
+  },
+  {
+   "label": "NMP:PYT (0.4:0.6)",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 40.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 60.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "按表 2 黏度筛选样品的 NMP 与 PYT 质量比换算。"
+  },
+  {
+   "label": "DMSO:PYT (0.2:0.8)",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 20.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "按表 2 黏度筛选样品的 DMSO 与 PYT 质量比换算。"
+  },
+  {
+   "label": "DMSO:PYT (0.3:0.7)",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 30.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 70.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "按表 2 黏度筛选样品的 DMSO 与 PYT 质量比换算。"
+  },
+  {
+   "label": "DMSO:PYT (0.4:0.6)",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 40.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 60.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "按表 2 黏度筛选样品的 DMSO 与 PYT 质量比换算。"
+  },
+  {
+   "label": "F1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 49.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 39.92,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 9.98,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Hydroxycamptothecine (HCPT)",
+     "wt_pct": 0.2,
+     "raw": "0.2%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "图 7A 的初始载药量按前体总质量计。载体占 99.80%，其中 PYT、NMP 和水的质量比为 5∶4∶1。"
+  },
+  {
+   "label": "F2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 69.86,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 29.94,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 0.0,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Hydroxycamptothecine (HCPT)",
+     "wt_pct": 0.2,
+     "raw": "0.2%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "图 7A 的 F2 同时对应图 7B 中载药 0.2% 的 PYT-70。载体占 99.80%，PYT、NMP 和水的质量比为 7∶3∶0。原始记录中的 PYT 与 phytantriol 为同一组分。"
+  },
+  {
+   "label": "F3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 79.84,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 19.96,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 0.0,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Hydroxycamptothecine (HCPT)",
+     "wt_pct": 0.2,
+     "raw": "0.2%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "图 7A 的 F3 为载药 0.2% 的 PYT-80。载体占 99.80%，PYT、NMP 和水的质量比为 8∶2∶0。原始记录中的 PYT 与 phytantriol 为同一组分。"
+  },
+  {
+   "label": "PYT-70 with 0.1% HCPT",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 69.93,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 29.97,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Hydroxycamptothecine (HCPT)",
+     "wt_pct": 0.1,
+     "raw": "0.1%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "图 7B 的初始载药量为 0.10%。其余 99.90% 按 PYT 与 NMP 质量比 70∶30 分配。"
+  },
+  {
+   "label": "PYT-70 with 0.5% HCPT",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 69.65,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 29.85,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Hydroxycamptothecine (HCPT)",
+     "wt_pct": 0.5,
+     "raw": "0.5%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "图 7B 的初始载药量为 0.50%。其余 99.50% 按 PYT 与 NMP 质量比 70∶30 分配。前体静置 90 分钟内未见药物析出。"
+  },
+  {
+   "label": "PYT-70 with 1.0% HCPT",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 69.3,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Hydroxycamptothecine (HCPT)",
+     "wt_pct": 1.0,
+     "raw": "1.0%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "图 7B 的初始载药量为 1.00%。其余 99.00% 按 PYT 与 NMP 质量比 70∶30 分配。"
+  },
+  {
+   "label": "PYT-80 with 0.5% HCPT",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 79.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 19.9,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Hydroxycamptothecine (HCPT)",
+     "wt_pct": 0.5,
+     "raw": "0.5%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表 3 列出该前体的载药量。其余 99.50% 按 PYT 与 NMP 质量比 80∶20 分配。静置约 30 分钟后药物开始析出，振摇可重新分散。"
+  },
+  {
+   "label": "PYT_W0",
+   "state": "other",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 0.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "溶胀试验的初始基质含水 0%（w/w），余量全部为植烷三醇。记录的是覆盖缓冲液前的基质。"
+  },
+  {
+   "label": "PYT_W10",
+   "state": "other",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 90.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "溶胀试验的二元基质初始含水 10%（w/w），余量为植烷三醇。原文未单独鉴定该基质覆盖缓冲液前的相态。"
+  },
+  {
+   "label": "PYT_W20",
+   "state": "other",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "溶胀试验的二元基质初始含水 20%（w/w），余量为植烷三醇。原文未单独鉴定该基质覆盖缓冲液前的相态。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Initial composition and HCPT loading comparisons",
+   "label": "F1",
+   "dose_mg": null,
+   "sample_amount": "约 400 µL 载药前体／透析袋",
+   "area_cm2": null,
+   "how": "剂量为每袋前体质量（g）× 2.00 mg/g。原文仅给出取样体积，未报告 F1 的质量或密度。",
+   "evidence": "approximately 400 µL of HCPT-loaded precursor formulation was placed in a dialysis bag"
+  },
+  {
+   "test": "Initial composition and HCPT loading comparisons",
+   "label": "F2",
+   "dose_mg": null,
+   "sample_amount": "约 400 µL 载药前体／透析袋",
+   "area_cm2": null,
+   "how": "剂量为每袋前体质量（g）× 2.00 mg/g。原文仅给出取样体积，未报告 F2 的质量或密度。",
+   "evidence": "approximately 400 µL of HCPT-loaded precursor formulation was placed in a dialysis bag"
+  },
+  {
+   "test": "Initial composition and HCPT loading comparisons",
+   "label": "F3",
+   "dose_mg": null,
+   "sample_amount": "约 400 µL 载药前体／透析袋",
+   "area_cm2": null,
+   "how": "剂量为每袋前体质量（g）× 2.00 mg/g。原文仅给出取样体积，未报告 F3 的质量或密度。",
+   "evidence": "approximately 400 µL of HCPT-loaded precursor formulation was placed in a dialysis bag"
+  },
+  {
+   "test": "Initial composition and HCPT loading comparisons",
+   "label": "PYT-70 with 0.1% HCPT",
+   "dose_mg": null,
+   "sample_amount": "约 400 µL 载药前体／透析袋",
+   "area_cm2": null,
+   "how": "剂量为每袋前体质量（g）× 1.00 mg/g。原文仅给出取样体积，未报告该前体的质量或密度。",
+   "evidence": "approximately 400 µL of HCPT-loaded precursor formulation was placed in a dialysis bag"
+  },
+  {
+   "test": "Initial composition and HCPT loading comparisons",
+   "label": "PYT-70 with 0.5% HCPT",
+   "dose_mg": null,
+   "sample_amount": "约 400 µL 载药前体／透析袋",
+   "area_cm2": null,
+   "how": "剂量为每袋前体质量（g）× 5.00 mg/g。原文仅给出取样体积，未报告该前体的质量或密度。",
+   "evidence": "approximately 400 µL of HCPT-loaded precursor formulation was placed in a dialysis bag"
+  },
+  {
+   "test": "Initial composition and HCPT loading comparisons",
+   "label": "PYT-70 with 1.0% HCPT",
+   "dose_mg": null,
+   "sample_amount": "约 400 µL 载药前体／透析袋",
+   "area_cm2": null,
+   "how": "剂量为每袋前体质量（g）× 10.00 mg/g。原文仅给出取样体积，未报告该前体的质量或密度。",
+   "evidence": "approximately 400 µL of HCPT-loaded precursor formulation was placed in a dialysis bag"
+  }
+ ],
+ "flags": [
+  "正文有一处将 0.5% 载药黏度试验的 NMP 与 PYT 比例写反。此处采用表 2 的列示顺序，并以正文对 PYT-70、PYT-80 的明确定义和图 7 图注核对。",
+  "正文将 0.7–10 mg/mL 与 0.07–1%（w/w）并列作为目标载药范围。各释放组仅报告实际样品的取样体积和质量载药百分比，缺少各组实测的 mg/mL 浓度或前体密度。",
+  "释放试验使用玻璃管固定透析袋以保持释放面积一致，原文未给出面积数值。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

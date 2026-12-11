@@ -1,0 +1,724 @@
+{
+ "pmid": "37311749",
+ "pmcid": "PMC10264425",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Temperature-triggered lamellar mesophase precursor (MLO/water) transforming into cubic depot gel in situ for colitis"
+ },
+ "system": "Monolinolein (MLO) and water",
+ "route": {
+  "intended": "rectal",
+  "in_vivo": "intra-rectal (mouse, 20G feeding needle)"
+ },
+ "drugs": [
+  {
+   "name": "tofacitinib",
+   "salt_form": "citrate",
+   "loading_raw": "5% w/w (5 mg/100 mg gel); also tested at 10% w/w (10 mg)",
+   "src": "Materials; Results: Drugs are efficiently encapsulated and released from TIF-Gel; Methods: Gel preparation"
+  },
+  {
+   "name": "tacrolimus",
+   "salt_form": null,
+   "loading_raw": "1% w/w (1 mg/100 mg gel); also tested at 10% w/w (10 mg)",
+   "src": "Materials; Results: Drugs are efficiently encapsulated and released from TIF-Gel; Methods: Gel preparation"
+  }
+ ],
+ "comp_unit": "% w/w of carrier gel",
+ "formulations": [
+  {
+   "label": "MLO_W12",
+   "comp": {
+    "water": 12
+   },
+   "extra": {
+    "MLO": "balance of binary MLO/water gel"
+   },
+   "drug_loaded": false,
+   "note": "Screened out (remained lamellar at 38 °C)",
+   "src": "Results: Physico-chemical characterization; Fig 1b"
+  },
+  {
+   "label": "MLO_W14",
+   "comp": {
+    "water": 14
+   },
+   "extra": {
+    "MLO": "balance of binary MLO/water gel"
+   },
+   "drug_loaded": false,
+   "note": "Screened out (Lalpha+Ia3d coexistence at 38 °C)",
+   "src": "Results: Physico-chemical characterization; Fig 1b"
+  },
+  {
+   "label": "TIF-Gel",
+   "comp": {
+    "MLO": 84,
+    "water": 16
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Selected blank carrier gel; Lalpha at 25 °C and Ia3d at 38 °C",
+   "src": "Results: Physico-chemical characterization; Fig 1b"
+  },
+  {
+   "label": "MLO_W18",
+   "comp": {
+    "water": 18
+   },
+   "extra": {
+    "MLO": "balance of binary MLO/water gel"
+   },
+   "drug_loaded": false,
+   "note": "Screened out (transitioned to cubic already at 30 °C)",
+   "src": "Results: Physico-chemical characterization; Fig 1b"
+  },
+  {
+   "label": "TIF-Gel-TOFA",
+   "comp": {
+    "MLO": 84,
+    "water": 16
+   },
+   "extra": {
+    "TOFA": "5% w/w (5 mg/100 mg gel)"
+   },
+   "drug_loaded": true,
+   "note": "100% encapsulation; ethanol processing solvent removed by freeze-drying before hydration",
+   "src": "Results: Drugs are efficiently encapsulated and released from TIF-Gel; Methods: Gel preparation"
+  },
+  {
+   "label": "TIF-Gel-TAC",
+   "comp": {
+    "MLO": 84,
+    "water": 16
+   },
+   "extra": {
+    "TAC": "1% w/w (1 mg/100 mg gel)"
+   },
+   "drug_loaded": true,
+   "note": "100% encapsulation; ethanol processing solvent removed by freeze-drying before hydration",
+   "src": "Results: Drugs are efficiently encapsulated and released from TIF-Gel; Methods: Gel preparation"
+  },
+  {
+   "label": "TIF-Gel-TOFA_10",
+   "comp": {
+    "MLO": 84,
+    "water": 16
+   },
+   "extra": {
+    "TOFA": "10% w/w (10 mg)"
+   },
+   "drug_loaded": true,
+   "note": "High-loading TOFA formulation tested for phase stability",
+   "src": "Results: Drugs are efficiently encapsulated and released from TIF-Gel; Methods: Gel preparation"
+  },
+  {
+   "label": "TIF-Gel-TAC_10",
+   "comp": {
+    "MLO": 84,
+    "water": 16
+   },
+   "extra": {
+    "TAC": "10% w/w (10 mg)"
+   },
+   "drug_loaded": true,
+   "note": "High-loading TAC formulation tested for phase stability",
+   "src": "Results: Drugs are efficiently encapsulated and released from TIF-Gel; Methods: Gel preparation"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MLO_W12",
+   "state": "12% w/w water, equilibrated 10 min",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Physico-chemical characterization; Fig 1b"
+  },
+  {
+   "label": "MLO_W12",
+   "state": "12% w/w water, equilibrated 10 min",
+   "temp_raw": "38 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Physico-chemical characterization; Fig 1b"
+  },
+  {
+   "label": "MLO_W14",
+   "state": "14% w/w water, equilibrated 10 min",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Physico-chemical characterization; Fig 1b"
+  },
+  {
+   "label": "MLO_W14",
+   "state": "14% w/w water, equilibrated 10 min",
+   "temp_raw": "38 °C",
+   "with_drug": false,
+   "phase": "Lalpha+Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Physico-chemical characterization; Fig 1b"
+  },
+  {
+   "label": "MLO_W18",
+   "state": "18% w/w water, equilibrated 10 min",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Physico-chemical characterization; Fig 1b"
+  },
+  {
+   "label": "MLO_W18",
+   "state": "18% w/w water, equilibrated 10 min",
+   "temp_raw": "30 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Physico-chemical characterization; Fig 1b"
+  },
+  {
+   "label": "TIF-Gel",
+   "state": "16% w/w water, equilibrated 10 min",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Physico-chemical characterization; Fig 1b"
+  },
+  {
+   "label": "TIF-Gel",
+   "state": "16% w/w water, equilibrated 10 min",
+   "temp_raw": "38 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Physico-chemical characterization; Fig 1b"
+  },
+  {
+   "label": "TIF-Gel",
+   "state": "16% w/w water, after 5 min incubation at 38 °C",
+   "temp_raw": "38 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Physico-chemical characterization; Fig 1c"
+  },
+  {
+   "label": "TIF-Gel",
+   "state": "16% w/w water, cooled back to 25 °C after 38 °C",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Physico-chemical characterization (Supplementary Fig 1)"
+  },
+  {
+   "label": "TIF-Gel",
+   "state": "soaked in 1 mL HEPES buffer for 8 h (water channel dw = 4 nm)",
+   "temp_raw": "38 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 8.7,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results: Physico-chemical characterization; Fig 1f"
+  },
+  {
+   "label": "TIF-Gel",
+   "state": "soaked in HEPES buffer with lipase (100 or 1000 U/mL) for 8 h",
+   "temp_raw": "38 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Physico-chemical characterization; Fig 1f"
+  },
+  {
+   "label": "TIF-Gel",
+   "state": "in vivo, excreted with stool 30 min after rectal application",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Physico-chemical characterization (Supplementary Fig 3)"
+  },
+  {
+   "label": "TIF-Gel",
+   "state": "in vivo, residual gel in colon 6 h after rectal application",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Physico-chemical characterization (Supplementary Fig 3)"
+  },
+  {
+   "label": "TIF-Gel-TOFA",
+   "state": "hydrated precursor before heating",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Drugs are efficiently encapsulated and released from TIF-Gel; Fig 2a"
+  },
+  {
+   "label": "TIF-Gel-TOFA",
+   "state": "heated to rectal temperature",
+   "temp_raw": "38 °C",
+   "with_drug": true,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Drugs are efficiently encapsulated and released from TIF-Gel; Fig 2a"
+  },
+  {
+   "label": "TIF-Gel-TAC",
+   "state": "hydrated precursor before heating",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Drugs are efficiently encapsulated and released from TIF-Gel; Fig 2d"
+  },
+  {
+   "label": "TIF-Gel-TAC",
+   "state": "heated to rectal temperature",
+   "temp_raw": "38 °C",
+   "with_drug": true,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Drugs are efficiently encapsulated and released from TIF-Gel; Fig 2d"
+  },
+  {
+   "label": "TIF-Gel-TOFA_10",
+   "state": "10% w/w TOFA hydrated precursor",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Drugs are efficiently encapsulated and released from TIF-Gel (Supplementary Fig 5)"
+  },
+  {
+   "label": "TIF-Gel-TOFA_10",
+   "state": "10% w/w TOFA heated to rectal temperature",
+   "temp_raw": "38 °C",
+   "with_drug": true,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Drugs are efficiently encapsulated and released from TIF-Gel (Supplementary Fig 5)"
+  },
+  {
+   "label": "TIF-Gel-TAC_10",
+   "state": "10% w/w TAC hydrated precursor",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Drugs are efficiently encapsulated and released from TIF-Gel (Supplementary Fig 5)"
+  },
+  {
+   "label": "TIF-Gel-TAC_10",
+   "state": "10% w/w TAC heated to rectal temperature",
+   "temp_raw": "38 °C",
+   "with_drug": true,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Drugs are efficiently encapsulated and released from TIF-Gel (Supplementary Fig 5)"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "TIF-Gel",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "passable through 20 G needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "1-mL syringe with 20 G animal feeding needle (1.5 in. x 1.9 mm) at room temperature",
+   "src": "Results: Physico-chemical characterization; Methods: Gel preparation"
+  },
+  {
+   "label": "TIF-Gel",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "< 5",
+   "sd": null,
+   "unit": "min",
+   "cond": "38 °C incubation (lamellar to Ia3d cubic transition by SAXS)",
+   "src": "Results: Physico-chemical characterization; Fig 1c"
+  }
+ ],
+ "release": [
+  {
+   "test": "in_vitro_TOFA",
+   "labels": [
+    "TIF-Gel-TOFA"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": "HEPES buffer (3000 nm polycarbonate membrane)",
+   "medium_ph": 7.4,
+   "volume_ml": 8,
+   "temp_c": 37,
+   "agitation": "shaking incubator at 100 rpm",
+   "replacement": "complete replacement with 8 mL fresh medium at each sampling point",
+   "duration_raw": "8 h",
+   "sampling_raw": "0.5, 1, 1.5, 2, 3, 4, 5, 6, 7, 8 h",
+   "figure": "Fig 2b",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "TIF-Gel-TOFA",
+     "model": "not fitted (dynamic phase change; no gel erosion or weight loss)",
+     "params": "not reported",
+     "src": "Results: Drugs are efficiently encapsulated and released from TIF-Gel"
+    }
+   ]
+  },
+  {
+   "test": "in_vitro_TOFA_lipase",
+   "labels": [
+    "TIF-Gel-TOFA"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": null,
+   "sample": "porcine pancreatic lipase (1000 U/mL) added to donor chamber",
+   "medium": "HEPES buffer (3000 nm polycarbonate membrane)",
+   "medium_ph": 7.4,
+   "volume_ml": 8,
+   "temp_c": 37,
+   "agitation": "shaking incubator at 100 rpm",
+   "replacement": "complete replacement with 8 mL fresh medium at each sampling point",
+   "duration_raw": "8 h",
+   "sampling_raw": "0.5, 1, 1.5, 2, 3, 4, 5, 6, 7, 8 h",
+   "figure": "Fig 2b",
+   "points": [],
+   "kinetics": []
+  },
+  {
+   "test": "ex_vivo_TOFA",
+   "labels": [
+    "TIF-Gel-TOFA"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": "HEPES buffer across isolated rat colon/intestinal tissue (2x1x1 mm on 3000 nm polycarbonate membrane)",
+   "medium_ph": 7.4,
+   "volume_ml": 8,
+   "temp_c": 37,
+   "agitation": "shaking incubator at 100 rpm",
+   "replacement": "complete replacement with 8 mL fresh medium at each sampling point",
+   "duration_raw": "8 h",
+   "sampling_raw": "0.5, 1, 1.5, 2, 3, 4, 5, 6, 7, 8 h",
+   "figure": "Fig 2c",
+   "points": [],
+   "kinetics": []
+  },
+  {
+   "test": "in_vitro_TAC",
+   "labels": [
+    "TIF-Gel-TAC"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": "HEPES buffer enriched with 10% or 30% (v/v) EtOH (3000 nm polycarbonate membrane)",
+   "medium_ph": null,
+   "volume_ml": 8,
+   "temp_c": 37,
+   "agitation": "shaking incubator at 100 rpm",
+   "replacement": "complete replacement with 8 mL fresh medium at each sampling point",
+   "duration_raw": "8 h",
+   "sampling_raw": "0.5, 1, 1.5, 2, 3, 4, 5, 6, 7, 8 h",
+   "figure": "Fig 2e",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "TIF-Gel-TAC",
+     "model": "non-Fickian (not Higuchi; no gel erosion or weight loss)",
+     "params": "not fitted (dynamic phase change during release)",
+     "src": "Results: Drugs are efficiently encapsulated and released from TIF-Gel"
+    }
+   ]
+  },
+  {
+   "test": "in_vitro_TAC_lipase",
+   "labels": [
+    "TIF-Gel-TAC"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": null,
+   "sample": "porcine pancreatic lipase (1000 U/mL) added to donor chamber",
+   "medium": "HEPES buffer enriched with 10% or 30% (v/v) EtOH (3000 nm polycarbonate membrane)",
+   "medium_ph": null,
+   "volume_ml": 8,
+   "temp_c": 37,
+   "agitation": "shaking incubator at 100 rpm",
+   "replacement": "complete replacement with 8 mL fresh medium at each sampling point",
+   "duration_raw": "8 h",
+   "sampling_raw": "0.5, 1, 1.5, 2, 3, 4, 5, 6, 7, 8 h",
+   "figure": "Fig 2e",
+   "points": [],
+   "kinetics": []
+  },
+  {
+   "test": "ex_vivo_TAC",
+   "labels": [
+    "TIF-Gel-TAC"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": "HEPES buffer with 10% or 30% (v/v) EtOH across rat colon/intestinal tissue (on polycarbonate membrane)",
+   "medium_ph": null,
+   "volume_ml": 8,
+   "temp_c": 37,
+   "agitation": "shaking incubator at 100 rpm",
+   "replacement": "complete replacement with 8 mL fresh medium at each sampling point",
+   "duration_raw": "8 h",
+   "sampling_raw": "0.5, 1, 1.5, 2, 3, 4, 5, 6, 7, 8 h",
+   "figure": "Fig 2f",
+   "points": [],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "TIF-Gel",
+   "is_control": false,
+   "species": "mouse",
+   "route": "rectal",
+   "dose_raw": "100 mg",
+   "sampling_raw": "0.5 h and 6 h",
+   "metrics": [
+    {
+     "name": "colonic_retention_time",
+     "value": ">= 6",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Adhered to colonic wall for at least 6 h; residual gel at 6 h was Pn3m",
+   "src": "Abstract; Results: Physico-chemical characterization; Discussion (Supplementary Figs 3, 8)"
+  },
+  {
+   "label": "TIF-Gel-TOFA",
+   "is_control": false,
+   "species": "mouse (C57BL/6, female, healthy)",
+   "route": "intra-rectal",
+   "dose_raw": "5 mg TOFA in 100 μL (single enema)",
+   "sampling_raw": "0.25, 1, 2, 4, 6, 12, 24, 48 h",
+   "metrics": [
+    {
+     "name": "Tmax",
+     "value": 0.25,
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Lower peak concentration at 0.25 h and significantly lower AUC0-48h than free TOFA (Fig 6b, d)",
+   "src": "Results: Rectal drug delivery via TIF-Gel; Fig 6; Methods: Pharmacokinetics"
+  },
+  {
+   "label": "TOFA",
+   "is_control": true,
+   "species": "mouse (C57BL/6, female, healthy)",
+   "route": "intra-rectal",
+   "dose_raw": "5 mg TOFA in 100 μL suspension (single enema)",
+   "sampling_raw": "0.25, 1, 2, 4, 6, 12, 24, 48 h",
+   "metrics": [
+    {
+     "name": "Tmax",
+     "value": 0.25,
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Free TOFA suspension; early plasma peak followed by first-order decline (Fig 6b, d)",
+   "src": "Results: Rectal drug delivery via TIF-Gel; Fig 6; Methods: Pharmacokinetics"
+  },
+  {
+   "label": "TIF-Gel-TAC",
+   "is_control": false,
+   "species": "mouse (C57BL/6, female, healthy)",
+   "route": "intra-rectal",
+   "dose_raw": "1 mg TAC in 100 μL (single enema)",
+   "sampling_raw": "0.25, 1, 2, 4, 6, 12, 24, 48 h",
+   "metrics": [],
+   "note": "Negligible systemic plasma circulation; no AUC0-48h difference vs free TAC (Fig 6c, e)",
+   "src": "Results: Rectal drug delivery via TIF-Gel; Fig 6; Methods: Pharmacokinetics"
+  },
+  {
+   "label": "TAC",
+   "is_control": true,
+   "species": "mouse (C57BL/6, female, healthy)",
+   "route": "intra-rectal",
+   "dose_raw": "1 mg TAC in 100 μL suspension (single enema)",
+   "sampling_raw": "0.25, 1, 2, 4, 6, 12, 24, 48 h",
+   "metrics": [],
+   "note": "Free TAC suspension; negligible systemic plasma circulation (Fig 6c, e)",
+   "src": "Results: Rectal drug delivery via TIF-Gel; Fig 6; Methods: Pharmacokinetics"
+  },
+  {
+   "label": "TIF-Gel-TOFA",
+   "is_control": false,
+   "species": "mouse (C57B6/J, female, 6-8 weeks, 2% DSS colitis)",
+   "route": "intra-rectal",
+   "dose_raw": "100 µL (5 mg TOFA/100 μL), 1 day pre-DSS then every other day (also daily)",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Mitigated weight loss, disease score, splenomegaly, colon shortening, and pro-inflammatory cytokines; increased colonic IL-10",
+   "src": "Results: Effect of TIF-Gel-TOFA on DSS-induced acute colitis; Fig 3; Methods"
+  },
+  {
+   "label": "TIF-Gel",
+   "is_control": false,
+   "species": "mouse (C57B6/J, female, 6-8 weeks, 2% DSS colitis)",
+   "route": "intra-rectal",
+   "dose_raw": "100 µL empty gel, 1 day pre-DSS then every other day",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Blank LC gel control in DSS colitis",
+   "src": "Results: Effect of TIF-Gel-TOFA on DSS-induced acute colitis; Fig 3; Methods"
+  },
+  {
+   "label": "TOFA",
+   "is_control": true,
+   "species": "mouse (C57B6/J, female, 6-8 weeks, 2% DSS colitis)",
+   "route": "intra-rectal",
+   "dose_raw": "100 µL in 1% methylcellulose, 1 day pre-DSS then every other day",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Free TOFA in 1% methylcellulose; improved weight loss without improving disease score",
+   "src": "Results: Effect of TIF-Gel-TOFA on DSS-induced acute colitis; Fig 3; Methods"
+  },
+  {
+   "label": "TIF-Gel-TAC",
+   "is_control": false,
+   "species": "mouse (Rag-/- C57BL/6, male and female, 12-15 weeks, T-cell transfer colitis)",
+   "route": "intra-rectal",
+   "dose_raw": "100 μL daily starting day 3 post T-cell transfer",
+   "sampling_raw": "daily up to day 18 or 19 post T-cell transfer",
+   "metrics": [],
+   "note": "Prevented weight loss; reduced diarrhoea, histology score, Th17 cells, IFN-gamma, IL-17, and TNF-alpha vs free TAC",
+   "src": "Results: Effect of TIF-Gel-TAC on T-cell transfer colitis; Figs 4-5; Methods"
+  },
+  {
+   "label": "TIF-Gel",
+   "is_control": false,
+   "species": "mouse (Rag-/- C57BL/6, male and female, 12-15 weeks, T-cell transfer colitis)",
+   "route": "intra-rectal",
+   "dose_raw": "100 μL empty gel daily starting day 3 post T-cell transfer",
+   "sampling_raw": "daily up to day 18 or 19 post T-cell transfer",
+   "metrics": [],
+   "note": "Blank LC gel control; colitis onset around day 10 post T-cell transfer",
+   "src": "Results: Effect of TIF-Gel-TAC on T-cell transfer colitis; Figs 4-5; Methods"
+  },
+  {
+   "label": "TAC",
+   "is_control": true,
+   "species": "mouse (Rag-/- C57BL/6, male and female, 12-15 weeks, T-cell transfer colitis)",
+   "route": "intra-rectal",
+   "dose_raw": "100 μL in 1% nitrocellulose in distilled water daily starting day 3",
+   "sampling_raw": "daily up to day 18 or 19 post T-cell transfer",
+   "metrics": [],
+   "note": "Free TAC in 1% nitrocellulose; colitis onset around day 10; higher histology score than TIF-Gel-TAC",
+   "src": "Results: Effect of TIF-Gel-TAC on T-cell transfer colitis; Figs 4-5; Methods"
+  }
+ ],
+ "digitize": [
+  "Fig 1d: frequency sweep (G' and G'') of TIF-Gel at beginning and end of release (2 sets)",
+  "Fig 1e: flow and yield points of TIF-Gel lamellar precursor and cubic gel (2 bar groups)",
+  "Fig 2b: in vitro release curves of free TOFA, TIF-Gel-TOFA, and TIF-Gel-TOFA with lipase over 8 h (3 curves)",
+  "Fig 2c: ex vivo rat colon release curves of free TOFA and TIF-Gel-TOFA over 8 h (2 curves)",
+  "Fig 2e: in vitro release curves of free TAC, TIF-Gel-TAC, and TIF-Gel-TAC with lipase over 8 h (3 curves)",
+  "Fig 2f: ex vivo rat colon release curves of free TAC and TIF-Gel-TAC over 8 h (2 curves)",
+  "Fig 6b: plasma concentration-time profiles of free TOFA and TIF-Gel-TOFA over 48 h (2 curves)",
+  "Fig 6c: plasma concentration-time profiles of free TAC and TIF-Gel-TAC over 48 h (2 curves)",
+  "Fig 6d-e: AUC0-48h bar plots for TOFA and TAC groups over 48 h (2 panels)"
+ ],
+ "flags": [
+  "Materials list 'Tofacitinib citrate (TOFA)'; unclear whether 5% and 10% w/w loadings are weighed as citrate salt or free base.",
+  "Water screening gels (12%, 14%, 18% w/w water) do not print MLO wt% explicitly; MLO wt% not computed per rules.",
+  "Unclear whether drug wt% (1%, 5%, 10% w/w) replaces MLO, replaces 84:16 MLO/water proportionally, or is added on top.",
+  "Methods state TAC release medium has 10% (v/v) EtOH in one sentence and 30% (v/v) EtOH in another (non-physiological sink).",
+  "Lipase concentration is reported as 100 U/mL in Results text but 1000 U/mL in Fig 1f caption and Methods.",
+  "Franz cell donor sample mass/volume is not reported; release plots also show non-LC free drug enema controls (Fig 2).",
+  "TAC control vehicle is written as '1% nitrocellulose in distilled water' in Methods, although 'methylcellulose' is listed in Materials."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

@@ -1,0 +1,60 @@
+{
+ "study_id": "30607333",
+ "drug": {
+  "name": "Isoleucine-Proline-Proline (IPP)",
+  "loading_raw": "IPP was reacted with an equimolar concentration of SPC",
+  "salt_form": ""
+ },
+ "comp_unit": null,
+ "FORMULATIONS": [
+  {
+   "label": "LLCPNPs",
+   "comp": {},
+   "extra": {
+    "SPC": "equimolar with IPP during complex formation",
+    "IPP": "complexed with SPC",
+    "water": "hydration at neutral pH, amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "Ethanol was the reaction medium and was removed before hydration."
+  },
+  {
+   "label": "ENPs",
+   "comp": {},
+   "extra": {
+    "SPC": "amount unreported",
+    "water": "prepared by the same hydration procedure as LLCPNPs"
+   },
+   "drug_loaded": false,
+   "note": "Empty nanoparticles prepared without IPP."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "IPP release by dynamic dialysis",
+   "labels": [
+    "LLCPNPs"
+   ],
+   "sample": "LLCPNPs dispersion (2 ml, 3 mg/ml)",
+   "medium": "phosphate buffer solution",
+   "volume_ml": 200,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 6"
+  },
+  {
+   "test": "Free IPP comparator in the same release medium",
+   "labels": [
+    "free IPP"
+   ],
+   "sample": "free IPP",
+   "medium": "phosphate buffer solution",
+   "volume_ml": 200,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 6"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "free IPP"
+ ],
+ "NON_PERCENT_SERIES": []
+}

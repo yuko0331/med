@@ -1,0 +1,764 @@
+{
+ "task_id": "42860573_fig2",
+ "image_size": [
+  820,
+  820
+ ],
+ "panels": [
+  {
+   "panel": "D",
+   "kind": "release",
+   "plot_bbox_px": [
+    76.5,
+    246.5,
+    339,
+    399.5
+   ],
+   "x_axis": {
+    "title": null,
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 2,
+      "px": 129
+     },
+     {
+      "value": 5,
+      "px": 208
+     },
+     {
+      "value": 8,
+      "px": 286.5
+     },
+     {
+      "value": 9,
+      "px": 313
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "IFX released (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 399.5
+     },
+     {
+      "value": 100,
+      "px": 246.5
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "InflixiPrint",
+     "label": "InflixiPrint",
+     "style": "White circles with black outlines, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        76.5,
+        399.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        129,
+        399.5
+       ]
+      },
+      {
+       "x": 5,
+       "y": 4.3,
+       "y_err": null,
+       "px": [
+        208,
+        393
+       ]
+      },
+      {
+       "x": 8,
+       "y": 9.2,
+       "y_err": null,
+       "px": [
+        286.5,
+        385.5
+       ]
+      },
+      {
+       "x": 9,
+       "y": 14.1,
+       "y_err": null,
+       "px": [
+        313,
+        378
+       ]
+      }
+     ],
+     "note": "Both series overlap at 0 and 2 h. At 5 h the square partly covers the circle, so the circle center was estimated from the adjoining line segments. At 8 h the square's lower error bar crosses the circle."
+    },
+    {
+     "legend": "InflixiCaps",
+     "label": "InflixiCaps",
+     "style": "Dark filled squares with black outlines, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        76.5,
+        399.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        129,
+        399.5
+       ]
+      },
+      {
+       "x": 5,
+       "y": 2.9,
+       "y_err": null,
+       "px": [
+        208,
+        395
+       ]
+      },
+      {
+       "x": 8,
+       "y": 16.0,
+       "y_err": 7.5,
+       "px": [
+        286.5,
+        375
+       ]
+      },
+      {
+       "x": 9,
+       "y": 29.1,
+       "y_err": null,
+       "px": [
+        313,
+        355
+       ]
+      }
+     ],
+     "note": "The two markers partly overlap at 5 h."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "The x-axis has no printed title. The exposure annotations identify hours and show the medium changes at 2 and 8 h."
+  },
+  {
+   "panel": "E",
+   "kind": "release",
+   "plot_bbox_px": [
+    474.5,
+    274,
+    657,
+    395.5
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 2,
+      "px": 520
+     },
+     {
+      "value": 4,
+      "px": 565.5
+     },
+     {
+      "value": 6,
+      "px": 611
+     },
+     {
+      "value": 8,
+      "px": 657
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "IFX released (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 395.5
+     },
+     {
+      "value": 50,
+      "px": 334.5
+     },
+     {
+      "value": 100,
+      "px": 274
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "PBS",
+     "label": "InflixiGel",
+     "style": "Pale gray circles with black outlines, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        474.5,
+        395.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        565.5,
+        395.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        611,
+        395.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        657,
+        395.5
+       ]
+      }
+     ],
+     "note": "The circles follow the baseline and overlap the other low-release series. No circular markers can be distinguished at 1 or 2 h."
+    },
+    {
+     "legend": "PBS w/ Lipase",
+     "label": "InflixiGel",
+     "style": "Light gray squares with black outlines, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        474.5,
+        395.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 4.9,
+       "y_err": null,
+       "px": [
+        497,
+        389.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 9.1,
+       "y_err": null,
+       "px": [
+        520,
+        384.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 13.6,
+       "y_err": null,
+       "px": [
+        565.5,
+        379
+       ]
+      },
+      {
+       "x": 6,
+       "y": 17.7,
+       "y_err": null,
+       "px": [
+        611,
+        374
+       ]
+      },
+      {
+       "x": 8,
+       "y": 21.8,
+       "y_err": null,
+       "px": [
+        657,
+        369
+       ]
+      }
+     ],
+     "note": "The two square markers partly overlap at 1 h."
+    },
+    {
+     "legend": "FaSSCoF",
+     "label": "InflixiGel",
+     "style": "Dark filled circles with black outlines, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        474.5,
+        395.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        565.5,
+        395.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        611,
+        395.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 1.6,
+       "y_err": null,
+       "px": [
+        657,
+        393.5
+       ]
+      }
+     ],
+     "note": "The 4 and 6 h estimates share the PBS baseline within marker resolution. At 8 h the upper edge of the dark circle is visible behind the PBS marker. No circular markers can be distinguished at 1 or 2 h."
+    },
+    {
+     "legend": "FaSSCoF w/ Lipase",
+     "label": "InflixiGel",
+     "style": "Dark filled squares with black outlines, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        474.5,
+        395.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 5.8,
+       "y_err": null,
+       "px": [
+        497,
+        388.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 19.3,
+       "y_err": null,
+       "px": [
+        520,
+        372
+       ]
+      },
+      {
+       "x": 4,
+       "y": 55.6,
+       "y_err": 10.1,
+       "px": [
+        565.5,
+        328
+       ]
+      },
+      {
+       "x": 6,
+       "y": 82.7,
+       "y_err": 7.8,
+       "px": [
+        611,
+        295
+       ]
+      },
+      {
+       "x": 8,
+       "y": 93.8,
+       "y_err": 4.9,
+       "px": [
+        657,
+        281.5
+       ]
+      }
+     ],
+     "note": "The dark square at 1 h is partly hidden behind the light gray square."
+    },
+    {
+     "legend": "FeSSCoF",
+     "label": "InflixiGel",
+     "style": "White circles with black outlines, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        474.5,
+        395.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 1.6,
+       "y_err": null,
+       "px": [
+        565.5,
+        393.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 4.9,
+       "y_err": null,
+       "px": [
+        611,
+        389.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 13.2,
+       "y_err": 4.1,
+       "px": [
+        657,
+        379.5
+       ]
+      }
+     ],
+     "note": "The 4 h circle is partly hidden by the baseline markers. No circular markers can be distinguished at 1 or 2 h."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "All five curves share the origin. Near-baseline values are approximate because the circle diameters exceed the separation between curves."
+  },
+  {
+   "panel": "N",
+   "kind": "release",
+   "plot_bbox_px": [
+    501.5,
+    628,
+    764,
+    781
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 2,
+      "px": 554
+     },
+     {
+      "value": 5,
+      "px": 633
+     },
+     {
+      "value": 8,
+      "px": 712
+     },
+     {
+      "value": 9,
+      "px": 738
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "IFX released (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 781
+     },
+     {
+      "value": 100,
+      "px": 628
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "InflixiPrint",
+     "label": "InflixiPrint_rat",
+     "style": "White circles with black outlines, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        501.5,
+        781
+       ]
+      },
+      {
+       "x": 2,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        554,
+        781
+       ]
+      },
+      {
+       "x": 5,
+       "y": 16.0,
+       "y_err": 5.0,
+       "px": [
+        633,
+        756.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 41.5,
+       "y_err": 19.6,
+       "px": [
+        712,
+        717.5
+       ]
+      },
+      {
+       "x": 9,
+       "y": 46.1,
+       "y_err": 17.3,
+       "px": [
+        738,
+        710.5
+       ]
+      }
+     ],
+     "note": "At 9 h the upper error stem reaches the dark square, which obscures its cap. The reported error is estimated from the visible stem."
+    },
+    {
+     "legend": "InflixiCaps",
+     "label": "InflixiCaps_rat",
+     "style": "Dark filled squares with black outlines, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        501.5,
+        781
+       ]
+      },
+      {
+       "x": 2,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        554,
+        781
+       ]
+      },
+      {
+       "x": 5,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        633,
+        781
+       ]
+      },
+      {
+       "x": 8,
+       "y": 32.7,
+       "y_err": null,
+       "px": [
+        712,
+        731
+       ]
+      },
+      {
+       "x": 9,
+       "y": 63.4,
+       "y_err": 4.6,
+       "px": [
+        738,
+        684
+       ]
+      }
+     ],
+     "note": "At 8 h the dark square partly overlaps the PowderCaps square."
+    },
+    {
+     "legend": "PowderCaps",
+     "label": "PowderCaps",
+     "style": "Light gray squares with black outlines, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        501.5,
+        781
+       ]
+      },
+      {
+       "x": 2,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        554,
+        781
+       ]
+      },
+      {
+       "x": 5,
+       "y": 30.1,
+       "y_err": 12.4,
+       "px": [
+        633,
+        735
+       ]
+      },
+      {
+       "x": 8,
+       "y": 35.0,
+       "y_err": null,
+       "px": [
+        712,
+        727.5
+       ]
+      },
+      {
+       "x": 9,
+       "y": 35.0,
+       "y_err": 4.9,
+       "px": [
+        738,
+        727.5
+       ]
+      }
+     ],
+     "note": "At 8 h the square center was estimated from its visible upper edge and the horizontal segment to 9 h."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "All three series overlap at 0 and 2 h. Error magnitudes were read from the marker center to the visible upper cap or stem."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "A",
+   "why": "Photographs of formulation disintegration."
+  },
+  {
+   "panel": "B",
+   "why": "IFX release by medium at a single 6 h endpoint."
+  },
+  {
+   "panel": "C",
+   "why": "Free fatty acids titrated during digestion. The ordinate measures a digestion product."
+  },
+  {
+   "panel": "F",
+   "why": "IFX release by formulation at a single 8 h endpoint."
+  },
+  {
+   "panel": "G",
+   "why": "IFX release at a single 8 h endpoint. The x-axis gives storage age."
+  },
+  {
+   "panel": "H",
+   "why": "Miniaturized dosage form illustration and dimensions."
+  },
+  {
+   "panel": "I",
+   "why": "Miniaturized InflixiPrint weight."
+  },
+  {
+   "panel": "J",
+   "why": "Shell weight."
+  },
+  {
+   "panel": "K",
+   "why": "Core weight."
+  },
+  {
+   "panel": "L",
+   "why": "Miniaturized InflixiCaps illustration and weight."
+  },
+  {
+   "panel": "M",
+   "why": "PowderCaps illustration and weight."
+  }
+ ],
+ "flags": [
+  "The text extraction lists FeSSCoF with lipase for panel E. The printed legend contains only five conditions and has no corresponding series."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "ADVS-9999-e78234-g001.webp",
+  "size": [
+   820,
+   820
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

@@ -1,0 +1,922 @@
+{
+ "pmid": "33638122",
+ "pmcid": "PMC7909736",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable lipid precursors form non-lamellar liquid crystalline depots upon hydration and sustain leuprolide acetate release."
+ },
+ "system": "C17MGE alone or with ethanol, Tween 80, and optional DSPC, DOPC, DOPE, or DOPG",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": "dorsal subcutaneous injection via 23G needle in rats; intravenous solution reference via jugular vein"
+ },
+ "drugs": [
+  {
+   "name": "leuprolide",
+   "salt_form": "acetate",
+   "loading_raw": "37.5 mg/mL",
+   "src": "Materials; Preparation of Formulations"
+  }
+ ],
+ "comp_unit": "percentage of vehicle before LA addition (Table III)",
+ "formulations": [
+  {
+   "label": "Monly",
+   "comp": {
+    "C17MGE": 100
+   },
+   "extra": {
+    "LA": "37.5 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table III; Preparation of Formulations"
+  },
+  {
+   "label": "M",
+   "comp": {
+    "C17MGE": 88,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {
+    "LA": "37.5 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table III; Preparation of Formulations"
+  },
+  {
+   "label": "MDSPC12",
+   "comp": {
+    "C17MGE": 76,
+    "DSPC": 12,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {
+    "LA": "37.5 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table III; Preparation of Formulations"
+  },
+  {
+   "label": "MDSPC24",
+   "comp": {
+    "C17MGE": 64,
+    "DSPC": 24,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {
+    "LA": "37.5 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table III; Preparation of Formulations"
+  },
+  {
+   "label": "MDOPC12",
+   "comp": {
+    "C17MGE": 76,
+    "DOPC": 12,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {
+    "LA": "37.5 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table III; Preparation of Formulations"
+  },
+  {
+   "label": "MDOPC24",
+   "comp": {
+    "C17MGE": 64,
+    "DOPC": 24,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {
+    "LA": "37.5 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table III; Preparation of Formulations"
+  },
+  {
+   "label": "MDOPE12",
+   "comp": {
+    "C17MGE": 76,
+    "DOPE": 12,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {
+    "LA": "37.5 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table III; Preparation of Formulations"
+  },
+  {
+   "label": "MDOPE24",
+   "comp": {
+    "C17MGE": 64,
+    "DOPE": 24,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {
+    "LA": "37.5 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table III; Preparation of Formulations"
+  },
+  {
+   "label": "MDOPG12",
+   "comp": {
+    "C17MGE": 76,
+    "DOPG": 12,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {
+    "LA": "37.5 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table III; Preparation of Formulations"
+  },
+  {
+   "label": "MDOPG24",
+   "comp": {
+    "C17MGE": 64,
+    "DOPG": 24,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {
+    "LA": "37.5 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table III; Preparation of Formulations"
+  },
+  {
+   "label": "Monly_blank",
+   "comp": {
+    "C17MGE": 100
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Tables III and IV"
+  },
+  {
+   "label": "M_blank",
+   "comp": {
+    "C17MGE": 88,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Tables III and IV"
+  },
+  {
+   "label": "MDSPC12_blank",
+   "comp": {
+    "C17MGE": 76,
+    "DSPC": 12,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Tables III and IV"
+  },
+  {
+   "label": "MDSPC24_blank",
+   "comp": {
+    "C17MGE": 64,
+    "DSPC": 24,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Tables III and IV"
+  },
+  {
+   "label": "MDOPC12_blank",
+   "comp": {
+    "C17MGE": 76,
+    "DOPC": 12,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Tables III and IV"
+  },
+  {
+   "label": "MDOPC24_blank",
+   "comp": {
+    "C17MGE": 64,
+    "DOPC": 24,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Tables III and IV"
+  },
+  {
+   "label": "MDOPE12_blank",
+   "comp": {
+    "C17MGE": 76,
+    "DOPE": 12,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Tables III and IV"
+  },
+  {
+   "label": "MDOPE24_blank",
+   "comp": {
+    "C17MGE": 64,
+    "DOPE": 24,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Tables III and IV"
+  },
+  {
+   "label": "MDOPG12_blank",
+   "comp": {
+    "C17MGE": 76,
+    "DOPG": 12,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Tables III and IV"
+  },
+  {
+   "label": "MDOPG24_blank",
+   "comp": {
+    "C17MGE": 64,
+    "DOPG": 24,
+    "ethanol": 10,
+    "Tween 80": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Tables III and IV"
+  }
+ ],
+ "phase": [
+  {
+   "label": "Monly",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": 4.1,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "Monly_blank",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 4.36,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "M",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 4.82,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "M_blank",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 4.36,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDSPC12",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 5.46,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDSPC12_blank",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2+Pn3m",
+   "spacing_value": 4.87,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDSPC24",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 6.22,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDSPC24_blank",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 5.49,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDOPC12",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 5.35,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDOPC12_blank",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 4.65,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDOPC24",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 5.87,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDOPC24_blank",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 4.95,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDOPE12",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": 4.3,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDOPE12_blank",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 4.55,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDOPE24",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": 4.37,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDOPE24_blank",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 4.55,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDOPG12",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 5.65,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDOPG12_blank",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 5.82,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDOPG24",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 6.91,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  },
+  {
+   "label": "MDOPG24_blank",
+   "state": "6 h in 3 mL PBS",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 7.31,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table IV; Small Angle X-Ray Analysis"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "Monly_blank",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 0.47,
+   "sd": null,
+   "unit": "Pa·s",
+   "cond": "Neat C17MGE at room temperature and shear rate 10 s−1; previously reported.",
+   "src": "Introduction, references 11 and 12"
+  }
+ ],
+ "release": [
+  {
+   "test": "Cumulative LA release relative to loaded LA",
+   "labels": [
+    "M",
+    "MDSPC12",
+    "MDSPC24",
+    "MDOPC12",
+    "MDOPC24",
+    "MDOPE12",
+    "MDOPE24",
+    "MDOPG12",
+    "MDOPG24"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "100 μL LA-loaded formulation in Pur-A-Lyzer Mini dialysis tubing, molecular cut-off 12,000",
+   "medium": "PBS with 0.02% Tween 80",
+   "medium_ph": null,
+   "volume_ml": 20,
+   "temp_c": 37,
+   "agitation": "Outer solution agitated using a pipet for 10 s prior to each sampling.",
+   "replacement": "Equal volume of fresh PBS containing 0.02% Tween 80.",
+   "duration_raw": "7 days",
+   "sampling_raw": "Periodically; final four samples at 48 h, 72 h, 128 h, and 168 h.",
+   "figure": "Fig. 3",
+   "src": "In Vitro Release Test from the Formulation; Fig. 3 caption; Discussion",
+   "points": [
+    {
+     "label": "MDSPC12",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": ">",
+     "pct": 40,
+     "pct_hi": null,
+     "sd": null,
+     "src": "In Vitro Release Experiments from the Prepared Formulations, Msc and Moe sentence"
+    },
+    {
+     "label": "MDSPC24",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": ">",
+     "pct": 40,
+     "pct_hi": null,
+     "sd": null,
+     "src": "In Vitro Release Experiments from the Prepared Formulations, Msc and Moe sentence"
+    },
+    {
+     "label": "MDOPE12",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": ">",
+     "pct": 40,
+     "pct_hi": null,
+     "sd": null,
+     "src": "In Vitro Release Experiments from the Prepared Formulations, Msc and Moe sentence"
+    },
+    {
+     "label": "MDOPE24",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": ">",
+     "pct": 40,
+     "pct_hi": null,
+     "sd": null,
+     "src": "In Vitro Release Experiments from the Prepared Formulations, Msc and Moe sentence"
+    },
+    {
+     "label": "MDOPG12",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "≈",
+     "pct": 20,
+     "pct_hi": null,
+     "sd": null,
+     "src": "In Vitro Release Experiments from the Prepared Formulations, MDOPG group statement"
+    },
+    {
+     "label": "MDOPG24",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "≈",
+     "pct": 20,
+     "pct_hi": null,
+     "sd": null,
+     "src": "In Vitro Release Experiments from the Prepared Formulations, MDOPG group statement"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "M",
+     "model": "linear versus square root of time",
+     "params": null,
+     "src": "In Vitro Release Experiments from the Prepared Formulations; Fig. 3"
+    },
+    {
+     "label": "MDSPC12",
+     "model": "linear versus square root of time",
+     "params": null,
+     "src": "In Vitro Release Experiments from the Prepared Formulations; Fig. 3"
+    },
+    {
+     "label": "MDSPC24",
+     "model": "linear versus square root of time",
+     "params": null,
+     "src": "In Vitro Release Experiments from the Prepared Formulations; Fig. 3"
+    },
+    {
+     "label": "MDOPC12",
+     "model": "linear versus square root of time",
+     "params": null,
+     "src": "In Vitro Release Experiments from the Prepared Formulations; Fig. 3"
+    },
+    {
+     "label": "MDOPC24",
+     "model": "linear versus square root of time",
+     "params": null,
+     "src": "In Vitro Release Experiments from the Prepared Formulations; Fig. 3"
+    },
+    {
+     "label": "MDOPE12",
+     "model": "linear versus square root of time",
+     "params": null,
+     "src": "In Vitro Release Experiments from the Prepared Formulations; Fig. 3"
+    },
+    {
+     "label": "MDOPE24",
+     "model": "linear versus square root of time",
+     "params": null,
+     "src": "In Vitro Release Experiments from the Prepared Formulations; Fig. 3"
+    },
+    {
+     "label": "MDOPG12",
+     "model": "linear versus square root of time",
+     "params": null,
+     "src": "In Vitro Release Experiments from the Prepared Formulations; Fig. 3"
+    },
+    {
+     "label": "MDOPG24",
+     "model": "linear versus square root of time",
+     "params": null,
+     "src": "In Vitro Release Experiments from the Prepared Formulations; Fig. 3"
+    },
+    {
+     "label": "M",
+     "model": "release rate from final four samples",
+     "params": "0.46 h−1 at 48 h, 72 h, 128 h, and 168 h",
+     "src": "Discussion, late release rates"
+    },
+    {
+     "label": "MDOPG12",
+     "model": "release rate from final four samples",
+     "params": "0.40 h−1 at 48 h, 72 h, 128 h, and 168 h",
+     "src": "Discussion, late release rates"
+    },
+    {
+     "label": "MDOPG24",
+     "model": "release rate from final four samples",
+     "params": "0.44 h−1 at 48 h, 72 h, 128 h, and 168 h",
+     "src": "Discussion, late release rates"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "LA solution i.v.",
+   "is_control": true,
+   "species": "male Wistar rat",
+   "route": "intravenous, jugular vein",
+   "dose_raw": "5 mg/kg",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "AUC21days",
+     "value": 228.86,
+     "sd": null,
+     "unit": "μg/min/mL"
+    },
+    {
+     "name": "AUC21days SE",
+     "value": 27.53,
+     "sd": null,
+     "unit": "μg/min/mL"
+    }
+   ],
+   "note": "Reference solution contained 4 mg/mL LA in saline.",
+   "src": "Table V; In Vivo Experiments"
+  },
+  {
+   "label": "LA solution s.c.",
+   "is_control": true,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, dorsal",
+   "dose_raw": "18.75 mg/kg",
+   "sampling_raw": "100 μL periodically until 28 days",
+   "metrics": [
+    {
+     "name": "AUC21days",
+     "value": 36.48,
+     "sd": null,
+     "unit": "μg/min/mL"
+    },
+    {
+     "name": "AUC21days SE",
+     "value": 4.57,
+     "sd": null,
+     "unit": "μg/min/mL"
+    },
+    {
+     "name": "F from AUC21days",
+     "value": 4.31,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "F from AUC21days SE",
+     "value": 0.54,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Plasma LA was undetectable about 6 h after administration.",
+   "src": "Table V; In Vivo Experiments; LA Profile in Blood"
+  },
+  {
+   "label": "M",
+   "is_control": false,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, dorsal, 23G",
+   "dose_raw": "18.75 mg/kg",
+   "sampling_raw": "100 μL periodically until 28 days",
+   "metrics": [
+    {
+     "name": "AUC21days",
+     "value": 540.55,
+     "sd": null,
+     "unit": "μg/min/mL"
+    },
+    {
+     "name": "AUC21days SE",
+     "value": 41.75,
+     "sd": null,
+     "unit": "μg/min/mL"
+    },
+    {
+     "name": "F from AUC21days",
+     "value": 63.84,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "F from AUC21days SE",
+     "value": 4.93,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "Estimated F from AUCinfinity",
+     "value": "about 66",
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Plasma LA remained detectable at 21 days.",
+   "src": "Table V; In Vivo Experiments; LA Profile in Blood; Discussion"
+  },
+  {
+   "label": "MDOPG12",
+   "is_control": false,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, dorsal, 23G",
+   "dose_raw": "18.75 mg/kg",
+   "sampling_raw": "100 μL periodically until 28 days",
+   "metrics": [
+    {
+     "name": "AUC21days",
+     "value": 754.06,
+     "sd": null,
+     "unit": "μg/min/mL"
+    },
+    {
+     "name": "AUC21days SE",
+     "value": 44.47,
+     "sd": null,
+     "unit": "μg/min/mL"
+    },
+    {
+     "name": "F from AUC21days",
+     "value": 89.05,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "F from AUC21days SE",
+     "value": 5.25,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "Estimated F from AUCinfinity",
+     "value": "almost 100",
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Plasma LA exceeded M significantly at 14 days and remained detectable at 21 days.",
+   "src": "Table V; In Vivo Experiments; LA Profile in Blood; Discussion"
+  },
+  {
+   "label": "MDOPG24",
+   "is_control": false,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, dorsal, 23G",
+   "dose_raw": "18.75 mg/kg",
+   "sampling_raw": "100 μL periodically until 28 days",
+   "metrics": [
+    {
+     "name": "AUC21days",
+     "value": 660.71,
+     "sd": null,
+     "unit": "μg/min/mL"
+    },
+    {
+     "name": "AUC21days SE",
+     "value": 69.31,
+     "sd": null,
+     "unit": "μg/min/mL"
+    },
+    {
+     "name": "F from AUC21days",
+     "value": 78.03,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "F from AUC21days SE",
+     "value": 8.19,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "At 21 days, plasma LA was lower than MDOPG12 and higher than M.",
+   "src": "Table V; In Vivo Experiments; Discussion"
+  }
+ ],
+ "digitize": [
+  "Fig. 3: nine cumulative LA release curves versus square root of time over 7 days, mean ± S.D. (n = 3–5).",
+  "Fig. 4: four subcutaneous plasma LA concentration–time curves over 21 days, mean ± S.E. (n = 3–5)."
+ ],
+ "flags": [
+  "Article header supplies PMID and PMCID only. DOI, publication year, and journal are absent from the article extract.",
+  "Table III reports percentage. Shared ethanol and Tween 80 entries apply to M and all phospholipid vehicles; Monly contains C17MGE alone.",
+  "Table IV parentheses identify drug-free samples. The added _blank suffix distinguishes these compositions.",
+  "Table IV gives one interplanar spacing for each mixed-phase sample without assigning separate spacings to H2 and Pn3m.",
+  "Fig. 2 and Results: after 24 h in PBS, cryo-TEM showed H2 multilayers in Monly and ordered cubic patterns in M and MDOPG24.",
+  "Discussion: polarization microscopy suggested NLLC formation at the injection site after 6–12 h; individual formulations and phase identities were unspecified.",
+  "Release Methods report molecular cut-off 12,000 without a unit and bath temperature 37 ± 0.02°C. Fig. 5 uses pH 7.4 only for a schematic.",
+  "Release Results: Msc and Moe were mapped to MDSPC and MDOPE from the preceding sentence. The >40% threshold covers both phospholipid contents.",
+  "Release Results describe about 20% collectively for MDOPG12 and MDOPG24. Discussion ranks cumulative release over 7 days as M > MDOPG12 > MDOPG24.",
+  "Discussion: MogDOPG12 and MogDOPG24 were mapped to MDOPG12 and MDOPG24. Late release rates retain the printed unit h−1.",
+  "Table V reports standard errors, recorded as separate metrics. Its printed AUC unit is μg/min/mL.",
+  "Discussion also reports about 48% F for subcutaneous LA solution without specifying the AUC basis. Table V reports 4.31% using AUC21days."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

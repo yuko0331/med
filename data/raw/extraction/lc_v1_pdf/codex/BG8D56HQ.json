@@ -1,0 +1,459 @@
+{
+ "pmid": "19041716",
+ "pmcid": null,
+ "doi": "10.1016/j.ejps.2008.11.001",
+ "year": 2009,
+ "journal": "European Journal of Pharmaceutical Sciences",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "dispersion",
+  "reason": "The administered formulations were aqueous LCNP dispersions. The liquid lipid pre-formulation was a preparation intermediate. No bulk depot or formulation release assay was studied."
+ },
+ "system": "Soy phosphatidylcholine (SPC), glycerol dioleate (GDO), polysorbate 80 (P80) and ethanol dispersed in acetate buffer containing glucose",
+ "route": {
+  "intended": "intravenous",
+  "in_vivo": "intravenous, rat tail vein"
+ },
+ "drugs": [
+  {
+   "name": "somatostatin (1-14) (SST)",
+   "salt_form": null,
+   "loading_raw": "0–4.2 mg/ml in vitro; 1.8 mg/ml (1.1 mM) in vivo",
+   "src": "Sections 2.1, 2.3, 2.8 and 3.2"
+  }
+ ],
+ "comp_unit": "wt% of non-aqueous lipid pre-formulation (SPC/GDO/P80/EtOH), Fig. 1 caption",
+ "formulations": [
+  {
+   "label": "Non-aqueous lipid pre-formulation",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "EtOH": 10
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Liquid stock after overnight mixing at room temperature.",
+   "src": "Section 2.2; Fig. 1 caption"
+  },
+  {
+   "label": "SST-loaded lipid pre-formulation",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "EtOH": 10
+   },
+   "extra": {
+    "SST solution": "110 mg SST/ml in acetate buffer",
+    "SST solution/lipid pre-formulation": "20/80 w/w"
+   },
+   "drug_loaded": true,
+   "note": "Transparent intermediate prepared before dispersion of the encapsulated formulation.",
+   "src": "Section 2.3; Fig. 1 caption"
+  },
+  {
+   "label": "1 wt% LCNP, blank",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "EtOH": 10
+   },
+   "extra": {
+    "SPC/GDO/P80": "1 wt% (10 mg/ml)",
+    "acetate": "2 mM, pH 5.0",
+    "glucose": "5 wt%",
+    "SST": "0 mg/ml"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free reference for particle zeta potential.",
+   "src": "Sections 2.2–2.4 and 3.1; Fig. 1 caption"
+  },
+  {
+   "label": "1 wt% LCNP, SST 1.6 mg/ml",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "EtOH": 10
+   },
+   "extra": {
+    "SPC/GDO/P80": "1 wt% (10 mg/ml)",
+    "acetate": "2 mM, pH 5.0",
+    "glucose": "5 wt%",
+    "SST": "about 1 mM (1.6 mg/ml)"
+   },
+   "drug_loaded": true,
+   "note": "Approximate total SST concentration at maximum zeta potential.",
+   "src": "Sections 2.2–2.4 and 3.1; Fig. 1 caption"
+  },
+  {
+   "label": "1 wt% LCNP, SST 2.0 mg/ml",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "EtOH": 10
+   },
+   "extra": {
+    "SPC/GDO/P80": "1 wt% (10 mg/ml)",
+    "acetate": "2 mM, pH 5.0",
+    "glucose": "5 wt%",
+    "SST": "2.0 mg/ml"
+   },
+   "drug_loaded": true,
+   "note": "After 18 h, about 0.25 mg SST adsorbed per ml of lipid dispersion, about 12.5% of total SST.",
+   "src": "Sections 2.2, 2.3 and 3.2; Fig. 1 caption"
+  },
+  {
+   "label": "1 wt% LCNP, SST 2.3 mg/ml",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "EtOH": 10
+   },
+   "extra": {
+    "SPC/GDO/P80": "1 wt% (10 mg/ml)",
+    "acetate": "2 mM, pH 5.0",
+    "glucose": "5 wt%",
+    "SST": "2.3 mg/ml"
+   },
+   "drug_loaded": true,
+   "note": "Upper endpoint of the zeta-potential concentration series studied at 10 min and 18 h.",
+   "src": "Sections 2.2–2.4 and 3.1; Fig. 1 caption"
+  },
+  {
+   "label": "1 wt% LCNP, SST 4.2 mg/ml",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "EtOH": 10
+   },
+   "extra": {
+    "SPC/GDO/P80": "1 wt% (10 mg/ml)",
+    "acetate": "2 mM, pH 5.0",
+    "glucose": "5 wt%",
+    "SST": "4.2 mg/ml"
+   },
+   "drug_loaded": true,
+   "note": "Upper endpoint of the adsorption concentration series studied by ultrafiltration after 18 h.",
+   "src": "Sections 2.2, 2.3 and 3.2; Fig. 1 caption"
+  },
+  {
+   "label": "8 wt% LCNP, blank",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "EtOH": 10
+   },
+   "extra": {
+    "SPC/GDO/P80": "8 wt% (80 mg/ml)",
+    "acetate": "10 mM, pH 5.0",
+    "glucose": "5 wt%"
+   },
+   "drug_loaded": false,
+   "note": "Preformed aqueous dispersion used for adsorption of SST powder.",
+   "src": "Sections 2.2 and 2.3; Fig. 1 caption"
+  },
+  {
+   "label": "LCNP/SST adsorbed (10 min)",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "EtOH": 10
+   },
+   "extra": {
+    "SPC/GDO/P80": "8 wt% (80 mg/ml)",
+    "acetate": "10 mM, pH 5.0",
+    "glucose": "5 wt%",
+    "SST": "1.8 mg/ml (1.1 mM)"
+   },
+   "drug_loaded": true,
+   "note": "SST powder added to preformed particles and equilibrated for about 10 min.",
+   "src": "Sections 2.2, 2.3 and 2.8; Fig. 1 caption; Table 1"
+  },
+  {
+   "label": "LCNP/SST adsorbed (18 h)",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "EtOH": 10
+   },
+   "extra": {
+    "SPC/GDO/P80": "8 wt% (80 mg/ml)",
+    "acetate": "10 mM, pH 5.0",
+    "glucose": "5 wt%",
+    "SST": "1.8 mg/ml (1.1 mM)"
+   },
+   "drug_loaded": true,
+   "note": "SST powder added to preformed particles and equilibrated for 18 h.",
+   "src": "Sections 2.2, 2.3 and 2.8; Fig. 1 caption; Table 1"
+  },
+  {
+   "label": "LCNP/SST (encapsulated)",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "EtOH": 10
+   },
+   "extra": {
+    "SPC/GDO/P80": "8 wt% (80 mg/ml)",
+    "acetate": "10 mM, pH 5.0",
+    "glucose": "5 wt%",
+    "SST": "1.8 mg/ml (1.1 mM)"
+   },
+   "drug_loaded": true,
+   "note": "SST solution incorporated into lipid stock before dispersion in excess acetate buffer.",
+   "src": "Sections 2.2, 2.3 and 2.8; Fig. 1 caption; Table 1"
+  }
+ ],
+ "phase": [],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "SST in buffer",
+   "is_control": true,
+   "species": "male Sprague–Dawley NTAC:SD rats",
+   "route": "intravenous, tail vein",
+   "dose_raw": "intended 1.8 mg/kg; 1.0 ml/kg",
+   "sampling_raw": "pre-dose, 1 min, 5 min, 10 min, 30 min, 1 h, 3 h and 6 h",
+   "metrics": [
+    {
+     "name": "C1min",
+     "value": 3144,
+     "sd": 650,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "C6h",
+     "value": "0.00 [0.00–0.00]",
+     "sd": null,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "AUC0–6h",
+     "value": "141 [116–153]",
+     "sd": null,
+     "unit": "ng/ml* h"
+    },
+    {
+     "name": "AUC10min–6h",
+     "value": "2.7 [1.9–2.9]",
+     "sd": null,
+     "unit": "ng/ml* h"
+    },
+    {
+     "name": "MRT0–6h",
+     "value": "0.02 [0.02–0.02]",
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "MRT10min–6h",
+     "value": "0.19 [0.17–0.20]",
+     "sd": null,
+     "unit": null
+    },
+    {
+     "name": "t1/2",
+     "value": 0.13,
+     "sd": 0.05,
+     "unit": "h"
+    }
+   ],
+   "note": "1.8 mg/ml SST in 10 mM acetate, pH 5.0, with 5.0 wt% glucose. Plasma SST approached endogenous levels after 1 h.",
+   "src": "Table 1; Sections 2.8 and 3.4"
+  },
+  {
+   "label": "LCNP/SST adsorbed (10 min)",
+   "is_control": false,
+   "species": "male Sprague–Dawley NTAC:SD rats",
+   "route": "intravenous, tail vein",
+   "dose_raw": "intended 1.8 mg/kg; 1.0 ml/kg",
+   "sampling_raw": "pre-dose, 1 min, 5 min, 10 min, 30 min, 1 h, 3 h and 6 h",
+   "metrics": [
+    {
+     "name": "C1min",
+     "value": 5518,
+     "sd": 2153,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "C6h",
+     "value": "0.6 [0.4–1.3]",
+     "sd": null,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "AUC0–6h",
+     "value": "498 [464–668]",
+     "sd": null,
+     "unit": "ng/ml* h"
+    },
+    {
+     "name": "AUC10min–6h",
+     "value": "291 [280–435]",
+     "sd": null,
+     "unit": "ng/ml* h"
+    },
+    {
+     "name": "MRT0–6h",
+     "value": "0.40 [0.32–0.42]",
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "MRT10min–6h",
+     "value": "0.60 [0.53–0.62]",
+     "sd": null,
+     "unit": null
+    },
+    {
+     "name": "t1/2",
+     "value": 0.73,
+     "sd": 0.03,
+     "unit": "h"
+    },
+    {
+     "name": "Relative bioavailability versus SST in buffer",
+     "value": 4,
+     "sd": null,
+     "unit": "times",
+     "src": "Section 4"
+    }
+   ],
+   "note": "One rat was excluded from pharmacokinetic analysis due to bioanalytical issues.",
+   "src": "Table 1; Sections 2.8 and 4"
+  },
+  {
+   "label": "LCNP/SST adsorbed (18 h)",
+   "is_control": false,
+   "species": "male Sprague–Dawley NTAC:SD rats",
+   "route": "intravenous, tail vein",
+   "dose_raw": "intended 1.8 mg/kg; 1.0 ml/kg",
+   "sampling_raw": "pre-dose, 1 min, 5 min, 10 min, 30 min, 1 h, 3 h and 6 h",
+   "metrics": [
+    {
+     "name": "C1min",
+     "value": 7181,
+     "sd": 1363,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "C6h",
+     "value": "1.5 [0.9–3.3]",
+     "sd": null,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "AUC0–6h",
+     "value": "952 [816–1259]",
+     "sd": null,
+     "unit": "ng/ml* h"
+    },
+    {
+     "name": "AUC10min–6h",
+     "value": "692 [586–905]",
+     "sd": null,
+     "unit": "ng/ml* h"
+    },
+    {
+     "name": "MRT0–6h",
+     "value": "0.49 [0.45–0.57]",
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "MRT10min–6h",
+     "value": "0.66 [0.61–0.71]",
+     "sd": null,
+     "unit": null
+    },
+    {
+     "name": "t1/2",
+     "value": 0.79,
+     "sd": 0.17,
+     "unit": "h"
+    },
+    {
+     "name": "Relative bioavailability versus SST in buffer",
+     "value": 7,
+     "sd": null,
+     "unit": "times",
+     "src": "Section 4"
+    }
+   ],
+   "note": null,
+   "src": "Table 1; Sections 2.8 and 4"
+  },
+  {
+   "label": "LCNP/SST (encapsulated)",
+   "is_control": false,
+   "species": "male Sprague–Dawley NTAC:SD rats",
+   "route": "intravenous, tail vein",
+   "dose_raw": "intended 1.8 mg/kg; 1.0 ml/kg",
+   "sampling_raw": "pre-dose, 10 min, 30 min, 1 h, 3 h, 6 h and 24 h",
+   "metrics": [
+    {
+     "name": "C6h",
+     "value": "39 [34–73]",
+     "sd": null,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "AUC10min–6h",
+     "value": "3458 [2948–3765]",
+     "sd": null,
+     "unit": "ng/ml* h"
+    },
+    {
+     "name": "MRT10min–6h",
+     "value": "0.97 [0.94–0.97]",
+     "sd": null,
+     "unit": null
+    },
+    {
+     "name": "t1/2",
+     "value": 1.23,
+     "sd": 0.16,
+     "unit": "h"
+    },
+    {
+     "name": "Relative bioavailability versus SST in buffer",
+     "value": 25,
+     "sd": null,
+     "unit": "times",
+     "src": "Section 4"
+    }
+   ],
+   "note": "First post-dose sample at 10 min. Authors used AUC10min–6h for encapsulated SST and made no statistical comparison with the separately injected buffer reference.",
+   "src": "Table 1; Sections 2.8, 3.4 and 4"
+  }
+ ],
+ "digitize": [
+  "Fig. 5: four plasma SST profiles. Sampling ended at 6 h for three groups and 24 h for encapsulated SST; plotted span unspecified (Section 2.8)."
+ ],
+ "flags": [
+  "Sections 2.2–2.3 and Fig. 1: 36/36/18/10 wt% describes the lipid stock. Dispersion lipid concentrations count SPC/GDO/P80.",
+  "Sections 3.1–3.2: only selected concentrations and range endpoints are explicit for the in vitro SST series.",
+  "Section 3.1: reversed micellar cubic and hexagonal phases describe a literature phase region. Cryo-microscopy concerned a different composition.",
+  "Section 3.2: ultrafiltration measured particle-associated SST, 10–20% of added SST across the tested range.",
+  "Sections 3.3–4 and Fig. 4: rinsing measured desorption from a supported DOPC bilayer. No cumulative LCNP release percentages were reported.",
+  "Sections 2.3 and 2.8: in vivo LCNP groups share nominal lipid and SST concentrations. Table 1 labels distinguish loading method and equilibration time.",
+  "Table 1: bracketed values are median [interquartile range]. The MRT10min–6h row has no printed unit.",
+  "Table 1: all adsorbed-group endpoints except C6h for the 10 min group carry P < 0.05 versus SST in buffer.",
+  "Section 2.8: pharmacokinetic analysis used individual plasma concentrations corrected for mean endogenous pre-dose SST, with negative differences set to zero."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

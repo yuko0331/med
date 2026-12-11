@@ -1,0 +1,354 @@
+{
+ "task_id": "IXMN95TU_fig2",
+ "image_size": [
+  928,
+  2072
+ ],
+ "panels": [
+  {
+   "panel": "Fig. 2",
+   "kind": "release",
+   "plot_bbox_px": [
+    234,
+    1395,
+    780,
+    1959
+   ],
+   "x_axis": {
+    "title": "time, h",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 234
+     },
+     {
+      "value": 12,
+      "px": 371
+     },
+     {
+      "value": 24,
+      "px": 507
+     },
+     {
+      "value": 36,
+      "px": 644
+     },
+     {
+      "value": 48,
+      "px": 780
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "drug released, %",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1959
+     },
+     {
+      "value": 25,
+      "px": 1818
+     },
+     {
+      "value": 50,
+      "px": 1678
+     },
+     {
+      "value": 75,
+      "px": 1536
+     },
+     {
+      "value": 100,
+      "px": 1395
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "EtOH",
+     "label": "MG13_EtOH_35_15_45",
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        234,
+        1958
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 31.29,
+       "y_err": 3.24,
+       "px": [
+        251,
+        1783
+       ]
+      },
+      {
+       "x": 3,
+       "y": 52.57,
+       "y_err": 2.13,
+       "px": [
+        268,
+        1663
+       ]
+      },
+      {
+       "x": 7,
+       "y": 76.33,
+       "y_err": 4.7,
+       "px": [
+        314,
+        1529
+       ]
+      },
+      {
+       "x": 24,
+       "y": 95.66,
+       "y_err": 3.55,
+       "px": [
+        507,
+        1420
+       ]
+      },
+      {
+       "x": 48,
+       "y": 99.02,
+       "y_err": 2.39,
+       "px": [
+        780,
+        1401
+       ]
+      }
+     ],
+     "note": "Sampled at 0, 1.5, 3, 7, 24, 48 h. All four series overlap at (0, 0). At 1.5 h lower error bar slightly overlaps PEG 300 upper error bar; at 48 h lower error bar cap touches the top border of the PEG 300 marker so y_err is read from the clear upper error bar."
+    },
+    {
+     "legend": "PEG 300",
+     "label": "MG13_PEG300_35_15_45",
+     "style": "open white squares with black border, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        234,
+        1958
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 24.56,
+       "y_err": 4.12,
+       "px": [
+        251,
+        1821
+       ]
+      },
+      {
+       "x": 3,
+       "y": 38.21,
+       "y_err": 6.21,
+       "px": [
+        268,
+        1744
+       ]
+      },
+      {
+       "x": 7,
+       "y": 58.24,
+       "y_err": 6.78,
+       "px": [
+        314,
+        1631
+       ]
+      },
+      {
+       "x": 24,
+       "y": 84.84,
+       "y_err": 5.85,
+       "px": [
+        507,
+        1481
+       ]
+      },
+      {
+       "x": 48,
+       "y": 95.66,
+       "y_err": 3.28,
+       "px": [
+        780,
+        1420
+       ]
+      }
+     ],
+     "note": "Sampled at 0, 1.5, 3, 7, 24, 48 h. Marker at (0, 0) overlaps other series. At 48 h upper error bar cap is occluded behind the EtOH filled square so y_err is read from the clear lower error bar cap."
+    },
+    {
+     "legend": "2-pyrrolidone",
+     "label": "MG13_2P_35_15_45",
+     "style": "filled black diamonds, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        234,
+        1958
+       ]
+      },
+      {
+       "x": 2,
+       "y": 17.29,
+       "y_err": 2.39,
+       "px": [
+        257,
+        1862
+       ]
+      },
+      {
+       "x": 5,
+       "y": 37.5,
+       "y_err": 5.41,
+       "px": [
+        291,
+        1748
+       ]
+      },
+      {
+       "x": 8,
+       "y": 49.11,
+       "y_err": 5.36,
+       "px": [
+        325,
+        1682
+       ]
+      },
+      {
+       "x": 24,
+       "y": 71.99,
+       "y_err": 6.96,
+       "px": [
+        507,
+        1553
+       ]
+      },
+      {
+       "x": 48,
+       "y": 86.35,
+       "y_err": 6.91,
+       "px": [
+        780,
+        1472
+       ]
+      }
+     ],
+     "note": "Sampled at 0, 2, 5, 8, 24, 48 h. Marker at (0, 0) overlaps other series. At 24 h upper error bar cap touches PEG 300 lower error bar cap; at 48 h lower error bar cap lies inside the DMSO open diamond."
+    },
+    {
+     "legend": "DMSO",
+     "label": "MG13_DMSO_35_15_45",
+     "style": "open white diamonds with black border, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        234,
+        1958
+       ]
+      },
+      {
+       "x": 2,
+       "y": 13.39,
+       "y_err": 1.46,
+       "px": [
+        257,
+        1884
+       ]
+      },
+      {
+       "x": 5,
+       "y": 28.99,
+       "y_err": 1.42,
+       "px": [
+        291,
+        1796
+       ]
+      },
+      {
+       "x": 8,
+       "y": 38.48,
+       "y_err": 2.13,
+       "px": [
+        325,
+        1742
+       ]
+      },
+      {
+       "x": 24,
+       "y": 63.39,
+       "y_err": 3.1,
+       "px": [
+        507,
+        1602
+       ]
+      },
+      {
+       "x": 48,
+       "y": 80.5,
+       "y_err": 3.55,
+       "px": [
+        780,
+        1505
+       ]
+      }
+     ],
+     "note": "Sampled at 0, 2, 5, 8, 24, 48 h. Marker at (0, 0) overlaps other series."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Lower plot in the page-column image corresponds to Fig. 2 (drug release over 48 h comparing cosolvents). EtOH and PEG 300 were sampled at 0, 1.5, 3, 7, 24, 48 h; 2-pyrrolidone and DMSO were sampled at 0, 2, 5, 8, 24, 48 h."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "Fig. 1",
+   "why": "Separate figure (Fig. 1: 2-pyrrolidone solvent release over 0-120 min) included in the column crop above Fig. 2; target figure for this task is Fig. 2."
+  }
+ ],
+ "flags": [
+  "image_crop_includes_other_figure_Fig_1",
+  "fig2_caption_cut_off_from_image_crop"
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "IXMN95TU_fig2.png",
+  "size": [
+   928,
+   2072
+  ],
+  "scale": 1,
+  "step": 200,
+  "minor": 40,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

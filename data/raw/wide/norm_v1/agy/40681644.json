@@ -1,0 +1,207 @@
+{
+ "study_id": "40681644",
+ "formulations": [
+  {
+   "label": "LLC hydrogel",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 45.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 45.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Prepared by blending SPC (Lipoid S100) and GMO 50:50 w/w with ethanol at 10% of the total weight (giving 45/45/10 w/w SPC/GMO/ethanol) without added water. Although called 'LLC hydrogel' throughout the article, it is an anhydrous in situ forming precursor (explicitly called 'LLC precursor' in water-uptake tests and an injectable 'solution' through a 29G needle that turns into a hydrogel-like phase upon contact with PBS)."
+  },
+  {
+   "label": "SDF-1α 25 ng/LLC",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 45.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 45.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "recombinant stromal cell-derived factor-1 alpha (SDF-1α)",
+     "wt_pct": null,
+     "raw": "25 ng",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Base precursor vehicle before drug addition is SPC/GMO/ethanol 45/45/10 w/w. For the scratch wound healing assay, only the treatment amount (25 ng; reported as 25 ng/mL in culture medium in Results) is given without stating the mass or volume of LLC precursor applied per well or whether it was taken from the 2000 ng/g release stock, so SDF-1α wt% cannot be determined."
+  },
+  {
+   "label": "SDF-1α 50 ng/LLC",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 45.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 45.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "recombinant stromal cell-derived factor-1 alpha (SDF-1α)",
+     "wt_pct": null,
+     "raw": "50 ng",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Base precursor vehicle before drug addition is SPC/GMO/ethanol 45/45/10 w/w. For the scratch wound healing assay, only the treatment amount (50 ng; reported as 50 ng/mL in culture medium in Results) is given without stating the mass or volume of LLC precursor applied per well or whether it was taken from the 2000 ng/g release stock, so SDF-1α wt% cannot be determined."
+  },
+  {
+   "label": "SDF-1α 300 ng/LLC",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 45.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 45.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "recombinant stromal cell-derived factor-1 alpha (SDF-1α)",
+     "wt_pct": null,
+     "raw": "300 ng",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Base precursor vehicle before drug addition is SPC/GMO/ethanol 45/45/10 w/w. For the in vivo diabetic rat wound study, wounds were treated with LLC containing 300 ng of SDF-1α, but the mass or volume of LLC precursor corresponding to 300 ng is not stated, so SDF-1α wt% cannot be determined."
+  },
+  {
+   "label": "SDF-1α/LLC release sample",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 45.0,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 45.0,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "recombinant stromal cell-derived factor-1 alpha (SDF-1α)",
+     "wt_pct": 0.0002,
+     "raw": "2000 ng per gram (Methods); 2000 ng in 100 µL LLC hydrogel (Results)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Calculated from Methods ('2000 ng of SDF-1α per gram' = 0.002 mg/g = 0.0002 wt%, retained at 4 decimals to preserve non-zero trace protein loading; vehicle SPC/GMO/ethanol 45/45/10 w/w scaled by 0.999998 remains 45.0/45.0/10.0 wt% at 2 decimals). Results instead states '100 µL LLC hydrogel loaded with 2000 ng', which at calculated precursor density ~0.959 g/mL (95.9 mg) would correspond to ~0.0021 wt% drug and the same 45.0/45.0/10.0 wt% vehicle components."
+  }
+ ],
+ "doses": [
+  {
+   "test": "SDF-1α cumulative release by ELISA",
+   "label": "SDF-1α/LLC release sample",
+   "dose_mg": 0.0002,
+   "sample_amount": "100 mg hydrogel (Methods); 100 µL LLC hydrogel (Results)",
+   "area_cm2": null,
+   "how": "0.1 g x 2000 ng/g = 200 ng = 0.0002 mg from Methods (note: Results describes '100 µL LLC hydrogel loaded with 2000 ng', which if literal gives 0.002 mg)",
+   "evidence": "Methods: 'A 100 mg sample of the hydrogel, containing 2000 ng of SDF-1α per gram, was placed in 1 mL of PBS in a centrifuge tube.' Results: 'The release kinetics of SDF-1α from a 100 µL LLC hydrogel loaded with 2000 ng was studied over 144 h (Fig. 2C).'"
+  }
+ ],
+ "flags": [
+  "Precursor vs hydrogel terminology: Although termed 'LLC hydrogel' throughout most of the paper, the prepared formulation contains only SPC, GMO, and ethanol (no water), is called 'LLC precursor' in water-uptake tests and an injectable 'solution' (29G needle) that turns into a hydrogel-like phase after injection into PBS in degradation tests, and required 3-day incubation in water to form LLC phases for PLM; classified as 'precursor'.",
+  "Ethanol basis phrasing: 'blending SPC and GMO in equal proportions (50:50 by weight). Ethanol was then added to the mixture at 10% of the total weight' is taken literally as 10 wt% of final vehicle (45/45/10 w/w SPC/GMO/ethanol); if meant as 10% of the SPC+GMO blend weight (50:50:10 parts), vehicle wt% would be 45.45/45.45/9.09.",
+  "10-fold release loading/dose discrepancy: Methods reports '100 mg sample of the hydrogel, containing 2000 ng of SDF-1α per gram' (loading 0.0002 wt%, dose 200 ng = 0.0002 mg), whereas Results reports '100 µL LLC hydrogel loaded with 2000 ng' (if 2000 ng total in 100 µL ≈ 95.9 mg precursor, loading ≈ 0.0021 wt% and dose = 2000 ng = 0.002 mg).",
+  "Missing vehicle amounts in biological assays: For 'SDF-1α 25 ng/LLC', 'SDF-1α 50 ng/LLC', and 'SDF-1α 300 ng/LLC', the corresponding mass or volume of LLC precursor per well or wound (or whether they were aliquoted from the 2000 ng/g stock) is not stated.",
+  "Unstated drug addition medium: Preparation states SDF-1α was added to the sonicated SPC/GMO/ethanol mixture under sterile conditions without mentioning any reconstitution solvent; if added as an aqueous stock solution rather than dry lyophilized protein, an unstated trace amount of water/buffer would be present."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

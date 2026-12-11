@@ -1,0 +1,140 @@
+{
+ "study_id": "38534599",
+ "drug": {
+  "name": "caffeic acid",
+  "loading_raw": "0.5 wt%; 25 mg per preparation",
+  "salt_form": ""
+ },
+ "comp_unit": "wt%",
+ "FORMULATIONS": [
+  {
+   "label": "LLC 30",
+   "comp": {
+    "P123": 30,
+    "H2O": 70
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null
+  },
+  {
+   "label": "LLC 40",
+   "comp": {
+    "P123": 40,
+    "H2O": 60
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null
+  },
+  {
+   "label": "LLC 45",
+   "comp": {
+    "P123": 45,
+    "H2O": 55
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null
+  },
+  {
+   "label": "LLC 30/CA",
+   "comp": {
+    "P123": 29.85,
+    "H2O": 69.65,
+    "CA": 0.5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "LLC 40/CA",
+   "comp": {
+    "P123": 39.8,
+    "H2O": 59.7,
+    "CA": 0.5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "LLC 45/CA",
+   "comp": {
+    "P123": 44.78,
+    "H2O": 54.72,
+    "CA": 0.5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Cellulose membrane diffusion at 32 °C",
+   "labels": [
+    "LLC 30/CA",
+    "LLC 40/CA",
+    "LLC 45/CA"
+   ],
+   "sample": "0.4 g of CA-LLC gel, covered with parafilm",
+   "medium": "distilled water",
+   "volume_ml": 5.5,
+   "apparatus": "franz_cell",
+   "figure": "Fig 7A"
+  },
+  {
+   "test": "Cellulose membrane diffusion at 40 °C",
+   "labels": [
+    "LLC 30/CA",
+    "LLC 40/CA",
+    "LLC 45/CA"
+   ],
+   "sample": "0.4 g of CA-LLC gel, covered with parafilm",
+   "medium": "distilled water",
+   "volume_ml": 5.5,
+   "apparatus": "franz_cell",
+   "figure": "Fig 7B"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": [
+  {
+   "test": "Cellulose membrane diffusion at 32 °C",
+   "label": "LLC 45/CA",
+   "unit": "µg/cm2",
+   "n_points": 13,
+   "max_value": 498.15
+  },
+  {
+   "test": "Cellulose membrane diffusion at 32 °C",
+   "label": "LLC 30/CA",
+   "unit": "µg/cm2",
+   "n_points": 13,
+   "max_value": 625.85
+  },
+  {
+   "test": "Cellulose membrane diffusion at 40 °C",
+   "label": "LLC 30/CA",
+   "unit": "µg/cm2",
+   "n_points": 13,
+   "max_value": 715.0
+  },
+  {
+   "test": "Cellulose membrane diffusion at 40 °C",
+   "label": "LLC 45/CA",
+   "unit": "µg/cm2",
+   "n_points": 13,
+   "max_value": 507.75
+  },
+  {
+   "test": "Cellulose membrane diffusion at 40 °C",
+   "label": "LLC 40/CA",
+   "unit": "µg/cm2",
+   "n_points": 13,
+   "max_value": 626.5
+  }
+ ]
+}

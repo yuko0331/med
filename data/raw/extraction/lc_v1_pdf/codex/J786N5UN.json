@@ -1,0 +1,719 @@
+{
+ "pmid": "35661744",
+ "pmcid": null,
+ "doi": "10.1016/j.ijpharm.2022.121880",
+ "year": 2022,
+ "journal": "International Journal of Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable diclofenac-loaded precursors formed bulk inverse cubic or hexagonal depots upon contact with aqueous media."
+ },
+ "system": "GMO with DOPG or MCT, ethanol and water",
+ "route": {
+  "intended": "intra-articular",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "diclofenac",
+   "salt_form": "free acid",
+   "loading_raw": "18 mg/g; measured 18.9 mg/mL (R.S.D < 4 %) in both imaging preformulations",
+   "src": "Sections 2.2 and 3 text"
+  }
+ ],
+ "comp_unit": "% (w/w) of preformulation vehicle",
+ "formulations": [
+  {
+   "label": "GMO:DOPG",
+   "comp": {
+    "GMO": 72,
+    "DOPG": 8,
+    "ethanol": 10,
+    "water": 10
+   },
+   "extra": {
+    "diclofenac": "18 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "DOPG was the sodium salt.",
+   "src": "Sections 2.1–2.2 and Table 1 footnote a"
+  },
+  {
+   "label": "GMO:MCT",
+   "comp": {
+    "GMO": 68,
+    "MCT": 12,
+    "ethanol": 10,
+    "water": 10
+   },
+   "extra": {
+    "diclofenac": "18 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "MCT was Captex 300.",
+   "src": "Sections 2.1–2.2 and Table 1 footnote b"
+  },
+  {
+   "label": "C1",
+   "comp": {
+    "GMO": 72,
+    "MCT": 8,
+    "ethanol": 10,
+    "water": 10
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Drug-loaded status inferred from the comparison with C3. Loading was not separately specified for C1.",
+   "src": "Section 3.3 text referring to Fig. S7 C1"
+  },
+  {
+   "label": "C2",
+   "comp": {
+    "GMO": 76,
+    "MCT": 4,
+    "ethanol": 10,
+    "water": 10
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Drug-loaded status inferred from the comparison with C3. Loading was not separately specified for C2.",
+   "src": "Section 3.3 text referring to Fig. S7 C2"
+  },
+  {
+   "label": "C3",
+   "comp": {
+    "GMO": 68,
+    "MCT": 12,
+    "ethanol": 10,
+    "water": 10
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank preformulation used for the PBS phase comparison.",
+   "src": "Section 3.3 text referring to Fig. S7 C3"
+  },
+  {
+   "label": "GMO:DOPG_blank",
+   "comp": {
+    "GMO": 72,
+    "DOPG": 8,
+    "ethanol": 10,
+    "water": 10
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Vehicle prepared for solubility testing before excess diclofenac was added.",
+   "src": "Section 2.3 text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "GMO:DOPG",
+   "state": "Precursor before hydration",
+   "temp_raw": "25 ± 0.1 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 3.54,
+   "spacing_unit": "nm",
+   "spacing_type": null,
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. 6 A1"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "Precursor before hydration",
+   "temp_raw": "25 ± 0.1 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 3.64,
+   "spacing_unit": "nm",
+   "spacing_type": null,
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. 6 B1"
+  },
+  {
+   "label": "GMO:DOPG",
+   "state": "Excess PBS, 1:15 v/v, 21–26 h, coexisting with Pn3m",
+   "temp_raw": "25 ± 0.1 °C",
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": 16.31,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. 6 A2 (16.31 ± 0.03 nm)"
+  },
+  {
+   "label": "GMO:DOPG",
+   "state": "Excess PBS, 1:15 v/v, 21–26 h, coexisting with Im3m",
+   "temp_raw": "25 ± 0.1 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 12.85,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. 6 A2 (12.85 ± 0.08 nm)"
+  },
+  {
+   "label": "GMO:DOPG",
+   "state": "5 mg/mL HA, 1:15 v/v, 21–26 h, coexisting with Pn3m",
+   "temp_raw": "25 ± 0.1 °C",
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": 16.15,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. 6 A3 (16.15 ± 0.06 nm)"
+  },
+  {
+   "label": "GMO:DOPG",
+   "state": "5 mg/mL HA, 1:15 v/v, 21–26 h, coexisting with Im3m",
+   "temp_raw": "25 ± 0.1 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 12.75,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. 6 A3 (12.75 ± 0.04 nm)"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "Excess PBS, 1:15 v/v, 21–26 h, black reflections of three coexisting H2 phases",
+   "temp_raw": "25 ± 0.1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.43,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. 6 B2 (6.43 ± 0.02 nm)"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "Excess PBS, 1:15 v/v, 21–26 h, red reflections of three coexisting H2 phases",
+   "temp_raw": "25 ± 0.1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.41,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. 6 B2"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "Excess PBS, 1:15 v/v, 21–26 h, blue reflections of three coexisting H2 phases",
+   "temp_raw": "25 ± 0.1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.24,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. 6 B2 (6.24 ± 0.01 nm)"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "5 mg/mL HA, 1:15 v/v, 21–26 h, black reflections of three coexisting H2 phases",
+   "temp_raw": "25 ± 0.1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.41,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. 6 B3 (6.41 ± 0.06 nm)"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "5 mg/mL HA, 1:15 v/v, 21–26 h, red reflections of three coexisting H2 phases",
+   "temp_raw": "25 ± 0.1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.04,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. 6 B3 (6.04 ± 0.01 nm)"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "5 mg/mL HA, 1:15 v/v, 21–26 h, blue reflections of three coexisting H2 phases",
+   "temp_raw": "25 ± 0.1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.68,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. 6 B3"
+  },
+  {
+   "label": "C1",
+   "state": "After exposure to 5 mg/mL HA",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": 6.53,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. S7 C1 (6.53 ± 0.01 nm)"
+  },
+  {
+   "label": "C2",
+   "state": "After exposure to 5 mg/mL HA",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "Pn3m",
+   "spacing_value": 9.77,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. S7 C2 (9.77 ± 0.03 nm)"
+  },
+  {
+   "label": "C3",
+   "state": "After exposure to PBS, two coexisting H2 phases",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 5.59,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. S7 C3 (5.59 ± 0.01 nm)"
+  },
+  {
+   "label": "C3",
+   "state": "After exposure to PBS, two coexisting H2 phases",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 5.7,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "static SAXS",
+   "src": "Section 3.3 text, Fig. S7 C3 (5.70 ± 0.04 nm)"
+  },
+  {
+   "label": "GMO:DOPG",
+   "state": "PBS, intermediate phase in first 2 min after injection",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Section 3.4 text"
+  },
+  {
+   "label": "GMO:DOPG",
+   "state": "PBS, following intermediate lamellar phase",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "Im3m+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Section 3.4 text"
+  },
+  {
+   "label": "GMO:DOPG",
+   "state": "5 mg/mL HA, intermediate phase disappeared after 5 min of its occurrence",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Section 3.4 text citing Mertz et al., 2021"
+  },
+  {
+   "label": "GMO:DOPG",
+   "state": "5 mg/mL HA, following intermediate lamellar phase",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "Pn3m+Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Section 3.4 text citing Mertz et al., 2021"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "PBS, p0, residual micellar phase detected up to 1164 s",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Section 3.4 text, Fig. 7A"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "PBS, p0, trace cubic phase from 84 s through experiment end",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Section 3.4 text, Fig. 7A"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "PBS, p0 at 2004 s, black reflections of two coexisting H2 phases",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.87,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "time-resolved SAXS",
+   "src": "Section 3.4 text, Fig. 7A (5.87 ± 0.05 nm)"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "PBS, p0 at 2004 s, magenta reflections of two coexisting H2 phases",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.53,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "time-resolved SAXS",
+   "src": "Section 3.4 text, Fig. 7A"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "5 mg/mL HA, p0, L2 vanished 24 s after injection",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Section 3.4 text, Fig. 7B"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "5 mg/mL HA, p0, H2 appeared at 24 s alongside transient Pn3m",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "time-resolved SAXS",
+   "src": "Section 3.4 text, Fig. 7B"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "5 mg/mL HA, p0, single H2 phase by 444 s, lattice parameter measured at 3504 s",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.33,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "time-resolved SAXS",
+   "src": "Section 3.4 text, Fig. 7B (6.33 ± 0.005 nm)"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "5 mg/mL HA at 59 min, 6 of 7 top-row positions, two H2 phases alongside weak cubic reflections",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "H2+Im3m+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "spatially resolved SAXS",
+   "src": "Section 3.4 text and Fig. 8 caption"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "5 mg/mL HA at 59 min, remaining depot positions",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "spatially resolved SAXS",
+   "src": "Section 3.4 text and Fig. 8 caption"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "PBS, post-experiment map, two upper rows",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "spatially resolved SAXS",
+   "src": "Section 3.4 text, Fig. S8"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "PBS, post-experiment map, remaining depot positions",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "spatially resolved SAXS",
+   "src": "Section 3.4 text, Fig. S8"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "GMO:MCT",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "Lower than GMO:DOPG",
+   "sd": null,
+   "unit": null,
+   "cond": "Qualitative observation during handling",
+   "src": "Section 3.1 text"
+  }
+ ],
+ "release": [
+  {
+   "test": "PBS, apparent release within UV image area",
+   "labels": [
+    "GMO:DOPG",
+    "GMO:MCT"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "300 µL preformulation containing 5.7 mg diclofenac, injected at 3 mL/min through an 18G blunt needle",
+   "medium": "67 mM phosphate buffer solution (PBS)",
+   "medium_ph": 7.4,
+   "volume_ml": 4.3,
+   "temp_c": 25,
+   "agitation": "Stagnant during imaging",
+   "replacement": null,
+   "duration_raw": "20 h",
+   "sampling_raw": "Every second for the first 5 min, then every 50 s",
+   "figure": "Fig. 5A and B",
+   "points": [
+    {
+     "label": "GMO:DOPG",
+     "t_raw": 20,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 1.7,
+     "pct_hi": null,
+     "sd": 0.3,
+     "src": "Section 3.2 text, image area only"
+    },
+    {
+     "label": "GMO:MCT",
+     "t_raw": 20,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 2.6,
+     "pct_hi": null,
+     "sd": 0.1,
+     "src": "Section 3.2 text, image area only"
+    }
+   ],
+   "kinetics": [],
+   "src": "Sections 2.4–2.5.2 and 3.2"
+  },
+  {
+   "test": "HA, apparent release within UV image area",
+   "labels": [
+    "GMO:DOPG",
+    "GMO:MCT"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "300 µL preformulation containing 5.7 mg diclofenac, injected at 3 mL/min through an 18G blunt needle",
+   "medium": "5 mg/mL HA in 67 mM phosphate buffer solution",
+   "medium_ph": 7.4,
+   "volume_ml": 4.3,
+   "temp_c": 25,
+   "agitation": "Stagnant during imaging",
+   "replacement": null,
+   "duration_raw": "20 h",
+   "sampling_raw": "Every second for the first 5 min, then every 50 s",
+   "figure": "Fig. 5A and B",
+   "points": [
+    {
+     "label": "GMO:DOPG",
+     "t_raw": 20,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 1.4,
+     "pct_hi": null,
+     "sd": 0.2,
+     "src": "Section 3.2 text, image area only"
+    },
+    {
+     "label": "GMO:MCT",
+     "t_raw": 20,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 2.6,
+     "pct_hi": null,
+     "sd": 0.3,
+     "src": "Section 3.2 text, image area only"
+    }
+   ],
+   "kinetics": [],
+   "src": "Sections 2.4–2.5.2 and 3.2"
+  },
+  {
+   "test": "PBS, total release into collected medium",
+   "labels": [
+    "GMO:DOPG",
+    "GMO:MCT"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "300 µL preformulation containing 5.7 mg diclofenac",
+   "medium": "67 mM phosphate buffer solution (PBS)",
+   "medium_ph": 7.4,
+   "volume_ml": 4.3,
+   "temp_c": 25,
+   "agitation": "Stagnant for 20 h, then mixed by inversion and repeated syringe withdrawal and reinjection",
+   "replacement": null,
+   "duration_raw": "20 h",
+   "sampling_raw": "Endpoint imaging after mixing, then collection and spectrophotometry at 279 nm",
+   "figure": null,
+   "points": [
+    {
+     "label": "GMO:DOPG",
+     "t_raw": 20,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 4.3,
+     "pct_hi": null,
+     "sd": 0.3,
+     "src": "Section 3.2 text, total released amount 0.24 ± 0.03 mg"
+    },
+    {
+     "label": "GMO:MCT",
+     "t_raw": 20,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 5.5,
+     "pct_hi": null,
+     "sd": 0.7,
+     "src": "Section 3.2 text, total released amount 0.32 ± 0.04 mg"
+    }
+   ],
+   "kinetics": [],
+   "src": "Sections 2.5 and 3.2, Table 2"
+  },
+  {
+   "test": "HA, whole-medium endpoint concentrations",
+   "labels": [
+    "GMO:DOPG",
+    "GMO:MCT"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "300 µL preformulation containing 5.7 mg diclofenac",
+   "medium": "5 mg/mL HA in 67 mM phosphate buffer solution",
+   "medium_ph": 7.4,
+   "volume_ml": 4.3,
+   "temp_c": 25,
+   "agitation": "Stagnant for 20 h, then mixed by inversion and repeated syringe withdrawal and reinjection",
+   "replacement": null,
+   "duration_raw": "20 h",
+   "sampling_raw": "Endpoint imaging after mixing, then collection and spectrophotometry at 279 nm",
+   "figure": null,
+   "points": [],
+   "kinetics": [],
+   "src": "Sections 2.5 and 3.2, Table 2"
+  },
+  {
+   "test": "PBS swelling vial, non-agitated endpoint concentrations",
+   "labels": [
+    "GMO:DOPG",
+    "GMO:MCT"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "150 µL preformulation loaded with 18 mg/g diclofenac in a 4 mL vial",
+   "medium": "67 mM phosphate buffer solution (PBS)",
+   "medium_ph": 7.4,
+   "volume_ml": 2.15,
+   "temp_c": 27,
+   "agitation": "Non-agitated",
+   "replacement": null,
+   "duration_raw": "20 h",
+   "sampling_raw": "Excess PBS withdrawn at 20 h and assayed at 279 nm",
+   "figure": null,
+   "points": [],
+   "kinetics": [],
+   "src": "Section 2.6 and Table 2"
+  },
+  {
+   "test": "PBS swelling vial, agitated endpoint concentrations",
+   "labels": [
+    "GMO:DOPG",
+    "GMO:MCT"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "150 µL preformulation loaded with 18 mg/g diclofenac in a 4 mL vial",
+   "medium": "67 mM phosphate buffer solution (PBS)",
+   "medium_ph": 7.4,
+   "volume_ml": 2.15,
+   "temp_c": 27,
+   "agitation": "Agitated using an INTELLI-Mixer",
+   "replacement": null,
+   "duration_raw": "20 h",
+   "sampling_raw": "Excess PBS withdrawn at 20 h and assayed at 279 nm",
+   "figure": null,
+   "points": [],
+   "kinetics": [],
+   "src": "Section 2.6 and Table 2"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig. 5A: two GMO:DOPG image-area release curves, PBS and 5 mg/mL HA, 0–20 h. Section 3.2 gives the endpoints.",
+  "Fig. 5B: two GMO:MCT image-area release curves, PBS and 5 mg/mL HA, 0–20 h. Section 3.2 gives the endpoints."
+ ],
+ "flags": [
+  "Section 3.2: Image-area percentages measure drug present within the field of view. Only the whole-medium PBS percentages represent cumulative release across the entire cell.",
+  "Sections 2.5 and 3.2: 4.3 mL is the filled cell capacity. Total release used the measured final collected volume under non-sink, stagnant conditions.",
+  "Table 2: Imaging experiments used 25 ± 2 °C, and separate swelling experiments used 27 ± 3 °C. Values are mean ± SD, n = 3.",
+  "Table 2: At 20 h, mixed-cell/collected PBS concentrations for GMO:DOPG were 0.073 ± 0.008/0.077 ± 0.002 mg/mL.",
+  "Table 2: At 20 h, mixed-cell/collected HA concentrations for GMO:DOPG were 0.060 ± 0.001/0.057 ± 0.006 mg/mL.",
+  "Table 2: At 20 h, mixed-cell/collected PBS concentrations for GMO:MCT were 0.093 ± 0.011/0.094 ± 0.006 mg/mL.",
+  "Table 2: At 20 h, mixed-cell/collected HA concentrations for GMO:MCT were 0.081 ± 0.003/0.082 ± 0.005 mg/mL.",
+  "Table 2: At 20 h, non-agitated/agitated vial concentrations were 0.045 ± 0.003/0.102 ± 0.001 mg/mL for GMO:DOPG and 0.108 ± 0.005/0.135 ± 0.006 mg/mL for GMO:MCT.",
+  "Table 1: At 20 h, non-agitated/agitated PBS mass increases were 173 ± 28/160 ± 18 % for GMO:DOPG and 28 ± 3/39 ± 4 % for GMO:MCT.",
+  "Table 1: At 20 h, PBS/HA volume increases were 177 ± 56/188 ± 19 % for GMO:DOPG and 46 ± 20/34 ± 2 % for GMO:MCT.",
+  "Sections 2.2 and 2.5.1: Formulations contained diclofenac free acid. UV imaging calibration standards used diclofenac sodium.",
+  "Section 3.3: L2 distances correspond to broad SAXS peaks. GMO:MCT also showed a weak unidentified peak at q = 1.25 nm−1.",
+  "Sections 2.7 and 3.3 report 25 ± 0.1 °C for static SAXS. The Fig. 6 caption gives 25 ± 1 °C.",
+  "Fig. 6 caption: GMO:DOPG static SAXS patterns A1–A3 were reproduced from Mertz et al., 2021.",
+  "Section 3.4: GMO:DOPG spatial lattice ranges in PBS were 15.03–18.83 nm for Im3m and 11.74–14.23 nm for Pn3m.",
+  "Section 3.4 associates the GMO:DOPG PBS map with Fig. S9 but cites Fig. S8 for its lattice ranges."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

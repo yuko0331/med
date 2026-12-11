@@ -1,0 +1,201 @@
+{
+ "pmid": "26710233",
+ "pmcid": null,
+ "doi": "10.1021/acs.langmuir.5b03507",
+ "year": 2016,
+ "journal": "Langmuir",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Fully hydrated monoolein forms bulk liquid-crystalline phases in excess protein solution. The study measures phase structure and protein uptake."
+ },
+ "system": "Monoolein (MO) soaked in excess aqueous horse-heart cytochrome-c solution",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "cytochrome-c",
+   "salt_form": null,
+   "loading_raw": "Nominal soaking concentrations were 1, 5, 10, 25, and 50 mg/mL. Incorporated loading varied with incubation time.",
+   "src": "Materials and Methods, Samples Preparation and Results and Discussion, Loading Efficiency"
+  }
+ ],
+ "comp_unit": "mg/mL, MO concentration during sample preparation",
+ "formulations": [
+  {
+   "label": "1 mg/mL",
+   "comp": {
+    "MO": 25
+   },
+   "extra": {
+    "cytochrome-c": "1 mg/mL (0.08 mM) in excess aqueous soaking solution"
+   },
+   "drug_loaded": true,
+   "note": "More than 80% of the cytochrome-c initially dissolved in the soaking solution entered the lipid phase.",
+   "src": "Materials and Methods, Samples Preparation and Results and Discussion, Experimental Results"
+  },
+  {
+   "label": "5 mg/mL",
+   "comp": {
+    "MO": 25
+   },
+   "extra": {
+    "cytochrome-c": "5 mg/mL (0.41 mM) in excess aqueous soaking solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Materials and Methods, Samples Preparation"
+  },
+  {
+   "label": "10 mg/mL",
+   "comp": {
+    "MO": 25
+   },
+   "extra": {
+    "cytochrome-c": "10 mg/mL (0.81 mM) in excess aqueous soaking solution"
+   },
+   "drug_loaded": true,
+   "note": "After 13 days, Im3m contained about 10 cytochrome-c molecules per unit cell, corresponding to 22 mM in its aqueous compartment.",
+   "src": "Materials and Methods, Samples Preparation and Results and Discussion, Loading Efficiency"
+  },
+  {
+   "label": "25 mg/mL",
+   "comp": {
+    "MO": 25
+   },
+   "extra": {
+    "cytochrome-c": "25 mg/mL (2.0 mM) in excess aqueous soaking solution"
+   },
+   "drug_loaded": true,
+   "note": "P4332 was measured at 40 °C after 8 days of incubation.",
+   "src": "Materials and Methods, Samples Preparation and Fig 7 caption"
+  },
+  {
+   "label": "50 mg/mL",
+   "comp": {
+    "MO": 25
+   },
+   "extra": {
+    "cytochrome-c": "50 mg/mL (4.1 mM) in excess aqueous soaking solution"
+   },
+   "drug_loaded": true,
+   "note": "After 13 days, the cytochrome-c concentration reached 60 mM in the aqueous compartment of P4332.",
+   "src": "Materials and Methods, Samples Preparation and Results and Discussion, Loading Efficiency"
+  }
+ ],
+ "phase": [
+  {
+   "label": "1 mg/mL",
+   "state": "After 8 days in excess soaking solution",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Low-angle X-ray diffraction",
+   "src": "Fig 2 caption"
+  },
+  {
+   "label": "5 mg/mL",
+   "state": "After 8 days in excess soaking solution",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": 121.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Low-angle X-ray diffraction",
+   "src": "Results and Discussion, Structural Parameters text citing Table S1"
+  },
+  {
+   "label": "5 mg/mL",
+   "state": "After 13 days in excess soaking solution",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": 118.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Low-angle X-ray diffraction",
+   "src": "Results and Discussion, Structural Parameters text citing Table S1"
+  },
+  {
+   "label": "10 mg/mL",
+   "state": "After 8 days in excess soaking solution",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": 114.8,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Low-angle X-ray diffraction",
+   "src": "Fig 2 caption and Results and Discussion, Structural Parameters text citing Table S1"
+  },
+  {
+   "label": "10 mg/mL",
+   "state": "After 13 days in excess soaking solution",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Low-angle X-ray diffraction",
+   "src": "Results and Discussion, Loading Efficiency and Fig 7 caption"
+  },
+  {
+   "label": "5 mg/mL",
+   "state": "After 8 days in excess soaking solution, high-temperature H phase",
+   "temp_raw": "80 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 54.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Low-angle X-ray diffraction",
+   "src": "Results and Discussion, Structural Parameters"
+  },
+  {
+   "label": "50 mg/mL",
+   "state": "After 8 days in excess soaking solution, high-temperature H phase",
+   "temp_raw": "80 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 49.4,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Low-angle X-ray diffraction",
+   "src": "Results and Discussion, Structural Parameters"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Reference MO/water temperature–concentration diagram showing H2, fluid isotropic, Pn3m, Ia3d, fluid lamellar, and crystalline lamellar phases, with the sequence at 25 °C.",
+   "src": "Fig 1 caption and Introduction"
+  },
+  {
+   "what": "Temperature versus nominal soaking concentration after 5, 8, and 13 days, showing Pn3m, Im3m, P4332, H, reentrant Hex*, micellar, and biphasic regions.",
+   "src": "Fig 4 caption"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [],
+ "flags": [
+  "Formulation labels denote nominal bath concentrations. The authors estimated lipid-phase composition from lattice parameters under structural assumptions (Materials and Methods, Structural Parameters and Sample Composition Determination).",
+  "P4332 is outside the phase vocabulary. X-ray diffraction identified this nonbicontinuous cubic phase at 50 mg/mL after 8 days at 65 °C (Fig 2 caption).",
+  "Additional P4332 observations at 40 °C were 50 mg/mL after 5 days and 25 mg/mL after 8 days (Fig 7 caption).",
+  "Reentrant Hex* had a lattice parameter as large as 72 Å below 60 °C, distinct from high-temperature H (Results and Discussion, Structural Parameters).",
+  "Reported uncertainty in unit-cell dimensions was ±0.3 Å (Materials and Methods, X-ray experiments).",
+  "Fig 7 caption lists 8 mg/mL for the triangle symbol. Samples Preparation and Experimental Results identify the corresponding preparation series as including 10 mg/mL.",
+  "Fig 5 measures uptake over 1 to 28 days. Supernatant decay constants were 11.8, 10.6, 7.3, and 2.1 days at 1, 5, 10, and 25 mg/mL, respectively.",
+  "Abstract transition estimates are 2 and 10–20 proteins per cell. Loading Efficiency reports more than 1 and more than 10, respectively, with broad coexistence regions.",
+  "The Abstract reports up to 20% v/v protein inside P4332. Loading Efficiency reports up to 25% (28 mM) across cubic samples."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

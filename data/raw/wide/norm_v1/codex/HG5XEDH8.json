@@ -1,0 +1,655 @@
+{
+ "study_id": "HG5XEDH8",
+ "formulations": [
+  {
+   "label": "M92_blank",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–92",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白基质仅由 Myverol 18–92 原料浇铸，按原料投料量计为 100%。"
+  },
+  {
+   "label": "M92_PRO",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Myverol 18–92",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": null,
+     "raw": "5 or 10% w/w drug loading, unless otherwise mentioned",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "图 2 和图 9 未指明各自的载药量。若盐酸普萘洛尔占 5% 或 10%，Myverol 分别占 95% 或 90%。"
+  },
+  {
+   "label": "M99_blank",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白基质仅由 Myverol 18–99 原料浇铸，按原料投料量计为 100%。"
+  },
+  {
+   "label": "M99_OA5_blank",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 95.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 5.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "图 6 的无药端点含 5% 外加油酸，余量为 Myverol。"
+  },
+  {
+   "label": "M99_OA10_blank",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 90.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "溶胀实验的空白基质含 10% 外加油酸，余量为 Myverol。"
+  },
+  {
+   "label": "M99_OA0_PRO10",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 90.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 0.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": 10.0,
+     "raw": "10% propranolol HCl",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "0% 指外加油酸。扣除 10% 盐酸普萘洛尔后，Myverol 占 90%。"
+  },
+  {
+   "label": "M99_OA5_PRO10",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 85.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 5.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": 10.0,
+     "raw": "10% propranolol HCl",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按完整基质质量计，扣除油酸和药物后，Myverol 占 85%。"
+  },
+  {
+   "label": "M99_OA10_PRO10",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": 10.0,
+     "raw": "10% propranolol HCl",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按完整基质质量计，扣除油酸和药物后，Myverol 占 80%。"
+  },
+  {
+   "label": "M99_OA15_PRO10",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 15.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": 10.0,
+     "raw": "10% propranolol HCl",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按完整基质质量计，扣除油酸和药物后，Myverol 占 75%。"
+  },
+  {
+   "label": "M99_OA5_PRO_intermediate",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 5.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": null,
+     "raw": "various propranolol HCl loadings (0–6%)",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "该标签代表两个端点之间的载药配方。若载药量为 x wt%，则 0 < x < 6，Myverol 占 (95 − x) wt%。正文和图注未列出中间各点的 x 值。"
+  },
+  {
+   "label": "M99_OA5_PRO6",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 89.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 5.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": 6.0,
+     "raw": "6% drug-loaded matrix",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "固定 5% 油酸系列的最高载药量为 6%，余下 89% 为 Myverol。"
+  },
+  {
+   "label": "M99_GUA_OA_series",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "guaifenesin",
+     "wt_pct": null,
+     "raw": "5 or 10% w/w drug loading, unless otherwise mentioned",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "图 5 比较多个油酸浓度。所给正文和图注均未列出各浓度，也未指明愈创甘油醚采用 5% 还是 10% 载药量。"
+  },
+  {
+   "label": "M99_CPM",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "chlorpheniramine maleate",
+     "wt_pct": null,
+     "raw": "5 or 10% w/w drug loading, unless otherwise mentioned",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "图 11 未指明马来酸氯苯那敏采用 5% 还是 10% 载药量，对应的 Myverol 分别为 95% 或 90%。胆盐加在释放介质中。"
+  },
+  {
+   "label": "M1892_blank",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18-92",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白基质仅含 Myverol 18-92 原料。原料自带的游离脂肪酸计入该原料质量。"
+  },
+  {
+   "label": "M1892_PrHCl",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Myverol 18-92",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": null,
+     "raw": "5 or 10% w/w drug loading, unless otherwise mentioned",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "图 2 和图 9 未指明各自的载药量。若盐酸普萘洛尔占 5% 或 10%，Myverol 分别占 95% 或 90%。"
+  },
+  {
+   "label": "M1899_blank",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18-99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白基质仅含 Myverol 18-99 原料。供应商酸值对应的约 1.7% 游离脂肪酸已包含在原料质量中。"
+  },
+  {
+   "label": "M1899_OA_Gua",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Myverol 18-99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "guaifenesin",
+     "wt_pct": null,
+     "raw": "5 or 10% w/w drug loading, unless otherwise mentioned",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "图 5 各曲线的油酸百分比和愈创甘油醚载药量均无法从所给文字确定，Myverol 余量也无法计算。"
+  },
+  {
+   "label": "M1899_CPM",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Myverol 18-99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "chlorpheniramine maleate",
+     "wt_pct": null,
+     "raw": "5 or 10% w/w drug loading, unless otherwise mentioned",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "图 11 未指明马来酸氯苯那敏采用 5% 还是 10% 载药量，对应的 Myverol 分别为 95% 或 90%。胆盐加在释放介质中。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "pH comparison and medium switch",
+   "label": "M92_PRO",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix cast in a 5 cm Petri dish",
+   "area_cm2": 19.63,
+   "how": "每皿实际质量和载药量均未指明。更换介质后继续使用同一份样品。",
+   "evidence": "The drug-containing monoglyceride melt (1–3 g) was poured into Petri dishes (5 cm in diameter)"
+  },
+  {
+   "test": "oleic acid concentration in HCl",
+   "label": "M99_OA10_PRO10",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix cast in a 5 cm Petri dish",
+   "area_cm2": 19.63,
+   "how": "10% 载药量相当于 100 mg/g。按 1–3 g 计为 100–300 mg，单皿实际剂量未给出。",
+   "evidence": "The drug-containing monoglyceride melt (1–3 g) was poured into Petri dishes (5 cm in diameter)"
+  },
+  {
+   "test": "oleic acid concentration in HCl",
+   "label": "M99_OA15_PRO10",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix cast in a 5 cm Petri dish",
+   "area_cm2": 19.63,
+   "how": "1–3 g × 100 mg/g = 100–300 mg，单皿实际剂量未给出。",
+   "evidence": "The drug-containing monoglyceride melt (1–3 g) was poured into Petri dishes (5 cm in diameter)"
+  },
+  {
+   "test": "oleic acid concentration in phosphate buffer",
+   "label": "M99_OA0_PRO10",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix cast in a 5 cm Petri dish",
+   "area_cm2": 19.63,
+   "how": "1–3 g × 100 mg/g = 100–300 mg，单皿实际剂量未给出。",
+   "evidence": "The drug-containing monoglyceride melt (1–3 g) was poured into Petri dishes (5 cm in diameter)"
+  },
+  {
+   "test": "oleic acid concentration in phosphate buffer",
+   "label": "M99_OA5_PRO10",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix cast in a 5 cm Petri dish",
+   "area_cm2": 19.63,
+   "how": "1–3 g × 100 mg/g = 100–300 mg，单皿实际剂量未给出。",
+   "evidence": "The drug-containing monoglyceride melt (1–3 g) was poured into Petri dishes (5 cm in diameter)"
+  },
+  {
+   "test": "oleic acid concentration in phosphate buffer",
+   "label": "M99_OA10_PRO10",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix cast in a 5 cm Petri dish",
+   "area_cm2": 19.63,
+   "how": "1–3 g × 100 mg/g = 100–300 mg，单皿实际剂量未给出。",
+   "evidence": "The drug-containing monoglyceride melt (1–3 g) was poured into Petri dishes (5 cm in diameter)"
+  },
+  {
+   "test": "oleic acid concentration in phosphate buffer",
+   "label": "M99_OA15_PRO10",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix cast in a 5 cm Petri dish",
+   "area_cm2": 19.63,
+   "how": "1–3 g × 100 mg/g = 100–300 mg，单皿实际剂量未给出。",
+   "evidence": "The drug-containing monoglyceride melt (1–3 g) was poured into Petri dishes (5 cm in diameter)"
+  },
+  {
+   "test": "guaifenesin release at different oleic acid concentrations",
+   "label": "M99_GUA_OA_series",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix cast in a 5 cm Petri dish",
+   "area_cm2": 19.63,
+   "how": "图 5 缺少各曲线的载药量和单皿实际质量。",
+   "evidence": "5 or 10% w / w drug loading, unless otherwise mentioned"
+  },
+  {
+   "test": "propranolol HCl loading in HCl",
+   "label": "M99_OA5_PRO_intermediate",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix cast in a 5 cm Petri dish",
+   "area_cm2": 19.63,
+   "how": "中间各点的载药量和单皿实际质量均未给出。",
+   "evidence": "various propranolol HCl loadings (0–6%)"
+  },
+  {
+   "test": "propranolol HCl loading in HCl",
+   "label": "M99_OA5_PRO6",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix cast in a 5 cm Petri dish",
+   "area_cm2": 19.63,
+   "how": "1–3 g × 60 mg/g = 60–180 mg，单皿实际剂量未给出。",
+   "evidence": "the swelling rate of the 6% drug-loaded matrix was higher"
+  },
+  {
+   "test": "propranolol HCl loading in phosphate buffer",
+   "label": "M99_OA5_PRO_intermediate",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix cast in a 5 cm Petri dish",
+   "area_cm2": 19.63,
+   "how": "中间各点的载药量和单皿实际质量均未给出。",
+   "evidence": "various propranolol HCl loadings (0–6%)"
+  },
+  {
+   "test": "propranolol HCl loading in phosphate buffer",
+   "label": "M99_OA5_PRO6",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix cast in a 5 cm Petri dish",
+   "area_cm2": 19.63,
+   "how": "1–3 g × 60 mg/g = 60–180 mg，单皿实际剂量未给出。",
+   "evidence": "the swelling rate of the 6% drug-loaded matrix was higher"
+  },
+  {
+   "test": "ionic strength",
+   "label": "M92_PRO",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix cast in a 5 cm Petri dish",
+   "area_cm2": 19.63,
+   "how": "图 9 缺少单皿实际质量及该实验采用的载药量。",
+   "evidence": "5 or 10% w / w drug loading, unless otherwise mentioned"
+  },
+  {
+   "test": "chlorpheniramine maleate release without dialysis tubing",
+   "label": "M99_CPM",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix cast in a 5 cm Petri dish",
+   "area_cm2": 19.63,
+   "how": "图 11 缺少单皿实际质量及马来酸氯苯那敏载药量。",
+   "evidence": "The drug-containing monoglyceride melt (1–3 g) was poured into Petri dishes (5 cm in diameter)"
+  },
+  {
+   "test": "free chlorpheniramine maleate release through dialysis tubing",
+   "label": "M99_CPM",
+   "dose_mg": null,
+   "sample_amount": "drug-containing monoglyceride matrix placed within dialysis membrane tubing",
+   "area_cm2": null,
+   "how": "正文未单列每袋基质质量、载药量或膜面积。",
+   "evidence": "the drug-containing monoglyceride matrix was placed within a dialysis membrane tubing"
+  },
+  {
+   "test": "R8 [agy] Fig 7A",
+   "label": "M99_OA5_PRO6",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix in 5 cm diameter Petri dish",
+   "area_cm2": 19.63,
+   "how": "1–3 g × 60 mg/g = 60–180 mg，单皿实际剂量未给出。",
+   "evidence": "the swelling rate of the 6% drug-loaded matrix was higher"
+  },
+  {
+   "test": "R8 [agy] Fig 7A",
+   "label": "M99_OA5_PRO_intermediate",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix in 5 cm diameter Petri dish",
+   "area_cm2": 19.63,
+   "how": "中间各点的载药量和单皿实际质量均未给出。",
+   "evidence": "various propranolol HCl loadings (0–6%)"
+  },
+  {
+   "test": "R9 [agy] Fig 7B",
+   "label": "M99_OA5_PRO6",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix in 5 cm diameter Petri dish",
+   "area_cm2": 19.63,
+   "how": "1–3 g × 60 mg/g = 60–180 mg，单皿实际剂量未给出。",
+   "evidence": "the swelling rate of the 6% drug-loaded matrix was higher"
+  },
+  {
+   "test": "R9 [agy] Fig 7B",
+   "label": "M99_OA5_PRO_intermediate",
+   "dose_mg": null,
+   "sample_amount": "1–3 g matrix in 5 cm diameter Petri dish",
+   "area_cm2": 19.63,
+   "how": "中间各点的载药量和单皿实际质量均未给出。",
+   "evidence": "various propranolol HCl loadings (0–6%)"
+  },
+  {
+   "test": "R12 [agy] Fig 11",
+   "label": "M1899_CPM",
+   "dose_mg": null,
+   "sample_amount": "drug-containing monoglyceride matrix placed within dialysis membrane tubing",
+   "area_cm2": null,
+   "how": "输入记录将 1–3 g 用于透析袋，但原文只明确将该范围用于培养皿浇铸。每袋实际质量、载药量和膜面积均未给出。",
+   "evidence": "the drug-containing monoglyceride matrix was placed within a dialysis membrane tubing"
+  }
+ ],
+ "flags": [
+  "所有组成均以接触介质前的浇铸基质为分母。作者将原料熔融后浇铸、冷却凝固并在室温保存，也称该材料为半固体；在给定枚举中归为 solid。吸水后形成的液晶相及释放介质中的水、盐和胆盐均未计入投料组成。",
+  "MLO 和 GMO 分别代表实际称取的 Myverol 18–92 和 18–99 商品原料。两者均为混合物，所列百分比表示原料投料比例。单列的油酸仅表示外加量。",
+  "培养皿的 19.63 cm² 为按直径 5 cm、基质铺满皿底计算的初始圆形上表面积，计算式为 π × (5/2)²。文中未测量水化后的实际接触面积。",
+  "图 10 明确给出的 3 g 用于空白基质乳化时间实验。图 11 未给出可据此确定的单容器药物剂量。",
+  "R8、R9 和 R12 分别重复指向图 7A、图 7B 和图 11 的透析实验。已保留输入中的独立名称，汇总实验数时应按原图及实验条件去重。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

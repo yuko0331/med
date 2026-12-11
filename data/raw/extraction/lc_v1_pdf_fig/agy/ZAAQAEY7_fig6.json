@@ -1,0 +1,210 @@
+{
+ "task_id": "ZAAQAEY7_fig6",
+ "image_size": [
+  889,
+  850
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "release",
+   "plot_bbox_px": [
+    171,
+    227,
+    857,
+    722
+   ],
+   "x_axis": {
+    "title": "time 0.5 [ h0.5 ]",
+    "unit": "sqrt_h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 171
+     },
+     {
+      "value": 1,
+      "px": 285
+     },
+     {
+      "value": 2,
+      "px": 399
+     },
+     {
+      "value": 3,
+      "px": 514
+     },
+     {
+      "value": 4,
+      "px": 628
+     },
+     {
+      "value": 5,
+      "px": 742
+     },
+     {
+      "value": 6,
+      "px": 857
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Q [mol/cm2]",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 722
+     },
+     {
+      "value": 2e-06,
+      "px": 656
+     },
+     {
+      "value": 4e-06,
+      "px": 590
+     },
+     {
+      "value": 6e-06,
+      "px": 524
+     },
+     {
+      "value": 8e-06,
+      "px": 458
+     },
+     {
+      "value": 1e-05,
+      "px": 392
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "97_3_pH7_loaded",
+     "style": "filled black squares, solid black piecewise-linear fit line",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        171,
+        722
+       ]
+      },
+      {
+       "x": 0.772,
+       "y": 3e-06,
+       "y_err": null,
+       "px": [
+        259,
+        623
+       ]
+      },
+      {
+       "x": 1.078,
+       "y": 4.121e-06,
+       "y_err": null,
+       "px": [
+        294,
+        586
+       ]
+      },
+      {
+       "x": 1.341,
+       "y": 5.121e-06,
+       "y_err": null,
+       "px": [
+        324,
+        553
+       ]
+      },
+      {
+       "x": 2.285,
+       "y": 7.909e-06,
+       "y_err": null,
+       "px": [
+        432,
+        461
+       ]
+      },
+      {
+       "x": 2.723,
+       "y": 9.152e-06,
+       "y_err": null,
+       "px": [
+        482,
+        420
+       ]
+      },
+      {
+       "x": 4.743,
+       "y": 1.23e-05,
+       "y_err": null,
+       "px": [
+        713,
+        316
+       ]
+      },
+      {
+       "x": 4.988,
+       "y": 1.3e-05,
+       "y_err": null,
+       "px": [
+        741,
+        293
+       ]
+      },
+      {
+       "x": 5.076,
+       "y": 1.336e-05,
+       "y_err": null,
+       "px": [
+        751,
+        281
+       ]
+      },
+      {
+       "x": 5.172,
+       "y": 1.367e-05,
+       "y_err": null,
+       "px": [
+        762,
+        271
+       ]
+      }
+     ],
+     "note": "First square marker at (0, 0) is partially clipped by the bottom-left axes; the last three square markers near x = 4.99 to 5.17 touch slightly at their corners; solid black line segments are piecewise-linear Higuchi fits across the three pH stages."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Major y-axis ticks are uniformly spaced by 66 px per 2e-6 mol/cm2 (minor ticks every 33 px per 1e-6 mol/cm2 up to 1.5e-5 at top border px = 227); the major ticks at px = 326 (true value 1.2e-5) and px = 260 (true value 1.4e-5) are both printed as '1x10-5' due to 1-significant-figure tick formatting in the original plot. Shaded background zones separated by vertical dash-dot lines at px = 433 (x = 2.29) and px = 713 (x = 4.74) denote sequential pH7 (green), pH2 (pink), and pH7 (green) release regimes."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "y_axis_upper_tick_labels_rounded_to_1x10^-5_at_1.2e-5_and_1.4e-5"
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "ZAAQAEY7_fig6.png",
+  "size": [
+   889,
+   850
+  ],
+  "scale": 2,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

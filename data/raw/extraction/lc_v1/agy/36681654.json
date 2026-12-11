@@ -1,0 +1,422 @@
+{
+ "pmid": "36681654",
+ "pmcid": "PMC11468793",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Topical bulk cubic (Ia3d) liquid crystalline mesophase gel of phytantriol with water or amyloid fibrils for resveratrol delivery"
+ },
+ "system": "Phytantriol with water or 4 wt% amyloid fibrils (from whey protein isolate / beta-lactoglobulin)",
+ "route": {
+  "intended": "topical (skin)",
+  "in_vivo": "topical (mouse right ear)"
+ },
+ "drugs": [
+  {
+   "name": "resveratrol",
+   "salt_form": null,
+   "loading_raw": "2.5% w/w",
+   "src": "Experimental Section: Preparation of Liquid Crystalline Mesophase; Table 1"
+  }
+ ],
+ "comp_unit": "% w/w",
+ "formulations": [
+  {
+   "label": "LCW",
+   "comp": {
+    "phytantriol": 80,
+    "water": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "LCAF",
+   "comp": {
+    "phytantriol": 80,
+    "amyloid fibrils 4%": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Aqueous phase is 4 wt% whey protein isolate amyloid fibrils in Milli-Q water at pH 2 (citric acid)",
+   "src": "Table 1; Experimental Section"
+  },
+  {
+   "label": "LCWR",
+   "comp": {
+    "phytantriol": 77.5,
+    "water": 20,
+    "resveratrol": 2.5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "LCAFR",
+   "comp": {
+    "phytantriol": 77.5,
+    "amyloid fibrils 4%": 20,
+    "resveratrol": 2.5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Aqueous phase is 4 wt% whey protein isolate amyloid fibrils in Milli-Q water at pH 2 (citric acid)",
+   "src": "Table 1; Experimental Section"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LCW",
+   "state": "as prepared bulk gel",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 93.47,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and Discussion: Structural Stability"
+  },
+  {
+   "label": "LCWR",
+   "state": "as prepared bulk gel",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Ia3d",
+   "spacing_value": 91.2,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and Discussion: Structural Stability"
+  },
+  {
+   "label": "LCAF",
+   "state": "as prepared bulk gel",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 94.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and Discussion: Structural Stability"
+  },
+  {
+   "label": "LCAFR",
+   "state": "as prepared bulk gel",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Ia3d",
+   "spacing_value": 88.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and Discussion: Structural Stability"
+  },
+  {
+   "label": "LCW",
+   "state": "as prepared bulk gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 92.32,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and Discussion: Structural Stability"
+  },
+  {
+   "label": "LCWR",
+   "state": "as prepared bulk gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Ia3d",
+   "spacing_value": 90.11,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and Discussion: Structural Stability"
+  },
+  {
+   "label": "LCAF",
+   "state": "as prepared bulk gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 89.59,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and Discussion: Structural Stability"
+  },
+  {
+   "label": "LCAFR",
+   "state": "as prepared bulk gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Ia3d",
+   "spacing_value": 85.99,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and Discussion: Structural Stability"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Phase diagram of phytantriol adapted from literature ref 40",
+   "src": "Fig 1B caption"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "LCW",
+   "sample": "gel",
+   "test": "other",
+   "value": "pseudoplastic (n < 1), thixotropic",
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "25 and 32 °C, shear rate 0.01–100 s^-1, 20-mm cone-plate, 250 µm gap",
+   "src": "Results: Structural Stability; Experimental Section: Rheological Analyses"
+  },
+  {
+   "label": "LCWR",
+   "sample": "gel",
+   "test": "other",
+   "value": "pseudoplastic (n < 1), thixotropic",
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "25 and 32 °C, shear rate 0.01–100 s^-1, 20-mm cone-plate, 250 µm gap",
+   "src": "Results: Structural Stability; Experimental Section: Rheological Analyses"
+  },
+  {
+   "label": "LCAF",
+   "sample": "gel",
+   "test": "other",
+   "value": "pseudoplastic (n < 1), thixotropic",
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "25 and 32 °C, shear rate 0.01–100 s^-1, 20-mm cone-plate, 250 µm gap",
+   "src": "Results: Structural Stability; Experimental Section: Rheological Analyses"
+  },
+  {
+   "label": "LCAFR",
+   "sample": "gel",
+   "test": "other",
+   "value": "pseudoplastic (n < 1), thixotropic",
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "25 and 32 °C, shear rate 0.01–100 s^-1, 20-mm cone-plate, 250 µm gap",
+   "src": "Results: Structural Stability; Experimental Section: Rheological Analyses"
+  },
+  {
+   "label": "LCW",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (gel behavior)",
+   "sd": null,
+   "unit": "Pa",
+   "cond": "25 and 32 °C, frequency sweep at 80 Pa, 40-mm parallel plate, 500 µm gap",
+   "src": "Results: Structural Stability; Experimental Section: Rheological Analyses"
+  },
+  {
+   "label": "LCWR",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (gel behavior)",
+   "sd": null,
+   "unit": "Pa",
+   "cond": "25 and 32 °C, frequency sweep at 80 Pa, 40-mm parallel plate, 500 µm gap",
+   "src": "Results: Structural Stability; Experimental Section: Rheological Analyses"
+  },
+  {
+   "label": "LCAF",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (gel behavior)",
+   "sd": null,
+   "unit": "Pa",
+   "cond": "25 and 32 °C, frequency sweep at 80 Pa, 40-mm parallel plate, 500 µm gap",
+   "src": "Results: Structural Stability; Experimental Section: Rheological Analyses"
+  },
+  {
+   "label": "LCAFR",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (gel behavior)",
+   "sd": null,
+   "unit": "Pa",
+   "cond": "25 and 32 °C, frequency sweep at 80 Pa, 40-mm parallel plate, 500 µm gap",
+   "src": "Results: Structural Stability; Experimental Section: Rheological Analyses"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "LCWR",
+    "LCAFR"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": "PBS pH 7.4 with 1% sodium lauryl sulfate",
+   "medium_ph": 7.4,
+   "volume_ml": null,
+   "temp_c": 32,
+   "agitation": "stirring at 300 rpm",
+   "replacement": null,
+   "duration_raw": "24 h",
+   "sampling_raw": "30 min, 1, 2, 4, 8, 12, 18, and 24 h",
+   "figure": "Fig 3C",
+   "points": [
+    {
+     "label": "LCWR",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 3.44,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: Release and Ex Vivo Permeation; Experimental Section"
+    },
+    {
+     "label": "LCAFR",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 3.49,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: Release and Ex Vivo Permeation; Experimental Section"
+    }
+   ],
+   "kinetics": []
+  }
+ ],
+ "permeation": [
+  {
+   "label": "LCWR",
+   "membrane": "porcine skin",
+   "metric": "retention in epidermis + dermis (24 h)",
+   "value": 0.11,
+   "sd": null,
+   "unit": "%",
+   "src": "Results: Release and Ex Vivo Permeation; Fig 3D"
+  },
+  {
+   "label": "LCAFR",
+   "membrane": "porcine skin",
+   "metric": "retention in epidermis + dermis (24 h)",
+   "value": 0.41,
+   "sd": null,
+   "unit": "%",
+   "src": "Results: Release and Ex Vivo Permeation; Fig 3D"
+  }
+ ],
+ "invivo": [
+  {
+   "label": "LCAFR",
+   "is_control": false,
+   "species": "mice",
+   "route": "topical (right ear)",
+   "dose_raw": null,
+   "sampling_raw": "6 h after croton oil administration (applied 30 min post-treatment)",
+   "metrics": [],
+   "note": "Greater ear edema reduction than LCWR, free RES, and PBS; numeric values only in Fig 4C",
+   "src": "Results and Experimental Section: In Vivo Anti-Inflammatory Activity; Fig 4C"
+  },
+  {
+   "label": "LCWR",
+   "is_control": false,
+   "species": "mice",
+   "route": "topical (right ear)",
+   "dose_raw": null,
+   "sampling_raw": "6 h after croton oil administration (applied 30 min post-treatment)",
+   "metrics": [],
+   "note": "Lower ear edema reduction than LCAFR; numeric values only in Fig 4C",
+   "src": "Results and Experimental Section: In Vivo Anti-Inflammatory Activity; Fig 4C"
+  },
+  {
+   "label": "LCW",
+   "is_control": false,
+   "species": "mice",
+   "route": "topical (right ear)",
+   "dose_raw": null,
+   "sampling_raw": "6 h after croton oil administration (applied 30 min post-treatment)",
+   "metrics": [],
+   "note": "Drug-free LC vehicle group; numeric values only in Fig 4C",
+   "src": "Experimental Section: In Vivo Anti-Inflammatory Activity; Fig 4C"
+  },
+  {
+   "label": "LCAF",
+   "is_control": false,
+   "species": "mice",
+   "route": "topical (right ear)",
+   "dose_raw": null,
+   "sampling_raw": "6 h after croton oil administration (applied 30 min post-treatment)",
+   "metrics": [],
+   "note": "Drug-free LC+AF vehicle group; numeric values only in Fig 4C",
+   "src": "Experimental Section: In Vivo Anti-Inflammatory Activity; Fig 4C"
+  },
+  {
+   "label": "free RES",
+   "is_control": true,
+   "species": "mice",
+   "route": "topical (right ear)",
+   "dose_raw": null,
+   "sampling_raw": "6 h after croton oil administration (applied 30 min post-treatment)",
+   "metrics": [],
+   "note": "Free resveratrol dissolved in grape seed oil; numeric values only in Fig 4C",
+   "src": "Experimental Section: In Vivo Anti-Inflammatory Activity; Fig 4C"
+  },
+  {
+   "label": "dexamethasone",
+   "is_control": true,
+   "species": "mice",
+   "route": "topical (right ear)",
+   "dose_raw": null,
+   "sampling_raw": "6 h after croton oil administration (applied 30 min post-treatment)",
+   "metrics": [],
+   "note": "Positive control; numeric values only in Fig 4C",
+   "src": "Experimental Section: In Vivo Anti-Inflammatory Activity; Fig 4C"
+  },
+  {
+   "label": "PBS",
+   "is_control": true,
+   "species": "mice",
+   "route": "topical (right ear)",
+   "dose_raw": null,
+   "sampling_raw": "6 h after croton oil administration (applied 30 min post-treatment)",
+   "metrics": [],
+   "note": "Negative control; numeric values only in Fig 4C",
+   "src": "Experimental Section: In Vivo Anti-Inflammatory Activity; Fig 4C"
+  }
+ ],
+ "digitize": [
+  "Fig 2B-C: flow rheograms (up and down curves) of 4 formulations (LCW, LCWR, LCAF, LCAFR) at 25 and 32 °C",
+  "Fig 2D-E: oscillatory frequency sweep G' and G'' curves of 4 formulations (LCW, LCWR, LCAF, LCAFR) at 25 and 32 °C",
+  "Fig 3B: ex vivo porcine skin bio-adhesive force bar chart of 4 formulations (LCW, LCWR, LCAF, LCAFR) at 32 °C",
+  "Fig 3C: in vitro release curves of 3 groups (LCWR, LCAFR, R suspension) over 24 h",
+  "Fig 3D: ex vivo porcine skin epidermis+dermis retention bar chart with SD of 3 groups at 24 h",
+  "Fig 3E: ex vivo porcine skin permeation curves of 3 groups (LCWR, LCAFR, R suspension) over 24 h",
+  "Fig 4C: in vivo mouse ear edema reduction bar chart of 7 groups at 6 h"
+ ],
+ "flags": [
+  "Publication year, journal, and DOI are not present in the provided article text",
+  "Aqueous phase in LCAF and LCAFR is 20% w/w of a 4 wt% whey protein isolate amyloid fibril dispersion (pH 2, citric acid)",
+  "Release endpoint time (24 h) for LCWR (3.44%) and LCAFR (3.49%) is inferred from the 24 h assay duration in Experimental Section",
+  "Non-LC control RES suspension (PBS + SLS) released 50% in 4 h (Fig 3C) and retained ~9.10% in epidermis + dermis at 24 h",
+  "Release/permeation receptor medium is PBS pH 7.4 containing 1% sodium lauryl sulfate; release barrier is 0.45 µm polyethersulfone membrane",
+  "Stratum corneum retention at 24 h was reported only qualitatively as insignificant; skin permeation amounts are only in Fig 3E",
+  "In vivo topical formulation dose applied to mouse ear is not reported; numeric edema reduction values are only in Fig 4C"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

@@ -1,0 +1,973 @@
+{
+ "pmid": "28814112",
+ "pmcid": "PMC8241103",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable in situ forming inverse LLC precursor transforming into cubic/hexagonal depot gel in periodontal pockets"
+ },
+ "system": "Glycerol monooleate (GMO), N-methyl pyrrolidone (NMP), and medium chain triglyceride (MCT)",
+ "route": {
+  "intended": "periodontal pocket (local intra-pocket)",
+  "in_vivo": "local intra-pocket administration (rabbit periodontitis model)"
+ },
+ "drugs": [
+  {
+   "name": "metronidazole",
+   "salt_form": null,
+   "loading_raw": "25 wt% (binary and ternary precursors); 10% to 30% (Fig 4B); 30% w/w (in vivo)",
+   "src": "Table 1, Section 2.8, Section 3.5"
+  }
+ ],
+ "comp_unit": "% (w/w)",
+ "formulations": [
+  {
+   "label": "BP-1",
+   "comp": {},
+   "extra": {
+    "GMO:NMP": "1:9 (w/w)",
+    "MTZ": "25 wt%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-2",
+   "comp": {},
+   "extra": {
+    "GMO:NMP": "2:8 (w/w)",
+    "MTZ": "25 wt%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-3",
+   "comp": {},
+   "extra": {
+    "GMO:NMP": "3:7 (w/w)",
+    "MTZ": "25 wt%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-4",
+   "comp": {},
+   "extra": {
+    "GMO:NMP": "4:6 (w/w)",
+    "MTZ": "25 wt%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-5",
+   "comp": {},
+   "extra": {
+    "GMO:NMP": "5:5 (w/w)",
+    "MTZ": "25 wt%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-6",
+   "comp": {},
+   "extra": {
+    "GMO:NMP": "6:4 (w/w)",
+    "MTZ": "25 wt%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-7",
+   "comp": {},
+   "extra": {
+    "GMO:NMP": "7:3 (w/w)",
+    "MTZ": "25 wt%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-8",
+   "comp": {},
+   "extra": {
+    "GMO:NMP": "8:2 (w/w)",
+    "MTZ": "25 wt%"
+   },
+   "drug_loaded": true,
+   "note": "Also corresponds to the 0% MCT (MCT-free) 25% w/w MTZ formulation in phase, rheology, and release studies",
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-9",
+   "comp": {},
+   "extra": {
+    "GMO:NMP": "9:1 (w/w)",
+    "MTZ": "25 wt%"
+   },
+   "drug_loaded": true,
+   "note": "GMO crystallization observed; gelation time and sustained release not determined",
+   "src": "Table 1"
+  },
+  {
+   "label": "MCT0_blank",
+   "comp": {
+    "MCT": 0
+   },
+   "extra": {
+    "GMO:NMP": "8:2 (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Screening formulation (0–15% MCT series, assumed drug-free)",
+   "src": "Results: Development of GMO–NMP–MCT ternary system"
+  },
+  {
+   "label": "MCT2_blank",
+   "comp": {
+    "MCT": 2
+   },
+   "extra": {
+    "GMO:NMP": "8:2 (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Screening formulation (0–15% MCT series, assumed drug-free)",
+   "src": "Results: Development of GMO–NMP–MCT ternary system"
+  },
+  {
+   "label": "MCT3_blank",
+   "comp": {
+    "MCT": 3
+   },
+   "extra": {
+    "GMO:NMP": "8:2 (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Screening formulation (0–15% MCT series, assumed drug-free)",
+   "src": "Results: Development of GMO–NMP–MCT ternary system"
+  },
+  {
+   "label": "MCT13_blank",
+   "comp": {
+    "MCT": 13
+   },
+   "extra": {
+    "GMO:NMP": "8:2 (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Screening formulation (0–15% MCT series, assumed drug-free); screened out above 10% MCT",
+   "src": "Results: Development of GMO–NMP–MCT ternary system"
+  },
+  {
+   "label": "MCT14_blank",
+   "comp": {
+    "MCT": 14
+   },
+   "extra": {
+    "GMO:NMP": "8:2 (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Screened out (formed inverse micellar phase)",
+   "src": "Results: Development of GMO–NMP–MCT ternary system"
+  },
+  {
+   "label": "MCT15_blank",
+   "comp": {
+    "MCT": 15
+   },
+   "extra": {
+    "GMO:NMP": "8:2 (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Screened out (formed inverse micellar phase)",
+   "src": "Results: Development of GMO–NMP–MCT ternary system"
+  },
+  {
+   "label": "MCT2_MTZ25",
+   "comp": {
+    "MCT": 2
+   },
+   "extra": {
+    "GMO:NMP": "8:2 (w/w)",
+    "MTZ": "25% w/w"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Results: Phase identification text"
+  },
+  {
+   "label": "MCT4_MTZ25",
+   "comp": {
+    "MCT": 4
+   },
+   "extra": {
+    "GMO:NMP": "8:2 (w/w)",
+    "MTZ": "25% w/w"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Results: Phase identification text"
+  },
+  {
+   "label": "MCT6_MTZ25",
+   "comp": {
+    "MCT": 6
+   },
+   "extra": {
+    "GMO:NMP": "8:2 (w/w)",
+    "MTZ": "25% w/w"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Section 3.5 text"
+  },
+  {
+   "label": "MCT8_MTZ25",
+   "comp": {
+    "MCT": 8
+   },
+   "extra": {
+    "GMO:NMP": "8:2 (w/w)",
+    "MTZ": "25% w/w"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Section 3.5 text"
+  },
+  {
+   "label": "MCT10_MTZ25",
+   "comp": {
+    "MCT": 10
+   },
+   "extra": {
+    "GMO:NMP": "8:2 (w/w)",
+    "MTZ": "25% w/w"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Results: Phase identification text"
+  },
+  {
+   "label": "LLC in situ gel",
+   "comp": {
+    "GMO": 52.6,
+    "NMP": 13.2,
+    "MCT": 4.2,
+    "MTZ": 30
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "In vivo precursor; text prints second '30% MCT' as a typo for '30% MTZ'",
+   "src": "Section 2.8 text and Table 2"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MCT0_blank",
+   "state": "gel equilibrated in excess water",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "cubic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "not specified (Fig S2)",
+   "src": "Results: Development of GMO–NMP–MCT ternary system"
+  },
+  {
+   "label": "MCT2_blank",
+   "state": "gel equilibrated in excess water",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "cubic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "not specified (Fig S2)",
+   "src": "Results: Development of GMO–NMP–MCT ternary system"
+  },
+  {
+   "label": "MCT3_blank",
+   "state": "gel equilibrated in excess water",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "not specified (Fig S2)",
+   "src": "Results: Development of GMO–NMP–MCT ternary system"
+  },
+  {
+   "label": "MCT13_blank",
+   "state": "gel equilibrated in excess water",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "not specified (Fig S2)",
+   "src": "Results: Development of GMO–NMP–MCT ternary system"
+  },
+  {
+   "label": "MCT14_blank",
+   "state": "gel equilibrated in excess water",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "not specified (Fig S2)",
+   "src": "Results: Development of GMO–NMP–MCT ternary system"
+  },
+  {
+   "label": "MCT15_blank",
+   "state": "gel equilibrated in excess water",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "not specified (Fig S2)",
+   "src": "Results: Development of GMO–NMP–MCT ternary system"
+  },
+  {
+   "label": "BP-8",
+   "state": "equilibrated in excess water (no change after 1 h)",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 105.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS and CPM",
+   "src": "Results: Phase identification text and Section 3.5 text"
+  },
+  {
+   "label": "MCT2_MTZ25",
+   "state": "equilibrated in excess water",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Phase identification text"
+  },
+  {
+   "label": "MCT4_MTZ25",
+   "state": "equilibrated in excess water (no change after 1 h)",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and CPM",
+   "src": "Results: Phase identification text and Section 3.5 text"
+  },
+  {
+   "label": "MCT6_MTZ25",
+   "state": "equilibrated in excess water",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and CPM",
+   "src": "Results: Adhesive force text and Section 3.5 text"
+  },
+  {
+   "label": "MCT8_MTZ25",
+   "state": "equilibrated in excess water",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and CPM",
+   "src": "Results: Phase identification text and Section 3.5 text"
+  },
+  {
+   "label": "MCT10_MTZ25",
+   "state": "equilibrated in excess water (no change after 1 h)",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 56.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS and CPM",
+   "src": "Results: Phase identification text and Section 3.5 text"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Phase transition of LLC gels vs MCT content (0–15% w/w) at 37 ± 0.5 °C",
+   "src": "Results: Development of GMO–NMP–MCT ternary system (Fig S2)"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "BP-1",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 85.7,
+   "sd": 4.7,
+   "unit": "s",
+   "cond": "0.1 g precursor injected into 25 mL pH 7.4 PBS at 37 ± 0.5 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-2",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 50.2,
+   "sd": 3.2,
+   "unit": "s",
+   "cond": "0.1 g precursor injected into 25 mL pH 7.4 PBS at 37 ± 0.5 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-3",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 9.4,
+   "sd": 2.5,
+   "unit": "s",
+   "cond": "0.1 g precursor injected into 25 mL pH 7.4 PBS at 37 ± 0.5 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-4",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 8.7,
+   "sd": 1.3,
+   "unit": "s",
+   "cond": "0.1 g precursor injected into 25 mL pH 7.4 PBS at 37 ± 0.5 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-5",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 8.1,
+   "sd": 1.1,
+   "unit": "s",
+   "cond": "0.1 g precursor injected into 25 mL pH 7.4 PBS at 37 ± 0.5 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-6",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 6.3,
+   "sd": 0.6,
+   "unit": "s",
+   "cond": "0.1 g precursor injected into 25 mL pH 7.4 PBS at 37 ± 0.5 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-7",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 3.7,
+   "sd": 0.6,
+   "unit": "s",
+   "cond": "0.1 g precursor injected into 25 mL pH 7.4 PBS at 37 ± 0.5 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-8",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 2.4,
+   "sd": 0.3,
+   "unit": "s",
+   "cond": "0.1 g precursor injected into 25 mL pH 7.4 PBS at 37 ± 0.5 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "BP-8",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "< 0.6",
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "Brookfield rotational rheometer, spindle 18, 25 ± 0.5 °C",
+   "src": "Results: Viscosity and syringe ability text (Fig 3A)"
+  },
+  {
+   "label": "MCT2_MTZ25",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "< 0.6",
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "Brookfield rotational rheometer, spindle 18, 25 ± 0.5 °C",
+   "src": "Results: Viscosity and syringe ability text (Fig 3A)"
+  },
+  {
+   "label": "MCT4_MTZ25",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "< 0.6",
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "Brookfield rotational rheometer, spindle 18, 25 ± 0.5 °C",
+   "src": "Results: Viscosity and syringe ability text (Fig 3A)"
+  },
+  {
+   "label": "MCT6_MTZ25",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "< 0.6",
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "Brookfield rotational rheometer, spindle 18, 25 ± 0.5 °C",
+   "src": "Results: Viscosity and syringe ability text (Fig 3A)"
+  },
+  {
+   "label": "MCT8_MTZ25",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "< 0.6",
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "Brookfield rotational rheometer, spindle 18, 25 ± 0.5 °C",
+   "src": "Results: Viscosity and syringe ability text (Fig 3A)"
+  },
+  {
+   "label": "MCT10_MTZ25",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "< 0.6",
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "Brookfield rotational rheometer, spindle 18, 25 ± 0.5 °C",
+   "src": "Results: Viscosity and syringe ability text (Fig 3A)"
+  },
+  {
+   "label": "BP-8",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "> 93",
+   "sd": null,
+   "unit": "% w/w",
+   "cond": "mass passing through needle during syringe injection",
+   "src": "Results: Viscosity and syringe ability text (Table S1)"
+  },
+  {
+   "label": "MCT2_MTZ25",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "> 93",
+   "sd": null,
+   "unit": "% w/w",
+   "cond": "mass passing through needle during syringe injection",
+   "src": "Results: Viscosity and syringe ability text (Table S1)"
+  },
+  {
+   "label": "MCT4_MTZ25",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "> 93",
+   "sd": null,
+   "unit": "% w/w",
+   "cond": "mass passing through needle during syringe injection",
+   "src": "Results: Viscosity and syringe ability text (Table S1)"
+  },
+  {
+   "label": "MCT6_MTZ25",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "> 93",
+   "sd": null,
+   "unit": "% w/w",
+   "cond": "mass passing through needle during syringe injection",
+   "src": "Results: Viscosity and syringe ability text (Table S1)"
+  },
+  {
+   "label": "MCT8_MTZ25",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "> 93",
+   "sd": null,
+   "unit": "% w/w",
+   "cond": "mass passing through needle during syringe injection",
+   "src": "Results: Viscosity and syringe ability text (Table S1)"
+  },
+  {
+   "label": "MCT10_MTZ25",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "> 93",
+   "sd": null,
+   "unit": "% w/w",
+   "cond": "mass passing through needle during syringe injection",
+   "src": "Results: Viscosity and syringe ability text (Table S1)"
+  },
+  {
+   "label": "MCT4_MTZ25",
+   "sample": "gel",
+   "test": "other",
+   "value": "> 0.4",
+   "sd": null,
+   "unit": "N",
+   "cond": "adhesive force; texture analyzer probe P 0.5, 4 mm depth, 37 ± 0.5 °C",
+   "src": "Results: Adhesive force and gel strength text (Fig 3C)"
+  },
+  {
+   "label": "MCT6_MTZ25",
+   "sample": "gel",
+   "test": "other",
+   "value": "> 0.4",
+   "sd": null,
+   "unit": "N",
+   "cond": "adhesive force; texture analyzer probe P 0.5, 4 mm depth, 37 ± 0.5 °C",
+   "src": "Results: Adhesive force and gel strength text (Fig 3C)"
+  },
+  {
+   "label": "MCT8_MTZ25",
+   "sample": "gel",
+   "test": "other",
+   "value": "> 0.4",
+   "sd": null,
+   "unit": "N",
+   "cond": "adhesive force; texture analyzer probe P 0.5, 4 mm depth, 37 ± 0.5 °C",
+   "src": "Results: Adhesive force and gel strength text (Fig 3C)"
+  },
+  {
+   "label": "MCT6_MTZ25",
+   "sample": "gel",
+   "test": "other",
+   "value": 1.5,
+   "sd": null,
+   "unit": "N",
+   "cond": "gel strength; texture analyzer probe P 0.5, 4 mm depth, 37 ± 0.5 °C",
+   "src": "Results: Adhesive force and gel strength text (Fig 3D)"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "BP-1",
+    "BP-2",
+    "BP-3",
+    "BP-4",
+    "BP-5",
+    "BP-6",
+    "BP-7",
+    "BP-8"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "~0.2 g MTZ-loaded precursor",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 25,
+   "temp_c": 37,
+   "agitation": "thermostatic shaker, 100 rpm",
+   "replacement": "equivalent amount of fresh medium",
+   "duration_raw": "until complete drug release (2.2 to 72.9 h)",
+   "sampling_raw": "predetermined time intervals",
+   "figure": null,
+   "points": [
+    {
+     "label": "BP-1",
+     "t_raw": 2.2,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 1 (complete release at 2.2 ± 0.1 h)"
+    },
+    {
+     "label": "BP-2",
+     "t_raw": 2.6,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 1 (complete release at 2.6 ± 0.7 h)"
+    },
+    {
+     "label": "BP-3",
+     "t_raw": 4.3,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 1 (complete release at 4.3 ± 1.5 h)"
+    },
+    {
+     "label": "BP-4",
+     "t_raw": 6.2,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 1 (complete release at 6.2 ± 2.4 h)"
+    },
+    {
+     "label": "BP-5",
+     "t_raw": 6.7,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 1 (complete release at 6.7 ± 2.9 h)"
+    },
+    {
+     "label": "BP-6",
+     "t_raw": 8.7,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 1 (complete release at 8.7 ± 2.7 h)"
+    },
+    {
+     "label": "BP-7",
+     "t_raw": 48.2,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 1 (complete release at 48.2 ± 4.2 h)"
+    },
+    {
+     "label": "BP-8",
+     "t_raw": 72.9,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 1 (complete release at 72.9 ± 4.5 h)"
+    }
+   ],
+   "kinetics": []
+  },
+  {
+   "test": "R2",
+   "labels": [
+    "BP-8",
+    "MCT4_MTZ25",
+    "MCT6_MTZ25",
+    "MCT8_MTZ25",
+    "MCT10_MTZ25"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "~0.2 g MTZ-loaded precursor",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 25,
+   "temp_c": 37,
+   "agitation": "thermostatic shaker, 100 rpm",
+   "replacement": "equivalent amount of fresh medium",
+   "duration_raw": "over one week",
+   "sampling_raw": "predetermined time intervals",
+   "figure": "Fig 4A",
+   "points": [
+    {
+     "label": "BP-8",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 91.2,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.5 text"
+    },
+    {
+     "label": "MCT6_MTZ25",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 38.6,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.5 text"
+    }
+   ],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "LLC in situ gel",
+   "is_control": false,
+   "species": "rabbit (New Zealand, 10 weeks old, ~3.0 kg, periodontitis model)",
+   "route": "local intra-pocket (periodontal pocket)",
+   "dose_raw": "30 mg kg−1 MTZ",
+   "sampling_raw": "GCF and blood at predetermined intervals (over 10 days)",
+   "metrics": [
+    {
+     "name": "T1/2_GCF",
+     "value": 108.6,
+     "sd": 24.0,
+     "unit": "h"
+    },
+    {
+     "name": "Tmax_GCF",
+     "value": 1.2,
+     "sd": 0.4,
+     "unit": "h"
+    },
+    {
+     "name": "Cmax_GCF",
+     "value": 0.37,
+     "sd": 0.17,
+     "unit": "mg mL−1"
+    },
+    {
+     "name": "AUC0-7d_GCF",
+     "value": 10.94,
+     "sd": 1.69,
+     "unit": "mg mL−1 (as printed)"
+    },
+    {
+     "name": "AUC0-inf_GCF",
+     "value": 16.88,
+     "sd": 3.33,
+     "unit": "mg mL−1 (as printed)"
+    },
+    {
+     "name": "V_GCF",
+     "value": 0.25,
+     "sd": 0.04,
+     "unit": "L kg−1"
+    },
+    {
+     "name": "CL_GCF",
+     "value": 1.5,
+     "sd": 0.3,
+     "unit": "mL h−1"
+    },
+    {
+     "name": "MRT_GCF",
+     "value": 95.9,
+     "sd": 10.4,
+     "unit": "h−1 (as printed)"
+    }
+   ],
+   "note": "GCF MTZ remained above MIC for over 10 days; blood MTZ undetectable throughout",
+   "src": "Table 2 and Section 3.6 text"
+  },
+  {
+   "label": "MTZ suspension",
+   "is_control": true,
+   "species": "rabbit (New Zealand, 10 weeks old, ~3.0 kg, periodontitis model)",
+   "route": "local intra-pocket (periodontal pocket)",
+   "dose_raw": "30 mg kg−1 MTZ",
+   "sampling_raw": "GCF and blood at predetermined intervals (over 10 days)",
+   "metrics": [
+    {
+     "name": "T1/2_GCF",
+     "value": 8.4,
+     "sd": 3.5,
+     "unit": "h"
+    },
+    {
+     "name": "Tmax_GCF",
+     "value": 0.8,
+     "sd": 0.3,
+     "unit": "h"
+    },
+    {
+     "name": "Cmax_GCF",
+     "value": 0.2,
+     "sd": 0.08,
+     "unit": "mg mL−1"
+    },
+    {
+     "name": "AUC0-7d_GCF",
+     "value": 1.18,
+     "sd": 0.54,
+     "unit": "mg mL−1 (as printed)"
+    },
+    {
+     "name": "AUC0-inf_GCF",
+     "value": 1.45,
+     "sd": 0.65,
+     "unit": "mg mL−1 (as printed)"
+    },
+    {
+     "name": "V_GCF",
+     "value": 0.71,
+     "sd": 0.28,
+     "unit": "L kg−1"
+    },
+    {
+     "name": "CL_GCF",
+     "value": 80.8,
+     "sd": 27.3,
+     "unit": "mL h−1"
+    },
+    {
+     "name": "MRT_GCF",
+     "value": 9.0,
+     "sd": 1.0,
+     "unit": "h−1 (as printed)"
+    }
+   ],
+   "note": "GCF MTZ fell below MIC within 24 h; plasma MTZ detectable after 6 h",
+   "src": "Table 2 and Section 3.6 text"
+  }
+ ],
+ "digitize": [
+  "Fig 2A: SAXS spectra of 25% w/w MTZ-loaded LLC gels with various MCT contents at 37 °C",
+  "Fig 3A–B: viscosity and shear stress vs shear rate of 25% MTZ-loaded precursors (0–10% MCT) at 25 °C",
+  "Fig 3C–D: adhesive force and gel strength of LLC gels vs MCT content and MTZ loading at 37 °C",
+  "Fig 3E: G' and G'' vs angular frequency (0.01–100 rad/s) of MTZ-loaded LLC gel at 37 °C",
+  "Fig 4A: cumulative MTZ release curves of 25% w/w MTZ-loaded LLC gels with various MCT contents over 1 week",
+  "Fig 4B: cumulative MTZ release curves of LLC gels with 10–30% w/w MTZ loading",
+  "Fig 4C: GCF MTZ concentration-time profiles of LLC in situ gel and MTZ suspension (2 groups, >10 days)",
+  "Fig 4D: plasma MTZ concentration-time profile of MTZ suspension (1 detectable group, >6 h)"
+ ],
+ "flags": [
+  "Section 2.8 prints in vivo composition as '52.6% GMO, 13.2% NMP, 4.2% MCT, and 30% MCT, w/w'; second 'MCT' is a typo for 'MTZ'.",
+  "Binary and ternary precursors report GMO:NMP as weight ratios (1:9–9:1, 8:2); stored in extra without normalizing.",
+  "MCT % in ternary precursors reflects wt% of blank vehicle (4.2% MCT with 30% MTZ equals 6% of vehicle), despite Section 3.2 wording.",
+  "0% MCT (MCT-free) 25% MTZ formulation in phase, rheology, and release sections is identical to BP-8 and mapped to BP-8.",
+  "Fig S2 0–15% MCT phase transition (0–2% cubic, 3–13% H2, 14–15% L2) assumed drug-free based on contrast with MTZ-loaded gels.",
+  "SAXS lattice parameter a varied 105.9–93.2 Å (Pn3m) and 60.3–56.1 Å (H2); 93.2 and 60.3 Å are not explicitly paired to specific MCT%.",
+  "Authors refer to unit-cell lattice parameter a (Eq. 3) as 'size of water channels' throughout the text.",
+  "Table 1 reports 'sustained release time' (time ± SD for 100% release); recorded as pct=100 at mean time with sd=null.",
+  "Table 2 prints GCF AUC units as 'mg mL−1' (missing time unit) and MRT unit as 'h−1' (likely h).",
+  "Fig 3E shows G'=G'' crossover at 1 rad/s (G'>G'' above, G''>G' below), but does not specify exact MCT% of tested gel.",
+  "Fig 4B varied MTZ loading from 10% to 30% without stating exact vehicle MCT% or intermediate drug loadings."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

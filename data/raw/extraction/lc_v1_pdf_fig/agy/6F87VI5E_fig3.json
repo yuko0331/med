@@ -1,0 +1,243 @@
+{
+ "task_id": "6F87VI5E_fig3",
+ "image_size": [
+  1005,
+  754
+ ],
+ "panels": [
+  {
+   "panel": "a",
+   "kind": "phase_xy",
+   "plot_bbox_px": [
+    356,
+    118,
+    646,
+    287
+   ],
+   "x_axis": {
+    "title": "+/- ratio",
+    "unit": "ratio",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 4,
+      "px": 369
+     },
+     {
+      "value": 2.5,
+      "px": 407
+     },
+     {
+      "value": 2,
+      "px": 455
+     },
+     {
+      "value": 1.5,
+      "px": 502
+     },
+     {
+      "value": 1,
+      "px": 551
+     },
+     {
+      "value": 0.5,
+      "px": 598
+     },
+     {
+      "value": 0,
+      "px": 646
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "d-spacing [Å]",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 70,
+      "px": 245
+     },
+     {
+      "value": 80,
+      "px": 188
+     },
+     {
+      "value": 90,
+      "px": 132
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "2.5 mol% DOTAP",
+     "label": null,
+     "style": "open black squares, shared solid black trend curve",
+     "points": [
+      {
+       "x": 1,
+       "y": 71.5,
+       "y_err": null,
+       "px": [
+        550,
+        237
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 77.4,
+       "y_err": null,
+       "px": [
+        598,
+        203
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 78.7,
+       "y_err": null,
+       "px": [
+        622,
+        196
+       ]
+      },
+      {
+       "x": 0.125,
+       "y": 89.3,
+       "y_err": null,
+       "px": [
+        634,
+        136
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "legend": "5 mol% DOTAP",
+     "label": null,
+     "style": "open red circles, shared solid black trend curve",
+     "points": [
+      {
+       "x": 2,
+       "y": 66.5,
+       "y_err": null,
+       "px": [
+        455,
+        265
+       ]
+      },
+      {
+       "x": 1,
+       "y": 68.3,
+       "y_err": null,
+       "px": [
+        551,
+        255
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 75.0,
+       "y_err": null,
+       "px": [
+        598,
+        217
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 81.0,
+       "y_err": null,
+       "px": [
+        622,
+        183
+       ]
+      }
+     ],
+     "note": "Markers at x = 2 and x = 1 partially overlap with the 10 mol% DOTAP blue triangles."
+    },
+    {
+     "legend": "10 mol% DOTAP",
+     "label": null,
+     "style": "open blue upward triangles, shared solid black trend curve",
+     "points": [
+      {
+       "x": 4,
+       "y": 66.5,
+       "y_err": null,
+       "px": [
+        369,
+        265
+       ]
+      },
+      {
+       "x": 2,
+       "y": 66.5,
+       "y_err": null,
+       "px": [
+        455,
+        265
+       ]
+      },
+      {
+       "x": 1,
+       "y": 68.5,
+       "y_err": null,
+       "px": [
+        551,
+        254
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 72.5,
+       "y_err": null,
+       "px": [
+        598,
+        231
+       ]
+      }
+     ],
+     "note": "Point at x = 4 lies to the left of the x-axis break; markers at x = 2 and x = 1 partially overlap with the 5 mol% DOTAP red circles."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Top subplot (a) of three stacked panels sharing the bottom '+/- ratio' x-axis. The x-axis increases from right (0) to left (2.5), with an axis break (// at x = 381-390 px) between 2.5 and 4. A single solid black guide/fit curve is drawn across the combined dataset."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "b",
+   "why": "Zeta potential [mV] vs +/- ratio (electrokinetic characterization, not drug release vs time or liquid-crystal phase/structural plot)"
+  },
+  {
+   "panel": "c",
+   "why": "Free mRNA [%] vs +/- ratio (static RiboGreen uncomplexed mRNA assay vs charge ratio, not drug release versus time)"
+  }
+ ],
+ "flags": [
+  "Fig 3c was listed by text extraction in the release to-digitize list, but plots static free mRNA [%] vs +/- charge ratio rather than release vs time, so it was placed in skipped_panels.",
+  "Shared x-axis runs right-to-left (0 to 2.5 linear, then an axis break // at x = 381-390 px before x = 4).",
+  "Panel letters (a, b, c) are assigned from the caption and context to the top, middle, and bottom stacked subplots respectively, as no panel letters are printed inside the figure."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "6F87VI5E_fig3.png",
+  "size": [
+   1005,
+   754
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

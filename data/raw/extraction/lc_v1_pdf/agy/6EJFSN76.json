@@ -1,0 +1,762 @@
+{
+ "pmid": "26035332",
+ "pmcid": null,
+ "doi": "10.3109/03639045.2015.1052079",
+ "year": 2016,
+ "journal": "Drug Development and Industrial Pharmacy",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable phytantriol-NMP isotropic precursor solution forming Pn3m cubic gel in situ for chemoembolization"
+ },
+ "system": "Phytantriol (PYT) with NMP (or DMSO) and water",
+ "route": {
+  "intended": "intra-arterial (transarterial chemoembolization)",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "hydroxycamptothecine",
+   "salt_form": null,
+   "loading_raw": "0.1%, 0.2%, 0.5%, 1.0% (up to 2% w/w soluble in precursor)",
+   "src": "Results: Preparation and phase behavior, Form of HCPT, Drug release, Table 3"
+  }
+ ],
+ "comp_unit": "weight ratio of vehicle (decimal fraction; drug loading in extra)",
+ "formulations": [
+  {
+   "label": "PYT-80",
+   "comp": {
+    "phytantriol": 0.8,
+    "NMP": 0.2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Listed as NMP: PYT (0.2:0.8) in Table 2 and PYT:NMP 80:20 (w/w) in text",
+   "src": "Table 2; Table 3; Results: Preparation and phase behavior"
+  },
+  {
+   "label": "PYT-70",
+   "comp": {
+    "phytantriol": 0.7,
+    "NMP": 0.3
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Listed as NMP: PYT (0.3:0.7) in Table 2 and PYT:NMP 70:30 (w/w) in text",
+   "src": "Table 2; Table 3; Fig 5A; Results: Preparation and phase behavior"
+  },
+  {
+   "label": "NMP: PYT (0.4:0.6)",
+   "comp": {
+    "phytantriol": 0.6,
+    "NMP": 0.4
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Screened in viscosity test",
+   "src": "Table 2"
+  },
+  {
+   "label": "DMSO:PYT (0.2:0.8)",
+   "comp": {
+    "phytantriol": 0.8,
+    "DMSO": 0.2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Screened out due to higher viscosity than NMP",
+   "src": "Table 2"
+  },
+  {
+   "label": "DMSO: PYT (0.3:0.7)",
+   "comp": {
+    "phytantriol": 0.7,
+    "DMSO": 0.3
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Screened out due to higher viscosity than NMP",
+   "src": "Table 2"
+  },
+  {
+   "label": "DMSO: PYT (0.4:0.6)",
+   "comp": {
+    "phytantriol": 0.6,
+    "DMSO": 0.4
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Screened out due to higher viscosity than NMP",
+   "src": "Table 2"
+  },
+  {
+   "label": "F1",
+   "comp": {
+    "phytantriol": 0.5,
+    "NMP": 0.4,
+    "water": 0.1
+   },
+   "extra": {
+    "HCPT": "0.2%"
+   },
+   "drug_loaded": true,
+   "note": "PYT:NMP:water at 0.5:0.4:0.1 with 0.2% initial HCPT loading",
+   "src": "Fig 7A caption; Fig 8A caption"
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "phytantriol": 0.7,
+    "NMP": 0.3
+   },
+   "extra": {
+    "HCPT": "0.2%"
+   },
+   "drug_loaded": true,
+   "note": "PYT:NMP:water at 0.7:0.3:0 with 0.2% HCPT; also plotted as PYT-70 (0.2% HCPT) in Fig 7B/8B",
+   "src": "Fig 7A caption; Fig 7B caption; Fig 8A-B captions"
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "phytantriol": 0.8,
+    "NMP": 0.2
+   },
+   "extra": {
+    "HCPT": "0.2%"
+   },
+   "drug_loaded": true,
+   "note": "PYT:NMP:water at 0.8:0.2:0 (PYT-80 vehicle) with 0.2% initial HCPT loading",
+   "src": "Fig 7A caption; Fig 8A caption"
+  },
+  {
+   "label": "PYT-70 with 0.1% HCPT",
+   "comp": {
+    "phytantriol": 0.7,
+    "NMP": 0.3
+   },
+   "extra": {
+    "HCPT": "0.1%"
+   },
+   "drug_loaded": true,
+   "note": "PYT-70 precursor with 0.1% initial HCPT loading",
+   "src": "Fig 5B caption; Fig 7B caption; Fig 8B caption"
+  },
+  {
+   "label": "PYT-70 with 0.5% HCPT",
+   "comp": {
+    "phytantriol": 0.7,
+    "NMP": 0.3
+   },
+   "extra": {
+    "HCPT": "0.5%"
+   },
+   "drug_loaded": true,
+   "note": "Stable without precipitation for 90 min, easily redispersed by hand-shaking",
+   "src": "Table 3; Fig 5C caption; Fig 7B caption; Results: Selection of solvents"
+  },
+  {
+   "label": "PYT-70 with 1.0% HCPT",
+   "comp": {
+    "phytantriol": 0.7,
+    "NMP": 0.3
+   },
+   "extra": {
+    "HCPT": "1.0%"
+   },
+   "drug_loaded": true,
+   "note": "PYT-70 precursor with 1.0% initial HCPT loading",
+   "src": "Fig 5D caption; Fig 7B caption; Fig 8B caption"
+  },
+  {
+   "label": "PYT-80 with 0.5% HCPT",
+   "comp": {
+    "phytantriol": 0.8,
+    "NMP": 0.2
+   },
+   "extra": {
+    "HCPT": "0.5%"
+   },
+   "drug_loaded": true,
+   "note": "Stable without precipitation for 30 min, easily redispersed by hand-shaking",
+   "src": "Table 3; Results: Selection of solvents, Form of HCPT"
+  },
+  {
+   "label": "PYT_W0",
+   "comp": {},
+   "extra": {
+    "phytantriol": "balance",
+    "water": "0% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Binary phytantriol/water matrix used in gravimetric swelling study",
+   "src": "Methods: Swelling studies; Fig 6A-C"
+  },
+  {
+   "label": "PYT_W10",
+   "comp": {},
+   "extra": {
+    "phytantriol": "balance",
+    "water": "10% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Binary phytantriol/water matrix used in gravimetric swelling study",
+   "src": "Methods: Swelling studies; Fig 6A-C"
+  },
+  {
+   "label": "PYT_W20",
+   "comp": {},
+   "extra": {
+    "phytantriol": "balance",
+    "water": "20% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Binary phytantriol/water matrix used in gravimetric swelling study",
+   "src": "Methods: Swelling studies; Fig 6A-C"
+  }
+ ],
+ "phase": [
+  {
+   "label": "PYT-70",
+   "state": "precursor before hydration (<20% w/w water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual inspection and PLM",
+   "src": "Results: Preparation and phase behavior; Fig 3A"
+  },
+  {
+   "label": "PYT-80",
+   "state": "precursor before hydration (<20% w/w water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual inspection and PLM",
+   "src": "Results: Preparation and phase behavior; Fig 3A"
+  },
+  {
+   "label": "PYT-70",
+   "state": "upon water uptake",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Preparation and phase behavior; Fig 5A"
+  },
+  {
+   "label": "PYT-70 with 0.1% HCPT",
+   "state": "upon water uptake",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Preparation and phase behavior; Fig 5B"
+  },
+  {
+   "label": "PYT-70 with 0.5% HCPT",
+   "state": "upon water uptake",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Preparation and phase behavior; Fig 5C"
+  },
+  {
+   "label": "PYT-70 with 1.0% HCPT",
+   "state": "upon water uptake",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Preparation and phase behavior; Fig 5D"
+  },
+  {
+   "label": "PYT-80",
+   "state": "upon water uptake (>30% w/w water)",
+   "temp_raw": "25–40 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Preparation and phase behavior; Fig 3A"
+  },
+  {
+   "label": "PYT-80 with 0.5% HCPT",
+   "state": "after absorbing >50% water",
+   "temp_raw": "25–40 °C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Preparation and phase behavior, Form of HCPT"
+  },
+  {
+   "label": "PYT_W0",
+   "state": "intermediate hydration during swelling in pH 7.4 buffer",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual inspection and PLM",
+   "src": "Results: Swelling studies"
+  },
+  {
+   "label": "PYT_W0",
+   "state": "equilibrium swelling (~33% water uptake after 24 h) in pH 7.4 buffer",
+   "temp_raw": "37 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual inspection and PLM",
+   "src": "Results: Swelling studies"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "PYT-NMP-water ternary phase diagram without HCPT at 25 °C (cubic, lamellar, emulsion-like, isotropic solution)",
+   "src": "Fig 3A; Results: Preparation and phase behavior"
+  },
+  {
+   "what": "PYT-NMP-water ternary phase diagram with 0.1% HCPT in precursor at 25 °C",
+   "src": "Fig 3B"
+  },
+  {
+   "what": "PYT-NMP-water ternary phase diagram with 0.5% HCPT in precursor at 25 °C",
+   "src": "Fig 3C"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "PYT-80",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 215.6,
+   "sd": null,
+   "unit": "cP",
+   "cond": "25 °C, DV-III Ultra Rheometer",
+   "src": "Table 2"
+  },
+  {
+   "label": "PYT-80",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 115.1,
+   "sd": null,
+   "unit": "cP",
+   "cond": "37 °C, DV-III Ultra Rheometer",
+   "src": "Table 2"
+  },
+  {
+   "label": "PYT-70",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 84.2,
+   "sd": null,
+   "unit": "cP",
+   "cond": "25 °C, DV-III Ultra Rheometer",
+   "src": "Table 2"
+  },
+  {
+   "label": "PYT-70",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 47.1,
+   "sd": null,
+   "unit": "cP",
+   "cond": "37 °C, DV-III Ultra Rheometer",
+   "src": "Table 2"
+  },
+  {
+   "label": "NMP: PYT (0.4:0.6)",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 39.5,
+   "sd": null,
+   "unit": "cP",
+   "cond": "25 °C, DV-III Ultra Rheometer",
+   "src": "Table 2"
+  },
+  {
+   "label": "NMP: PYT (0.4:0.6)",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 18.7,
+   "sd": null,
+   "unit": "cP",
+   "cond": "37 °C, DV-III Ultra Rheometer",
+   "src": "Table 2"
+  },
+  {
+   "label": "DMSO:PYT (0.2:0.8)",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 302.9,
+   "sd": null,
+   "unit": "cP",
+   "cond": "25 °C, DV-III Ultra Rheometer",
+   "src": "Table 2"
+  },
+  {
+   "label": "DMSO:PYT (0.2:0.8)",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 128.5,
+   "sd": null,
+   "unit": "cP",
+   "cond": "37 °C, DV-III Ultra Rheometer",
+   "src": "Table 2"
+  },
+  {
+   "label": "DMSO: PYT (0.3:0.7)",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 112.2,
+   "sd": null,
+   "unit": "cP",
+   "cond": "25 °C, DV-III Ultra Rheometer",
+   "src": "Table 2"
+  },
+  {
+   "label": "DMSO: PYT (0.3:0.7)",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 57.3,
+   "sd": null,
+   "unit": "cP",
+   "cond": "37 °C, DV-III Ultra Rheometer",
+   "src": "Table 2"
+  },
+  {
+   "label": "DMSO: PYT (0.4:0.6)",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 53.1,
+   "sd": null,
+   "unit": "cP",
+   "cond": "25 °C, DV-III Ultra Rheometer",
+   "src": "Table 2"
+  },
+  {
+   "label": "DMSO: PYT (0.4:0.6)",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 28.9,
+   "sd": null,
+   "unit": "cP",
+   "cond": "37 °C, DV-III Ultra Rheometer",
+   "src": "Table 2"
+  },
+  {
+   "label": "PYT-80 with 0.5% HCPT",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 115.1,
+   "sd": null,
+   "unit": "cP",
+   "cond": "37 °C, DV-III Ultra Rheometer",
+   "src": "Results: Selection of water-miscible organic solvents"
+  },
+  {
+   "label": "PYT-70 with 0.5% HCPT",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 47.1,
+   "sd": null,
+   "unit": "cP",
+   "cond": "37 °C, DV-III Ultra Rheometer",
+   "src": "Results: Selection of water-miscible organic solvents"
+  },
+  {
+   "label": "PYT-70",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 35.48,
+   "sd": 3.38,
+   "unit": "s",
+   "cond": "injected via 2.8F microcatheter into 37 °C water (n=10)",
+   "src": "Table 3"
+  },
+  {
+   "label": "PYT-70 with 0.5% HCPT",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 35.77,
+   "sd": 2.81,
+   "unit": "s",
+   "cond": "injected via 2.8F microcatheter into 37 °C water (n=10)",
+   "src": "Table 3"
+  },
+  {
+   "label": "PYT-80",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 40.08,
+   "sd": 2.31,
+   "unit": "s",
+   "cond": "injected via 2.8F microcatheter into 37 °C water (n=10)",
+   "src": "Table 3"
+  },
+  {
+   "label": "PYT-80 with 0.5% HCPT",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 39.43,
+   "sd": 3.67,
+   "unit": "s",
+   "cond": "injected via 2.8F microcatheter into 37 °C water (n=10)",
+   "src": "Table 3"
+  },
+  {
+   "label": "PYT-70",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "passed easily without clogging",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "2.8F microcatheter (0.035 inch ID, 50 cm length) at 37 °C",
+   "src": "Results: In vitro embolic efficacy"
+  },
+  {
+   "label": "PYT-70 with 0.5% HCPT",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "passed easily without clogging",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "2.8F microcatheter (0.035 inch ID, 50 cm length) at 37 °C",
+   "src": "Results: In vitro embolic efficacy"
+  },
+  {
+   "label": "PYT-80",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "passed easily without clogging",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "2.8F microcatheter (0.035 inch ID, 50 cm length) at 37 °C",
+   "src": "Results: In vitro embolic efficacy"
+  },
+  {
+   "label": "PYT-80 with 0.5% HCPT",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "passed easily without clogging",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "2.8F microcatheter (0.035 inch ID, 50 cm length) at 37 °C",
+   "src": "Results: In vitro embolic efficacy"
+  },
+  {
+   "label": "PYT-80 with 0.5% HCPT",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.7,
+   "sd": 0.2,
+   "unit": "mL",
+   "cond": "precursor volume to occlude saline flow (0.3 mL/s, 150 cm head, 37 °C) in <5 min",
+   "src": "Results: In vitro embolic efficacy"
+  },
+  {
+   "label": "PYT-70 with 0.5% HCPT",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.8,
+   "sd": 0.3,
+   "unit": "mL",
+   "cond": "precursor volume to occlude saline flow (0.3 mL/s, 150 cm head, 37 °C) in <5 min",
+   "src": "Results: In vitro embolic efficacy"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "F1",
+    "F2",
+    "F3",
+    "PYT-70 with 0.1% HCPT",
+    "PYT-70 with 0.5% HCPT",
+    "PYT-70 with 1.0% HCPT"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 14,
+   "sample": "approximately 400 µL precursor formulation in glass tube",
+   "medium": "phosphate-buffered saline",
+   "medium_ph": 7.4,
+   "volume_ml": 20,
+   "temp_c": 37,
+   "agitation": null,
+   "replacement": "complete withdrawal and replacement with 20 mL fresh medium",
+   "duration_raw": "30 days",
+   "sampling_raw": null,
+   "figure": "Fig 7, Fig 8",
+   "points": [
+    {
+     "label": "F1",
+     "t_raw": 1,
+     "t_unit": "day",
+     "op": ">",
+     "pct": 15,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In vitro drug release studies"
+    },
+    {
+     "label": "F2",
+     "t_raw": 1,
+     "t_unit": "day",
+     "op": ">",
+     "pct": 15,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In vitro drug release studies"
+    },
+    {
+     "label": "F3",
+     "t_raw": 1,
+     "t_unit": "day",
+     "op": ">",
+     "pct": 15,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In vitro drug release studies"
+    },
+    {
+     "label": "F1",
+     "t_raw": 30,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 89.14,
+     "pct_hi": null,
+     "sd": 2.99,
+     "src": "Results: In vitro drug release studies"
+    },
+    {
+     "label": "F2",
+     "t_raw": 30,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 65.88,
+     "pct_hi": null,
+     "sd": 3.46,
+     "src": "Results: In vitro drug release studies"
+    },
+    {
+     "label": "F3",
+     "t_raw": 30,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 60.45,
+     "pct_hi": null,
+     "sd": 2.12,
+     "src": "Results: In vitro drug release studies"
+    },
+    {
+     "label": "PYT-70 with 0.1% HCPT",
+     "t_raw": 30,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 71.53,
+     "pct_hi": null,
+     "sd": 4.7,
+     "src": "Results: In vitro drug release studies"
+    },
+    {
+     "label": "PYT-70 with 1.0% HCPT",
+     "t_raw": 30,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 47.38,
+     "pct_hi": null,
+     "sd": 4.55,
+     "src": "Results: In vitro drug release studies"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "F1",
+     "model": "Higuchi (linear vs square root of time)",
+     "params": "r > 0.99",
+     "src": "Results: In vitro drug release studies; Fig 8A"
+    },
+    {
+     "label": "F2",
+     "model": "Higuchi (linear vs square root of time)",
+     "params": "r > 0.99",
+     "src": "Results: In vitro drug release studies; Fig 8A-B"
+    },
+    {
+     "label": "F3",
+     "model": "Higuchi (linear vs square root of time)",
+     "params": "r > 0.99",
+     "src": "Results: In vitro drug release studies; Fig 8A"
+    },
+    {
+     "label": "PYT-70 with 0.1% HCPT",
+     "model": "Higuchi (linear vs square root of time)",
+     "params": "r > 0.99",
+     "src": "Results: In vitro drug release studies; Fig 8B"
+    },
+    {
+     "label": "PYT-70 with 0.5% HCPT",
+     "model": "Higuchi (linear vs square root of time)",
+     "params": "r > 0.99",
+     "src": "Results: In vitro drug release studies; Fig 8B"
+    },
+    {
+     "label": "PYT-70 with 1.0% HCPT",
+     "model": "Higuchi (linear vs square root of time)",
+     "params": "r > 0.99",
+     "src": "Results: In vitro drug release studies; Fig 8B"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 7A: cumulative HCPT release curves of 3 formulations (F1, F2, F3) over 30 days",
+  "Fig 7B: cumulative HCPT release curves of 4 formulations (PYT-70 with 0.1, 0.2, 0.5, 1.0% HCPT) over 30 days",
+  "Fig 7C: daily HCPT release amount curves of 3 formulations (F1, F2, F3) over 30 days",
+  "Fig 7D: daily HCPT release amount curves of 4 formulations (PYT-70 with 0.1, 0.2, 0.5, 1.0% HCPT) over 30 days",
+  "Fig 8A-B: Higuchi square-root-of-time release plots of 3 formulations (8A) and 4 formulations (8B) over 30 days",
+  "Fig 5A-D: SAXS scattering curves of 4 PYT-70 formulations (0, 0.1, 0.5, 1.0% HCPT); spacings not tabulated",
+  "Fig 6A-D: gravimetric water uptake curves of 3 PYT/water matrices and PYT:NMP precursors over 24 h"
+ ],
+ "flags": [
+  "Page 310 writes 'NMP:PYT at 0.8:0.2 and 0.7:0.3' for 115.1 and 47.1 cP (0.5% HCPT), reversing component order from Table 2.",
+  "Blank PYT-80 and PYT-70 match Table 2 NMP:PYT (0.2:0.8) and (0.3:0.7); F2 in Fig 7A matches PYT-70 with 0.2% HCPT in Fig 7B.",
+  "HCPT loading % basis (total wt% vs added to vehicle) is unstated; 0.5% HCPT precursors precipitated after 30–90 min as redispersible suspensions.",
+  "HCPT remained in lactone form in precursor and cubic gel; release samples were acidified with 1 N HCl before HPLC.",
+  "Page 313 mentions 2-month release reaching 78–98% with reference [39] and no formulation label; excluded from release points.",
+  "Dialysis membrane reported as MWCO14000 (14000 Da), recorded as mwco_kda = 14; release agitation speed not reported."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

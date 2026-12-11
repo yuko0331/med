@@ -1,0 +1,139 @@
+{
+ "study_id": "GRWTYB6C",
+ "drug": {
+  "name": "doxorubicin; indocyanine green (ICG)",
+  "loading_raw": "6 mg/mL",
+  "salt_form": "hydrochloride"
+ },
+ "comp_unit": "% w/w of the total formulation",
+ "FORMULATIONS": [
+  {
+   "label": "F1",
+   "comp": {
+    "monoolein": 30,
+    "phosphatidylcholine": 40,
+    "TA": 20,
+    "TPGS": 0,
+    "ethanol": 10
+   },
+   "extra": {
+    "ammonium chloride": "1 mg/mL ethanol",
+    "DOX": "6 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "monoolein": 30,
+    "phosphatidylcholine": 40,
+    "TA": 17.5,
+    "TPGS": 2.5,
+    "ethanol": 10
+   },
+   "extra": {
+    "ammonium chloride": "1 mg/mL ethanol",
+    "DOX": "6 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "monoolein": 30,
+    "phosphatidylcholine": 40,
+    "TA": 15,
+    "TPGS": 5,
+    "ethanol": 10
+   },
+   "extra": {
+    "ammonium chloride": "1 mg/mL ethanol",
+    "DOX": "6 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "monoolein": 30,
+    "phosphatidylcholine": 40,
+    "TA": 10,
+    "TPGS": 10,
+    "ethanol": 10
+   },
+   "extra": {
+    "ammonium chloride": "1 mg/mL ethanol",
+    "DOX": "6 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": "DOX-loaded F4 was used for antitumor efficacy."
+  },
+  {
+   "label": "L3C-ICG",
+   "comp": {
+    "monoolein": 30,
+    "phosphatidylcholine": 40,
+    "TA": 10,
+    "TPGS": 10,
+    "ethanol": 10
+   },
+   "extra": {
+    "ammonium chloride": "1 mg/mL ethanol",
+    "ICG": "loading not reported"
+   },
+   "drug_loaded": true,
+   "note": "ICG-loaded F4 vehicle for intratumoral fluorescence imaging."
+  },
+  {
+   "label": "L3C (batch unspecified)",
+   "comp": {
+    "monoolein": 30,
+    "phosphatidylcholine": 40,
+    "ethanol": 10
+   },
+   "extra": {
+    "ammonium chloride": "1 mg/mL ethanol",
+    "TA": "10−20% w/w across batches",
+    "TPGS": "0−10% w/w across batches"
+   },
+   "drug_loaded": null,
+   "note": "Reference for characterization reported without a batch or loading assignment. The ranges describe the series."
+  },
+  {
+   "label": "F1_blank",
+   "comp": {
+    "monoolein": 30,
+    "phosphatidylcholine": 40,
+    "TA": 20,
+    "TPGS": 0,
+    "ethanol": 10
+   },
+   "extra": {
+    "ammonium chloride": "1 mg/mL dissolved in ethanol"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free F1 vehicle used in rat s.c. biodegradation study"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro DOX release",
+   "labels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "sample": "0.5 mL of L3C-DOX at the bottom of a tube",
+   "medium": "PBS",
+   "volume_ml": 10,
+   "apparatus": "membraneless",
+   "figure": "Fig 4C"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

@@ -1,0 +1,167 @@
+{
+ "study_id": "36681654",
+ "formulations": [
+  {
+   "label": "LCW",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed Ia3d cubic liquid crystalline mesophase gel composed of 80% w/w phytantriol and 20% w/w Milli-Q water (Table 1)."
+  },
+  {
+   "label": "LCAF",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Amyloid fibrils 4%",
+     "canonical": "other:amyloid_fibrils",
+     "class": "protein",
+     "wt_pct": 0.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Amyloid fibrils 4% (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.2,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed Ia3d cubic liquid crystalline mesophase gel composed of 80% w/w phytantriol and 20% w/w of a 4 wt% aqueous amyloid fibril dispersion (0.8% w/w amyloid fibrils and 19.2% w/w Milli-Q water; dispersion prepared from 4 wt% whey protein isolate in Milli-Q water adjusted to pH 2 with unquantified trace citric acid)."
+  },
+  {
+   "label": "LCWR",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 77.5,
+     "how": "reported"
+    },
+    {
+     "raw": "Water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "resveratrol",
+     "wt_pct": 2.5,
+     "raw": "2.5% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed Ia3d cubic liquid crystalline mesophase gel composed of 77.5% w/w phytantriol, 20% w/w Milli-Q water, and 2.5% w/w resveratrol solubilized in the phytantriol oily phase (Table 1)."
+  },
+  {
+   "label": "LCAFR",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 77.5,
+     "how": "reported"
+    },
+    {
+     "raw": "Amyloid fibrils 4%",
+     "canonical": "other:amyloid_fibrils",
+     "class": "protein",
+     "wt_pct": 0.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Amyloid fibrils 4% (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.2,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "resveratrol",
+     "wt_pct": 2.5,
+     "raw": "2.5% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed Ia3d cubic liquid crystalline mesophase gel composed of 77.5% w/w phytantriol, 2.5% w/w resveratrol, and 20% w/w of a 4 wt% aqueous amyloid fibril dispersion (0.8% w/w amyloid fibrils and 19.2% w/w Milli-Q water; dispersion prepared from 4 wt% whey protein isolate in Milli-Q water adjusted to pH 2 with unquantified trace citric acid)."
+  },
+  {
+   "label": "R suspension",
+   "state": "suspension",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "sodium lauryl sulfate",
+     "canonical": "other:sodium_lauryl_sulfate",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "resveratrol",
+     "wt_pct": null,
+     "raw": "resveratrol",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Control suspension of resveratrol in PBS and sodium lauryl sulfate (SLS) used in Franz-cell release, permeation, and retention studies. Neither the resveratrol concentration/loading nor the SLS concentration in the donor suspension is reported in the article (1% SLS in PBS pH 7.4 is stated for the receptor medium, not explicitly for the donor suspension)."
+  }
+ ],
+ "doses": [],
+ "flags": [
+  "LCAF and LCAFR incorporate 20% w/w of an unpurified 4 wt% amyloid fibril dispersion prepared by heating 4 wt% whey protein isolate in Milli-Q water adjusted to pH 2 with citric acid; split into 0.8% w/w amyloid fibrils and 19.2% w/w water, with trace citric acid unquantified.",
+  "R suspension (donor control of resveratrol in PBS and sodium lauryl sulfate) has no quantitative resveratrol or SLS concentration reported in the article, so complete is false.",
+  "Franz-cell release, permeation, and retention experiments do not state donor sample amount, drug dose (mg), diffusion area (cm2), or receptor volume, though release in Fig 3C is already reported in %."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

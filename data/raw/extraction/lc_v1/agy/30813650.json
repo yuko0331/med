@@ -1,0 +1,277 @@
+{
+ "pmid": "30813650",
+ "pmcid": "PMC6427212",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "dispersion",
+  "reason": "Only colloidal nanoparticle dispersions (148-550 nm) in aqueous medium with no bulk phase; mesophase structure not experimentally verified"
+ },
+ "system": "Glyceryl mono-oleate (Monomuls 90-O18) or Brij 92 with Brij 72, Pluronic (F68, 10500), or Symperonic PE/F127 in water/saline",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "fluorescein",
+   "salt_form": "hydrochloride",
+   "loading_raw": "0.03% (w/v) (reported as corresponding to 3.75 mg/mL)",
+   "src": "Sections 2.1, 2.2, 2.3"
+  }
+ ],
+ "comp_unit": "mg",
+ "formulations": [
+  {
+   "label": "1",
+   "comp": {
+    "Brij 92": 90,
+    "Pluronic F68": 50
+   },
+   "extra": {
+    "ethanol": "2 mL (removed by 48 h stirring)",
+    "aqueous phase": "8 mL distilled water or NaCl 0.9% w/v (dialyzed 48 h in 200 mL NaCl 0.9% w/v)"
+   },
+   "drug_loaded": false,
+   "note": "Blank dispersion; size 162.4 ± 1.3 nm, PDI 0.16 ± 0.05, ZP -29.3 ± 1.5 mV",
+   "src": "Table 1, Table 2, Section 2.2"
+  },
+  {
+   "label": "1 + FL",
+   "comp": {
+    "Brij 92": 90,
+    "Pluronic F68": 50
+   },
+   "extra": {
+    "ethanol": "2 mL (removed by 48 h stirring)",
+    "aqueous phase": "8 mL distilled water or NaCl 0.9% w/v (dialyzed 48 h in 200 mL NaCl 0.9% w/v)",
+    "fluorescein": "0.03% w/v initial (reported as 3.75 mg/mL); EE 85.2 ± 3.1% (3.19 mg/mL in Section 3.1)"
+   },
+   "drug_loaded": true,
+   "note": "Called formulation 1 in release; size 163.5 ± 2.1 nm, PDI 0.18 ± 0.03, ZP -30.3 ± 0.5 mV, EE 85.2 ± 3.1%",
+   "src": "Table 1, Table 2, Sections 2.2, 3.1"
+  },
+  {
+   "label": "2",
+   "comp": {
+    "Monomuls": 90,
+    "Brij 72": 50
+   },
+   "extra": {
+    "ethanol": "2 mL (removed by 48 h stirring)",
+    "aqueous phase": "8 mL distilled water or NaCl 0.9% w/v (dialyzed 48 h in 200 mL NaCl 0.9% w/v)"
+   },
+   "drug_loaded": false,
+   "note": "Blank dispersion, unstable; size 548.2 ± 0.9 nm, PDI 0.35 ± 0.09, ZP -15.4 ± 0.7 mV",
+   "src": "Table 1, Table 2, Section 2.2"
+  },
+  {
+   "label": "2 + FL",
+   "comp": {
+    "Monomuls": 90,
+    "Brij 72": 50
+   },
+   "extra": {
+    "ethanol": "2 mL (removed by 48 h stirring)",
+    "aqueous phase": "8 mL distilled water or NaCl 0.9% w/v (dialyzed 48 h in 200 mL NaCl 0.9% w/v)",
+    "fluorescein": "0.03% w/v initial (reported as 3.75 mg/mL); EE 87.1 ± 2.9% (3.27 mg/mL in Section 3.1)"
+   },
+   "drug_loaded": true,
+   "note": "Called formulation 2 in release; size 550.4 ± 1.5 nm, PDI 0.37 ± 0.06, ZP -16.3 ± 0.4 mV, EE 87.1 ± 2.9%",
+   "src": "Table 1, Table 2, Sections 2.2, 3.1"
+  },
+  {
+   "label": "3",
+   "comp": {
+    "Monomuls": 90,
+    "Symperonic": 50
+   },
+   "extra": {
+    "ethanol": "2 mL (removed by 48 h stirring)",
+    "aqueous phase": "8 mL distilled water or NaCl 0.9% w/v (dialyzed 48 h in 200 mL NaCl 0.9% w/v)"
+   },
+   "drug_loaded": false,
+   "note": "Blank dispersion; size 187.3 ± 1.5 nm, PDI 0.24 ± 0.07, ZP -30.2 ± 1.4 mV",
+   "src": "Table 1, Table 2, Section 2.2"
+  },
+  {
+   "label": "3 + FL",
+   "comp": {
+    "Monomuls": 90,
+    "Symperonic": 50
+   },
+   "extra": {
+    "ethanol": "2 mL (removed by 48 h stirring)",
+    "aqueous phase": "8 mL distilled water or NaCl 0.9% w/v (dialyzed 48 h in 200 mL NaCl 0.9% w/v)",
+    "fluorescein": "0.03% w/v initial (reported as 3.75 mg/mL); EE 61.9 ± 4.1% (2.25 in Section 3.1)"
+   },
+   "drug_loaded": true,
+   "note": "Called formulation 3 in release; size 188.8 ± 1.7 nm, PDI 0.26 ± 0.02, ZP -32.2 ± 0.9 mV, EE 61.9 ± 4.1%",
+   "src": "Table 1, Table 2, Sections 2.2, 3.1"
+  },
+  {
+   "label": "4",
+   "comp": {
+    "Monomuls": 90,
+    "Pluronic 10500": 50
+   },
+   "extra": {
+    "ethanol": "2 mL (removed by 48 h stirring)",
+    "aqueous phase": "8 mL distilled water or NaCl 0.9% w/v (dialyzed 48 h in 200 mL NaCl 0.9% w/v)"
+   },
+   "drug_loaded": false,
+   "note": "Blank dispersion; size 183.4 ± 6.1 nm, PDI 0.25 ± 0.09, ZP -33.1 ± 1.5 mV",
+   "src": "Table 1, Table 2, Section 2.2"
+  },
+  {
+   "label": "4 + FL",
+   "comp": {
+    "Monomuls": 90,
+    "Pluronic 10500": 50
+   },
+   "extra": {
+    "ethanol": "2 mL (removed by 48 h stirring)",
+    "aqueous phase": "8 mL distilled water or NaCl 0.9% w/v (dialyzed 48 h in 200 mL NaCl 0.9% w/v)",
+    "fluorescein": "0.03% w/v initial (reported as 3.75 mg/mL); EE 75.1 ± 5.1% (2.81 mg/mL in Section 3.1)"
+   },
+   "drug_loaded": true,
+   "note": "Called formulation 4 in release; size 185.2 ± 2.5 nm, PDI 0.27 ± 0.1, ZP -34.9 ± 1.3 mV, EE 75.1 ± 5.1%",
+   "src": "Table 1, Table 2, Sections 2.2, 3.1"
+  },
+  {
+   "label": "5",
+   "comp": {
+    "Brij 92": 90,
+    "Symperonic": 50
+   },
+   "extra": {
+    "ethanol": "2 mL (removed by 48 h stirring)",
+    "aqueous phase": "8 mL distilled water or NaCl 0.9% w/v (dialyzed 48 h in 200 mL NaCl 0.9% w/v)"
+   },
+   "drug_loaded": false,
+   "note": "Blank dispersion; size 148.3 ± 1.6 nm, PDI 0.14 ± 0.03, ZP -30.5 ± 1.4 mV",
+   "src": "Table 1, Table 2, Section 2.2"
+  },
+  {
+   "label": "5 + FL",
+   "comp": {
+    "Brij 92": 90,
+    "Symperonic": 50
+   },
+   "extra": {
+    "ethanol": "2 mL (removed by 48 h stirring)",
+    "aqueous phase": "8 mL distilled water or NaCl 0.9% w/v (dialyzed 48 h in 200 mL NaCl 0.9% w/v)",
+    "fluorescein": "0.03% w/v initial (reported as 3.75 mg/mL); EE 65.9 ± 5.7% (2.4 mg/mL in Section 3.1)"
+   },
+   "drug_loaded": true,
+   "note": "Called formulation 5 in release; size 150.1 ± 1.6 nm, PDI 0.16 ± 0.07, ZP -31.9 ± 1.7 mV, EE 65.9 ± 5.7%",
+   "src": "Table 1, Table 2, Sections 2.2, 3.1"
+  }
+ ],
+ "phase": [],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "1 + FL",
+    "2 + FL",
+    "3 + FL",
+    "4 + FL",
+    "5 + FL"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 25,
+   "sample": "1 mL formulation",
+   "medium": "sterile isotonic saline solution (NaCl 0.9% w/v)",
+   "medium_ph": null,
+   "volume_ml": 200,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": "1 mL withdrawn and replaced with equal volume of fresh isotonic saline solution",
+   "duration_raw": "24 h",
+   "sampling_raw": null,
+   "figure": "Figures 1-6",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "1 + FL",
+     "model": "Siepman-Peppas",
+     "params": "r2 = 0.988, SS = 128 (rate constants not reported)",
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "1 + FL",
+     "model": "linear regression (zero order)",
+     "params": "r2 = 0.975, SS = 140 (rate constants not reported)",
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "2 + FL",
+     "model": "Higuchi",
+     "params": "r2 = 0.993, Akaike = 29.7, Schwarz = 31.3, Imbimbo = 0.057, F-test = 0.242 (2-7 h)",
+     "src": "Section 3.2 text, Table 3"
+    },
+    {
+     "label": "2 + FL",
+     "model": "Weibull",
+     "params": "r2 = 0.956, Akaike = 25.8, Schwarz = 25.4, Imbimbo = 0.059 (2-7 h)",
+     "src": "Section 3.2 text, Table 3"
+    },
+    {
+     "label": "2 + FL",
+     "model": "Siepman-Peppas",
+     "params": "r2 = 0.991 (2-7 h, rate constants not reported)",
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "3 + FL",
+     "model": "Noyes-Whitney",
+     "params": "best fit in 0-6 h; biphasic (linear 0-4 h, plateau 4-24 h), params not reported",
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "4 + FL",
+     "model": "Higuchi",
+     "params": "fitted 0-3 h, params not reported",
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "4 + FL",
+     "model": "Siepman-Peppas / Weibull",
+     "params": "fitted up to 5 h, params not reported",
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "5 + FL",
+     "model": "Higuchi",
+     "params": "fitted up to 20 h, params not reported",
+     "src": "Section 3.2 text"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Figure 1: fluorescein release curves of 5 formulations over 24 h (normalized to 6 h = 100%)",
+  "Figure 2: release data and 5 model fits (linear, Higuchi, Siepman-Peppas, Noyes-Whitney, Weibull) for formulation 1",
+  "Figure 3: release data and 5 model fits for formulation 2 (evaluated over 2-7 h)",
+  "Figure 4: release data and 5 model fits for formulation 3 (over 24 h)",
+  "Figure 5: release data and 5 model fits for formulation 4 (evaluated over 0-5 h)",
+  "Figure 6: release data and 5 model fits for formulation 5 (evaluated up to 20 h)"
+ ],
+ "flags": [
+  "Colloidal nanoparticle dispersions (148-550 nm) only; no bulk LC phase, SAXS, PLM, cryo-TEM, or rheology reported",
+  "Release text/figures call loaded samples formulations 1-5, mapped to Table 2 '1 + FL' to '5 + FL'; Section 2.2 says four formulations",
+  "Fluorescein initial loading stated as 0.03% w/v = 3.75 mg/mL (inconsistent: 0.03% w/v is 0.3 mg/mL; likely 30 mg in 8 mL water)",
+  "Ethanol evaporated (48 h) and unassembled surfactants/unentrapped drug dialyzed out (50 kDa MWCO, 48 h) before characterization and release; final surfactant mass unknown",
+  "Release curves in Figure 1 normalized to amount released at 6 h (defined as m_inf = 100%); raw % of loaded fluorescein not reported",
+  "Minor EE% mismatch between Section 3.1 text (85, 87, 60, 75, 64%) and Table 2 (85.2, 87.1, 61.9, 75.1, 65.9%)",
+  "Section 2.1 lists Pluronic PE 6800 whereas Table 1 labels it Pluronic F68; release done at room temperature (numeric °C and agitation unreported)"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

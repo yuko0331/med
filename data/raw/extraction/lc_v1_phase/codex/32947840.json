@@ -1,0 +1,302 @@
+{
+ "pmid": "32947840",
+ "pmcid": "PMC7558674",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "SAXS characterized blank and gold(I)-loaded bulk lipid gels in excess water."
+ },
+ "system": "GMO, PHYT, or DOPE bulk mesophases containing Pluronic F127 and water, unloaded or loaded with C-I or C-II",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "((triphenylphosphine)-gold(I)-(4,5-dichloroimidazolyl-1H-1yl)) (C-I)",
+   "salt_form": null,
+   "loading_raw": "2 mg of gold(I) compound in 1 mL of CHCl3 added to 20 mg lipid before solvent evaporation",
+   "src": "Abstract and Section 2, Sample Preparation"
+  },
+  {
+   "name": "((triphenylphosphine)-gold(I)-(4,5-dicyanoimidazolyl-1H-1yl)) (C-II)",
+   "salt_form": null,
+   "loading_raw": "2 mg of gold(I) compound in 1 mL of CHCl3 added to 20 mg lipid before solvent evaporation",
+   "src": "Abstract and Section 2, Sample Preparation"
+  }
+ ],
+ "comp_unit": "mg per preparation",
+ "formulations": [
+  {
+   "label": "GMO",
+   "comp": {
+    "GMO": 20
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL"
+   },
+   "drug_loaded": false,
+   "note": "Average core channel diameter 4.49 nm.",
+   "src": "Section 2, Sample Preparation and Table 1"
+  },
+  {
+   "label": "GMO/C-I",
+   "comp": {
+    "GMO": 20
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL",
+    "C-I": "2 mg"
+   },
+   "drug_loaded": true,
+   "note": "Average core channel diameter 2.49 nm.",
+   "src": "Section 2, Sample Preparation and Table 1"
+  },
+  {
+   "label": "GMO/C-II",
+   "comp": {
+    "GMO": 20
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL",
+    "C-II": "2 mg"
+   },
+   "drug_loaded": true,
+   "note": "Average core channel diameter 2.53 nm.",
+   "src": "Section 2, Sample Preparation and Table 1"
+  },
+  {
+   "label": "PHYT",
+   "comp": {
+    "PHYT": 20
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL"
+   },
+   "drug_loaded": false,
+   "note": "Average core channel diameter 2.31 nm.",
+   "src": "Section 2, Sample Preparation and Table 1"
+  },
+  {
+   "label": "PHYT/C-I",
+   "comp": {
+    "PHYT": 20
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL",
+    "C-I": "2 mg"
+   },
+   "drug_loaded": true,
+   "note": "Average core channel diameter 2.10 nm.",
+   "src": "Section 2, Sample Preparation and Table 1"
+  },
+  {
+   "label": "PHYT/C-II",
+   "comp": {
+    "PHYT": 20
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL",
+    "C-II": "2 mg"
+   },
+   "drug_loaded": true,
+   "note": "Average core channel diameter 2.21 nm.",
+   "src": "Section 2, Sample Preparation and Table 1"
+  },
+  {
+   "label": "DOPE",
+   "comp": {
+    "DOPE": 20
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL"
+   },
+   "drug_loaded": false,
+   "note": "Average core channel diameter 2.90 nm.",
+   "src": "Section 2, Sample Preparation and Table 1"
+  },
+  {
+   "label": "DOPE/C-I",
+   "comp": {
+    "DOPE": 20
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL",
+    "C-I": "2 mg"
+   },
+   "drug_loaded": true,
+   "note": "Average core channel diameter 2.62 nm.",
+   "src": "Section 2, Sample Preparation and Table 1"
+  },
+  {
+   "label": "DOPE/C-II",
+   "comp": {
+    "DOPE": 20
+   },
+   "extra": {
+    "Pluronic F127": "10% w/w of lipid",
+    "water": "200 μL",
+    "C-II": "2 mg"
+   },
+   "drug_loaded": true,
+   "note": "Average core channel diameter 2.84 nm.",
+   "src": "Section 2, Sample Preparation and Table 1"
+  },
+  {
+   "label": "GMO_without_F127",
+   "comp": {},
+   "extra": {
+    "GMO": "amount unspecified",
+    "water": "amount unspecified"
+   },
+   "drug_loaded": false,
+   "note": "Reference composition discussed as the starting phase for the F127-induced transition.",
+   "src": "Section 3.1 text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "GMO",
+   "state": "bulk gel in excess water after 24 h at room temperature",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 13.24,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 and Sections 2 and 3.1"
+  },
+  {
+   "label": "GMO/C-I",
+   "state": "bulk gel in excess water after 24 h at room temperature",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.09,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 and Sections 2 and 3.1"
+  },
+  {
+   "label": "GMO/C-II",
+   "state": "bulk gel in excess water after 24 h at room temperature",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.13,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 and Sections 2 and 3.1"
+  },
+  {
+   "label": "PHYT",
+   "state": "bulk gel in excess water after 24 h at room temperature",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 6.54,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 and Sections 2 and 3.1"
+  },
+  {
+   "label": "PHYT/C-I",
+   "state": "bulk gel in excess water after 24 h at room temperature",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 4.9,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 and Sections 2 and 3.1"
+  },
+  {
+   "label": "PHYT/C-II",
+   "state": "bulk gel in excess water after 24 h at room temperature",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.01,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 and Sections 2 and 3.1"
+  },
+  {
+   "label": "DOPE",
+   "state": "bulk gel in excess water after 24 h at room temperature",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 7.31,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 and Sections 2 and 3.1"
+  },
+  {
+   "label": "DOPE/C-I",
+   "state": "bulk gel in excess water after 24 h at room temperature",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 7.03,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 and Sections 2 and 3.1"
+  },
+  {
+   "label": "DOPE/C-II",
+   "state": "bulk gel in excess water after 24 h at room temperature",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 7.25,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 and Sections 2 and 3.1"
+  },
+  {
+   "label": "GMO_without_F127",
+   "state": "hydrated GMO before addition of F127",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Textual assignment in SAXS discussion",
+   "src": "Section 3.1 text"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [],
+ "flags": [
+  "DOPE lattice parameter differs between Table 1 (7.31 nm) and Section 3.1 text (7.39 nm). The phase entry uses Table 1.",
+  "DOPE/C-I lattice parameter differs between Table 1 (7.03 nm) and Section 3.1 text (7.02 nm). The phase entry uses Table 1.",
+  "Section 3.1 describes F127-free GMO as a reference. All measured gels in Table 1 contained F127."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1+prompt_v1_phase_addendum.md"
+}

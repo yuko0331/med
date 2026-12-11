@@ -1,0 +1,552 @@
+{
+ "pmid": "unknown",
+ "pmcid": "",
+ "doi": "10.1016/s0378-5173(98)00180-x",
+ "year": 1998,
+ "journal": "International Journal of Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Low-viscosity monoglyceride-water precursors (drug- or solvent-induced) transforming in situ into viscous cubic phase upon hydration"
+ },
+ "system": "GMO (Myverol 18-99) or GML (Myverol 18-92) with water and drugs (CPM, propranolol HCl) or organic solvents",
+ "route": {
+  "intended": "parenteral (intramuscular or subcutaneous injection)",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "chlorpheniramine",
+   "salt_form": "maleate",
+   "loading_raw": "13.04–47.37% (Table 1); 0.3–1.8 g added per 2 g monoglyceride–water mixture (phase study)",
+   "src": "Section 2.1, Section 2.2, Table 1"
+  },
+  {
+   "name": "propranolol",
+   "salt_form": "HCl",
+   "loading_raw": "13% and 31% (drug-induced); 2–10% (ethanol-induced); 0.3–1.8 g per 2 g monoglyceride–water",
+   "src": "Section 2.1, Section 2.2, Section 3.1, Fig 5, Fig 6, Fig 13"
+  },
+  {
+   "name": "propranolol",
+   "salt_form": "free base",
+   "loading_raw": "10% loaded in ethanol–water–GML (20:16:64) vehicle",
+   "src": "Section 2.1, Section 2.2, Fig 12"
+  }
+ ],
+ "comp_unit": "% (w/w) (total formulation in Table 1; vehicle w/w parts for ethanol–water–GML)",
+ "formulations": [
+  {
+   "label": "A",
+   "comp": {
+    "GMO": 43.48,
+    "water": 43.48,
+    "CPM": 13.04
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Myverol 18-99 (GMO):water = 1:1",
+   "src": "Table 1, Section 3.1, Fig 3, Fig 4"
+  },
+  {
+   "label": "B",
+   "comp": {
+    "GMO": 60.87,
+    "water": 26.09,
+    "CPM": 13.04
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Myverol 18-99 (GMO):water = 0.7:0.3",
+   "src": "Table 1, Section 3.1, Fig 4"
+  },
+  {
+   "label": "C",
+   "comp": {
+    "GMO": 78.26,
+    "water": 8.7,
+    "CPM": 13.04
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Myverol 18-99 (GMO) with 13.04% CPM",
+   "src": "Table 1, Section 3.1, Fig 4"
+  },
+  {
+   "label": "D",
+   "comp": {
+    "GMO": 34.48,
+    "water": 34.48,
+    "CPM": 31.03
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Myverol 18-99 (GMO):water = 1:1",
+   "src": "Table 1, Section 3.1, Fig 3"
+  },
+  {
+   "label": "E",
+   "comp": {
+    "GMO": 48.28,
+    "water": 20.69,
+    "CPM": 31.03
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Myverol 18-99 (GMO):water = 0.7:0.3; release data not shown",
+   "src": "Table 1, Section 3.1"
+  },
+  {
+   "label": "F",
+   "comp": {
+    "GMO": 26.32,
+    "water": 26.32,
+    "CPM": 47.37
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Myverol 18-99 (GMO):water = 1:1",
+   "src": "Table 1, Section 3.1, Fig 3"
+  },
+  {
+   "label": "GML_W_0.7_0.3_PPLHCl31",
+   "comp": {},
+   "extra": {
+    "GML:water": "0.7:0.3 (w/w)",
+    "PPL HCl": "31%"
+   },
+   "drug_loaded": true,
+   "note": "Drug-induced Myverol 18-92 (GML)–water system with high PPL HCl content",
+   "src": "Section 3.1, Fig 5 caption"
+  },
+  {
+   "label": "EtOH20_W16_GML64",
+   "comp": {
+    "ethanol": 20,
+    "water": 16,
+    "GML": 64
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank ethanol-induced Myverol 18-92 (GML) vehicle (water:GML:ethanol 16:64:20)",
+   "src": "Section 2.2, Section 3.2"
+  },
+  {
+   "label": "EtOH20_W16_GML64_PPL10",
+   "comp": {
+    "ethanol": 20,
+    "water": 16,
+    "GML": 64
+   },
+   "extra": {
+    "PPL": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Free base propranolol dissolved in ethanol–water–GML 20:16:64 vehicle",
+   "src": "Section 2.2, Section 3.2, Fig 12"
+  },
+  {
+   "label": "EtOH20_W16_GML64_PPLHCl2",
+   "comp": {
+    "ethanol": 20,
+    "water": 16,
+    "GML": 64
+   },
+   "extra": {
+    "PPL HCl": "2%"
+   },
+   "drug_loaded": true,
+   "note": "Lower bound of 2–10% PPL HCl series in ethanol–water–GML 20:16:64",
+   "src": "Section 2.2, Section 3.2, Fig 13"
+  },
+  {
+   "label": "EtOH20_W16_GML64_PPLHCl10",
+   "comp": {
+    "ethanol": 20,
+    "water": 16,
+    "GML": 64
+   },
+   "extra": {
+    "PPL HCl": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Upper bound of 2–10% PPL HCl series in ethanol–water–GML 20:16:64",
+   "src": "Section 2.2, Section 3.2, Fig 12, Fig 13"
+  }
+ ],
+ "phase": [
+  {
+   "label": "A",
+   "state": "precursor after 48 h equilibration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "A",
+   "state": "upon contact with 0.1 M pH 7.4 buffer dissolution medium",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM / visual",
+   "src": "Abstract, Section 3.1"
+  },
+  {
+   "label": "B",
+   "state": "precursor after 48 h equilibration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "B",
+   "state": "upon contact with 0.1 M pH 7.4 buffer dissolution medium",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM / visual",
+   "src": "Abstract, Section 3.1"
+  },
+  {
+   "label": "C",
+   "state": "precursor after 48 h equilibration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "C",
+   "state": "upon contact with 0.1 M pH 7.4 buffer dissolution medium",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM / visual",
+   "src": "Abstract, Section 3.1"
+  },
+  {
+   "label": "D",
+   "state": "precursor after 48 h equilibration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "D",
+   "state": "upon contact with 0.1 M pH 7.4 buffer dissolution medium",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM / visual",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "E",
+   "state": "precursor after 48 h equilibration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "E",
+   "state": "upon contact with 0.1 M pH 7.4 buffer dissolution medium",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM / visual",
+   "src": "Abstract, Section 3.1"
+  },
+  {
+   "label": "F",
+   "state": "precursor after 48 h equilibration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2, Section 3.1"
+  },
+  {
+   "label": "F",
+   "state": "upon contact with 0.1 M pH 7.4 buffer dissolution medium",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM / visual",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GML_W_0.7_0.3_PPLHCl31",
+   "state": "upon contact with 0.1 M pH 7.4 buffer dissolution medium",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM / visual",
+   "src": "Abstract, Section 3.1"
+  },
+  {
+   "label": "EtOH20_W16_GML64",
+   "state": "precursor after 48 h equilibration",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2, Section 3.2"
+  },
+  {
+   "label": "EtOH20_W16_GML64",
+   "state": "in situ upon injection into water",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM / visual",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "EtOH20_W16_GML64_PPL10",
+   "state": "precursor with dissolved drug",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual / PLM",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "EtOH20_W16_GML64_PPL10",
+   "state": "upon contact with 0.1 M pH 7.4 buffer dissolution medium",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM / visual",
+   "src": "Abstract, Section 3.2"
+  },
+  {
+   "label": "EtOH20_W16_GML64_PPLHCl2",
+   "state": "precursor with dissolved drug",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual / PLM",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "EtOH20_W16_GML64_PPLHCl2",
+   "state": "upon contact with 0.1 M pH 7.4 buffer dissolution medium",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM / visual",
+   "src": "Abstract, Section 3.2"
+  },
+  {
+   "label": "EtOH20_W16_GML64_PPLHCl10",
+   "state": "precursor with dissolved drug",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual / PLM",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "EtOH20_W16_GML64_PPLHCl10",
+   "state": "upon contact with 0.1 M pH 7.4 buffer dissolution medium",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM / visual",
+   "src": "Abstract, Section 3.2"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Triangular phase diagram of chlorpheniramine maleate – Myverol 18-92 (GML) – water",
+   "src": "Fig 1"
+  },
+  {
+   "what": "Triangular phase diagram of propranolol HCl – Myverol 18-92 (GML) – water",
+   "src": "Fig 2"
+  },
+  {
+   "what": "Triangular phase diagram of ethanol – Myverol 18-92 (GML) – water",
+   "src": "Fig 7"
+  },
+  {
+   "what": "Triangular phase diagram of 2-pyrrolidone – Myverol 18-92 (GML) – water",
+   "src": "Fig 8"
+  },
+  {
+   "what": "Triangular phase diagram of N-methyl-2-pyrrolidone – Myverol 18-92 (GML) – water",
+   "src": "Fig 9"
+  },
+  {
+   "what": "Triangular phase diagram of propylene glycol – Myverol 18-92 (GML) – water",
+   "src": "Fig 10"
+  },
+  {
+   "what": "Triangular phase diagram of polyethylene glycol 300 – Myverol 18-92 (GML) – water",
+   "src": "Fig 11"
+  }
+ ],
+ "rheology": [],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "1 g preparation",
+   "medium": "0.1 M pH 7.4 phosphate buffer",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rpm",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "2 ml withdrawn at predetermined time intervals",
+   "figure": "Fig 3, Fig 4",
+   "points": [],
+   "kinetics": []
+  },
+  {
+   "test": "R2",
+   "labels": [
+    "GML_W_0.7_0.3_PPLHCl31"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "1 g preparation",
+   "medium": "0.1 M pH 7.4 phosphate buffer",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rpm",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "2 ml withdrawn at predetermined time intervals",
+   "figure": "Fig 5, Fig 6",
+   "points": [],
+   "kinetics": []
+  },
+  {
+   "test": "R3",
+   "labels": [
+    "EtOH20_W16_GML64_PPL10",
+    "EtOH20_W16_GML64_PPLHCl2",
+    "EtOH20_W16_GML64_PPLHCl10"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "1 g preparation",
+   "medium": "0.1 M pH 7.4 phosphate buffer",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rpm",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "2 ml withdrawn at predetermined time intervals",
+   "figure": "Fig 12, Fig 13",
+   "points": [],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3: CPM release curves of 3 loadings (A, D, F) in GMO:water 1:1 (duration not in text)",
+  "Fig 4: CPM release curves at 13% loading across GMO:water ratios (A, B, C; duration not in text)",
+  "Fig 5: PPL HCl release curves at varying loadings in GML:water 0.7:0.3 (curve count and duration not in text)",
+  "Fig 6: PPL HCl release curves at 13% loading across GML:water ratios (curve count and duration not in text)",
+  "Fig 12: release curves of PPL and PPL HCl (2 curves) from ethanol:water:GML 20:16:64 (>=12 h)",
+  "Fig 13: PPL HCl release curves at 2–10% loadings from ethanol:water:GML 20:16:64 (curve count and duration not in text)"
+ ],
+ "flags": [
+  "Mesophases including cubic phase were identified only by PLM and visual viscosity without SAXS; cubic recorded as isotropic (PLM).",
+  "Table 1 says Myverol (%), identified in Section 3.1 and Fig 3–4 as GMO (Myverol 18-99), while Fig 1 used GML.",
+  "Propranolol abbreviated inconsistently as PPN/PPN HCl in Section 2.1 and PPL/PPL HCl/PPL HCL elsewhere.",
+  "Other PPL HCl loadings in Fig 5 and 13 (2–10%) and GML:water ratios in Fig 6 appear only in omitted figures.",
+  "Basis of 2–10% PPL HCl and 10% PPL loadings in ethanol:water:GML 20:16:64 (wt% of vehicle vs total) is unstated.",
+  "No numeric release values reported in text; Section 3.2 states drug in Fig 12 was almost completely released within 12 h.",
+  "Dialysis MWCO reported as range 6000–8000 Da (mwco_kda left null to avoid unit conversion/averaging); medium replacement not stated.",
+  "No quantitative rheology or injection-force data reported; precursor phase of 31% PPL HCl in GML:water 0.7:0.3 requires Fig 2."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

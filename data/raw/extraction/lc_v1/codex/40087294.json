@@ -1,0 +1,708 @@
+{
+ "pmid": "40087294",
+ "pmcid": "PMC11909196",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "mixed",
+  "reason": "The cosurfactant-free vehicle forms a bulk liquid crystal at 22 or 25 °C and a microemulsion at skin temperature. Cosurfactants abolish the LC region."
+ },
+ "system": "Menthol, water and Tween 80 with optional ethanol or propylene glycol",
+ "route": {
+  "intended": "transdermal",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "finasteride",
+   "salt_form": null,
+   "loading_raw": "1% w/w",
+   "src": "Methods, Preparation of microemulsion"
+  },
+  {
+   "name": "silodosin",
+   "salt_form": null,
+   "loading_raw": "1% w/w",
+   "src": "Methods, Preparation of microemulsion"
+  }
+ ],
+ "comp_unit": "% of vehicle; Table 1 gives vehicle composition, and drug loading is reported separately as % w/w",
+ "formulations": [
+  {
+   "label": "TW ME",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 60
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Base vehicle before drug addition.",
+   "src": "Table 1; Methods, Preparation of microemulsion"
+  },
+  {
+   "label": "TW-Ethanol ME",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "ethanol": 30
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Base vehicle before drug addition.",
+   "src": "Table 1; Methods, Preparation of microemulsion"
+  },
+  {
+   "label": "TW-PG ME",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "propylene glycol": 30
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Base vehicle before drug addition.",
+   "src": "Table 1; Methods, Preparation of microemulsion"
+  },
+  {
+   "label": "TW ME (finasteride)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 60
+   },
+   "extra": {
+    "finasteride": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Finasteride present as a suspension.",
+   "src": "Tables 1–2; Methods, Preparation of microemulsion; Results, In vitro drug release"
+  },
+  {
+   "label": "TW-Ethanol ME (finasteride)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "ethanol": 30
+   },
+   "extra": {
+    "finasteride": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Finasteride formed a clear solution.",
+   "src": "Tables 1–2; Methods, Preparation of microemulsion; Results, In vitro drug release"
+  },
+  {
+   "label": "TW-PG ME (finasteride)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "propylene glycol": 30
+   },
+   "extra": {
+    "finasteride": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Finasteride formed a clear solution.",
+   "src": "Tables 1–2; Methods, Preparation of microemulsion; Results, In vitro drug release"
+  },
+  {
+   "label": "TW ME (silodosin)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 60
+   },
+   "extra": {
+    "silodosin": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Tables 1 and 3; Methods, Preparation of microemulsion"
+  },
+  {
+   "label": "TW-Ethanol ME (silodosin)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "ethanol": 30
+   },
+   "extra": {
+    "silodosin": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Tables 1 and 3; Methods, Preparation of microemulsion"
+  },
+  {
+   "label": "TW-PG ME (silodosin)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "propylene glycol": 30
+   },
+   "extra": {
+    "silodosin": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Tables 1 and 3; Methods, Preparation of microemulsion"
+  },
+  {
+   "label": "TW ME (combination)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 60
+   },
+   "extra": {
+    "finasteride": "1% w/w",
+    "silodosin": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Tables 1–3; Methods, Preparation of microemulsion"
+  },
+  {
+   "label": "TW-Ethanol ME (combination)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "ethanol": 30
+   },
+   "extra": {
+    "finasteride": "1% w/w",
+    "silodosin": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Tables 1–3; Methods, Preparation of microemulsion"
+  },
+  {
+   "label": "TW-PG ME (combination)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "propylene glycol": 30
+   },
+   "extra": {
+    "finasteride": "1% w/w",
+    "silodosin": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Tables 1–3; Methods, Preparation of microemulsion"
+  }
+ ],
+ "phase": [
+  {
+   "label": "TW ME",
+   "state": "firm gel",
+   "temp_raw": "10 °C",
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation and photography",
+   "src": "Results, Characterization of formulation; Fig. 3"
+  },
+  {
+   "label": "TW ME",
+   "state": "bulk liquid crystal; subtype undetermined",
+   "temp_raw": "22 °C",
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation and photography",
+   "src": "Results, Characterization of formulation; Fig. 3"
+  },
+  {
+   "label": "TW ME",
+   "state": "bulk liquid crystal; subtype undetermined",
+   "temp_raw": "25 °C",
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation and photography",
+   "src": "Results, Characterization of formulation; Fig. 3"
+  },
+  {
+   "label": "TW ME",
+   "state": "clear water-in-oil microemulsion after warming",
+   "temp_raw": "32 °C",
+   "with_drug": null,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation; conductivity indicated water-in-oil type",
+   "src": "Results, Characterization of formulation; Fig. 3"
+  },
+  {
+   "label": "TW-Ethanol ME",
+   "state": "water-in-oil microemulsion",
+   "temp_raw": "room temperature",
+   "with_drug": null,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual phase mapping; conductivity indicated water-in-oil type",
+   "src": "Fig. 1b; Results, Pseudo-ternary phase diagram and Characterization of formulation"
+  },
+  {
+   "label": "TW-Ethanol ME",
+   "state": "water-in-oil microemulsion",
+   "temp_raw": "32 °C",
+   "with_drug": null,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual phase mapping; conductivity indicated water-in-oil type",
+   "src": "Fig. 2b; Results, Pseudo-ternary phase diagram and Characterization of formulation"
+  },
+  {
+   "label": "TW-PG ME",
+   "state": "water-in-oil microemulsion",
+   "temp_raw": "room temperature",
+   "with_drug": null,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual phase mapping; conductivity indicated water-in-oil type",
+   "src": "Fig. 1c; Results, Pseudo-ternary phase diagram and Characterization of formulation"
+  },
+  {
+   "label": "TW-PG ME",
+   "state": "water-in-oil microemulsion",
+   "temp_raw": "32 °C",
+   "with_drug": null,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual phase mapping; conductivity indicated water-in-oil type",
+   "src": "Fig. 2c; Results, Pseudo-ternary phase diagram and Characterization of formulation"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Room temperature, menthol/water/Tween 80. Microemulsion occupied about 32.7% of diagram area. Water titration produced liquid crystal, then gel, then coarse emulsion.",
+   "src": "Fig. 1a; Results, Pseudo-ternary phase diagram"
+  },
+  {
+   "what": "Room temperature, menthol/water/Tween 80/ethanol, Tween 80:ethanol 1:1 w/w. Microemulsion occupied 35.8% of diagram area. LC and gel zones disappeared.",
+   "src": "Fig. 1b; Results, Pseudo-ternary phase diagram"
+  },
+  {
+   "what": "Room temperature, menthol/water/Tween 80/propylene glycol, Tween 80:propylene glycol 1:1 w/w. Microemulsion occupied 30.4% of diagram area. LC and gel zones disappeared.",
+   "src": "Fig. 1c; Results, Pseudo-ternary phase diagram"
+  },
+  {
+   "what": "32 °C, menthol/water/Tween 80. Microemulsion occupied 35.2% of diagram area. The smaller LC zone transitioned directly to coarse emulsion.",
+   "src": "Fig. 2a; Results, Pseudo-ternary phase diagram"
+  },
+  {
+   "what": "32 °C, menthol/water/Tween 80/ethanol, Tween 80:ethanol 1:1 w/w. Warming produced no significant change in phase behavior.",
+   "src": "Fig. 2b; Results, Pseudo-ternary phase diagram"
+  },
+  {
+   "what": "32 °C, menthol/water/Tween 80/propylene glycol, Tween 80:propylene glycol 1:1 w/w. Microemulsion occupied 33% of diagram area.",
+   "src": "Fig. 2c; Results, Pseudo-ternary phase diagram"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "TW ME",
+   "sample": "other",
+   "test": "viscosity",
+   "value": 1476,
+   "sd": null,
+   "unit": "cps",
+   "cond": "room temperature; vane geometry; liquid crystalline formulation",
+   "src": "Methods, Characterization of the tested microemulsions; Results, Characterization of formulation"
+  },
+  {
+   "label": "TW ME",
+   "sample": "dispersion",
+   "test": "viscosity",
+   "value": 165.5,
+   "sd": null,
+   "unit": "cps",
+   "cond": "32 °C; vane geometry; microemulsion",
+   "src": "Methods, Characterization of the tested microemulsions; Results, Characterization of formulation"
+  },
+  {
+   "label": "TW-Ethanol ME",
+   "sample": "dispersion",
+   "test": "viscosity",
+   "value": 21.1,
+   "sd": null,
+   "unit": "cps",
+   "cond": "room temperature; vane geometry",
+   "src": "Methods, Characterization of the tested microemulsions; Results, Characterization of formulation"
+  },
+  {
+   "label": "TW-Ethanol ME",
+   "sample": "dispersion",
+   "test": "viscosity",
+   "value": 20.5,
+   "sd": null,
+   "unit": "cps",
+   "cond": "32 °C; vane geometry",
+   "src": "Methods, Characterization of the tested microemulsions; Results, Characterization of formulation"
+  },
+  {
+   "label": "TW-PG ME",
+   "sample": "dispersion",
+   "test": "viscosity",
+   "value": 81.2,
+   "sd": null,
+   "unit": "cps",
+   "cond": "room temperature; vane geometry",
+   "src": "Methods, Characterization of the tested microemulsions; Results, Characterization of formulation"
+  },
+  {
+   "label": "TW-PG ME",
+   "sample": "dispersion",
+   "test": "viscosity",
+   "value": 48.3,
+   "sd": null,
+   "unit": "cps",
+   "cond": "32 °C; vane geometry",
+   "src": "Methods, Characterization of the tested microemulsions; Results, Characterization of formulation"
+  }
+ ],
+ "release": [
+  {
+   "test": "Finasteride and silodosin release through cellulose membrane",
+   "labels": [
+    "TW ME (combination)",
+    "TW-Ethanol ME (combination)",
+    "TW-PG ME (combination)",
+    "Aqueous control (combination)"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": 14,
+   "sample": "2 ml formulation in a tightly covered donor; cellulose tubing, M.W cutoff 14 KD; diffusional area 2.27 cm2",
+   "medium": "40% (v/v) propylene glycol in distilled water",
+   "medium_ph": null,
+   "volume_ml": 14.5,
+   "temp_c": 32,
+   "agitation": null,
+   "replacement": "refill with fresh receptor after sampling",
+   "duration_raw": null,
+   "sampling_raw": "occasionally",
+   "figure": "Fig. 6a–b",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "TW ME (combination)",
+     "model": "zero order",
+     "params": "Finasteride release rate 8.33 (SEM 0.14) µg cm-2 h-1",
+     "src": "Table 2, Finasteride in combination; Results, In vitro drug release"
+    },
+    {
+     "label": "TW-Ethanol ME (combination)",
+     "model": "zero order",
+     "params": "Finasteride release rate 8.77 (SEM 0.13) µg cm-2 h-1",
+     "src": "Table 2, Finasteride in combination; Results, In vitro drug release"
+    },
+    {
+     "label": "TW-PG ME (combination)",
+     "model": "zero order",
+     "params": "Finasteride release rate 8.92 (SEM 0.08) µg cm-2 h-1",
+     "src": "Table 2, Finasteride in combination; Results, In vitro drug release"
+    },
+    {
+     "label": "Aqueous control (combination)",
+     "is_control": true,
+     "model": "zero order",
+     "params": "Finasteride release rate 30 (SEM 0.48) µg cm-2 h-1",
+     "src": "Table 2, Finasteride in combination; Results, In vitro drug release"
+    },
+    {
+     "label": "TW ME (combination)",
+     "model": "zero order",
+     "params": "Silodosin release rate 11.63 (SEM 0.59) µg cm-2 h-1",
+     "src": "Table 3, Silodosin in combination; Results, In vitro drug release"
+    },
+    {
+     "label": "TW-Ethanol ME (combination)",
+     "model": "zero order",
+     "params": "Silodosin release rate 14.46 (SEM 0.45) µg cm-2 h-1",
+     "src": "Table 3, Silodosin in combination; Results, In vitro drug release"
+    },
+    {
+     "label": "TW-PG ME (combination)",
+     "model": "zero order",
+     "params": "Silodosin release rate 14.70 (SEM 0.50) µg cm-2 h-1",
+     "src": "Table 3, Silodosin in combination; Results, In vitro drug release"
+    },
+    {
+     "label": "Aqueous control (combination)",
+     "is_control": true,
+     "model": "zero order",
+     "params": "Silodosin release rate 96.47 (SEM 2.33) µg cm-2 h-1",
+     "src": "Table 3, Silodosin in combination; Results, In vitro drug release"
+    }
+   ],
+   "src": "Methods and Results, In vitro drug release; Fig. 6 caption; Tables 2–3"
+  }
+ ],
+ "permeation": [
+  {
+   "label": "TW ME (finasteride)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "finasteride flux",
+   "value": "4.18 (0.04)",
+   "sd": null,
+   "unit": "µg cm-2 h-1",
+   "src": "Table 2"
+  },
+  {
+   "label": "TW ME (finasteride)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "finasteride lag time",
+   "value": "2.25 (0.29)",
+   "sd": null,
+   "unit": "h",
+   "src": "Table 2"
+  },
+  {
+   "label": "TW-Ethanol ME (finasteride)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "finasteride flux",
+   "value": "6.36 (0.28)",
+   "sd": null,
+   "unit": "µg cm-2 h-1",
+   "src": "Table 2"
+  },
+  {
+   "label": "TW-Ethanol ME (finasteride)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "finasteride lag time",
+   "value": "1.23 (0.12)",
+   "sd": null,
+   "unit": "h",
+   "src": "Table 2"
+  },
+  {
+   "label": "TW-PG ME (finasteride)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "finasteride flux",
+   "value": "5.03 (0.21)",
+   "sd": null,
+   "unit": "µg cm-2 h-1",
+   "src": "Table 2"
+  },
+  {
+   "label": "TW-PG ME (finasteride)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "finasteride lag time",
+   "value": "1.86 (0.24)",
+   "sd": null,
+   "unit": "h",
+   "src": "Table 2"
+  },
+  {
+   "label": "TW ME (combination)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "finasteride flux",
+   "value": "3.10 (0.14)",
+   "sd": null,
+   "unit": "µg cm-2 h-1",
+   "src": "Table 2"
+  },
+  {
+   "label": "TW ME (combination)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "finasteride lag time",
+   "value": "2.55 (0.56)",
+   "sd": null,
+   "unit": "h",
+   "src": "Table 2"
+  },
+  {
+   "label": "TW-Ethanol ME (combination)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "finasteride flux",
+   "value": "4.64 (0.18)",
+   "sd": null,
+   "unit": "µg cm-2 h-1",
+   "src": "Table 2"
+  },
+  {
+   "label": "TW-Ethanol ME (combination)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "finasteride lag time",
+   "value": "1.24 (0.62)",
+   "sd": null,
+   "unit": "h",
+   "src": "Table 2"
+  },
+  {
+   "label": "TW-PG ME (combination)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "finasteride flux",
+   "value": "4.15 (0.39)",
+   "sd": null,
+   "unit": "µg cm-2 h-1",
+   "src": "Table 2"
+  },
+  {
+   "label": "TW-PG ME (combination)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "finasteride lag time",
+   "value": "2.02 (0.21)",
+   "sd": null,
+   "unit": "h",
+   "src": "Table 2"
+  },
+  {
+   "label": "TW ME (silodosin)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "silodosin flux",
+   "value": "13.21 (0.56)",
+   "sd": null,
+   "unit": "µg cm-2 h-1",
+   "src": "Table 3"
+  },
+  {
+   "label": "TW ME (silodosin)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "silodosin lag time",
+   "value": "5.63 (0.92)",
+   "sd": null,
+   "unit": "h",
+   "src": "Table 3"
+  },
+  {
+   "label": "TW-Ethanol ME (silodosin)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "silodosin flux",
+   "value": "17.93 (1.53)",
+   "sd": null,
+   "unit": "µg cm-2 h-1",
+   "src": "Table 3"
+  },
+  {
+   "label": "TW-Ethanol ME (silodosin)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "silodosin lag time",
+   "value": "1.69 (0.08)",
+   "sd": null,
+   "unit": "h",
+   "src": "Table 3"
+  },
+  {
+   "label": "TW-PG ME (silodosin)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "silodosin flux",
+   "value": "15.56 (0.33)",
+   "sd": null,
+   "unit": "µg cm-2 h-1",
+   "src": "Table 3"
+  },
+  {
+   "label": "TW-PG ME (silodosin)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "silodosin lag time",
+   "value": "1.70 (0.31)",
+   "sd": null,
+   "unit": "h",
+   "src": "Table 3"
+  },
+  {
+   "label": "TW ME (combination)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "silodosin flux",
+   "value": "10.26 (0.85)",
+   "sd": null,
+   "unit": "µg cm-2 h-1",
+   "src": "Table 3"
+  },
+  {
+   "label": "TW ME (combination)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "silodosin lag time",
+   "value": "4.39 (0.64)",
+   "sd": null,
+   "unit": "h",
+   "src": "Table 3"
+  },
+  {
+   "label": "TW-Ethanol ME (combination)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "silodosin flux",
+   "value": "14.39 (1.7)",
+   "sd": null,
+   "unit": "µg cm-2 h-1",
+   "src": "Table 3"
+  },
+  {
+   "label": "TW-Ethanol ME (combination)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "silodosin lag time",
+   "value": "2.44 (0.16)",
+   "sd": null,
+   "unit": "h",
+   "src": "Table 3"
+  },
+  {
+   "label": "TW-PG ME (combination)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "silodosin flux",
+   "value": "13.38 (0.12)",
+   "sd": null,
+   "unit": "µg cm-2 h-1",
+   "src": "Table 3"
+  },
+  {
+   "label": "TW-PG ME (combination)",
+   "membrane": "full thickness male albino rabbit inner ear skin",
+   "metric": "silodosin lag time",
+   "value": "2.59 (0.34)",
+   "sd": null,
+   "unit": "h",
+   "src": "Table 3"
+  }
+ ],
+ "invivo": [],
+ "digitize": [
+  "Fig. 6a–b: cumulative amount released versus time, finasteride and silodosin respectively; four curves per panel. Release time span unspecified in caption and release methods.",
+  "Fig. 7a–b: cumulative finasteride permeation alone and in combination, respectively; four curves per panel. Skin permeation methods report 24 h.",
+  "Fig. 8a–b: cumulative silodosin permeation alone and in combination, respectively; four curves per panel. Skin permeation methods report 24 h."
+ ],
+ "flags": [
+  "Table 1 lists vehicles. Label suffixes distinguish single-drug and combination compositions identified in Tables 2–3.",
+  "Results, Characterization of formulation: drug loading was unspecified for phase and viscosity measurements. Unsuffixed labels identify the corresponding vehicles.",
+  "Results, Pseudo-ternary phase diagram: the authors explicitly leave LC subtype unverified. Fig. 3 documents appearance; no structural spacing was reported.",
+  "Results, Characterization of formulation: isotropic denotes the reported clear microemulsion. Water-in-oil assignment used conductivity after adding 0.1% w/v sodium chloride.",
+  "Tables 2–3 place release rates under combination columns and leave single-drug columns blank. Fig. 6 caption does not specify loading configuration.",
+  "Results, In vitro drug release: narrative TW ME finasteride rate is 8.4 ± 0.76 µg cm-2 h-1; loading configuration and error type are unspecified.",
+  "Methods, In vitro drug release: 32 ± 1 °C refers to membrane surface temperature. The 40% (v/v) propylene glycol receptor provided sink conditions.",
+  "Tables 2–3: parenthesized values in permeation records are SEM. Standard deviations were not reported.",
+  "Table 2 aqueous finasteride control, alone/combination: flux 0.47(0.08)/0.53(0.06) µg cm-2 h-1; lag 2.19(0.65)/1.98(0.29) h. Parentheses indicate SEM.",
+  "Table 3 aqueous silodosin control, alone/combination: flux 1.23(0.16)/1.26(0.20) µg cm-2 h-1; lag 2.82(0.13)/2.66(0.54) h. Parentheses indicate SEM.",
+  "Methods and Figs. 6–8 describe the aqueous controls as saturated solutions or suspensions. Their concentrations were not given."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

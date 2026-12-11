@@ -1,0 +1,393 @@
+{
+ "task_id": "EVZZNWBL_fig1",
+ "image_size": [
+  910,
+  662
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "release",
+   "plot_bbox_px": [
+    125,
+    102,
+    873,
+    571
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 126
+     },
+     {
+      "value": 24,
+      "px": 197
+     },
+     {
+      "value": 48,
+      "px": 269
+     },
+     {
+      "value": 72,
+      "px": 341
+     },
+     {
+      "value": 96,
+      "px": 413
+     },
+     {
+      "value": 120,
+      "px": 485
+     },
+     {
+      "value": 144,
+      "px": 556
+     },
+     {
+      "value": 168,
+      "px": 628
+     },
+     {
+      "value": 192,
+      "px": 700
+     },
+     {
+      "value": 216,
+      "px": 772
+     },
+     {
+      "value": 240,
+      "px": 843
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Clonidine release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 571
+     },
+     {
+      "value": 20,
+      "px": 477
+     },
+     {
+      "value": 40,
+      "px": 383
+     },
+     {
+      "value": 60,
+      "px": 289
+     },
+     {
+      "value": 80,
+      "px": 196
+     },
+     {
+      "value": 100,
+      "px": 102
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "CUBIC REF",
+     "label": "CUBIC REF",
+     "style": "filled black circles, no connecting line (overlaid with solid black theoretical fit curve)",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        126,
+        571
+       ]
+      },
+      {
+       "x": 6,
+       "y": 25.1,
+       "y_err": 1.1,
+       "px": [
+        144,
+        453
+       ]
+      },
+      {
+       "x": 12,
+       "y": 33.2,
+       "y_err": 1.5,
+       "px": [
+        162,
+        415
+       ]
+      },
+      {
+       "x": 24,
+       "y": 44.5,
+       "y_err": 1.6,
+       "px": [
+        198,
+        362
+       ]
+      },
+      {
+       "x": 48,
+       "y": 59.5,
+       "y_err": 2.2,
+       "px": [
+        269,
+        292
+       ]
+      },
+      {
+       "x": 72,
+       "y": 70.8,
+       "y_err": 1.7,
+       "px": [
+        341,
+        239
+       ]
+      },
+      {
+       "x": 96,
+       "y": 76.1,
+       "y_err": 1.8,
+       "px": [
+        413,
+        214
+       ]
+      },
+      {
+       "x": 144,
+       "y": 84.9,
+       "y_err": 2.5,
+       "px": [
+        556,
+        173
+       ]
+      },
+      {
+       "x": 240,
+       "y": 87.7,
+       "y_err": 2.6,
+       "px": [
+        843,
+        160
+       ]
+      }
+     ],
+     "note": "At 0 h all three markers overlap at (0, 0). At 6 h and 48 h the circle partially overlaps adjacent markers and one error-bar cap is occluded inside neighbouring symbols."
+    },
+    {
+     "legend": "F2",
+     "label": "F2",
+     "style": "filled black squares, no connecting line (overlaid with solid black theoretical fit curve)",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        126,
+        571
+       ]
+      },
+      {
+       "x": 6,
+       "y": 23.2,
+       "y_err": 1.9,
+       "px": [
+        144,
+        462
+       ]
+      },
+      {
+       "x": 12,
+       "y": 29.4,
+       "y_err": 1.3,
+       "px": [
+        162,
+        433
+       ]
+      },
+      {
+       "x": 24,
+       "y": 39.6,
+       "y_err": 1.5,
+       "px": [
+        198,
+        385
+       ]
+      },
+      {
+       "x": 48,
+       "y": 60.5,
+       "y_err": 2.1,
+       "px": [
+        269,
+        287
+       ]
+      },
+      {
+       "x": 72,
+       "y": 74.6,
+       "y_err": 2.2,
+       "px": [
+        341,
+        221
+       ]
+      },
+      {
+       "x": 96,
+       "y": 82.7,
+       "y_err": 2.2,
+       "px": [
+        413,
+        183
+       ]
+      },
+      {
+       "x": 144,
+       "y": 90.0,
+       "y_err": 1.5,
+       "px": [
+        556,
+        149
+       ]
+      },
+      {
+       "x": 240,
+       "y": 92.6,
+       "y_err": 2.5,
+       "px": [
+        843,
+        137
+       ]
+      }
+     ],
+     "note": "At 0 h all three markers overlap; at 6, 12, 24, 48 and 144 h the square partially overlaps the F6 triangle."
+    },
+    {
+     "legend": "F6",
+     "label": "F6",
+     "style": "filled black upward triangles, no connecting line (overlaid with solid black theoretical fit curve)",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        126,
+        571
+       ]
+      },
+      {
+       "x": 6,
+       "y": 23.8,
+       "y_err": 2.5,
+       "px": [
+        144,
+        459
+       ]
+      },
+      {
+       "x": 12,
+       "y": 29.8,
+       "y_err": 1.3,
+       "px": [
+        162,
+        431
+       ]
+      },
+      {
+       "x": 24,
+       "y": 40.9,
+       "y_err": 2.1,
+       "px": [
+        198,
+        379
+       ]
+      },
+      {
+       "x": 48,
+       "y": 61.0,
+       "y_err": 5.7,
+       "px": [
+        269,
+        285
+       ]
+      },
+      {
+       "x": 72,
+       "y": 72.3,
+       "y_err": 7.3,
+       "px": [
+        341,
+        232
+       ]
+      },
+      {
+       "x": 96,
+       "y": 79.1,
+       "y_err": 4.9,
+       "px": [
+        413,
+        200
+       ]
+      },
+      {
+       "x": 144,
+       "y": 89.8,
+       "y_err": 3.9,
+       "px": [
+        556,
+        150
+       ]
+      },
+      {
+       "x": 240,
+       "y": 91.5,
+       "y_err": 4.1,
+       "px": [
+        843,
+        142
+       ]
+      }
+     ],
+     "note": "Triangle markers are partially occluded behind F2/CUBIC REF markers at 0, 6, 12, 24, 48 and 144 h; positions and error bars are read from visible edges and symmetric error-bar caps."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Single-panel release plot with three experimental formulation series (CUBIC REF, F2, F6) and three solid black smooth curves corresponding to the 'Theory' legend entry (theoretical model fits for each formulation rather than a separate experimental formulation series). Markers partially overlap at early time points (0, 6, 12, 24, 48 h) and 144 h."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "EVZZNWBL_fig1.png",
+  "size": [
+   910,
+   662
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

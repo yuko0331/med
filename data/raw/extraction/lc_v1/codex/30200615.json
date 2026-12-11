@@ -1,0 +1,548 @@
+{
+ "pmid": "30200615",
+ "pmcid": "PMC6225298",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "An injectable precursor forms a bulk Pn3m cubic gel in excess water and sustains local minocycline hydrochloride release."
+ },
+ "system": "Phytantriol (PT), propylene glycol (PG) and water",
+ "route": {
+  "intended": "intra-periodontal pocket",
+  "in_vivo": "intra-periodontal pocket in rats"
+ },
+ "drugs": [
+  {
+   "name": "minocycline",
+   "salt_form": "hydrochloride",
+   "loading_raw": "10 mg/g, 15 mg/g and 20 mg/g",
+   "src": "Table 1; Section 2.3 text"
+  }
+ ],
+ "comp_unit": "% by weight of the PT/PG/water vehicle",
+ "formulations": [
+  {
+   "label": "F1",
+   "comp": {
+    "PT": 72,
+    "PG": 18,
+    "water": 10
+   },
+   "extra": {
+    "MH": "10 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.22. Drug precipitation occurred at elevated loading.",
+   "src": "Tables 1 and 2; Section 2.3 text"
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "PT": 63,
+    "PG": 27,
+    "water": 10
+   },
+   "extra": {
+    "MH": "10 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.17.",
+   "src": "Tables 1 and 2"
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "PT": 54,
+    "PG": 36,
+    "water": 10
+   },
+   "extra": {
+    "MH": "10 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.11.",
+   "src": "Tables 1 and 2"
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "PT": 48,
+    "PG": 32,
+    "water": 20
+   },
+   "extra": {
+    "MH": "10 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.25.",
+   "src": "Tables 1 and 2"
+  },
+  {
+   "label": "F2_15mg/g",
+   "comp": {
+    "PT": 63,
+    "PG": 27,
+    "water": 10
+   },
+   "extra": {
+    "MH": "15 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "F2 loading variant.",
+   "src": "Table 1; Section 2.3 text"
+  },
+  {
+   "label": "F2_20mg/g",
+   "comp": {
+    "PT": 63,
+    "PG": 27,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Selected optimal formulation.",
+   "src": "Abstract; Table 1; Section 2.3 text"
+  },
+  {
+   "label": "F2_blank",
+   "comp": {
+    "PT": 63,
+    "PG": 27,
+    "water": 10
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank SAXS comparator assigned the optimal F2 vehicle composition.",
+   "src": "Table 1; Section 2.4 text; Fig 6 caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F2_blank",
+   "state": "gel obtained in excess water",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Sections 2.4 and 3.3.2; Fig 6 caption"
+  },
+  {
+   "label": "F2_20mg/g",
+   "state": "gel obtained in excess water",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Sections 2.4 and 3.3.2; Fig 6 caption"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "PT/PG/water pseudo-ternary diagram from visual observation and PLM: isotropic solution, emulsion, emulsion plus lamellar, lamellar, lamellar plus cubic, and cubic.",
+   "src": "Section 2.1 text; Fig 2 caption"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": null,
+   "cond": "Room temperature, modified plastic pipette tip, inner diameter about 0.5 mm.",
+   "src": "Table 2; Section 3.4.1"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": null,
+   "cond": "Room temperature, modified plastic pipette tip, inner diameter about 0.5 mm.",
+   "src": "Table 2; Section 3.4.1"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": null,
+   "cond": "Room temperature, modified plastic pipette tip, inner diameter about 0.5 mm.",
+   "src": "Table 2; Section 3.4.1"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": null,
+   "cond": "Room temperature, modified plastic pipette tip, inner diameter about 0.5 mm.",
+   "src": "Table 2; Section 3.4.1"
+  },
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 4.4,
+   "sd": 0.09,
+   "unit": "s",
+   "cond": "0.1 g precursor, excess water, 37.0 ± 0.5 °C, 30 rpm until stirring stopped.",
+   "src": "Table 2; Sections 3.4.2–3.4.3"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 6.97,
+   "sd": 0.1,
+   "unit": "s",
+   "cond": "0.1 g precursor, excess water, 37.0 ± 0.5 °C, 30 rpm until stirring stopped.",
+   "src": "Tables 1 and 2; Sections 3.4.2–3.4.3"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 11.7,
+   "sd": 0.14,
+   "unit": "s",
+   "cond": "0.1 g precursor, excess water, 37.0 ± 0.5 °C, 30 rpm until stirring stopped.",
+   "src": "Table 2; Sections 3.4.2–3.4.3"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 7.09,
+   "sd": 0.2,
+   "unit": "s",
+   "cond": "0.1 g precursor, excess water, 37.0 ± 0.5 °C, 30 rpm until stirring stopped.",
+   "src": "Table 2; Sections 3.4.2–3.4.3"
+  },
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "other",
+   "value": 38.12,
+   "sd": 0.17,
+   "unit": "µL",
+   "cond": "Minimum water for gelation of 0.1 g precursor at 37.0 ± 0.5 °C and 30 rpm; 10 μL added every 1 min.",
+   "src": "Table 2; Section 3.4.2"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "other",
+   "value": 60.09,
+   "sd": 0.09,
+   "unit": "µL",
+   "cond": "Minimum water for gelation of 0.1 g precursor at 37.0 ± 0.5 °C and 30 rpm; 10 μL added every 1 min.",
+   "src": "Table 2; Section 3.4.2"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "other",
+   "value": 74.83,
+   "sd": 0.22,
+   "unit": "µL",
+   "cond": "Minimum water for gelation of 0.1 g precursor at 37.0 ± 0.5 °C and 30 rpm; 10 μL added every 1 min.",
+   "src": "Table 2; Section 3.4.2"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "other",
+   "value": "65.5 3",
+   "sd": 0.12,
+   "unit": "µL",
+   "cond": "Minimum water for gelation of 0.1 g precursor at 37.0 ± 0.5 °C and 30 rpm; 10 μL added every 1 min.",
+   "src": "Table 2; Section 3.4.2"
+  },
+  {
+   "label": "F2_20mg/g",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": null,
+   "cond": "Optimal formulation.",
+   "src": "Abstract"
+  },
+  {
+   "label": "F2_20mg/g",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 6.97,
+   "sd": 0.1,
+   "unit": "s",
+   "cond": "Optimal formulation in excess water; loading attribution differs between abstract and Tables 1–2.",
+   "src": "Abstract"
+  },
+  {
+   "label": "F2_20mg/g",
+   "sample": "precursor",
+   "test": "other",
+   "value": "Newtonian flow",
+   "sd": null,
+   "unit": null,
+   "cond": "Shear stress linear with shear rate; flow sweep at 1–200 s−1 and 25 ± 0.1 °C.",
+   "src": "Sections 2.4 and 3.3.3"
+  },
+  {
+   "label": "F2_20mg/g",
+   "sample": "precursor",
+   "test": "other",
+   "value": "G″ > G′",
+   "sd": null,
+   "unit": null,
+   "cond": "Frequency sweep, 0.01–100 rad·s−1 at 25 ± 0.1 °C.",
+   "src": "Sections 2.4 and 3.3.3; Fig 7a caption"
+  },
+  {
+   "label": "F2_20mg/g",
+   "sample": "gel",
+   "test": "other",
+   "value": "G″ > G′ at low frequency; G′ > G″ at high frequency",
+   "sd": null,
+   "unit": null,
+   "cond": "Excess water, frequency sweep, 0.01–100 rad·s−1 at 37 ± 0.1 °C.",
+   "src": "Sections 2.4 and 3.3.3; Fig 7b caption"
+  }
+ ],
+ "release": [
+  {
+   "test": "PT/PG ratio and water content at 10 mg/g MH",
+   "labels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "0.5 g in a 6 cm dialysis bag; MWCO 14,000 Da",
+   "medium": "PBS (PH 7.2–7.4) with sodium azide (0.02% w/w)",
+   "medium_ph": null,
+   "volume_ml": 6,
+   "temp_c": 37.0,
+   "agitation": "horizontal shaker, 60 rpm",
+   "replacement": "All medium withdrawn and immediately replaced with 6 ml fresh medium each time.",
+   "duration_raw": "240 h (protocol)",
+   "sampling_raw": "0.5, 1, 2, 4, 6, 8, 12, 24, 48, 72, 96, 120, 144, 168, 192, 216 and 240 h",
+   "figure": "Fig 3a–b",
+   "points": [
+    {
+     "label": "F1",
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 50.0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.3 text, F1–F3"
+    },
+    {
+     "label": "F2",
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 50.0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.3 text, F1–F3"
+    },
+    {
+     "label": "F3",
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 50.0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.3 text, F1–F3"
+    },
+    {
+     "label": "F1",
+     "t_raw": 96,
+     "t_unit": "h",
+     "op": ">",
+     "pct": 95,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.3 text, F1–F3"
+    },
+    {
+     "label": "F2",
+     "t_raw": 96,
+     "t_unit": "h",
+     "op": ">",
+     "pct": 95,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.3 text, F1–F3"
+    },
+    {
+     "label": "F3",
+     "t_raw": 96,
+     "t_unit": "h",
+     "op": ">",
+     "pct": 95,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.3 text, F1–F3"
+    }
+   ],
+   "kinetics": [],
+   "src": "Sections 2.3, 3.1 and 3.5; Fig 3 caption"
+  },
+  {
+   "test": "Effect of MH loading in F2",
+   "labels": [
+    "F2",
+    "F2_15mg/g",
+    "F2_20mg/g"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "0.5 g in a 6 cm dialysis bag; MWCO 14,000 Da",
+   "medium": "PBS (PH 7.2–7.4) with sodium azide (0.02% w/w)",
+   "medium_ph": null,
+   "volume_ml": 6,
+   "temp_c": 37.0,
+   "agitation": "horizontal shaker, 60 rpm",
+   "replacement": "All medium withdrawn and immediately replaced with 6 ml fresh medium each time.",
+   "duration_raw": "240 h (protocol)",
+   "sampling_raw": "0.5, 1, 2, 4, 6, 8, 12, 24, 48, 72, 96, 120, 144, 168, 192, 216 and 240 h",
+   "figure": "Fig 4",
+   "points": [],
+   "kinetics": [],
+   "src": "Sections 2.3, 3.1 and 3.5; Fig 4 caption"
+  },
+  {
+   "test": "Optimal formulation versus marketed control",
+   "labels": [
+    "F2_20mg/g",
+    "Periocline®"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "0.5 g in a 6 cm dialysis bag; MWCO 14,000 Da",
+   "medium": "PBS (PH 7.2–7.4) with sodium azide (0.02% w/w)",
+   "medium_ph": null,
+   "volume_ml": 6,
+   "temp_c": 37.0,
+   "agitation": "horizontal shaker, 60 rpm",
+   "replacement": "All medium withdrawn and immediately replaced with 6 ml fresh medium each time.",
+   "duration_raw": "240 h (protocol); 4 days sustained release for cubic formulation",
+   "sampling_raw": "0.5, 1, 2, 4, 6, 8, 12, 24, 48, 72, 96, 120, 144, 168, 192, 216 and 240 h",
+   "figure": "Fig 5",
+   "points": [
+    {
+     "label": "F2_20mg/g",
+     "t_raw": null,
+     "t_unit": null,
+     "op": ">",
+     "pct": 90,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.3 text, Fig 5 comparison"
+    },
+    {
+     "label": "Periocline®",
+     "is_control": true,
+     "t_raw": null,
+     "t_unit": null,
+     "op": "≈",
+     "pct": 70,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.3 text, Fig 5 comparison"
+    }
+   ],
+   "kinetics": [],
+   "src": "Sections 2.3, 3.1 and 3.5; Fig 5 caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "F2_20mg/g",
+   "is_control": false,
+   "species": "SPF rats",
+   "route": "intra-periodontal pocket",
+   "dose_raw": null,
+   "sampling_raw": "GI, PD and ABL measured every week for 4 weeks",
+   "metrics": [],
+   "note": "Dosed once a week. GI, PD and ABL decreased versus model (p < 0.01). Periodontal histology improved.",
+   "src": "Sections 2.3, 2.5 and 3.6; Figs 9 and 10"
+  },
+  {
+   "label": "Periocline®",
+   "is_control": true,
+   "species": "SPF rats",
+   "route": "intra-periodontal pocket",
+   "dose_raw": null,
+   "sampling_raw": "GI, PD and ABL measured every week for 4 weeks",
+   "metrics": [],
+   "note": "20 mg/g MH positive control, dosed once a week. GI, PD and ABL decreased versus model (p < 0.01).",
+   "src": "Sections 1, 2.5 and 3.6; Figs 9 and 10"
+  },
+  {
+   "label": "model group",
+   "is_control": true,
+   "species": "SPF rats",
+   "route": null,
+   "dose_raw": null,
+   "sampling_raw": "GI, PD and ABL measured every week for 4 weeks",
+   "metrics": [],
+   "note": "Silk ligation and high-sugar feeding for 10 weeks. GI, PD and ABL exceeded normal controls (p < 0.01).",
+   "src": "Sections 2.5 and 3.6; Figs 8–10"
+  },
+  {
+   "label": "normal group",
+   "is_control": true,
+   "species": "SPF rats",
+   "route": null,
+   "dose_raw": null,
+   "sampling_raw": "GI, PD and ABL measured every week for 4 weeks",
+   "metrics": [],
+   "note": "Healthy reference group with intact gingival epithelium and no alveolar crest resorption.",
+   "src": "Sections 2.5 and 3.6; Figs 8–10"
+  }
+ ],
+ "digitize": [
+  "Fig 3a: three 10 mg/g curves (F1–F3); Fig 3b: two (F3–F4). Insets cover 12 h; text reports 96 h; full axes unspecified.",
+  "Fig 4: three F2 release curves at 10, 15 and 20 mg/g. Inset covers 12 h; protocol samples through 240 h; plotted endpoint unspecified.",
+  "Fig 5: two release curves, F2_20mg/g and Periocline®. Inset covers 12 h; protocol samples through 240 h; plotted endpoint unspecified.",
+  "Fig 7a–b: two modulus curves per panel, G′ and G″, for precursor and hydrated gel over 0.01–100 rad·s−1.",
+  "Fig 9A–C: GI, PD and ABL for four groups after 4 weeks; mean ± SD, n = 5."
+ ],
+ "flags": [
+  "Tables 1–2 associate F2 gelation time with 10 mg/g. The abstract repeats it for optimal 20 mg/g F2; independent determinations are unclear.",
+  "Section 2.4 describes optimal F2. Its vehicle composition is inferred for the blank SAXS comparator; Fig 7 does not independently specify MH loading.",
+  "Table 2 prints F4 Vmin as '65.5 3 ± 0.12' µL. The malformed mean is preserved.",
+  "Section 3.1 reports MWCO as 14,000 Da. Section 3.5 gives a pH range and release temperature of 37.0 ± 0.5 °C.",
+  "Fig 3 caption reports n = 4, whereas Section 3.5 specifies triplicate release testing. Figs 4 and 5 report n = 3.",
+  "Section 2.3 describes complete F3/F4 release after 96 h without a numeric percentage for F4.",
+  "Section 2.3 reports 4 days of sustained cubic release but gives no explicit sampling time for the Fig 5 cumulative percentages.",
+  "Section 2.1 describes isotropic and lamellar precursor selection without assigning individual F1–F4 precursor phases.",
+  "Section 3.6 reports five rats per group and weekly administration; the administered mass per pocket is unspecified."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

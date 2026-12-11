@@ -1,0 +1,811 @@
+{
+ "task_id": "30813650_fig1",
+ "image_size": [
+  667,
+  538
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "release",
+   "plot_bbox_px": [
+    90,
+    19,
+    648,
+    452
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 90
+     },
+     {
+      "value": 1,
+      "px": 136
+     },
+     {
+      "value": 2,
+      "px": 182
+     },
+     {
+      "value": 3,
+      "px": 229
+     },
+     {
+      "value": 4,
+      "px": 275
+     },
+     {
+      "value": 5,
+      "px": 321
+     },
+     {
+      "value": 6,
+      "px": 367
+     },
+     {
+      "value": 7,
+      "px": 414
+     },
+     {
+      "value": 20,
+      "px": 432
+     },
+     {
+      "value": 21,
+      "px": 486
+     },
+     {
+      "value": 22,
+      "px": 540
+     },
+     {
+      "value": 23,
+      "px": 594
+     },
+     {
+      "value": 24,
+      "px": 648
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 452
+     },
+     {
+      "value": 20,
+      "px": 380
+     },
+     {
+      "value": 40,
+      "px": 308
+     },
+     {
+      "value": 60,
+      "px": 236
+     },
+     {
+      "value": 80,
+      "px": 163
+     },
+     {
+      "value": 100,
+      "px": 91
+     },
+     {
+      "value": 120,
+      "px": 19
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "Formulation 1",
+     "label": "1 + FL",
+     "style": "filled black circles, dash-dot-dot black line (appears as dash-dot in short legend sample)",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        90,
+        452
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 16.5,
+       "y_err": 3.0,
+       "px": [
+        113,
+        392
+       ]
+      },
+      {
+       "x": 1,
+       "y": 33.3,
+       "y_err": 2.8,
+       "px": [
+        136,
+        332
+       ]
+      },
+      {
+       "x": 2,
+       "y": 66.7,
+       "y_err": 2.5,
+       "px": [
+        182,
+        212
+       ]
+      },
+      {
+       "x": 3,
+       "y": 83.2,
+       "y_err": 2.5,
+       "px": [
+        229,
+        152
+       ]
+      },
+      {
+       "x": 4,
+       "y": 100.0,
+       "y_err": 2.9,
+       "px": [
+        275,
+        91
+       ]
+      },
+      {
+       "x": 5,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        321,
+        91
+       ]
+      },
+      {
+       "x": 6,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        367,
+        91
+       ]
+      },
+      {
+       "x": 7,
+       "y": 100.0,
+       "y_err": 2.2,
+       "px": [
+        414,
+        91
+       ]
+      },
+      {
+       "x": 20,
+       "y": 100.0,
+       "y_err": 1.9,
+       "px": [
+        432,
+        91
+       ]
+      },
+      {
+       "x": 21,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        486,
+        91
+       ]
+      },
+      {
+       "x": 22,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        540,
+        91
+       ]
+      },
+      {
+       "x": 23,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        594,
+        91
+       ]
+      },
+      {
+       "x": 24,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        648,
+        91
+       ]
+      }
+     ],
+     "note": "Marker and error bar overlap with Formulation 5 at t=2 h, with Formulation 3 at t=4 h (outer error bar caps at y_px=81 and 102 read here), and with all formulations at t=0 h and t=5-24 h (outer merged error bar half-length reported for t>=5 h)."
+    },
+    {
+     "legend": "Formulation 2",
+     "label": "2 + FL",
+     "style": "filled black squares, dotted black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        90,
+        452
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 42.8,
+       "y_err": 1.9,
+       "px": [
+        113,
+        298
+       ]
+      },
+      {
+       "x": 1,
+       "y": 42.8,
+       "y_err": 2.0,
+       "px": [
+        136,
+        298
+       ]
+      },
+      {
+       "x": 2,
+       "y": 42.8,
+       "y_err": 2.1,
+       "px": [
+        182,
+        298
+       ]
+      },
+      {
+       "x": 3,
+       "y": 57.0,
+       "y_err": 2.1,
+       "px": [
+        229,
+        246
+       ]
+      },
+      {
+       "x": 4,
+       "y": 71.4,
+       "y_err": 1.8,
+       "px": [
+        275,
+        194
+       ]
+      },
+      {
+       "x": 5,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        321,
+        91
+       ]
+      },
+      {
+       "x": 6,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        367,
+        91
+       ]
+      },
+      {
+       "x": 7,
+       "y": 100.0,
+       "y_err": 2.2,
+       "px": [
+        414,
+        91
+       ]
+      },
+      {
+       "x": 20,
+       "y": 100.0,
+       "y_err": 1.9,
+       "px": [
+        432,
+        91
+       ]
+      },
+      {
+       "x": 21,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        486,
+        91
+       ]
+      },
+      {
+       "x": 22,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        540,
+        91
+       ]
+      },
+      {
+       "x": 23,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        594,
+        91
+       ]
+      },
+      {
+       "x": 24,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        648,
+        91
+       ]
+      }
+     ],
+     "note": "Marker and error bar merge with Formulation 3 at t=1 h and with all formulations at t=0 h and t=5-24 h (outer merged error bar half-length reported for t>=5 h)."
+    },
+    {
+     "legend": "Formulation 3",
+     "label": "3 + FL",
+     "style": "filled black upward triangles, dotted black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        90,
+        452
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 14.2,
+       "y_err": 1.9,
+       "px": [
+        113,
+        401
+       ]
+      },
+      {
+       "x": 1,
+       "y": 42.8,
+       "y_err": 2.0,
+       "px": [
+        136,
+        298
+       ]
+      },
+      {
+       "x": 2,
+       "y": 72.9,
+       "y_err": 1.9,
+       "px": [
+        182,
+        189
+       ]
+      },
+      {
+       "x": 3,
+       "y": 85.4,
+       "y_err": 2.1,
+       "px": [
+        229,
+        144
+       ]
+      },
+      {
+       "x": 4,
+       "y": 100.0,
+       "y_err": 1.9,
+       "px": [
+        275,
+        91
+       ]
+      },
+      {
+       "x": 5,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        321,
+        91
+       ]
+      },
+      {
+       "x": 6,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        367,
+        91
+       ]
+      },
+      {
+       "x": 7,
+       "y": 100.0,
+       "y_err": 2.2,
+       "px": [
+        414,
+        91
+       ]
+      },
+      {
+       "x": 20,
+       "y": 100.0,
+       "y_err": 1.9,
+       "px": [
+        432,
+        91
+       ]
+      },
+      {
+       "x": 21,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        486,
+        91
+       ]
+      },
+      {
+       "x": 22,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        540,
+        91
+       ]
+      },
+      {
+       "x": 23,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        594,
+        91
+       ]
+      },
+      {
+       "x": 24,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        648,
+        91
+       ]
+      }
+     ],
+     "note": "Upper error bar cap at t=0.5 h overlaps Formulation 1 marker; marker and error bar merge with Formulation 2 at t=1 h, sit tightly between Formulations 4 and 1 at t=3 h, merge with Formulation 1 at t=4 h (inner error bar caps at y_px=84.5 and 98 read here), and merge with all formulations at t=0 h and t=5-24 h."
+    },
+    {
+     "legend": "Formulation 4",
+     "label": "4 + FL",
+     "style": "filled black downward triangles, dash-dot black line (appears as dashed in short legend sample because the dot is covered by the symbol)",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        90,
+        452
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 25.0,
+       "y_err": 1.9,
+       "px": [
+        113,
+        362
+       ]
+      },
+      {
+       "x": 1,
+       "y": 50.0,
+       "y_err": 2.1,
+       "px": [
+        136,
+        272
+       ]
+      },
+      {
+       "x": 2,
+       "y": 75.3,
+       "y_err": 1.8,
+       "px": [
+        182,
+        180
+       ]
+      },
+      {
+       "x": 3,
+       "y": 87.7,
+       "y_err": 1.8,
+       "px": [
+        229,
+        136
+       ]
+      },
+      {
+       "x": 4,
+       "y": 87.6,
+       "y_err": 1.9,
+       "px": [
+        275,
+        136
+       ]
+      },
+      {
+       "x": 5,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        321,
+        91
+       ]
+      },
+      {
+       "x": 6,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        367,
+        91
+       ]
+      },
+      {
+       "x": 7,
+       "y": 100.0,
+       "y_err": 2.2,
+       "px": [
+        414,
+        91
+       ]
+      },
+      {
+       "x": 20,
+       "y": 100.0,
+       "y_err": 1.9,
+       "px": [
+        432,
+        91
+       ]
+      },
+      {
+       "x": 21,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        486,
+        91
+       ]
+      },
+      {
+       "x": 22,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        540,
+        91
+       ]
+      },
+      {
+       "x": 23,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        594,
+        91
+       ]
+      },
+      {
+       "x": 24,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        648,
+        91
+       ]
+      }
+     ],
+     "note": "Marker and error bar merge with Formulation 5 at t=1 h and with all formulations at t=0 h and t=5-24 h (outer merged error bar half-length reported for t>=5 h)."
+    },
+    {
+     "legend": "Formulation 5",
+     "label": "5 + FL",
+     "style": "filled black diamonds, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        90,
+        452
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 33.3,
+       "y_err": 1.9,
+       "px": [
+        113,
+        332
+       ]
+      },
+      {
+       "x": 1,
+       "y": 50.0,
+       "y_err": 2.1,
+       "px": [
+        136,
+        272
+       ]
+      },
+      {
+       "x": 2,
+       "y": 66.6,
+       "y_err": 2.1,
+       "px": [
+        182,
+        212
+       ]
+      },
+      {
+       "x": 3,
+       "y": 66.6,
+       "y_err": 2.1,
+       "px": [
+        229,
+        212
+       ]
+      },
+      {
+       "x": 4,
+       "y": 83.3,
+       "y_err": 2.0,
+       "px": [
+        275,
+        152
+       ]
+      },
+      {
+       "x": 5,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        321,
+        91
+       ]
+      },
+      {
+       "x": 6,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        367,
+        91
+       ]
+      },
+      {
+       "x": 7,
+       "y": 100.0,
+       "y_err": 2.2,
+       "px": [
+        414,
+        91
+       ]
+      },
+      {
+       "x": 20,
+       "y": 100.0,
+       "y_err": 1.9,
+       "px": [
+        432,
+        91
+       ]
+      },
+      {
+       "x": 21,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        486,
+        91
+       ]
+      },
+      {
+       "x": 22,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        540,
+        91
+       ]
+      },
+      {
+       "x": 23,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        594,
+        91
+       ]
+      },
+      {
+       "x": 24,
+       "y": 100.0,
+       "y_err": 2.1,
+       "px": [
+        648,
+        91
+       ]
+      }
+     ],
+     "note": "Marker and error bar merge with Formulation 4 at t=1 h, with Formulation 1 at t=2 h (inner top cap at y_px=204 read here, matching t=3 h), and with all formulations at t=0 h and t=5-24 h (outer merged error bar half-length reported for t>=5 h)."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "The x-axis has a break between 7 h (px=414) and 20 h (px=432): 0-7 h is linear at ~46.25 px/h (with minor ticks every 0.25 h, including the 0.5 h data points at px=113) and 20-24 h is linear at 54.0 px/h. As noted in the caption, several markers, lines, and error bars overlap across formulations (particularly at t=0 h, t=1 h, t=2 h, t=4 h at 100%, and all points at t=5-24 h at 100%)."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "broken_x_axis",
+  "overlapping_markers"
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "materials-12-00693-g001.jpg",
+  "size": [
+   667,
+   538
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

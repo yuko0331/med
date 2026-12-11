@@ -1,0 +1,737 @@
+{
+ "pmid": "34748809",
+ "pmcid": null,
+ "doi": "10.1016/j.ijpharm.2021.121275",
+ "year": 2022,
+ "journal": "International Journal of Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable lipid precursors form bulk hexagonal gels on hydration and sustain naltrexone release."
+ },
+ "system": "Soy phosphatidylcholine (SPC) with glycerol dioleate (GDO) or sorbitan monooleate (SMO) and N-methyl-2-pyrrolidone (NMP)",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": "Subcutaneous dorsal injection for LLC formulations; intramuscular right gluteus maximus injection for Vivitrol®."
+ },
+ "drugs": [
+  {
+   "name": "naltrexone",
+   "salt_form": "free base",
+   "loading_raw": "200 mg NTX dissolved in 200 mg NMP per LLC batch",
+   "src": "Sections 2.2 and 3.1"
+  }
+ ],
+ "comp_unit": "mg per batch",
+ "formulations": [
+  {
+   "label": "LLC-GDO",
+   "comp": {
+    "SPC": 500,
+    "GDO": 500,
+    "NMP": 200
+   },
+   "extra": {
+    "NTX": "200 mg"
+   },
+   "drug_loaded": true,
+   "note": "Group III in vivo.",
+   "src": "Sections 2.1, 2.2 and 2.5"
+  },
+  {
+   "label": "LLC-SMO",
+   "comp": {
+    "SPC": 500,
+    "SMO": 500,
+    "NMP": 200
+   },
+   "extra": {
+    "NTX": "200 mg"
+   },
+   "drug_loaded": true,
+   "note": "Group V in vivo.",
+   "src": "Sections 2.1, 2.2 and 2.5"
+  },
+  {
+   "label": "LLC-GDO without NTX",
+   "comp": {
+    "SPC": 500,
+    "GDO": 500
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Group IV. Lipid amounts are from the LLC-GDO vehicle recipe. Blank-specific NMP amount was not reported.",
+   "src": "Sections 2.2, 2.4 and 2.5; Table 4"
+  },
+  {
+   "label": "LLC-SMO without NTX",
+   "comp": {
+    "SPC": 500,
+    "SMO": 500
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Group VI. Lipid amounts are from the LLC-SMO vehicle recipe. Blank-specific NMP amount was not reported.",
+   "src": "Sections 2.2, 2.4 and 2.5; Table 4"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LLC-GDO",
+   "state": "15 μL spread on glass, immersed in double-distilled water for 10 min",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cross-polarized light microscopy",
+   "src": "Sections 2.3 and 3.1; Fig 3"
+  },
+  {
+   "label": "LLC-SMO",
+   "state": "15 μL spread on glass, immersed in double-distilled water for 10 min",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cross-polarized light microscopy",
+   "src": "Sections 2.3 and 3.1; Fig 3"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "LLC-GDO",
+   "sample": "precursor",
+   "test": "injection_force",
+   "value": 15.34,
+   "sd": null,
+   "unit": "N",
+   "cond": "Maximum force during syringe extrusion at 20 mm/min, triplicate.",
+   "src": "Table 1; Section 2.3"
+  },
+  {
+   "label": "LLC-SMO",
+   "sample": "precursor",
+   "test": "injection_force",
+   "value": 13.17,
+   "sd": null,
+   "unit": "N",
+   "cond": "Maximum force during syringe extrusion at 20 mm/min, triplicate.",
+   "src": "Table 1; Section 2.3"
+  },
+  {
+   "label": "LLC-GDO",
+   "sample": "precursor",
+   "test": "other",
+   "value": 10.53,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "Yield point during syringe extrusion at 20 mm/min.",
+   "src": "Table 1; Section 2.3"
+  },
+  {
+   "label": "LLC-SMO",
+   "sample": "precursor",
+   "test": "other",
+   "value": 10.06,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "Yield point during syringe extrusion at 20 mm/min.",
+   "src": "Table 1; Section 2.3"
+  },
+  {
+   "label": "LLC-GDO",
+   "sample": "precursor",
+   "test": "other",
+   "value": 74.8,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "Elastic modulus during syringe extrusion at 20 mm/min.",
+   "src": "Table 1; Section 2.3"
+  },
+  {
+   "label": "LLC-SMO",
+   "sample": "precursor",
+   "test": "other",
+   "value": 77.2,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "Elastic modulus during syringe extrusion at 20 mm/min.",
+   "src": "Table 1; Section 2.3"
+  },
+  {
+   "label": "LLC-GDO",
+   "sample": "gel",
+   "test": "other",
+   "value": 31.48,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "Yield point after adding 100 μL precursor to 5 mL PBS at pH 7 and 25 °C.",
+   "src": "Table 1; Section 2.3"
+  },
+  {
+   "label": "LLC-SMO",
+   "sample": "gel",
+   "test": "other",
+   "value": 29.73,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "Yield point after adding 100 μL precursor to 5 mL PBS at pH 7 and 25 °C.",
+   "src": "Table 1; Section 2.3"
+  },
+  {
+   "label": "LLC-GDO",
+   "sample": "gel",
+   "test": "other",
+   "value": 102.3,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "Elastic modulus after adding 100 μL precursor to 5 mL PBS at pH 7 and 25 °C.",
+   "src": "Table 1; Section 2.3"
+  },
+  {
+   "label": "LLC-SMO",
+   "sample": "gel",
+   "test": "other",
+   "value": 108.5,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "Elastic modulus after adding 100 μL precursor to 5 mL PBS at pH 7 and 25 °C.",
+   "src": "Table 1; Section 2.3"
+  },
+  {
+   "label": "LLC-GDO",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "immediately",
+   "sd": null,
+   "unit": null,
+   "cond": "On contact with PBS containing 2% Tween 80 (w/w %) at pH 7.4 and 37 °C.",
+   "src": "Section 3.1; Fig 2"
+  },
+  {
+   "label": "LLC-SMO",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "immediately",
+   "sd": null,
+   "unit": null,
+   "cond": "On contact with PBS containing 2% Tween 80 (w/w %) at pH 7.4 and 37 °C.",
+   "src": "Section 3.1; Fig 2"
+  }
+ ],
+ "release": [
+  {
+   "test": "Cumulative in vitro NTX release",
+   "labels": [
+    "LLC-GDO",
+    "LLC-SMO",
+    "Vivitrol®"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 12,
+   "sample": "Each formulation contained 100 mg of NTX and was injected into a dialysis bag through a 20-gauge needle.",
+   "medium": "75 μL PBS containing Tween 80 (2% w/w)",
+   "medium_ph": 7.4,
+   "volume_ml": null,
+   "temp_c": 37,
+   "agitation": "shaking water bath at 100 RPM",
+   "replacement": "2 mL of release medium exchanged for fresh medium at each sampling time",
+   "duration_raw": "35 days",
+   "sampling_raw": "2, 4, 6, 8, 12, 18, 24, 32, 36 h; 2, 3, 4, 5, 7, 10, 14, 17, 21, 24, 28, 30, 32, 35 days",
+   "figure": "Fig 4A",
+   "points": [
+    {
+     "label": "LLC-GDO",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 8.33,
+     "pct_hi": null,
+     "sd": 0.88,
+     "src": "Table 2"
+    },
+    {
+     "label": "LLC-GDO",
+     "t_raw": 14,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 50.71,
+     "pct_hi": null,
+     "sd": 3.23,
+     "src": "Table 2"
+    },
+    {
+     "label": "LLC-SMO",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 5.58,
+     "pct_hi": null,
+     "sd": 0.27,
+     "src": "Table 2"
+    },
+    {
+     "label": "LLC-SMO",
+     "t_raw": 14,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 40.08,
+     "pct_hi": null,
+     "sd": 3.29,
+     "src": "Table 2"
+    },
+    {
+     "label": "Vivitrol®",
+     "is_control": true,
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 4.21,
+     "pct_hi": null,
+     "sd": 0.84,
+     "src": "Table 2"
+    },
+    {
+     "label": "Vivitrol®",
+     "is_control": true,
+     "t_raw": 14,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 17.83,
+     "pct_hi": null,
+     "sd": 2.09,
+     "src": "Table 2"
+    }
+   ],
+   "kinetics": [],
+   "src": "Section 2.4; Table 2; Fig 4A"
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "LLC-GDO",
+   "is_control": false,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, back, 21-gauge needle",
+   "dose_raw": "100 mg/kg NTX",
+   "sampling_raw": "2, 6, 8, 10, 12, 18, 24 h; 2, 3, 4, 5, 7, 10, 14, 16, 18, 21, 28, 35 days",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 27.63,
+     "sd": 3.25,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 36.0,
+     "sd": 1.73,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 672.73,
+     "sd": 18.69,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 435.06,
+     "sd": 15.86,
+     "unit": "h"
+    },
+    {
+     "name": "AUC 0-t",
+     "value": 13218.28,
+     "sd": 301.84,
+     "unit": "ng.h/mL"
+    },
+    {
+     "name": "AUC 0-∞",
+     "value": 22622.61,
+     "sd": 825.69,
+     "unit": "ng.h/mL"
+    }
+   ],
+   "note": "Serum NTX, noncompartmental analysis. Table 3 reports n = 5.",
+   "src": "Table 3; Sections 2.5 and 3.2"
+  },
+  {
+   "label": "LLC-SMO",
+   "is_control": false,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, back, 21-gauge needle",
+   "dose_raw": "100 mg/kg NTX",
+   "sampling_raw": "2, 6, 8, 10, 12, 18, 24 h; 2, 3, 4, 5, 7, 10, 14, 16, 18, 21, 28, 35 days",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 27.59,
+     "sd": 2.48,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 36.0,
+     "sd": 1.48,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 827.58,
+     "sd": 23.46,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 561.31,
+     "sd": 21.69,
+     "unit": "h"
+    },
+    {
+     "name": "AUC 0-t",
+     "value": 13609.63,
+     "sd": 425.25,
+     "unit": "ng.h/mL"
+    },
+    {
+     "name": "AUC 0-∞",
+     "value": 23742.99,
+     "sd": 789.52,
+     "unit": "ng.h/mL"
+    }
+   ],
+   "note": "Serum NTX, noncompartmental analysis. Table 3 reports n = 5.",
+   "src": "Table 3; Sections 2.5 and 3.2"
+  },
+  {
+   "label": "Vivitrol®",
+   "is_control": true,
+   "species": "male Wistar rat",
+   "route": "intramuscular, right gluteus maximus",
+   "dose_raw": "100 mg/kg NTX",
+   "sampling_raw": "2, 6, 8, 10, 12, 18, 24 h; 2, 3, 4, 5, 7, 10, 14, 16, 18, 21, 28, 35 days",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 32.91,
+     "sd": 2.21,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 48.0,
+     "sd": 2.01,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 866.61,
+     "sd": 25.62,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 583.53,
+     "sd": 22.09,
+     "unit": "h"
+    },
+    {
+     "name": "AUC 0-t",
+     "value": 12790.633,
+     "sd": 356.84,
+     "unit": "ng.h/mL"
+    },
+    {
+     "name": "AUC 0-∞",
+     "value": 21145.39,
+     "sd": 748.59,
+     "unit": "ng.h/mL"
+    }
+   ],
+   "note": "Marketed PLGA microsphere comparator. Table 3 reports n = 5.",
+   "src": "Table 3; Sections 1, 2.5 and 3.2"
+  },
+  {
+   "label": "LLC-GDO",
+   "is_control": false,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, back",
+   "dose_raw": "100 mg/kg NTX",
+   "sampling_raw": "7, 14, 21, 28, and 35 days",
+   "metrics": [
+    {
+     "name": "Mesophase remaining at 35 days",
+     "value": "approximately 60",
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "Mesophase erosion at 35 days",
+     "value": "about 40",
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Visual estimates relative to initial depot amount.",
+   "src": "Sections 2.5, 2.6 and 3.3; Fig 9"
+  },
+  {
+   "label": "LLC-SMO",
+   "is_control": false,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, back",
+   "dose_raw": "100 mg/kg NTX",
+   "sampling_raw": "7, 14, 21, 28, and 35 days",
+   "metrics": [
+    {
+     "name": "Mesophase remaining at 35 days",
+     "value": "approximately 70",
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "Mesophase erosion at 35 days",
+     "value": "about 30",
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Visual estimates relative to initial depot amount.",
+   "src": "Sections 2.5, 2.6 and 3.3; Fig 9"
+  },
+  {
+   "label": "LLC-GDO",
+   "is_control": false,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, back",
+   "dose_raw": "100 mg/kg NTX",
+   "sampling_raw": "35 days",
+   "metrics": [
+    {
+     "name": "Epidermal and dermal necrosis and inflammation",
+     "value": "–",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat hemorrhage",
+     "value": "+",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat leukocyte infiltration",
+     "value": "+",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat necrosis",
+     "value": "+",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat fibrosis",
+     "value": "++",
+     "sd": null,
+     "unit": "score"
+    }
+   ],
+   "note": "Group III.",
+   "src": "Table 4; Sections 2.5 and 3.3"
+  },
+  {
+   "label": "LLC-GDO without NTX",
+   "is_control": true,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, back",
+   "dose_raw": null,
+   "sampling_raw": "35 days",
+   "metrics": [
+    {
+     "name": "Epidermal and dermal necrosis and inflammation",
+     "value": "–",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat hemorrhage",
+     "value": "–",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat leukocyte infiltration",
+     "value": "++",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat necrosis",
+     "value": "+",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat fibrosis",
+     "value": "–",
+     "sd": null,
+     "unit": "score"
+    }
+   ],
+   "note": "Group IV.",
+   "src": "Table 4; Sections 2.5 and 3.3"
+  },
+  {
+   "label": "LLC-SMO",
+   "is_control": false,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, back",
+   "dose_raw": "100 mg/kg NTX",
+   "sampling_raw": "35 days",
+   "metrics": [
+    {
+     "name": "Epidermal and dermal necrosis and inflammation",
+     "value": "–",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat hemorrhage",
+     "value": "+",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat leukocyte infiltration",
+     "value": "+",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat necrosis",
+     "value": "+",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat fibrosis",
+     "value": "+",
+     "sd": null,
+     "unit": "score"
+    }
+   ],
+   "note": "Group V.",
+   "src": "Table 4; Sections 2.5 and 3.3"
+  },
+  {
+   "label": "LLC-SMO without NTX",
+   "is_control": true,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, back",
+   "dose_raw": null,
+   "sampling_raw": "35 days",
+   "metrics": [
+    {
+     "name": "Epidermal and dermal necrosis and inflammation",
+     "value": "–",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat hemorrhage",
+     "value": "–",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat leukocyte infiltration",
+     "value": "+",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat necrosis",
+     "value": "+",
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "Subcutaneous fat fibrosis",
+     "value": "–",
+     "sd": null,
+     "unit": "score"
+    }
+   ],
+   "note": "Group VI.",
+   "src": "Table 4; Sections 2.5 and 3.3"
+  },
+  {
+   "label": "Control",
+   "is_control": true,
+   "species": "male Wistar rat",
+   "route": null,
+   "dose_raw": null,
+   "sampling_raw": "35 days",
+   "metrics": [
+    {
+     "name": "All five subcutaneous tissue destruction scores",
+     "value": "–",
+     "sd": null,
+     "unit": "score"
+    }
+   ],
+   "note": "Group I.",
+   "src": "Table 4; Sections 2.5 and 3.3"
+  },
+  {
+   "label": "NMP",
+   "is_control": true,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, back, 21-gauge needle",
+   "dose_raw": null,
+   "sampling_raw": "35 days",
+   "metrics": [
+    {
+     "name": "All five subcutaneous tissue destruction scores",
+     "value": "–",
+     "sd": null,
+     "unit": "score"
+    }
+   ],
+   "note": "Group II, solvent control.",
+   "src": "Table 4; Sections 2.5 and 3.3"
+  }
+ ],
+ "digitize": [
+  "Fig 4A: Three cumulative NTX release curves over 35 days. Table 2 gives values at 24 h and 14 days.",
+  "Fig 4B: Two cumulative NMP release curves. Table 2 reports complete solvent release at 10 days and 24 days within the 35-day study.",
+  "Fig 4C: Three in vitro degradation curves based on weight loss over 35 days.",
+  "Fig 6: Three serum NTX concentration profiles after administration to rats, sampled through 35 days.",
+  "Fig 7: Log serum NTX concentration versus time for three formulations, sampled through 35 days."
+ ],
+ "flags": [
+  "Section 2.2 calls the phospholipid PC. Section 2.1 identifies it as phospholipid S100 (SPC).",
+  "Sections 2.1 and 3.1 identify NTX-HCl as starting material and NTX free base as the loaded form.",
+  "Fig 3 caption says GMO. Sections 2.2 and 3.1 identify the lipid as GDO. H2 assignment relies on PLM.",
+  "Section 2.4 reports 75 μL of external medium and 2 mL exchanged per sample. These volumes are inconsistent.",
+  "Section 3.1 describes a lower 24 h NTX burst for LLC-GDO than both comparators. Table 2 gives the opposite ordering and supplies the extracted values.",
+  "Table 2: LLC-GDO released 25.17 ± 2.16% NMP at 24 h and 100% at 10 days. These are solvent endpoints.",
+  "Table 2: LLC-SMO released 17.51 ± 0.78% NMP at 24 h and 100% at 24 days. These are solvent endpoints.",
+  "Section 3.1 attributes LLC drug release mainly to diffusion and Vivitrol® release mainly to degradation. No fitted release model parameters are reported.",
+  "Section 3.1 reports 35-day in vitro degradation of 28.58 ± 3.62% for LLC-GDO, 22.59 ± 2.58% for LLC-SMO, and 66.11 ± 1.97% for Vivitrol®.",
+  "Section 1 mentions rabbits. Section 2.5 specifies male Wistar rats and distinguishes subcutaneous LLC administration from intramuscular Vivitrol® administration.",
+  "Section 2.5 reports six animals per group. Table 3 reports n = 5 for pharmacokinetics.",
+  "Table 3 reports 36.00 h Tmax for both LLCs. Section 2.5 does not list 36 h among the serum sampling times.",
+  "Table 4 scores are – absent, + slight, ++ moderate, +++ marked. Section 3.3 describes dermal findings in blanks despite absent scores for the combined endpoint."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

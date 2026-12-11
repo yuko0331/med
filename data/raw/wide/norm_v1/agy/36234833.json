@@ -1,0 +1,161 @@
+{
+ "study_id": "36234833",
+ "formulations": [
+  {
+   "label": "Empty precursor solution",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Precursor prepared at a fixed GMO:water ratio of 80:20 % w/w (8:2 w/w); normalised as the unswollen precursor before contact with SVF or PBS."
+  },
+  {
+   "label": "Drug-loaded precursor solution",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 79.6,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sertaconazole nitrate",
+     "wt_pct": 0.5,
+     "raw": "0.5% w/w",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "GMO:water fixed at 80:20 w/w with 0.5% w/w sertaconazole nitrate solubilized in preheated GMO prior to hydration. Both 0.5 parts drug added to 100 parts 80:20 vehicle (scaled by 100/100.5) and 0.5% w/w of final precursor (vehicle scaled by 0.995) give 79.60 wt% GMO, 19.90 wt% water, and 0.50 wt% sertaconazole nitrate."
+  },
+  {
+   "label": "Nile red-dyed drug-loaded precursor solution",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 79.6,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "Nile red",
+     "canonical": "other:Nile_red",
+     "class": "dye",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sertaconazole nitrate",
+     "wt_pct": 0.5,
+     "raw": "0.5% w/w",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Drug-loaded precursor (79.60 wt% GMO, 19.90 wt% water, 0.50 wt% sertaconazole nitrate) dyed with Nile red to visualize phase transition upon injection into SVF; the amount of Nile red added is not reported (presumably trace), so Nile red wt% is missing."
+  },
+  {
+   "label": "Drug-loaded cubic phase + PSM 4%(w/w)",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "SVF",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "porcine stomach mucin",
+     "canonical": "other:mucin",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sertaconazole nitrate",
+     "wt_pct": null,
+     "raw": "0.5% w/w in precursor",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Drug-loaded precursor (GMO:water 80:20 w/w vehicle with 0.5% w/w sertaconazole nitrate) was fully swollen in simulated vaginal fluid (SVF, pH 4.2) to form the cubic phase and mixed with 4% (w/w) porcine stomach mucin (PSM) solution for mucoadhesion rheometry. Neither the exact SVF uptake mass fraction (only shown graphically in Fig. 3 as >75%) nor the mixing ratio between the swollen cubic phase and the 4% (w/w) PSM solution is reported."
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro sertaconazole nitrate release",
+   "label": "Drug-loaded precursor solution",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": null,
+   "how": null,
+   "evidence": "The drug-loaded precursor solution was injected into the dialysis bag, sealed at the extremities with suitable clamps and immersed into 100 mL of acceptor medium"
+  }
+ ],
+ "flags": [
+  "Sample amount/volume of drug-loaded precursor solution injected into the dialysis bag in Section 3.7 is not reported anywhere in the article, so dose_mg cannot be calculated for the µg release curve in Fig. 8b (note: kinetic regressions in Table 2 are fitted on cumulative % release, implying ~15% release at 72 h where max_value is 65.9 µg, which would correspond to ~0.44-0.50 mg drug or ~0.09-0.10 g precursor, but this is not stated in the text).",
+  "Section 3.2 states 'The drug (0.5% w/w) was added to the preheated GMO and stirred until it was completely solubilized; then, the hydration started. Both precursor solutions were prepared by maintaining a fixed ratio between GMO and water (8:2 w/w).' Treated as 0.5% w/w relative to precursor/vehicle (giving 0.50 wt% drug, 79.60 wt% GMO, 19.90 wt% water); if 0.5% w/w was meant relative to GMO alone prior to water addition, drug wt% would be 0.40 wt%.",
+  "Amount of Nile red in 'Nile red-dyed drug-loaded precursor solution' is unreported.",
+  "For 'Drug-loaded cubic phase + PSM 4%(w/w)', neither the numerical SVF uptake at equilibrium swelling (only plotted in Fig. 3; note also discrepancy between Section 2.1 text 'with respect to their initial weight' and Eq. 1 denominator M2) nor the mixing ratio of swollen cubic phase to 4% (w/w) PSM solution is stated."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

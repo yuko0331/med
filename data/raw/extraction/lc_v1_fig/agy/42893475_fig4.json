@@ -1,0 +1,471 @@
+{
+ "task_id": "42893475_fig4",
+ "image_size": [
+  700,
+  413
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    67,
+    15,
+    209,
+    137
+   ],
+   "x_axis": {
+    "title": "Time(d)",
+    "unit": "d",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 67
+     },
+     {
+      "value": 1,
+      "px": 88
+     },
+     {
+      "value": 2,
+      "px": 108
+     },
+     {
+      "value": 3,
+      "px": 128
+     },
+     {
+      "value": 4,
+      "px": 148
+     },
+     {
+      "value": 5,
+      "px": 168
+     },
+     {
+      "value": 6,
+      "px": 189
+     },
+     {
+      "value": 7,
+      "px": 209
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative release(%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 137
+     },
+     {
+      "value": 20,
+      "px": 107
+     },
+     {
+      "value": 40,
+      "px": 76
+     },
+     {
+      "value": 60,
+      "px": 45
+     },
+     {
+      "value": 80,
+      "px": 15
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "pH7.4",
+     "label": "VDAP-LLC",
+     "style": "filled dark red (maroon) circles, solid dark red line",
+     "points": [
+      {
+       "x": 0.125,
+       "y": 0.5,
+       "y_err": null,
+       "px": [
+        70,
+        137
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 0.5,
+       "y_err": null,
+       "px": [
+        72,
+        137
+       ]
+      },
+      {
+       "x": 1,
+       "y": 1.8,
+       "y_err": null,
+       "px": [
+        88,
+        135
+       ]
+      },
+      {
+       "x": 3,
+       "y": 2.5,
+       "y_err": 2.3,
+       "px": [
+        128,
+        133
+       ]
+      },
+      {
+       "x": 5,
+       "y": 4.2,
+       "y_err": 2.0,
+       "px": [
+        168,
+        131
+       ]
+      },
+      {
+       "x": 7,
+       "y": 6.6,
+       "y_err": 2.1,
+       "px": [
+        209,
+        127
+       ]
+      }
+     ],
+     "note": "Two early points at ~0.125 d (3 h) and 0.25 d (6 h) partially overlap near y = 0.5% along the x-axis; error bars at 0.125, 0.25, and 1 d are smaller than the markers and not visible."
+    },
+    {
+     "legend": "pH6.5",
+     "label": "VDAP-LLC",
+     "style": "filled bright red squares, solid bright red line",
+     "points": [
+      {
+       "x": 0.125,
+       "y": 5.1,
+       "y_err": null,
+       "px": [
+        70,
+        130
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 10.4,
+       "y_err": null,
+       "px": [
+        72,
+        121
+       ]
+      },
+      {
+       "x": 1,
+       "y": 17.6,
+       "y_err": null,
+       "px": [
+        88,
+        110
+       ]
+      },
+      {
+       "x": 3,
+       "y": 29.4,
+       "y_err": null,
+       "px": [
+        128,
+        92
+       ]
+      },
+      {
+       "x": 5,
+       "y": 39.6,
+       "y_err": null,
+       "px": [
+        168,
+        77
+       ]
+      },
+      {
+       "x": 7,
+       "y": 44.2,
+       "y_err": 6.3,
+       "px": [
+        209,
+        70
+       ]
+      }
+     ],
+     "note": "Error bars from 0.125 to 5 d are smaller than the square markers and not visible; only the 7 d point has visible error bar caps."
+    },
+    {
+     "legend": "pH5.0",
+     "label": "VDAP-LLC",
+     "style": "filled orange upward-pointing triangles, solid orange line",
+     "points": [
+      {
+       "x": 0.125,
+       "y": 11.5,
+       "y_err": 2.5,
+       "px": [
+        70,
+        120
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 19.5,
+       "y_err": 4.2,
+       "px": [
+        73,
+        108
+       ]
+      },
+      {
+       "x": 1,
+       "y": 28.8,
+       "y_err": 3.4,
+       "px": [
+        88,
+        93
+       ]
+      },
+      {
+       "x": 3,
+       "y": 45.9,
+       "y_err": 9.1,
+       "px": [
+        128,
+        67
+       ]
+      },
+      {
+       "x": 5,
+       "y": 61.9,
+       "y_err": 7.5,
+       "px": [
+        168,
+        43
+       ]
+      },
+      {
+       "x": 7,
+       "y": 70.4,
+       "y_err": 6.2,
+       "px": [
+        209,
+        30
+       ]
+      }
+     ],
+     "note": "At 0.125 d (~3 h), the lower error bar cap is partially obscured by the adjacent pH6.5 0.25 d marker; y_err is read from the visible upper cap."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "No markers are drawn at t = 0; the two early sampling time points sit at ~0.125 d (3 h) and 0.25 d (6 h)."
+  },
+  {
+   "panel": "B",
+   "kind": "release",
+   "plot_bbox_px": [
+    279,
+    15,
+    423,
+    137
+   ],
+   "x_axis": {
+    "title": "Time(d)",
+    "unit": "d",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 279
+     },
+     {
+      "value": 1,
+      "px": 299
+     },
+     {
+      "value": 2,
+      "px": 320
+     },
+     {
+      "value": 3,
+      "px": 341
+     },
+     {
+      "value": 4,
+      "px": 361
+     },
+     {
+      "value": 5,
+      "px": 382
+     },
+     {
+      "value": 6,
+      "px": 403
+     },
+     {
+      "value": 7,
+      "px": 423
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative release(%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 137
+     },
+     {
+      "value": 20,
+      "px": 113
+     },
+     {
+      "value": 40,
+      "px": 88
+     },
+     {
+      "value": 60,
+      "px": 64
+     },
+     {
+      "value": 80,
+      "px": 40
+     },
+     {
+      "value": 100,
+      "px": 15
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "pH7.4",
+     "label": "VDAP-LLC",
+     "style": "filled dark red (maroon) circles, solid dark red line",
+     "points": [
+      {
+       "x": 0.125,
+       "y": 0.5,
+       "y_err": null,
+       "px": [
+        281,
+        137
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 1.3,
+       "y_err": null,
+       "px": [
+        284,
+        136
+       ]
+      },
+      {
+       "x": 1,
+       "y": 1.1,
+       "y_err": null,
+       "px": [
+        300,
+        136
+       ]
+      }
+     ],
+     "note": "Pre-challenge phase (pH 7.4 medium from 0 to 1 d); the two early points at ~0.125 d and 0.25 d partially overlap near y = 1%, and error bars are smaller than the markers."
+    },
+    {
+     "legend": "pH5.0",
+     "label": "VDAP-LLC",
+     "style": "filled orange circles, solid orange line",
+     "points": [
+      {
+       "x": 1,
+       "y": 1.1,
+       "y_err": null,
+       "px": [
+        300,
+        136
+       ]
+      },
+      {
+       "x": 3,
+       "y": 27.7,
+       "y_err": null,
+       "px": [
+        341,
+        104
+       ]
+      },
+      {
+       "x": 5,
+       "y": 61.0,
+       "y_err": null,
+       "px": [
+        382,
+        63
+       ]
+      },
+      {
+       "x": 7,
+       "y": 82.6,
+       "y_err": 5.9,
+       "px": [
+        423,
+        36
+       ]
+      }
+     ],
+     "note": "Post-challenge phase after medium exchange to pH 5.0 at 1 d (vertical dashed line at x = 299). The orange line starts at [300, 136], where any orange marker is hidden behind the dark red pH7.4 circle; error bars at 3 and 5 d are smaller than the markers."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Single stepwise pH-challenge release profile plotted in two colour-coded segments (pH 7.4 before the vertical dashed line at 1 d, pH 5.0 after 1 d)."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "C",
+   "why": "In vivo longitudinal fluorescence images of mice"
+  },
+  {
+   "panel": "D",
+   "why": "In vivo fluorescence radiant efficiency (local optical residence of Cy5.5 at the injection site) versus time, not drug release, dissolution, or permeation"
+  }
+ ],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "ADVS-9999-e78360-g002.webp",
+  "size": [
+   700,
+   413
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

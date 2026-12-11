@@ -1,0 +1,626 @@
+{
+ "pmid": "22247936",
+ "pmcid": null,
+ "doi": "10.1021/la203577v",
+ "year": 2012,
+ "journal": "Langmuir",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable GMO/MCT precursors forming inverted LC phases (Pn3m, H2) and L2 microemulsions in situ upon hydration"
+ },
+ "system": "Myverol 18-99K (GMO) and medium-chain triglycerides (MCT) hydrated with phosphate buffer (PBS pH 6.0 or 7.4)",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "bupivacaine",
+   "salt_form": "free base",
+   "loading_raw": "weight ratio R = 0.02, 0.04, 0.06 (mass BUP / mass GMO or GMO/MCT mixture)",
+   "src": "Section 2, Table 1, Fig 4 caption"
+  }
+ ],
+ "comp_unit": "wt% of binary GMO/MCT lipid mixture (BUP added at mass ratio R)",
+ "formulations": [
+  {
+   "label": "GMO100_R0",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank GMO; Kl/pH7.4 = 212 ± 3.6, Kl/pH6.0 = 21 ± 0.3 (Table 2)",
+   "src": "Table 1 (system 1), Table 2"
+  },
+  {
+   "label": "GMO100_R0.02",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.02 (mass BUP / mass lipid)"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 (system 2a)"
+  },
+  {
+   "label": "GMO100_R0.04",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.04 (mass BUP / mass lipid)"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 (system 2b)"
+  },
+  {
+   "label": "GMO100_R0.06",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "BUP": "R = 0.06 (mass BUP / mass lipid)"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 (systems 2c-2d, 3a-3c), Fig 4, Table 2"
+  },
+  {
+   "label": "GMO95_MCT5_R0",
+   "comp": {
+    "GMO": 95,
+    "MCT": 5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank 95/5 GMO/MCT; Kl/pH7.4 = 214 ± 4.0, Kl/pH6.0 = 19 ± 0.7 (Table 2)",
+   "src": "Table 1 (system 4a), Table 2"
+  },
+  {
+   "label": "GMO95_MCT5_R0.06",
+   "comp": {
+    "GMO": 95,
+    "MCT": 5
+   },
+   "extra": {
+    "BUP": "R = 0.06 (mass BUP / mass lipid)"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 (systems 4b-4c), Fig 4b, Table 2"
+  },
+  {
+   "label": "GMO90_MCT10_R0.06",
+   "comp": {
+    "GMO": 90,
+    "MCT": 10
+   },
+   "extra": {
+    "BUP": "R = 0.06 (mass BUP / mass lipid)"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 (system 4d)"
+  },
+  {
+   "label": "GMO80_MCT20_R0",
+   "comp": {
+    "GMO": 80,
+    "MCT": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank 80/20 GMO/MCT; Kl/pH6.0 = 21 ± 0.5 (Table 2)",
+   "src": "Table 1 (system 5a), Table 2"
+  },
+  {
+   "label": "GMO80_MCT20_R0.06",
+   "comp": {
+    "GMO": 80,
+    "MCT": 20
+   },
+   "extra": {
+    "BUP": "R = 0.06 (mass BUP / mass lipid)"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 (systems 5b-5c), Fig 4b, Table 2"
+  },
+  {
+   "label": "GMO60_MCT40_R0",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank 60/40 GMO/MCT; Kl/pH6.0 = 18 ± 0.1 (Table 2)",
+   "src": "Table 1 (system 6a), Table 2"
+  },
+  {
+   "label": "GMO60_MCT40_R0.02",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0.02 (mass BUP / mass lipid)"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 (system 6b)"
+  },
+  {
+   "label": "GMO60_MCT40_R0.04",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0.04 (mass BUP / mass lipid)"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 (system 6c)"
+  },
+  {
+   "label": "GMO60_MCT40_R0.06",
+   "comp": {
+    "GMO": 60,
+    "MCT": 40
+   },
+   "extra": {
+    "BUP": "R = 0.06 (mass BUP / mass lipid)"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 (system 6d), Fig 4b, Table 2"
+  },
+  {
+   "label": "MCT100_R0",
+   "comp": {
+    "MCT": 100
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Pure MCT oil vehicle (non-LC); Kl/pH7.4 = 210 ± 7.8, Kl/pH6.0 = 13 ± 0.3 (Table 2)",
+   "src": "Table 2"
+  },
+  {
+   "label": "MCT100_R0.02",
+   "comp": {
+    "MCT": 100
+   },
+   "extra": {
+    "BUP": "R = 0.02 (mass BUP / mass lipid)"
+   },
+   "drug_loaded": true,
+   "note": "Pure MCT oil vehicle (non-LC reference)",
+   "src": "Fig 4b caption, Table 2"
+  }
+ ],
+ "phase": [
+  {
+   "label": "GMO100_R0",
+   "state": "50 wt% PBS 6.0 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 8.4,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (system 1)"
+  },
+  {
+   "label": "GMO100_R0",
+   "state": "50 wt% PBS 7.4 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 8.4,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 footnote a & Section 3.1 text"
+  },
+  {
+   "label": "GMO100_R0.02",
+   "state": "50 wt% PBS 6.0 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 8.27,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (system 2a)"
+  },
+  {
+   "label": "GMO100_R0.04",
+   "state": "50 wt% PBS 6.0 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 8.01,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (system 2b)"
+  },
+  {
+   "label": "GMO100_R0.06",
+   "state": "50 wt% PBS 6.0 (fully hydrated, 1-2 weeks; Pn3m spacing)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m+H2",
+   "spacing_value": 7.92,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (system 2c)"
+  },
+  {
+   "label": "GMO100_R0.06",
+   "state": "50 wt% PBS 6.0 (fully hydrated, 1-2 weeks; H2 spacing)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m+H2",
+   "spacing_value": 5.75,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (system 2c)"
+  },
+  {
+   "label": "GMO100_R0.06",
+   "state": "50 wt% PBS 7.4 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.61,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (system 2d)"
+  },
+  {
+   "label": "GMO100_R0.06",
+   "state": "5 wt% PBS 6.0 (1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 3.38,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 (system 3a)"
+  },
+  {
+   "label": "GMO100_R0.06",
+   "state": "10 wt% PBS 6.0 (1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 3.74,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 (system 3b)"
+  },
+  {
+   "label": "GMO100_R0.06",
+   "state": "16 wt% PBS 6.0 (1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.11,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (system 3c)"
+  },
+  {
+   "label": "GMO95_MCT5_R0",
+   "state": "50 wt% PBS 6.0 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 5.85,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (system 4a)"
+  },
+  {
+   "label": "GMO95_MCT5_R0",
+   "state": "50 wt% PBS 7.4 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 5.85,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 footnote a & Section 3.1 text"
+  },
+  {
+   "label": "GMO95_MCT5_R0.06",
+   "state": "50 wt% PBS 6.0 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.52,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (system 4b)"
+  },
+  {
+   "label": "GMO95_MCT5_R0.06",
+   "state": "50 wt% PBS 7.4 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.31,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (system 4c)"
+  },
+  {
+   "label": "GMO90_MCT10_R0.06",
+   "state": "50 wt% PBS 6.0 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.11,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (system 4d)"
+  },
+  {
+   "label": "GMO80_MCT20_R0",
+   "state": "50 wt% PBS 6.0 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": 4.63,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 (system 5a)"
+  },
+  {
+   "label": "GMO80_MCT20_R0",
+   "state": "50 wt% PBS 7.4 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": 4.63,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 footnote a & Section 3.1 text"
+  },
+  {
+   "label": "GMO80_MCT20_R0.06",
+   "state": "50 wt% PBS 6.0 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 4.07,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 (first system 5b, 50 wt% PBS)"
+  },
+  {
+   "label": "GMO80_MCT20_R0.06",
+   "state": "5 wt% PBS 6.0 (1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 3.46,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 (system 5c)"
+  },
+  {
+   "label": "GMO80_MCT20_R0.06",
+   "state": "10 wt% PBS 6.0 (1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 4.0,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 (second system 5b [5d], 10 wt% PBS)"
+  },
+  {
+   "label": "GMO60_MCT40_R0",
+   "state": "50 wt% PBS 6.0 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": 4.16,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 (system 6a)"
+  },
+  {
+   "label": "GMO60_MCT40_R0",
+   "state": "50 wt% PBS 7.4 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": 4.16,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 footnote a & Section 3.1 text"
+  },
+  {
+   "label": "GMO60_MCT40_R0.02",
+   "state": "50 wt% PBS 6.0 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 4.03,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 (system 6b)"
+  },
+  {
+   "label": "GMO60_MCT40_R0.04",
+   "state": "50 wt% PBS 6.0 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 3.91,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 (system 6c)"
+  },
+  {
+   "label": "GMO60_MCT40_R0.06",
+   "state": "50 wt% PBS 6.0 (fully hydrated, 1-2 weeks)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": 3.69,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 (system 6d)"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "R1_pH6.0",
+   "labels": [
+    "GMO100_R0.06",
+    "GMO95_MCT5_R0.06",
+    "GMO80_MCT20_R0.06",
+    "GMO60_MCT40_R0.06",
+    "MCT100_R0.02"
+   ],
+   "apparatus": "other",
+   "mwco_kda": 12,
+   "sample": "1.0 mL preformulation added to 5.0 mL buffer in donor cell (22 cm2 membrane)",
+   "medium": "0.14 M PBS (ionic strength 0.18 M)",
+   "medium_ph": 6.0,
+   "volume_ml": 1000,
+   "temp_c": 37,
+   "agitation": "rotating dialysis cell at 50 rpm",
+   "replacement": null,
+   "duration_raw": "until equilibrium attained or >60% BUP released",
+   "sampling_raw": "1.5 mL withdrawn from acceptor phase at intervals",
+   "figure": "Fig 4a, Fig 4b",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "GMO100_R0.06",
+     "model": "apparent first-order (MA,t = M_inf * (1 - exp(-k*t)))",
+     "params": "k = 0.093 ± 0.011 h^-1, t1/2 = 7.5 h, R^2 > 0.98",
+     "src": "Table 2 & Section 3.2 text"
+    },
+    {
+     "label": "GMO95_MCT5_R0.06",
+     "model": "apparent first-order (MA,t = M_inf * (1 - exp(-k*t)))",
+     "params": "k = 0.13 ± 0.01 h^-1, R^2 > 0.98",
+     "src": "Table 2 & Section 3.2 text"
+    },
+    {
+     "label": "GMO80_MCT20_R0.06",
+     "model": "apparent first-order (MA,t = M_inf * (1 - exp(-k*t)))",
+     "params": "k = 0.17 ± 0.01 h^-1, R^2 > 0.98",
+     "src": "Table 2 & Section 3.2 text"
+    },
+    {
+     "label": "GMO60_MCT40_R0.06",
+     "model": "apparent first-order (MA,t = M_inf * (1 - exp(-k*t)))",
+     "params": "k = 0.19 ± 0.01 h^-1, R^2 > 0.98",
+     "src": "Table 2 & Section 3.2 text"
+    },
+    {
+     "label": "MCT100_R0.02",
+     "model": "apparent first-order (MA,t = M_inf * (1 - exp(-k*t)))",
+     "params": "k = 0.27 ± 0.003 h^-1, R^2 > 0.98",
+     "src": "Table 2 & Section 3.2 text"
+    }
+   ]
+  },
+  {
+   "test": "R2_pH7.4",
+   "labels": [
+    "GMO100_R0.06",
+    "GMO95_MCT5_R0.06",
+    "MCT100_R0.02"
+   ],
+   "apparatus": "other",
+   "mwco_kda": 12,
+   "sample": "1.0 mL preformulation added to 5.0 mL buffer in donor cell (22 cm2 membrane)",
+   "medium": "0.067 M PBS (ionic strength 0.18 M)",
+   "medium_ph": 7.4,
+   "volume_ml": 1000,
+   "temp_c": 37,
+   "agitation": "rotating dialysis cell at 50 rpm",
+   "replacement": null,
+   "duration_raw": "until equilibrium attained or >60% BUP released",
+   "sampling_raw": "1.5 mL withdrawn from acceptor phase at intervals",
+   "figure": "Fig 4a",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "GMO100_R0.06",
+     "model": "apparent first-order (MA,t = M_inf * (1 - exp(-k*t)))",
+     "params": "k = 0.028 ± 0.014 h^-1, t1/2 = 25 h, R^2 > 0.98",
+     "src": "Table 2 & Section 3.2 text"
+    },
+    {
+     "label": "GMO95_MCT5_R0.06",
+     "model": "apparent first-order (MA,t = M_inf * (1 - exp(-k*t)))",
+     "params": "k = 0.022 ± 0.001 h^-1, R^2 > 0.98",
+     "src": "Table 2 & Section 3.2 text"
+    },
+    {
+     "label": "MCT100_R0.02",
+     "model": "apparent first-order (MA,t = M_inf * (1 - exp(-k*t)))",
+     "params": "k = 0.027 ± 0.001 h^-1, R^2 > 0.98",
+     "src": "Table 2 & Section 3.2 text"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 4a: 3 BUP release curves (GMO100_R0.06 at pH 6.0 and 7.4, plus pH 6.0 buffer control); time span in figure only",
+  "Fig 4b: 5 BUP release curves at pH 6.0 (0-40 wt% MCT at R=0.06, 100 wt% MCT at R=0.02); time span in figure only"
+ ],
+ "flags": [
+  "Formulation labels created from GMO/MCT wt% and BUP mass ratio R; SAXS hydration buffer wt% recorded in phase.state",
+  "GMO is commercial Myverol 18-99K (93% monoglycerides: 60.0% monoolein, ~21% monolinolein); MCT is ~60% caprylic, 40% capric triglycerides",
+  "Free BUP control in PBS 6.0 (rotating dialysis cell) gave first-order k = 1.01 ± 0.04 h^-1 (n = 3, Section 3.2, Fig 4a)",
+  "Table 1 prints '5b' twice for 80/20 GMO/MCT (R=0.06): row 14 (50 wt% PBS 6.0) and row 16 (10 wt% PBS 6.0, likely 5d)",
+  "Fig 3c/3d caption swaps 95/5 and 80/20 GMO/MCT ratios relative to Table 1 and Section 3.1 text (95/5 is H2; 80/20 is L2)",
+  "Table 1 system 2c (GMO100_R0.06, 50 wt% PBS 6.0) is biphasic Pn3m+H2; split into two phase entries for a = 7.92 and 5.75 nm",
+  "Table 2 kpH 7.4 R values matched to Fig 4 (R=0.06 for 0/5% MCT, R=0.02 for 100% MCT); MWCO is 12-14 kDa",
+  "Release and SAXS tested at non-physiological pH 6.0 alongside pH 7.4 to study drug ionization effects (BUP pKa ~8.1 at 37 °C)"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

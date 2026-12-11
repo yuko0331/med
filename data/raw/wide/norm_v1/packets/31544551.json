@@ -1,0 +1,80 @@
+{
+ "study_id": "31544551",
+ "drug": {
+  "name": "pilocarpine",
+  "loading_raw": "3 wt% PN in FQ and FH. FQ loading is relative to the PYT/water binary system. Each 50 mg gel sample contained 1.50 mg PN.",
+  "salt_form": "nitrate"
+ },
+ "comp_unit": "Drug-free vehicle composition as reported: wt% for FQ and weight ratio (w/w/w) for FH",
+ "FORMULATIONS": [
+  {
+   "label": "FQ",
+   "comp": {
+    "PYT": 70,
+    "water": 30
+   },
+   "extra": {
+    "PN": "3 wt%, with respect to PYT/water binary system"
+   },
+   "drug_loaded": true,
+   "note": "Equilibrated for one week at room temperature."
+  },
+  {
+   "label": "FH",
+   "comp": {
+    "PYT": 71.15,
+    "TAG": 3.85,
+    "water": 25
+   },
+   "extra": {
+    "PN": "3 wt%"
+   },
+   "drug_loaded": true,
+   "note": "TAG was dissolved in PYT before adding the aqueous phase."
+  },
+  {
+   "label": "FQ_fluorescein",
+   "comp": {
+    "PYT": 70,
+    "water": 30
+   },
+   "extra": {
+    "sodium fluorescein": "1 wt% sodium fluorescein in the aqueous phase; 0.50 mg per 50 mg gel"
+   },
+   "drug_loaded": false,
+   "note": "Preocular residence tracer replaced PN. Vehicle composition follows the stated FQ preparation."
+  },
+  {
+   "label": "FH_fluorescein",
+   "comp": {
+    "PYT": 71.15,
+    "TAG": 3.85,
+    "water": 25
+   },
+   "extra": {
+    "sodium fluorescein": "1 wt% sodium fluorescein in the aqueous phase; 0.50 mg per 50 mg gel"
+   },
+   "drug_loaded": false,
+   "note": "Preocular residence tracer replaced PN. Vehicle composition follows the stated FH preparation."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "PN release into simulated tear fluid",
+   "labels": [
+    "FQ",
+    "FH",
+    "Eye drops"
+   ],
+   "sample": "50 mg gel or 150 μL commercial eye drops, each containing 1.50 mg PN; dialysis membrane 10–12 kDa",
+   "medium": "Simulated tear fluid: 6.78 g NaCl, 2.18 g NaHCO3, 0.084 g CaCl2·2H2O, and 1.38 g KCl in 1000 mL purified water",
+   "volume_ml": 12,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 2E"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "Eye drops"
+ ],
+ "NON_PERCENT_SERIES": []
+}

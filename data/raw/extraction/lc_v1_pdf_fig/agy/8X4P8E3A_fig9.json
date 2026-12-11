@@ -1,0 +1,3423 @@
+{
+ "task_id": "8X4P8E3A_fig9",
+ "image_size": [
+  1828,
+  2011
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    507,
+    160,
+    1432,
+    631
+   ],
+   "x_axis": {
+    "title": "Concentration of DOPC in PHYT",
+    "unit": "other",
+    "scale": "categorical",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 599
+     },
+     {
+      "value": 5,
+      "px": 692
+     },
+     {
+      "value": 9.8,
+      "px": 784
+     },
+     {
+      "value": 22,
+      "px": 877
+     },
+     {
+      "value": 29.0,
+      "px": 970
+     },
+     {
+      "value": 43.3,
+      "px": 1062
+     },
+     {
+      "value": 49.6,
+      "px": 1155
+     },
+     {
+      "value": 62.5,
+      "px": 1247
+     },
+     {
+      "value": 100,
+      "px": 1340
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 30,
+      "px": 595
+     },
+     {
+      "value": 40,
+      "px": 522
+     },
+     {
+      "value": 50,
+      "px": 450
+     },
+     {
+      "value": 60,
+      "px": 377
+     },
+     {
+      "value": 70,
+      "px": 305
+     },
+     {
+      "value": 80,
+      "px": 232
+     },
+     {
+      "value": 90,
+      "px": 160
+     }
+    ]
+   },
+   "series": [],
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "V2D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       555,
+       450
+      ],
+      [
+       599,
+       450
+      ],
+      [
+       643,
+       450
+      ],
+      [
+       643,
+       540
+      ],
+      [
+       643,
+       631
+      ],
+      [
+       599,
+       631
+      ],
+      [
+       555,
+       631
+      ],
+      [
+       555,
+       540
+      ]
+     ],
+     "note": "PHYT (0% DOPC), 25–50 °C; V2D denotes inverse bicontinuous diamond cubic phase (Pn3m)"
+    },
+    {
+     "raw": "V2D+H2",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       555,
+       377
+      ],
+      [
+       599,
+       377
+      ],
+      [
+       643,
+       377
+      ],
+      [
+       643,
+       414
+      ],
+      [
+       643,
+       450
+      ],
+      [
+       599,
+       450
+      ],
+      [
+       555,
+       450
+      ],
+      [
+       555,
+       414
+      ]
+     ],
+     "note": "PHYT (0% DOPC), 50–60 °C"
+    },
+    {
+     "raw": "H2",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       555,
+       305
+      ],
+      [
+       599,
+       305
+      ],
+      [
+       643,
+       305
+      ],
+      [
+       643,
+       341
+      ],
+      [
+       643,
+       377
+      ],
+      [
+       599,
+       377
+      ],
+      [
+       555,
+       377
+      ],
+      [
+       555,
+       341
+      ]
+     ],
+     "note": "PHYT (0% DOPC), 60–70 °C"
+    },
+    {
+     "raw": "L2",
+     "phase": "L2",
+     "polygon_px": [
+      [
+       555,
+       160
+      ],
+      [
+       599,
+       160
+      ],
+      [
+       643,
+       160
+      ],
+      [
+       643,
+       232
+      ],
+      [
+       643,
+       305
+      ],
+      [
+       599,
+       305
+      ],
+      [
+       555,
+       305
+      ],
+      [
+       555,
+       232
+      ]
+     ],
+     "note": "PHYT (0% DOPC), 70–90 °C"
+    },
+    {
+     "raw": "V2D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       648,
+       558
+      ],
+      [
+       692,
+       558
+      ],
+      [
+       735,
+       558
+      ],
+      [
+       735,
+       595
+      ],
+      [
+       735,
+       631
+      ],
+      [
+       692,
+       631
+      ],
+      [
+       648,
+       631
+      ],
+      [
+       648,
+       595
+      ]
+     ],
+     "note": "5% DOPC, 25–35 °C"
+    },
+    {
+     "raw": "V2D+H2",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       648,
+       522
+      ],
+      [
+       692,
+       522
+      ],
+      [
+       735,
+       522
+      ],
+      [
+       735,
+       540
+      ],
+      [
+       735,
+       558
+      ],
+      [
+       692,
+       558
+      ],
+      [
+       648,
+       558
+      ],
+      [
+       648,
+       540
+      ]
+     ],
+     "note": "5% DOPC, 35–40 °C"
+    },
+    {
+     "raw": "H2",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       648,
+       268
+      ],
+      [
+       692,
+       268
+      ],
+      [
+       735,
+       268
+      ],
+      [
+       735,
+       395
+      ],
+      [
+       735,
+       522
+      ],
+      [
+       692,
+       522
+      ],
+      [
+       648,
+       522
+      ],
+      [
+       648,
+       395
+      ]
+     ],
+     "note": "5% DOPC, 40–75 °C"
+    },
+    {
+     "raw": "H2+L2",
+     "phase": "H2+L2",
+     "polygon_px": [
+      [
+       648,
+       232
+      ],
+      [
+       692,
+       232
+      ],
+      [
+       735,
+       232
+      ],
+      [
+       735,
+       250
+      ],
+      [
+       735,
+       268
+      ],
+      [
+       692,
+       268
+      ],
+      [
+       648,
+       268
+      ],
+      [
+       648,
+       250
+      ]
+     ],
+     "note": "5% DOPC, 75–80 °C"
+    },
+    {
+     "raw": "L2",
+     "phase": "L2",
+     "polygon_px": [
+      [
+       648,
+       160
+      ],
+      [
+       692,
+       160
+      ],
+      [
+       735,
+       160
+      ],
+      [
+       735,
+       196
+      ],
+      [
+       735,
+       232
+      ],
+      [
+       692,
+       232
+      ],
+      [
+       648,
+       232
+      ],
+      [
+       648,
+       196
+      ]
+     ],
+     "note": "5% DOPC, 80–90 °C"
+    },
+    {
+     "raw": "V2D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       740,
+       522
+      ],
+      [
+       784,
+       522
+      ],
+      [
+       828,
+       522
+      ],
+      [
+       828,
+       577
+      ],
+      [
+       828,
+       631
+      ],
+      [
+       784,
+       631
+      ],
+      [
+       740,
+       631
+      ],
+      [
+       740,
+       577
+      ]
+     ],
+     "note": "9.8% DOPC, 25–40 °C"
+    },
+    {
+     "raw": "V2D+H2",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       740,
+       486
+      ],
+      [
+       784,
+       486
+      ],
+      [
+       828,
+       486
+      ],
+      [
+       828,
+       504
+      ],
+      [
+       828,
+       522
+      ],
+      [
+       784,
+       522
+      ],
+      [
+       740,
+       522
+      ],
+      [
+       740,
+       504
+      ]
+     ],
+     "note": "9.8% DOPC, 40–45 °C"
+    },
+    {
+     "raw": "H2",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       740,
+       160
+      ],
+      [
+       784,
+       160
+      ],
+      [
+       828,
+       160
+      ],
+      [
+       828,
+       323
+      ],
+      [
+       828,
+       486
+      ],
+      [
+       784,
+       486
+      ],
+      [
+       740,
+       486
+      ],
+      [
+       740,
+       323
+      ]
+     ],
+     "note": "9.8% DOPC, 45–90 °C"
+    },
+    {
+     "raw": "V2D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       833,
+       305
+      ],
+      [
+       877,
+       305
+      ],
+      [
+       921,
+       305
+      ],
+      [
+       921,
+       468
+      ],
+      [
+       921,
+       631
+      ],
+      [
+       877,
+       631
+      ],
+      [
+       833,
+       631
+      ],
+      [
+       833,
+       468
+      ]
+     ],
+     "note": "22% DOPC, 25–70 °C"
+    },
+    {
+     "raw": "V2D+H2",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       833,
+       160
+      ],
+      [
+       877,
+       160
+      ],
+      [
+       921,
+       160
+      ],
+      [
+       921,
+       232
+      ],
+      [
+       921,
+       305
+      ],
+      [
+       877,
+       305
+      ],
+      [
+       833,
+       305
+      ],
+      [
+       833,
+       232
+      ]
+     ],
+     "note": "22% DOPC, 70–90 °C"
+    },
+    {
+     "raw": "V2D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       926,
+       160
+      ],
+      [
+       970,
+       160
+      ],
+      [
+       1013,
+       160
+      ],
+      [
+       1013,
+       395
+      ],
+      [
+       1013,
+       631
+      ],
+      [
+       970,
+       631
+      ],
+      [
+       926,
+       631
+      ],
+      [
+       926,
+       395
+      ]
+     ],
+     "note": "29.0% DOPC, 25–90 °C"
+    },
+    {
+     "raw": "Vesicles",
+     "phase": "other",
+     "polygon_px": [
+      [
+       1018,
+       377
+      ],
+      [
+       1062,
+       377
+      ],
+      [
+       1106,
+       377
+      ],
+      [
+       1106,
+       504
+      ],
+      [
+       1106,
+       631
+      ],
+      [
+       1062,
+       631
+      ],
+      [
+       1018,
+       631
+      ],
+      [
+       1018,
+       504
+      ]
+     ],
+     "note": "43.3% DOPC, 25–60 °C"
+    },
+    {
+     "raw": "Vesicles + V2D",
+     "phase": "other+Pn3m",
+     "polygon_px": [
+      [
+       1018,
+       160
+      ],
+      [
+       1062,
+       160
+      ],
+      [
+       1106,
+       160
+      ],
+      [
+       1106,
+       268
+      ],
+      [
+       1106,
+       377
+      ],
+      [
+       1062,
+       377
+      ],
+      [
+       1018,
+       377
+      ],
+      [
+       1018,
+       268
+      ]
+     ],
+     "note": "43.3% DOPC, 60–90 °C"
+    },
+    {
+     "raw": "Vesicles",
+     "phase": "other",
+     "polygon_px": [
+      [
+       1111,
+       268
+      ],
+      [
+       1155,
+       268
+      ],
+      [
+       1199,
+       268
+      ],
+      [
+       1199,
+       450
+      ],
+      [
+       1199,
+       631
+      ],
+      [
+       1155,
+       631
+      ],
+      [
+       1111,
+       631
+      ],
+      [
+       1111,
+       450
+      ]
+     ],
+     "note": "49.6% DOPC, 25–75 °C"
+    },
+    {
+     "raw": "Vesicles + V2D",
+     "phase": "other+Pn3m",
+     "polygon_px": [
+      [
+       1111,
+       160
+      ],
+      [
+       1155,
+       160
+      ],
+      [
+       1199,
+       160
+      ],
+      [
+       1199,
+       214
+      ],
+      [
+       1199,
+       268
+      ],
+      [
+       1155,
+       268
+      ],
+      [
+       1111,
+       268
+      ],
+      [
+       1111,
+       214
+      ]
+     ],
+     "note": "49.6% DOPC, 75–90 °C"
+    },
+    {
+     "raw": "Vesicles + Lα",
+     "phase": "other+Lalpha",
+     "polygon_px": [
+      [
+       1203,
+       232
+      ],
+      [
+       1247,
+       232
+      ],
+      [
+       1291,
+       232
+      ],
+      [
+       1291,
+       432
+      ],
+      [
+       1291,
+       631
+      ],
+      [
+       1247,
+       631
+      ],
+      [
+       1203,
+       631
+      ],
+      [
+       1203,
+       432
+      ]
+     ],
+     "note": "62.5% DOPC, 25–80 °C"
+    },
+    {
+     "raw": "Vesicles",
+     "phase": "other",
+     "polygon_px": [
+      [
+       1203,
+       160
+      ],
+      [
+       1247,
+       160
+      ],
+      [
+       1291,
+       160
+      ],
+      [
+       1291,
+       196
+      ],
+      [
+       1291,
+       232
+      ],
+      [
+       1247,
+       232
+      ],
+      [
+       1203,
+       232
+      ],
+      [
+       1203,
+       196
+      ]
+     ],
+     "note": "62.5% DOPC, 80–90 °C"
+    },
+    {
+     "raw": "Vesicles",
+     "phase": "other",
+     "polygon_px": [
+      [
+       1296,
+       160
+      ],
+      [
+       1340,
+       160
+      ],
+      [
+       1384,
+       160
+      ],
+      [
+       1384,
+       395
+      ],
+      [
+       1384,
+       631
+      ],
+      [
+       1340,
+       631
+      ],
+      [
+       1296,
+       631
+      ],
+      [
+       1296,
+       395
+      ]
+     ],
+     "note": "100% DOPC, 25–90 °C"
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "Panel header: 'A. PHYT + DOPC'. Discrete vertical phase-bar diagram from 25 °C (bottom axis y=631) to 90 °C (top y=160). Printed x-tick labels are 'PHYT', '5% DOPC', '9.8% DOPC', '22% DOPC', '29.0% DOPC', '43.3% DOPC', '49.6% DOPC', '62.5% DOPC', '100% DOPC' (% type not specified on axis). V2D denotes diamond cubic phase (Pn3m)."
+  },
+  {
+   "panel": "B",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    507,
+    808,
+    1432,
+    1280
+   ],
+   "x_axis": {
+    "title": "Concentration of DOPC in GMO",
+    "unit": "other",
+    "scale": "categorical",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 609
+     },
+     {
+      "value": 5.4,
+      "px": 712
+     },
+     {
+      "value": 11.0,
+      "px": 815
+     },
+     {
+      "value": 23.1,
+      "px": 918
+     },
+     {
+      "value": 30.4,
+      "px": 1021
+     },
+     {
+      "value": 45.5,
+      "px": 1124
+     },
+     {
+      "value": 50.9,
+      "px": 1226
+     },
+     {
+      "value": 100,
+      "px": 1329
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 30,
+      "px": 1243
+     },
+     {
+      "value": 40,
+      "px": 1170
+     },
+     {
+      "value": 50,
+      "px": 1098
+     },
+     {
+      "value": 60,
+      "px": 1026
+     },
+     {
+      "value": 70,
+      "px": 953
+     },
+     {
+      "value": 80,
+      "px": 881
+     },
+     {
+      "value": 90,
+      "px": 808
+     }
+    ]
+   },
+   "series": [],
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "V2D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       564,
+       1026
+      ],
+      [
+       610,
+       1026
+      ],
+      [
+       656,
+       1026
+      ],
+      [
+       656,
+       1153
+      ],
+      [
+       656,
+       1279
+      ],
+      [
+       610,
+       1279
+      ],
+      [
+       564,
+       1279
+      ],
+      [
+       564,
+       1153
+      ]
+     ],
+     "note": "GMO (0% DOPC), 25–60 °C; V2D denotes inverse bicontinuous diamond cubic phase (Pn3m)"
+    },
+    {
+     "raw": "V2D+H2",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       564,
+       990
+      ],
+      [
+       610,
+       990
+      ],
+      [
+       656,
+       990
+      ],
+      [
+       656,
+       1008
+      ],
+      [
+       656,
+       1026
+      ],
+      [
+       610,
+       1026
+      ],
+      [
+       564,
+       1026
+      ],
+      [
+       564,
+       1008
+      ]
+     ],
+     "note": "GMO (0% DOPC), 60–65 °C"
+    },
+    {
+     "raw": "H2",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       564,
+       808
+      ],
+      [
+       610,
+       808
+      ],
+      [
+       656,
+       808
+      ],
+      [
+       656,
+       899
+      ],
+      [
+       656,
+       990
+      ],
+      [
+       610,
+       990
+      ],
+      [
+       564,
+       990
+      ],
+      [
+       564,
+       899
+      ]
+     ],
+     "note": "GMO (0% DOPC), 65–90 °C"
+    },
+    {
+     "raw": "V2D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       666,
+       1098
+      ],
+      [
+       712,
+       1098
+      ],
+      [
+       759,
+       1098
+      ],
+      [
+       759,
+       1189
+      ],
+      [
+       759,
+       1279
+      ],
+      [
+       712,
+       1279
+      ],
+      [
+       666,
+       1279
+      ],
+      [
+       666,
+       1189
+      ]
+     ],
+     "note": "5.4% DOPC, 25–50 °C"
+    },
+    {
+     "raw": "V2D+H2",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       666,
+       1026
+      ],
+      [
+       712,
+       1026
+      ],
+      [
+       759,
+       1026
+      ],
+      [
+       759,
+       1062
+      ],
+      [
+       759,
+       1098
+      ],
+      [
+       712,
+       1098
+      ],
+      [
+       666,
+       1098
+      ],
+      [
+       666,
+       1062
+      ]
+     ],
+     "note": "5.4% DOPC, 50–60 °C"
+    },
+    {
+     "raw": "H2",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       666,
+       808
+      ],
+      [
+       712,
+       808
+      ],
+      [
+       759,
+       808
+      ],
+      [
+       759,
+       917
+      ],
+      [
+       759,
+       1026
+      ],
+      [
+       712,
+       1026
+      ],
+      [
+       666,
+       1026
+      ],
+      [
+       666,
+       917
+      ]
+     ],
+     "note": "5.4% DOPC, 60–90 °C"
+    },
+    {
+     "raw": "V2D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       769,
+       1062
+      ],
+      [
+       815,
+       1062
+      ],
+      [
+       861,
+       1062
+      ],
+      [
+       861,
+       1170
+      ],
+      [
+       861,
+       1279
+      ],
+      [
+       815,
+       1279
+      ],
+      [
+       769,
+       1279
+      ],
+      [
+       769,
+       1170
+      ]
+     ],
+     "note": "11.0% DOPC, 25–55 °C"
+    },
+    {
+     "raw": "V2D+H2",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       769,
+       953
+      ],
+      [
+       815,
+       953
+      ],
+      [
+       861,
+       953
+      ],
+      [
+       861,
+       1008
+      ],
+      [
+       861,
+       1062
+      ],
+      [
+       815,
+       1062
+      ],
+      [
+       769,
+       1062
+      ],
+      [
+       769,
+       1008
+      ]
+     ],
+     "note": "11.0% DOPC, 55–70 °C"
+    },
+    {
+     "raw": "H2",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       769,
+       808
+      ],
+      [
+       815,
+       808
+      ],
+      [
+       861,
+       808
+      ],
+      [
+       861,
+       881
+      ],
+      [
+       861,
+       953
+      ],
+      [
+       815,
+       953
+      ],
+      [
+       769,
+       953
+      ],
+      [
+       769,
+       881
+      ]
+     ],
+     "note": "11.0% DOPC, 70–90 °C"
+    },
+    {
+     "raw": "V2D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       872,
+       845
+      ],
+      [
+       918,
+       845
+      ],
+      [
+       964,
+       845
+      ],
+      [
+       964,
+       1062
+      ],
+      [
+       964,
+       1279
+      ],
+      [
+       918,
+       1279
+      ],
+      [
+       872,
+       1279
+      ],
+      [
+       872,
+       1062
+      ]
+     ],
+     "note": "23.1% DOPC, 25–85 °C"
+    },
+    {
+     "raw": "V2D+H2",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       872,
+       808
+      ],
+      [
+       918,
+       808
+      ],
+      [
+       964,
+       808
+      ],
+      [
+       964,
+       826
+      ],
+      [
+       964,
+       845
+      ],
+      [
+       918,
+       845
+      ],
+      [
+       872,
+       845
+      ],
+      [
+       872,
+       826
+      ]
+     ],
+     "note": "23.1% DOPC, 85–90 °C"
+    },
+    {
+     "raw": "V2D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       975,
+       808
+      ],
+      [
+       1021,
+       808
+      ],
+      [
+       1067,
+       808
+      ],
+      [
+       1067,
+       1044
+      ],
+      [
+       1067,
+       1279
+      ],
+      [
+       1021,
+       1279
+      ],
+      [
+       975,
+       1279
+      ],
+      [
+       975,
+       1044
+      ]
+     ],
+     "note": "30.4% DOPC, 25–90 °C"
+    },
+    {
+     "raw": "Vesicles",
+     "phase": "other",
+     "polygon_px": [
+      [
+       1077,
+       881
+      ],
+      [
+       1124,
+       881
+      ],
+      [
+       1170,
+       881
+      ],
+      [
+       1170,
+       1080
+      ],
+      [
+       1170,
+       1279
+      ],
+      [
+       1124,
+       1279
+      ],
+      [
+       1077,
+       1279
+      ],
+      [
+       1077,
+       1080
+      ]
+     ],
+     "note": "45.5% DOPC, 25–80 °C"
+    },
+    {
+     "raw": "Vesicles + V2D",
+     "phase": "other+Pn3m",
+     "polygon_px": [
+      [
+       1077,
+       808
+      ],
+      [
+       1124,
+       808
+      ],
+      [
+       1170,
+       808
+      ],
+      [
+       1170,
+       845
+      ],
+      [
+       1170,
+       881
+      ],
+      [
+       1124,
+       881
+      ],
+      [
+       1077,
+       881
+      ],
+      [
+       1077,
+       845
+      ]
+     ],
+     "note": "45.5% DOPC, 80–90 °C"
+    },
+    {
+     "raw": "Vesicles",
+     "phase": "other",
+     "polygon_px": [
+      [
+       1180,
+       808
+      ],
+      [
+       1226,
+       808
+      ],
+      [
+       1273,
+       808
+      ],
+      [
+       1273,
+       1044
+      ],
+      [
+       1273,
+       1279
+      ],
+      [
+       1226,
+       1279
+      ],
+      [
+       1180,
+       1279
+      ],
+      [
+       1180,
+       1044
+      ]
+     ],
+     "note": "50.9% DOPC, 25–90 °C"
+    },
+    {
+     "raw": "Vesicles",
+     "phase": "other",
+     "polygon_px": [
+      [
+       1283,
+       808
+      ],
+      [
+       1329,
+       808
+      ],
+      [
+       1375,
+       808
+      ],
+      [
+       1375,
+       1044
+      ],
+      [
+       1375,
+       1279
+      ],
+      [
+       1329,
+       1279
+      ],
+      [
+       1283,
+       1279
+      ],
+      [
+       1283,
+       1044
+      ]
+     ],
+     "note": "DOPC (100% DOPC), 25–90 °C"
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "Panel header: 'B. GMO + DOPC'. Discrete vertical phase-bar diagram from 25 °C (bottom axis y=1280) to 90 °C (top y=808). Printed x-tick labels are 'GMO', '5.4% DOPC', '11.0% DOPC', '23.1% DOPC', '30.4% DOPC', '45.5% DOPC', '50.9% DOPC', 'DOPC' (% type not specified on axis). V2D denotes diamond cubic phase (Pn3m)."
+  },
+  {
+   "panel": "C",
+   "kind": "phase_xy",
+   "plot_bbox_px": [
+    291,
+    1450,
+    893,
+    1884
+   ],
+   "x_axis": {
+    "title": "Temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 20,
+      "px": 291
+     },
+     {
+      "value": 30,
+      "px": 374
+     },
+     {
+      "value": 40,
+      "px": 456
+     },
+     {
+      "value": 50,
+      "px": 539
+     },
+     {
+      "value": 60,
+      "px": 621
+     },
+     {
+      "value": 70,
+      "px": 704
+     },
+     {
+      "value": 80,
+      "px": 786
+     },
+     {
+      "value": 90,
+      "px": 869
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Lattice Parameter (Å)",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 20,
+      "px": 1884
+     },
+     {
+      "value": 40,
+      "px": 1812
+     },
+     {
+      "value": 60,
+      "px": 1739
+     },
+     {
+      "value": 80,
+      "px": 1667
+     },
+     {
+      "value": 100,
+      "px": 1594
+     },
+     {
+      "value": 120,
+      "px": 1522
+     },
+     {
+      "value": 140,
+      "px": 1450
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "PHYT",
+     "label": null,
+     "style": "filled black circles, solid black line",
+     "points": [
+      {
+       "x": 25,
+       "y": 67.7,
+       "y_err": null,
+       "px": [
+        333,
+        1712
+       ]
+      },
+      {
+       "x": 30,
+       "y": 65.9,
+       "y_err": null,
+       "px": [
+        374,
+        1718
+       ]
+      },
+      {
+       "x": 35,
+       "y": 64.4,
+       "y_err": null,
+       "px": [
+        415,
+        1724
+       ]
+      },
+      {
+       "x": 40,
+       "y": 63.1,
+       "y_err": null,
+       "px": [
+        456,
+        1728
+       ]
+      },
+      {
+       "x": 45,
+       "y": 61.8,
+       "y_err": null,
+       "px": [
+        497,
+        1733
+       ]
+      },
+      {
+       "x": 50,
+       "y": 61.1,
+       "y_err": null,
+       "px": [
+        539,
+        1735
+       ]
+      },
+      {
+       "x": 55,
+       "y": 60.3,
+       "y_err": null,
+       "px": [
+        580,
+        1738
+       ]
+      }
+     ],
+     "note": "V2D (Pn3m) phase of PHYT"
+    },
+    {
+     "legend": "PHYT",
+     "label": null,
+     "style": "filled black downward triangles, dashed black line",
+     "points": [
+      {
+       "x": 50,
+       "y": 47.9,
+       "y_err": null,
+       "px": [
+        539,
+        1783
+       ]
+      },
+      {
+       "x": 55,
+       "y": 47.3,
+       "y_err": null,
+       "px": [
+        580,
+        1785
+       ]
+      },
+      {
+       "x": 60,
+       "y": 46.5,
+       "y_err": null,
+       "px": [
+        621,
+        1788
+       ]
+      },
+      {
+       "x": 65,
+       "y": 45.7,
+       "y_err": null,
+       "px": [
+        662,
+        1791
+       ]
+      }
+     ],
+     "note": "H2 phase of PHYT (colour-coded to PHYT legend entry; top edge of triangles slightly overlapped by 5.0% DOPC red triangles)"
+    },
+    {
+     "legend": "PHYT",
+     "label": null,
+     "style": "filled black squares, dashed black line",
+     "points": [
+      {
+       "x": 70,
+       "y": 37.3,
+       "y_err": null,
+       "px": [
+        703,
+        1822
+       ]
+      },
+      {
+       "x": 75,
+       "y": 36.6,
+       "y_err": null,
+       "px": [
+        745,
+        1824
+       ]
+      },
+      {
+       "x": 80,
+       "y": 36.2,
+       "y_err": null,
+       "px": [
+        786,
+        1826
+       ]
+      },
+      {
+       "x": 85,
+       "y": 35.9,
+       "y_err": null,
+       "px": [
+        827,
+        1827
+       ]
+      },
+      {
+       "x": 90,
+       "y": 35.5,
+       "y_err": null,
+       "px": [
+        868,
+        1828
+       ]
+      }
+     ],
+     "note": "L2 phase of PHYT (colour-coded to PHYT legend entry)"
+    },
+    {
+     "legend": "5.0% DOPC",
+     "label": null,
+     "style": "filled red circles, solid red line",
+     "points": [
+      {
+       "x": 25,
+       "y": 73.1,
+       "y_err": null,
+       "px": [
+        333,
+        1692
+       ]
+      },
+      {
+       "x": 30,
+       "y": 71.7,
+       "y_err": null,
+       "px": [
+        374,
+        1697
+       ]
+      },
+      {
+       "x": 35,
+       "y": 70.8,
+       "y_err": null,
+       "px": [
+        415,
+        1700
+       ]
+      }
+     ],
+     "note": "V2D (Pn3m) phase of 5.0% DOPC in PHYT"
+    },
+    {
+     "legend": "5.0% DOPC",
+     "label": null,
+     "style": "filled red downward triangles, dotted red line",
+     "points": [
+      {
+       "x": 35,
+       "y": 52.0,
+       "y_err": null,
+       "px": [
+        415,
+        1768
+       ]
+      },
+      {
+       "x": 40,
+       "y": 51.7,
+       "y_err": null,
+       "px": [
+        456,
+        1769
+       ]
+      },
+      {
+       "x": 45,
+       "y": 50.9,
+       "y_err": null,
+       "px": [
+        497,
+        1772
+       ]
+      },
+      {
+       "x": 50,
+       "y": 50.4,
+       "y_err": null,
+       "px": [
+        539,
+        1774
+       ]
+      },
+      {
+       "x": 55,
+       "y": 50.1,
+       "y_err": null,
+       "px": [
+        580,
+        1775
+       ]
+      },
+      {
+       "x": 60,
+       "y": 49.3,
+       "y_err": null,
+       "px": [
+        621,
+        1778
+       ]
+      },
+      {
+       "x": 65,
+       "y": 48.7,
+       "y_err": null,
+       "px": [
+        662,
+        1780
+       ]
+      },
+      {
+       "x": 70,
+       "y": 48.2,
+       "y_err": null,
+       "px": [
+        704,
+        1782
+       ]
+      }
+     ],
+     "note": "H2 phase of 5.0% DOPC in PHYT (colour-coded to 5.0% DOPC legend entry; top edges at 40–70 °C partially overlapped by 9.8% DOPC blue triangles)"
+    },
+    {
+     "legend": "5.0% DOPC",
+     "label": null,
+     "style": "filled red squares, dashed red line",
+     "points": [
+      {
+       "x": 80,
+       "y": 27.6,
+       "y_err": null,
+       "px": [
+        786,
+        1857
+       ]
+      },
+      {
+       "x": 85,
+       "y": 28.6,
+       "y_err": null,
+       "px": [
+        827,
+        1853
+       ]
+      },
+      {
+       "x": 90,
+       "y": 30.6,
+       "y_err": null,
+       "px": [
+        868,
+        1846
+       ]
+      }
+     ],
+     "note": "L2 phase of 5.0% DOPC in PHYT (colour-coded to 5.0% DOPC legend entry)"
+    },
+    {
+     "legend": "9.8% DOPC",
+     "label": null,
+     "style": "filled blue circles, solid blue line",
+     "points": [
+      {
+       "x": 25,
+       "y": 81.0,
+       "y_err": null,
+       "px": [
+        333,
+        1663
+       ]
+      },
+      {
+       "x": 30,
+       "y": 78.7,
+       "y_err": null,
+       "px": [
+        374,
+        1672
+       ]
+      },
+      {
+       "x": 35,
+       "y": 77.0,
+       "y_err": null,
+       "px": [
+        415,
+        1678
+       ]
+      },
+      {
+       "x": 40,
+       "y": 76.1,
+       "y_err": null,
+       "px": [
+        456,
+        1681
+       ]
+      }
+     ],
+     "note": "V2D (Pn3m) phase of 9.8% DOPC in PHYT"
+    },
+    {
+     "legend": "9.8% DOPC",
+     "label": null,
+     "style": "filled blue downward triangles, dotted blue line",
+     "points": [
+      {
+       "x": 40,
+       "y": 54.6,
+       "y_err": null,
+       "px": [
+        456,
+        1759
+       ]
+      },
+      {
+       "x": 45,
+       "y": 54.3,
+       "y_err": null,
+       "px": [
+        497,
+        1760
+       ]
+      },
+      {
+       "x": 50,
+       "y": 53.7,
+       "y_err": null,
+       "px": [
+        539,
+        1762
+       ]
+      },
+      {
+       "x": 55,
+       "y": 53.2,
+       "y_err": null,
+       "px": [
+        580,
+        1764
+       ]
+      },
+      {
+       "x": 60,
+       "y": 52.8,
+       "y_err": null,
+       "px": [
+        621,
+        1765
+       ]
+      },
+      {
+       "x": 65,
+       "y": 52.3,
+       "y_err": null,
+       "px": [
+        662,
+        1767
+       ]
+      },
+      {
+       "x": 70,
+       "y": 51.6,
+       "y_err": null,
+       "px": [
+        704,
+        1770
+       ]
+      },
+      {
+       "x": 75,
+       "y": 51.2,
+       "y_err": null,
+       "px": [
+        745,
+        1771
+       ]
+      },
+      {
+       "x": 80,
+       "y": 50.9,
+       "y_err": null,
+       "px": [
+        786,
+        1772
+       ]
+      },
+      {
+       "x": 85,
+       "y": 50.4,
+       "y_err": null,
+       "px": [
+        827,
+        1774
+       ]
+      },
+      {
+       "x": 90,
+       "y": 49.8,
+       "y_err": null,
+       "px": [
+        868,
+        1776
+       ]
+      }
+     ],
+     "note": "H2 phase of 9.8% DOPC in PHYT (colour-coded to 9.8% DOPC legend entry; at 90 °C top edge slightly overlapped by 22% DOPC green triangle)"
+    },
+    {
+     "legend": "22% DOPC",
+     "label": null,
+     "style": "filled green circles, solid green line",
+     "points": [
+      {
+       "x": 25,
+       "y": 97.0,
+       "y_err": null,
+       "px": [
+        333,
+        1606
+       ]
+      },
+      {
+       "x": 30,
+       "y": 96.8,
+       "y_err": null,
+       "px": [
+        374,
+        1606
+       ]
+      },
+      {
+       "x": 35,
+       "y": 96.6,
+       "y_err": null,
+       "px": [
+        415,
+        1607
+       ]
+      },
+      {
+       "x": 40,
+       "y": 96.4,
+       "y_err": null,
+       "px": [
+        456,
+        1608
+       ]
+      },
+      {
+       "x": 45,
+       "y": 94.1,
+       "y_err": null,
+       "px": [
+        497,
+        1616
+       ]
+      },
+      {
+       "x": 50,
+       "y": 91.4,
+       "y_err": null,
+       "px": [
+        539,
+        1626
+       ]
+      },
+      {
+       "x": 55,
+       "y": 89.1,
+       "y_err": null,
+       "px": [
+        580,
+        1634
+       ]
+      },
+      {
+       "x": 60,
+       "y": 87.6,
+       "y_err": null,
+       "px": [
+        621,
+        1640
+       ]
+      },
+      {
+       "x": 65,
+       "y": 86.0,
+       "y_err": null,
+       "px": [
+        662,
+        1645
+       ]
+      },
+      {
+       "x": 70,
+       "y": 85.4,
+       "y_err": null,
+       "px": [
+        704,
+        1647
+       ]
+      },
+      {
+       "x": 75,
+       "y": 85.6,
+       "y_err": null,
+       "px": [
+        745,
+        1647
+       ]
+      },
+      {
+       "x": 80,
+       "y": 85.6,
+       "y_err": null,
+       "px": [
+        786,
+        1647
+       ]
+      },
+      {
+       "x": 85,
+       "y": 85.6,
+       "y_err": null,
+       "px": [
+        827,
+        1647
+       ]
+      }
+     ],
+     "note": "V2D (Pn3m) phase of 22% DOPC in PHYT (no green circle or connecting line drawn beyond 85 °C)"
+    },
+    {
+     "legend": "22% DOPC",
+     "label": null,
+     "style": "filled green downward triangles, dotted green line",
+     "points": [
+      {
+       "x": 70,
+       "y": 59.0,
+       "y_err": null,
+       "px": [
+        704,
+        1743
+       ]
+      },
+      {
+       "x": 75,
+       "y": 58.2,
+       "y_err": null,
+       "px": [
+        745,
+        1746
+       ]
+      },
+      {
+       "x": 80,
+       "y": 58.2,
+       "y_err": null,
+       "px": [
+        786,
+        1746
+       ]
+      },
+      {
+       "x": 85,
+       "y": 57.3,
+       "y_err": null,
+       "px": [
+        827,
+        1749
+       ]
+      },
+      {
+       "x": 90,
+       "y": 52.7,
+       "y_err": null,
+       "px": [
+        868,
+        1766
+       ]
+      }
+     ],
+     "note": "H2 phase of 22% DOPC in PHYT (colour-coded to 22% DOPC legend entry)"
+    },
+    {
+     "legend": "29% DOPC",
+     "label": null,
+     "style": "filled purple circles, solid purple line",
+     "points": [
+      {
+       "x": 25,
+       "y": 120.2,
+       "y_err": null,
+       "px": [
+        333,
+        1522
+       ]
+      },
+      {
+       "x": 30,
+       "y": 120.0,
+       "y_err": null,
+       "px": [
+        374,
+        1522
+       ]
+      },
+      {
+       "x": 35,
+       "y": 120.0,
+       "y_err": null,
+       "px": [
+        415,
+        1522
+       ]
+      },
+      {
+       "x": 40,
+       "y": 120.2,
+       "y_err": null,
+       "px": [
+        456,
+        1522
+       ]
+      },
+      {
+       "x": 45,
+       "y": 119.4,
+       "y_err": null,
+       "px": [
+        497,
+        1525
+       ]
+      },
+      {
+       "x": 50,
+       "y": 116.6,
+       "y_err": null,
+       "px": [
+        539,
+        1535
+       ]
+      },
+      {
+       "x": 55,
+       "y": 112.6,
+       "y_err": null,
+       "px": [
+        580,
+        1549
+       ]
+      },
+      {
+       "x": 60,
+       "y": 108.0,
+       "y_err": null,
+       "px": [
+        621,
+        1566
+       ]
+      },
+      {
+       "x": 65,
+       "y": 103.8,
+       "y_err": null,
+       "px": [
+        662,
+        1581
+       ]
+      },
+      {
+       "x": 70,
+       "y": 100.6,
+       "y_err": null,
+       "px": [
+        704,
+        1592
+       ]
+      },
+      {
+       "x": 75,
+       "y": 98.2,
+       "y_err": null,
+       "px": [
+        745,
+        1601
+       ]
+      },
+      {
+       "x": 80,
+       "y": 96.2,
+       "y_err": null,
+       "px": [
+        786,
+        1609
+       ]
+      },
+      {
+       "x": 85,
+       "y": 94.1,
+       "y_err": null,
+       "px": [
+        827,
+        1616
+       ]
+      },
+      {
+       "x": 90,
+       "y": 86.9,
+       "y_err": null,
+       "px": [
+        868,
+        1642
+       ]
+      }
+     ],
+     "note": "V2D (Pn3m) phase of 29% DOPC in PHYT"
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "PHYT + DOPC lattice parameter vs temperature. Legend lists compositions by colour (shown with circle markers); circles with solid lines represent V2D (Pn3m), downward triangles with dotted/dashed lines represent H2, and squares with dashed lines represent L2, matching Panel A phase transitions."
+  },
+  {
+   "panel": "D",
+   "kind": "phase_xy",
+   "plot_bbox_px": [
+    1051,
+    1453,
+    1654,
+    1888
+   ],
+   "x_axis": {
+    "title": "Temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 20,
+      "px": 1051
+     },
+     {
+      "value": 30,
+      "px": 1134
+     },
+     {
+      "value": 40,
+      "px": 1216
+     },
+     {
+      "value": 50,
+      "px": 1299
+     },
+     {
+      "value": 60,
+      "px": 1382
+     },
+     {
+      "value": 70,
+      "px": 1464
+     },
+     {
+      "value": 80,
+      "px": 1547
+     },
+     {
+      "value": 90,
+      "px": 1630
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Lattice Parameter (Å)",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 40,
+      "px": 1888
+     },
+     {
+      "value": 60,
+      "px": 1801
+     },
+     {
+      "value": 80,
+      "px": 1714
+     },
+     {
+      "value": 100,
+      "px": 1627
+     },
+     {
+      "value": 120,
+      "px": 1540
+     },
+     {
+      "value": 140,
+      "px": 1453
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "GMO",
+     "label": null,
+     "style": "filled black circles, solid black line",
+     "points": [
+      {
+       "x": 25,
+       "y": 95.2,
+       "y_err": null,
+       "px": [
+        1092,
+        1648
+       ]
+      },
+      {
+       "x": 30,
+       "y": 91.4,
+       "y_err": null,
+       "px": [
+        1134,
+        1664
+       ]
+      },
+      {
+       "x": 35,
+       "y": 88.0,
+       "y_err": null,
+       "px": [
+        1175,
+        1679
+       ]
+      },
+      {
+       "x": 40,
+       "y": 85.1,
+       "y_err": null,
+       "px": [
+        1216,
+        1692
+       ]
+      },
+      {
+       "x": 45,
+       "y": 82.8,
+       "y_err": null,
+       "px": [
+        1258,
+        1702
+       ]
+      },
+      {
+       "x": 50,
+       "y": 80.6,
+       "y_err": null,
+       "px": [
+        1299,
+        1711
+       ]
+      },
+      {
+       "x": 55,
+       "y": 78.7,
+       "y_err": null,
+       "px": [
+        1340,
+        1720
+       ]
+      },
+      {
+       "x": 60,
+       "y": 78.0,
+       "y_err": null,
+       "px": [
+        1382,
+        1723
+       ]
+      }
+     ],
+     "note": "V2D (Pn3m) phase of GMO; at 25, 40 and 45 °C top edge of black circle is partially overlapped by 5.4% DOPC red circle"
+    },
+    {
+     "legend": "GMO",
+     "label": null,
+     "style": "filled black downward triangles, dotted black line",
+     "points": [
+      {
+       "x": 60,
+       "y": 58.3,
+       "y_err": null,
+       "px": [
+        1382,
+        1808
+       ]
+      },
+      {
+       "x": 65,
+       "y": 57.9,
+       "y_err": null,
+       "px": [
+        1423,
+        1810
+       ]
+      },
+      {
+       "x": 70,
+       "y": 57.0,
+       "y_err": null,
+       "px": [
+        1464,
+        1814
+       ]
+      },
+      {
+       "x": 75,
+       "y": 56.1,
+       "y_err": null,
+       "px": [
+        1506,
+        1818
+       ]
+      },
+      {
+       "x": 80,
+       "y": 55.6,
+       "y_err": null,
+       "px": [
+        1547,
+        1820
+       ]
+      },
+      {
+       "x": 85,
+       "y": 54.9,
+       "y_err": null,
+       "px": [
+        1588,
+        1823
+       ]
+      },
+      {
+       "x": 90,
+       "y": 54.0,
+       "y_err": null,
+       "px": [
+        1630,
+        1827
+       ]
+      }
+     ],
+     "note": "H2 phase of GMO (colour-coded to GMO legend entry; top edges partially overlapped by 5.4% DOPC red triangles)"
+    },
+    {
+     "legend": "5.4% DOPC",
+     "label": null,
+     "style": "filled red circles, solid red line",
+     "points": [
+      {
+       "x": 25,
+       "y": 97.2,
+       "y_err": null,
+       "px": [
+        1092,
+        1639
+       ]
+      },
+      {
+       "x": 30,
+       "y": 96.1,
+       "y_err": null,
+       "px": [
+        1134,
+        1644
+       ]
+      },
+      {
+       "x": 35,
+       "y": 93.4,
+       "y_err": null,
+       "px": [
+        1175,
+        1656
+       ]
+      },
+      {
+       "x": 40,
+       "y": 87.8,
+       "y_err": null,
+       "px": [
+        1216,
+        1680
+       ]
+      },
+      {
+       "x": 45,
+       "y": 85.6,
+       "y_err": null,
+       "px": [
+        1258,
+        1690
+       ]
+      },
+      {
+       "x": 50,
+       "y": 85.0,
+       "y_err": null,
+       "px": [
+        1299,
+        1692
+       ]
+      },
+      {
+       "x": 55,
+       "y": 83.1,
+       "y_err": null,
+       "px": [
+        1340,
+        1701
+       ]
+      }
+     ],
+     "note": "V2D (Pn3m) phase of 5.4% DOPC in GMO"
+    },
+    {
+     "legend": "5.4% DOPC",
+     "label": null,
+     "style": "filled red downward triangles, dotted red line",
+     "points": [
+      {
+       "x": 50,
+       "y": 61.2,
+       "y_err": null,
+       "px": [
+        1299,
+        1796
+       ]
+      },
+      {
+       "x": 55,
+       "y": 60.9,
+       "y_err": null,
+       "px": [
+        1340,
+        1797
+       ]
+      },
+      {
+       "x": 60,
+       "y": 60.4,
+       "y_err": null,
+       "px": [
+        1382,
+        1799
+       ]
+      },
+      {
+       "x": 65,
+       "y": 59.5,
+       "y_err": null,
+       "px": [
+        1423,
+        1803
+       ]
+      },
+      {
+       "x": 70,
+       "y": 58.3,
+       "y_err": null,
+       "px": [
+        1464,
+        1808
+       ]
+      },
+      {
+       "x": 75,
+       "y": 57.9,
+       "y_err": null,
+       "px": [
+        1506,
+        1810
+       ]
+      },
+      {
+       "x": 80,
+       "y": 57.2,
+       "y_err": null,
+       "px": [
+        1547,
+        1813
+       ]
+      },
+      {
+       "x": 85,
+       "y": 56.5,
+       "y_err": null,
+       "px": [
+        1588,
+        1816
+       ]
+      },
+      {
+       "x": 90,
+       "y": 55.6,
+       "y_err": null,
+       "px": [
+        1630,
+        1820
+       ]
+      }
+     ],
+     "note": "H2 phase of 5.4% DOPC in GMO (colour-coded to 5.4% DOPC legend entry; top edges at 55–90 °C partially overlapped by 11% DOPC blue triangles)"
+    },
+    {
+     "legend": "11% DOPC",
+     "label": null,
+     "style": "filled blue circles, solid blue line",
+     "points": [
+      {
+       "x": 25,
+       "y": 104.0,
+       "y_err": null,
+       "px": [
+        1092,
+        1610
+       ]
+      },
+      {
+       "x": 30,
+       "y": 102.2,
+       "y_err": null,
+       "px": [
+        1134,
+        1618
+       ]
+      },
+      {
+       "x": 35,
+       "y": 97.8,
+       "y_err": null,
+       "px": [
+        1175,
+        1637
+       ]
+      },
+      {
+       "x": 40,
+       "y": 94.4,
+       "y_err": null,
+       "px": [
+        1216,
+        1651
+       ]
+      },
+      {
+       "x": 45,
+       "y": 91.7,
+       "y_err": null,
+       "px": [
+        1258,
+        1663
+       ]
+      },
+      {
+       "x": 50,
+       "y": 89.7,
+       "y_err": null,
+       "px": [
+        1299,
+        1672
+       ]
+      },
+      {
+       "x": 55,
+       "y": 88.5,
+       "y_err": null,
+       "px": [
+        1340,
+        1677
+       ]
+      },
+      {
+       "x": 60,
+       "y": 87.8,
+       "y_err": null,
+       "px": [
+        1382,
+        1680
+       ]
+      },
+      {
+       "x": 65,
+       "y": 87.1,
+       "y_err": null,
+       "px": [
+        1423,
+        1683
+       ]
+      }
+     ],
+     "note": "V2D (Pn3m) phase of 11% DOPC in GMO"
+    },
+    {
+     "legend": "11% DOPC",
+     "label": null,
+     "style": "filled blue downward triangles, dotted blue line",
+     "points": [
+      {
+       "x": 55,
+       "y": 62.6,
+       "y_err": null,
+       "px": [
+        1341,
+        1790
+       ]
+      },
+      {
+       "x": 60,
+       "y": 62.1,
+       "y_err": null,
+       "px": [
+        1382,
+        1792
+       ]
+      },
+      {
+       "x": 65,
+       "y": 61.9,
+       "y_err": null,
+       "px": [
+        1423,
+        1793
+       ]
+      },
+      {
+       "x": 70,
+       "y": 61.3,
+       "y_err": null,
+       "px": [
+        1464,
+        1795
+       ]
+      },
+      {
+       "x": 75,
+       "y": 60.5,
+       "y_err": null,
+       "px": [
+        1506,
+        1799
+       ]
+      },
+      {
+       "x": 80,
+       "y": 59.8,
+       "y_err": null,
+       "px": [
+        1547,
+        1802
+       ]
+      },
+      {
+       "x": 85,
+       "y": 59.1,
+       "y_err": null,
+       "px": [
+        1588,
+        1805
+       ]
+      },
+      {
+       "x": 90,
+       "y": 58.4,
+       "y_err": null,
+       "px": [
+        1629,
+        1808
+       ]
+      }
+     ],
+     "note": "H2 phase of 11% DOPC in GMO (colour-coded to 11% DOPC legend entry)"
+    },
+    {
+     "legend": "23% DOPC",
+     "label": null,
+     "style": "filled green circles, solid green line",
+     "points": [
+      {
+       "x": 25,
+       "y": 114.7,
+       "y_err": null,
+       "px": [
+        1092,
+        1563
+       ]
+      },
+      {
+       "x": 30,
+       "y": 115.5,
+       "y_err": null,
+       "px": [
+        1134,
+        1560
+       ]
+      },
+      {
+       "x": 35,
+       "y": 115.5,
+       "y_err": null,
+       "px": [
+        1175,
+        1560
+       ]
+      },
+      {
+       "x": 40,
+       "y": 115.5,
+       "y_err": null,
+       "px": [
+        1216,
+        1560
+       ]
+      },
+      {
+       "x": 45,
+       "y": 115.5,
+       "y_err": null,
+       "px": [
+        1258,
+        1560
+       ]
+      },
+      {
+       "x": 50,
+       "y": 114.8,
+       "y_err": null,
+       "px": [
+        1299,
+        1563
+       ]
+      },
+      {
+       "x": 55,
+       "y": 108.7,
+       "y_err": null,
+       "px": [
+        1340,
+        1589
+       ]
+      },
+      {
+       "x": 60,
+       "y": 104.0,
+       "y_err": null,
+       "px": [
+        1382,
+        1610
+       ]
+      },
+      {
+       "x": 65,
+       "y": 101.1,
+       "y_err": null,
+       "px": [
+        1423,
+        1622
+       ]
+      },
+      {
+       "x": 70,
+       "y": 99.9,
+       "y_err": null,
+       "px": [
+        1464,
+        1627
+       ]
+      },
+      {
+       "x": 75,
+       "y": 97.3,
+       "y_err": null,
+       "px": [
+        1506,
+        1639
+       ]
+      },
+      {
+       "x": 80,
+       "y": 94.6,
+       "y_err": null,
+       "px": [
+        1547,
+        1651
+       ]
+      },
+      {
+       "x": 85,
+       "y": 91.9,
+       "y_err": null,
+       "px": [
+        1588,
+        1662
+       ]
+      }
+     ],
+     "note": "V2D (Pn3m) phase of 23% DOPC in GMO"
+    },
+    {
+     "legend": "23% DOPC",
+     "label": null,
+     "style": "filled green downward triangles, dotted green line",
+     "points": [
+      {
+       "x": 85,
+       "y": 63.6,
+       "y_err": null,
+       "px": [
+        1588,
+        1785
+       ]
+      },
+      {
+       "x": 90,
+       "y": 46.0,
+       "y_err": null,
+       "px": [
+        1630,
+        1862
+       ]
+      }
+     ],
+     "note": "H2 phase of 23% DOPC in GMO (colour-coded to 23% DOPC legend entry)"
+    },
+    {
+     "legend": "30% DOPC",
+     "label": null,
+     "style": "filled purple circles, solid purple line",
+     "points": [
+      {
+       "x": 25,
+       "y": 119.3,
+       "y_err": null,
+       "px": [
+        1092,
+        1543
+       ]
+      },
+      {
+       "x": 30,
+       "y": 120.3,
+       "y_err": null,
+       "px": [
+        1134,
+        1539
+       ]
+      },
+      {
+       "x": 35,
+       "y": 121.0,
+       "y_err": null,
+       "px": [
+        1175,
+        1536
+       ]
+      },
+      {
+       "x": 40,
+       "y": 121.3,
+       "y_err": null,
+       "px": [
+        1216,
+        1535
+       ]
+      },
+      {
+       "x": 45,
+       "y": 122.1,
+       "y_err": null,
+       "px": [
+        1258,
+        1531
+       ]
+      },
+      {
+       "x": 50,
+       "y": 122.2,
+       "y_err": null,
+       "px": [
+        1299,
+        1531
+       ]
+      },
+      {
+       "x": 55,
+       "y": 122.1,
+       "y_err": null,
+       "px": [
+        1340,
+        1531
+       ]
+      },
+      {
+       "x": 60,
+       "y": 121.3,
+       "y_err": null,
+       "px": [
+        1382,
+        1534
+       ]
+      },
+      {
+       "x": 65,
+       "y": 120.0,
+       "y_err": null,
+       "px": [
+        1423,
+        1540
+       ]
+      },
+      {
+       "x": 70,
+       "y": 117.4,
+       "y_err": null,
+       "px": [
+        1464,
+        1551
+       ]
+      },
+      {
+       "x": 75,
+       "y": 114.4,
+       "y_err": null,
+       "px": [
+        1506,
+        1564
+       ]
+      },
+      {
+       "x": 80,
+       "y": 110.9,
+       "y_err": null,
+       "px": [
+        1547,
+        1580
+       ]
+      },
+      {
+       "x": 85,
+       "y": 107.8,
+       "y_err": null,
+       "px": [
+        1588,
+        1593
+       ]
+      },
+      {
+       "x": 90,
+       "y": 105.4,
+       "y_err": null,
+       "px": [
+        1629,
+        1604
+       ]
+      }
+     ],
+     "note": "V2D (Pn3m) phase of 30% DOPC in GMO"
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "GMO + DOPC lattice parameter vs temperature. Legend lists compositions by colour (shown with circle markers); circles with solid lines represent V2D (Pn3m) and downward triangles with dotted lines represent H2, matching Panel B phase transitions."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "Figure caption at bottom of image is cropped mid-sentence ('Fig. 9 The effect of the addition of DOPC on the equilibrium phase behaviour of (A) PHYT and (B) GMO. The effect of the addition of DOPC on lattice...'), cutting off explicit description of Panels C and D and their phase-symbol shapes.",
+  "Context text extraction mentions 'scanned from 25–85 °C', whereas all four panels in Fig. 9 plot data from 25 to 90 °C.",
+  "Concentration percentage type (wt% vs mol%) is not printed on the axes or legends of Panels A–D, so concentration units are normalised to 'other'."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "8X4P8E3A_fig9.png",
+  "size": [
+   1828,
+   2011
+  ],
+  "scale": 1,
+  "step": 200,
+  "minor": 40,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

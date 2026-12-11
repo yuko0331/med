@@ -1,0 +1,431 @@
+{
+ "study_id": "ZAAQAEY7",
+ "formulations": [
+  {
+   "label": "Dimodan_pH2",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Dimodan",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 70.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Pure Dimodan U/J control bulk mesophase at pH 2 (150 mM KCl/HEPES buffer adjusted with HCl) tested by CPOM between sealed glass slides without excess solution; 70:30 lipid/solution w/w basis inferred from the corresponding functionalized bulk mesophase."
+  },
+  {
+   "label": "Dimodan_pH7",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Dimodan",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 70.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Pure Dimodan U/J control bulk mesophase at pH 7 (150 mM KCl/HEPES buffer adjusted with NaOH) tested by CPOM between sealed glass slides without excess solution; 70:30 lipid/solution w/w basis inferred from the corresponding functionalized bulk mesophase."
+  },
+  {
+   "label": "97_3_pH2_blank",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Dimodan",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 67.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic_acid",
+     "class": "oil",
+     "wt_pct": 2.1,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "As-prepared drug-free bulk mesophase: 70 wt% lipid blend (97:3 w/w Dimodan U/J to linoleic acid; ethanol mixing solvent completely evaporated under vacuum) and 30 wt% pH 2 aqueous buffer (150 mM KCl/HEPES adjusted with HCl). For diffusion, SAXS, and UV-vis blank measurements, 0.19 cm3 was further equilibrated for 3 days at 37 °C in 2.31 cm3 excess pH 2 buffer (equilibrium water wt% not reported)."
+  },
+  {
+   "label": "97_3_pH7_blank",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Dimodan",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 67.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic_acid",
+     "class": "oil",
+     "wt_pct": 2.1,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "As-prepared drug-free bulk mesophase: 70 wt% lipid blend (97:3 w/w Dimodan U/J to linoleic acid; ethanol mixing solvent completely evaporated under vacuum) and 30 wt% pH 7 aqueous buffer (150 mM KCl/HEPES adjusted with NaOH). For diffusion, SAXS, and UV-vis blank measurements, 0.19 cm3 was further equilibrated for 3 days at 37 °C in 2.31 cm3 excess pH 7 buffer (equilibrium water wt% not reported)."
+  },
+  {
+   "label": "97_3_pH2_loaded",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Dimodan",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 67.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic_acid",
+     "class": "oil",
+     "wt_pct": 2.1,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.92,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "phloroglucinol",
+     "wt_pct": 0.08,
+     "raw": "0.25 wt % in water solution",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "As-prepared bulk mesophase: 3.5 g (70 wt%) 97:3 w/w Dimodan U/J:linoleic acid blend + 1.5 g (30 wt%) pH 2 aqueous solution (150 mM KCl/HEPES adjusted with HCl containing 0.25 wt% phloroglucinol, giving 0.075 wt% drug and 29.925 wt% buffer before rounding; ethanol mixing solvent evaporated). Prior to release, 0.19 cm3 was equilibrated for 3 days at 37 °C in 2.31 cm3 of excess 0.25 wt% phloroglucinol solution (post-equilibration water and drug wt% not reported)."
+  },
+  {
+   "label": "97_3_pH7_loaded",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Dimodan",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 67.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic_acid",
+     "class": "oil",
+     "wt_pct": 2.1,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.92,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "phloroglucinol",
+     "wt_pct": 0.08,
+     "raw": "0.25 wt % in water solution",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "As-prepared bulk mesophase: 3.5 g (70 wt%) 97:3 w/w Dimodan U/J:linoleic acid blend + 1.5 g (30 wt%) pH 7 aqueous solution (150 mM KCl/HEPES adjusted with NaOH containing 0.25 wt% phloroglucinol, giving 0.075 wt% drug and 29.925 wt% buffer before rounding; ethanol mixing solvent evaporated). Prior to release, 0.19 cm3 was equilibrated for 3 days at 37 °C in 2.31 cm3 of excess 0.25 wt% phloroglucinol solution (post-equilibration water and drug wt% not reported)."
+  },
+  {
+   "label": "ML97_LA3_pH7_drug",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monolinolein",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 67.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic_acid",
+     "class": "oil",
+     "wt_pct": 2.1,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.92,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "phloroglucinol",
+     "wt_pct": 0.08,
+     "raw": "0.25 wt % phloroglucinol",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "As-prepared bulk mesophase (duplicate extraction of 97_3_pH7_loaded): 3.5 g (70 wt%) 97:3 w/w Dimodan U/J:linoleic acid blend + 1.5 g (30 wt%) pH 7 150 mM KCl/HEPES solution containing 0.25 wt% phloroglucinol (0.075 wt% drug and 29.925 wt% buffer before rounding; ethanol mixing solvent evaporated). Prior to release, 0.19 cm3 was equilibrated for 3 days at 37 °C in 2.31 cm3 of excess 0.25 wt% phloroglucinol solution (post-equilibration water and drug wt% not reported)."
+  },
+  {
+   "label": "ML97_LA3_pH2_drug",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monolinolein",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 67.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic_acid",
+     "class": "oil",
+     "wt_pct": 2.1,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.92,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "phloroglucinol",
+     "wt_pct": 0.08,
+     "raw": "0.25 wt % phloroglucinol",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "As-prepared bulk mesophase (duplicate extraction of 97_3_pH2_loaded): 3.5 g (70 wt%) 97:3 w/w Dimodan U/J:linoleic acid blend + 1.5 g (30 wt%) pH 2 150 mM KCl/HEPES solution containing 0.25 wt% phloroglucinol (0.075 wt% drug and 29.925 wt% buffer before rounding; ethanol mixing solvent evaporated). Prior to release, 0.19 cm3 was equilibrated for 3 days at 37 °C in 2.31 cm3 of excess 0.25 wt% phloroglucinol solution (post-equilibration water and drug wt% not reported)."
+  },
+  {
+   "label": "ML97_LA3_pH7_blank",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monolinolein",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 67.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic_acid",
+     "class": "oil",
+     "wt_pct": 2.1,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "As-prepared drug-free bulk mesophase (duplicate extraction of 97_3_pH7_blank): 70 wt% 97:3 w/w Dimodan U/J:linoleic acid blend (ethanol mixing solvent evaporated) and 30 wt% pH 7 150 mM KCl/HEPES buffer. Tested directly at 70:30 for CPOM, and after 3-day equilibration in excess pH 7 buffer for SAXS, diffusion, and UV-vis blank (post-equilibration water wt% not reported)."
+  },
+  {
+   "label": "ML97_LA3_pH2_blank",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monolinolein",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 67.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic_acid",
+     "class": "oil",
+     "wt_pct": 2.1,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "As-prepared drug-free bulk mesophase (duplicate extraction of 97_3_pH2_blank): 70 wt% 97:3 w/w Dimodan U/J:linoleic acid blend (ethanol mixing solvent evaporated) and 30 wt% pH 2 150 mM KCl/HEPES buffer. Tested directly at 70:30 for CPOM, and after 3-day equilibration in excess pH 2 buffer for SAXS, diffusion, and UV-vis blank (post-equilibration water wt% not reported)."
+  },
+  {
+   "label": "ML100_pH7_blank",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monolinolein",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 70.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Pure Dimodan U/J control bulk mesophase at pH 7 (duplicate extraction of Dimodan_pH7; 150 mM KCl/HEPES adjusted with NaOH) tested at 70:30 w/w by CPOM between sealed glass slides."
+  },
+  {
+   "label": "ML100_pH2_blank",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monolinolein",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 70.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Pure Dimodan U/J control bulk mesophase at pH 2 (duplicate extraction of Dimodan_pH2; 150 mM KCl/HEPES adjusted with HCl) tested at 70:30 w/w by CPOM between sealed glass slides."
+  }
+ ],
+ "doses": [
+  {
+   "test": "Fixed pH 2 release",
+   "label": "97_3_pH2_loaded",
+   "dose_mg": null,
+   "sample_amount": "0.19 cm³ bulk mesophase",
+   "area_cm2": 0.77,
+   "how": "dose_mg not determinable: 0.19 cm3 of 70:30 mesophase (density/mass unstated) was equilibrated for 3 days at 37 °C in 2.31 cm3 of 0.25 wt% phloroglucinol solution before replacing with drug-free buffer, causing unmeasured swelling and drug partitioning; total diffusion area = 2 x 0.385 cm2 = 0.77 cm2",
+   "evidence": "The LLC sample with a volume of 0.19 cm3 was exposed to the excess solution with a volume of 2.31 cm3 via two free surfaces of 0.385 cm2 each... The tubes were then filled with the phloroglucinol solution and sealed... allowed to equilibrate in the setup at 37 °C for 3 days."
+  },
+  {
+   "test": "Fixed pH 7 release",
+   "label": "97_3_pH7_loaded",
+   "dose_mg": null,
+   "sample_amount": "0.19 cm³ bulk mesophase",
+   "area_cm2": 0.77,
+   "how": "dose_mg not determinable: 0.19 cm3 of 70:30 mesophase (density/mass unstated) was equilibrated for 3 days at 37 °C in 2.31 cm3 of 0.25 wt% phloroglucinol solution before replacing with drug-free buffer, causing unmeasured swelling and drug partitioning; total diffusion area = 2 x 0.385 cm2 = 0.77 cm2",
+   "evidence": "The LLC sample with a volume of 0.19 cm3 was exposed to the excess solution with a volume of 2.31 cm3 via two free surfaces of 0.385 cm2 each... The tubes were then filled with the phloroglucinol solution and sealed... allowed to equilibrate in the setup at 37 °C for 3 days."
+  },
+  {
+   "test": "Sequential pH 7 → 2 → 7 release",
+   "label": "97_3_pH7_loaded",
+   "dose_mg": null,
+   "sample_amount": "0.19 cm³ bulk mesophase",
+   "area_cm2": 0.77,
+   "how": "dose_mg not determinable: 0.19 cm3 of 70:30 mesophase (density/mass unstated) was equilibrated for 3 days at 37 °C in 2.31 cm3 of 0.25 wt% phloroglucinol solution before replacing with drug-free buffer, causing unmeasured swelling and drug partitioning; total diffusion area = 2 x 0.385 cm2 = 0.77 cm2",
+   "evidence": "The LLC sample with a volume of 0.19 cm3 was exposed to the excess solution with a volume of 2.31 cm3 via two free surfaces of 0.385 cm2 each... The tubes were then filled with the phloroglucinol solution and sealed... allowed to equilibrate in the setup at 37 °C for 3 days."
+  },
+  {
+   "test": "R1_pH7 [agy] Fig 5a, Fig 5b",
+   "label": "ML97_LA3_pH7_drug",
+   "dose_mg": null,
+   "sample_amount": "0.19 cm3 bulk mesophase",
+   "area_cm2": 0.77,
+   "how": "dose_mg not determinable: 0.19 cm3 of 70:30 mesophase (density/mass unstated) was equilibrated for 3 days at 37 °C in 2.31 cm3 of 0.25 wt% phloroglucinol solution before replacing with drug-free buffer, causing unmeasured swelling and drug partitioning; total diffusion area = 2 x 0.385 cm2 = 0.77 cm2",
+   "evidence": "The LLC sample with a volume of 0.19 cm3 was exposed to the excess solution with a volume of 2.31 cm3 via two free surfaces of 0.385 cm2 each... The tubes were then filled with the phloroglucinol solution and sealed... allowed to equilibrate in the setup at 37 °C for 3 days."
+  },
+  {
+   "test": "R2_pH2 [agy] Fig 5a, Fig 5b",
+   "label": "ML97_LA3_pH2_drug",
+   "dose_mg": null,
+   "sample_amount": "0.19 cm3 bulk mesophase",
+   "area_cm2": 0.77,
+   "how": "dose_mg not determinable: 0.19 cm3 of 70:30 mesophase (density/mass unstated) was equilibrated for 3 days at 37 °C in 2.31 cm3 of 0.25 wt% phloroglucinol solution before replacing with drug-free buffer, causing unmeasured swelling and drug partitioning; total diffusion area = 2 x 0.385 cm2 = 0.77 cm2",
+   "evidence": "The LLC sample with a volume of 0.19 cm3 was exposed to the excess solution with a volume of 2.31 cm3 via two free surfaces of 0.385 cm2 each... The tubes were then filled with the phloroglucinol solution and sealed... allowed to equilibrate in the setup at 37 °C for 3 days."
+  }
+ ],
+ "flags": [
+  "Duplicate formulation and release-test records exist in INPUT from two merged extractions: Dimodan_pH2/pH7 correspond to ML100_pH2/pH7_blank; 97_3_pH2/pH7_blank correspond to ML97_LA3_pH2/pH7_blank; 97_3_pH2/pH7_loaded correspond to ML97_LA3_pH2/pH7_drug; and Fixed pH 2/7 release correspond to R2_pH2/R1_pH7 [agy] Fig 5a, Fig 5b.",
+  "Pre-test equilibration in excess solution alters composition from the prepared 70:30 bulk mesophase: for release, SAXS, and diffusion experiments, 0.19 cm3 of the prepared 70:30 w/w mesophase was equilibrated for 3 days at 37 °C in 2.31 cm3 of excess solution (containing 0.25 wt% phloroglucinol for release samples, or drug-free buffer for blank/diffusion/SAXS samples) to reach excess-water thermodynamic equilibrium (Im3m at pH 7, HII at pH 2). Post-equilibration water wt% and partitioned drug wt% are not reported; normalized wt% values represent the prepared 70:30 bulk mesophase dispensed into the PMMA holder.",
+  "dose_mg cannot be determined for the release tests (do not use the pre-equilibration ~0.14 mg drug in 0.19 cm3 of 70:30 gel): during the 3-day pre-equilibration in 2.31 cm3 of 0.25 wt% phloroglucinol solution (~5.78 mg drug in bath), substantial additional drug entered the mesophase via swelling and partitioning. From the reported pH 7 Higuchi slope (5e-8 mol cm^-2 s^-0.5) and MW 126.11 g/mol, ~0.58 mg was already released at 4 h across 0.77 cm2 (>4x the initial ~0.14 mg), which is also why the authors normalized % release in Fig. 5a by the >50-100 h plateau rather than a known loaded dose.",
+  "NON_PERCENT_SERIES entry 'Sequential pH 7 → 2 → 7 release' (Fig. 6, and likewise Fig. 5b) plots cumulative moles of phloroglucinol released per unit area Q (mol/cm2, ~1e-6 to 1e-5 mol/cm2, explaining max_value 0.0 after rounding) vs t^0.5 (s^0.5); converting Q to % released is not possible without the unreported post-equilibration dose_mg. Also note the PMMA cell has two exposed faces of 0.385 cm2 each (total area 0.77 cm2)."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

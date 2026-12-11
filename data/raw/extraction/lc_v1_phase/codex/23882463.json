@@ -1,0 +1,907 @@
+{
+ "pmid": "23882463",
+ "pmcid": "PMC3800112",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Drug-free bulk monoolein mesophases were screened by SAXS under membrane protein crystallization conditions."
+ },
+ "system": "Monoolein (MO) mixed with aqueous β-octylglucoside (βOG) in sodium phosphate buffer",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "MO:aqueous solution volume ratio (v/v) for on-chip samples. Gravimetric ratios are recorded separately in extra.",
+ "formulations": [
+  {
+   "label": "MO/5% βOG",
+   "comp": {
+    "MO": 55,
+    "aqueous solution": 45
+   },
+   "extra": {
+    "βOG": "5% v/w in aqueous solution",
+    "NaH2PO4": "25 mM, pH 5.5"
+   },
+   "drug_loaded": false,
+   "note": "Chips A–D used on-chip detergent dilution. Chips E and F used premixed detergent solution.",
+   "src": "Table 1; Sample preparation"
+  },
+  {
+   "label": "MO/6.7% βOG",
+   "comp": {
+    "MO": 55,
+    "aqueous solution": 45
+   },
+   "extra": {
+    "βOG": "6.7% in aqueous solution",
+    "NaH2PO4": "25 mM, pH 5.5"
+   },
+   "drug_loaded": false,
+   "note": "Chips A–D used on-chip detergent dilution.",
+   "src": "Table 1; Sample preparation; Fig 2 caption"
+  },
+  {
+   "label": "MO/8.3% βOG",
+   "comp": {
+    "MO": 55,
+    "aqueous solution": 45
+   },
+   "extra": {
+    "βOG": "8.3% in aqueous solution",
+    "NaH2PO4": "25 mM, pH 5.5"
+   },
+   "drug_loaded": false,
+   "note": "Chips A–D used on-chip detergent dilution.",
+   "src": "Table 1; Sample preparation; Fig 2 caption"
+  },
+  {
+   "label": "MO/10% βOG",
+   "comp": {
+    "MO": 55,
+    "aqueous solution": 45
+   },
+   "extra": {
+    "βOG": "10% v/w in aqueous solution",
+    "NaH2PO4": "25 mM, pH 5.5"
+   },
+   "drug_loaded": false,
+   "note": "Chips A–D used on-chip detergent dilution. Chips G and H used premixed detergent solution.",
+   "src": "Table 1; Sample preparation"
+  },
+  {
+   "label": "CS-1",
+   "comp": {},
+   "extra": {
+    "MO:solution": "55:45 w/w",
+    "βOG": "5% v/w in aqueous solution",
+    "NaH2PO4": "25 mM, pH 5.5"
+   },
+   "drug_loaded": false,
+   "note": "Gravimetrically prepared in coupled syringes and dispensed into glass capillaries.",
+   "src": "Table 1; Sample preparation; Lattice parameters: comparison of the on-chip and the standard method"
+  },
+  {
+   "label": "CS-2",
+   "comp": {},
+   "extra": {
+    "MO:solution": "55:45 w/w",
+    "βOG": "10% v/w in aqueous solution",
+    "NaH2PO4": "25 mM, pH 5.5"
+   },
+   "drug_loaded": false,
+   "note": "Gravimetrically prepared in coupled syringes and dispensed into glass capillaries.",
+   "src": "Table 1; Sample preparation; Lattice parameters: comparison of the on-chip and the standard method"
+  },
+  {
+   "label": "MO_dehydrated",
+   "comp": {},
+   "extra": {
+    "water loss": "2% of water from the sample"
+   },
+   "drug_loaded": false,
+   "note": "Additional dehydration test. Final composition and starting ratio were not explicitly reported for this test.",
+   "src": "Lattice parameters: comparison of the on-chip and the standard method"
+  },
+  {
+   "label": "MO_water_60_40_literature",
+   "comp": {},
+   "extra": {
+    "MO:water": "60:40 w/w"
+   },
+   "drug_loaded": false,
+   "note": "Literature comparator only. Caffrey et al. reported alternative cubic phases for putatively identical compositions.",
+   "src": "Lattice parameters: comparison of the on-chip and the standard method, citing reference 14"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MO/5% βOG",
+   "state": "Chip A, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 182,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip A (182 ± 2 Å)"
+  },
+  {
+   "label": "MO/6.7% βOG",
+   "state": "Chip A, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 185,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip A (185 ± 3 Å)"
+  },
+  {
+   "label": "MO/6.7% βOG",
+   "state": "Chip A, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 49.2,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip A"
+  },
+  {
+   "label": "MO/8.3% βOG",
+   "state": "Chip A, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 136,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip A (136 ± 1 Å)"
+  },
+  {
+   "label": "MO/8.3% βOG",
+   "state": "Chip A, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 215,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip A (215 ± 12 Å)"
+  },
+  {
+   "label": "MO/8.3% βOG",
+   "state": "Chip A, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 49.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip A"
+  },
+  {
+   "label": "MO/10% βOG",
+   "state": "Chip A, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 144,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip A (144 ± 3 Å)"
+  },
+  {
+   "label": "MO/10% βOG",
+   "state": "Chip A, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 49.8,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip A"
+  },
+  {
+   "label": "MO/5% βOG",
+   "state": "Chip B, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 187,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip B (187 ± 3 Å)"
+  },
+  {
+   "label": "MO/5% βOG",
+   "state": "Chip B, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 49.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip B"
+  },
+  {
+   "label": "MO/6.7% βOG",
+   "state": "Chip B, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 183,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip B (183 ± 6 Å)"
+  },
+  {
+   "label": "MO/6.7% βOG",
+   "state": "Chip B, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 48.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip B"
+  },
+  {
+   "label": "MO/8.3% βOG",
+   "state": "Chip B, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 136,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip B (136 ± 1 Å)"
+  },
+  {
+   "label": "MO/8.3% βOG",
+   "state": "Chip B, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 190,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip B"
+  },
+  {
+   "label": "MO/8.3% βOG",
+   "state": "Chip B, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 49.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip B"
+  },
+  {
+   "label": "MO/10% βOG",
+   "state": "Chip B, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 146,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip B (146 ± 2 Å)"
+  },
+  {
+   "label": "MO/10% βOG",
+   "state": "Chip B, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 49.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip B"
+  },
+  {
+   "label": "MO/5% βOG",
+   "state": "Chip C, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 181,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip C (181 ± 2 Å)"
+  },
+  {
+   "label": "MO/5% βOG",
+   "state": "Chip C, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 48.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip C"
+  },
+  {
+   "label": "MO/6.7% βOG",
+   "state": "Chip C, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 198,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip C (198 ± 1 Å)"
+  },
+  {
+   "label": "MO/6.7% βOG",
+   "state": "Chip C, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 49.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip C"
+  },
+  {
+   "label": "MO/8.3% βOG",
+   "state": "Chip C, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 143,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip C (143 ± 3 Å)"
+  },
+  {
+   "label": "MO/8.3% βOG",
+   "state": "Chip C, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 191,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip C"
+  },
+  {
+   "label": "MO/8.3% βOG",
+   "state": "Chip C, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 49.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip C"
+  },
+  {
+   "label": "MO/10% βOG",
+   "state": "Chip C, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 144,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip C (144 ± 2 Å)"
+  },
+  {
+   "label": "MO/10% βOG",
+   "state": "Chip C, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 49.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip C"
+  },
+  {
+   "label": "MO/5% βOG",
+   "state": "Chip D, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 179,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip D (179 ± 1 Å)"
+  },
+  {
+   "label": "MO/6.7% βOG",
+   "state": "Chip D, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 193,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip D (193 ± 2 Å)"
+  },
+  {
+   "label": "MO/6.7% βOG",
+   "state": "Chip D, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 49.8,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip D"
+  },
+  {
+   "label": "MO/8.3% βOG",
+   "state": "Chip D, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 141,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip D (141 ± 2 Å)"
+  },
+  {
+   "label": "MO/8.3% βOG",
+   "state": "Chip D, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 215,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip D (215 ± 3 Å)"
+  },
+  {
+   "label": "MO/8.3% βOG",
+   "state": "Chip D, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 50.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip D"
+  },
+  {
+   "label": "MO/10% βOG",
+   "state": "Chip D, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 145,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip D (145 ± 2 Å)"
+  },
+  {
+   "label": "MO/10% βOG",
+   "state": "Chip D, equilibrated after thawing",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 50.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip D"
+  },
+  {
+   "label": "MO/5% βOG",
+   "state": "Chip E, premixed detergent solution, four identical samples",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 181,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip E (181 ± 2 Å)"
+  },
+  {
+   "label": "MO/5% βOG",
+   "state": "Chip E, premixed detergent solution, four identical samples",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 48.6,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip E"
+  },
+  {
+   "label": "MO/5% βOG",
+   "state": "Chip F, premixed detergent solution, four identical samples",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 182,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip F (182 ± 3 Å)"
+  },
+  {
+   "label": "MO/5% βOG",
+   "state": "Chip F, premixed detergent solution, four identical samples",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 48.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip F"
+  },
+  {
+   "label": "MO/10% βOG",
+   "state": "Chip G, premixed detergent solution, four identical samples",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 148,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip G (148 ± 3 Å)"
+  },
+  {
+   "label": "MO/10% βOG",
+   "state": "Chip G, premixed detergent solution, four identical samples",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 49.8,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip G"
+  },
+  {
+   "label": "MO/10% βOG",
+   "state": "Chip H, premixed detergent solution, four identical samples",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 148,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip H (148 ± 8 Å)"
+  },
+  {
+   "label": "MO/10% βOG",
+   "state": "Chip H, premixed detergent solution, four identical samples",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 49.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Chip H"
+  },
+  {
+   "label": "CS-1",
+   "state": "Coupled-syringe preparation, initial glass capillary measurements",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 177,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, CS-1 (177 ± 2 Å)"
+  },
+  {
+   "label": "CS-1",
+   "state": "Coupled-syringe preparation, initial glass capillary measurements",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 48.4,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, CS-1"
+  },
+  {
+   "label": "CS-2",
+   "state": "Coupled-syringe preparation, initial glass capillary measurements",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 173,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, CS-2 (173 ± 1 Å)"
+  },
+  {
+   "label": "CS-2",
+   "state": "Coupled-syringe preparation, initial glass capillary measurements",
+   "temp_raw": "25 ± 1 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 49.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, CS-2"
+  },
+  {
+   "label": "MO/5% βOG",
+   "state": "On-chip example diffractogram, coexisting Ia3d and Lalpha",
+   "temp_raw": "25 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 180,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Fig 4b caption; Sample preparation"
+  },
+  {
+   "label": "MO/5% βOG",
+   "state": "On-chip example diffractogram, coexisting Ia3d and Lalpha",
+   "temp_raw": "25 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 48.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Fig 4b caption; Sample preparation"
+  },
+  {
+   "label": "CS-1",
+   "state": "Capillary example diffractogram, coexisting Ia3d and Lalpha",
+   "temp_raw": "25 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 177,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Fig 4c caption; Sample preparation"
+  },
+  {
+   "label": "CS-1",
+   "state": "Capillary example diffractogram, coexisting Ia3d and Lalpha",
+   "temp_raw": "25 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 48.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Fig 4c caption; Sample preparation"
+  },
+  {
+   "label": "CS-2",
+   "state": "After 24 h of storage at 23 °C, one sealed capillary retained the original Pn3m lattice parameter",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 173,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Lattice parameters: comparison of the on-chip and the standard method"
+  },
+  {
+   "label": "CS-2",
+   "state": "After 24 h of storage at 23 °C, one sealed capillary",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 152,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Lattice parameters: comparison of the on-chip and the standard method"
+  },
+  {
+   "label": "CS-2",
+   "state": "After 24 h of storage at 23 °C, two sealed capillaries",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 144,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Lattice parameters: comparison of the on-chip and the standard method"
+  },
+  {
+   "label": "CS-2",
+   "state": "After 24 h of storage at 23 °C, Lalpha coexisted with Pn3m in all four capillaries. Reported range 48.9 – 49.1 Å.",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Lattice parameters: comparison of the on-chip and the standard method"
+  },
+  {
+   "label": "MO_dehydrated",
+   "state": "After loss of 2% of water, Pn3m transitioned to Ia3d",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": null,
+   "src": "Lattice parameters: comparison of the on-chip and the standard method"
+  },
+  {
+   "label": "MO/5% βOG",
+   "state": "Predominantly lamellar immediately after 5–7 freeze-thaw-mix cycles",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Optical microscopy",
+   "src": "Fig 3b caption; Chip operation: mixing"
+  },
+  {
+   "label": "MO/6.7% βOG",
+   "state": "Predominantly lamellar immediately after 5–7 freeze-thaw-mix cycles",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Optical microscopy",
+   "src": "Fig 3b caption; Chip operation: mixing"
+  },
+  {
+   "label": "MO/8.3% βOG",
+   "state": "Predominantly lamellar immediately after 5–7 freeze-thaw-mix cycles",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Optical microscopy",
+   "src": "Fig 3b caption; Chip operation: mixing"
+  },
+  {
+   "label": "MO/10% βOG",
+   "state": "Predominantly lamellar immediately after 5–7 freeze-thaw-mix cycles",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Optical microscopy",
+   "src": "Fig 3b caption; Chip operation: mixing"
+  },
+  {
+   "label": "MO/8.3% βOG",
+   "state": "After 30 min at 23 °C, predominantly lamellar appearance with interspersed cubic regions",
+   "temp_raw": "23 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Optical and cross-polarized microscopy",
+   "src": "Fig 3c,d caption; Chip operation: mixing"
+  },
+  {
+   "label": "MO/10% βOG",
+   "state": "After 30 min at 23 °C, predominantly lamellar appearance with interspersed cubic regions",
+   "temp_raw": "23 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Optical and cross-polarized microscopy",
+   "src": "Fig 3c,d caption; Chip operation: mixing"
+  },
+  {
+   "label": "MO_water_60_40_literature",
+   "state": "Literature comparator, one reported outcome for putatively identical MO:water mixtures",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": null,
+   "src": "Lattice parameters: comparison of the on-chip and the standard method, citing reference 14"
+  },
+  {
+   "label": "MO_water_60_40_literature",
+   "state": "Literature comparator, alternative reported outcome for putatively identical MO:water mixtures",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": null,
+   "src": "Lattice parameters: comparison of the on-chip and the standard method, citing reference 14"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Relative phase amount versus aqueous βOG concentration (5%, 6.7%, 8.3%, 10%) at MO:solution 55:45 v/v and 25 ± 1 °C. Phases: Ia3d, Pn3m, Lalpha.",
+   "src": "Fig 5 caption; Table 1; Trends in phase behavior of lipidic mesophases"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 5: relative amounts of Ia3d, Pn3m and Lalpha at four aqueous βOG concentrations in chips A–D, 25 ± 1 °C."
+ ],
+ "flags": [
+  "Sample preparation identifies βOG as a detergent. Its percentage refers to the aqueous solution before mixing with MO.",
+  "Sample preparation specifies % v/w for 5%, 10% and 20% βOG. Table 1 gives 6.7% and 8.3% without repeating the basis.",
+  "Sample preparation reports several drops of red food coloring in detergent-free on-chip diluent. Preliminary off-chip tests found unchanged phase behavior.",
+  "The comparison text specifies 55:45 w/w for capillaries. Table 1 headings and Fig 4 caption give 55:45 v/v. CS-1 and CS-2 follow gravimetric preparation.",
+  "Fig 4c is mapped to CS-1 by preparation method and βOG concentration. Fig 4 reports example diffractograms. Table 1 reports averages.",
+  "Sample preparation gives 25 ± 0.5 °C for data collection. Table 1 and Fig 5 give 25 ± 1 °C.",
+  "Table 1 footnote b gives lattice parameter SD <0.5 Å for all Lalpha phases. Blank cells supply no lattice parameter.",
+  "Table 1 phase entries sharing a formulation and chip identify phases observed in the same sample. Chips E–H each average four identical preparations.",
+  "Fig 3a shows non-uniform cubic and lamellar regions during mixing. Fig 3b shows a predominantly lamellar transient state.",
+  "Fig 3c,d and mixing text describe predominantly cubic appearance at 5% and 6.7% βOG after 30 min at 23 °C. Cubic symmetry was unresolved.",
+  "The capillary comparison attributes changes after 24 h to possible minute water loss. Final hydration was unmeasured.",
+  "Chip operation: mixing cites previously published viscosity estimates. This study reports no formulation-specific rheological measurements."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1+prompt_v1_phase_addendum.md"
+}

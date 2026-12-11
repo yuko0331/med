@@ -1,0 +1,602 @@
+{
+ "task_id": "IXMN95TU_fig4",
+ "image_size": [
+  834,
+  2181
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    234,
+    211,
+    761,
+    720
+   ],
+   "x_axis": {
+    "title": "time, h",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 234
+     },
+     {
+      "value": 12,
+      "px": 366
+     },
+     {
+      "value": 24,
+      "px": 498
+     },
+     {
+      "value": 36,
+      "px": 629
+     },
+     {
+      "value": 48,
+      "px": 761
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "drug released, %",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 720
+     },
+     {
+      "value": 25,
+      "px": 593
+     },
+     {
+      "value": 50,
+      "px": 466
+     },
+     {
+      "value": 75,
+      "px": 338
+     },
+     {
+      "value": 100,
+      "px": 211
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "(27.5 :10 : 57.5)",
+     "label": "MG13_27.5_10_57.5",
+     "style": "filled black squares, solid line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        234,
+        720
+       ]
+      },
+      {
+       "x": 2,
+       "y": 11.58,
+       "y_err": null,
+       "px": [
+        255,
+        661
+       ]
+      },
+      {
+       "x": 5,
+       "y": 24.34,
+       "y_err": 1.47,
+       "px": [
+        289,
+        596
+       ]
+      },
+      {
+       "x": 8,
+       "y": 33.56,
+       "y_err": null,
+       "px": [
+        321,
+        549
+       ]
+      },
+      {
+       "x": 24,
+       "y": 59.08,
+       "y_err": 4.02,
+       "px": [
+        497,
+        419
+       ]
+      },
+      {
+       "x": 48,
+       "y": 74.58,
+       "y_err": 4.27,
+       "px": [
+        760,
+        340
+       ]
+      }
+     ],
+     "note": "Legend header is 'GMO:water:2-pyrrolidone'. At t = 0 h, the marker overlaps with the other series at the origin. At t = 2 h, the upper half of the filled square is occluded behind the open square of (37.5 :10 :47.5); at t = 5 h, only the upper error bar cap protrudes above the marker while the lower cap is obscured."
+    },
+    {
+     "legend": "(37.5 :10 :47.5)",
+     "label": "MG13_37.5_10_47.5",
+     "style": "open white squares with black border, solid line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        234,
+        720
+       ]
+      },
+      {
+       "x": 2,
+       "y": 13.15,
+       "y_err": null,
+       "px": [
+        255,
+        653
+       ]
+      },
+      {
+       "x": 5,
+       "y": 21.98,
+       "y_err": null,
+       "px": [
+        289,
+        608
+       ]
+      },
+      {
+       "x": 8,
+       "y": 29.24,
+       "y_err": null,
+       "px": [
+        321,
+        571
+       ]
+      },
+      {
+       "x": 24,
+       "y": 47.3,
+       "y_err": 4.02,
+       "px": [
+        497,
+        479
+       ]
+      },
+      {
+       "x": 48,
+       "y": 61.63,
+       "y_err": 2.99,
+       "px": [
+        760,
+        406
+       ]
+      }
+     ],
+     "note": "Legend header is 'GMO:water:2-pyrrolidone'. At t = 0 h, the marker overlaps with the other series at the origin. Smaller error bars at t = 2, 5, and 8 h do not extend visibly beyond the marker."
+    },
+    {
+     "legend": "(47.5 :10 :37.5)",
+     "label": "MG13_47.5_10_37.5",
+     "style": "filled black diamonds, solid line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        234,
+        720
+       ]
+      },
+      {
+       "x": 2,
+       "y": 7.65,
+       "y_err": null,
+       "px": [
+        255,
+        681
+       ]
+      },
+      {
+       "x": 5,
+       "y": 14.72,
+       "y_err": null,
+       "px": [
+        289,
+        645
+       ]
+      },
+      {
+       "x": 8,
+       "y": 21.98,
+       "y_err": null,
+       "px": [
+        322,
+        608
+       ]
+      },
+      {
+       "x": 24,
+       "y": 39.06,
+       "y_err": null,
+       "px": [
+        498,
+        521
+       ]
+      },
+      {
+       "x": 48,
+       "y": 52.01,
+       "y_err": 3.88,
+       "px": [
+        761,
+        455
+       ]
+      }
+     ],
+     "note": "Legend header is 'GMO:water:2-pyrrolidone'. At t = 0 h, the marker is hidden behind the open diamond and square markers at the origin. Error bars at t <= 24 h do not extend visibly beyond the diamond markers."
+    },
+    {
+     "legend": "(57.5 :10 :27.5)",
+     "label": "MG13_57.5_10_27.5",
+     "style": "open white diamonds with black border, solid line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        234,
+        720
+       ]
+      },
+      {
+       "x": 2,
+       "y": 5.69,
+       "y_err": 2.26,
+       "px": [
+        255,
+        691
+       ]
+      },
+      {
+       "x": 5,
+       "y": 10.6,
+       "y_err": 2.31,
+       "px": [
+        289,
+        666
+       ]
+      },
+      {
+       "x": 8,
+       "y": 16.09,
+       "y_err": 2.26,
+       "px": [
+        322,
+        638
+       ]
+      },
+      {
+       "x": 24,
+       "y": 30.23,
+       "y_err": 2.01,
+       "px": [
+        498,
+        566
+       ]
+      },
+      {
+       "x": 48,
+       "y": 39.84,
+       "y_err": 4.91,
+       "px": [
+        761,
+        517
+       ]
+      }
+     ],
+     "note": "Legend header is 'GMO:water:2-pyrrolidone'. At t = 0 h, the open diamond overlaps with the other series at the origin. At t = 2 h, the upper error bar cap is obscured by the filled diamond of (47.5 :10 :37.5), so y_err is read from the lower error bar half-length."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Clear cumulative release plot over 0-48 h (sampled at 0, 2, 5, 8, 24, and 48 h) for four GMO:water:2-pyrrolidone weight ratios. All four series overlap at (0, 0), and at t = 2 h the open square partially overlaps the filled square."
+  },
+  {
+   "panel": "B",
+   "kind": "release",
+   "plot_bbox_px": [
+    233,
+    866,
+    767,
+    1391
+   ],
+   "x_axis": {
+    "title": "time, (h)^1/2",
+    "unit": "sqrt_h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 233
+     },
+     {
+      "value": 1,
+      "px": 340
+     },
+     {
+      "value": 2,
+      "px": 447
+     },
+     {
+      "value": 3,
+      "px": 554
+     },
+     {
+      "value": 4,
+      "px": 661
+     },
+     {
+      "value": 5,
+      "px": 767
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "drug released, %",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1391
+     },
+     {
+      "value": 25,
+      "px": 1260
+     },
+     {
+      "value": 50,
+      "px": 1129
+     },
+     {
+      "value": 75,
+      "px": 998
+     },
+     {
+      "value": 100,
+      "px": 866
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "(27.5 :10 : 57.5)",
+     "label": "MG13_27.5_10_57.5",
+     "style": "filled black squares, thick solid linear trendline",
+     "points": [
+      {
+       "x": 1.41,
+       "y": 11.53,
+       "y_err": null,
+       "px": [
+        383,
+        1330
+       ]
+      },
+      {
+       "x": 2.24,
+       "y": 24.5,
+       "y_err": null,
+       "px": [
+        472,
+        1262
+       ]
+      },
+      {
+       "x": 2.83,
+       "y": 33.46,
+       "y_err": null,
+       "px": [
+        535,
+        1215
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 59.01,
+       "y_err": null,
+       "px": [
+        756,
+        1081
+       ]
+      }
+     ],
+     "note": "Legend header is 'GMO:water:2-pyrrolidone'. At x = 1.41 h^(1/2) (t = 2 h), the upper half of the filled square is occluded behind the open square of (37.5 :10 :47.5)."
+    },
+    {
+     "legend": "(37.5 :10 :47.5)",
+     "label": "MG13_37.5_10_47.5",
+     "style": "open white squares with black border, thin solid linear trendline",
+     "points": [
+      {
+       "x": 1.41,
+       "y": 12.87,
+       "y_err": null,
+       "px": [
+        383,
+        1323
+       ]
+      },
+      {
+       "x": 2.24,
+       "y": 22.02,
+       "y_err": null,
+       "px": [
+        472,
+        1275
+       ]
+      },
+      {
+       "x": 2.83,
+       "y": 29.27,
+       "y_err": null,
+       "px": [
+        535,
+        1237
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 47.38,
+       "y_err": null,
+       "px": [
+        756,
+        1142
+       ]
+      }
+     ],
+     "note": "Legend header is 'GMO:water:2-pyrrolidone'."
+    },
+    {
+     "legend": "(47.5 :10 :37.5)",
+     "label": "MG13_47.5_10_37.5",
+     "style": "filled black diamonds, thin solid linear trendline",
+     "points": [
+      {
+       "x": 1.41,
+       "y": 7.34,
+       "y_err": null,
+       "px": [
+        384,
+        1352
+       ]
+      },
+      {
+       "x": 2.24,
+       "y": 14.78,
+       "y_err": null,
+       "px": [
+        472,
+        1313
+       ]
+      },
+      {
+       "x": 2.83,
+       "y": 22.4,
+       "y_err": null,
+       "px": [
+        535,
+        1273
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 38.99,
+       "y_err": null,
+       "px": [
+        756,
+        1186
+       ]
+      }
+     ],
+     "note": "Legend header is 'GMO:water:2-pyrrolidone'."
+    },
+    {
+     "legend": "(57.5 :10 :27.5)",
+     "label": "MG13_57.5_10_27.5",
+     "style": "open white diamonds with black border, dashed linear trendline",
+     "points": [
+      {
+       "x": 1.41,
+       "y": 5.43,
+       "y_err": null,
+       "px": [
+        384,
+        1362
+       ]
+      },
+      {
+       "x": 2.24,
+       "y": 10.58,
+       "y_err": null,
+       "px": [
+        472,
+        1335
+       ]
+      },
+      {
+       "x": 2.83,
+       "y": 15.92,
+       "y_err": null,
+       "px": [
+        535,
+        1307
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 30.22,
+       "y_err": null,
+       "px": [
+        756,
+        1232
+       ]
+      }
+     ],
+     "note": "Legend header is 'GMO:water:2-pyrrolidone'."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Higuchi square-root-of-time release plot corresponding to the 2, 5, 8, and 24 h points of Panel A, with fitted linear regression lines and no error bars drawn."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "C",
+   "why": "Rheology bar chart showing viscosity (mPa.s) versus GMO:water:2-pyrrolidone formulation ratio"
+  }
+ ],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "IXMN95TU_fig4.png",
+  "size": [
+   834,
+   2181
+  ],
+  "scale": 1,
+  "step": 200,
+  "minor": 40,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

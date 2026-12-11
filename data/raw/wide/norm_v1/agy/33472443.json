@@ -1,0 +1,90 @@
+{
+ "study_id": "33472443",
+ "formulations": [
+  {
+   "label": "ROLG",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 62.23,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 6.22,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.11,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "resveratrol",
+     "wt_pct": 0.44,
+     "raw": "42 mg per batch (4.4 mg/g in gel)",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Prepared from batch masses of 6 g GMO, 0.6 g ethanol, 3 g purified water, and 42 mg (0.042 g) resveratrol (total batch mass 9.642 g; exact loading 4.36 mg/g, reported in text as 4.4 mg/g)."
+  },
+  {
+   "label": "blank LCG",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 62.5,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 6.25,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.25,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Drug-free lamellar crystalline gel vehicle at GMO/ethanol/purified water weight ratio 6:0.6:3 (corresponding to 6 g GMO, 0.6 g ethanol, and 3 g purified water; total 9.6 g)."
+  }
+ ],
+ "doses": [
+  {
+   "test": "R1",
+   "label": "ROLG",
+   "dose_mg": 4.0,
+   "sample_amount": "1 g ROLG",
+   "area_cm2": null,
+   "how": "reported directly as 4 mg resveratrol in 1 g ROLG (note: 1 g x 4.36 mg/g from batch masses = 4.36 mg; 1 g x 4.4 mg/g reported loading = 4.4 mg)",
+   "evidence": "The administered dose was 1 g and contained 0.6 g ethanol and 4 mg resveratrol."
+  }
+ ],
+ "flags": [
+  "In release test R1 ('In vitro drug release from ROLGs'), the article states 'The administered dose was 1 g and contained 0.6 g ethanol and 4 mg resveratrol.' From the batch recipe (6 g GMO + 0.6 g ethanol + 3 g water + 42 mg resveratrol = 9.642 g), 1 g of ROLG contains 0.062 g ethanol (6.22 wt%, matching the 6% ethanol control in the safety study) and 4.36 mg resveratrol (reported as 4.4 mg/g in Abstract and Results); '0.6 g ethanol' in 1 g appears to be a typo for 0.06 g (or the whole-batch ethanol mass) and '4 mg' a 1-sig-fig rounding.",
+  "Ex vivo corneal permeation experiments (Fig 5B, Franz cell, 0.5 cm2 area, 1 g sample) also tested resveratrol in hyaluronic acid suspensions (RHSs), whose composition is not given in the article (not in FORMULATIONS or RELEASE_ONLY_LABELS)."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

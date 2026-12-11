@@ -1,0 +1,1671 @@
+{
+ "task_id": "NCWPKCWT_fig4",
+ "image_size": [
+  1865,
+  2290
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    708,
+    108,
+    1289,
+    556
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 707.5
+     },
+     {
+      "value": 24,
+      "px": 785.0
+     },
+     {
+      "value": 48,
+      "px": 862.5
+     },
+     {
+      "value": 72,
+      "px": 939.5
+     },
+     {
+      "value": 96,
+      "px": 1017.5
+     },
+     {
+      "value": 120,
+      "px": 1094.5
+     },
+     {
+      "value": 144,
+      "px": 1172.5
+     },
+     {
+      "value": 168,
+      "px": 1249.5
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "VEGF release (cumulative %)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 555.5
+     },
+     {
+      "value": 20,
+      "px": 443.5
+     },
+     {
+      "value": 40,
+      "px": 332.5
+     },
+     {
+      "value": 60,
+      "px": 220.0
+     },
+     {
+      "value": 80,
+      "px": 108.5
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "0% OG",
+     "label": "F1",
+     "style": "filled black circles, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        707.5,
+        555.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 1.36,
+       "y_err": null,
+       "px": [
+        727.3,
+        547.9
+       ]
+      },
+      {
+       "x": 12,
+       "y": 2.11,
+       "y_err": null,
+       "px": [
+        746.1,
+        543.7
+       ]
+      },
+      {
+       "x": 24,
+       "y": 3.11,
+       "y_err": 1.43,
+       "px": [
+        785.1,
+        538.1
+       ]
+      },
+      {
+       "x": 48,
+       "y": 4.3,
+       "y_err": 2.15,
+       "px": [
+        862.4,
+        531.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 6.55,
+       "y_err": 1.43,
+       "px": [
+        940.0,
+        518.9
+       ]
+      },
+      {
+       "x": 120,
+       "y": 8.93,
+       "y_err": null,
+       "px": [
+        1094.8,
+        505.6
+       ]
+      },
+      {
+       "x": 168,
+       "y": 9.26,
+       "y_err": null,
+       "px": [
+        1249.4,
+        503.7
+       ]
+      }
+     ],
+     "note": "Mapped to F1 via Panels B and C ('F1 (0% OG)'). Marker at t=0 overlaps the other three series at the origin; small error bars at t=6, 12, 120, 168 h do not protrude beyond the marker on this y-scale (see Panel C)."
+    },
+    {
+     "legend": "3.15% OG",
+     "label": "F2",
+     "style": "filled red squares, solid red line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        707.5,
+        555.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 2.08,
+       "y_err": null,
+       "px": [
+        727.1,
+        543.9
+       ]
+      },
+      {
+       "x": 12,
+       "y": 3.57,
+       "y_err": null,
+       "px": [
+        746.1,
+        535.6
+       ]
+      },
+      {
+       "x": 24,
+       "y": 5.57,
+       "y_err": null,
+       "px": [
+        784.8,
+        524.4
+       ]
+      },
+      {
+       "x": 48,
+       "y": 7.79,
+       "y_err": null,
+       "px": [
+        862.1,
+        512.0
+       ]
+      },
+      {
+       "x": 72,
+       "y": 10.38,
+       "y_err": null,
+       "px": [
+        939.9,
+        497.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 13.69,
+       "y_err": null,
+       "px": [
+        1094.6,
+        479.0
+       ]
+      },
+      {
+       "x": 168,
+       "y": 15.05,
+       "y_err": 2.4,
+       "px": [
+        1249.5,
+        471.4
+       ]
+      }
+     ],
+     "note": "Mapped to F2 via Panels B and D ('F2 (3.15% OG)'). Marker at t=0 overlaps other series at the origin; error bars at t=6–120 h are smaller than the marker on this y-scale, and at t=168 h only the upper error bar (+2.4%) is drawn (see Panel D for full error bars)."
+    },
+    {
+     "legend": "6.30% OG",
+     "label": "F3",
+     "style": "filled grey diamonds, solid grey line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        707.5,
+        555.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 3.97,
+       "y_err": null,
+       "px": [
+        727.3,
+        533.3
+       ]
+      },
+      {
+       "x": 12,
+       "y": 10.84,
+       "y_err": 3.49,
+       "px": [
+        746.3,
+        494.9
+       ]
+      },
+      {
+       "x": 24,
+       "y": 18.08,
+       "y_err": 3.58,
+       "px": [
+        784.7,
+        454.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 25.75,
+       "y_err": 1.88,
+       "px": [
+        862.1,
+        411.6
+       ]
+      },
+      {
+       "x": 72,
+       "y": 31.87,
+       "y_err": 2.24,
+       "px": [
+        939.8,
+        377.4
+       ]
+      },
+      {
+       "x": 120,
+       "y": 39.01,
+       "y_err": 3.22,
+       "px": [
+        1094.8,
+        337.5
+       ]
+      },
+      {
+       "x": 168,
+       "y": 40.84,
+       "y_err": 3.94,
+       "px": [
+        1249.8,
+        327.3
+       ]
+      }
+     ],
+     "note": "Mapped to F3 via Panels B and E ('F3 (6.30% OG)'). Marker at t=0 overlaps other series at the origin; at t=6 h the small error bar is obscured by the marker and adjacent series (see Panel E)."
+    },
+    {
+     "legend": "9.45% OG",
+     "label": "F4",
+     "style": "filled orange downward-pointing triangles, solid orange line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        707.5,
+        555.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 6.35,
+       "y_err": 1.08,
+       "px": [
+        727.2,
+        520.0
+       ]
+      },
+      {
+       "x": 12,
+       "y": 17.18,
+       "y_err": 1.88,
+       "px": [
+        746.6,
+        459.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 33.92,
+       "y_err": 4.3,
+       "px": [
+        785.0,
+        366.0
+       ]
+      },
+      {
+       "x": 48,
+       "y": 43.31,
+       "y_err": 4.74,
+       "px": [
+        861.9,
+        313.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 51.37,
+       "y_err": 4.92,
+       "px": [
+        939.6,
+        268.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 61.57,
+       "y_err": 2.77,
+       "px": [
+        1094.6,
+        211.5
+       ]
+      },
+      {
+       "x": 168,
+       "y": 64.52,
+       "y_err": 5.37,
+       "px": [
+        1249.4,
+        195.0
+       ]
+      }
+     ],
+     "note": "Mapped to F4 via Panels B and F ('F4 (9.45% OG)'). Marker at t=0 overlaps other series at the origin."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "All four release profiles start at (0, 0) where markers overlap; individual formulations are also replotted on expanded y-scales with kinetic fits in Panels C–F."
+  },
+  {
+   "panel": "C",
+   "kind": "release",
+   "plot_bbox_px": [
+    331,
+    1183,
+    916,
+    1618
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 367.0
+     },
+     {
+      "value": 24,
+      "px": 440.5
+     },
+     {
+      "value": 48,
+      "px": 513.5
+     },
+     {
+      "value": 72,
+      "px": 586.0
+     },
+     {
+      "value": 96,
+      "px": 659.0
+     },
+     {
+      "value": 120,
+      "px": 732.0
+     },
+     {
+      "value": 144,
+      "px": 805.0
+     },
+     {
+      "value": 168,
+      "px": 878.0
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "VEGF release ( cumulative %)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1584.0
+     },
+     {
+      "value": 3,
+      "px": 1483.5
+     },
+     {
+      "value": 6,
+      "px": 1383.0
+     },
+     {
+      "value": 9,
+      "px": 1283.0
+     },
+     {
+      "value": 12,
+      "px": 1183.0
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "Measured value of F1 ( 0% OG )",
+     "label": "F1",
+     "style": "filled black circles with black error bars, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        367.0,
+        1584.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 1.56,
+       "y_err": 0.71,
+       "px": [
+        385.5,
+        1531.8
+       ]
+      },
+      {
+       "x": 12,
+       "y": 2.27,
+       "y_err": 0.51,
+       "px": [
+        403.7,
+        1508.0
+       ]
+      },
+      {
+       "x": 24,
+       "y": 3.23,
+       "y_err": 1.32,
+       "px": [
+        440.5,
+        1476.0
+       ]
+      },
+      {
+       "x": 48,
+       "y": 4.26,
+       "y_err": 2.02,
+       "px": [
+        513.4,
+        1441.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 6.52,
+       "y_err": 1.26,
+       "px": [
+        586.2,
+        1366.0
+       ]
+      },
+      {
+       "x": 120,
+       "y": 8.91,
+       "y_err": 0.63,
+       "px": [
+        732.0,
+        1286.0
+       ]
+      },
+      {
+       "x": 168,
+       "y": 9.18,
+       "y_err": 0.18,
+       "px": [
+        878.0,
+        1277.0
+       ]
+      }
+     ],
+     "note": "At t=168 h, the error bar caps barely extend to the top and bottom edges of the marker."
+    },
+    {
+     "legend": "Fitted curve of Ritger-Peppas equation",
+     "label": null,
+     "style": "solid green curve, no markers",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.13,
+       "y_err": null,
+       "px": [
+        367.0,
+        1579.5
+       ]
+      },
+      {
+       "x": 6.15,
+       "y": 1.55,
+       "y_err": null,
+       "px": [
+        386.0,
+        1532.0
+       ]
+      },
+      {
+       "x": 12.08,
+       "y": 2.27,
+       "y_err": null,
+       "px": [
+        404.0,
+        1508.0
+       ]
+      },
+      {
+       "x": 18.0,
+       "y": 2.82,
+       "y_err": null,
+       "px": [
+        422.0,
+        1489.5
+       ]
+      },
+      {
+       "x": 23.92,
+       "y": 3.3,
+       "y_err": null,
+       "px": [
+        440.0,
+        1473.5
+       ]
+      },
+      {
+       "x": 36.09,
+       "y": 4.15,
+       "y_err": null,
+       "px": [
+        477.0,
+        1445.0
+       ]
+      },
+      {
+       "x": 47.94,
+       "y": 4.87,
+       "y_err": null,
+       "px": [
+        513.0,
+        1421.0
+       ]
+      },
+      {
+       "x": 60.11,
+       "y": 5.52,
+       "y_err": null,
+       "px": [
+        550.0,
+        1399.5
+       ]
+      },
+      {
+       "x": 71.95,
+       "y": 6.1,
+       "y_err": null,
+       "px": [
+        586.0,
+        1380.0
+       ]
+      },
+      {
+       "x": 84.12,
+       "y": 6.64,
+       "y_err": null,
+       "px": [
+        623.0,
+        1362.0
+       ]
+      },
+      {
+       "x": 95.97,
+       "y": 7.16,
+       "y_err": null,
+       "px": [
+        659.0,
+        1344.5
+       ]
+      },
+      {
+       "x": 108.14,
+       "y": 7.64,
+       "y_err": null,
+       "px": [
+        696.0,
+        1328.5
+       ]
+      },
+      {
+       "x": 119.98,
+       "y": 8.09,
+       "y_err": null,
+       "px": [
+        732.0,
+        1313.5
+       ]
+      },
+      {
+       "x": 144.0,
+       "y": 8.96,
+       "y_err": null,
+       "px": [
+        805.0,
+        1284.5
+       ]
+      },
+      {
+       "x": 168.01,
+       "y": 9.75,
+       "y_err": null,
+       "px": [
+        878.0,
+        1258.0
+       ]
+      }
+     ],
+     "note": "Continuous fitted curve for F1 sampled along the drawn green line (printed annotation: M = 0.5750 t^0.5526, R^2 = 0.9782)."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Origin (0, 0) is inset slightly from the axis lines."
+  },
+  {
+   "panel": "D",
+   "kind": "release",
+   "plot_bbox_px": [
+    1017,
+    1173,
+    1596,
+    1614
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1053.0
+     },
+     {
+      "value": 24,
+      "px": 1125.5
+     },
+     {
+      "value": 48,
+      "px": 1197.5
+     },
+     {
+      "value": 72,
+      "px": 1269.5
+     },
+     {
+      "value": 96,
+      "px": 1342.0
+     },
+     {
+      "value": 120,
+      "px": 1414.0
+     },
+     {
+      "value": 144,
+      "px": 1487.0
+     },
+     {
+      "value": 168,
+      "px": 1559.0
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "VEGF release (cumulative %)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1590.5
+     },
+     {
+      "value": 3,
+      "px": 1521.0
+     },
+     {
+      "value": 6,
+      "px": 1451.0
+     },
+     {
+      "value": 9,
+      "px": 1382.0
+     },
+     {
+      "value": 12,
+      "px": 1312.0
+     },
+     {
+      "value": 15,
+      "px": 1243.0
+     },
+     {
+      "value": 18,
+      "px": 1173.0
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "Measured value of F2 ( 3.15% OG )",
+     "label": "F2",
+     "style": "filled red squares with red error bars, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        1053.0,
+        1590.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 2.15,
+       "y_err": 0.32,
+       "px": [
+        1071.7,
+        1540.5
+       ]
+      },
+      {
+       "x": 12,
+       "y": 3.3,
+       "y_err": 0.47,
+       "px": [
+        1089.9,
+        1514.0
+       ]
+      },
+      {
+       "x": 24,
+       "y": 5.3,
+       "y_err": 0.41,
+       "px": [
+        1125.6,
+        1467.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 7.74,
+       "y_err": 0.78,
+       "px": [
+        1197.9,
+        1411.0
+       ]
+      },
+      {
+       "x": 72,
+       "y": 10.39,
+       "y_err": 0.67,
+       "px": [
+        1270.2,
+        1349.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 13.67,
+       "y_err": 0.88,
+       "px": [
+        1414.4,
+        1273.5
+       ]
+      },
+      {
+       "x": 168,
+       "y": 14.99,
+       "y_err": 2.46,
+       "px": [
+        1559.0,
+        1243.0
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "legend": "Fitted curve of Ritger-Peppas equation",
+     "label": null,
+     "style": "solid green curve, no markers",
+     "points": [
+      {
+       "x": 0.01,
+       "y": 0.23,
+       "y_err": null,
+       "px": [
+        1053.0,
+        1585.0
+       ]
+      },
+      {
+       "x": 5.99,
+       "y": 2.46,
+       "y_err": null,
+       "px": [
+        1071.0,
+        1533.5
+       ]
+      },
+      {
+       "x": 11.97,
+       "y": 3.6,
+       "y_err": null,
+       "px": [
+        1089.0,
+        1507.0
+       ]
+      },
+      {
+       "x": 17.94,
+       "y": 4.57,
+       "y_err": null,
+       "px": [
+        1107.0,
+        1484.5
+       ]
+      },
+      {
+       "x": 23.92,
+       "y": 5.3,
+       "y_err": null,
+       "px": [
+        1125.0,
+        1467.5
+       ]
+      },
+      {
+       "x": 35.87,
+       "y": 6.68,
+       "y_err": null,
+       "px": [
+        1161.0,
+        1435.5
+       ]
+      },
+      {
+       "x": 48.16,
+       "y": 7.85,
+       "y_err": null,
+       "px": [
+        1198.0,
+        1408.5
+       ]
+      },
+      {
+       "x": 60.11,
+       "y": 8.88,
+       "y_err": null,
+       "px": [
+        1234.0,
+        1384.5
+       ]
+      },
+      {
+       "x": 72.07,
+       "y": 9.81,
+       "y_err": null,
+       "px": [
+        1270.0,
+        1363.0
+       ]
+      },
+      {
+       "x": 84.02,
+       "y": 10.69,
+       "y_err": null,
+       "px": [
+        1306.0,
+        1342.5
+       ]
+      },
+      {
+       "x": 95.97,
+       "y": 11.51,
+       "y_err": null,
+       "px": [
+        1342.0,
+        1323.5
+       ]
+      },
+      {
+       "x": 107.93,
+       "y": 12.27,
+       "y_err": null,
+       "px": [
+        1378.0,
+        1306.0
+       ]
+      },
+      {
+       "x": 119.88,
+       "y": 12.98,
+       "y_err": null,
+       "px": [
+        1414.0,
+        1289.5
+       ]
+      },
+      {
+       "x": 144.12,
+       "y": 14.38,
+       "y_err": null,
+       "px": [
+        1487.0,
+        1257.0
+       ]
+      },
+      {
+       "x": 168.03,
+       "y": 15.68,
+       "y_err": null,
+       "px": [
+        1559.0,
+        1227.0
+       ]
+      }
+     ],
+     "note": "Continuous fitted curve for F2 sampled along the drawn green line (printed annotation: M = 0.925t^0.5522, R^2 = 0.9917)."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Origin (0, 0) is inset slightly from the axis lines."
+  },
+  {
+   "panel": "E",
+   "kind": "release",
+   "plot_bbox_px": [
+    339,
+    1753,
+    923,
+    2188
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 375.0
+     },
+     {
+      "value": 24,
+      "px": 448.0
+     },
+     {
+      "value": 48,
+      "px": 521.0
+     },
+     {
+      "value": 72,
+      "px": 594.0
+     },
+     {
+      "value": 96,
+      "px": 666.5
+     },
+     {
+      "value": 120,
+      "px": 739.5
+     },
+     {
+      "value": 144,
+      "px": 812.5
+     },
+     {
+      "value": 168,
+      "px": 885.5
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "VEGF release (cumulative %)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 2147.5
+     },
+     {
+      "value": 10,
+      "px": 2069.0
+     },
+     {
+      "value": 20,
+      "px": 1990.0
+     },
+     {
+      "value": 30,
+      "px": 1911.0
+     },
+     {
+      "value": 40,
+      "px": 1832.0
+     },
+     {
+      "value": 50,
+      "px": 1753.0
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "Measured value of F3 ( 6.30% OG )",
+     "label": "F3",
+     "style": "filled grey diamonds with grey error bars, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        375.0,
+        2147.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 4.53,
+       "y_err": 1.39,
+       "px": [
+        393.3,
+        2112.0
+       ]
+      },
+      {
+       "x": 12,
+       "y": 10.86,
+       "y_err": 3.29,
+       "px": [
+        411.2,
+        2062.0
+       ]
+      },
+      {
+       "x": 24,
+       "y": 18.08,
+       "y_err": 3.42,
+       "px": [
+        447.7,
+        2005.0
+       ]
+      },
+      {
+       "x": 48,
+       "y": 25.75,
+       "y_err": 1.71,
+       "px": [
+        521.1,
+        1944.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 31.89,
+       "y_err": 2.15,
+       "px": [
+        594.1,
+        1896.0
+       ]
+      },
+      {
+       "x": 120,
+       "y": 38.8,
+       "y_err": 3.1,
+       "px": [
+        739.7,
+        1841.5
+       ]
+      },
+      {
+       "x": 168,
+       "y": 40.7,
+       "y_err": 3.86,
+       "px": [
+        885.7,
+        1826.5
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "legend": "Fitted curve of First-order equation",
+     "label": null,
+     "style": "solid green curve, no markers",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.16,
+       "y_err": null,
+       "px": [
+        375.0,
+        2146.5
+       ]
+      },
+      {
+       "x": 5.9,
+       "y": 4.97,
+       "y_err": null,
+       "px": [
+        393.0,
+        2108.5
+       ]
+      },
+      {
+       "x": 12.15,
+       "y": 9.53,
+       "y_err": null,
+       "px": [
+        412.0,
+        2072.5
+       ]
+      },
+      {
+       "x": 18.08,
+       "y": 13.52,
+       "y_err": null,
+       "px": [
+        430.0,
+        2041.0
+       ]
+      },
+      {
+       "x": 24.0,
+       "y": 16.82,
+       "y_err": null,
+       "px": [
+        448.0,
+        2015.0
+       ]
+      },
+      {
+       "x": 35.86,
+       "y": 22.39,
+       "y_err": null,
+       "px": [
+        484.0,
+        1971.0
+       ]
+      },
+      {
+       "x": 48.04,
+       "y": 26.83,
+       "y_err": null,
+       "px": [
+        521.0,
+        1936.0
+       ]
+      },
+      {
+       "x": 59.89,
+       "y": 30.06,
+       "y_err": null,
+       "px": [
+        557.0,
+        1910.5
+       ]
+      },
+      {
+       "x": 72.07,
+       "y": 32.72,
+       "y_err": null,
+       "px": [
+        594.0,
+        1889.5
+       ]
+      },
+      {
+       "x": 83.92,
+       "y": 34.81,
+       "y_err": null,
+       "px": [
+        630.0,
+        1873.0
+       ]
+      },
+      {
+       "x": 96.1,
+       "y": 36.27,
+       "y_err": null,
+       "px": [
+        667.0,
+        1861.5
+       ]
+      },
+      {
+       "x": 107.95,
+       "y": 37.53,
+       "y_err": null,
+       "px": [
+        703.0,
+        1851.5
+       ]
+      },
+      {
+       "x": 120.13,
+       "y": 38.36,
+       "y_err": null,
+       "px": [
+        740.0,
+        1845.0
+       ]
+      },
+      {
+       "x": 144.16,
+       "y": 39.75,
+       "y_err": null,
+       "px": [
+        813.0,
+        1834.0
+       ]
+      },
+      {
+       "x": 167.86,
+       "y": 40.38,
+       "y_err": null,
+       "px": [
+        885.0,
+        1829.0
+       ]
+      }
+     ],
+     "note": "Continuous fitted curve for F3 sampled along the drawn green line (printed annotation: M = 41.4489 (1 - e^-0.0217t), R^2 = 0.9959)."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Origin (0, 0) is inset slightly from the axis lines."
+  },
+  {
+   "panel": "F",
+   "kind": "release",
+   "plot_bbox_px": [
+    1007,
+    1748,
+    1599,
+    2190
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1043.0
+     },
+     {
+      "value": 24,
+      "px": 1117.5
+     },
+     {
+      "value": 48,
+      "px": 1191.5
+     },
+     {
+      "value": 72,
+      "px": 1265.5
+     },
+     {
+      "value": 96,
+      "px": 1339.0
+     },
+     {
+      "value": 120,
+      "px": 1413.0
+     },
+     {
+      "value": 144,
+      "px": 1487.5
+     },
+     {
+      "value": 168,
+      "px": 1562.0
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "VEGF release (cumulative %)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 2164.0
+     },
+     {
+      "value": 20,
+      "px": 2060.0
+     },
+     {
+      "value": 40,
+      "px": 1956.0
+     },
+     {
+      "value": 60,
+      "px": 1852.0
+     },
+     {
+      "value": 80,
+      "px": 1748.0
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "Measured value of F4 (9.45% OG)",
+     "label": "F4",
+     "style": "filled orange downward-pointing triangles with orange error bars, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        1043.0,
+        2164.0
+       ]
+      },
+      {
+       "x": 6,
+       "y": 6.44,
+       "y_err": 1.06,
+       "px": [
+        1062.7,
+        2130.5
+       ]
+      },
+      {
+       "x": 12,
+       "y": 17.12,
+       "y_err": 1.73,
+       "px": [
+        1079.9,
+        2075.0
+       ]
+      },
+      {
+       "x": 24,
+       "y": 33.94,
+       "y_err": 4.13,
+       "px": [
+        1117.0,
+        1987.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 43.46,
+       "y_err": 4.62,
+       "px": [
+        1191.5,
+        1938.0
+       ]
+      },
+      {
+       "x": 72,
+       "y": 51.44,
+       "y_err": 4.71,
+       "px": [
+        1265.4,
+        1896.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 61.54,
+       "y_err": 2.69,
+       "px": [
+        1413.2,
+        1844.0
+       ]
+      },
+      {
+       "x": 168,
+       "y": 64.42,
+       "y_err": 5.19,
+       "px": [
+        1561.8,
+        1829.0
+       ]
+      }
+     ],
+     "note": ""
+    },
+    {
+     "legend": "Fitted curve of First-order equation",
+     "label": null,
+     "style": "solid green curve, no markers",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.19,
+       "y_err": null,
+       "px": [
+        1043.0,
+        2163.0
+       ]
+      },
+      {
+       "x": 6.1,
+       "y": 9.13,
+       "y_err": null,
+       "px": [
+        1062.0,
+        2116.5
+       ]
+      },
+      {
+       "x": 11.94,
+       "y": 16.54,
+       "y_err": null,
+       "px": [
+        1080.0,
+        2078.0
+       ]
+      },
+      {
+       "x": 18.09,
+       "y": 23.56,
+       "y_err": null,
+       "px": [
+        1099.0,
+        2041.5
+       ]
+      },
+      {
+       "x": 23.93,
+       "y": 29.23,
+       "y_err": null,
+       "px": [
+        1117.0,
+        2012.0
+       ]
+      },
+      {
+       "x": 35.92,
+       "y": 38.27,
+       "y_err": null,
+       "px": [
+        1154.0,
+        1965.0
+       ]
+      },
+      {
+       "x": 47.91,
+       "y": 45.1,
+       "y_err": null,
+       "px": [
+        1191.0,
+        1929.5
+       ]
+      },
+      {
+       "x": 59.9,
+       "y": 50.1,
+       "y_err": null,
+       "px": [
+        1228.0,
+        1903.5
+       ]
+      },
+      {
+       "x": 71.89,
+       "y": 53.85,
+       "y_err": null,
+       "px": [
+        1265.0,
+        1884.0
+       ]
+      },
+      {
+       "x": 83.88,
+       "y": 56.54,
+       "y_err": null,
+       "px": [
+        1302.0,
+        1870.0
+       ]
+      },
+      {
+       "x": 95.87,
+       "y": 58.65,
+       "y_err": null,
+       "px": [
+        1339.0,
+        1859.0
+       ]
+      },
+      {
+       "x": 107.86,
+       "y": 60.1,
+       "y_err": null,
+       "px": [
+        1376.0,
+        1851.5
+       ]
+      },
+      {
+       "x": 119.85,
+       "y": 61.15,
+       "y_err": null,
+       "px": [
+        1413.0,
+        1846.0
+       ]
+      },
+      {
+       "x": 144.15,
+       "y": 62.69,
+       "y_err": null,
+       "px": [
+        1488.0,
+        1838.0
+       ]
+      },
+      {
+       "x": 168.13,
+       "y": 63.37,
+       "y_err": null,
+       "px": [
+        1562.0,
+        1834.5
+       ]
+      }
+     ],
+     "note": "Continuous fitted curve for F4 sampled along the drawn green line (printed annotation reads 'M = 64.3153 (1 - e^-0.0253)', omitting 't' in the exponent; R^2 = 0.9891)."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Origin (0, 0) is inset slightly from the axis lines."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "B",
+   "why": "Schematic illustration of VEGF molecules and water channels"
+  }
+ ],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "NCWPKCWT_fig4.png",
+  "size": [
+   1865,
+   2290
+  ],
+  "scale": 1,
+  "step": 200,
+  "minor": 40,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

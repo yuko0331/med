@@ -1,0 +1,377 @@
+{
+ "pmid": "40591497",
+ "pmcid": "PMC12272544",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "other",
+  "reason": "Membrane biophysics study of solvent-induced lyotropic phase formation and recovery in hydrated phospholipids. No drug delivery formulation was tested."
+ },
+ "system": "Hydrated DOPC or DEPC with butyl methacrylate (BMA)",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "lipid:BMA molar ratio, excluding water",
+ "formulations": [
+  {
+   "label": "hydrated DOPC",
+   "comp": {},
+   "extra": {
+    "DOPC": "pure hydrated lipid",
+    "water": "amount not reported"
+   },
+   "drug_loaded": false,
+   "note": "Literature comparator for the lamellar repeat.",
+   "src": "Fig 2C discussion, pure hydrated DOPC comparison"
+  },
+  {
+   "label": "DOPC/BMA 2:3",
+   "comp": {
+    "DOPC": 2,
+    "BMA": 3
+   },
+   "extra": {
+    "water": "amount not reported"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Fig 2 caption and text"
+  },
+  {
+   "label": "DOPC/BMA 1:3",
+   "comp": {
+    "DOPC": 1,
+    "BMA": 3
+   },
+   "extra": {
+    "water": "amount not reported"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Fig 2 caption and text"
+  },
+  {
+   "label": "DOPC/BMA 1:6",
+   "comp": {
+    "DOPC": 1,
+    "BMA": 6
+   },
+   "extra": {
+    "water": "amount not reported"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Figs 2 and 4 captions and text"
+  },
+  {
+   "label": "DOPC/BMA 1:9",
+   "comp": {
+    "DOPC": 1,
+    "BMA": 9
+   },
+   "extra": {
+    "water": "amount not reported"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Fig 2 caption and text"
+  },
+  {
+   "label": "hydrated DEPC",
+   "comp": {},
+   "extra": {
+    "DEPC": "hydrated lipid",
+    "water": "amount not reported"
+   },
+   "drug_loaded": false,
+   "note": "Solvent-free comparator for the lamellar repeat.",
+   "src": "Fig 3B discussion, hydrated DEPC comparison"
+  },
+  {
+   "label": "DEPC/BMA 1:4",
+   "comp": {
+    "DEPC": 1,
+    "BMA": 4
+   },
+   "extra": {
+    "water": "amount not reported"
+   },
+   "drug_loaded": false,
+   "note": "Previously reported bilayer comparator.",
+   "src": "Fig 4B discussion, comparison with previously reported DEPC/BMA 1:4 bilayers"
+  },
+  {
+   "label": "DEPC/BMA 1:6",
+   "comp": {
+    "DEPC": 1,
+    "BMA": 6
+   },
+   "extra": {
+    "water": "amount not reported"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Figs 3 and 4 captions and text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "hydrated DOPC",
+   "state": "pure hydrated bilayer, literature comparator",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 62.8,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": null,
+   "src": "Fig 2C discussion, cited pure hydrated DOPC repeat"
+  },
+  {
+   "label": "DOPC/BMA 2:3",
+   "state": "hydrated mixture, lamellar component coexisting with H2 and Ia3d",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 69.0,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "31P ssNMR and SAXS",
+   "src": "Fig 2A,C text and caption"
+  },
+  {
+   "label": "DOPC/BMA 2:3",
+   "state": "hydrated mixture, hexagonal component coexisting with Lalpha and Ia3d",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 128,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "31P ssNMR and SAXS",
+   "src": "Fig 2A,C text and caption"
+  },
+  {
+   "label": "DOPC/BMA 2:3",
+   "state": "hydrated mixture, cubic component coexisting with Lalpha and H2",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 64.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "31P ssNMR and SAXS",
+   "src": "Fig 2A,C text and caption"
+  },
+  {
+   "label": "DOPC/BMA 1:3",
+   "state": "hydrated mixture, dominant hexagonal component coexisting with Pn3m and Ia3d",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 128,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "31P ssNMR and SAXS",
+   "src": "Fig 2B,D text and caption"
+  },
+  {
+   "label": "DOPC/BMA 1:3",
+   "state": "hydrated mixture, cubic component coexisting with dominant H2 and Ia3d",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 135,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Fig 2D text and caption"
+  },
+  {
+   "label": "DOPC/BMA 1:3",
+   "state": "hydrated mixture, cubic component coexisting with dominant H2 and Pn3m",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 64,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Fig 2D text and caption"
+  },
+  {
+   "label": "DOPC/BMA 1:6",
+   "state": "day 1, hydrated mixture with a single cubic phase",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 134,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "31P ssNMR and SAXS",
+   "src": "Fig 2E,G text, Fig 2 caption and Fig 4A discussion"
+  },
+  {
+   "label": "DOPC/BMA 1:6",
+   "state": "edge of an electron-transparent thinned zone",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 136,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "cryoEM",
+   "src": "Fig 2G inset discussion"
+  },
+  {
+   "label": "DOPC/BMA 1:6",
+   "state": "hydrated mixture, cubic spectrum persisted through day 9",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "31P ssNMR time series, initial symmetry assigned by SAXS",
+   "src": "Fig 4A text and caption, Fig 2G text"
+  },
+  {
+   "label": "DOPC/BMA 1:9",
+   "state": "hydrated mixture, single cubic phase with tentative space-group assignment",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 111,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "31P ssNMR and leading SAXS reflection",
+   "src": "Fig 2F,H text and caption"
+  },
+  {
+   "label": "hydrated DEPC",
+   "state": "hydrated bilayer comparator",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 64.1,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": null,
+   "src": "Fig 3B discussion, hydrated DEPC lamellar repeat"
+  },
+  {
+   "label": "DEPC/BMA 1:4",
+   "state": "previously reported bilayer",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": null,
+   "src": "Fig 4B discussion, comparison with previously reported DEPC/BMA 1:4 bilayers"
+  },
+  {
+   "label": "DEPC/BMA 1:6",
+   "state": "initial hydrated mixture, cubic component coexisting with Ia3d and Lalpha",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 146,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Fig 3B text and Fig 4B discussion"
+  },
+  {
+   "label": "DEPC/BMA 1:6",
+   "state": "initial hydrated mixture, cubic component coexisting with Pn3m and Lalpha",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 107,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Fig 3B text and Fig 4B discussion"
+  },
+  {
+   "label": "DEPC/BMA 1:6",
+   "state": "initial hydrated mixture, bilayer component coexisting with Pn3m and Ia3d",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 61.6,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Fig 3B text and Fig 4B discussion"
+  },
+  {
+   "label": "DEPC/BMA 1:6",
+   "state": "mechanically thinned and flash-frozen, local diamond morphology in hydrogel matrix",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cryoEM morphology",
+   "src": "Fig 3B inset discussion"
+  },
+  {
+   "label": "DEPC/BMA 1:6",
+   "state": "mechanically thinned and flash-frozen, local hexagonal characteristics in hydrogel matrix",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cryoEM morphology",
+   "src": "Fig 3B inset discussion"
+  },
+  {
+   "label": "DEPC/BMA 1:6",
+   "state": "days 1 and 2, increasing hexagonal intermediate during recovery from the initially cubic-dominant mixture",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "31P ssNMR",
+   "src": "Fig 4B text and caption"
+  },
+  {
+   "label": "DEPC/BMA 1:6",
+   "state": "by day 9, stable bilayer after disappearance of cubic and hexagonal phases",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "31P ssNMR",
+   "src": "Fig 4B text and caption, Fig S3 cited in text"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [],
+ "flags": [
+  "Fig 2 caption assigns DOPC/BMA 1:6 to panels C,E. The results text identifies E as ssNMR and G as SAXS.",
+  "Fig 4 caption describes spectra over 10 days. The results text describes a nine-day observation period and DEPC bilayer recovery by day 9.",
+  "Fig 3A reports one isotropic NMR resonance. Fig 3B SAXS resolves two cubic lattices and a lamellar component in the same composition.",
+  "Fig 4B text gives the initial DEPC/BMA 1:6 ratio. After recovery, the bilayer retains only saturation levels of BMA, with no numerical fraction reported.",
+  "Figs 2 and 3 text report nanocrystallite size estimates separately from lattice parameters. Only unit-cell dimensions and lamellar repeats populate spacing fields."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1+prompt_v1_phase_addendum.md"
+}

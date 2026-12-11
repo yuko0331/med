@@ -1,0 +1,886 @@
+{
+ "task_id": "3ZBUKA8Z_fig4",
+ "image_size": [
+  784,
+  1910
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    286,
+    230,
+    731,
+    621
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 286
+     },
+     {
+      "value": 20,
+      "px": 397
+     },
+     {
+      "value": 40,
+      "px": 508
+     },
+     {
+      "value": 60,
+      "px": 620
+     },
+     {
+      "value": 80,
+      "px": 731
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 621
+     },
+     {
+      "value": 20,
+      "px": 542
+     },
+     {
+      "value": 40,
+      "px": 464
+     },
+     {
+      "value": 60,
+      "px": 386
+     },
+     {
+      "value": 80,
+      "px": 308
+     },
+     {
+      "value": 100,
+      "px": 230
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "Control",
+     "label": null,
+     "style": "Open circles with black outlines, joined by a thin solid line.",
+     "points": [
+      {
+       "x": 2,
+       "y": 13.8,
+       "y_err": 4.0,
+       "px": [
+        297,
+        567
+       ]
+      },
+      {
+       "x": 4,
+       "y": 22.0,
+       "y_err": null,
+       "px": [
+        308,
+        535
+       ]
+      },
+      {
+       "x": 6,
+       "y": 31.3,
+       "y_err": null,
+       "px": [
+        319,
+        498.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 47.7,
+       "y_err": 5.6,
+       "px": [
+        330,
+        434.5
+       ]
+      },
+      {
+       "x": 16,
+       "y": 77.9,
+       "y_err": 4.7,
+       "px": [
+        375,
+        316.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 89.3,
+       "y_err": 8.1,
+       "px": [
+        419,
+        272
+       ]
+      },
+      {
+       "x": 48,
+       "y": 91.4,
+       "y_err": 5.7,
+       "px": [
+        553,
+        263.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 91.9,
+       "y_err": 5.5,
+       "px": [
+        686,
+        261.5
+       ]
+      }
+     ],
+     "note": "The 2 h error estimate uses the visible upper cap. Separate error caps cannot be resolved at 4 and 6 h."
+    },
+    {
+     "legend": "BRIJ-95",
+     "label": "BRIJ-95_NTX1",
+     "style": "Filled black squares joined by a thin solid line.",
+     "points": [
+      {
+       "x": 2,
+       "y": 5.4,
+       "y_err": null,
+       "px": [
+        297,
+        600
+       ]
+      },
+      {
+       "x": 4,
+       "y": 13.8,
+       "y_err": 5.8,
+       "px": [
+        308,
+        567
+       ]
+      },
+      {
+       "x": 6,
+       "y": 15.9,
+       "y_err": null,
+       "px": [
+        319,
+        559
+       ]
+      },
+      {
+       "x": 8,
+       "y": 20.7,
+       "y_err": null,
+       "px": [
+        330,
+        540
+       ]
+      },
+      {
+       "x": 16,
+       "y": 29.5,
+       "y_err": 5.2,
+       "px": [
+        375,
+        505.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 34.5,
+       "y_err": 5.1,
+       "px": [
+        419,
+        486
+       ]
+      },
+      {
+       "x": 48,
+       "y": 47.6,
+       "y_err": 5.0,
+       "px": [
+        553,
+        435
+       ]
+      },
+      {
+       "x": 72,
+       "y": 58.6,
+       "y_err": 3.6,
+       "px": [
+        686,
+        392
+       ]
+      }
+     ],
+     "note": "The early squares overlap adjacent markers. Error estimates use the lower caps where visible."
+    },
+    {
+     "legend": "BRIJ-80",
+     "label": "BRIJ-80_NTX1",
+     "style": "Filled black upright triangles joined by a thin solid line.",
+     "points": [
+      {
+       "x": 2,
+       "y": 9.2,
+       "y_err": null,
+       "px": [
+        297,
+        585
+       ]
+      },
+      {
+       "x": 4,
+       "y": 16.9,
+       "y_err": null,
+       "px": [
+        308,
+        555
+       ]
+      },
+      {
+       "x": 6,
+       "y": 23.0,
+       "y_err": 4.4,
+       "px": [
+        319,
+        531
+       ]
+      },
+      {
+       "x": 8,
+       "y": 25.6,
+       "y_err": null,
+       "px": [
+        330,
+        521
+       ]
+      },
+      {
+       "x": 16,
+       "y": 34.8,
+       "y_err": null,
+       "px": [
+        375,
+        485
+       ]
+      },
+      {
+       "x": 24,
+       "y": 40.7,
+       "y_err": 3.5,
+       "px": [
+        419,
+        462
+       ]
+      },
+      {
+       "x": 48,
+       "y": 56.1,
+       "y_err": 3.8,
+       "px": [
+        553,
+        401.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 67.4,
+       "y_err": 7.0,
+       "px": [
+        686,
+        357.5
+       ]
+      }
+     ],
+     "note": "The 2 and 4 h triangle centers are partly obscured. Error estimates use the upper caps where distinguishable."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Overlap affects the 2–8 h readings, especially the attribution of error bars. Asterisks and hash signs are annotations."
+  },
+  {
+   "panel": "B",
+   "kind": "release",
+   "plot_bbox_px": [
+    294,
+    804,
+    739,
+    1199
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 294
+     },
+     {
+      "value": 20,
+      "px": 405
+     },
+     {
+      "value": 40,
+      "px": 517
+     },
+     {
+      "value": 60,
+      "px": 628
+     },
+     {
+      "value": 80,
+      "px": 739
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1199
+     },
+     {
+      "value": 20,
+      "px": 1120
+     },
+     {
+      "value": 40,
+      "px": 1041
+     },
+     {
+      "value": 60,
+      "px": 962
+     },
+     {
+      "value": 80,
+      "px": 883
+     },
+     {
+      "value": 100,
+      "px": 804
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "Control",
+     "label": null,
+     "style": "Open circles with black outlines, joined by a thin solid line.",
+     "points": [
+      {
+       "x": 2,
+       "y": 8.5,
+       "y_err": 1.2,
+       "px": [
+        305.5,
+        1165.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 18.2,
+       "y_err": null,
+       "px": [
+        316.5,
+        1127
+       ]
+      },
+      {
+       "x": 8,
+       "y": 37.8,
+       "y_err": 4.8,
+       "px": [
+        339,
+        1049.5
+       ]
+      },
+      {
+       "x": 16,
+       "y": 51.0,
+       "y_err": 0.5,
+       "px": [
+        383,
+        997.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 73.9,
+       "y_err": 7.4,
+       "px": [
+        427.5,
+        907
+       ]
+      },
+      {
+       "x": 48,
+       "y": 82.0,
+       "y_err": 3.9,
+       "px": [
+        561,
+        875
+       ]
+      },
+      {
+       "x": 72,
+       "y": 84.8,
+       "y_err": 4.3,
+       "px": [
+        694,
+        864
+       ]
+      }
+     ],
+     "note": "Small error caps are visible inside the 2 and 16 h circles. The 4 h circle overlaps the triangle and its error bar."
+    },
+    {
+     "legend": "BRIJ-80 5% drug",
+     "label": "BRIJ-80_NTX5",
+     "style": "Open upright triangles with thick black outlines, joined by a thin solid line.",
+     "points": [
+      {
+       "x": 2,
+       "y": 13.4,
+       "y_err": 3.5,
+       "px": [
+        305.5,
+        1146
+       ]
+      },
+      {
+       "x": 4,
+       "y": 16.3,
+       "y_err": 11.0,
+       "px": [
+        316.5,
+        1134.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 25.8,
+       "y_err": 6.6,
+       "px": [
+        339,
+        1097
+       ]
+      },
+      {
+       "x": 16,
+       "y": 30.6,
+       "y_err": 4.8,
+       "px": [
+        383,
+        1078
+       ]
+      },
+      {
+       "x": 24,
+       "y": 35.3,
+       "y_err": 6.8,
+       "px": [
+        427.5,
+        1059.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 44.6,
+       "y_err": 7.3,
+       "px": [
+        561,
+        1023
+       ]
+      },
+      {
+       "x": 72,
+       "y": 51.8,
+       "y_err": 14.2,
+       "px": [
+        694,
+        994.5
+       ]
+      }
+     ],
+     "note": "The 2 and 4 h markers overlap the control series. The long error bar at 4 h is centered on the triangle."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Seven marker positions are visible per series. The lines run from 4 to 8 h without a discernible 6 h marker."
+  },
+  {
+   "panel": "C",
+   "kind": "release",
+   "plot_bbox_px": [
+    291.5,
+    1386,
+    737,
+    1781
+   ],
+   "x_axis": {
+    "title": "Time (h¹⁄²)",
+    "unit": "sqrt_h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 291.5
+     },
+     {
+      "value": 2,
+      "px": 380.5
+     },
+     {
+      "value": 4,
+      "px": 469.5
+     },
+     {
+      "value": 6,
+      "px": 558.5
+     },
+     {
+      "value": 8,
+      "px": 647.5
+     },
+     {
+      "value": 10,
+      "px": 737
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1781
+     },
+     {
+      "value": 10,
+      "px": 1728.5
+     },
+     {
+      "value": 20,
+      "px": 1676
+     },
+     {
+      "value": 30,
+      "px": 1623.5
+     },
+     {
+      "value": 40,
+      "px": 1571
+     },
+     {
+      "value": 50,
+      "px": 1518.5
+     },
+     {
+      "value": 60,
+      "px": 1466
+     },
+     {
+      "value": 70,
+      "px": 1413
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "BRIJ-95",
+     "label": "BRIJ-95_NTX1",
+     "style": "Filled black squares with a thin solid straight fit line.",
+     "points": [
+      {
+       "x": 1.41,
+       "y": 5.2,
+       "y_err": null,
+       "px": [
+        354.5,
+        1753.5
+       ]
+      },
+      {
+       "x": 2.0,
+       "y": 13.5,
+       "y_err": null,
+       "px": [
+        381,
+        1710
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 15.7,
+       "y_err": null,
+       "px": [
+        400.5,
+        1698.5
+       ]
+      },
+      {
+       "x": 2.83,
+       "y": 20.6,
+       "y_err": null,
+       "px": [
+        417.5,
+        1672.5
+       ]
+      },
+      {
+       "x": 4.0,
+       "y": 29.3,
+       "y_err": null,
+       "px": [
+        469.5,
+        1627
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 34.4,
+       "y_err": null,
+       "px": [
+        509.5,
+        1600.5
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 47.4,
+       "y_err": null,
+       "px": [
+        600,
+        1532
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 58.4,
+       "y_err": null,
+       "px": [
+        669.5,
+        1474
+       ]
+      }
+     ],
+     "note": "The open triangles partially cover the squares at 4.00 and 4.90 on the square-root time axis."
+    },
+    {
+     "legend": "BRIJ-80 1% drug",
+     "label": "BRIJ-80_NTX1",
+     "style": "Filled black upright triangles with a thin solid straight fit line.",
+     "points": [
+      {
+       "x": 1.41,
+       "y": 9.3,
+       "y_err": null,
+       "px": [
+        354.5,
+        1732
+       ]
+      },
+      {
+       "x": 2.0,
+       "y": 16.7,
+       "y_err": null,
+       "px": [
+        381,
+        1693.5
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 22.9,
+       "y_err": null,
+       "px": [
+        400.5,
+        1660.5
+       ]
+      },
+      {
+       "x": 2.83,
+       "y": 25.9,
+       "y_err": null,
+       "px": [
+        417.5,
+        1645
+       ]
+      },
+      {
+       "x": 4.0,
+       "y": 34.8,
+       "y_err": null,
+       "px": [
+        469.5,
+        1598
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 40.7,
+       "y_err": null,
+       "px": [
+        509.5,
+        1567
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 56.3,
+       "y_err": null,
+       "px": [
+        600,
+        1485
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 67.4,
+       "y_err": null,
+       "px": [
+        669.5,
+        1427
+       ]
+      }
+     ],
+     "note": "At 2.00, 2.45 and 2.83, the triangle symbols overlap. The filled-triangle centers are estimates and cannot be independently resolved from the open triangles."
+    },
+    {
+     "legend": "BRIJ-80 5% drug",
+     "label": "BRIJ-80_NTX5",
+     "style": "Open upright triangles with black outlines and a thin solid straight fit line.",
+     "points": [
+      {
+       "x": 1.41,
+       "y": 13.4,
+       "y_err": null,
+       "px": [
+        354.5,
+        1710.5
+       ]
+      },
+      {
+       "x": 2.0,
+       "y": 16.7,
+       "y_err": null,
+       "px": [
+        381,
+        1693.5
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 23.0,
+       "y_err": null,
+       "px": [
+        400.5,
+        1660
+       ]
+      },
+      {
+       "x": 2.83,
+       "y": 26.0,
+       "y_err": null,
+       "px": [
+        417.5,
+        1644.5
+       ]
+      },
+      {
+       "x": 4.0,
+       "y": 31.0,
+       "y_err": null,
+       "px": [
+        469.5,
+        1618
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 35.6,
+       "y_err": null,
+       "px": [
+        509.5,
+        1594
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 44.9,
+       "y_err": null,
+       "px": [
+        600,
+        1545
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 52.0,
+       "y_err": null,
+       "px": [
+        669.5,
+        1508
+       ]
+      }
+     ],
+     "note": "The open-triangle outlines remain visible at the crowded early positions."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Values are marker readings in square-root hours. Three straight lines are drawn through the data. No error bars are visible."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "3ZBUKA8Z_fig4.png",
+  "size": [
+   784,
+   1910
+  ],
+  "scale": 1,
+  "step": 200,
+  "minor": 40,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

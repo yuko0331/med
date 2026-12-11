@@ -1,0 +1,429 @@
+{
+ "pmid": "35510993",
+ "pmcid": "PMC9070699",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Bulk lyotropic monoolein phases were characterized during extrusion for serial crystallography. The study included no drug or drug-release experiment."
+ },
+ "system": "Monoolein (MO) with water or bacteriorhodopsin (bR) buffer, with additional crystallization buffer in sample A5.",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "MO:solvent mixing ratio (w/v) in Sample preparation; A5 values describe its MO/bR buffer premix.",
+ "formulations": [
+  {
+   "label": "MO60_water40",
+   "comp": {
+    "MO": 60,
+    "water": 40
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Shared nominal composition for A1, A2, A3, V1, C1, C2, C3, C4 and the optical samples. Sample identifiers appear in phase states.",
+   "src": "Table 1; Sample preparation; Optical polarization measurements"
+  },
+  {
+   "label": "V2",
+   "comp": {
+    "MO": 85,
+    "water": 15
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Lamellar control composition injected under vacuum.",
+   "src": "Table 1; Sample preparation (i)"
+  },
+  {
+   "label": "MO60_bR40",
+   "comp": {
+    "MO": 60,
+    "bR buffer": 40
+   },
+   "extra": {
+    "NaH2PO4": "25 mM in bR buffer, pH 5.5",
+    "n-octyl-beta-glucoside": "1.2% (w) in bR buffer"
+   },
+   "drug_loaded": false,
+   "note": "Shared composition for A4 and V3.",
+   "src": "Table 1; Sample preparation (ii)"
+  },
+  {
+   "label": "A5",
+   "comp": {
+    "MO": 60,
+    "bR buffer": 40
+   },
+   "extra": {
+    "NaH2PO4": "25 mM in bR buffer, pH 5.5",
+    "n-octyl-beta-glucoside": "1.2% (w) in bR buffer",
+    "crystallization buffer": "MO/bR buffer premix:crystallization buffer 50:50; final crystallization buffer 50%(v/v)",
+    "citrate buffer": "100 mM in crystallization buffer, pH 6.3",
+    "PEG 2000": "24% (w) in crystallization buffer"
+   },
+   "drug_loaded": false,
+   "note": "The 50:50 ratio describes preparation. Residual crystallization buffer during injection was not quantified.",
+   "src": "Table 1; Sample preparation (ii–iii); Introduction"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MO60_water40",
+   "state": "A1, injection into air, 50 µm nozzle; coexists with Lc",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 103,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1; Fig 3 caption; Synchrotron experiment"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "A1, injection into air, 50 µm nozzle; coexists with Pn3m",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Lc",
+   "spacing_value": 49,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1; Crystalline lamellar phase observation in synchrotron data"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "A2, injection into air, 75 µm nozzle; coexists with Lc",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 136,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1; Fig 3 caption; Synchrotron experiment"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "A2, injection into air, 75 µm nozzle; coexists with Ia3d",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Lc",
+   "spacing_value": 49,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1; Crystalline lamellar phase observation in synchrotron data"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "A3, injection into air, 75 µm nozzle; transient near start of data collection",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 91,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1; Cubic phases observed in MO/water in air"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "A3, injection into air, 75 µm nozzle; separate observation from Ia3d",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 99,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1; Cubic phases observed in MO/water in air"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "A3, injection into air, 75 µm nozzle; dominant in illustrated run, alternating with Pn3m",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 156,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1; Cubic phases observed in MO/water in air; Fig 2a caption"
+  },
+  {
+   "label": "MO60_bR40",
+   "state": "A4, injection into air, 75 µm nozzle; coexists with Lc",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 149,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1; Phase compositions of monoolein/buffer systems during injection"
+  },
+  {
+   "label": "MO60_bR40",
+   "state": "A4, injection into air, 75 µm nozzle; coexists with Ia3d",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Lc",
+   "spacing_value": 49,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1; Phase compositions of monoolein/buffer systems during injection; X-ray data analysis"
+  },
+  {
+   "label": "A5",
+   "state": "Injection into air, 75 µm nozzle; observed in separate frames from Ia3d",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 91,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1; Phase compositions of monoolein/buffer systems during injection; Fig 2b caption"
+  },
+  {
+   "label": "A5",
+   "state": "Injection into air, 75 µm nozzle; observed in separate frames from Pn3m",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 147,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Table 1; Phase compositions of monoolein/buffer systems during injection; Fig 2b caption"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "V1, vacuum injection, 75 µm nozzle; coexists with Ia3d and transient Lalpha",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 87.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "XFEL SAXS",
+   "src": "Table 1; Fig 4 caption"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "V1, vacuum injection, 75 µm nozzle; coexists with Pn3m and transient Lalpha",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 139.2,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "XFEL SAXS",
+   "src": "Table 1; Fig 4 caption"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "V1, vacuum injection, 75 µm nozzle; transient lamellar peak coexists with both cubic phases",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 44.9,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "XFEL SAXS",
+   "src": "Table 1; Observation of a Lα phase vacuum data; Fig 4 caption"
+  },
+  {
+   "label": "V2",
+   "state": "Vacuum injection, 75 µm nozzle; coexists with Lc",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 37.5,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "XFEL SAXS",
+   "src": "Table 1; Observation of co-existent Lc and Lα phases; Fig 4 caption"
+  },
+  {
+   "label": "V2",
+   "state": "Vacuum injection, 75 µm nozzle; coexists with Lalpha",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lc",
+   "spacing_value": 49.3,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "XFEL SAXS",
+   "src": "Table 1; Observation of co-existent Lc and Lα phases; Fig 4 caption"
+  },
+  {
+   "label": "MO60_bR40",
+   "state": "V3, vacuum injection, 50 µm nozzle; coexists with Pn3m and transient Lalpha",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 150.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "XFEL SAXS",
+   "src": "Table 1; Fig 4 caption"
+  },
+  {
+   "label": "MO60_bR40",
+   "state": "V3, vacuum injection, 50 µm nozzle; coexists with Ia3d and transient Lalpha",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 95.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "XFEL SAXS",
+   "src": "Table 1; Fig 4 caption"
+  },
+  {
+   "label": "MO60_bR40",
+   "state": "V3, vacuum injection, 50 µm nozzle; transient lamellar peak coexists with both cubic phases",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 45.2,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "XFEL SAXS",
+   "src": "Table 1; Observation of a Lα phase vacuum data; Fig 4 caption"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "C1, static sealed 96-well plate after syringe extrusion",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 144.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS, plate raster scan",
+   "src": "Table 1; Sample preparation (iv); Synchrotron experiment"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "C2, static sealed 96-well plate after syringe extrusion",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 120.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS, plate raster scan",
+   "src": "Table 1; Sample preparation (iv); Synchrotron experiment"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "C3, aged 6 days in sealed syringe, then static sealed plate; coexists with Ia3d",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 99.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS, plate raster scan",
+   "src": "Table 1; Sample preparation; Synchrotron experiment"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "C3, aged 6 days in sealed syringe, then static sealed plate; coexists with Pn3m",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 155.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS, plate raster scan",
+   "src": "Table 1; Sample preparation; Synchrotron experiment"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "C4, vigorously overmixed (∼50 pushes), then static sealed plate",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 106.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS, plate raster scan",
+   "src": "Table 1; Sample preparation; Synchrotron experiment"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "Optical stream in air, 75 µm nozzle; gas off, including after backing pressure returned to zero",
+   "temp_raw": "22°C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Crossed-polarizer imaging",
+   "src": "Optical polarization measurements; Fig 6a caption; Fig 7b caption"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "Optical stream in air, approximately 20 psi sheath backing pressure; extended birefringent regions, tentatively assigned",
+   "temp_raw": "22°C",
+   "with_drug": false,
+   "phase": "Lc",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Crossed-polarizer imaging; subtype inferred by comparison with SAXS",
+   "src": "Optical polarization measurements; The effect of the sheath gas on sample flow; Fig 6b caption"
+  },
+  {
+   "label": "MO60_water40",
+   "state": "Optical stream in air; isolated moving birefringent pockets, sometimes visible before nozzle exit, tentatively assigned",
+   "temp_raw": "22°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Crossed-polarizer imaging; subtype inferred by comparison with SAXS",
+   "src": "Optical polarization measurements; The effect of the sheath gas on sample flow; Fig 6c–d caption"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "MO/water composition versus temperature, reprinted from Briggs et al.; cited survey 0°C to 100°C. Text discusses Lc, Lalpha, Ia3d, Pn3m and H2. Composition limits unspecified.",
+   "src": "Fig 1 caption; Introduction; Crystalline lamellar phase observation in synchrotron data"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 1: MO/water temperature–composition phase diagram from Briggs et al.; digitize phase boundaries, axis limits and region labels.",
+  "Fig 2: A3 and A5 reservoir pressure and time-resolved diffraction during cubic phase switching in air; time spans unspecified.",
+  "Fig 3: A1 and A2 mean and time-resolved diffraction during cubic/Lc coexistence in air; time spans unspecified.",
+  "Fig 4: V1, V2 and V3 diffraction profiles during vacuum injection; time spans unspecified.",
+  "Fig 7: two optical transmission and gas backing pressure time series, increasing from 0 psi to 30 psi and decreasing to zero; durations unspecified."
+ ],
+ "flags": [
+  "Sample preparation calls MO:solvent ratios w/v but describes weighing both materials. Optical methods and Figs 2, 3 and 7 use w/w; Fig 6 uses w/v.",
+  "Table 1 sample identifiers distinguish preparation and measurement conditions. Identical nominal compositions share formulation labels.",
+  "Fig 4 caption calls V3 MO/water. Table 1, Sample preparation and the vacuum comparison identify V3 as MO/bR buffer.",
+  "V1 cubic parameters differ between sources. Table 1 gives 87.1 Å and 139.2 Å; air–vacuum comparison text gives 87 Å and 138 Å.",
+  "Lc denotes crystalline lamellar, distinct from fluid Lalpha. X-ray data analysis assigns Lc by a sharp primary peak; definitive discrimination would require WAXS.",
+  "Optical polarization measurements cannot resolve lamellar subtypes or cubic space groups. Fig 6 subtype assignments are tentative.",
+  "Fig 7 shows reversible birefringence during the 0 psi to 30 psi backing-pressure ramp; the text reports occasional isotropic streams despite sheath gas.",
+  "Synchrotron experiment reports 26°C hutch temperature. Local stream temperature was unmeasured; the 1.85°C interface value comes from simulation.",
+  "Phase compositions of monoolein/buffer systems during injection reports additional transient low-angle peaks in A5 without phase assignments."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1+prompt_v1_phase_addendum.md"
+}

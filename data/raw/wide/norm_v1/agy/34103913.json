@@ -1,0 +1,575 @@
+{
+ "study_id": "34103913",
+ "formulations": [
+  {
+   "label": "P1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 64.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 16.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank in situ LLC precursor injection with PYT:ethanol:water ratio 64:16:20 (w/w), which sums directly to 100."
+  },
+  {
+   "label": "P2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 48.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 32.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank in situ LLC precursor injection with PYT:ethanol:water ratio 48:32:20 (w/w), which sums directly to 100."
+  },
+  {
+   "label": "P3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 16.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 64.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank in situ LLC precursor injection with PYT:ethanol:water ratio 16:64:20 (w/w), which sums directly to 100."
+  },
+  {
+   "label": "SN-Loaded P1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 63.68,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 15.92,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sinomenine",
+     "wt_pct": 0.5,
+     "raw": "0.5%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Precursor vehicle PYT:ethanol:water 64:16:20 (w/w) containing 0.5% (w/w) sinomenine; vehicle components scaled by 0.995 (scaling by 100/100.5 gives identical values to 2 decimals)."
+  },
+  {
+   "label": "SN-Loaded P2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 47.76,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 31.84,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sinomenine",
+     "wt_pct": 0.5,
+     "raw": "0.5%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Precursor vehicle PYT:ethanol:water 48:32:20 (w/w) containing 0.5% (w/w) sinomenine; vehicle components scaled by 0.995 (scaling by 100/100.5 gives identical values to 2 decimals)."
+  },
+  {
+   "label": "SN-Loaded P3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 15.92,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 63.68,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sinomenine",
+     "wt_pct": 0.5,
+     "raw": "0.5%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Precursor vehicle PYT:ethanol:water 16:64:20 (w/w) containing 0.5% (w/w) sinomenine; vehicle components scaled by 0.995 (scaling by 100/100.5 gives identical values to 2 decimals)."
+  },
+  {
+   "label": "5-FU-Loaded P1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 63.84,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 15.96,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.95,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "5-fluorouracil",
+     "wt_pct": 0.25,
+     "raw": "0.25%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Precursor vehicle PYT:ethanol:water 64:16:20 (w/w) containing 0.25% (w/w) 5-fluorouracil; vehicle components scaled by 0.9975 (scaling by 100/100.25 gives identical values to 2 decimals)."
+  },
+  {
+   "label": "5-FU-Loaded P2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 47.88,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 31.92,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.95,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "5-fluorouracil",
+     "wt_pct": 0.25,
+     "raw": "0.25%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Precursor vehicle PYT:ethanol:water 48:32:20 (w/w) containing 0.25% (w/w) 5-fluorouracil; vehicle components scaled by 0.9975 (scaling by 100/100.25 gives identical values to 2 decimals)."
+  },
+  {
+   "label": "5-FU-Loaded P3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 15.96,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 63.84,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.95,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "5-fluorouracil",
+     "wt_pct": 0.25,
+     "raw": "0.25%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Precursor vehicle PYT:ethanol:water 16:64:20 (w/w) containing 0.25% (w/w) 5-fluorouracil; vehicle components scaled by 0.9975 (scaling by 100/100.25 gives identical values to 2 decimals)."
+  },
+  {
+   "label": "SN+5-FU-Loaded P1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 63.52,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 15.88,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.85,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sinomenine",
+     "wt_pct": 0.5,
+     "raw": "0.5%",
+     "how": "reported"
+    },
+    {
+     "name": "5-fluorouracil",
+     "wt_pct": 0.25,
+     "raw": "0.25%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Precursor vehicle PYT:ethanol:water 64:16:20 (w/w) co-loaded with 0.5% (w/w) sinomenine and 0.25% (w/w) 5-fluorouracil; vehicle components scaled by 0.9925 (scaling by 100/100.75 gives identical values to 2 decimals)."
+  },
+  {
+   "label": "SN+5-FU-Loaded P2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 47.64,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 31.76,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.85,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sinomenine",
+     "wt_pct": 0.5,
+     "raw": "0.5%",
+     "how": "reported"
+    },
+    {
+     "name": "5-fluorouracil",
+     "wt_pct": 0.25,
+     "raw": "0.25%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Precursor vehicle PYT:ethanol:water 48:32:20 (w/w) co-loaded with 0.5% (w/w) sinomenine and 0.25% (w/w) 5-fluorouracil; vehicle components scaled by 0.9925 (scaling by 100/100.75 gives identical values to 2 decimals)."
+  },
+  {
+   "label": "SN+5-FU-Loaded P3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 15.88,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 63.52,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.85,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sinomenine",
+     "wt_pct": 0.5,
+     "raw": "0.5%",
+     "how": "reported"
+    },
+    {
+     "name": "5-fluorouracil",
+     "wt_pct": 0.25,
+     "raw": "0.25%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Precursor vehicle PYT:ethanol:water 16:64:20 (w/w) co-loaded with 0.5% (w/w) sinomenine and 0.25% (w/w) 5-fluorouracil; vehicle components scaled by 0.9925 (scaling by 100/100.75 gives identical values to 2 decimals)."
+  }
+ ],
+ "doses": [
+  {
+   "test": "SN cumulative release",
+   "label": "SN-Loaded P1",
+   "dose_mg": 2.5,
+   "sample_amount": "approximately 0.5 g of precursor injection",
+   "area_cm2": null,
+   "how": "0.5 g x 0.5% w/w (5 mg/g)",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag (MWCO 1000); Each drug-loaded preparation (both double- and single-loaded) contained 0.5% SN and/or 0.25% 5-FU."
+  },
+  {
+   "test": "SN cumulative release",
+   "label": "SN-Loaded P2",
+   "dose_mg": 2.5,
+   "sample_amount": "approximately 0.5 g of precursor injection",
+   "area_cm2": null,
+   "how": "0.5 g x 0.5% w/w (5 mg/g)",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag (MWCO 1000); Each drug-loaded preparation (both double- and single-loaded) contained 0.5% SN and/or 0.25% 5-FU."
+  },
+  {
+   "test": "SN cumulative release",
+   "label": "SN-Loaded P3",
+   "dose_mg": 2.5,
+   "sample_amount": "approximately 0.5 g of precursor injection",
+   "area_cm2": null,
+   "how": "0.5 g x 0.5% w/w (5 mg/g)",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag (MWCO 1000); Each drug-loaded preparation (both double- and single-loaded) contained 0.5% SN and/or 0.25% 5-FU."
+  },
+  {
+   "test": "SN cumulative release",
+   "label": "SN+5-FU-Loaded P1",
+   "dose_mg": 2.5,
+   "sample_amount": "approximately 0.5 g of precursor injection",
+   "area_cm2": null,
+   "how": "0.5 g x 0.5% w/w SN (5 mg/g)",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag (MWCO 1000); Each drug-loaded preparation (both double- and single-loaded) contained 0.5% SN and/or 0.25% 5-FU."
+  },
+  {
+   "test": "SN cumulative release",
+   "label": "SN+5-FU-Loaded P2",
+   "dose_mg": 2.5,
+   "sample_amount": "approximately 0.5 g of precursor injection",
+   "area_cm2": null,
+   "how": "0.5 g x 0.5% w/w SN (5 mg/g)",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag (MWCO 1000); Each drug-loaded preparation (both double- and single-loaded) contained 0.5% SN and/or 0.25% 5-FU."
+  },
+  {
+   "test": "SN cumulative release",
+   "label": "SN+5-FU-Loaded P3",
+   "dose_mg": 2.5,
+   "sample_amount": "approximately 0.5 g of precursor injection",
+   "area_cm2": null,
+   "how": "0.5 g x 0.5% w/w SN (5 mg/g)",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag (MWCO 1000); Each drug-loaded preparation (both double- and single-loaded) contained 0.5% SN and/or 0.25% 5-FU."
+  },
+  {
+   "test": "5-FU cumulative release",
+   "label": "5-FU-Loaded P1",
+   "dose_mg": 1.25,
+   "sample_amount": "approximately 0.5 g of precursor injection",
+   "area_cm2": null,
+   "how": "0.5 g x 0.25% w/w (2.5 mg/g)",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag (MWCO 1000); Each drug-loaded preparation (both double- and single-loaded) contained 0.5% SN and/or 0.25% 5-FU."
+  },
+  {
+   "test": "5-FU cumulative release",
+   "label": "5-FU-Loaded P2",
+   "dose_mg": 1.25,
+   "sample_amount": "approximately 0.5 g of precursor injection",
+   "area_cm2": null,
+   "how": "0.5 g x 0.25% w/w (2.5 mg/g)",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag (MWCO 1000); Each drug-loaded preparation (both double- and single-loaded) contained 0.5% SN and/or 0.25% 5-FU."
+  },
+  {
+   "test": "5-FU cumulative release",
+   "label": "5-FU-Loaded P3",
+   "dose_mg": 1.25,
+   "sample_amount": "approximately 0.5 g of precursor injection",
+   "area_cm2": null,
+   "how": "0.5 g x 0.25% w/w (2.5 mg/g)",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag (MWCO 1000); Each drug-loaded preparation (both double- and single-loaded) contained 0.5% SN and/or 0.25% 5-FU."
+  },
+  {
+   "test": "5-FU cumulative release",
+   "label": "SN+5-FU-Loaded P1",
+   "dose_mg": 1.25,
+   "sample_amount": "approximately 0.5 g of precursor injection",
+   "area_cm2": null,
+   "how": "0.5 g x 0.25% w/w 5-FU (2.5 mg/g)",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag (MWCO 1000); Each drug-loaded preparation (both double- and single-loaded) contained 0.5% SN and/or 0.25% 5-FU."
+  },
+  {
+   "test": "5-FU cumulative release",
+   "label": "SN+5-FU-Loaded P2",
+   "dose_mg": 1.25,
+   "sample_amount": "approximately 0.5 g of precursor injection",
+   "area_cm2": null,
+   "how": "0.5 g x 0.25% w/w 5-FU (2.5 mg/g)",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag (MWCO 1000); Each drug-loaded preparation (both double- and single-loaded) contained 0.5% SN and/or 0.25% 5-FU."
+  },
+  {
+   "test": "5-FU cumulative release",
+   "label": "SN+5-FU-Loaded P3",
+   "dose_mg": 1.25,
+   "sample_amount": "approximately 0.5 g of precursor injection",
+   "area_cm2": null,
+   "how": "0.5 g x 0.25% w/w 5-FU (2.5 mg/g)",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag (MWCO 1000); Each drug-loaded preparation (both double- and single-loaded) contained 0.5% SN and/or 0.25% 5-FU."
+  }
+ ],
+ "flags": [
+  "Drug loadings (0.5% SN and 0.25% 5-FU) are stated as what each drug-loaded preparation contained ('Each drug-loaded preparation (both double- and single-loaded) contained 0.5% SN and/or 0.25% 5-FU'), treated as wt% of the final precursor with the w/w vehicle scaled by 0.995, 0.9975, or 0.9925; note that treating 0.5%/0.25% as added on top of 100 parts vehicle (100/(100+x)) yields identical rounded wt% values to 2 decimal places for all formulations.",
+  "Internal text inconsistency on drug dissolution/solubility: Methods states drugs were first dissolved in the preheated water phase before mixing with PYT/ethanol, whereas Discussion states 'both SN and 5-FU are poorly soluble in water' (0.5% SN in the formulation corresponds to 25 mg/g in the 20% water fraction alone, exceeding aqueous solubility of sinomenine free base unless ethanol/PYT co-solubilized it or sinomenine HCl was used without stating the salt).",
+  "In vitro release Methods also mentions 'equal amounts of free SN and 5-FU solution were treated in the same manner' as controls (reaching ~100% release within 4 h), but these controls are not included in FORMULATIONS or RELEASE_ONLY_LABELS and their exact solvent/concentration is not specified.",
+  "Release medium volume ('an appropriate amount of PS') is not reported, and the precursor sample weight per dialysis bag is stated as 'approximately 0.5 g'."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

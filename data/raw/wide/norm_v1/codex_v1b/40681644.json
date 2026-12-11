@@ -1,0 +1,213 @@
+{
+ "study_id": "40681644",
+ "formulations": [
+  {
+   "label": "LLC hydrogel",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 45.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 45.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "按接触水相前的制剂计。乙醇占载体总质量的 10%，其余 90% 由 SPC 和 GMO 等质量分配。制备步骤未记载加水，降解试验记载制剂注入 PBS 后形成凝胶。"
+  },
+  {
+   "label": "SDF-1α 25 ng/LLC",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "recombinant stromal cell-derived factor-1 alpha (SDF-1α)",
+     "wt_pct": null,
+     "raw": "25 ng",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "加药前载体中 SPC、GMO、乙醇分别占 45%、45%、10%。划痕试验给出 25 ng 药量和 25 ng/mL 细胞暴露浓度，但未给出含这 25 ng 药物的制剂质量，无法换算载药制剂的 wt%。"
+  },
+  {
+   "label": "SDF-1α 50 ng/LLC",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "recombinant stromal cell-derived factor-1 alpha (SDF-1α)",
+     "wt_pct": null,
+     "raw": "50 ng",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "加药前载体中 SPC、GMO、乙醇分别占 45%、45%、10%。划痕试验给出 50 ng 药量和 50 ng/mL 细胞暴露浓度，但未给出含这 50 ng 药物的制剂质量，无法换算载药制剂的 wt%。"
+  },
+  {
+   "label": "SDF-1α 300 ng/LLC",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "recombinant stromal cell-derived factor-1 alpha (SDF-1α)",
+     "wt_pct": null,
+     "raw": "300 ng",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "加药前载体中 SPC、GMO、乙醇分别占 45%、45%、10%。动物试验给出 300 ng 药量，但未给出对应的制剂质量或体积，无法换算载药制剂的 wt%。"
+  },
+  {
+   "label": "SDF-1α/LLC release sample",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 45.0,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 45.0,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "recombinant stromal cell-derived factor-1 alpha (SDF-1α)",
+     "wt_pct": 0.0,
+     "raw": "2000 ng per gram",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "本条采用方法部分的质量基准。2000 ng/g 相当于 0.000200 wt%，载体占 99.999800%，按 45∶45∶10 分配。药物字段的 0.00 是保留两位小数的结果。结果部分另报 2000 ng/100 µL；按载体质量分数 0.45、0.45、0.10 和对应密度 1.03、0.94、0.789 g/mL 理想混合，估算密度为 0.9594 g/mL，该记载对应约 0.002085 wt%。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "SDF-1α cumulative release by ELISA",
+   "label": "SDF-1α/LLC release sample",
+   "dose_mg": 0.0002,
+   "sample_amount": "100 mg hydrogel",
+   "area_cm2": null,
+   "how": "按方法部分，0.100 g × 2000 ng/g = 200 ng = 0.0002 mg。",
+   "evidence": "A 100 mg sample of the hydrogel, containing 2000 ng of SDF-1α per gram"
+  },
+  {
+   "test": "SDF-1α cumulative release by ELISA",
+   "label": "SDF-1α/LLC release sample",
+   "dose_mg": 0.002,
+   "sample_amount": "100 µL LLC hydrogel",
+   "area_cm2": null,
+   "how": "按结果部分，100 µL 样品共含 2000 ng，即每管 0.002 mg。",
+   "evidence": "a 100 µL LLC hydrogel loaded with 2000 ng"
+  }
+ ],
+ "flags": [
+  "两条剂量记录对应同一张图 2C。方法部分推得每管 200 ng，结果部分明述每管 2000 ng，相差 10 倍。原文无法确定绘制累计释放百分比时实际采用的分母。",
+  "所有标签均按原文制备步骤归为水化前的 precursor。33.2 ± 2.3% 是在 PBS 中浸泡 168 h 后测得的吸水量；释放管中的 1 mL PBS 是外部介质。两者均未计入初始制剂质量。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1+prompt_norm_v1b_addendum.md"
+}

@@ -1,0 +1,439 @@
+{
+ "pmid": "33644054",
+ "pmcid": "PMC7905036",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "mixed",
+  "reason": "The study characterizes hydrated bulk lyotropic phases and dispersed nanoparticles by composition. It reports no drug-release experiment."
+ },
+ "system": "DPA plasmenyl-PE, plasmenyl-PC, or diacyl-PI assembled in phosphate buffer, alone or with MO or DOPC, with selected antioxidants and VPGS-PEG1000.",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "vitamin E",
+   "salt_form": null,
+   "loading_raw": "5 mol.% or 10 mol.% where specified",
+   "src": "Figs 5, 9–11 captions"
+  },
+  {
+   "name": "coenzyme Q10",
+   "salt_form": null,
+   "loading_raw": "1 mol.%",
+   "src": "Figs 5, 7, 9–11 captions"
+  }
+ ],
+ "comp_unit": "mol/mol, reported ratio of DPA-phospholipid to matrix colipid",
+ "formulations": [
+  {
+   "label": "PE_bulk_50/50",
+   "comp": {},
+   "extra": {
+    "C16:1p-22:5n6 PE": "sole lipid",
+    "lipid/water": "50/50 (wt/wt)",
+    "aqueous phase": "phosphate buffer, pH 7, with BHT"
+   },
+   "drug_loaded": false,
+   "note": "Fresh and repeatedly irradiated samples have the same composition.",
+   "src": "Fig 3 caption and accompanying Results text"
+  },
+  {
+   "label": "MO_bulk_40/60",
+   "comp": {},
+   "extra": {
+    "MO": "sole lipid",
+    "lipid/water": "40/60 (wt/wt)",
+    "aqueous phase": "phosphate buffer with BHT"
+   },
+   "drug_loaded": false,
+   "note": "Fully hydrated MO reference.",
+   "src": "Fig 4 caption and accompanying Results text"
+  },
+  {
+   "label": "MO_limited_hydration",
+   "comp": {},
+   "extra": {
+    "MO": "sole lipid",
+    "lipid/water": "above 60/40 (wt/wt)"
+   },
+   "drug_loaded": false,
+   "note": "Comparative lamellar spacing cited in the text. The authors give a hydration range.",
+   "src": "Results text accompanying Fig 4"
+  },
+  {
+   "label": "PE15_MO85_bulk",
+   "comp": {
+    "C16:1p-22:5n6 PE": 15,
+    "MO": 85
+   },
+   "extra": {
+    "lipid/water": "40/60 (wt/wt)",
+    "aqueous phase": "phosphate buffer with BHT"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Fig 4 caption"
+  },
+  {
+   "label": "PC15_MO85_bulk",
+   "comp": {
+    "C16:1p-22:5n6 PC": 15,
+    "MO": 85
+   },
+   "extra": {
+    "lipid/water": "40/60 (wt/wt)",
+    "aqueous phase": "phosphate buffer with BHT"
+   },
+   "drug_loaded": false,
+   "note": "Swollen cubic and lamellar domains coexist.",
+   "src": "Fig 4 caption and accompanying Results text"
+  },
+  {
+   "label": "PI15_MO85_bulk",
+   "comp": {
+    "22:5n6-22:5n6 PI": 15,
+    "MO": 85
+   },
+   "extra": {
+    "lipid/water": "40/60 (wt/wt)",
+    "aqueous phase": "phosphate buffer with BHT",
+    "PI salt form": "ammonium salt"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Fig 4 caption and Materials and Methods, Lipids, Chemicals, and Sample Preparation"
+  },
+  {
+   "label": "PC15_MO85_E10_Q10_disp",
+   "comp": {
+    "C16:1p-22:5n6 PC": 15,
+    "MO": 85
+   },
+   "extra": {
+    "vitamin E": "10 mol.%",
+    "coenzyme Q10": "1 mol.%",
+    "VPGS-PEG1000": "6 mol.%",
+    "dispersion": "5 wt% lipid/95 wt% aqueous buffer",
+    "aqueous phase": "phosphate buffer with BHT"
+   },
+   "drug_loaded": true,
+   "note": "Cubosomes coexist with vesicles and cubosomal intermediates.",
+   "src": "Fig 5 caption and Table 1"
+  },
+  {
+   "label": "PC_E_disp",
+   "comp": {},
+   "extra": {
+    "C16:1p-22:5n6 PC": "present",
+    "vitamin E": "present",
+    "VPGS-PEG1000": "present",
+    "dispersion": "5 wt% lipid phase/95 wt% aqueous phase",
+    "aqueous phase": "phosphate buffer with BHT"
+   },
+   "drug_loaded": true,
+   "note": "Multilayer onions, multimembrane fragments, and double-membrane vesicles. Individual amphiphile amounts are unspecified.",
+   "src": "Fig 6 caption, accompanying Results text, and Table 1"
+  },
+  {
+   "label": "PE15_DOPC85_Q10_disp",
+   "comp": {
+    "C16:1p-22:5n6 PE": 15,
+    "DOPC": 85
+   },
+   "extra": {
+    "coenzyme Q10": "1 mol.%",
+    "VPGS-PEG1000": "6 mol.%",
+    "dispersion": "5 wt% lipid phase/95 wt% aqueous buffer phase",
+    "aqueous phase": "phosphate buffer with BHT"
+   },
+   "drug_loaded": true,
+   "note": "DOPC assignment follows Table 1 and the Results interpretation. The Fig 7 caption inconsistently names MO in the ratio.",
+   "src": "Table 1, Fig 7 caption, and accompanying Results text"
+  },
+  {
+   "label": "PE20_MO80_disp",
+   "comp": {
+    "C16:1p-22:5n6 PE": 20,
+    "MO": 80
+   },
+   "extra": {
+    "VPGS-PEG1000": "6 mol.%",
+    "dispersion": "5 wt% lipid phase/95 wt% aqueous phase",
+    "aqueous phase": "phosphate buffer with BHT"
+   },
+   "drug_loaded": false,
+   "note": "Hexosomes and dense HII domains coexist with vesicles. Some HII domains are joined to vesicles.",
+   "src": "Fig 8 caption and Table 1"
+  },
+  {
+   "label": "PE20_MO80_E5_Q10_disp",
+   "comp": {
+    "C16:1p-22:5n6 PE": 20,
+    "MO": 80
+   },
+   "extra": {
+    "vitamin E": "5 mol.%",
+    "coenzyme Q10": "1 mol.%",
+    "VPGS-PEG1000": "6 mol.%",
+    "dispersion": "5 wt% lipid phase/95 wt% aqueous phase",
+    "aqueous phase": "phosphate buffer with BHT"
+   },
+   "drug_loaded": true,
+   "note": "Dense hexosomes coexist with vesicles and non-lamellar intermediates.",
+   "src": "Fig 9 caption, Results on PE nanoparticles, and Table 1"
+  },
+  {
+   "label": "PE15_MO85_E10_Q10_disp",
+   "comp": {
+    "C16:1p-22:5n6 PE": 15,
+    "MO": 85
+   },
+   "extra": {
+    "vitamin E": "10 mol.%",
+    "coenzyme Q10": "1 mol.%",
+    "VPGS-PEG1000": "6 mol.%",
+    "dispersion": "5 wt% lipid phase/95 wt% aqueous phase",
+    "aqueous phase": "phosphate buffer with BHT"
+   },
+   "drug_loaded": true,
+   "note": "Predominantly hexosomes with soft coronas. Cryo-TEM also shows a transitional swollen cubosome of unspecified symmetry.",
+   "src": "Fig 10 caption, accompanying Results text, and Table 1"
+  },
+  {
+   "label": "PI15_MO85_E10_Q10_disp",
+   "comp": {
+    "22:5n6-22:5n6 PI": 15,
+    "MO": 85
+   },
+   "extra": {
+    "vitamin E": "10 mol.%",
+    "coenzyme Q10": "1 mol.%",
+    "VPGS-PEG1000": "6 mol.%",
+    "dispersion": "5 wt% lipid/95 wt% aqueous buffer",
+    "aqueous phase": "phosphate buffer with BHT",
+    "PI salt form": "ammonium salt"
+   },
+   "drug_loaded": true,
+   "note": "Phase separation produces multicompartment vesicles with joint oil domains.",
+   "src": "Fig 11 caption, Table 1, and Materials and Methods, Lipids, Chemicals, and Sample Preparation"
+  }
+ ],
+ "phase": [
+  {
+   "label": "PE_bulk_50/50",
+   "state": "Freshly prepared hydrated bulk, coexisting cubic and hexagonal domains",
+   "temp_raw": "22°C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 19.6,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Fig 3A pattern 1, Fig 3B, and accompanying Results text"
+  },
+  {
+   "label": "PE_bulk_50/50",
+   "state": "Freshly prepared hydrated bulk, coexisting cubic and hexagonal domains",
+   "temp_raw": "22°C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 7.23,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Fig 3A pattern 1, Fig 3B, and accompanying Results text"
+  },
+  {
+   "label": "PE_bulk_50/50",
+   "state": "Repeated X-ray exposure, patterns (2)–(4); cubic peaks progressively vanish and hexagonal peaks persist as order weakens",
+   "temp_raw": "22°C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "synchrotron SAXS",
+   "src": "Fig 3A patterns (2)–(4) and accompanying Results text"
+  },
+  {
+   "label": "MO_bulk_40/60",
+   "state": "Fully hydrated bulk",
+   "temp_raw": "22°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.8,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Fig 4 orange plot and accompanying Results text"
+  },
+  {
+   "label": "MO_limited_hydration",
+   "state": "Limited hydration, e.g., lipid/water ratios above 60/40 (wt/wt)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 4.6,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": null,
+   "src": "Results text accompanying Fig 4"
+  },
+  {
+   "label": "PE15_MO85_bulk",
+   "state": "Hydrated bulk",
+   "temp_raw": "22°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.65,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Fig 4 red plot and accompanying Results text"
+  },
+  {
+   "label": "PC15_MO85_bulk",
+   "state": "Hydrated bulk, swollen cubic domain coexisting with lamellar domain",
+   "temp_raw": "22°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 14.0,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Fig 4 blue plot and accompanying Results text"
+  },
+  {
+   "label": "PC15_MO85_bulk",
+   "state": "Hydrated bulk, lamellar domain coexisting with swollen cubic domain",
+   "temp_raw": "22°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 6.83,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "synchrotron SAXS",
+   "src": "Fig 4 blue plot and accompanying Results text"
+  },
+  {
+   "label": "PI15_MO85_bulk",
+   "state": "Hydrated bulk",
+   "temp_raw": "22°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 7.95,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "synchrotron SAXS",
+   "src": "Fig 4 green plot and accompanying Results text"
+  },
+  {
+   "label": "PC15_MO85_E10_Q10_disp",
+   "state": "Fully hydrated dispersion, cubic particles coexisting with vesicular membranes",
+   "temp_raw": "22°C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 16.76,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Fig 5A and accompanying Results text"
+  },
+  {
+   "label": "PC_E_disp",
+   "state": "Fully hydrated dispersion, non-periodic multilamellar membranes and onions without sharp Bragg peaks",
+   "temp_raw": "22°C",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "synchrotron SAXS with cryo-TEM morphology",
+   "src": "Fig 6, accompanying Results text, and Table 1"
+  },
+  {
+   "label": "PE15_DOPC85_Q10_disp",
+   "state": "Fully hydrated dispersion, dominant lamellar organization with non-periodic packing",
+   "temp_raw": "22°C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "synchrotron SAXS with cryo-TEM morphology",
+   "src": "Fig 7 and accompanying Results text"
+  },
+  {
+   "label": "PE20_MO80_disp",
+   "state": "Fully hydrated dispersion, hexagonal domains coexisting with vesicles",
+   "temp_raw": "22°C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 6.37,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Fig 8A and accompanying Results text"
+  },
+  {
+   "label": "PE20_MO80_E5_Q10_disp",
+   "state": "Fully hydrated dispersion, hexosomes coexisting with vesicular membranes",
+   "temp_raw": "22°C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.42,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Fig 9A and accompanying Results text"
+  },
+  {
+   "label": "PE15_MO85_E10_Q10_disp",
+   "state": "Fully hydrated dispersion, densely packed hexagonal domains with less densely packed peripheral nanochannels",
+   "temp_raw": "22°C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.48,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Fig 10A and accompanying Results text"
+  },
+  {
+   "label": "PI15_MO85_E10_Q10_disp",
+   "state": "Fully hydrated dispersion, non-periodic bilayer membranes and joint oil domains",
+   "temp_raw": "22°C",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "synchrotron SAXS with cryo-TEM morphology",
+   "src": "Fig 11, accompanying Results text, and Table 1"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [],
+ "flags": [
+  "Figs 5–11 and Table 1: drug_loaded denotes added vitamin E or coenzyme Q10 antioxidant cargo. DPA phospholipids are recorded as structural lipids.",
+  "Fig 4 specifies 40/60 (wt/wt) lipid/water for mixed bulk samples. Sample Preparation gives 50/50 (wt/wt). Entries follow Fig 4.",
+  "Figs 5–11 and Discussion specify 5 wt% lipid/95 wt% aqueous phase. Sample Preparation reverses the lipid/water ratio to 95/5 (wt/wt).",
+  "Fig 7 caption and one Results sentence mention MO. Table 1 and the Results interpretation identify DOPC. Assigning 85 to DOPC is inferred.",
+  "Fig 8 Results report q2 = 0.145 Å–1 alongside q1 = 0.114 Å–1 and the stated 1:√3:√4 sequence. H2 indexing follows the authors.",
+  "Fig 11 Results report L = 6.75 nm from a broad correlation peak. This is a non-periodic bilayer correlation distance.",
+  "Figs 6 and 11 describe non-periodic bilayer morphologies without an indexed mesophase. Fig 7 explicitly identifies the dominant structure as lamellar.",
+  "SAXS Methods specify 22°C. Cryo-TEM Methods report imaging around 90 K after vitrification. Dispersion phase temperatures refer to SAXS.",
+  "Sample Preparation lists 95/5 and 90/10 (mol/mol) without identifying the corresponding lipid pairs or phase observations.",
+  "Fig 2 and Results identify PI as a diacyl ester. Sample Preparation also calls it an ether analog and specifies the ammonium salt."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1+prompt_v1_phase_addendum.md"
+}

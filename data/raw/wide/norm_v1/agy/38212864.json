@@ -1,0 +1,142 @@
+{
+ "study_id": "38212864",
+ "formulations": [
+  {
+   "label": "LLC-GDO",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "soy phosphatidylcholine",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "glycerol dioleate",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "pexiganan",
+     "wt_pct": null,
+     "raw": "10 mg",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Prepared by dissolving 10 mg pexiganan in NMP and combining with the LLC vehicle (250 mg soy phosphatidylcholine + 250 mg glycerol dioleate, 1:1 w/w), then heating to 60 °C for 1 h before injection into aqueous media. Because the mass or volume of NMP is not reported, exact wt% values for the precursor cannot be determined (NMP-free batch mass is 510 mg; the Discussion qualitatively notes that PC accounted for 'about half the weight of LLC')."
+  },
+  {
+   "label": "LLC vehicle",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "soy phosphatidylcholine",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 50.0,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "glycerol dioleate",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": 50.0,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Anhydrous lipid mixture prepared from 250 mg soy phosphatidylcholine and 250 mg glycerol dioleate (500 mg total, 1:1 w/w) prior to addition of the pexiganan-in-NMP solution."
+  },
+  {
+   "label": "GDO",
+   "state": "other",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Neat glycerol dioleate control tested in vivo (Table 2, alongside Placebo and NMP) and examined by PLM (Results: described as 'the GDO vehicle formulations without NMP, PC, or pexiganan'); taken as 100 wt% GDO prior to any water contact."
+  },
+  {
+   "label": "Clarithromycin:LLC",
+   "state": "precursor",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "clarithromycin",
+     "wt_pct": null,
+     "raw": "clarithromycin",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Appears only as an in vivo treatment arm in Table 2 (20 mg/kg). Preparation method, exact LLC excipient composition (presumably based on the SPC/GDO/NMP system), and clarithromycin loading are not reported anywhere in the article."
+  },
+  {
+   "label": "Pexiganan",
+   "state": "other",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "pexiganan",
+     "wt_pct": null,
+     "raw": "Pexiganan",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Unformulated drug control in Fig. 2 ('Pex: Pexiganan', referred to as 'without vehicle' / 'non-vehicle formulations') and in vivo treatment arms (Table 2). The article does not state whether the control introduced into the release medium was neat solid peptide powder or a solution/dispersion (e.g., in PBS, water, or NMP), nor its concentration."
+  },
+  {
+   "label": "Clarithromycin",
+   "state": "other",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "clarithromycin",
+     "wt_pct": null,
+     "raw": "Clarithromycin",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Unformulated drug control in Fig. 2 ('Cla: Clarithromycin', referred to as 'without vehicle' / 'non-vehicle formulations') and in vivo treatment arm (Table 2, 20 mg/kg). The article does not state whether the control introduced into the release medium was neat solid clarithromycin powder or a solution/suspension (e.g., in PBS, water, or NMP), nor its concentration."
+  }
+ ],
+ "doses": [],
+ "flags": [
+  "LLC-GDO: 10 mg pexiganan was dissolved in an unreported amount of NMP and mixed with 250 mg SPC + 250 mg GDO, preventing exact wt% normalization; Discussion qualitatively states that 'PC accounted for about half the weight of LLC', which reflects the 1:1 SPC:GDO ratio (or implies a very small NMP mass) but is insufficient to compute NMP wt%.",
+  "GDO: Preparation is not described in Materials and Methods; normalized as 100 wt% neat glycerol dioleate based on Table 2 ('GDO' control alongside 'NMP' and 'Placebo') and Results ('without NMP, PC, or pexiganan'), though PLM imaging may have involved hydration at an unspecified water content.",
+  "Clarithromycin:LLC: Listed in Table 2 (20 mg/kg oral group) without any description of preparation, excipient composition, or drug loading in Materials and Methods.",
+  "Release-only controls ('Pexiganan' and 'Clarithromycin' in Fig. 2): Described only as 'without vehicle' / 'non-vehicle formulations'; Materials and Methods does not specify whether they were tested as neat drug powders or solutions/suspensions (such as in PBS or NMP).",
+  "In vitro cumulative release (Fig. 2): Formulations were injected via a 20-gauge needle into 75 mL release medium, but neither sample mass/volume nor drug dose per vial is reported.",
+  "Nomenclature inconsistencies in article: LLC-GDO is variously referred to as LLC-pexiganan, LLC-Pex (Fig. 2), Pex-LLCs, Pexiganan:LLC (Table 2), and once misexpanded as 'Liposome-like Carriers (LLCs)' in Methods."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

@@ -1,0 +1,463 @@
+{
+ "study_id": "32521610",
+ "formulations": [
+  {
+   "label": "Hexagonal phase without tuning agent",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin_oil",
+     "class": "oil",
+     "wt_pct": 7.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 27.15,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 2.85,
+     "raw": "9.5% w/w VHCl in aqueous solution (30% w/w of formulation)",
+     "how": "inferred_from_text"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Reference unmodulated hexagonal phase from [37]. Table 1 reports 63% w/w MO (MONOMULS 90-O 18 PH); Section 2.2.1 ('keeping the constant ratio = MO:PO = 9:1') and Section 4 ('same water concentration [37]', 'the same LCP without the tuning agent') establish 7% w/w PO and 30% w/w of 9.5% w/w aqueous VHCl solution (27.15% water, 2.85% VHCl)."
+  },
+  {
+   "label": "PE10",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 53.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PE",
+     "canonical": "other:polyglycerol_ester",
+     "class": "surfactant",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin_oil",
+     "class": "oil",
+     "wt_pct": 7.0,
+     "how": "reported"
+    },
+    {
+     "raw": "VHCl solution (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 27.15,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 2.85,
+     "raw": "9.5% w/w in aqueous solution",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Bulk LCP containing 53% w/w MO (MONOMULS 90-O 18 PH), 10% w/w PE (GRINSTED PGE 308/D KOSHER polyglycerol ester), 7% w/w paraffin oil (PO), and 30% w/w of a 9.5% w/w VHCl solution in water for injection (30 * 0.095 = 2.85% VHCl; 30 * 0.905 = 27.15% water)."
+  },
+  {
+   "label": "PE20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 43.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PE",
+     "canonical": "other:polyglycerol_ester",
+     "class": "surfactant",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin_oil",
+     "class": "oil",
+     "wt_pct": 7.0,
+     "how": "reported"
+    },
+    {
+     "raw": "VHCl solution (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 27.15,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 2.85,
+     "raw": "9.5% w/w in aqueous solution",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Bulk LCP containing 43% w/w MO, 20% w/w PE (GRINSTED PGE 308/D KOSHER), 7% w/w PO, and 30% w/w of a 9.5% w/w aqueous VHCl solution (2.85% VHCl, 27.15% water)."
+  },
+  {
+   "label": "PE25",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 38.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PE",
+     "canonical": "other:polyglycerol_ester",
+     "class": "surfactant",
+     "wt_pct": 25.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin_oil",
+     "class": "oil",
+     "wt_pct": 7.0,
+     "how": "reported"
+    },
+    {
+     "raw": "VHCl solution (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 27.15,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 2.85,
+     "raw": "9.5% w/w in aqueous solution",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Bulk LCP containing 38% w/w MO, 25% w/w PE (GRINSTED PGE 308/D KOSHER), 7% w/w PO, and 30% w/w of a 9.5% w/w aqueous VHCl solution (2.85% VHCl, 27.15% water)."
+  },
+  {
+   "label": "PE30",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 33.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PE",
+     "canonical": "other:polyglycerol_ester",
+     "class": "surfactant",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin_oil",
+     "class": "oil",
+     "wt_pct": 7.0,
+     "how": "reported"
+    },
+    {
+     "raw": "VHCl solution (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 27.15,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 2.85,
+     "raw": "9.5% w/w in aqueous solution",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Bulk LCP containing 33% w/w MO, 30% w/w PE (GRINSTED PGE 308/D KOSHER), 7% w/w PO, and 30% w/w of a 9.5% w/w aqueous VHCl solution (2.85% VHCl, 27.15% water)."
+  },
+  {
+   "label": "TC1",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin_oil",
+     "class": "oil",
+     "wt_pct": 7.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TC",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.3,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "aqueous TC and VHCl solution (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 26.85,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 2.85,
+     "raw": "9.5% w/w in aqueous solution",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Bulk LCP containing 63% w/w MO, 7% w/w PO, and 30% w/w of an aqueous solution containing 1% w/w TC (Lutrol F 127 = poloxamer 407 / F127) and 9.5% w/w VHCl in water for injection (89.5% w/w water in the aqueous solution). Scaled by 0.30: 0.30% F127, 2.85% VHCl, 26.85% water."
+  },
+  {
+   "label": "TC5",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin_oil",
+     "class": "oil",
+     "wt_pct": 7.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TC",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 1.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "aqueous TC and VHCl solution (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.65,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 2.85,
+     "raw": "9.5% w/w in aqueous solution",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Bulk LCP containing 63% w/w MO, 7% w/w PO, and 30% w/w of an aqueous solution containing 5% w/w TC (Lutrol F 127) and 9.5% w/w VHCl in water for injection (85.5% w/w water in the aqueous solution). Scaled by 0.30: 1.50% F127, 2.85% VHCl, 25.65% water."
+  },
+  {
+   "label": "TC10",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin_oil",
+     "class": "oil",
+     "wt_pct": 7.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TC",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 3.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "aqueous TC and VHCl solution (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.15,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 2.85,
+     "raw": "9.5% w/w in aqueous solution",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Bulk LCP containing 63% w/w MO, 7% w/w PO, and 30% w/w of an aqueous solution containing 10% w/w TC (Lutrol F 127) and 9.5% w/w VHCl in water for injection (80.5% w/w water in the aqueous solution). Scaled by 0.30: 3.00% F127, 2.85% VHCl, 24.15% water."
+  },
+  {
+   "label": "VHCl solution",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 94.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 6.0,
+     "raw": "6 g/100 mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Control VHCl aqueous solution tested in Release Test II at 6 g/100 mL (6% w/v). Converted to 6.0% w/w VHCl and 94.0% w/w water assuming an aqueous solution density of 1.00 g/mL."
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro VHCl release test I",
+   "label": "PE20",
+   "dose_mg": null,
+   "sample_amount": "10–20 mg insert",
+   "area_cm2": null,
+   "how": "Sample mass reported only as a range (10–20 mg × 2.85% w/w VHCl = 0.285–0.57 mg VHCl); exact single dose not stated",
+   "evidence": "using 1.5 mL polypropylene tubes (Greiner Bio One GmbH, Frickenhausen, Germany) filled with 1 mL of the release medium and an insert (10–20 mg)"
+  },
+  {
+   "test": "In vitro VHCl release test I",
+   "label": "PE25",
+   "dose_mg": null,
+   "sample_amount": "10–20 mg insert",
+   "area_cm2": null,
+   "how": "Sample mass reported only as a range (10–20 mg × 2.85% w/w VHCl = 0.285–0.57 mg VHCl); exact single dose not stated",
+   "evidence": "using 1.5 mL polypropylene tubes (Greiner Bio One GmbH, Frickenhausen, Germany) filled with 1 mL of the release medium and an insert (10–20 mg)"
+  },
+  {
+   "test": "In vitro VHCl release test I",
+   "label": "PE30",
+   "dose_mg": null,
+   "sample_amount": "10–20 mg insert",
+   "area_cm2": null,
+   "how": "Sample mass reported only as a range (10–20 mg × 2.85% w/w VHCl = 0.285–0.57 mg VHCl); exact single dose not stated",
+   "evidence": "using 1.5 mL polypropylene tubes (Greiner Bio One GmbH, Frickenhausen, Germany) filled with 1 mL of the release medium and an insert (10–20 mg)"
+  },
+  {
+   "test": "In vitro VHCl release test I",
+   "label": "TC1",
+   "dose_mg": null,
+   "sample_amount": "10–20 mg insert",
+   "area_cm2": null,
+   "how": "Sample mass reported only as a range (10–20 mg × 2.85% w/w VHCl = 0.285–0.57 mg VHCl); exact single dose not stated",
+   "evidence": "using 1.5 mL polypropylene tubes (Greiner Bio One GmbH, Frickenhausen, Germany) filled with 1 mL of the release medium and an insert (10–20 mg)"
+  },
+  {
+   "test": "In vitro VHCl release test I",
+   "label": "TC5",
+   "dose_mg": null,
+   "sample_amount": "10–20 mg insert",
+   "area_cm2": null,
+   "how": "Sample mass reported only as a range (10–20 mg × 2.85% w/w VHCl = 0.285–0.57 mg VHCl); exact single dose not stated",
+   "evidence": "using 1.5 mL polypropylene tubes (Greiner Bio One GmbH, Frickenhausen, Germany) filled with 1 mL of the release medium and an insert (10–20 mg)"
+  },
+  {
+   "test": "In vitro VHCl release test I",
+   "label": "TC10",
+   "dose_mg": null,
+   "sample_amount": "10–20 mg insert",
+   "area_cm2": null,
+   "how": "Sample mass reported only as a range (10–20 mg × 2.85% w/w VHCl = 0.285–0.57 mg VHCl); exact single dose not stated",
+   "evidence": "using 1.5 mL polypropylene tubes (Greiner Bio One GmbH, Frickenhausen, Germany) filled with 1 mL of the release medium and an insert (10–20 mg)"
+  },
+  {
+   "test": "In vitro VHCl release test II, Scissor simulated intravitreal administration",
+   "label": "PE30",
+   "dose_mg": 28.5,
+   "sample_amount": "about 1 g",
+   "area_cm2": null,
+   "how": "1 g formulation × 28.5 mg/g (30% w/w aqueous solution × 9.5% w/w VHCl = 2.85% w/w)",
+   "evidence": "The quantity of the sample injected is about 1 g. The concentration of VHCl solution was 6 g/100 mL, and the bulk LCP with PE contained 30% w/w of the VHCl solution 9.5% w/w."
+  },
+  {
+   "test": "In vitro VHCl release test II, Scissor simulated intravitreal administration",
+   "label": "VHCl solution",
+   "dose_mg": 60.0,
+   "sample_amount": "about 1 g",
+   "area_cm2": null,
+   "how": "1 g solution × 60 mg/g (from 6 g/100 mL assuming aqueous solution density of 1.00 g/mL)",
+   "evidence": "The quantity of the sample injected is about 1 g. The concentration of VHCl solution was 6 g/100 mL"
+  }
+ ],
+ "flags": [
+  "For 'Hexagonal phase without tuning agent' (reference formulation from [37]), Table 1 explicitly lists only MO 63% w/w; PO (7% w/w) and the 30% w/w aqueous 9.5% w/w VHCl solution (27.15% water, 2.85% VHCl) were inferred from Section 2.2.1 ('keeping the constant ratio = MO:PO = 9:1') and Section 4 ('same water concentration [37]', 'the same LCP without the tuning agent'). Verify against [37] if needed.",
+  "In TC1, TC5, and TC10, Table 1 and the text shorthand-refer to '1–10% w/w TC', whereas Section 2.2.1 and Fig. 2b specify that TC (1, 5, or 10% w/w) and VHCl (9.5% w/w) were dissolved in water for injection to form the aqueous solution incorporated at 30% w/w of the bulk LCP (yielding 0.3, 1.5, and 3.0 wt% F127 in the final bulk formulations).",
+  "In Release Test I, insert mass is given only as a range ('10–20 mg', corresponding to 0.285–0.57 mg VHCl), so dose_mg is left null.",
+  "In Release Test II, sample mass is reported approximately ('about 1 g'): for PE30 this gives ~28.5 mg VHCl (note Section 4 reports 32.85% diffused at 2880 min corresponding to 32.9 ug/mL in 300 mL buffer, implying ~30.0 mg total drug or ~1.05 g sample); for 'VHCl solution' (6 g/100 mL) a density of 1.00 g/mL was assumed to obtain 6.0 wt% and ~60 mg dose."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

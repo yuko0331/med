@@ -1,0 +1,796 @@
+{
+ "study_id": "42860573",
+ "formulations": [
+  {
+   "label": "MLO100SE0",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 60.0,
+     "how": "reported"
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 0.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 40.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "方法部分直接给出了无 SE 凝胶的 MLO 和 PBS 质量分数。"
+  },
+  {
+   "label": "MLO100SE0_IFX",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 60.0,
+     "how": "reported"
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 0.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "IFX solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": null,
+     "raw": "IFX solution (40% w/w)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 60.0,
+   "notes": "IFX 与水性载体合计占凝胶的 40.00 wt%。原文未给出该对照所用 IFX 溶液的浓度或凝胶载药量。"
+  },
+  {
+   "label": "MLO70SE30",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 35.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 15.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "MLO 和 SE 按 70:30 配成混合物，占水合凝胶质量的 50.00%。"
+  },
+  {
+   "label": "MLO65SE35",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 32.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 17.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "MLO 和 SE 按 65:35 配成混合物，占水合凝胶质量的 50.00%。"
+  },
+  {
+   "label": "SE40",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 30.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 20.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "SE 占 MLO/SE 二元混合物的 40%，余下 60% 为 MLO。该混合物占凝胶质量的一半。"
+  },
+  {
+   "label": "InflixiGel",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 35.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 15.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "IFX solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 48.5,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": 1.5,
+     "raw": "1.5 mg IFX per 100 mg of gel",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "每 100 mg 成品凝胶含 50 mg 水化液，其中 1.5 mg 为 IFX，余下 48.5 mg 按水性载体计。"
+  },
+  {
+   "label": "MLO70SE30_IFX100",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 35.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 15.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "IFX solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 45.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": 5.0,
+     "raw": "100 mg/mL IFX solution, 50% w/w of gel",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按水化液密度 1.00 g/mL 估算，每 100 mg 凝胶中的 50 mg 水化液含 5 mg IFX。水性载体包括原文提到的磷酸盐。"
+  },
+  {
+   "label": "S80/VitE_LMP",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "S80",
+     "canonical": "other:S80",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "vitamin E",
+     "canonical": "vitamin_E",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 20.0,
+   "notes": "S80 与维生素 E 合计占壳层凝胶的 80.00 wt%，各自比例未给出。正文将 S80 定义为磷脂，未明确其来源或具体组成。"
+  },
+  {
+   "label": "InflixiPrint",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "S80",
+     "canonical": "other:S80",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "vitamin E",
+     "canonical": "vitamin_E",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "IFX solution; shell water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": null,
+     "raw": "7 mg of IFX per tablet",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按水化液密度 1.00 g/mL 估算，7 mg IFX 对应 140 mg 湿片芯，其中含 MLO 49 mg、SE 21 mg、水性载体 63 mg。1 mm 壳层含水 20%，其余为 S80 和维生素 E。所给图 1M–O 图注未列出整片及壳层质量数值，无法换算为整片 wt%。"
+  },
+  {
+   "label": "InflixiCaps",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "IFX solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "gelatine",
+     "canonical": "other:gelatin",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Eudragit FS30D",
+     "canonical": "other:Eudragit FS30D",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": null,
+     "raw": "7 mg of IFX per capsule",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按水化液密度 1.00 g/mL 估算，每粒含 140 mg 湿凝胶，其中含 MLO 49 mg、SE 21 mg、水性载体 63 mg 和 IFX 7 mg。4 号明胶囊壳及五次包衣后的增重均未给出，整粒质量未知。"
+  },
+  {
+   "label": "InflixiPrint_rat",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "S80",
+     "canonical": "other:S80",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "vitamin E",
+     "canonical": "vitamin_E",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "IFX solution; shell water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": null,
+     "raw": "2 mg/kg",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "湿片芯含 MLO 35%、SE 15% 和 IFX 水化液 50%。壳厚 0.2 mm，壳层含水 20%。所给图 2I–K 图注未列出质量数值，正文未指明大鼠片芯的 IFX 水化液浓度。2 mg/kg 是按体重计的设计剂量。"
+  },
+  {
+   "label": "InflixiCaps_rat",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "IFX solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "gelatine",
+     "canonical": "other:gelatin",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Eudragit FS30D",
+     "canonical": "other:Eudragit FS30D",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": null,
+     "raw": "2 mg/kg",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "9 号胶囊填装与大鼠打印片芯相同的凝胶，填充物含 MLO 35%、SE 15% 和 IFX 水化液 50%。水化液浓度、填充质量、囊壳质量和五次包衣后的增重均未给出。"
+  },
+  {
+   "label": "InflixiCaps_rat_BaSO4",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "aqueous phase",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "barium sulfate",
+     "canonical": "other:barium sulfate",
+     "class": "contrast_agent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "gelatine",
+     "canonical": "other:gelatin",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Eudragit FS30D",
+     "canonical": "other:Eudragit FS30D",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "每粒含 3 mg 硫酸钡，加入 MLO/SE 质量比为 70:30 的水合基质中。缺少该造影胶囊的整粒质量和各部分质量。原文未报告同时载入 IFX。"
+  },
+  {
+   "label": "InflixiGel_DiD",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 34.99,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 15.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "IFX solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 48.49,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "DiD dye",
+     "canonical": "other:DiD",
+     "class": "dye",
+     "wt_pct": 0.02,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": 1.5,
+     "raw": "1.5 mg IFX per 100 mg of gel",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按向已配制的 InflixiGel 加入 DiD 计算。每 100 mg 标记制剂含 0.02 mg DiD，余下 99.98 mg 沿用原凝胶组成，各组分乘以 0.9998 后取两位小数。"
+  },
+  {
+   "label": "PowderCaps",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "mannitol",
+     "canonical": "other:mannitol",
+     "class": "polyol",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "IFX solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "gelatine",
+     "canonical": "other:gelatin",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Eudragit FS30D",
+     "canonical": "other:Eudragit FS30D",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": null,
+     "raw": "IFX solution (10 µL, 80 mg/mL)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "成品为包衣胶囊，内装甘露醇与 IFX 溶液组成的湿粉。按所述 10 µL 和水化液密度 1.00 g/mL 计算，加入液含 IFX 0.80 mg、水性载体 9.20 mg。实际加入体积随大鼠体重调整。缺少甘露醇、囊壳、包衣及整粒质量。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Human printlet, acid then PBS",
+   "label": "InflixiPrint",
+   "dose_mg": 7.0,
+   "sample_amount": "1 human-sized printlet",
+   "area_cm2": null,
+   "how": "每个溶出杯放入 1 片，每片含 IFX 7 mg。",
+   "evidence": "InflixiPrints were tested individually in 800 mL of medium … delivering 7 mg of IFX per tablet/capsule."
+  },
+  {
+   "test": "Human printlet, acid then FaSSIF",
+   "label": "InflixiPrint",
+   "dose_mg": 7.0,
+   "sample_amount": "1 human-sized printlet",
+   "area_cm2": null,
+   "how": "1 片 × 7 mg IFX/片。",
+   "evidence": "delivering 7 mg of IFX per tablet/capsule"
+  },
+  {
+   "test": "Human printlet, acid then FeSSIF",
+   "label": "InflixiPrint",
+   "dose_mg": 7.0,
+   "sample_amount": "1 human-sized printlet",
+   "area_cm2": null,
+   "how": "1 片 × 7 mg IFX/片。",
+   "evidence": "delivering 7 mg of IFX per tablet/capsule"
+  },
+  {
+   "test": "Human printlet and capsule, sequential gastrointestinal dissolution",
+   "label": "InflixiPrint",
+   "dose_mg": 7.0,
+   "sample_amount": "1 human-sized printlet",
+   "area_cm2": null,
+   "how": "1 片含 7 mg IFX，各介质阶段使用同一片。",
+   "evidence": "delivering 7 mg of IFX per tablet/capsule"
+  },
+  {
+   "test": "Human printlet and capsule, sequential gastrointestinal dissolution",
+   "label": "InflixiCaps",
+   "dose_mg": 7.0,
+   "sample_amount": "1 human-sized coated capsule",
+   "area_cm2": null,
+   "how": "1 粒含 7 mg IFX，各介质阶段使用同一粒。",
+   "evidence": "delivering 7 mg of IFX per tablet/capsule"
+  },
+  {
+   "test": "Rectal gel in PBS",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg gel",
+   "area_cm2": null,
+   "how": "原文直接报告每份 100 mg 凝胶含 IFX 1.5 mg。",
+   "evidence": "InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets"
+  },
+  {
+   "test": "Rectal gel in FaSSCoF",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg gel",
+   "area_cm2": null,
+   "how": "100 mg 凝胶 × 1.50 wt%。",
+   "evidence": "InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets"
+  },
+  {
+   "test": "Rectal gel in FeSSCoF",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg gel",
+   "area_cm2": null,
+   "how": "100 mg 凝胶 × 1.50 wt%。",
+   "evidence": "InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets"
+  },
+  {
+   "test": "Rectal gel in PBS with lipase",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg gel",
+   "area_cm2": null,
+   "how": "100 mg 凝胶 × 1.50 wt%。",
+   "evidence": "InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets"
+  },
+  {
+   "test": "Rectal gel in FaSSCoF with lipase",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg gel",
+   "area_cm2": null,
+   "how": "100 mg 凝胶 × 1.50 wt%。",
+   "evidence": "InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets"
+  },
+  {
+   "test": "Rectal gel in FeSSCoF with lipase",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg gel",
+   "area_cm2": null,
+   "how": "按直肠凝胶通用释放方法计算。图 2E 结果段明确包含加脂肪酶的 FeSSCoF。",
+   "evidence": "InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets"
+  },
+  {
+   "test": "Effect of SE on rectal gel release",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg InflixiGel（按通用释放方法）",
+   "area_cm2": null,
+   "how": "采用方法部分对 InflixiGel 规定的单篮取样量。图 2F 未另列取样量。",
+   "evidence": "InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets"
+  },
+  {
+   "test": "Effect of SE on rectal gel release",
+   "label": "MLO100SE0_IFX",
+   "dose_mg": null,
+   "sample_amount": "IFX-loaded MLO100SE0 gel（取样质量未注明）",
+   "area_cm2": null,
+   "how": "对照凝胶的单篮取样量和 IFX 载量均未单独报告。",
+   "evidence": "we compared IFX release from InflixiGel (MLO70SE30) and from a gel without SE (MLO100SE0)"
+  },
+  {
+   "test": "Fresh versus stored rectal gel",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg InflixiGel per basket（按通用释放方法）",
+   "area_cm2": null,
+   "how": "新鲜组和储存四周组均按 InflixiGel 通用取样量计算，每篮名义投药量为 1.5 mg。",
+   "evidence": "InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets"
+  },
+  {
+   "test": "Rat-sized oral mesophase formulations, sequential gastrointestinal dissolution",
+   "label": "InflixiPrint_rat",
+   "dose_mg": null,
+   "sample_amount": "1 rat-sized printlet",
+   "area_cm2": null,
+   "how": "仅给出按体重计的设计剂量，未给出溶出试验所用片剂的单片 IFX 质量。",
+   "evidence": "Miniaturized oral dosage forms were designed to deliver a dose of 2 mg/kg."
+  },
+  {
+   "test": "Rat-sized oral mesophase formulations, sequential gastrointestinal dissolution",
+   "label": "InflixiCaps_rat",
+   "dose_mg": null,
+   "sample_amount": "1 rat-sized enteric gel-filled capsule",
+   "area_cm2": null,
+   "how": "仅给出按体重计的设计剂量，未给出溶出试验所用胶囊的单粒 IFX 质量。",
+   "evidence": "Miniaturized oral dosage forms were designed to deliver a dose of 2 mg/kg."
+  },
+  {
+   "test": "Rat-sized oral powder control, sequential gastrointestinal dissolution",
+   "label": "PowderCaps",
+   "dose_mg": 0.8,
+   "sample_amount": "1 capsule with mannitol and 10 µL of 80 mg/mL IFX solution（标称量）",
+   "area_cm2": null,
+   "how": "以文中列出的 10 µL 计算，0.010 mL × 80 mg/mL = 0.80 mg。图 2N 未单独确认每杯所用胶囊的实际加液体积。",
+   "evidence": "Capsules were filled with mannitol and IFX solution (10 µL, 80 mg/mL)"
+  },
+  {
+   "test": "R1_HCl_phase [agy] Fig 2B",
+   "label": "InflixiPrint",
+   "dose_mg": 7.0,
+   "sample_amount": "1 human-sized tablet",
+   "area_cm2": null,
+   "how": "图 2B 酸相开始时投入 1 片，每片含 7 mg IFX。",
+   "evidence": "delivering 7 mg of IFX per tablet/capsule"
+  }
+ ],
+ "flags": [
+  "对于组成不完整的记录，sum_wt_pct 仅合计可单独定量的全制剂质量分数。所有单项均未知时记为 null。water 包含按题目约定归入水相的缓冲盐。",
+  "图 1M–O 和图 2I–M 的图注指出作者测量了部分整粒、片芯或壳层质量，但所给文本没有数值。壳厚或包衣次数均不足以换算各部分的质量分数。",
+  "正文提及的 180 mg/mL 用于 IFX 溶液的圆二色谱表征，未明确对应大鼠凝胶或无 SE 对照。",
+  "PowderCaps 的 0.80 mg 仅适用于加入 10 µL 的胶囊。原文说明给动物用药时按体重调整体积，图 2N 的逐杯剂量未单列。",
+  "图 2E 结果段明确报告了加脂肪酶的 FeSSCoF 条件，但方法段列举介质时未单独注明该组合。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

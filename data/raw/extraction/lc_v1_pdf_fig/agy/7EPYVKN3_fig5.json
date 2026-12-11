@@ -1,0 +1,156 @@
+{
+ "task_id": "7EPYVKN3_fig5",
+ "image_size": [
+  681,
+  657
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "release",
+   "plot_bbox_px": [
+    114,
+    42,
+    639,
+    566
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 114
+     },
+     {
+      "value": 5,
+      "px": 289
+     },
+     {
+      "value": 10,
+      "px": 464
+     },
+     {
+      "value": 15,
+      "px": 639
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "% cumulative caffeine released",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 566
+     },
+     {
+      "value": 20,
+      "px": 435
+     },
+     {
+      "value": 40,
+      "px": 304
+     },
+     {
+      "value": 60,
+      "px": 172
+     },
+     {
+      "value": 80,
+      "px": 42
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "Caffeine loaded LCSE-PBS",
+     "style": "filled black circles with vertical error bars, dashed linear trend line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        114,
+        566
+       ]
+      },
+      {
+       "x": 2,
+       "y": 14.2,
+       "y_err": 0.7,
+       "px": [
+        184,
+        472
+       ]
+      },
+      {
+       "x": 4,
+       "y": 20.2,
+       "y_err": 1.0,
+       "px": [
+        254,
+        433
+       ]
+      },
+      {
+       "x": 6,
+       "y": 30.8,
+       "y_err": 1.6,
+       "px": [
+        324,
+        364
+       ]
+      },
+      {
+       "x": 8,
+       "y": 43.3,
+       "y_err": 2.2,
+       "px": [
+        394,
+        282
+       ]
+      },
+      {
+       "x": 15,
+       "y": 80.0,
+       "y_err": 4.1,
+       "px": [
+        639,
+        42
+       ]
+      }
+     ],
+     "note": "No legend is drawn in the plot; mapped to 'Caffeine loaded LCSE-PBS' from context as the single series in Fig. 5. Dashed line is a straight linear fit from (0, 0) to (15, 80). At t = 15 h, only the lower error bar is visible (upper error bar clipped at y = 80% or one-sided)."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Single-panel release plot with no panel letter."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "7EPYVKN3_fig5.png",
+  "size": [
+   681,
+   657
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

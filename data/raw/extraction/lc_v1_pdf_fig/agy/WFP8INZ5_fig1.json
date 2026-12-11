@@ -1,0 +1,829 @@
+{
+ "task_id": "WFP8INZ5_fig1",
+ "image_size": [
+  1834,
+  747
+ ],
+ "panels": [
+  {
+   "panel": "a",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    145,
+    168,
+    834,
+    689
+   ],
+   "x_axis": null,
+   "y_axis": null,
+   "series": null,
+   "ternary": {
+    "components": [
+     "W",
+     "O",
+     "S"
+    ],
+    "calib": [
+     {
+      "px": [
+       489,
+       168
+      ],
+      "comp": {
+       "W": 100,
+       "O": 0,
+       "S": 0
+      }
+     },
+     {
+      "px": [
+       145,
+       689
+      ],
+      "comp": {
+       "W": 0,
+       "O": 100,
+       "S": 0
+      }
+     },
+     {
+      "px": [
+       834,
+       689
+      ],
+      "comp": {
+       "W": 0,
+       "O": 0,
+       "S": 100
+      }
+     }
+    ]
+   },
+   "regions": [
+    {
+     "raw": "ME Region",
+     "phase": "ME",
+     "polygon_px": [
+      [
+       740,
+       550
+      ],
+      [
+       834,
+       689
+      ],
+      [
+       763,
+       689
+      ],
+      [
+       760,
+       686
+      ],
+      [
+       768,
+       677
+      ],
+      [
+       769,
+       659
+      ],
+      [
+       757,
+       630
+      ],
+      [
+       745,
+       616
+      ],
+      [
+       723,
+       602
+      ],
+      [
+       677,
+       603
+      ],
+      [
+       652,
+       616
+      ],
+      [
+       628,
+       642
+      ],
+      [
+       614,
+       649
+      ],
+      [
+       542,
+       654
+      ],
+      [
+       506,
+       673
+      ],
+      [
+       497,
+       670
+      ],
+      [
+       504,
+       646
+      ],
+      [
+       523,
+       628
+      ],
+      [
+       550,
+       613
+      ],
+      [
+       570,
+       586
+      ],
+      [
+       604,
+       588
+      ],
+      [
+       618,
+       575
+      ],
+      [
+       663,
+       553
+      ]
+     ],
+     "note": "Black shaded microemulsion region; contains the two white-circle starting points of dilution trends A ([530, 643]) and B ([665, 578])."
+    },
+    {
+     "raw": "CE Region",
+     "phase": "emulsion",
+     "polygon_px": [
+      [
+       489,
+       168
+      ],
+      [
+       661,
+       427
+      ],
+      [
+       635,
+       452
+      ],
+      [
+       613,
+       493
+      ],
+      [
+       600,
+       509
+      ],
+      [
+       593,
+       528
+      ],
+      [
+       577,
+       551
+      ],
+      [
+       571,
+       585
+      ],
+      [
+       558,
+       596
+      ],
+      [
+       557,
+       604
+      ],
+      [
+       550,
+       612
+      ],
+      [
+       523,
+       627
+      ],
+      [
+       503,
+       646
+      ],
+      [
+       496,
+       670
+      ],
+      [
+       503,
+       675
+      ],
+      [
+       542,
+       655
+      ],
+      [
+       569,
+       655
+      ],
+      [
+       581,
+       650
+      ],
+      [
+       614,
+       650
+      ],
+      [
+       628,
+       643
+      ],
+      [
+       652,
+       617
+      ],
+      [
+       677,
+       604
+      ],
+      [
+       723,
+       603
+      ],
+      [
+       745,
+       617
+      ],
+      [
+       756,
+       630
+      ],
+      [
+       756,
+       637
+      ],
+      [
+       768,
+       659
+      ],
+      [
+       767,
+       677
+      ],
+      [
+       759,
+       686
+      ],
+      [
+       762,
+       689
+      ],
+      [
+       145,
+       689
+      ]
+     ],
+     "note": "Medium-gray coarse emulsion region; wraps continuously beneath the left tip of the ME region along the bottom O-S axis into the lower-right lobe."
+    },
+    {
+     "raw": "LC Region",
+     "phase": "LC_unspecified",
+     "polygon_px": [
+      [
+       660,
+       429
+      ],
+      [
+       662,
+       429
+      ],
+      [
+       692,
+       474
+      ],
+      [
+       697,
+       486
+      ],
+      [
+       735,
+       541
+      ],
+      [
+       739,
+       550
+      ],
+      [
+       715,
+       553
+      ],
+      [
+       693,
+       551
+      ],
+      [
+       663,
+       552
+      ],
+      [
+       632,
+       569
+      ],
+      [
+       618,
+       574
+      ],
+      [
+       604,
+       587
+      ],
+      [
+       578,
+       588
+      ],
+      [
+       572,
+       586
+      ],
+      [
+       578,
+       551
+      ],
+      [
+       594,
+       528
+      ],
+      [
+       601,
+       509
+      ],
+      [
+       614,
+       493
+      ],
+      [
+       616,
+       486
+      ],
+      [
+       633,
+       461
+      ],
+      [
+       636,
+       452
+      ],
+      [
+       647,
+       440
+      ],
+      [
+       653,
+       438
+      ]
+     ],
+     "note": "Light-gray liquid crystal region along the W-S edge between CE and ME."
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "Pseudo-ternary phase diagram at 20 °C in wt% where W = water, O = Miglyol 812N, and S = Solutol HS 15:Span 80:ethanol (3:1:0.5 w/w). Two white dilution-trend arrows A (starting at white dot [530, 643] in ME) and B (starting at white dot [665, 578] in ME, crossing LC) point toward the W apex."
+  },
+  {
+   "panel": "b",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    1042,
+    165,
+    1718,
+    691
+   ],
+   "x_axis": null,
+   "y_axis": null,
+   "series": null,
+   "ternary": {
+    "components": [
+     "W",
+     "O",
+     "S"
+    ],
+    "calib": [
+     {
+      "px": [
+       1379,
+       165
+      ],
+      "comp": {
+       "W": 100,
+       "O": 0,
+       "S": 0
+      }
+     },
+     {
+      "px": [
+       1042,
+       691
+      ],
+      "comp": {
+       "W": 0,
+       "O": 100,
+       "S": 0
+      }
+     },
+     {
+      "px": [
+       1718,
+       691
+      ],
+      "comp": {
+       "W": 0,
+       "O": 0,
+       "S": 100
+      }
+     }
+    ]
+   },
+   "regions": [
+    {
+     "raw": "ME Region",
+     "phase": "ME",
+     "polygon_px": [
+      [
+       1483,
+       518
+      ],
+      [
+       1489,
+       522
+      ],
+      [
+       1490,
+       560
+      ],
+      [
+       1503,
+       577
+      ],
+      [
+       1548,
+       555
+      ],
+      [
+       1614,
+       555
+      ],
+      [
+       1627,
+       550
+      ],
+      [
+       1718,
+       691
+      ],
+      [
+       1648,
+       691
+      ],
+      [
+       1655,
+       659
+      ],
+      [
+       1641,
+       628
+      ],
+      [
+       1611,
+       593
+      ],
+      [
+       1582,
+       579
+      ],
+      [
+       1571,
+       583
+      ],
+      [
+       1563,
+       601
+      ],
+      [
+       1534,
+       623
+      ],
+      [
+       1500,
+       610
+      ],
+      [
+       1490,
+       635
+      ],
+      [
+       1475,
+       649
+      ],
+      [
+       1428,
+       655
+      ],
+      [
+       1391,
+       675
+      ],
+      [
+       1378,
+       661
+      ],
+      [
+       1380,
+       646
+      ],
+      [
+       1406,
+       612
+      ],
+      [
+       1440,
+       550
+      ],
+      [
+       1454,
+       541
+      ],
+      [
+       1470,
+       543
+      ]
+     ],
+     "note": "Black shaded microemulsion region; contains the two white-circle starting points of dilution trends A ([1409, 644]) and B ([1543, 580])."
+    },
+    {
+     "raw": "CE Region",
+     "phase": "emulsion",
+     "polygon_px": [
+      [
+       1379,
+       165
+      ],
+      [
+       1552,
+       433
+      ],
+      [
+       1513,
+       436
+      ],
+      [
+       1471,
+       466
+      ],
+      [
+       1454,
+       469
+      ],
+      [
+       1438,
+       483
+      ],
+      [
+       1438,
+       499
+      ],
+      [
+       1446,
+       509
+      ],
+      [
+       1455,
+       541
+      ],
+      [
+       1444,
+       545
+      ],
+      [
+       1430,
+       563
+      ],
+      [
+       1405,
+       612
+      ],
+      [
+       1392,
+       624
+      ],
+      [
+       1379,
+       646
+      ],
+      [
+       1378,
+       663
+      ],
+      [
+       1394,
+       676
+      ],
+      [
+       1428,
+       656
+      ],
+      [
+       1475,
+       650
+      ],
+      [
+       1491,
+       635
+      ],
+      [
+       1498,
+       612
+      ],
+      [
+       1508,
+       611
+      ],
+      [
+       1523,
+       622
+      ],
+      [
+       1534,
+       624
+      ],
+      [
+       1564,
+       601
+      ],
+      [
+       1571,
+       584
+      ],
+      [
+       1582,
+       580
+      ],
+      [
+       1611,
+       594
+      ],
+      [
+       1640,
+       628
+      ],
+      [
+       1654,
+       659
+      ],
+      [
+       1653,
+       678
+      ],
+      [
+       1644,
+       688
+      ],
+      [
+       1647,
+       691
+      ],
+      [
+       1042,
+       691
+      ]
+     ],
+     "note": "Medium-gray coarse emulsion region; wraps continuously beneath the left tip of the ME region along the bottom O-S axis into the lower-right lobe."
+    },
+    {
+     "raw": "LC Region",
+     "phase": "LC_unspecified",
+     "polygon_px": [
+      [
+       1524,
+       434
+      ],
+      [
+       1554,
+       436
+      ],
+      [
+       1625,
+       550
+      ],
+      [
+       1614,
+       554
+      ],
+      [
+       1548,
+       554
+      ],
+      [
+       1512,
+       574
+      ],
+      [
+       1503,
+       576
+      ],
+      [
+       1497,
+       574
+      ],
+      [
+       1491,
+       560
+      ],
+      [
+       1490,
+       522
+      ],
+      [
+       1485,
+       517
+      ],
+      [
+       1475,
+       526
+      ],
+      [
+       1470,
+       542
+      ],
+      [
+       1456,
+       542
+      ],
+      [
+       1455,
+       530
+      ],
+      [
+       1447,
+       509
+      ],
+      [
+       1439,
+       499
+      ],
+      [
+       1439,
+       483
+      ],
+      [
+       1454,
+       470
+      ],
+      [
+       1471,
+       467
+      ],
+      [
+       1485,
+       454
+      ],
+      [
+       1501,
+       447
+      ],
+      [
+       1513,
+       437
+      ]
+     ],
+     "note": "Light-gray liquid crystal region along the W-S edge between CE and ME."
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "Pseudo-ternary phase diagram at 37 °C in wt% where W = water, O = Miglyol 812N, and S = Solutol HS 15:Span 80:ethanol (3:1:0.5 w/w). Two white dilution-trend arrows A (starting at white dot [1409, 644] in ME) and B (starting at white dot [1543, 580] in ME, crossing LC) point toward the W apex."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "WFP8INZ5_fig1.png",
+  "size": [
+   1834,
+   747
+  ],
+  "scale": 1,
+  "step": 200,
+  "minor": 40,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "study_id": "RCFMX8HR",
+ "formulations": [
+  {
+   "label": "LLCPr blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 17.17,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl sebacate",
+     "class": "oil",
+     "wt_pct": 18.48,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 42.24,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": 22.11,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "第 2.4 节的 0.4 mL 为油相总体积。按 1∶1 体积比拆分，油酸乙酯和 DBS 各 0.2 mL。四种液体按上述顺序采用密度 0.870、0.936、1.07、1.12 g/mL，换算质量分别为 174.0、187.2、428.0、224.0 mg，合计 1013.2 mg。"
+  },
+  {
+   "label": "P-LLCPr blank",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl sebacate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "PLGA",
+     "canonical": "PLGA",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "四种液体的换算质量依次为 174.0、187.2、428.0、224.0 mg。总质量为 1013.2 mg 加上溶于 Soluphor P 的 PLGA 质量。原文未给出 PLGA 用量，因此各组分占完整制剂的 wt% 均无法确定。"
+  },
+  {
+   "label": "LLCPr",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 15.63,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl sebacate",
+     "class": "oil",
+     "wt_pct": 16.82,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 38.45,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": 20.12,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alpha-beta arteether",
+     "wt_pct": 8.98,
+     "raw": "100 mg dissolved in 1 mL of preconcentrate mixture",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按第 2.4 节投料量，向 1013.2 mg 载体加入 100 mg ART，总质量为 1113.2 mg。油相仅计入一次。第 3.4.1 节另报 ART 实测浓度为 98.6 ± 2 mg/mL。"
+  },
+  {
+   "label": "P-LLCPr",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl sebacate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "PLGA",
+     "canonical": "PLGA",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alpha-beta arteether",
+     "wt_pct": null,
+     "raw": "100 mg dissolved in 1 mL of preconcentrate mixture",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "四种液体共 1013.2 mg，另加 100 mg ART 和用量未知的 PLGA。原文报告 ART 实测浓度为 99.8 ± 0.3 mg/mL，但未报告成品密度，无法由该浓度确定药物 wt%。"
+  },
+  {
+   "label": "Coumarin loaded LLCPr",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 15.62,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl sebacate",
+     "class": "oil",
+     "wt_pct": 16.8,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 38.41,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": 20.1,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "6-coumarin",
+     "canonical": "other:coumarin 6",
+     "class": "tracer",
+     "wt_pct": 0.09,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alpha-beta arteether",
+     "wt_pct": 8.98,
+     "raw": "100 mg dissolved in 1 mL of preconcentrate mixture",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "第 2.4 节给出示踪剂用量为每 mL 载药前体 1 mg。按名义 1 mL 批量计入 1 mg 6-coumarin，加上 1013.2 mg 载体和 100 mg ART，合计 1114.2 mg。此换算假设溶入固体引起的体积变化可忽略。"
+  },
+  {
+   "label": "Coumarin loaded P-LLCPr",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl sebacate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "PLGA",
+     "canonical": "PLGA",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "6-coumarin",
+     "canonical": "other:coumarin 6",
+     "class": "tracer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alpha-beta arteether",
+     "wt_pct": null,
+     "raw": "100 mg dissolved in 1 mL of preconcentrate mixture",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "每批四种液体共 1013.2 mg，ART 投料量为 100 mg，6-coumarin 用量为每 mL 载药前体 1 mg。PLGA 用量未报告，无法确定完整制剂的总质量及各组分 wt%。"
+  },
+  {
+   "label": "ART solution",
+   "state": "solution",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "alpha-beta arteether",
+     "wt_pct": null,
+     "raw": "ART solution",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "第 2.5.9 节仅给出每个释放池的 ART 剂量为 10 mg。对照溶液的溶剂、药物浓度及注射液用量均未报告。含 0.5% Tween 80 的 PBS 是释放介质。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Ex vivo release from excised Gallus gallus domesticus extensor digitorum longus muscle in an organ bath",
+   "label": "ART solution",
+   "dose_mg": 10.0,
+   "sample_amount": "Equivalent to 10mg of ART",
+   "area_cm2": null,
+   "how": "第 2.5.9 节直接给出每个释放池所用肌肉的 ART 注射剂量。",
+   "evidence": "ART solution, LLCPr and P-LLCPr equivalent to 10mg of ART was injected"
+  },
+  {
+   "test": "Ex vivo release from excised Gallus gallus domesticus extensor digitorum longus muscle in an organ bath",
+   "label": "LLCPr",
+   "dose_mg": 10.0,
+   "sample_amount": "Equivalent to 10mg of ART",
+   "area_cm2": null,
+   "how": "第 2.5.9 节直接给出每个释放池所用肌肉的 ART 注射剂量。",
+   "evidence": "ART solution, LLCPr and P-LLCPr equivalent to 10mg of ART was injected"
+  },
+  {
+   "test": "Ex vivo release from excised Gallus gallus domesticus extensor digitorum longus muscle in an organ bath",
+   "label": "P-LLCPr",
+   "dose_mg": 10.0,
+   "sample_amount": "Equivalent to 10mg of ART",
+   "area_cm2": null,
+   "how": "第 2.5.9 节直接给出每个释放池所用肌肉的 ART 注射剂量。",
+   "evidence": "ART solution, LLCPr and P-LLCPr equivalent to 10mg of ART was injected"
+  }
+ ],
+ "flags": [
+  "原文未测定两种油的密度。换算统一采用 25 °C 参考值，油酸乙酯为 0.870 g/mL，DBS 为 0.936 g/mL。[油酸乙酯密度](https://www.sigmaaldrich.com/JP/en/product/aldrich/75100)；[DBS 密度](https://www.merckmillipore.com/UZ/en/product/aldrich/84840)",
+  "Soluphor P 为 Kollisolv PYR 的旧商品名，映射为 2-pyrrolidone，并采用题给密度 1.12 g/mL。[BASF 商品名对照](https://download.basf.com/p1/EN_StaticDocuments_5745/en/Pharmaceutical-grade_ingredients_for_the_dermatology_industry)；[BASF 化学品安全资料](https://download.basf.com/p1/000000000030555079_SDS_GEN_IE/en_IE/Kollisolv_PYR_30555079_SDS_GEN_IE_en_3-0.pdf)",
+  "PLGA 的 50∶50 指乳酸与羟基乙酸单元的比例。三种含 PLGA 前体均缺少聚合物投料质量。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

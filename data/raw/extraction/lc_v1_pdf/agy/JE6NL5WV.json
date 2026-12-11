@@ -1,0 +1,890 @@
+{
+ "pmid": "27863678",
+ "pmcid": null,
+ "doi": "10.1016/j.ijpharm.2016.06.138",
+ "year": 2016,
+ "journal": "International Journal of Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "In situ-forming bulk LC precursor oils and partially pre-formed 13% (w/w) SBF syringeable mesophases for sustained subcutaneous delivery"
+ },
+ "system": "Phosphatidylcholine (Lipoid S100), sorbitan monooleate (Montane 80), tocopherol acetate, and ethanol",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "leuprolide",
+   "salt_form": "acetate",
+   "loading_raw": "3.75 mg in 5 µL DMSO per 100 µL precursor; 3.25 mg per 100 µL at 13% (w/w) SBF",
+   "src": "Section 2.2; Section 2.5.3"
+  }
+ ],
+ "comp_unit": "wt% of ternary excipient mixture (PC + SMO + TA)",
+ "formulations": [
+  {
+   "label": "F1",
+   "comp": {
+    "PC": 40,
+    "SMO": 10,
+    "TA": 50
+   },
+   "extra": {
+    "ethanol": "10% (w/w)",
+    "leuprolide acetate": "3.75 mg per 100 µL precursor",
+    "DMSO": "5 µL per 100 µL precursor"
+   },
+   "drug_loaded": true,
+   "note": "Placebo version (without LA/DMSO) used for SAXS; drug-loaded precursor used for release",
+   "src": "Table 1; Section 2.2"
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "PC": 50,
+    "SMO": 20,
+    "TA": 30
+   },
+   "extra": {
+    "ethanol": "10% (w/w)",
+    "leuprolide acetate": "3.75 mg per 100 µL precursor",
+    "DMSO": "5 µL per 100 µL precursor"
+   },
+   "drug_loaded": true,
+   "note": "Placebo version (without LA/DMSO) used for SAXS; drug-loaded precursor used for release",
+   "src": "Table 1; Section 2.2"
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "PC": 50,
+    "SMO": 30,
+    "TA": 20
+   },
+   "extra": {
+    "ethanol": "10% (w/w)",
+    "leuprolide acetate": "3.75 mg per 100 µL precursor",
+    "DMSO": "5 µL per 100 µL precursor"
+   },
+   "drug_loaded": true,
+   "note": "Placebo version (without LA/DMSO) used for SAXS; drug-loaded precursor used for release",
+   "src": "Table 1; Section 2.2"
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "PC": 50,
+    "SMO": 40,
+    "TA": 10
+   },
+   "extra": {
+    "ethanol": "10% (w/w)",
+    "leuprolide acetate": "3.75 mg per 100 µL precursor",
+    "DMSO": "5 µL per 100 µL precursor"
+   },
+   "drug_loaded": true,
+   "note": "Placebo version (without LA/DMSO) used for SAXS; drug-loaded precursor used for release",
+   "src": "Table 1; Section 2.2"
+  },
+  {
+   "label": "F5",
+   "comp": {
+    "PC": 60,
+    "SMO": 10,
+    "TA": 30
+   },
+   "extra": {
+    "ethanol": "10% (w/w)",
+    "leuprolide acetate": "3.75 mg per 100 µL precursor",
+    "DMSO": "5 µL per 100 µL precursor"
+   },
+   "drug_loaded": true,
+   "note": "Placebo version (without LA/DMSO) used for SAXS; drug-loaded precursor used for release",
+   "src": "Table 1; Section 2.2"
+  },
+  {
+   "label": "F6",
+   "comp": {
+    "PC": 60,
+    "SMO": 20,
+    "TA": 20
+   },
+   "extra": {
+    "ethanol": "10% (w/w)",
+    "leuprolide acetate": "3.75 mg per 100 µL precursor",
+    "DMSO": "5 µL per 100 µL precursor"
+   },
+   "drug_loaded": true,
+   "note": "Placebo version (without LA/DMSO) used for SAXS; drug-loaded precursor used for release",
+   "src": "Table 1; Section 2.2"
+  },
+  {
+   "label": "F7",
+   "comp": {
+    "PC": 60,
+    "SMO": 30,
+    "TA": 10
+   },
+   "extra": {
+    "ethanol": "10% (w/w)",
+    "leuprolide acetate": "3.75 mg per 100 µL precursor",
+    "DMSO": "5 µL per 100 µL precursor"
+   },
+   "drug_loaded": true,
+   "note": "Placebo version (without LA/DMSO) used for SAXS; drug-loaded precursor used for release",
+   "src": "Table 1; Section 2.2"
+  },
+  {
+   "label": "F8",
+   "comp": {
+    "PC": 60,
+    "SMO": 40,
+    "TA": 0
+   },
+   "extra": {
+    "ethanol": "10% (w/w)",
+    "leuprolide acetate": "3.75 mg per 100 µL precursor",
+    "DMSO": "5 µL per 100 µL precursor"
+   },
+   "drug_loaded": true,
+   "note": "Placebo version (without LA/DMSO) used for SAXS; drug-loaded precursor used for release",
+   "src": "Table 1; Section 2.2"
+  },
+  {
+   "label": "F1_13SBF",
+   "comp": {
+    "PC": 40,
+    "SMO": 10,
+    "TA": 50
+   },
+   "extra": {
+    "ethanol": "10% (w/w) in precursor",
+    "SBF": "13% (w/w)",
+    "leuprolide acetate": "3.25 mg per 100 µL dose"
+   },
+   "drug_loaded": true,
+   "note": "Partially pre-formed LC mesophase at 13% (w/w) SBF mixed overnight; syringeable",
+   "src": "Table 1; Section 2.5.3; Section 3.2"
+  },
+  {
+   "label": "F2_13SBF",
+   "comp": {
+    "PC": 50,
+    "SMO": 20,
+    "TA": 30
+   },
+   "extra": {
+    "ethanol": "10% (w/w) in precursor",
+    "SBF": "13% (w/w)",
+    "leuprolide acetate": "3.25 mg per 100 µL dose"
+   },
+   "drug_loaded": true,
+   "note": "Partially pre-formed LC mesophase at 13% (w/w) SBF mixed overnight; syringeable",
+   "src": "Table 1; Section 2.5.3; Section 3.2"
+  },
+  {
+   "label": "F3_13SBF",
+   "comp": {
+    "PC": 50,
+    "SMO": 30,
+    "TA": 20
+   },
+   "extra": {
+    "ethanol": "10% (w/w) in precursor",
+    "SBF": "13% (w/w)",
+    "leuprolide acetate": "3.25 mg per 100 µL dose"
+   },
+   "drug_loaded": true,
+   "note": "Partially pre-formed LC mesophase at 13% (w/w) SBF mixed overnight; syringeable",
+   "src": "Table 1; Section 2.5.3; Section 3.2"
+  },
+  {
+   "label": "F4_13SBF",
+   "comp": {
+    "PC": 50,
+    "SMO": 40,
+    "TA": 10
+   },
+   "extra": {
+    "ethanol": "10% (w/w) in precursor",
+    "SBF": "13% (w/w)",
+    "leuprolide acetate": "3.25 mg per 100 µL dose"
+   },
+   "drug_loaded": true,
+   "note": "Partially pre-formed LC mesophase at 13% (w/w) SBF mixed overnight; syringeable",
+   "src": "Table 1; Section 2.5.3; Section 3.2"
+  },
+  {
+   "label": "F5_13SBF",
+   "comp": {
+    "PC": 60,
+    "SMO": 10,
+    "TA": 30
+   },
+   "extra": {
+    "ethanol": "10% (w/w) in precursor",
+    "SBF": "13% (w/w)",
+    "leuprolide acetate": "3.25 mg per 100 µL dose"
+   },
+   "drug_loaded": true,
+   "note": "Partially pre-formed LC mesophase at 13% (w/w) SBF mixed overnight; syringeable",
+   "src": "Table 1; Section 2.5.3; Section 3.2"
+  },
+  {
+   "label": "F6_13SBF",
+   "comp": {
+    "PC": 60,
+    "SMO": 20,
+    "TA": 20
+   },
+   "extra": {
+    "ethanol": "10% (w/w) in precursor",
+    "SBF": "13% (w/w)",
+    "leuprolide acetate": "3.25 mg per 100 µL dose"
+   },
+   "drug_loaded": true,
+   "note": "Partially pre-formed LC mesophase at 13% (w/w) SBF mixed overnight; syringeable",
+   "src": "Table 1; Section 2.5.3; Section 3.2"
+  },
+  {
+   "label": "F7_13SBF",
+   "comp": {
+    "PC": 60,
+    "SMO": 30,
+    "TA": 10
+   },
+   "extra": {
+    "ethanol": "10% (w/w) in precursor",
+    "SBF": "13% (w/w)",
+    "leuprolide acetate": "3.25 mg per 100 µL dose"
+   },
+   "drug_loaded": true,
+   "note": "Partially pre-formed LC mesophase at 13% (w/w) SBF mixed overnight; syringeable",
+   "src": "Table 1; Section 2.5.3; Section 3.2"
+  },
+  {
+   "label": "F8_13SBF",
+   "comp": {
+    "PC": 60,
+    "SMO": 40,
+    "TA": 0
+   },
+   "extra": {
+    "ethanol": "10% (w/w) in precursor",
+    "SBF": "13% (w/w)",
+    "leuprolide acetate": "3.25 mg per 100 µL dose"
+   },
+   "drug_loaded": true,
+   "note": "Partially pre-formed LC mesophase at 13% (w/w) SBF mixed overnight; syringeable",
+   "src": "Table 1; Section 2.5.3; Section 3.2"
+  },
+  {
+   "label": "PC60_SMO38_TA2",
+   "comp": {
+    "PC": 60,
+    "SMO": 38,
+    "TA": 2
+   },
+   "extra": {
+    "ethanol": "10% (w/w)",
+    "leuprolide acetate": "3.75 mg per 100 µL precursor",
+    "DMSO": "5 µL per 100 µL precursor"
+   },
+   "drug_loaded": true,
+   "note": "2% (w/w) TA increment series between F7 and F8 at fixed 60% PC; SMO inferred by difference",
+   "src": "Section 3.4; Fig 6 caption"
+  },
+  {
+   "label": "PC60_SMO36_TA4",
+   "comp": {
+    "PC": 60,
+    "SMO": 36,
+    "TA": 4
+   },
+   "extra": {
+    "ethanol": "10% (w/w)",
+    "leuprolide acetate": "3.75 mg per 100 µL precursor",
+    "DMSO": "5 µL per 100 µL precursor"
+   },
+   "drug_loaded": true,
+   "note": "2% (w/w) TA increment series between F7 and F8 at fixed 60% PC; SMO inferred by difference",
+   "src": "Section 3.4; Fig 6 caption"
+  },
+  {
+   "label": "PC60_SMO34_TA6",
+   "comp": {
+    "PC": 60,
+    "SMO": 34,
+    "TA": 6
+   },
+   "extra": {
+    "ethanol": "10% (w/w)",
+    "leuprolide acetate": "3.75 mg per 100 µL precursor",
+    "DMSO": "5 µL per 100 µL precursor"
+   },
+   "drug_loaded": true,
+   "note": "2% (w/w) TA increment series between F7 and F8 at fixed 60% PC; SMO inferred by difference",
+   "src": "Section 3.4; Fig 6 caption"
+  },
+  {
+   "label": "PC60_SMO32_TA8",
+   "comp": {
+    "PC": 60,
+    "SMO": 32,
+    "TA": 8
+   },
+   "extra": {
+    "ethanol": "10% (w/w)",
+    "leuprolide acetate": "3.75 mg per 100 µL precursor",
+    "DMSO": "5 µL per 100 µL precursor"
+   },
+   "drug_loaded": true,
+   "note": "2% (w/w) TA increment series between F7 and F8 at fixed 60% PC; SMO inferred by difference",
+   "src": "Section 3.4; Fig 6 caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F1",
+   "state": "13% (w/w) SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  },
+  {
+   "label": "F1",
+   "state": "excess SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  },
+  {
+   "label": "F2",
+   "state": "13% (w/w) SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  },
+  {
+   "label": "F2",
+   "state": "excess SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2+Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  },
+  {
+   "label": "F3",
+   "state": "13% (w/w) SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  },
+  {
+   "label": "F3",
+   "state": "excess SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2+Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  },
+  {
+   "label": "F4",
+   "state": "13% (w/w) SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  },
+  {
+   "label": "F4",
+   "state": "excess SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  },
+  {
+   "label": "F5",
+   "state": "13% (w/w) SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  },
+  {
+   "label": "F5",
+   "state": "excess SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2+Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  },
+  {
+   "label": "F6",
+   "state": "13% (w/w) SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2+Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  },
+  {
+   "label": "F6",
+   "state": "excess SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2+Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  },
+  {
+   "label": "F7",
+   "state": "13% (w/w) SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2+Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  },
+  {
+   "label": "F7",
+   "state": "excess SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2+Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  },
+  {
+   "label": "F8",
+   "state": "13% (w/w) SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2+Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  },
+  {
+   "label": "F8",
+   "state": "excess SBF, equilibrated >= 7 days",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2+Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1; Section 2.4"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Ternary diagram of PC, SMO, and TA in excess water showing isotropic vs birefringent anisotropic regions by PLM",
+   "src": "Fig 1B-C; Section 2.3; Section 3.1"
+  },
+  {
+   "what": "Ternary phase diagram of PC, SMO, and TA at 13% (w/w) SBF by SAXS",
+   "src": "Fig 2B; Section 3.1"
+  },
+  {
+   "what": "Ternary phase diagram of PC, SMO, and TA in excess SBF by SAXS",
+   "src": "Fig 2C; Section 3.1"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "F1_13SBF",
+   "sample": "gel",
+   "test": "syringeable",
+   "value": "yes",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "partially formed mesophase at 13% (w/w) SBF",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "F2_13SBF",
+   "sample": "gel",
+   "test": "syringeable",
+   "value": "yes",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "partially formed mesophase at 13% (w/w) SBF",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "F3_13SBF",
+   "sample": "gel",
+   "test": "syringeable",
+   "value": "yes",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "partially formed mesophase at 13% (w/w) SBF",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "F4_13SBF",
+   "sample": "gel",
+   "test": "syringeable",
+   "value": "yes",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "partially formed mesophase at 13% (w/w) SBF",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "F5_13SBF",
+   "sample": "gel",
+   "test": "syringeable",
+   "value": "yes",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "partially formed mesophase at 13% (w/w) SBF",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "F6_13SBF",
+   "sample": "gel",
+   "test": "syringeable",
+   "value": "yes",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "partially formed mesophase at 13% (w/w) SBF",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "F7_13SBF",
+   "sample": "gel",
+   "test": "syringeable",
+   "value": "yes",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "partially formed mesophase at 13% (w/w) SBF",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "F8_13SBF",
+   "sample": "gel",
+   "test": "syringeable",
+   "value": "yes",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "partially formed mesophase at 13% (w/w) SBF",
+   "src": "Section 3.2"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1_precursor_28d",
+   "labels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 12,
+   "sample": "100 µL LC precursor containing 3.75 mg LA",
+   "medium": "SBF (0.02% w/v sodium azide)",
+   "medium_ph": null,
+   "volume_ml": 10,
+   "temp_c": 37,
+   "agitation": "constant shaking at 100 rpm",
+   "replacement": "1 mL of SBF",
+   "duration_raw": "28 days",
+   "sampling_raw": "1, 6, 24 h; day 2, 3, 4, 5, 7, 13, 15, 17, 20, 22, 24, 28",
+   "figure": "Fig 3A",
+   "points": [
+    {
+     "label": "F1",
+     "t_raw": 28,
+     "t_unit": "day",
+     "op": "<",
+     "pct": 10,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3 text; Section 3.4 text"
+    },
+    {
+     "label": "F2",
+     "t_raw": 28,
+     "t_unit": "day",
+     "op": "≤",
+     "pct": 10,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4 text; Section 3.2 text (<20%)"
+    },
+    {
+     "label": "F3",
+     "t_raw": 28,
+     "t_unit": "day",
+     "op": "≤",
+     "pct": 10,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4 text; Section 3.2 text (<20%)"
+    },
+    {
+     "label": "F4",
+     "t_raw": 28,
+     "t_unit": "day",
+     "op": "≤",
+     "pct": 10,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4 text; Section 3.2 text (<20%)"
+    },
+    {
+     "label": "F5",
+     "t_raw": 28,
+     "t_unit": "day",
+     "op": "≤",
+     "pct": 10,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4 text; Section 3.2 text (<20%)"
+    },
+    {
+     "label": "F6",
+     "t_raw": 28,
+     "t_unit": "day",
+     "op": "≤",
+     "pct": 10,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4 text; Section 3.2 text (<20%)"
+    },
+    {
+     "label": "F7",
+     "t_raw": 28,
+     "t_unit": "day",
+     "op": "between",
+     "pct": 10,
+     "pct_hi": 20,
+     "sd": null,
+     "src": "Section 3.2 text (<20%); Section 3.4 text (>10%)"
+    },
+    {
+     "label": "F8",
+     "t_raw": 28,
+     "t_unit": "day",
+     "op": ">",
+     "pct": 20,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2 text; Section 3.4 text"
+    }
+   ],
+   "kinetics": []
+  },
+  {
+   "test": "R2_13SBF_mesophase_28d",
+   "labels": [
+    "F1_13SBF",
+    "F2_13SBF",
+    "F3_13SBF",
+    "F4_13SBF",
+    "F5_13SBF",
+    "F6_13SBF",
+    "F7_13SBF",
+    "F8_13SBF"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 12,
+   "sample": "100 µL partially formed LC matrix (13% w/w SBF) containing 3.25 mg LA",
+   "medium": "SBF (0.02% w/v sodium azide)",
+   "medium_ph": null,
+   "volume_ml": 10,
+   "temp_c": 37,
+   "agitation": "constant shaking at 100 rpm",
+   "replacement": "1 mL of SBF",
+   "duration_raw": "28 days",
+   "sampling_raw": "1, 6, 24 h; day 2, 3, 4, 5, 7, 13, 15, 17, 20, 22, 24, 28",
+   "figure": "Fig 3B",
+   "points": [
+    {
+     "label": "F1_13SBF",
+     "t_raw": 28,
+     "t_unit": "day",
+     "op": "<",
+     "pct": 10,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3 text"
+    }
+   ],
+   "kinetics": []
+  },
+  {
+   "test": "R3_TA_series_1wk",
+   "labels": [
+    "F8",
+    "PC60_SMO38_TA2",
+    "PC60_SMO36_TA4",
+    "PC60_SMO34_TA6",
+    "PC60_SMO32_TA8",
+    "F7"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 12,
+   "sample": "100 µL LC precursor containing 3.75 mg LA",
+   "medium": "SBF (0.02% w/v sodium azide)",
+   "medium_ph": null,
+   "volume_ml": 10,
+   "temp_c": 37,
+   "agitation": "constant shaking at 100 rpm",
+   "replacement": "200 µL of SBF",
+   "duration_raw": "1 week (7 days)",
+   "sampling_raw": "1, 6, 24 h; day 2, 3, 4, 5, 7",
+   "figure": "Fig 6A; Fig 6B",
+   "points": [
+    {
+     "label": "F8",
+     "t_raw": 1,
+     "t_unit": "week",
+     "op": "between",
+     "pct": 40,
+     "pct_hi": 50,
+     "sd": null,
+     "src": "Section 3.4 text"
+    },
+    {
+     "label": "PC60_SMO38_TA2",
+     "t_raw": 1,
+     "t_unit": "week",
+     "op": "between",
+     "pct": 40,
+     "pct_hi": 50,
+     "sd": null,
+     "src": "Section 3.4 text"
+    },
+    {
+     "label": "PC60_SMO36_TA4",
+     "t_raw": 1,
+     "t_unit": "week",
+     "op": "between",
+     "pct": 40,
+     "pct_hi": 50,
+     "sd": null,
+     "src": "Section 3.4 text"
+    },
+    {
+     "label": "PC60_SMO34_TA6",
+     "t_raw": 1,
+     "t_unit": "week",
+     "op": "between",
+     "pct": 40,
+     "pct_hi": 50,
+     "sd": null,
+     "src": "Section 3.4 text"
+    },
+    {
+     "label": "PC60_SMO32_TA8",
+     "t_raw": 1,
+     "t_unit": "week",
+     "op": "=",
+     "pct": 14,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4 text"
+    },
+    {
+     "label": "F7",
+     "t_raw": 1,
+     "t_unit": "week",
+     "op": "=",
+     "pct": 7,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4 text"
+    }
+   ],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3A: cumulative LA release curves of 8 precursor oil formulations (F1–F8) over 28 days",
+  "Fig 3B: cumulative LA release curves of 8 partially pre-formed 13% (w/w) SBF mesophase formulations over 28 days",
+  "Fig 5: ternary contour plots of LA release, water uptake, and erosion for candidate formulations",
+  "Fig 6A: cumulative LA release curves of 6 formulations (0–10% TA in 2% increments at 60% PC) over 7 days",
+  "Fig 6B: LA release (and water uptake) at 6 h for 6 formulations (0–10% TA at 60% PC)"
+ ],
+ "flags": [
+  "PDF-to-text conversion rendered Greek mu as 'm' (5–200 µL printed as mL; µm as mm) and dropped en-dashes and plus-minus signs",
+  "All formulations contain 10% (w/w) ethanol in addition to the ternary PC/SMO/TA weight percentages summing to 100% in Table 1",
+  "SAXS phases in Table 1 were measured on placebo formulations, whereas drug release formulations included LA dissolved in DMSO",
+  "Inferred labels F1_13SBF–F8_13SBF for 13% (w/w) SBF pre-hydrated matrices and PC60_SMO38_TA2..PC60_SMO32_TA8 for the 2% TA increment series",
+  "Additional TA-free HII formulations caused LA crystallization and were excluded; compositions shown only as red asterisks in Fig 5",
+  "SAXS lattice parameters, SBF composition, and water uptake kinetics are in Supplementary data (not included in article text)"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

@@ -1,0 +1,165 @@
+{
+ "study_id": "36681654",
+ "formulations": [
+  {
+   "label": "LCW",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 1 给出预制凝胶的质量组成。"
+  },
+  {
+   "label": "LCAF",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Amyloid fibrils 4%",
+     "canonical": "other:amyloid fibrils",
+     "class": "protein",
+     "wt_pct": 0.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli‐Q water (pH 2, citric acid)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.2,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "按表 1 的标称浓度，每 100 g 凝胶含 20 g 纤维分散液，其中纤维为 20 × 0.04 = 0.80 g，其余 19.20 g 为酸化水相。调节 pH 所用柠檬酸的质量未报告，计入水相。"
+  },
+  {
+   "label": "LCWR",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 77.5,
+     "how": "reported"
+    },
+    {
+     "raw": "Water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "resveratrol",
+     "wt_pct": 2.5,
+     "raw": "2.5% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "表 1 明确以最终凝胶质量为分母，白藜芦醇占 2.50%。"
+  },
+  {
+   "label": "LCAFR",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 77.5,
+     "how": "reported"
+    },
+    {
+     "raw": "Amyloid fibrils 4%",
+     "canonical": "other:amyloid fibrils",
+     "class": "protein",
+     "wt_pct": 0.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli‐Q water (pH 2, citric acid)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.2,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "resveratrol",
+     "wt_pct": 2.5,
+     "raw": "2.5% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "纤维分散液占最终凝胶的 20.00%，折合标称纤维 0.80% 和酸化水相 19.20%。调节 pH 所用柠檬酸的质量未报告，计入水相。白藜芦醇占最终凝胶的 2.50%。"
+  },
+  {
+   "label": "R suspension",
+   "state": "suspension",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "sodium lauryl sulfate (SLS)",
+     "canonical": "other:sodium lauryl sulfate",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "resveratrol",
+     "wt_pct": null,
+     "raw": "resveratrol (RES)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "供体混悬液含白藜芦醇、PBS 和十二烷基硫酸钠，各自用量均未报告。文中的 1% 十二烷基硫酸钠仅指接收液。"
+  }
+ ],
+ "doses": [],
+ "flags": [
+  "图 3C 已按释放百分比报告。原文未给出各 Franz 扩散池的供体样品用量、白藜芦醇给药量或有效扩散面积。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

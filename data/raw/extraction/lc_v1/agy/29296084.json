@@ -1,0 +1,353 @@
+{
+ "pmid": "29296084",
+ "pmcid": "PMC5741066",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Bioadhesive in situ gelling microemulsion precursor (F3C) and hydrated bulk LC gels (F1C, F2C) for dental p1025 delivery"
+ },
+ "system": "PPG-5-Ceteth-20 (Procetyl AWS), oleic acid, Carbopol C974P dispersion, and water",
+ "route": {
+  "intended": "topical dental (tooth surface / oral cavity)",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "peptide p1025",
+   "salt_form": null,
+   "loading_raw": "1 mg/mL in aqueous phase of tenfold-diluted F3C",
+   "src": "Materials and methods: Preparation of the groups"
+  },
+  {
+   "name": "chlorhexidine",
+   "salt_form": "diacetate",
+   "loading_raw": "1 mg/mL in aqueous phase of tenfold-diluted F3C",
+   "src": "Materials; Materials and methods: Preparation of the groups"
+  }
+ ],
+ "comp_unit": "% (w/w) of undiluted base vehicle",
+ "formulations": [
+  {
+   "label": "F1C",
+   "comp": {
+    "oleic acid": 20,
+    "PPG-5-Ceteth-20": 40,
+    "water": 30,
+    "Carbopol C974P dispersion": 10
+   },
+   "extra": {
+    "Carbopol C974P": "0.5% (w:w) final in undiluted vehicle (from 5% w/w dispersion)",
+    "triethanolamine": "q.s. to pH 6 in C974P dispersion (final vehicle pH 5.5)"
+   },
+   "drug_loaded": false,
+   "note": "Blank lamellar/hexagonal transition LCS",
+   "src": "Table 1; Materials and methods: Construction of ternary-phase diagram"
+  },
+  {
+   "label": "F2C",
+   "comp": {
+    "oleic acid": 30,
+    "PPG-5-Ceteth-20": 40,
+    "water": 20,
+    "Carbopol C974P dispersion": 10
+   },
+   "extra": {
+    "Carbopol C974P": "0.5% (w:w) final in undiluted vehicle (from 5% w/w dispersion)",
+    "triethanolamine": "q.s. to pH 6 in C974P dispersion (final vehicle pH 5.5)"
+   },
+   "drug_loaded": false,
+   "note": "Blank lamellar LCS",
+   "src": "Table 1; Materials and methods: Construction of ternary-phase diagram"
+  },
+  {
+   "label": "F3C",
+   "comp": {
+    "oleic acid": 40,
+    "PPG-5-Ceteth-20": 40,
+    "water": 10,
+    "Carbopol C974P dispersion": 10
+   },
+   "extra": {
+    "Carbopol C974P": "0.5% (w:w) final in undiluted vehicle (from 5% w/w dispersion)",
+    "triethanolamine": "q.s. to pH 6 in C974P dispersion (final vehicle pH 5.5)"
+   },
+   "drug_loaded": false,
+   "note": "Blank isotropic microemulsion LC precursor",
+   "src": "Table 1; Materials and methods: Construction of ternary-phase diagram"
+  },
+  {
+   "label": "F",
+   "comp": {
+    "oleic acid": 40,
+    "PPG-5-Ceteth-20": 40,
+    "water": 10,
+    "Carbopol C974P dispersion": 10
+   },
+   "extra": {
+    "dilution": "F3C diluted tenfold for biofilm assays (diluent unspecified)"
+   },
+   "drug_loaded": false,
+   "note": "Blank F3C vehicle used in biological assays",
+   "src": "Materials and methods: Preparation of the groups"
+  },
+  {
+   "label": "F + p1025",
+   "comp": {
+    "oleic acid": 40,
+    "PPG-5-Ceteth-20": 40,
+    "water": 10,
+    "Carbopol C974P dispersion": 10
+   },
+   "extra": {
+    "peptide p1025": "1 mg/mL incorporated into aqueous phase",
+    "dilution": "F3C diluted tenfold before incorporating drug (diluent unspecified)"
+   },
+   "drug_loaded": true,
+   "note": "p1025-loaded tenfold-diluted F3C precursor",
+   "src": "Materials and methods: Preparation of the groups"
+  },
+  {
+   "label": "F + Chx",
+   "comp": {
+    "oleic acid": 40,
+    "PPG-5-Ceteth-20": 40,
+    "water": 10,
+    "Carbopol C974P dispersion": 10
+   },
+   "extra": {
+    "chlorhexidine diacetate": "1 mg/mL incorporated into aqueous phase",
+    "dilution": "F3C diluted tenfold before incorporating drug (diluent unspecified)"
+   },
+   "drug_loaded": true,
+   "note": "Chlorhexidine-loaded tenfold-diluted F3C precursor (positive control)",
+   "src": "Materials and methods: Preparation of the groups"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F1C",
+   "state": "as prepared (30% water, 10% C974P dispersion)",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 7.85,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Results text; Table 2; Fig 3"
+  },
+  {
+   "label": "F1C",
+   "state": "as prepared (30% water, 10% C974P dispersion)",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results text; Fig 2A"
+  },
+  {
+   "label": "F2C",
+   "state": "as prepared (20% water, 10% C974P dispersion)",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 7.75,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "PLM, SAXS",
+   "src": "Results text; Table 2; Fig 2B; Fig 3"
+  },
+  {
+   "label": "F3C",
+   "state": "as prepared precursor (10% water, 10% C974P dispersion)",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, SAXS",
+   "src": "Results text; Table 2; Fig 2C; Fig 3"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Ternary phase diagram of PPG-5-Ceteth-20, oleic acid, and aqueous phase (water + 0.5% w/w C974P) at 25°C±0.5°C",
+   "src": "Fig 1; Materials and methods: Construction of ternary-phase diagram"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "F1C",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.3,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "flow behavior index n (power law), 0.01-100 s^-1, 37°C±0.1°C, 40 mm plate, 200 μm gap",
+   "src": "Table 3; Materials and methods: Rheological analysis"
+  },
+  {
+   "label": "F1C",
+   "sample": "gel",
+   "test": "other",
+   "value": 34.47,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "consistency index κ (power law), 0.01-100 s^-1, 37°C±0.1°C, 40 mm plate, 200 μm gap",
+   "src": "Table 3; Materials and methods: Rheological analysis"
+  },
+  {
+   "label": "F2C",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.76,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "flow behavior index n (power law), 0.01-100 s^-1, 37°C±0.1°C, 40 mm plate, 200 μm gap",
+   "src": "Table 3; Materials and methods: Rheological analysis"
+  },
+  {
+   "label": "F2C",
+   "sample": "gel",
+   "test": "other",
+   "value": 1.18,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "consistency index κ (power law), 0.01-100 s^-1, 37°C±0.1°C, 40 mm plate, 200 μm gap",
+   "src": "Table 3; Materials and methods: Rheological analysis"
+  },
+  {
+   "label": "F3C",
+   "sample": "precursor",
+   "test": "other",
+   "value": 1,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "flow behavior index n (power law), 0.01-100 s^-1, 37°C±0.1°C, 40 mm plate, 200 μm gap",
+   "src": "Table 3; Materials and methods: Rheological analysis"
+  },
+  {
+   "label": "F3C",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.15,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "consistency index κ (power law), 0.01-100 s^-1, 37°C±0.1°C, 40 mm plate, 200 μm gap",
+   "src": "Table 3; Materials and methods: Rheological analysis"
+  },
+  {
+   "label": "F1C",
+   "sample": "gel",
+   "test": "other",
+   "value": 933,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "gel strength S (G' = S*ω^n), 1 Pa stress, 0.1-10 Hz, 37°C±0.1°C",
+   "src": "Table 4; Materials and methods: Oscillatory analyses"
+  },
+  {
+   "label": "F1C",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.16,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "viscoelastic exponent n (G' = S*ω^n), 1 Pa stress, 0.1-10 Hz, 37°C±0.1°C",
+   "src": "Table 4; Materials and methods: Oscillatory analyses"
+  },
+  {
+   "label": "F2C",
+   "sample": "gel",
+   "test": "other",
+   "value": 4.39,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "gel strength S (G' = S*ω^n), 1 Pa stress, 0.1-10 Hz, 37°C±0.1°C",
+   "src": "Table 4; Materials and methods: Oscillatory analyses"
+  },
+  {
+   "label": "F2C",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.77,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "viscoelastic exponent n (G' = S*ω^n), 1 Pa stress, 0.1-10 Hz, 37°C±0.1°C",
+   "src": "Table 4; Materials and methods: Oscillatory analyses"
+  },
+  {
+   "label": "F3C",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.14,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "gel strength S (G' = S*ω^n), 1 Pa stress, 0.1-10 Hz, 37°C±0.1°C",
+   "src": "Table 4; Materials and methods: Oscillatory analyses"
+  },
+  {
+   "label": "F3C",
+   "sample": "precursor",
+   "test": "other",
+   "value": 2.57,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "viscoelastic exponent n (G' = S*ω^n), 1 Pa stress, 0.1-10 Hz, 37°C±0.1°C",
+   "src": "Table 4; Materials and methods: Oscillatory analyses"
+  },
+  {
+   "label": "F1C",
+   "sample": "gel",
+   "test": "other",
+   "value": 26.29,
+   "sd": 3.15,
+   "unit": "mN⋅s",
+   "cond": "work of bioadhesive force on saliva-wetted bovine enamel, 60 s contact, 0.5 mm/s detachment, 37°C",
+   "src": "Table 5; Materials and methods: Bioadhesion study"
+  },
+  {
+   "label": "F2C",
+   "sample": "gel",
+   "test": "other",
+   "value": 12.84,
+   "sd": 2.14,
+   "unit": "mN⋅s",
+   "cond": "work of bioadhesive force on saliva-wetted bovine enamel, 60 s contact, 0.5 mm/s detachment, 37°C",
+   "src": "Table 5; Materials and methods: Bioadhesion study"
+  },
+  {
+   "label": "F3C",
+   "sample": "precursor",
+   "test": "other",
+   "value": 11.23,
+   "sd": 0.7,
+   "unit": "mN⋅s",
+   "cond": "work of bioadhesive force on saliva-wetted bovine enamel, 60 s contact, 0.5 mm/s detachment, 37°C",
+   "src": "Table 5; Materials and methods: Bioadhesion study"
+  }
+ ],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 4: flow curves (0.01-100 s^-1, ascendent and descendent) for 3 formulations (F1C, F2C, F3C)",
+  "Fig 5: storage (G') and loss (G'') moduli vs frequency (0.1-10 Hz) for 3 formulations (F1C, F2C, F3C)"
+ ],
+ "flags": [
+  "No drug release or in vivo studies were conducted (4% release at 24 h in Discussion is cited from ref 52).",
+  "Only blank F1C, F2C, and F3C were characterized by PLM, SAXS, rheology, and bioadhesion; drug-loaded formulations were not structurally characterized.",
+  "F3C was diluted tenfold (diluent unspecified) before incorporating 1 mg/mL p1025 or Chx for biofilm assays; further diluted in saliva or DMEM.",
+  "F1C showed 1:2:3 lamellar SAXS peaks (q = 0.81, 1.62, 2.43) but hexagonal PLM striations; described as lamellar-to-hexagonal transition (H1/H2 unspecified).",
+  "Table 2 prints qmax unit as Å (likely nm^-1) and d values 7.85 and 7.75 nm differ slightly from 2π/qmax1.",
+  "Tables 3 and 4 omit units for power-law rheological parameters κ and S; Equation 4 prints d = 2pqmax for 2π/qmax."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

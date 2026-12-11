@@ -1,0 +1,177 @@
+{
+ "study_id": "31942262",
+ "formulations": [
+  {
+   "label": "Supported 1D-lamellar siRNA complex",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "lipid",
+     "canonical": "other:unspecified lipid",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "siRNA",
+     "wt_pct": null,
+     "raw": "siRNA",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "该制剂为基底支撑的层状薄膜。文章在干膜和湿膜中都观察到层状相，未给出该样品测试时的含水量、具体脂质组成或 siRNA 载量。"
+  },
+  {
+   "label": "Supported 3D-bicontinuous cubic siRNA complex",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "lipid",
+     "canonical": "other:unspecified lipid",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water channels",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "siRNA",
+     "wt_pct": null,
+     "raw": "siRNA",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "该制剂为基底支撑的水合薄膜，膜内水通道中的水计入组成。文章未给出具体脂质组成、含水量或 siRNA 载量。"
+  },
+  {
+   "label": "Lipoplex",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "cationic lipid",
+     "canonical": "other:cationic lipid",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "bulk water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "siRNA",
+     "wt_pct": null,
+     "raw": "siRNA",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "水相包括层间水和外部分散介质。文章未给出完整脂质配方、分散液中的脂质浓度或 siRNA 浓度。"
+  },
+  {
+   "label": "Cuboplex",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "cubic-phase forming lipid",
+     "canonical": "other:cubic-phase forming lipid",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "cationic lipid",
+     "canonical": "other:cationic lipid",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "siRNA",
+     "wt_pct": null,
+     "raw": "siRNA",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "水相包括粒子内水通道和外部分散介质。文章仅说明阳离子脂质用量低于形成立方相的脂质，未给出各组分的质量分数。文中也讨论了 PEG 化脂质稳定剂，但未明确指定图 9 受试样品所用的稳定剂。"
+  },
+  {
+   "label": "Hybrid films",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "saturated phospholipids",
+     "canonical": "other:saturated phospholipid",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "amphiphilic block-copolymer",
+     "canonical": "other:amphiphilic block copolymer",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": null,
+     "raw": "paclitaxel",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "图 6 所示薄膜含富脂质区和富嵌段共聚物区。文章未给出具体磷脂和聚合物名称、两者的质量比、测试时膜内含水量或紫杉醇载量。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Cumulative paclitaxel release from hybrid films",
+   "label": "Hybrid films",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": null,
+   "how": null,
+   "evidence": "Cumulative release profiles of paclitaxel from the hybrid films."
+  }
+ ],
+ "flags": [
+  "文中薄膜 siRNA 包封率超过 97%，其分母是投入的 siRNA 量。换算为薄膜载药质量分数还需要投入的 siRNA 质量和载药薄膜总质量。",
+  "图 9 的 73.6% 和 35.8% 均为基因敲低效率。文中仅说明两种分散液的 siRNA 用量相近，未报告绝对用量。",
+  "图 6D 未给出每个释放容器中的紫杉醇初始质量、受试薄膜用量或扩散面积，因此单容器剂量无法确定。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

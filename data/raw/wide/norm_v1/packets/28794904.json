@@ -1,0 +1,190 @@
+{
+ "study_id": "28794904",
+ "drug": {
+  "name": "tenofovir disoproxil",
+  "loading_raw": "0.5 g TDF per batch; optimized powder contained 36.82 ± 0.542%w/w TDF",
+  "salt_form": "fumarate"
+ },
+ "comp_unit": "g per batch",
+ "FORMULATIONS": [
+  {
+   "label": "B1",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 1.5
+   },
+   "extra": {
+    "Pluronic F127": "100 mg",
+    "measured TDF content": "1.43 ± 0.16 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "B2",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 1.5
+   },
+   "extra": {
+    "Pluronic F127": "60 mg",
+    "measured TDF content": "2.98 ± 0.2 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "B3",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 1.5
+   },
+   "extra": {
+    "Pluronic F127": "20 mg",
+    "measured TDF content": "2.58 ± 0.22 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "B4",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 1
+   },
+   "extra": {
+    "Pluronic F127": "100 mg",
+    "measured TDF content": "2.89 ± 0.46 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "B5",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 1
+   },
+   "extra": {
+    "Pluronic F127": "60 mg",
+    "measured TDF content": "3.68 ± 0.54 mg/10 mg powder",
+    "reported excipient composition": "48.50% w/w GMO, 48.50% w/w lactose monohydrate, and 3% w/w Pluronic F127"
+   },
+   "drug_loaded": true,
+   "note": "Optimized batch."
+  },
+  {
+   "label": "B6",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 1
+   },
+   "extra": {
+    "Pluronic F127": "20 mg",
+    "measured TDF content": "2.6 ± 0.43 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "B7",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 0.5
+   },
+   "extra": {
+    "Pluronic F127": "100 mg",
+    "measured TDF content": "0.98 ± 0.21 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "B8",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 0.5
+   },
+   "extra": {
+    "Pluronic F127": "60 mg",
+    "measured TDF content": "1.14 ± 0.26 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "B9",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 0.5
+   },
+   "extra": {
+    "Pluronic F127": "20 mg",
+    "measured TDF content": "0.87 ± 0.23 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Dynamic dialysis, optimized LCP",
+   "labels": [
+    "B5"
+   ],
+   "sample": "LCP equivalent to 10 mg TDF dispersed in water; bag MWCO 14,000 Da",
+   "medium": "phosphate buffer saline",
+   "volume_ml": 200,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig. 6A"
+  },
+  {
+   "test": "Dynamic dialysis, solution comparator",
+   "labels": [
+    "TDF solution"
+   ],
+   "sample": "TDF solution; bag MWCO 14,000 Da",
+   "medium": "phosphate buffer saline",
+   "volume_ml": 200,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig. 6A"
+  },
+  {
+   "test": "Additional pH study",
+   "labels": [
+    "B5"
+   ],
+   "sample": null,
+   "medium": null,
+   "volume_ml": null,
+   "apparatus": "dialysis_bag",
+   "figure": null
+  },
+  {
+   "test": "Additional pH study",
+   "labels": [
+    "B5"
+   ],
+   "sample": null,
+   "medium": null,
+   "volume_ml": null,
+   "apparatus": "dialysis_bag",
+   "figure": null
+  },
+  {
+   "test": "Additional pH study",
+   "labels": [
+    "B5"
+   ],
+   "sample": null,
+   "medium": null,
+   "volume_ml": null,
+   "apparatus": "dialysis_bag",
+   "figure": null
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "TDF solution"
+ ],
+ "NON_PERCENT_SERIES": []
+}

@@ -1,0 +1,267 @@
+{
+ "pmid": "21903166",
+ "pmcid": "PMC3243793",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "bulk_gel",
+  "reason": "High-throughput SAXS of bulk LCP matrices for membrane protein crystallization; no drug or drug delivery"
+ },
+ "system": "Monoolein (MO), MO with 10% w/w cholesterol, and monovaccenin (MV) hydrated with water and crystallization screen solutions",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "% w/w of initial LCP",
+ "formulations": [
+  {
+   "label": "MO",
+   "comp": {
+    "MO": 60,
+    "water": 40
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "50 nL LCP bolus overlaid with 0.8 μL (800 nL) screen solution",
+   "src": "Section 2.3 text; Section 3.2.1 text"
+  },
+  {
+   "label": "MO/Ch",
+   "comp": {},
+   "extra": {
+    "MO": "base lipid",
+    "Ch": "10% w/w in MO",
+    "water": "appropriate ratio"
+   },
+   "drug_loaded": false,
+   "note": "Molten MO doped with 10% w/w Ch mixed with water; 50 nL bolus overlaid with 0.8 μL screen solution",
+   "src": "Section 2.3 text; Section 3.1.1 text; Section 3.2 text"
+  },
+  {
+   "label": "MV",
+   "comp": {},
+   "extra": {
+    "MV": "sole lipid",
+    "water": "appropriate ratio"
+   },
+   "drug_loaded": false,
+   "note": "Molten MV mixed with water; 50 nL bolus overlaid with 0.8 μL screen solution",
+   "src": "Section 2.3 text; Section 3.2 text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MO",
+   "state": "0.8 μL 0.4 M sodium citrate pH 6.0 overlay, Days 2-3, early dispensed wells",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 95,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.1.4 text; Fig 3 caption"
+  },
+  {
+   "label": "MO",
+   "state": "0.8 μL 0.4 M sodium citrate pH 6.0 overlay, Days 2-3, late dispensed wells",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 99,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.1.4 text; Fig 3 caption"
+  },
+  {
+   "label": "MO",
+   "state": "0.8 μL 0–0.55 M sodium citrate pH 6.0 (0% PEG 400) overlay, Days 2-3",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.2 text; Section 3.2.2 text"
+  },
+  {
+   "label": "MO",
+   "state": "0.8 μL lower sodium citrate pH 6.0 and PEG 400 screen overlay, Days 2-3",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.2.2 text"
+  },
+  {
+   "label": "MO",
+   "state": "0.8 μL high sodium citrate pH 6.0 and PEG 400 screen overlay, Days 2-3",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "sponge",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.2.2 text"
+  },
+  {
+   "label": "MO/Ch",
+   "state": "0.8 μL 0–0.55 M sodium citrate pH 6.0 and 0–32% PEG 400 overlay, Days 2-3",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.2 text; Section 3.2.2 text"
+  },
+  {
+   "label": "MV",
+   "state": "0.8 μL lower sodium citrate pH 6.0 and PEG 400 screen overlay, Days 2-3",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.2.2 text; Fig 4 caption"
+  },
+  {
+   "label": "MV",
+   "state": "0.8 μL high sodium citrate pH 6.0 and PEG 400 screen overlay, Days 2-3",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "sponge",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.2.2 text"
+  },
+  {
+   "label": "MO",
+   "state": "0.8 μL 100 mM Tris pH 7, 30% v/v PEG 400, 0.1 M salt overlay (mean across salts), Days 2-3",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 113,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.2.3 text"
+  },
+  {
+   "label": "MO",
+   "state": "0.8 μL 100 mM Tris pH 7, 30% v/v PEG 400, 0.4 M salt overlay (Pn3m salts mean), Days 2-3",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 117,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.2.3 text"
+  },
+  {
+   "label": "MO",
+   "state": "0.8 μL 100 mM Tris pH 7, 30% v/v PEG 400, 0.4 M salt overlay (28/48 salts), Days 2-3",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "sponge",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.2.3 text"
+  },
+  {
+   "label": "MV",
+   "state": "0.8 μL 100 mM Tris pH 7, 30% v/v PEG 400, 0.1 M salt overlay (mean across salts), Days 2-3",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 130,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.2.3 text"
+  },
+  {
+   "label": "MV",
+   "state": "0.8 μL 100 mM Tris pH 7, 30% v/v PEG 400, 0.4 M salt overlay (Pn3m salts mean), Days 2-3",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 138,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.2.3 text"
+  },
+  {
+   "label": "MV",
+   "state": "0.8 μL 100 mM Tris pH 7, 30% v/v PEG 400, 0.4 M salt overlay (32/48 salts), Days 2-3",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "sponge",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.2.3 text"
+  },
+  {
+   "label": "MO/Ch",
+   "state": "0.8 μL 100 mM Tris pH 7, 30% v/v PEG 400, 0.1 M salt overlay (mean across salts), Days 2-3",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 113,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.2.3 text"
+  },
+  {
+   "label": "MO/Ch",
+   "state": "0.8 μL 100 mM Tris pH 7, 30% v/v PEG 400, 0.4 M salt overlay (mean across salts), Days 2-3",
+   "temp_raw": "20 +/- 0.5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 112,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.2.3 text"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3: Pn3m lattice parameters and SD of MO in 0.4 M sodium citrate pH 6.0 vs dispensed well number across three plates",
+  "Fig 4: Pn3m lattice parameters of MO, MO/Ch, and MV across sodium citrate pH 6.0 (0–0.55 M) and PEG 400 (0–32%)"
+ ],
+ "flags": [
+  "Membrane protein crystallization methodology study (no drug or release); full well-by-well phase and lattice data are in external Supplementary Tables 2–6.",
+  "Initial water content stated only for MO (60% w/w MO, 40% w/w water); MO/Ch and MV mixed with water in unspecified appropriate ratio.",
+  "HT LCP-FRAP Pn3m lattice parameters in Section 3.2.3 (112–138 Å) are averages across up to 48 different salts in 30% v/v PEG 400.",
+  "Hampton Crystal Screen HT (96 conditions): MO stayed cubic in 81/96 (half-strength) and 79/96 (full-strength) conditions; 6 dissolved with no signal.",
+  "Cholesteryl hemisuccinate is listed in Section 2.1 Materials, but no formulations or results with it are reported in the main text.",
+  "PEG 400 concentration unit is unspecified in PEG 400/citrate screen (0–32%, Section 2.2), whereas HT LCP-FRAP screen specifies 30% v/v."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1+prompt_v1_phase_addendum.md"
+}

@@ -1,0 +1,486 @@
+{
+ "pmid": "unknown",
+ "pmcid": null,
+ "doi": "10.1016/s0378-5173(98)00180-x",
+ "year": 1998,
+ "journal": "International Journal of Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Low-viscosity monoglyceride precursors formed a highly viscous phase identified by the authors as cubic upon contact with aqueous medium."
+ },
+ "system": "Drug-induced GMO or GML–water precursors and solvent-induced GML–water precursors",
+ "route": {
+  "intended": "parenteral injection; intramuscular and subcutaneous discussed",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "chlorpheniramine",
+   "salt_form": "maleate",
+   "loading_raw": "13.04%, 31.03%, 47.37%",
+   "src": "Table 1"
+  },
+  {
+   "name": "propranolol",
+   "salt_form": "hydrochloride",
+   "loading_raw": "13% and 31% identified for drug-induced systems; 2–10% for ethanol-induced systems",
+   "src": "Fig 6 caption; Sections 2.2 and 3.1 text"
+  },
+  {
+   "name": "propranolol",
+   "salt_form": "free base",
+   "loading_raw": "10%",
+   "src": "Sections 2.1 and 2.2 text"
+  }
+ ],
+ "comp_unit": "% of formulation as listed in Table 1; separately reported vehicle ratios are in extra",
+ "formulations": [
+  {
+   "label": "A",
+   "comp": {
+    "Myverol® 18-99": 43.48,
+    "water": 43.48,
+    "chlorpheniramine maleate": 13.04
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Fig 3 caption; Section 3.1 text"
+  },
+  {
+   "label": "B",
+   "comp": {
+    "Myverol® 18-99": 60.87,
+    "water": 26.09,
+    "chlorpheniramine maleate": 13.04
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Fig 4 caption; Section 3.1 text"
+  },
+  {
+   "label": "C",
+   "comp": {
+    "Myverol® 18-99": 78.26,
+    "water": 8.7,
+    "chlorpheniramine maleate": 13.04
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Fig 4 caption; Section 3.1 text"
+  },
+  {
+   "label": "D",
+   "comp": {
+    "Myverol® 18-99": 34.48,
+    "water": 34.48,
+    "chlorpheniramine maleate": 31.03
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Fig 3 caption; Section 3.1 text"
+  },
+  {
+   "label": "E",
+   "comp": {
+    "Myverol® 18-99": 48.28,
+    "water": 20.69,
+    "chlorpheniramine maleate": 31.03
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Section 3.1 text"
+  },
+  {
+   "label": "F",
+   "comp": {
+    "Myverol® 18-99": 26.32,
+    "water": 26.32,
+    "chlorpheniramine maleate": 47.37
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Fig 3 caption; Section 3.1 text"
+  },
+  {
+   "label": "GML_PPLHCl13_0.7_0.3",
+   "comp": {},
+   "extra": {
+    "Myverol® 18-92:water": "0.7:0.3",
+    "propranolol hydrochloride": "13%"
+   },
+   "drug_loaded": true,
+   "note": "Inferred common composition of the loading and water-ratio comparisons.",
+   "src": "Figs 5 and 6 captions; Section 3.1 text"
+  },
+  {
+   "label": "GML_PPLHCl31_0.7_0.3",
+   "comp": {},
+   "extra": {
+    "Myverol® 18-92:water": "0.7:0.3",
+    "propranolol hydrochloride": "31%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 5 caption; Section 3.1 text"
+  },
+  {
+   "label": "EtOH20_W16_GML64",
+   "comp": {},
+   "extra": {
+    "ethanol:water:Myverol® 18-92": "20:16:64"
+   },
+   "drug_loaded": false,
+   "note": "Isotropic liquid vehicle selected for subsequent drug loading.",
+   "src": "Sections 2.2 and 3.2 text; Fig 12 caption"
+  },
+  {
+   "label": "EtOH20_W16_GML64_PPLHCl2",
+   "comp": {},
+   "extra": {
+    "ethanol:water:Myverol® 18-92": "20:16:64",
+    "propranolol hydrochloride": "2%"
+   },
+   "drug_loaded": true,
+   "note": "Lower endpoint of the reported loading range.",
+   "src": "Section 2.2 text; Fig 13 caption"
+  },
+  {
+   "label": "EtOH20_W16_GML64_PPLHCl10",
+   "comp": {},
+   "extra": {
+    "ethanol:water:Myverol® 18-92": "20:16:64",
+    "propranolol hydrochloride": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Upper endpoint of the reported loading range.",
+   "src": "Section 2.2 text; Fig 13 caption"
+  },
+  {
+   "label": "EtOH20_W16_GML64_PPL10",
+   "comp": {},
+   "extra": {
+    "ethanol:water:Myverol® 18-92": "20:16:64",
+    "propranolol": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Free base dissolved in the vehicle.",
+   "src": "Sections 2.2 and 3.2 text; Fig 12 caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "A",
+   "state": "precursor before dissolution",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3.1 text; Table 1; Fig 3 caption"
+  },
+  {
+   "label": "B",
+   "state": "precursor before dissolution",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3.1 text discussing Fig 4; Table 1"
+  },
+  {
+   "label": "C",
+   "state": "precursor before dissolution",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3.1 text discussing Fig 4; Table 1"
+  },
+  {
+   "label": "D",
+   "state": "precursor before dissolution",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy; described as solution",
+   "src": "Section 3.1 text discussing Fig 3; Table 1"
+  },
+  {
+   "label": "F",
+   "state": "precursor before dissolution",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy; described as solution",
+   "src": "Section 3.1 text discussing Fig 3; Table 1"
+  },
+  {
+   "label": "A",
+   "state": "upon contact with dissolution medium",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "author-assigned cubic phase; mesophases characterized by polarized light microscopy",
+   "src": "Sections 2.2 and 3.1 text discussing Fig 3"
+  },
+  {
+   "label": "D",
+   "state": "upon contact with dissolution medium",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "author-assigned cubic phase; mesophases characterized by polarized light microscopy",
+   "src": "Sections 2.2 and 3.1 text discussing Fig 3"
+  },
+  {
+   "label": "F",
+   "state": "upon contact with dissolution medium",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "author-assigned cubic phase; mesophases characterized by polarized light microscopy",
+   "src": "Sections 2.2 and 3.1 text discussing Fig 3"
+  },
+  {
+   "label": "EtOH20_W16_GML64",
+   "state": "vehicle before drug loading",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy; described as isotropic liquid",
+   "src": "Sections 2.2 and 3.2 text; Fig 7"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Chlorpheniramine maleate–Myverol® 18-92–water. Increasing drug content changed cubic to lamellar to isotropic solution.",
+   "src": "Fig 1 caption; Section 3.1 text"
+  },
+  {
+   "what": "Propranolol HCl–Myverol® 18-92–water. Increasing drug content induced lamellar, then hexagonal phases. Drug crystals appeared at low water content.",
+   "src": "Fig 2 caption; Section 3.1 text"
+  },
+  {
+   "what": "Ethanol–Myverol® 18-92–water. Cubic occurred below 20% ethanol, hexagonal at low water and ethanol, and clear solution at higher ethanol.",
+   "src": "Fig 7 caption; Section 3.2 text"
+  },
+  {
+   "what": "2-pyrrolidone–Myverol® 18-92–water. Hexagonal occurred below 6:4 solvent:GML; isotropic solution occurred at higher solvent:GML with water above 30%.",
+   "src": "Fig 8 caption; Section 3.2 text"
+  },
+  {
+   "what": "N-methyl-2-pyrrolidone–Myverol® 18-92–water. Isotropic solution occupied the center; cubic and hexagonal regions were observed, with no lamellar region.",
+   "src": "Fig 9 caption; Section 3.2 text"
+  },
+  {
+   "what": "Propylene glycol–Myverol® 18-92–water. Hexagonal occurred at high GML and low water. No lamellar or clear solution phases were observed.",
+   "src": "Fig 10 caption; Section 3.2 text"
+  },
+  {
+   "what": "Polyethylene glycol 300–Myverol® 18-92–water. Cubic, hexagonal and clear isotropic solution regions were reported.",
+   "src": "Fig 11 caption; Section 3.2 text"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "EtOH20_W16_GML64",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "liquid-like",
+   "sd": null,
+   "unit": null,
+   "cond": "Qualitative description of the isotropic solution phase.",
+   "src": "Section 3.2 text"
+  }
+ ],
+ "release": [
+  {
+   "test": "Effect of chlorpheniramine maleate loading at GMO:water 1:1",
+   "labels": [
+    "A",
+    "D",
+    "F"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "1 g",
+   "medium": "0.1 M phosphate buffer",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rpm",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "2 ml at predetermined time intervals",
+   "figure": "Fig 3",
+   "points": [],
+   "kinetics": [],
+   "src": "Fig 3 caption; Table 1; Sections 2.2 and 3.1 text"
+  },
+  {
+   "test": "Effect of GMO:water ratio at 13% chlorpheniramine maleate loading",
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "1 g",
+   "medium": "0.1 M phosphate buffer",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rpm",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "2 ml at predetermined time intervals",
+   "figure": "Fig 4",
+   "points": [],
+   "kinetics": [],
+   "src": "Fig 4 caption; Table 1; Sections 2.2 and 3.1 text"
+  },
+  {
+   "test": "Effect of propranolol hydrochloride loading at GML:water 0.7:0.3",
+   "labels": [
+    "GML_PPLHCl13_0.7_0.3",
+    "GML_PPLHCl31_0.7_0.3"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "1 g",
+   "medium": "0.1 M phosphate buffer",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rpm",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "2 ml at predetermined time intervals",
+   "figure": "Fig 5",
+   "points": [],
+   "kinetics": [],
+   "src": "Fig 5 caption; Sections 2.2 and 3.1 text"
+  },
+  {
+   "test": "Effect of GML:water ratio at 13% propranolol hydrochloride loading",
+   "labels": [
+    "GML_PPLHCl13_0.7_0.3"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "1 g",
+   "medium": "0.1 M phosphate buffer",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rpm",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "2 ml at predetermined time intervals",
+   "figure": "Fig 6",
+   "points": [],
+   "kinetics": [],
+   "src": "Figs 5 and 6 captions; Sections 2.2 and 3.1 text"
+  },
+  {
+   "test": "Propranolol free base versus hydrochloride in ethanol-induced vehicle",
+   "labels": [
+    "EtOH20_W16_GML64_PPL10"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "1 g",
+   "medium": "0.1 M phosphate buffer",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rpm",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "2 ml at predetermined time intervals",
+   "figure": "Fig 12",
+   "points": [],
+   "kinetics": [],
+   "src": "Fig 12 caption; Sections 2.2 and 3.2 text"
+  },
+  {
+   "test": "Effect of propranolol hydrochloride loading in ethanol-induced vehicle",
+   "labels": [
+    "EtOH20_W16_GML64_PPLHCl2",
+    "EtOH20_W16_GML64_PPLHCl10"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "1 g",
+   "medium": "0.1 M phosphate buffer",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rpm",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "2 ml at predetermined time intervals",
+   "figure": "Fig 13",
+   "points": [],
+   "kinetics": [],
+   "src": "Fig 13 caption; Sections 2.2 and 3.2 text"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3: CPM release at GMO:water 1:1, three compositions A, D and F; time span unreported.",
+  "Fig 4: CPM release at 13% loading, three compositions A, B and C; time span unreported.",
+  "Fig 5: propranolol hydrochloride release at GML:water 0.7:0.3 across loadings; exact curve count and time span unreported.",
+  "Fig 6: propranolol hydrochloride release at 13% loading across GML:water ratios; exact curve count, individual ratios and time span unreported.",
+  "Fig 12: two curves comparing propranolol free base and hydrochloride; near-complete release within 12 h, full plotted time span unreported.",
+  "Fig 13: propranolol hydrochloride release across loadings in ethanol:water:GML 20:16:64; exact curve count and time span unreported."
+ ],
+ "flags": [
+  "Table 1 gives Myverol® without a grade. Section 3.1 and Figs 3–4 identify GMO 18-99; the CPM phase diagram uses GML 18-92.",
+  "Section 3.1 and Figs 3–4 support precursor phase assignments through loading and water-ratio comparisons. Table 1 itself gives no row-specific phases.",
+  "Section 3.1 reports cubic conversion during dissolution. Mesophases were identified by polarized light microscopy; cubic symmetry and lattice spacing were not established.",
+  "Figs 5–6 identify 0.7:0.3 and 13% in separate captions. Their intersection is inferred; other Fig 6 ratios require the image.",
+  "Section 2.2 reports dialysis tubing MWCO 6000–8000 without a stated unit. The numeric kDa field cannot represent the reported range.",
+  "Section 2.2 gives the ethanol vehicle ratio separately from drug loading; the denominator for the added drug percentage is unspecified.",
+  "Fig 12 includes a hydrochloride curve with unspecified loading. Only the free-base curve can be linked to a unique composition.",
+  "Section 3.2 reports almost complete release within 12 h without a numerical percentage. Lower hydrochloride loadings showed incomplete release in Fig 13.",
+  "Section 2.1 calls propranolol PPN; other sections use PPL. The free base was precipitated from the hydrochloride salt.",
+  "Section 3.1 describes lamellar, hexagonal and isotropic solution phases as syringeable. Needle gauge, injection force and numerical viscosity were not reported."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

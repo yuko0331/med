@@ -1,0 +1,437 @@
+{
+ "pmid": "38335540",
+ "pmcid": "PMC10951948",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "matrix_or_solid",
+  "reason": "Solid microneedles swell into hydrogels and disintegrate into microgel particles. The article provides no structural evidence of lyotropic liquid-crystalline order."
+ },
+ "system": "PEG-centered dendritic triblock amphiphile (Tri-C9) with ester-linked nonyl end-groups, PEG tip excipient, and a sodium alginate baseplate",
+ "route": {
+  "intended": "transdermal microneedle delivery to upper skin layers",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "dexamethasone",
+   "salt_form": null,
+   "loading_raw": "1 mg in tip solution, final concentration 1% w/v",
+   "src": "Methods, Fabrication and Characterization of DEX-Loaded MNs"
+  },
+  {
+   "name": "curcumin",
+   "salt_form": null,
+   "loading_raw": "1 mg for swelling visualization",
+   "src": "Methods, Swelling Studies of Hydrogel-Forming MN in PBS Solution"
+  }
+ ],
+ "comp_unit": "% w/v in tip casting solution",
+ "formulations": [
+  {
+   "label": "Tri-C9_ethanol",
+   "comp": {},
+   "extra": {
+    "tip solution": "Tri-C9 in ethanol"
+   },
+   "drug_loaded": false,
+   "note": "Neat amphiphile formed aggregates.",
+   "src": "Results, Optimization Process of Tri-C9MNs, Fig S2 discussion"
+  },
+  {
+   "label": "Tri-C9_chloroform",
+   "comp": {},
+   "extra": {
+    "tip solution": "Tri-C9 in chloroform"
+   },
+   "drug_loaded": false,
+   "note": "Neat amphiphile formed aggregates.",
+   "src": "Results, Optimization Process of Tri-C9MNs, Fig S2 discussion"
+  },
+  {
+   "label": "Tri-C9_PVP",
+   "comp": {},
+   "extra": {
+    "casting solution": "Tri-C9 and PVP K-30 in ethanol"
+   },
+   "drug_loaded": false,
+   "note": "Detachable array with poorly defined needles and incomplete mold filling.",
+   "src": "Materials; Results, Optimization Process of Tri-C9MNs, Fig S3 discussion"
+  },
+  {
+   "label": "Tri-C9_3_SA",
+   "comp": {
+    "Tri-C9": 3
+   },
+   "extra": {
+    "tip solvent": "chloroform",
+    "baseplate": "aqueous sodium alginate"
+   },
+   "drug_loaded": false,
+   "note": "Selected Tri-C9 concentration. Needles bent during Parafilm insertion.",
+   "src": "Results, Optimization Process of Tri-C9MNs, Fig S4 discussion"
+  },
+  {
+   "label": "Tri-C9_5_SA",
+   "comp": {
+    "Tri-C9": 5
+   },
+   "extra": {
+    "tip solvent": "chloroform",
+    "baseplate": "aqueous sodium alginate"
+   },
+   "drug_loaded": false,
+   "note": "Aggregates impaired spreading of the baseplate solution.",
+   "src": "Results, Optimization Process of Tri-C9MNs, Fig S4 discussion"
+  },
+  {
+   "label": "Tri-C9_10_SA",
+   "comp": {
+    "Tri-C9": 10
+   },
+   "extra": {
+    "tip solvent": "chloroform",
+    "baseplate": "aqueous sodium alginate"
+   },
+   "drug_loaded": false,
+   "note": "Aggregates impaired spreading of the baseplate solution.",
+   "src": "Results, Optimization Process of Tri-C9MNs, Fig S4 discussion"
+  },
+  {
+   "label": "Tri-C9_PLGA_blend",
+   "comp": {},
+   "extra": {
+    "tip blend": "Tri-C9 and PLGA at the same ratio",
+    "baseplate": "aqueous sodium alginate"
+   },
+   "drug_loaded": false,
+   "note": "PLGA improved insertion, but the polymers phase-separated.",
+   "src": "Results, Optimization Process of Tri-C9MNs, Fig S5 discussion"
+  },
+  {
+   "label": "Tri-C9_PLGA_trilayer",
+   "comp": {},
+   "extra": {
+    "tip layer": "PLGA",
+    "second layer": "Tri-C9",
+    "baseplate": "aqueous sodium alginate"
+   },
+   "drug_loaded": false,
+   "note": "PLGA and Tri-C9 were cast sequentially. Individual layer amounts were unspecified.",
+   "src": "Results, Optimization Process of Tri-C9MNs, Fig S5 discussion"
+  },
+  {
+   "label": "Tri-C9_MCC",
+   "comp": {},
+   "extra": {
+    "tip mixture": "Tri-C9 and microcrystalline cellulose in chloroform",
+    "baseplate": "aqueous sodium alginate"
+   },
+   "drug_loaded": false,
+   "note": "MCC integrated poorly and the needles had inadequate mechanical properties.",
+   "src": "Results, Optimization Process of Tri-C9MNs, Fig S6 discussion"
+  },
+  {
+   "label": "Tri-C9_3.4kDaPEG_5",
+   "comp": {
+    "Tri-C9": 3
+   },
+   "extra": {
+    "PEG": "5% w/w PEG/Tri-C9, 3.4 kDa",
+    "tip solvent": "chloroform",
+    "baseplate": "aqueous sodium alginate"
+   },
+   "drug_loaded": false,
+   "note": "PEG concentration screen after selection of 3% w/v Tri-C9.",
+   "src": "Results, Optimization Process of Tri-C9MNs, Fig S7 discussion"
+  },
+  {
+   "label": "Tri-C9_3.4kDaPEG_10",
+   "comp": {
+    "Tri-C9": 3
+   },
+   "extra": {
+    "PEG": "10% w/w PEG/Tri-C9, 3.4 kDa",
+    "tip solvent": "chloroform",
+    "baseplate": "4% w/v aqueous sodium alginate"
+   },
+   "drug_loaded": false,
+   "note": "Bent needles with incomplete tips.",
+   "src": "Methods, Fabrication of PEG-Containing MN Arrays; Fig 2A and accompanying text"
+  },
+  {
+   "label": "Tri-C9_10kDaPEG_10",
+   "comp": {
+    "Tri-C9": 3
+   },
+   "extra": {
+    "PEG": "10% w/w PEG/Tri-C9, 10 kDa",
+    "tip solvent": "chloroform",
+    "baseplate": "4% w/v aqueous sodium alginate"
+   },
+   "drug_loaded": false,
+   "note": "Bent needles with incomplete tips.",
+   "src": "Methods, Fabrication of PEG-Containing MN Arrays; Fig 2B and accompanying text"
+  },
+  {
+   "label": "Tri-C9_35kDaPEG_10",
+   "comp": {
+    "Tri-C9": 3
+   },
+   "extra": {
+    "PEG": "10% w/w PEG/Tri-C9, 35 kDa",
+    "tip solvent": "chloroform",
+    "baseplate": "4% w/v aqueous sodium alginate"
+   },
+   "drug_loaded": false,
+   "note": "Lead formulation with well-defined sharp tips.",
+   "src": "Methods, Fabrication of PEG-Containing MN Arrays; Fig 2C and accompanying text; Fig 5A caption"
+  },
+  {
+   "label": "Tri-C9_100kDaPEG_10",
+   "comp": {
+    "Tri-C9": 3
+   },
+   "extra": {
+    "PEG": "10% w/w PEG/Tri-C9, 100 kDa",
+    "tip solvent": "chloroform",
+    "baseplate": "4% w/v aqueous sodium alginate"
+   },
+   "drug_loaded": false,
+   "note": "Lead formulation with well-defined sharp tips.",
+   "src": "Methods, Fabrication of PEG-Containing MN Arrays; Fig 2D and accompanying text; Fig 5C caption"
+  },
+  {
+   "label": "Tri-C9_35kDaPEG_10_DEX",
+   "comp": {
+    "Tri-C9": 3
+   },
+   "extra": {
+    "PEG": "10% w/w PEG/Tri-C9, 35 kDa",
+    "tip solvent": "chloroform",
+    "baseplate": "4% w/v aqueous sodium alginate",
+    "dexamethasone": "1 mg added to tip solution, final concentration 1% w/v",
+    "loading content": "8.5 ± 0.5%",
+    "encapsulation efficiency": "87 ± 6%"
+   },
+   "drug_loaded": true,
+   "note": "Used for DEX release and ex vivo skin insertion.",
+   "src": "Methods, Fabrication of PEG-Containing MN Arrays and Fabrication and Characterization of DEX-Loaded MNs; Table 1; Fig 5B caption"
+  },
+  {
+   "label": "Tri-C9_100kDaPEG_10_DEX",
+   "comp": {
+    "Tri-C9": 3
+   },
+   "extra": {
+    "PEG": "10% w/w PEG/Tri-C9, 100 kDa",
+    "tip solvent": "chloroform",
+    "baseplate": "4% w/v aqueous sodium alginate",
+    "dexamethasone": "1 mg added to tip solution, final concentration 1% w/v",
+    "loading content": "8.6 ± 0.2%",
+    "encapsulation efficiency": "88 ± 3%"
+   },
+   "drug_loaded": true,
+   "note": "Drug-loaded comparator in the Parafilm insertion test.",
+   "src": "Methods, Fabrication of PEG-Containing MN Arrays and Fabrication and Characterization of DEX-Loaded MNs; Table 1; Fig 5D caption"
+  },
+  {
+   "label": "Tri-C9_35kDaPEG_10_curcumin",
+   "comp": {
+    "Tri-C9": 3
+   },
+   "extra": {
+    "PEG": "10% w/w PEG/Tri-C9, 35 kDa",
+    "tip solvent": "chloroform",
+    "baseplate": "4% w/v aqueous sodium alginate",
+    "curcumin": "1 mg"
+   },
+   "drug_loaded": true,
+   "note": "Prepared by the same procedure to visualize hydration of the tips.",
+   "src": "Methods, Fabrication of PEG-Containing MN Arrays and Swelling Studies of Hydrogel-Forming MN in PBS Solution"
+  }
+ ],
+ "phase": [],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "Tri-C9_35kDaPEG_10_curcumin",
+   "sample": "other",
+   "test": "gelation_time",
+   "value": "about 30",
+   "sd": null,
+   "unit": "s",
+   "cond": "Microscopic observation of solid tips swelling in PBS, pH 7.4. Hydrogel disintegration was already visible within 30 s.",
+   "src": "Abstract; Methods, Swelling Studies; Results, MN Arrays’ Behavior upon Exposure to an Aqueous Medium; Fig 6"
+  },
+  {
+   "label": "Tri-C9_35kDaPEG_10_DEX",
+   "sample": "other",
+   "test": "other",
+   "value": 23,
+   "sd": 8,
+   "unit": "%",
+   "cond": "Needle height reduction after manual insertion into stacked Parafilm for 30 s.",
+   "src": "Methods, Insertion Capabilities of MNs and Mechanical Property Testing; Results, Preparation and Characterization of DEX-Loaded MNs"
+  },
+  {
+   "label": "Tri-C9_100kDaPEG_10_DEX",
+   "sample": "other",
+   "test": "other",
+   "value": 29,
+   "sd": 6,
+   "unit": "%",
+   "cond": "Needle height reduction after manual insertion into stacked Parafilm for 30 s.",
+   "src": "Methods, Insertion Capabilities of MNs and Mechanical Property Testing; Results, Preparation and Characterization of DEX-Loaded MNs"
+  },
+  {
+   "label": "Tri-C9_35kDaPEG_10_DEX",
+   "sample": "other",
+   "test": "other",
+   "value": 101,
+   "sd": 1,
+   "unit": "mN/needle",
+   "cond": "Mean insertion force into ex vivo chicken skin at 1 mm/min, n = 5.",
+   "src": "Methods, Ex Vivo Skin Insertion Test of DEX-Loaded MNs; Results, Ex Vivo Skin Insertion Test"
+  }
+ ],
+ "release": [
+  {
+   "test": "DEX release without PLE",
+   "labels": [
+    "Tri-C9_35kDaPEG_10_DEX"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 8,
+   "sample": "DEX-loaded microneedles in a GeBaFlex tube with PBS and 0 μM PLE",
+   "medium": "PBS with 1 mg/mL bovine serum albumin",
+   "medium_ph": 7.4,
+   "volume_ml": 40,
+   "temp_c": 37,
+   "agitation": null,
+   "replacement": "0.5 mL replaced with 0.5 mL fresh prewarmed release medium",
+   "duration_raw": "6 days",
+   "sampling_raw": null,
+   "figure": "Fig 7",
+   "points": [
+    {
+     "label": "Tri-C9_35kDaPEG_10_DEX",
+     "t_raw": 6,
+     "t_unit": "day",
+     "op": "≈",
+     "pct": 90,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, In Vitro Drug Release from MN Tips"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "Tri-C9_35kDaPEG_10_DEX",
+     "model": "zero order",
+     "params": "R2 = 0.958",
+     "src": "Table 2, without PLE"
+    },
+    {
+     "label": "Tri-C9_35kDaPEG_10_DEX",
+     "model": "first order",
+     "params": "R2 = 0.998",
+     "src": "Table 2, without PLE"
+    },
+    {
+     "label": "Tri-C9_35kDaPEG_10_DEX",
+     "model": "Korsmeyer–Peppas",
+     "params": "n = 0.812, R2 = 0.986",
+     "src": "Table 2, without PLE"
+    }
+   ],
+   "src": "Methods, In Vitro Drug Release Studies; Results, In Vitro Drug Release from MN Tips; Fig 7 caption; Table 2"
+  },
+  {
+   "test": "DEX release with PLE, two concentrations",
+   "labels": [
+    "Tri-C9_35kDaPEG_10_DEX"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 8,
+   "sample": "DEX-loaded microneedles in GeBaFlex tubes with PBS and either 15 or 45 μM PLE",
+   "medium": "PBS with 1 mg/mL bovine serum albumin",
+   "medium_ph": 7.4,
+   "volume_ml": 40,
+   "temp_c": 37,
+   "agitation": null,
+   "replacement": "0.5 mL replaced with 0.5 mL fresh prewarmed release medium",
+   "duration_raw": "6 days",
+   "sampling_raw": null,
+   "figure": "Fig 7",
+   "points": [
+    {
+     "label": "Tri-C9_35kDaPEG_10_DEX",
+     "t_raw": 6,
+     "t_unit": "day",
+     "op": "≈",
+     "pct": 80,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, In Vitro Drug Release from MN Tips; enzyme-present conditions described collectively"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "Tri-C9_35kDaPEG_10_DEX",
+     "model": "zero order",
+     "params": "15 μM PLE, R2 = 0.930",
+     "src": "Table 2, 15 μM PLE"
+    },
+    {
+     "label": "Tri-C9_35kDaPEG_10_DEX",
+     "model": "first order",
+     "params": "15 μM PLE, R2 = 0.988",
+     "src": "Table 2, 15 μM PLE"
+    },
+    {
+     "label": "Tri-C9_35kDaPEG_10_DEX",
+     "model": "Korsmeyer–Peppas",
+     "params": "15 μM PLE, n = 0.771, R2 = 0.973",
+     "src": "Table 2, 15 μM PLE"
+    },
+    {
+     "label": "Tri-C9_35kDaPEG_10_DEX",
+     "model": "zero order",
+     "params": "45 μM PLE, R2 = 0.932",
+     "src": "Table 2, 45 μM PLE"
+    },
+    {
+     "label": "Tri-C9_35kDaPEG_10_DEX",
+     "model": "first order",
+     "params": "45 μM PLE, R2 = 0.985",
+     "src": "Table 2, 45 μM PLE"
+    },
+    {
+     "label": "Tri-C9_35kDaPEG_10_DEX",
+     "model": "Korsmeyer–Peppas",
+     "params": "45 μM PLE, n = 0.846, R2 = 0.995",
+     "src": "Table 2, 45 μM PLE"
+    }
+   ],
+   "src": "Methods, In Vitro Drug Release Studies; Results, In Vitro Drug Release from MN Tips; Fig 7 caption; Table 2"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 7: DEX release profiles for 3 PLE conditions (0, 15, 45 μM), reported through 6 days; means ± s.d. of three experiments."
+ ],
+ "flags": [
+  "Methods, Optimization Process: Table S1 is referenced but its contents were not supplied. Screening compositions are limited to details in the text.",
+  "Methods, Fabrication of PEG-Containing MN Arrays: Tri-C9 and sodium alginate concentrations describe separate casting solutions. PEG percentages are relative to Tri-C9.",
+  "Results, Optimization Process: 3% w/v Tri-C9 for the 5% PEG screen follows the stated selection for subsequent experiments.",
+  "Fig 6 and Abstract: about 30 s is a visual swelling estimate. Hydrogel formation and early disintegration overlap.",
+  "Results, In Vitro Drug Release from MN Tips: around 80% release within 6 days describes PLE presence collectively. Individual concentration-specific percentages are unspecified.",
+  "Results, Ex Vivo Skin Insertion Test: chicken skin testing measured mechanical puncture. Drug flux, tissue retention, and in vivo dosing were unreported.",
+  "Article header: DOI, publication year, and journal were not supplied."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

@@ -1,0 +1,1345 @@
+{
+ "task_id": "37311749_fig2",
+ "image_size": [
+  679,
+  443
+ ],
+ "panels": [
+  {
+   "panel": "b",
+   "kind": "release",
+   "plot_bbox_px": [
+    269.5,
+    123.5,
+    428.5,
+    230.5
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 269.5
+     },
+     {
+      "value": 4,
+      "px": 349.1
+     },
+     {
+      "value": 8,
+      "px": 428.5
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "% cumulative drug release",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 230.5
+     },
+     {
+      "value": 40,
+      "px": 190.1
+     },
+     {
+      "value": 100,
+      "px": 129.6
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "TOFA",
+     "label": "TOFA",
+     "style": "Filled blue squares connected by a solid blue line.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        269.5,
+        230.5
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 80.3,
+       "y_err": 17.2,
+       "px": [
+        279.4,
+        149.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 93.6,
+       "y_err": 6.4,
+       "px": [
+        289.5,
+        136.1
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 96.6,
+       "y_err": 5.0,
+       "px": [
+        299.4,
+        133.0
+       ]
+      },
+      {
+       "x": 2,
+       "y": 97.1,
+       "y_err": 4.0,
+       "px": [
+        309.4,
+        132.5
+       ]
+      },
+      {
+       "x": 3,
+       "y": 97.8,
+       "y_err": 4.0,
+       "px": [
+        329.1,
+        131.8
+       ]
+      },
+      {
+       "x": 4,
+       "y": 99.8,
+       "y_err": null,
+       "px": [
+        349.2,
+        129.8
+       ]
+      },
+      {
+       "x": 5,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        369.0,
+        129.6
+       ]
+      },
+      {
+       "x": 6,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        388.9,
+        129.6
+       ]
+      },
+      {
+       "x": 7,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        408.7,
+        129.6
+       ]
+      },
+      {
+       "x": 8,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        428.5,
+        129.6
+       ]
+      }
+     ],
+     "note": "The three series overlap at the origin."
+    },
+    {
+     "legend": "TIF-Gel-TOFA",
+     "label": "TIF-Gel-TOFA",
+     "style": "Filled black upward triangles connected by a solid dark line.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        269.5,
+        230.5
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 7.4,
+       "y_err": null,
+       "px": [
+        279.4,
+        223.0
+       ]
+      },
+      {
+       "x": 1,
+       "y": 13.5,
+       "y_err": 2.5,
+       "px": [
+        289.4,
+        216.9
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 18.5,
+       "y_err": 3.8,
+       "px": [
+        299.4,
+        211.8
+       ]
+      },
+      {
+       "x": 2,
+       "y": 22.3,
+       "y_err": 3.9,
+       "px": [
+        309.4,
+        208.0
+       ]
+      },
+      {
+       "x": 3,
+       "y": 25.4,
+       "y_err": 4.6,
+       "px": [
+        329.2,
+        204.9
+       ]
+      },
+      {
+       "x": 4,
+       "y": 28.2,
+       "y_err": 4.5,
+       "px": [
+        349.1,
+        202.0
+       ]
+      },
+      {
+       "x": 5,
+       "y": 30.5,
+       "y_err": 5.0,
+       "px": [
+        369.0,
+        199.7
+       ]
+      },
+      {
+       "x": 6,
+       "y": 32.9,
+       "y_err": 4.8,
+       "px": [
+        388.9,
+        197.3
+       ]
+      },
+      {
+       "x": 7,
+       "y": 34.4,
+       "y_err": 4.5,
+       "px": [
+        408.7,
+        195.8
+       ]
+      },
+      {
+       "x": 8,
+       "y": 35.6,
+       "y_err": 4.1,
+       "px": [
+        428.5,
+        194.6
+       ]
+      }
+     ],
+     "note": "The origin is obscured by the blue square. At 0.5 h the marker obscures any short error bar."
+    },
+    {
+     "legend": "TIF-Gel-TOFA (lipase)",
+     "label": "TIF-Gel-TOFA",
+     "style": "Filled green upward triangles connected by a solid green line.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        269.5,
+        230.5
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 15.8,
+       "y_err": 3.0,
+       "px": [
+        279.5,
+        214.6
+       ]
+      },
+      {
+       "x": 1,
+       "y": 24.3,
+       "y_err": 2.5,
+       "px": [
+        289.5,
+        206.0
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 30.4,
+       "y_err": null,
+       "px": [
+        299.2,
+        199.8
+       ]
+      },
+      {
+       "x": 2,
+       "y": 36.0,
+       "y_err": 2.5,
+       "px": [
+        309.4,
+        194.2
+       ]
+      },
+      {
+       "x": 3,
+       "y": 41.9,
+       "y_err": null,
+       "px": [
+        329.2,
+        188.2
+       ]
+      },
+      {
+       "x": 4,
+       "y": 45.5,
+       "y_err": null,
+       "px": [
+        349.1,
+        184.6
+       ]
+      },
+      {
+       "x": 5,
+       "y": 48.2,
+       "y_err": null,
+       "px": [
+        369.1,
+        181.9
+       ]
+      },
+      {
+       "x": 6,
+       "y": 50.4,
+       "y_err": null,
+       "px": [
+        389.0,
+        179.6
+       ]
+      },
+      {
+       "x": 7,
+       "y": 53.1,
+       "y_err": null,
+       "px": [
+        408.8,
+        176.9
+       ]
+      },
+      {
+       "x": 8,
+       "y": 54.9,
+       "y_err": null,
+       "px": [
+        428.4,
+        175.1
+       ]
+      }
+     ],
+     "note": "The origin is obscured by the blue square."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "In vitro. Error-bar half-lengths are in percentage points. Null indicates that no distinct bar could be read."
+  },
+  {
+   "panel": "c",
+   "kind": "release",
+   "plot_bbox_px": [
+    487.2,
+    126.7,
+    646.1,
+    233.0
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 487.2
+     },
+     {
+      "value": 4,
+      "px": 566.8
+     },
+     {
+      "value": 8,
+      "px": 646.1
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "% cumulative drug release",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 233.0
+     },
+     {
+      "value": 40,
+      "px": 190.5
+     },
+     {
+      "value": 100,
+      "px": 126.8
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "TOFA",
+     "label": "TOFA",
+     "style": "Filled blue squares connected by a solid blue line.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        487.2,
+        233.0
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 5.7,
+       "y_err": 2.4,
+       "px": [
+        497.1,
+        226.9
+       ]
+      },
+      {
+       "x": 1,
+       "y": 11.2,
+       "y_err": 3.5,
+       "px": [
+        507.1,
+        221.1
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 15.0,
+       "y_err": 4.0,
+       "px": [
+        517.1,
+        217.1
+       ]
+      },
+      {
+       "x": 2,
+       "y": 20.5,
+       "y_err": 4.1,
+       "px": [
+        527.1,
+        211.2
+       ]
+      },
+      {
+       "x": 3,
+       "y": 30.1,
+       "y_err": 4.3,
+       "px": [
+        546.9,
+        201.0
+       ]
+      },
+      {
+       "x": 4,
+       "y": 34.7,
+       "y_err": 4.1,
+       "px": [
+        566.9,
+        196.1
+       ]
+      },
+      {
+       "x": 5,
+       "y": 39.5,
+       "y_err": 3.3,
+       "px": [
+        586.6,
+        191.1
+       ]
+      },
+      {
+       "x": 6,
+       "y": 43.1,
+       "y_err": 2.8,
+       "px": [
+        606.5,
+        187.2
+       ]
+      },
+      {
+       "x": 7,
+       "y": 45.3,
+       "y_err": null,
+       "px": [
+        626.3,
+        184.9
+       ]
+      },
+      {
+       "x": 8,
+       "y": 47.1,
+       "y_err": null,
+       "px": [
+        646.0,
+        183.0
+       ]
+      }
+     ],
+     "note": "At 0.5 h the error-bar caps are close to the edges of the square."
+    },
+    {
+     "legend": "TIF-Gel-TOFA",
+     "label": "TIF-Gel-TOFA",
+     "style": "Filled black upward triangles connected by a solid dark line.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        487.2,
+        233.0
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 0.3,
+       "y_err": null,
+       "px": [
+        497.1,
+        232.7
+       ]
+      },
+      {
+       "x": 1,
+       "y": 0.7,
+       "y_err": null,
+       "px": [
+        507.1,
+        232.3
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 1.2,
+       "y_err": null,
+       "px": [
+        517.1,
+        231.7
+       ]
+      },
+      {
+       "x": 2,
+       "y": 1.9,
+       "y_err": null,
+       "px": [
+        527.1,
+        231.0
+       ]
+      },
+      {
+       "x": 3,
+       "y": 2.9,
+       "y_err": null,
+       "px": [
+        546.9,
+        229.9
+       ]
+      },
+      {
+       "x": 4,
+       "y": 4.1,
+       "y_err": null,
+       "px": [
+        566.9,
+        228.6
+       ]
+      },
+      {
+       "x": 5,
+       "y": 5.0,
+       "y_err": null,
+       "px": [
+        586.6,
+        227.7
+       ]
+      },
+      {
+       "x": 6,
+       "y": 6.2,
+       "y_err": null,
+       "px": [
+        606.5,
+        226.4
+       ]
+      },
+      {
+       "x": 7,
+       "y": 7.5,
+       "y_err": null,
+       "px": [
+        626.3,
+        225.0
+       ]
+      },
+      {
+       "x": 8,
+       "y": 8.6,
+       "y_err": 2.4,
+       "px": [
+        646.1,
+        223.9
+       ]
+      }
+     ],
+     "note": "The blue square covers the origin. Early black triangles merge with the horizontal axis, making their centers approximate."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Ex vivo. The labeled y-axis spans 0–100%."
+  },
+  {
+   "panel": "e",
+   "kind": "release",
+   "plot_bbox_px": [
+    262.1,
+    307.3,
+    420.0,
+    413.5
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 262.1
+     },
+     {
+      "value": 4,
+      "px": 341.1
+     },
+     {
+      "value": 8,
+      "px": 420.0
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "% cumulative drug release",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 413.5
+     },
+     {
+      "value": 8,
+      "px": 394.0
+     },
+     {
+      "value": 20,
+      "px": 376.5
+     },
+     {
+      "value": 60,
+      "px": 344.0
+     },
+     {
+      "value": 100,
+      "px": 312.0
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "TAC",
+     "label": "TAC",
+     "style": "Filled blue squares connected by a solid blue line that crosses the axis break.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        262.1,
+        413.5
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 54.5,
+       "y_err": 21.1,
+       "px": [
+        272.1,
+        348.7
+       ]
+      },
+      {
+       "x": 1,
+       "y": 77.8,
+       "y_err": 15.0,
+       "px": [
+        282.0,
+        329.9
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 83.4,
+       "y_err": 13.6,
+       "px": [
+        291.9,
+        325.4
+       ]
+      },
+      {
+       "x": 2,
+       "y": 87.5,
+       "y_err": 13.0,
+       "px": [
+        301.7,
+        322.1
+       ]
+      },
+      {
+       "x": 3,
+       "y": 91.8,
+       "y_err": 7.5,
+       "px": [
+        321.3,
+        318.6
+       ]
+      },
+      {
+       "x": 4,
+       "y": 95.8,
+       "y_err": null,
+       "px": [
+        341.1,
+        315.4
+       ]
+      },
+      {
+       "x": 5,
+       "y": 97.3,
+       "y_err": null,
+       "px": [
+        361.0,
+        314.2
+       ]
+      },
+      {
+       "x": 6,
+       "y": 98.0,
+       "y_err": null,
+       "px": [
+        380.7,
+        313.6
+       ]
+      },
+      {
+       "x": 7,
+       "y": 99.8,
+       "y_err": null,
+       "px": [
+        400.4,
+        312.2
+       ]
+      },
+      {
+       "x": 8,
+       "y": 100,
+       "y_err": null,
+       "px": [
+        420.0,
+        312.0
+       ]
+      }
+     ],
+     "note": "All blue squares after the origin are on the upper y-axis segment."
+    },
+    {
+     "legend": "TIF-Gel-TAC",
+     "label": "TIF-Gel-TAC",
+     "style": "Filled black upward triangles connected by a solid dark line.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        262.1,
+        413.5
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 0.45,
+       "y_err": null,
+       "px": [
+        272.1,
+        412.4
+       ]
+      },
+      {
+       "x": 1,
+       "y": 0.94,
+       "y_err": null,
+       "px": [
+        282.0,
+        411.2
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 1.35,
+       "y_err": null,
+       "px": [
+        291.9,
+        410.2
+       ]
+      },
+      {
+       "x": 2,
+       "y": 1.85,
+       "y_err": null,
+       "px": [
+        301.7,
+        409.0
+       ]
+      },
+      {
+       "x": 3,
+       "y": 2.58,
+       "y_err": null,
+       "px": [
+        321.3,
+        407.2
+       ]
+      },
+      {
+       "x": 4,
+       "y": 3.2,
+       "y_err": null,
+       "px": [
+        341.1,
+        405.7
+       ]
+      },
+      {
+       "x": 5,
+       "y": 3.73,
+       "y_err": null,
+       "px": [
+        361.0,
+        404.4
+       ]
+      },
+      {
+       "x": 6,
+       "y": 4.55,
+       "y_err": null,
+       "px": [
+        380.7,
+        402.4
+       ]
+      },
+      {
+       "x": 7,
+       "y": 5.54,
+       "y_err": 1.0,
+       "px": [
+        400.4,
+        400.0
+       ]
+      },
+      {
+       "x": 8,
+       "y": 5.91,
+       "y_err": null,
+       "px": [
+        420.0,
+        399.1
+       ]
+      }
+     ],
+     "note": "Black and green triangles overlap. The 7 h error estimate uses the visible upper cap. Its lower cap overlaps the green marker."
+    },
+    {
+     "legend": "TIF-Gel-TAC (lipase)",
+     "label": "TIF-Gel-TAC",
+     "style": "Filled green upward triangles connected by a solid green line, largely covered by the black series.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        262.1,
+        413.5
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 0.66,
+       "y_err": null,
+       "px": [
+        272.1,
+        411.9
+       ]
+      },
+      {
+       "x": 1,
+       "y": 1.07,
+       "y_err": null,
+       "px": [
+        282.0,
+        410.9
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 1.48,
+       "y_err": null,
+       "px": [
+        291.9,
+        409.9
+       ]
+      },
+      {
+       "x": 2,
+       "y": 1.85,
+       "y_err": null,
+       "px": [
+        301.7,
+        409.0
+       ]
+      },
+      {
+       "x": 3,
+       "y": 2.58,
+       "y_err": null,
+       "px": [
+        321.3,
+        407.2
+       ]
+      },
+      {
+       "x": 4,
+       "y": 3.08,
+       "y_err": null,
+       "px": [
+        341.1,
+        406.0
+       ]
+      },
+      {
+       "x": 5,
+       "y": 3.65,
+       "y_err": null,
+       "px": [
+        361.0,
+        404.6
+       ]
+      },
+      {
+       "x": 6,
+       "y": 4.39,
+       "y_err": null,
+       "px": [
+        380.7,
+        402.8
+       ]
+      },
+      {
+       "x": 7,
+       "y": 4.96,
+       "y_err": null,
+       "px": [
+        400.4,
+        401.4
+       ]
+      },
+      {
+       "x": 8,
+       "y": 5.58,
+       "y_err": null,
+       "px": [
+        420.0,
+        399.9
+       ]
+      }
+     ],
+     "note": "Green centers are approximate throughout. At 2 and 3 h the markers are effectively hidden, so their positions use the shared trace. Subpixel differences between the gel series are uncertain."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "In vitro. The broken y-axis has two linear segments. Use the 0 and 8 ticks for both gel series and the origin. Use the 20 and 100 ticks for the remaining free-TAC points. One pixel on the lower segment represents about 0.41 percentage points."
+  },
+  {
+   "panel": "f",
+   "kind": "release",
+   "plot_bbox_px": [
+    483.5,
+    315.7,
+    633.1,
+    415.5
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 483.5
+     },
+     {
+      "value": 4,
+      "px": 558.4
+     },
+     {
+      "value": 8,
+      "px": 633.1
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "% cumulative drug release",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 415.5
+     },
+     {
+      "value": 2,
+      "px": 397.0
+     },
+     {
+      "value": 20,
+      "px": 376.0
+     },
+     {
+      "value": 60,
+      "px": 345.8
+     },
+     {
+      "value": 100,
+      "px": 315.7
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "TAC",
+     "label": "TAC",
+     "style": "Filled blue squares connected by a solid blue line that crosses the axis break.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        483.5,
+        415.5
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 5.4,
+       "y_err": null,
+       "px": [
+        493.0,
+        387.0
+       ]
+      },
+      {
+       "x": 1,
+       "y": 11.6,
+       "y_err": null,
+       "px": [
+        502.3,
+        382.3
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 19.1,
+       "y_err": null,
+       "px": [
+        511.6,
+        376.7
+       ]
+      },
+      {
+       "x": 2,
+       "y": 24.0,
+       "y_err": null,
+       "px": [
+        521.0,
+        373.0
+       ]
+      },
+      {
+       "x": 3,
+       "y": 34.5,
+       "y_err": null,
+       "px": [
+        539.7,
+        365.1
+       ]
+      },
+      {
+       "x": 4,
+       "y": 42.0,
+       "y_err": null,
+       "px": [
+        558.4,
+        359.4
+       ]
+      },
+      {
+       "x": 5,
+       "y": 49.5,
+       "y_err": null,
+       "px": [
+        577.0,
+        353.8
+       ]
+      },
+      {
+       "x": 6,
+       "y": 55.4,
+       "y_err": null,
+       "px": [
+        596.0,
+        349.3
+       ]
+      },
+      {
+       "x": 7,
+       "y": 59.9,
+       "y_err": null,
+       "px": [
+        614.5,
+        345.9
+       ]
+      },
+      {
+       "x": 8,
+       "y": 62.7,
+       "y_err": null,
+       "px": [
+        633.0,
+        343.8
+       ]
+      }
+     ],
+     "note": "All blue squares after the origin are on the upper y-axis segment."
+    },
+    {
+     "legend": "TIF-Gel-TAC",
+     "label": "TIF-Gel-TAC",
+     "style": "Filled black upward triangles connected by a solid dark line.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        483.5,
+        415.5
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 0.15,
+       "y_err": null,
+       "px": [
+        493.0,
+        414.1
+       ]
+      },
+      {
+       "x": 1,
+       "y": 0.37,
+       "y_err": null,
+       "px": [
+        502.3,
+        412.1
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 0.57,
+       "y_err": null,
+       "px": [
+        511.6,
+        410.2
+       ]
+      },
+      {
+       "x": 2,
+       "y": 0.81,
+       "y_err": null,
+       "px": [
+        521.0,
+        408.0
+       ]
+      },
+      {
+       "x": 3,
+       "y": 1.01,
+       "y_err": null,
+       "px": [
+        539.7,
+        406.2
+       ]
+      },
+      {
+       "x": 4,
+       "y": 1.23,
+       "y_err": null,
+       "px": [
+        558.4,
+        404.1
+       ]
+      },
+      {
+       "x": 5,
+       "y": 1.46,
+       "y_err": null,
+       "px": [
+        577.0,
+        402.0
+       ]
+      },
+      {
+       "x": 6,
+       "y": 1.61,
+       "y_err": null,
+       "px": [
+        596.0,
+        400.6
+       ]
+      },
+      {
+       "x": 7,
+       "y": 1.73,
+       "y_err": null,
+       "px": [
+        614.5,
+        399.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 1.95,
+       "y_err": null,
+       "px": [
+        633.1,
+        397.5
+       ]
+      }
+     ],
+     "note": "The origin overlaps the blue square. The 0.5 h triangle partly overlaps the horizontal axis."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Ex vivo. The broken y-axis has two linear segments. Use the 0 and 2 ticks for the gel series and the origin. Use the 20 and 100 ticks for the remaining free-TAC points. No separate error-bar caps are visible."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "a",
+   "why": "Temperature-stacked SAXS spectra of TIF-Gel-TOFA show intensity versus scattering vector q."
+  },
+  {
+   "panel": "d",
+   "why": "Temperature-stacked SAXS spectra of TIF-Gel-TAC show intensity versus scattering vector q."
+  }
+ ],
+ "flags": [
+  "Panels e and f require separate linear calibrations on either side of each y-axis break.",
+  "The two gel traces in panel e overlap within approximately one pixel at most sampling times."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "41467_2023_39013_Fig2_HTML.jpg",
+  "size": [
+   679,
+   443
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

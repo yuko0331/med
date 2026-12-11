@@ -1,0 +1,936 @@
+{
+ "pmid": "41754980",
+ "pmcid": null,
+ "doi": "10.3390/pharmaceutics18020239",
+ "year": 2026,
+ "journal": "Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "In situ forming SPC/GDO/ethanol LLC liquid precursor depot for subcutaneous injection"
+ },
+ "system": "SPC and GDO (50:50 w/w) with ethanol and acidic pH modifiers (3M HCl–EtOH, CH3COOH, H2SO4–EtOH)",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": "subcutaneous (rat, Sprague-Dawley, male); intramuscular for Sandostatin LAR control"
+ },
+ "drugs": [
+  {
+   "name": "octreotide",
+   "salt_form": "acetate",
+   "loading_raw": "2.42% (w/w)",
+   "src": "Table 4"
+  },
+  {
+   "name": "octreotide",
+   "salt_form": "hydrochloride",
+   "loading_raw": null,
+   "src": "Section 2.1 text; Section 3.2 text"
+  }
+ ],
+ "comp_unit": "%, w/w",
+ "formulations": [
+  {
+   "label": "5.0% EtOH",
+   "comp": {
+    "EtOH": 5.0
+   },
+   "extra": {
+    "SPC:GDO": "50:50 (w/w)",
+    "pH": "unadjusted"
+   },
+   "drug_loaded": true,
+   "note": "Screened out due to incomplete solubilization and high viscosity",
+   "src": "Table 1; Section 3.1 text"
+  },
+  {
+   "label": "6.5% EtOH",
+   "comp": {
+    "EtOH": 6.5
+   },
+   "extra": {
+    "SPC:GDO": "50:50 (w/w)",
+    "pH": "unadjusted"
+   },
+   "drug_loaded": true,
+   "note": "Screened out due to incomplete solubilization and high viscosity",
+   "src": "Table 1; Section 3.1 text"
+  },
+  {
+   "label": "7.5% EtOH",
+   "comp": {
+    "EtOH": 7.5
+   },
+   "extra": {
+    "SPC:GDO": "50:50 (w/w)",
+    "pH": "unadjusted"
+   },
+   "drug_loaded": true,
+   "note": "Screened out due to incomplete solubilization and high viscosity",
+   "src": "Table 1; Section 3.1 text"
+  },
+  {
+   "label": "8% EtOH",
+   "comp": {
+    "EtOH": 8.0
+   },
+   "extra": {
+    "SPC:GDO": "50:50 (w/w)",
+    "pH": "unadjusted"
+   },
+   "drug_loaded": true,
+   "note": "Octreotide acetate LLC tested in rat PK ethanol screening",
+   "src": "Table 2; Section 3.1 text"
+  },
+  {
+   "label": "10% EtOH",
+   "comp": {
+    "EtOH": 10.0
+   },
+   "extra": {
+    "SPC:GDO": "50:50 (w/w)",
+    "pH": "≈8.5 (unadjusted)"
+   },
+   "drug_loaded": true,
+   "note": "Unmodified octreotide acetate LLC with 10% ethanol (pH ≈ 8.5)",
+   "src": "Table 1; Table 2; Section 3.2 text"
+  },
+  {
+   "label": "12.5% EtOH",
+   "comp": {
+    "EtOH": 12.5
+   },
+   "extra": {
+    "SPC:GDO": "50:50 (w/w)",
+    "pH": "unadjusted"
+   },
+   "drug_loaded": true,
+   "note": "Octreotide acetate LLC in ethanol concentration screening",
+   "src": "Table 1"
+  },
+  {
+   "label": "15% EtOH",
+   "comp": {
+    "EtOH": 15.0
+   },
+   "extra": {
+    "SPC:GDO": "50:50 (w/w)",
+    "pH": "unadjusted"
+   },
+   "drug_loaded": true,
+   "note": "Octreotide acetate LLC tested in rheology, gelation, and rat PK",
+   "src": "Table 1; Table 2"
+  },
+  {
+   "label": "20.0% EtOH",
+   "comp": {
+    "EtOH": 20.0
+   },
+   "extra": {
+    "SPC:GDO": "50:50 (w/w)",
+    "pH": "unadjusted"
+   },
+   "drug_loaded": true,
+   "note": "Octreotide acetate LLC in ethanol concentration screening",
+   "src": "Table 1"
+  },
+  {
+   "label": "Octreotide hydrochloride LLC",
+   "comp": {
+    "EtOH": 10.0
+   },
+   "extra": {
+    "SPC:GDO": "50:50 (w/w)",
+    "octreotide hydrochloride": "same excipient ratios as octreotide acetate LLC",
+    "pH": "≈5.1 (unadjusted)"
+   },
+   "drug_loaded": true,
+   "note": "Comparator LLC using octreotide hydrochloride salt (pH 5.1)",
+   "src": "Section 3.2 text; Section 3.5 text; Table 5"
+  },
+  {
+   "label": "CH3COOH",
+   "comp": {},
+   "extra": {
+    "SPC:GDO": "50:50 (w/w)",
+    "pH modifier": "CH3COOH (adjusted to pH 5.1)"
+   },
+   "drug_loaded": true,
+   "note": "Octreotide acetate LLC adjusted to pH 5.1 with CH3COOH; screened out",
+   "src": "Section 3.3 text; Table 3"
+  },
+  {
+   "label": "H2SO4-EtOH",
+   "comp": {},
+   "extra": {
+    "SPC:GDO": "50:50 (w/w)",
+    "pH modifier": "H2SO4-EtOH (adjusted to pH 5.1)"
+   },
+   "drug_loaded": true,
+   "note": "Octreotide acetate LLC adjusted to pH 5.1 with H2SO4-EtOH; screened out",
+   "src": "Section 3.3 text; Table 3"
+  },
+  {
+   "label": "Blank LLC",
+   "comp": {},
+   "extra": {
+    "SPC:GDO": "50:50 (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free LLC vehicle control in rat skin irritation study",
+   "src": "Section 2.2.3 text; Table 3"
+  },
+  {
+   "label": "pH 5.1",
+   "comp": {
+    "SPC": 43.8,
+    "GDO": 43.8,
+    "EtOH": 7.7,
+    "3M HCl-EtOH": 2.37,
+    "Octreotide Acetate": 2.42
+   },
+   "extra": {
+    "pH": "5.1"
+   },
+   "drug_loaded": true,
+   "note": "Adjusted to pH 5.1 with 3M HCl-EtOH (3M HCL-EtOH group in Table 3)",
+   "src": "Table 4; Section 3.3 text"
+  },
+  {
+   "label": "pH 5.4",
+   "comp": {
+    "SPC": 43.8,
+    "GDO": 43.8,
+    "EtOH": 7.7,
+    "3M HCl-EtOH": 2.31,
+    "Octreotide Acetate": 2.42
+   },
+   "extra": {
+    "pH": "5.4"
+   },
+   "drug_loaded": true,
+   "note": "Adjusted to pH 5.4 with 3M HCl-EtOH",
+   "src": "Table 4"
+  },
+  {
+   "label": "pH 5.7",
+   "comp": {
+    "SPC": 43.8,
+    "GDO": 43.8,
+    "EtOH": 7.7,
+    "3M HCl-EtOH": 2.16,
+    "Octreotide Acetate": 2.42
+   },
+   "extra": {
+    "pH": "5.7"
+   },
+   "drug_loaded": true,
+   "note": "Optimized octreotide acetate LLC formulation",
+   "src": "Table 4; Section 3.5 text; Section 3.7 text"
+  },
+  {
+   "label": "pH 6.0",
+   "comp": {
+    "SPC": 43.8,
+    "GDO": 43.8,
+    "EtOH": 7.7,
+    "3M HCl-EtOH": 2.07,
+    "Octreotide Acetate": 2.42
+   },
+   "extra": {
+    "pH": "6.0"
+   },
+   "drug_loaded": true,
+   "note": "Adjusted to pH 6.0 with 3M HCl-EtOH",
+   "src": "Table 4"
+  }
+ ],
+ "phase": [
+  {
+   "label": "pH 5.7",
+   "state": "freshly prepared formulation (hydration not stated)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.7 text; Fig 7G"
+  },
+  {
+   "label": "pH 5.7",
+   "state": "after storage at 4 °C for 12 months (hydration not stated)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.7 text; Fig 7H"
+  },
+  {
+   "label": "pH 5.7",
+   "state": "freshly prepared formulation (hydration not stated)",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2.5 text; Section 3.7 text; Fig 7A"
+  },
+  {
+   "label": "pH 5.7",
+   "state": "after storage at 4 °C for 12 months (hydration not stated)",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2.5 text; Section 3.7 text; Fig 7B"
+  },
+  {
+   "label": "pH 5.7",
+   "state": "freshly prepared formulation (hydration not stated)",
+   "temp_raw": "-180 °C (cryo)",
+   "with_drug": true,
+   "phase": "H2+Q2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Cryo-TEM",
+   "src": "Section 2.2.5 text; Section 3.7 text; Fig 7C–D"
+  },
+  {
+   "label": "pH 5.7",
+   "state": "after storage at 4 °C for 12 months (hydration not stated)",
+   "temp_raw": "-180 °C (cryo)",
+   "with_drug": true,
+   "phase": "H2+Q2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Cryo-TEM",
+   "src": "Section 2.2.5 text; Section 3.7 text; Fig 7E–F"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "5.0% EtOH",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 1475,
+   "sd": 68,
+   "unit": "mPa·s",
+   "cond": "25 ± 0.5 °C, cone-plate geometry, steady shear",
+   "src": "Table 1; Section 2.2.2 text"
+  },
+  {
+   "label": "6.5% EtOH",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 972,
+   "sd": 54,
+   "unit": "mPa·s",
+   "cond": "25 ± 0.5 °C, cone-plate geometry, steady shear",
+   "src": "Table 1; Section 2.2.2 text"
+  },
+  {
+   "label": "7.5% EtOH",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 859,
+   "sd": 47,
+   "unit": "mPa·s",
+   "cond": "25 ± 0.5 °C, cone-plate geometry, steady shear",
+   "src": "Table 1; Section 2.2.2 text"
+  },
+  {
+   "label": "10% EtOH",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 392,
+   "sd": 20,
+   "unit": "mPa·s",
+   "cond": "25 ± 0.5 °C, cone-plate geometry, steady shear",
+   "src": "Table 1; Section 2.2.2 text"
+  },
+  {
+   "label": "12.5% EtOH",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 316,
+   "sd": 18,
+   "unit": "mPa·s",
+   "cond": "25 ± 0.5 °C, cone-plate geometry, steady shear",
+   "src": "Table 1; Section 2.2.2 text"
+  },
+  {
+   "label": "15% EtOH",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 212,
+   "sd": 15,
+   "unit": "mPa·s",
+   "cond": "25 ± 0.5 °C, cone-plate geometry, steady shear",
+   "src": "Table 1; Section 2.2.2 text"
+  },
+  {
+   "label": "20.0% EtOH",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 79,
+   "sd": 8,
+   "unit": "mPa·s",
+   "cond": "25 ± 0.5 °C, cone-plate geometry, steady shear",
+   "src": "Table 1; Section 2.2.2 text"
+  },
+  {
+   "label": "5.0% EtOH",
+   "sample": "gel",
+   "test": "gelation_time",
+   "value": 0.3,
+   "sd": 0.1,
+   "unit": "h",
+   "cond": "0.1 g precursor injected into 1× PBS (pH 7.4) at 37 ± 0.5 °C",
+   "src": "Table 1; Section 2.2.2 text"
+  },
+  {
+   "label": "10% EtOH",
+   "sample": "gel",
+   "test": "gelation_time",
+   "value": 10.0,
+   "sd": 0.5,
+   "unit": "h",
+   "cond": "0.1 g precursor injected into 1× PBS (pH 7.4) at 37 ± 0.5 °C",
+   "src": "Table 1; Section 2.2.2 text"
+  },
+  {
+   "label": "15% EtOH",
+   "sample": "gel",
+   "test": "gelation_time",
+   "value": 5.0,
+   "sd": 0.4,
+   "unit": "h",
+   "cond": "0.1 g precursor injected into 1× PBS (pH 7.4) at 37 ± 0.5 °C",
+   "src": "Table 1; Section 2.2.2 text"
+  }
+ ],
+ "release": [],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "8% EtOH",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 180–250 g)",
+   "route": "subcutaneous",
+   "dose_raw": "20 mg/kg",
+   "sampling_raw": "predose, 1.92, 4.08, 6.00, 24.00, 96.00, 168.00, 336.00, 384.00, 504.00, 576.00, 672.00 h",
+   "metrics": [
+    {
+     "name": "t1/2",
+     "value": 132.7,
+     "sd": 33.2,
+     "unit": "h"
+    },
+    {
+     "name": "Tmax",
+     "value": 0.81,
+     "sd": 0.38,
+     "unit": "h"
+    },
+    {
+     "name": "Cmax",
+     "value": 137.3,
+     "sd": 29.0,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "AUC0–t",
+     "value": 13877,
+     "sd": 1805,
+     "unit": "h·ng/mL"
+    }
+   ],
+   "note": "PK Study 1: ethanol content screening (n = 5)",
+   "src": "Table 2; Section 2.2.3 text"
+  },
+  {
+   "label": "10% EtOH",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 180–250 g)",
+   "route": "subcutaneous",
+   "dose_raw": "20 mg/kg",
+   "sampling_raw": "predose, 1.92, 4.08, 6.00, 24.00, 96.00, 168.00, 336.00, 384.00, 504.00, 576.00, 672.00 h",
+   "metrics": [
+    {
+     "name": "t1/2",
+     "value": 153.2,
+     "sd": 61.6,
+     "unit": "h"
+    },
+    {
+     "name": "Tmax",
+     "value": 0.81,
+     "sd": 0.38,
+     "unit": "h"
+    },
+    {
+     "name": "Cmax",
+     "value": 139.8,
+     "sd": 8.0,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "AUC0–t",
+     "value": 13217,
+     "sd": 2423,
+     "unit": "h·ng/mL"
+    }
+   ],
+   "note": "PK Study 1: ethanol content screening (n = 5)",
+   "src": "Table 2; Section 2.2.3 text"
+  },
+  {
+   "label": "15% EtOH",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 180–250 g)",
+   "route": "subcutaneous",
+   "dose_raw": "20 mg/kg",
+   "sampling_raw": "predose, 1.92, 4.08, 6.00, 24.00, 96.00, 168.00, 336.00, 384.00, 504.00, 576.00, 672.00 h",
+   "metrics": [
+    {
+     "name": "t1/2",
+     "value": 100.8,
+     "sd": 29.8,
+     "unit": "h"
+    },
+    {
+     "name": "Tmax",
+     "value": 1.03,
+     "sd": 0.13,
+     "unit": "h"
+    },
+    {
+     "name": "Cmax",
+     "value": 216.0,
+     "sd": 32.9,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "AUC0–t",
+     "value": 12851,
+     "sd": 2431,
+     "unit": "h·ng/mL"
+    }
+   ],
+   "note": "PK Study 1: ethanol content screening (n = 5)",
+   "src": "Table 2; Section 2.2.3 text"
+  },
+  {
+   "label": "Sandostatin®",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 180–250 g)",
+   "route": "subcutaneous",
+   "dose_raw": "0.2 mg/kg",
+   "sampling_raw": "predose, 0.08, 0.17, 0.33, 0.50, 1.00, 2.00, 4.00, 6.00, 24.00 h",
+   "metrics": [
+    {
+     "name": "t1/2",
+     "value": 1.7,
+     "sd": 1.9,
+     "unit": "h"
+    },
+    {
+     "name": "Tmax",
+     "value": 0.42,
+     "sd": 0.1,
+     "unit": "h"
+    },
+    {
+     "name": "Cmax",
+     "value": 181.8,
+     "sd": 13.0,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "AUC0–t",
+     "value": 327,
+     "sd": 26,
+     "unit": "h·ng/mL"
+    }
+   ],
+   "note": "PK Study 1: marketed short-acting octreotide injection control (n = 5)",
+   "src": "Table 2; Section 2.2.3 text"
+  },
+  {
+   "label": "pH 5.7",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 180–250 g)",
+   "route": "subcutaneous",
+   "dose_raw": "20 mg/kg",
+   "sampling_raw": "predose, 1.92, 4.08, 6.00, 24.00, 96.00, 168.00, 336.00, 384.00, 504.00, 576.00, 672.00 h",
+   "metrics": [
+    {
+     "name": "t1/2",
+     "value": 123.8,
+     "sd": 14.9,
+     "unit": "h"
+    },
+    {
+     "name": "Tmax",
+     "value": 1.0,
+     "sd": 0.26,
+     "unit": "h"
+    },
+    {
+     "name": "Cmax",
+     "value": 167.0,
+     "sd": 24.5,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "AUC0–t",
+     "value": 14036.83,
+     "sd": 1123.0,
+     "unit": "h·ng/mL"
+    },
+    {
+     "name": "AUC0–∞",
+     "value": 14270.61,
+     "sd": 1141.65,
+     "unit": "h·ng/mL"
+    },
+    {
+     "name": "%AUC0–24h",
+     "value": 12.29,
+     "sd": 3.08,
+     "unit": "%"
+    }
+   ],
+   "note": "PK Study 2: labeled 'Octreotide acetate LLC' in Table 5 (n = 5)",
+   "src": "Table 5; Section 2.2.3 text; Section 3.5 text"
+  },
+  {
+   "label": "Octreotide hydrochloride LLC",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 180–250 g)",
+   "route": "subcutaneous",
+   "dose_raw": "20 mg/kg",
+   "sampling_raw": "predose, 1.92, 4.08, 6.00, 24.00, 96.00, 168.00, 336.00, 384.00, 504.00, 576.00, 672.00 h",
+   "metrics": [
+    {
+     "name": "t1/2",
+     "value": 146.0,
+     "sd": 19.6,
+     "unit": "h"
+    },
+    {
+     "name": "Tmax",
+     "value": 1.0,
+     "sd": 0.29,
+     "unit": "h"
+    },
+    {
+     "name": "Cmax",
+     "value": 131.07,
+     "sd": 19.7,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "AUC0–t",
+     "value": 13502.16,
+     "sd": 1215.2,
+     "unit": "h·ng/mL"
+    },
+    {
+     "name": "AUC0–∞",
+     "value": 14230.33,
+     "sd": 1278.4,
+     "unit": "h·ng/mL"
+    },
+    {
+     "name": "%AUC0–24h",
+     "value": 7.48,
+     "sd": 2.22,
+     "unit": "%"
+    }
+   ],
+   "note": "PK Study 2: octreotide hydrochloride LLC comparator (pH 5.1, n = 5)",
+   "src": "Table 5; Section 2.2.3 text; Section 3.5 text"
+  },
+  {
+   "label": "pH 5.7",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 180–250 g)",
+   "route": "subcutaneous",
+   "dose_raw": "20 mg/kg",
+   "sampling_raw": "0.25, 1.00, 2.00, 4.00, 6.00, 24.00, 96.00, 168.00, 336.00, 384.00, 504.00, 576.00, 672.00 h",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 136.3,
+     "sd": 1.23,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 1.0,
+     "sd": 0.0,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 190.12,
+     "sd": 14.64,
+     "unit": "h"
+    },
+    {
+     "name": "AUC0–t",
+     "value": 12934.24,
+     "sd": 311.71,
+     "unit": "h·ng/mL"
+    }
+   ],
+   "note": "PK Study 3: labeled 'Octreotide acetate LLC formulation' in Table 6 (n = 5)",
+   "src": "Table 6; Section 2.2.3 text"
+  },
+  {
+   "label": "Sandostatin® LAR",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 180–250 g)",
+   "route": "intramuscular",
+   "dose_raw": "20 mg/kg",
+   "sampling_raw": "0.25, 1.00, 2.00, 4.00, 6.00, 24.00, 96.00, 168.00, 336.00, 384.00, 504.00, 576.00, 672.00 h",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 12.23,
+     "sd": 0.95,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 0.25,
+     "sd": 0.0,
+     "unit": "h"
+    },
+    {
+     "name": "AUC0–t",
+     "value": 2544.19,
+     "sd": 224.1,
+     "unit": "h·ng/mL"
+    }
+   ],
+   "note": "PK Study 3: marketed microsphere control; t1/2 reported as N/A (n = 5)",
+   "src": "Table 6; Section 2.2.3 text"
+  },
+  {
+   "label": "Sandostatin®",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 180–250 g)",
+   "route": "subcutaneous",
+   "dose_raw": "0.2 mg/kg",
+   "sampling_raw": "0.08, 0.17, 0.33, 0.50, 1.00, 2.00, 4.00, 6.00, 24.00 h",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 145.27,
+     "sd": 2.76,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 0.33,
+     "sd": 0.0,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 12.28,
+     "sd": 9.11,
+     "unit": "h"
+    },
+    {
+     "name": "AUC0–t",
+     "value": 226.48,
+     "sd": 13.89,
+     "unit": "h·ng/mL"
+    }
+   ],
+   "note": "PK Study 3: marketed short-acting octreotide injection control (n = 5)",
+   "src": "Table 6; Section 2.2.3 text"
+  },
+  {
+   "label": "CH3COOH",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 180–250 g)",
+   "route": "subcutaneous",
+   "dose_raw": "20 mg/kg",
+   "sampling_raw": "observed daily for 14 days; scored on days 3, 7, and 10",
+   "metrics": [
+    {
+     "name": "irritation_score_day3",
+     "value": 4.0,
+     "sd": 1.1,
+     "unit": "Draize score"
+    },
+    {
+     "name": "irritation_score_day7",
+     "value": 1.8,
+     "sd": 0.7,
+     "unit": "Draize score"
+    },
+    {
+     "name": "irritation_score_day10",
+     "value": 0.1,
+     "sd": 0.4,
+     "unit": "Draize score"
+    }
+   ],
+   "note": "Local skin irritation study (n = 8)",
+   "src": "Table 3; Section 2.2.3 text"
+  },
+  {
+   "label": "pH 5.1",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 180–250 g)",
+   "route": "subcutaneous",
+   "dose_raw": "20 mg/kg",
+   "sampling_raw": "observed daily for 14 days; scored on days 3, 7, and 10",
+   "metrics": [
+    {
+     "name": "irritation_score_day3",
+     "value": 0.6,
+     "sd": 0.5,
+     "unit": "Draize score"
+    },
+    {
+     "name": "irritation_score_day7",
+     "value": 0.3,
+     "sd": 0.5,
+     "unit": "Draize score"
+    },
+    {
+     "name": "irritation_score_day10",
+     "value": 0,
+     "sd": null,
+     "unit": "Draize score"
+    }
+   ],
+   "note": "Local skin irritation study; labeled '3M HCL-EtOH' in Table 3 (n = 8)",
+   "src": "Table 3; Section 2.2.3 text"
+  },
+  {
+   "label": "H2SO4-EtOH",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 180–250 g)",
+   "route": "subcutaneous",
+   "dose_raw": "20 mg/kg",
+   "sampling_raw": "observed daily for 14 days; scored on days 3, 7, and 10",
+   "metrics": [
+    {
+     "name": "irritation_score_day3",
+     "value": 2.9,
+     "sd": 0.8,
+     "unit": "Draize score"
+    },
+    {
+     "name": "irritation_score_day7",
+     "value": 0.5,
+     "sd": 0.5,
+     "unit": "Draize score"
+    },
+    {
+     "name": "irritation_score_day10",
+     "value": 0,
+     "sd": null,
+     "unit": "Draize score"
+    }
+   ],
+   "note": "Local skin irritation study (n = 8)",
+   "src": "Table 3; Section 2.2.3 text"
+  },
+  {
+   "label": "Blank LLC",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 180–250 g)",
+   "route": "subcutaneous",
+   "dose_raw": "20 mg/kg",
+   "sampling_raw": "observed daily for 14 days; scored on days 3, 7, and 10",
+   "metrics": [
+    {
+     "name": "irritation_score_day3",
+     "value": 0.8,
+     "sd": 0.5,
+     "unit": "Draize score"
+    },
+    {
+     "name": "irritation_score_day7",
+     "value": 0.5,
+     "sd": 0.5,
+     "unit": "Draize score"
+    },
+    {
+     "name": "irritation_score_day10",
+     "value": 0.1,
+     "sd": 0.4,
+     "unit": "Draize score"
+    }
+   ],
+   "note": "Local skin irritation study; drug-free LLC group (n = 8)",
+   "src": "Table 3; Section 2.2.3 text"
+  },
+  {
+   "label": "Negative control",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 180–250 g)",
+   "route": "subcutaneous",
+   "dose_raw": "20 mg/kg",
+   "sampling_raw": "observed daily for 14 days; scored on days 3, 7, and 10",
+   "metrics": [
+    {
+     "name": "irritation_score_day3",
+     "value": 0.3,
+     "sd": 0.5,
+     "unit": "Draize score"
+    },
+    {
+     "name": "irritation_score_day7",
+     "value": 0.1,
+     "sd": 0.4,
+     "unit": "Draize score"
+    },
+    {
+     "name": "irritation_score_day10",
+     "value": 0.1,
+     "sd": 0.4,
+     "unit": "Draize score"
+    }
+   ],
+   "note": "Local skin irritation study; unspecified negative control (n = 8)",
+   "src": "Table 3; Section 2.2.3 text"
+  }
+ ],
+ "digitize": [
+  "Fig 1: plasma concentration-time profiles of 4 groups (8%, 10%, 15% EtOH LLCs and Sandostatin) in rats over 672 h",
+  "Fig 8: plasma concentration-time profiles of 3 groups (optimized octreotide acetate LLC, Sandostatin LAR, Sandostatin) in rats over 672 h"
+ ],
+ "flags": [
+  "No in vitro drug release study was reported; release was evaluated solely via rat pharmacokinetics.",
+  "Label 'pH 5.7' (Table 4) corresponds to 'Octreotide acetate LLC' (Table 5) and 'Octreotide acetate LLC formulation' (Table 6).",
+  "Label 'pH 5.1' (Table 4) corresponds to '3M HCL-EtOH' adjusted to pH 5.1 in Section 3.3 and Table 3.",
+  "Section 2.2.5/3.7 did not state whether PLM, Cryo-TEM, and SAXS samples were hydrated before characterization.",
+  "SAXS reported peak positions q = 1.3708, 2.3422, 2.7147 nm^-1 (H2, 1:sqrt(3):2) without calculating d-spacing or lattice parameter.",
+  "Cryo-TEM suggested coexisting Q2 and H2 domains in pH 5.7 LLC, whereas SAXS showed only H2 Bragg peaks.",
+  "Tables 1–3 and 5 omit complete wt% compositions; only Table 4 reports full component wt% (summing to 99.79–100.09%).",
+  "Section 3.4/Fig 4 also screened 3M HCl-EtOH formulations at pH 4.0, 4.5, 5.0, 6.5, and 7.0 for stability without tabulated compositions."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

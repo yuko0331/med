@@ -1,0 +1,606 @@
+{
+ "task_id": "JE6NL5WV_fig6",
+ "image_size": [
+  1791,
+  857
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    201,
+    201,
+    880,
+    745
+   ],
+   "x_axis": {
+    "title": "Time (days)",
+    "unit": "d",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 219
+     },
+     {
+      "value": 1,
+      "px": 312
+     },
+     {
+      "value": 2,
+      "px": 406
+     },
+     {
+      "value": 3,
+      "px": 499
+     },
+     {
+      "value": 4,
+      "px": 592
+     },
+     {
+      "value": 5,
+      "px": 685
+     },
+     {
+      "value": 6,
+      "px": 778
+     },
+     {
+      "value": 7,
+      "px": 871
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 720
+     },
+     {
+      "value": 10,
+      "px": 633
+     },
+     {
+      "value": 20,
+      "px": 547
+     },
+     {
+      "value": 30,
+      "px": 460
+     },
+     {
+      "value": 40,
+      "px": 374
+     },
+     {
+      "value": 50,
+      "px": 287
+     },
+     {
+      "value": 60,
+      "px": 201
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "0 %",
+     "label": null,
+     "style": "filled dark slate-blue circles, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        219,
+        720
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 4.08,
+       "y_err": 0.17,
+       "px": [
+        243,
+        684
+       ]
+      },
+      {
+       "x": 1,
+       "y": 16.84,
+       "y_err": 0.61,
+       "px": [
+        312,
+        574
+       ]
+      },
+      {
+       "x": 2,
+       "y": 27.76,
+       "y_err": 1.07,
+       "px": [
+        406,
+        479
+       ]
+      },
+      {
+       "x": 3,
+       "y": 34.46,
+       "y_err": 0.81,
+       "px": [
+        499,
+        421
+       ]
+      },
+      {
+       "x": 4,
+       "y": 40.27,
+       "y_err": 1.4,
+       "px": [
+        592,
+        371
+       ]
+      },
+      {
+       "x": 5,
+       "y": 48.83,
+       "y_err": 1.6,
+       "px": [
+        685,
+        297
+       ]
+      },
+      {
+       "x": 7,
+       "y": 50.86,
+       "y_err": 0.95,
+       "px": [
+        871,
+        280
+       ]
+      }
+     ],
+     "note": "Drawn on top of overlapping markers at x=0, 0.25, 1, and 7 d; label left null because the context does not specify which of F7 and F8 is 0 % vs 10 % TA."
+    },
+    {
+     "legend": "2 %",
+     "label": "PC60_TA2",
+     "style": "filled dark teal circles, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        219,
+        720
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 8.51,
+       "y_err": 0.15,
+       "px": [
+        243,
+        646
+       ]
+      },
+      {
+       "x": 1,
+       "y": 17.4,
+       "y_err": 0.81,
+       "px": [
+        312,
+        569
+       ]
+      },
+      {
+       "x": 2,
+       "y": 24.16,
+       "y_err": 1.45,
+       "px": [
+        406,
+        510
+       ]
+      },
+      {
+       "x": 3,
+       "y": 28.4,
+       "y_err": 2.0,
+       "px": [
+        499,
+        474
+       ]
+      },
+      {
+       "x": 4,
+       "y": 32.16,
+       "y_err": 2.51,
+       "px": [
+        592,
+        441
+       ]
+      },
+      {
+       "x": 5,
+       "y": 37.47,
+       "y_err": 3.54,
+       "px": [
+        685,
+        395
+       ]
+      },
+      {
+       "x": 7,
+       "y": 41.25,
+       "y_err": 3.06,
+       "px": [
+        871,
+        363
+       ]
+      }
+     ],
+     "note": "Marker hidden behind 0 % at x=0 d and partially occluded by 4 % at x=0.25 and 2 d, by 0 % at x=1 d, and by 6 % at x=4 d; positions and error bars read from visible circle rims, connecting lines, and symmetric error-bar caps."
+    },
+    {
+     "legend": "4 %",
+     "label": "PC60_TA4",
+     "style": "filled black circles, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        219,
+        720
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 8.03,
+       "y_err": 0.5,
+       "px": [
+        243,
+        650
+       ]
+      },
+      {
+       "x": 1,
+       "y": 16.61,
+       "y_err": 0.97,
+       "px": [
+        312,
+        576
+       ]
+      },
+      {
+       "x": 2,
+       "y": 25.3,
+       "y_err": 1.53,
+       "px": [
+        406,
+        501
+       ]
+      },
+      {
+       "x": 3,
+       "y": 31.9,
+       "y_err": 1.73,
+       "px": [
+        499,
+        444
+       ]
+      },
+      {
+       "x": 4,
+       "y": 37.86,
+       "y_err": 2.31,
+       "px": [
+        592,
+        392
+       ]
+      },
+      {
+       "x": 5,
+       "y": 46.48,
+       "y_err": 3.47,
+       "px": [
+        685,
+        317
+       ]
+      },
+      {
+       "x": 7,
+       "y": 51.35,
+       "y_err": 5.31,
+       "px": [
+        871,
+        275
+       ]
+      }
+     ],
+     "note": "Marker hidden behind 0 % at x=0 d and partially occluded behind 0 % at x=1 d and x=7 d; positions and error bars read from visible rims, connecting lines, and symmetric error-bar caps."
+    },
+    {
+     "legend": "6 %",
+     "label": "PC60_TA6",
+     "style": "filled grey circles, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        219,
+        720
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 6.71,
+       "y_err": 0.17,
+       "px": [
+        243,
+        661
+       ]
+      },
+      {
+       "x": 1,
+       "y": 14.39,
+       "y_err": 0.66,
+       "px": [
+        312,
+        595
+       ]
+      },
+      {
+       "x": 2,
+       "y": 21.47,
+       "y_err": 0.78,
+       "px": [
+        406,
+        534
+       ]
+      },
+      {
+       "x": 3,
+       "y": 26.71,
+       "y_err": 1.31,
+       "px": [
+        499,
+        488
+       ]
+      },
+      {
+       "x": 4,
+       "y": 31.75,
+       "y_err": 1.5,
+       "px": [
+        592,
+        445
+       ]
+      },
+      {
+       "x": 5,
+       "y": 35.64,
+       "y_err": 1.52,
+       "px": [
+        685,
+        411
+       ]
+      },
+      {
+       "x": 7,
+       "y": 38.65,
+       "y_err": 1.85,
+       "px": [
+        871,
+        385
+       ]
+      }
+     ],
+     "note": "Marker hidden behind 0 % at x=0 d and overlaps 2 % at x=4 d (drawn in front of 2 %)."
+    },
+    {
+     "legend": "8 %",
+     "label": "PC60_TA8",
+     "style": "filled medium-blue circles, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        219,
+        720
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 4.19,
+       "y_err": 0.94,
+       "px": [
+        243,
+        683
+       ]
+      },
+      {
+       "x": 1,
+       "y": 6.53,
+       "y_err": 1.5,
+       "px": [
+        312,
+        663
+       ]
+      },
+      {
+       "x": 2,
+       "y": 8.95,
+       "y_err": 1.5,
+       "px": [
+        406,
+        642
+       ]
+      },
+      {
+       "x": 3,
+       "y": 10.51,
+       "y_err": 2.1,
+       "px": [
+        499,
+        628
+       ]
+      },
+      {
+       "x": 4,
+       "y": 11.9,
+       "y_err": 2.02,
+       "px": [
+        592,
+        616
+       ]
+      },
+      {
+       "x": 5,
+       "y": 13.09,
+       "y_err": 1.65,
+       "px": [
+        685,
+        606
+       ]
+      },
+      {
+       "x": 7,
+       "y": 14.91,
+       "y_err": 0.97,
+       "px": [
+        871,
+        590
+       ]
+      }
+     ],
+     "note": "Marker hidden behind 0 % at x=0 d and mostly occluded behind 0 % at x=0.25 d (top-left blue edge, symmetric error bars, and connecting line to x=1 d are visible)."
+    },
+    {
+     "legend": "10 %",
+     "label": null,
+     "style": "filled orange circles, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        219,
+        720
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 0.34,
+       "y_err": 0.12,
+       "px": [
+        243,
+        716
+       ]
+      },
+      {
+       "x": 1,
+       "y": 1.56,
+       "y_err": 0.35,
+       "px": [
+        312,
+        706
+       ]
+      },
+      {
+       "x": 2,
+       "y": 2.79,
+       "y_err": 0.81,
+       "px": [
+        406,
+        695
+       ]
+      },
+      {
+       "x": 3,
+       "y": 3.78,
+       "y_err": 0.92,
+       "px": [
+        499,
+        687
+       ]
+      },
+      {
+       "x": 4,
+       "y": 4.67,
+       "y_err": 0.98,
+       "px": [
+        592,
+        679
+       ]
+      },
+      {
+       "x": 5,
+       "y": 5.72,
+       "y_err": 0.89,
+       "px": [
+        685,
+        670
+       ]
+      },
+      {
+       "x": 7,
+       "y": 6.51,
+       "y_err": 0.91,
+       "px": [
+        871,
+        663
+       ]
+      }
+     ],
+     "note": "Marker hidden behind 0 % at x=0 d; label left null because the context does not specify which of F7 and F8 is 0 % vs 10 % TA."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Plotted timepoints are 0, 0.25 (6 h), 1, 2, 3, 4, 5, and 7 days (the 1 h sampling time mentioned in the text is not plotted). Several markers overlap (at x=0, 0.25, 1, 2, 4, and 7 d), but all marker centres and symmetric error bars are determined accurately from visible edges, connecting lines, and error-bar caps."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "B",
+   "why": "Dual-y-axis plot of water uptake capacity (%) and single-timepoint (6 h) release (%) versus tocopherol acetate and sorbitan monooleate concentration (not release versus time, a phase diagram, or a structural phase quantity)"
+  }
+ ],
+ "flags": [
+  "Series '0 %' and '10 %' in Panel A correspond to 'F7' and 'F8' in the context formulation list, but which code corresponds to 0 % vs 10 % TA is not stated in the provided caption or text summary, so their labels are set to null.",
+  "Text extraction mentions sampling at 1 h, 6 h, 24 h, and days 2, 3, 4, 5, and 7, whereas Panel A plots t = 0, 0.25 (6 h), 1, 2, 3, 4, 5, and 7 days without a 1 h point."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "JE6NL5WV_fig6.png",
+  "size": [
+   1791,
+   857
+  ],
+  "scale": 1,
+  "step": 200,
+  "minor": 40,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

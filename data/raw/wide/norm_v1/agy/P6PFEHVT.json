@@ -1,0 +1,835 @@
+{
+ "study_id": "P6PFEHVT",
+ "formulations": [
+  {
+   "label": "QII GMO glucose",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "¹⁴C-glucose",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed cubic phase matrix prepared from 75% (w/w) GMO (Myverol 18–99 K) and 25% (w/w) aqueous drug solution (15.0 mg/mL ¹⁴C-glucose in PBS, pH 7.4 with 3 mM NaN₃). Assumed density of 1.00 g/mL for the dilute PBS drug solution (1.50 wt% drug and 98.50 wt% PBS in the aqueous phase, scaled by 0.25)."
+  },
+  {
+   "label": "QII PHYT glucose",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "¹⁴C-glucose",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed cubic phase matrix prepared from 75% (w/w) phytantriol and 25% (w/w) aqueous drug solution (15.0 mg/mL ¹⁴C-glucose in PBS, pH 7.4 with 3 mM NaN₃). Assumed density of 1.00 g/mL for the dilute PBS drug solution."
+  },
+  {
+   "label": "HII PHYT+VitEA glucose",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 71.25,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "vitamin E acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.75,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "aqueous drug solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "¹⁴C-glucose",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed reversed hexagonal phase matrix prepared from 75% (w/w) lipid blend (95% w/w phytantriol and 5% w/w vitamin E acetate) and 25% (w/w) aqueous drug solution (15.0 mg/mL ¹⁴C-glucose in PBS, pH 7.4 with 3 mM NaN₃). Assumed density of 1.00 g/mL for the dilute PBS drug solution."
+  },
+  {
+   "label": "QII GMO Allura Red",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Allura Red AC",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed cubic phase matrix prepared from 75% (w/w) GMO (Myverol 18–99 K) and 25% (w/w) aqueous drug solution (15.0 mg/mL Allura Red AC disodium salt in PBS, pH 7.4 with 3 mM NaN₃). Assumed density of 1.00 g/mL for the dilute PBS drug solution."
+  },
+  {
+   "label": "QII PHYT Allura Red",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Allura Red AC",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed cubic phase matrix prepared from 75% (w/w) phytantriol and 25% (w/w) aqueous drug solution (15.0 mg/mL Allura Red AC disodium salt in PBS, pH 7.4 with 3 mM NaN₃). Assumed density of 1.00 g/mL for the dilute PBS drug solution."
+  },
+  {
+   "label": "HII PHYT+VitEA Allura Red",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 71.25,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "vitamin E acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.75,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "aqueous drug solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Allura Red AC",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed reversed hexagonal phase matrix prepared from 75% (w/w) lipid blend (95% w/w phytantriol and 5% w/w vitamin E acetate) and 25% (w/w) aqueous drug solution (15.0 mg/mL Allura Red AC disodium salt in PBS, pH 7.4 with 3 mM NaN₃). Assumed density of 1.00 g/mL for the dilute PBS drug solution."
+  },
+  {
+   "label": "QII GMO FD-4",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 4 (FD-4)",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed cubic phase matrix prepared from 75% (w/w) GMO (Myverol 18–99 K) and 25% (w/w) aqueous drug solution (15.0 mg/mL FD-4 in PBS, pH 7.4 with 3 mM NaN₃). Assumed density of 1.00 g/mL for the dilute PBS drug solution."
+  },
+  {
+   "label": "QII PHYT FD-4",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 4 (FD-4)",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed cubic phase matrix prepared from 75% (w/w) phytantriol and 25% (w/w) aqueous drug solution (15.0 mg/mL FD-4 in PBS, pH 7.4 with 3 mM NaN₃). Assumed density of 1.00 g/mL for the dilute PBS drug solution."
+  },
+  {
+   "label": "HII PHYT+VitEA FD-4",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 71.25,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "vitamin E acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.75,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "aqueous drug solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 4 (FD-4)",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed reversed hexagonal phase matrix prepared from 75% (w/w) lipid blend (95% w/w phytantriol and 5% w/w vitamin E acetate) and 25% (w/w) aqueous drug solution (15.0 mg/mL FD-4 in PBS, pH 7.4 with 3 mM NaN₃). Assumed density of 1.00 g/mL for the dilute PBS drug solution."
+  },
+  {
+   "label": "QII GMO FD-20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 20 (FD-20)",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed cubic phase matrix prepared from 75% (w/w) GMO (Myverol 18–99 K) and 25% (w/w) aqueous drug solution (15.0 mg/mL FD-20 in PBS, pH 7.4 with 3 mM NaN₃). Assumed density of 1.00 g/mL for the dilute PBS drug solution."
+  },
+  {
+   "label": "QII PHYT FD-20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 20 (FD-20)",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed cubic phase matrix prepared from 75% (w/w) phytantriol and 25% (w/w) aqueous drug solution (15.0 mg/mL FD-20 in PBS, pH 7.4 with 3 mM NaN₃). Assumed density of 1.00 g/mL for the dilute PBS drug solution."
+  },
+  {
+   "label": "HII PHYT+VitEA FD-20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 71.25,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "vitamin E acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.75,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "aqueous drug solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 20 (FD-20)",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed reversed hexagonal phase matrix prepared from 75% (w/w) lipid blend (95% w/w phytantriol and 5% w/w vitamin E acetate) and 25% (w/w) aqueous drug solution (15.0 mg/mL FD-20 in PBS, pH 7.4 with 3 mM NaN₃). Assumed density of 1.00 g/mL for the dilute PBS drug solution."
+  },
+  {
+   "label": "QII GMO FD-70",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 70 (FD-70)",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed cubic phase matrix prepared from 75% (w/w) GMO (Myverol 18–99 K) and 25% (w/w) aqueous drug solution (15.0 mg/mL FD-70 in PBS, pH 7.4 with 3 mM NaN₃). Assumed density of 1.00 g/mL for the dilute PBS drug solution."
+  },
+  {
+   "label": "QII PHYT FD-70",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 70 (FD-70)",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed cubic phase matrix prepared from 75% (w/w) phytantriol and 25% (w/w) aqueous drug solution (15.0 mg/mL FD-70 in PBS, pH 7.4 with 3 mM NaN₃). Assumed density of 1.00 g/mL for the dilute PBS drug solution."
+  },
+  {
+   "label": "HII PHYT+VitEA FD-70",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 71.25,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "vitamin E acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.75,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "aqueous drug solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 70 (FD-70)",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed reversed hexagonal phase matrix prepared from 75% (w/w) lipid blend (95% w/w phytantriol and 5% w/w vitamin E acetate) and 25% (w/w) aqueous drug solution (15.0 mg/mL FD-70 in PBS, pH 7.4 with 3 mM NaN₃). Assumed density of 1.00 g/mL for the dilute PBS drug solution."
+  },
+  {
+   "label": "QII GMO precursor",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99 K",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 90.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous glucose solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 8.33,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "¹⁴C-glucose",
+     "wt_pct": 1.67,
+     "raw": "167 mg/mL in aqueous solution (with 1 µCi ¹⁴C-glucose)",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Low-viscosity L2 oral dosing precursor comprising 90% (w/w) Myverol 18–99 K (GMO) and 10% (w/w) aqueous glucose solution (167 mg/mL unlabeled glucose spiked with 1 µCi ¹⁴C-glucose tracer, ~3.3 µg mass at 54.5 mCi/mmol). Assumed aqueous solution density of 1.00 g/mL (16.7 wt% glucose and 83.3 wt% water in the aqueous phase, scaled by 0.10)."
+  },
+  {
+   "label": "QII PHYT precursor",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 90.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous glucose solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 8.33,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "¹⁴C-glucose",
+     "wt_pct": 1.67,
+     "raw": "167 mg/mL in aqueous solution (with 1 µCi ¹⁴C-glucose)",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Low-viscosity L2 oral dosing precursor comprising 90% (w/w) phytantriol and 10% (w/w) aqueous glucose solution (167 mg/mL unlabeled glucose spiked with 1 µCi ¹⁴C-glucose tracer). Assumed aqueous solution density of 1.00 g/mL."
+  },
+  {
+   "label": "HII PHYT+VitEA precursor",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 85.5,
+     "how": "reported"
+    },
+    {
+     "raw": "vitamin E acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 4.5,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous glucose solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 8.33,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "¹⁴C-glucose",
+     "wt_pct": 1.67,
+     "raw": "167 mg/mL in aqueous solution (with 1 µCi ¹⁴C-glucose)",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Low-viscosity L2 oral dosing precursor comprising 85.5% (w/w) phytantriol, 4.5% (w/w) vitamin E acetate (written as 'vitamin E' in Section 2.5.1, identified as vitamin E acetate throughout Fig. 1, Section 2.2, and Table 3), and 10% (w/w) aqueous glucose solution (167 mg/mL unlabeled glucose spiked with 1 µCi ¹⁴C-glucose tracer). Assumed aqueous solution density of 1.00 g/mL."
+  },
+  {
+   "label": "PHYT",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Neat phytantriol ('phytantriol alone', Table 1) before contact with simulated physiological flooding media (PBS, SGF, SIF PC, SIF LPC) in crossed-polarised light microscopy phase-behaviour experiments."
+  },
+  {
+   "label": "GMO",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Neat GMO (Myverol 18–99 K alone, Table 1) before contact with simulated physiological flooding media (PBS, SGF, SIF PC, SIF LPC) in crossed-polarised light microscopy phase-behaviour experiments."
+  },
+  {
+   "label": "PHYT + VitEA",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 90.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "vitamin E acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Neat lipid mixture of 90% (w/w) phytantriol (remainder) and 10% (w/w) vitamin E acetate (Section 2.3 and Table 1) before contact with simulated physiological flooding media (PBS, SGF, SIF PC, SIF LPC) in crossed-polarised light microscopy phase-behaviour experiments."
+  }
+ ],
+ "doses": [
+  {
+   "test": "Glucose release into PBS",
+   "label": "QII GMO glucose",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "Glucose release into PBS",
+   "label": "QII PHYT glucose",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "Glucose release into PBS",
+   "label": "HII PHYT+VitEA glucose",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "Allura Red release into PBS",
+   "label": "QII GMO Allura Red",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "Allura Red release into PBS",
+   "label": "QII PHYT Allura Red",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "Allura Red release into PBS",
+   "label": "HII PHYT+VitEA Allura Red",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "FD-4 release into PBS",
+   "label": "QII GMO FD-4",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "FD-4 release into PBS",
+   "label": "QII PHYT FD-4",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "FD-4 release into PBS",
+   "label": "HII PHYT+VitEA FD-4",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "FD-20 release into PBS",
+   "label": "QII GMO FD-20",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "FD-20 release into PBS",
+   "label": "QII PHYT FD-20",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "FD-20 release into PBS",
+   "label": "HII PHYT+VitEA FD-20",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "FD-70 release into PBS",
+   "label": "QII GMO FD-70",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "FD-70 release into PBS",
+   "label": "QII PHYT FD-70",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "FD-70 release into PBS",
+   "label": "HII PHYT+VitEA FD-70",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "Glucose release into hydrochloric acid",
+   "label": "QII GMO glucose",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "Glucose release into hydrochloric acid",
+   "label": "QII PHYT glucose",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  },
+  {
+   "test": "Glucose release into hydrochloric acid",
+   "label": "HII PHYT+VitEA glucose",
+   "dose_mg": null,
+   "sample_amount": "constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 µL",
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "Samples of the liquid crystalline matrices were constrained in a pre-weighed glass micro-beaker with an approximate volume of 400 L, and a single open face circular face with fixed surface area of 50.2 mm2."
+  }
+ ],
+ "flags": [
+  "Aqueous drug solution density of 1.00 g/mL was assumed for both the 15.0 mg/mL PBS solutions (25% w/w in preformed matrices -> 0.38 wt% drug, 24.62 wt% water/PBS) and the 167 mg/mL glucose solution (10% w/w in oral precursors -> 1.67 wt% glucose, 8.33 wt% water). Note that 1.67 wt% glucose matches the authors' nominal in vivo dose calculation (20 mg/kg in 250 g rats = 5.0 mg glucose in ~300 mg precursor), though physical density of 167 mg/mL aqueous glucose (~1.06 g/mL) would yield ~1.58 wt% glucose.",
+  "Section 2.5.1 and the Abstract refer to 'vitamin E' (4.5%, w/w) in 'HII PHYT+VitEA precursor', whereas Fig. 1, Section 2.2, Tables 1-3, Fig. 4, and the VitEA abbreviation confirm the additive is vitamin E acetate (canonical: vitamin_E_acetate).",
+  "Labels 'PHYT', 'GMO', and 'PHYT + VitEA' (Section 2.3, Table 1) are neat lipids / lipid blend (90:10 w/w PHYT:VitEA) contacted ('flooded') on a microscope slide with excess PBS, SGF, SIF(PC), and SIF(LPC); they are normalized as 'precursor' (anhydrous material before contact with flooding media), as the excess aqueous fraction at the flooding interface is unmeasured.",
+  "In vitro release tests (Section 2.4) loaded matrices into pre-weighed glass micro-beakers of ~400 µL approximate volume (50.2 mm² = 0.502 cm² exposed circular face) without reporting sample weights per beaker, so dose_mg is left null (all Fig. 3 curves are already reported as % released).",
+  "For 'Glucose release into hydrochloric acid' (0.1 M HCl, pH 2), Section 2.4 states the experiments from PBS (300 mL) were repeated using 0.1 M HCl without explicitly restating the HCl volume."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

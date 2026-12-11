@@ -1,0 +1,72 @@
+{
+ "study_id": "36681654",
+ "drug": {
+  "name": "resveratrol",
+  "loading_raw": "2.5% w/w",
+  "salt_form": ""
+ },
+ "comp_unit": "% of formulation by weight",
+ "FORMULATIONS": [
+  {
+   "label": "LCW",
+   "comp": {
+    "Phytantriol": 80,
+    "Water": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null
+  },
+  {
+   "label": "LCAF",
+   "comp": {
+    "Phytantriol": 80,
+    "Amyloid fibrils 4%": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "The 20% component is the aqueous fibril dispersion."
+  },
+  {
+   "label": "LCWR",
+   "comp": {
+    "Phytantriol": 77.5,
+    "Water": 20,
+    "Resveratrol": 2.5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "LCAFR",
+   "comp": {
+    "Phytantriol": 77.5,
+    "Amyloid fibrils 4%": 20,
+    "Resveratrol": 2.5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "The 20% component is the aqueous fibril dispersion."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro resveratrol release through a 0.45 µm polyethersulfone membrane",
+   "labels": [
+    "LCWR",
+    "LCAFR",
+    "R suspension"
+   ],
+   "sample": "Gel or resveratrol suspension in PBS and sodium lauryl sulfate on the donor membrane",
+   "medium": "PBS with 1% sodium lauryl sulfate",
+   "volume_ml": null,
+   "apparatus": "franz_cell",
+   "figure": "Fig 3C"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "R suspension"
+ ],
+ "NON_PERCENT_SERIES": []
+}

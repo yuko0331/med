@@ -1,0 +1,699 @@
+{
+ "pmid": "38534599",
+ "pmcid": "PMC10970513",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Bulk cubic and hexagonal Pluronic P123/water lyotropic liquid crystalline gels for transdermal delivery of caffeic acid"
+ },
+ "system": "Pluronic P123 (EO20PO70EO20) and water",
+ "route": {
+  "intended": "transdermal",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "caffeic acid",
+   "salt_form": null,
+   "loading_raw": "0.5 wt% (25 mg)",
+   "src": "Section 2.1, Section 4.1, Table 5"
+  }
+ ],
+ "comp_unit": "wt%",
+ "formulations": [
+  {
+   "label": "LLC 30",
+   "comp": {
+    "P123": 30,
+    "H2O": 70
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 5"
+  },
+  {
+   "label": "LLC 40",
+   "comp": {
+    "P123": 40,
+    "H2O": 60
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 5"
+  },
+  {
+   "label": "LLC 45",
+   "comp": {
+    "P123": 45,
+    "H2O": 55
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 5"
+  },
+  {
+   "label": "LLC 30/CA",
+   "comp": {
+    "P123": 29.85,
+    "H2O": 69.65,
+    "CA": 0.5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 5"
+  },
+  {
+   "label": "LLC 40/CA",
+   "comp": {
+    "P123": 39.8,
+    "H2O": 59.7,
+    "CA": 0.5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 5"
+  },
+  {
+   "label": "LLC 45/CA",
+   "comp": {
+    "P123": 44.78,
+    "H2O": 54.72,
+    "CA": 0.5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 5"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LLC 30",
+   "state": "bulk gel after 2 weeks equilibration",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Section 2.1"
+  },
+  {
+   "label": "LLC 30",
+   "state": "bulk gel after 2 weeks equilibration (water with 5 wt% D2O)",
+   "temp_raw": "25, 35 and 40 °C",
+   "with_drug": false,
+   "phase": "micellar cubic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "2H-NMR",
+   "src": "Section 2.1, Fig 3"
+  },
+  {
+   "label": "LLC 30/CA",
+   "state": "bulk gel after 2 weeks equilibration (water with 5 wt% D2O)",
+   "temp_raw": "25, 35 and 40 °C",
+   "with_drug": true,
+   "phase": "micellar cubic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "2H-NMR, POM",
+   "src": "Section 2.1, Section 3, Fig 4"
+  },
+  {
+   "label": "LLC 40",
+   "state": "bulk gel after 2 weeks equilibration",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "hexagonal",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Section 2.1"
+  },
+  {
+   "label": "LLC 40",
+   "state": "bulk gel after 2 weeks equilibration (water with 5 wt% D2O)",
+   "temp_raw": "25, 35 and 40 °C",
+   "with_drug": false,
+   "phase": "hexagonal",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "2H-NMR",
+   "src": "Section 2.1, Fig 3"
+  },
+  {
+   "label": "LLC 40/CA",
+   "state": "bulk gel after 2 weeks equilibration (water with 5 wt% D2O)",
+   "temp_raw": "25, 35 and 40 °C",
+   "with_drug": true,
+   "phase": "hexagonal",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "2H-NMR, POM",
+   "src": "Section 2.1, Section 3, Fig 4"
+  },
+  {
+   "label": "LLC 45",
+   "state": "bulk gel after 2 weeks equilibration",
+   "temp_raw": "25, 32 and 40 °C",
+   "with_drug": false,
+   "phase": "hexagonal",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Section 2.1, Fig 2"
+  },
+  {
+   "label": "LLC 45",
+   "state": "bulk gel after 2 weeks equilibration (water with 5 wt% D2O)",
+   "temp_raw": "25, 35 and 40 °C",
+   "with_drug": false,
+   "phase": "hexagonal",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "2H-NMR, POM",
+   "src": "Section 2.1, Fig 2, Fig 3"
+  },
+  {
+   "label": "LLC 45/CA",
+   "state": "bulk gel after 2 weeks equilibration (water with 5 wt% D2O)",
+   "temp_raw": "25, 35 and 40 °C",
+   "with_drug": true,
+   "phase": "hexagonal",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "2H-NMR, POM",
+   "src": "Section 2.1, Section 3, Fig 4"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Binary Pluronic P123/water phase diagram redrawn from Wanka et al. [25]",
+   "src": "Fig 1, Section 2.1"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "LLC 30",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 300000.0,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "25 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 30",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 0.3,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "32 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 30",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 0.25,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "40 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 30/CA",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 300000.0,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "25 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 30/CA",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 0.2,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "32 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 30/CA",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 0.18,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "40 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 40",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 800000.0,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "25 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 40",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 300000.0,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "32 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 40",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 200000.0,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "40 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 40/CA",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 800000.0,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "25 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 40/CA",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 10000.0,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "32 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 40/CA",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 200000.0,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "40 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 45",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 1000000.0,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "25 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 45",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 1000000.0,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "32 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 45",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 700000.0,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "40 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 45/CA",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 1000000.0,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "25 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 45/CA",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 400000.0,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "32 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 45/CA",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 600000.0,
+   "sd": null,
+   "unit": "Pa s",
+   "cond": "40 °C, steady flow at 100 Pa stress (error ~3%)",
+   "src": "Table 1"
+  },
+  {
+   "label": "LLC 30",
+   "sample": "gel",
+   "test": "other",
+   "value": "≈10",
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "dynamic shear 0.1–15.9 Hz, weak-gel flow coordination number z",
+   "src": "Section 2.2 text"
+  },
+  {
+   "label": "LLC 45",
+   "sample": "gel",
+   "test": "other",
+   "value": "≈90",
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "dynamic shear 0.1–15.9 Hz, weak-gel flow coordination number z",
+   "src": "Section 2.2 text"
+  }
+ ],
+ "release": [
+  {
+   "test": "diffusion_32C",
+   "labels": [
+    "LLC 30/CA",
+    "LLC 40/CA",
+    "LLC 45/CA"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": 12,
+   "sample": "0.4 g gel on Spectra/Por cellulose membrane (cut-off 12–14 kDa)",
+   "medium": "distilled water",
+   "medium_ph": null,
+   "volume_ml": 5.5,
+   "temp_c": 32,
+   "agitation": null,
+   "replacement": "equal volume of fresh water",
+   "duration_raw": "24 h",
+   "sampling_raw": "at regular intervals and up to 24 h",
+   "figure": "Fig 7A",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "LLC 30/CA",
+     "model": "Higuchi",
+     "params": "D = 5.82 × 10^-15 cm2/s, R2 = 0.9882; Q_24h = 625.67 μg/cm2",
+     "src": "Table 2, Section 2.3"
+    },
+    {
+     "label": "LLC 40/CA",
+     "model": "Higuchi",
+     "params": "D = 3.86 × 10^-15 cm2/s, R2 = 0.9881",
+     "src": "Table 2, Section 2.3"
+    },
+    {
+     "label": "LLC 45/CA",
+     "model": "Higuchi",
+     "params": "D = 2.19 × 10^-15 cm2/s, R2 = 0.9940",
+     "src": "Table 2, Section 2.3"
+    }
+   ]
+  },
+  {
+   "test": "diffusion_40C",
+   "labels": [
+    "LLC 30/CA",
+    "LLC 40/CA",
+    "LLC 45/CA"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": 12,
+   "sample": "0.4 g gel on Spectra/Por cellulose membrane (cut-off 12–14 kDa)",
+   "medium": "distilled water",
+   "medium_ph": null,
+   "volume_ml": 5.5,
+   "temp_c": 40,
+   "agitation": null,
+   "replacement": "equal volume of fresh water",
+   "duration_raw": "24 h",
+   "sampling_raw": "at regular intervals and up to 24 h",
+   "figure": "Fig 7B",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "LLC 30/CA",
+     "model": "Higuchi",
+     "params": "D = 7.38 × 10^-15 cm2/s, R2 = 0.9817; Q_24h = 714.38 μg/cm2",
+     "src": "Table 2, Section 2.3"
+    },
+    {
+     "label": "LLC 40/CA",
+     "model": "Higuchi",
+     "params": "D = 3.29 × 10^-15 cm2/s, R2 = 0.9662",
+     "src": "Table 2, Section 2.3"
+    },
+    {
+     "label": "LLC 45/CA",
+     "model": "Higuchi",
+     "params": "D = 2.29 × 10^-15 cm2/s, R2 = 0.9869",
+     "src": "Table 2, Section 2.3"
+    }
+   ]
+  }
+ ],
+ "permeation": [
+  {
+   "label": "LLC 30/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "cumulative_permeated_24h (32 °C)",
+   "value": 42.78,
+   "sd": null,
+   "unit": "μg/cm2",
+   "src": "Section 2.3 text"
+  },
+  {
+   "label": "LLC 30/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "cumulative_permeated_24h (40 °C)",
+   "value": 89.7,
+   "sd": null,
+   "unit": "μg/cm2",
+   "src": "Section 2.3 text"
+  },
+  {
+   "label": "LLC 30/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "Jss (32 °C)",
+   "value": 3.2196,
+   "sd": null,
+   "unit": "not reported",
+   "src": "Table 3"
+  },
+  {
+   "label": "LLC 30/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "Kp (32 °C)",
+   "value": 0.00045,
+   "sd": null,
+   "unit": "not reported",
+   "src": "Table 3"
+  },
+  {
+   "label": "LLC 40/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "Jss (32 °C)",
+   "value": 3.0448,
+   "sd": null,
+   "unit": "not reported",
+   "src": "Table 3"
+  },
+  {
+   "label": "LLC 40/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "Kp (32 °C)",
+   "value": 0.000365,
+   "sd": null,
+   "unit": "not reported",
+   "src": "Table 3"
+  },
+  {
+   "label": "LLC 45/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "Jss (32 °C)",
+   "value": 1.9829,
+   "sd": null,
+   "unit": "not reported",
+   "src": "Table 3"
+  },
+  {
+   "label": "LLC 45/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "Kp (32 °C)",
+   "value": 0.000218,
+   "sd": null,
+   "unit": "not reported",
+   "src": "Table 3"
+  },
+  {
+   "label": "LLC 30/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "Jss (40 °C)",
+   "value": 5.7526,
+   "sd": null,
+   "unit": "not reported",
+   "src": "Table 3"
+  },
+  {
+   "label": "LLC 30/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "Kp (40 °C)",
+   "value": 0.000805,
+   "sd": null,
+   "unit": "not reported",
+   "src": "Table 3"
+  },
+  {
+   "label": "LLC 40/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "Jss (40 °C)",
+   "value": 2.516,
+   "sd": null,
+   "unit": "not reported",
+   "src": "Table 3"
+  },
+  {
+   "label": "LLC 40/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "Kp (40 °C)",
+   "value": 0.000302,
+   "sd": null,
+   "unit": "not reported",
+   "src": "Table 3"
+  },
+  {
+   "label": "LLC 45/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "Jss (40 °C)",
+   "value": 4.7164,
+   "sd": null,
+   "unit": "not reported",
+   "src": "Table 3"
+  },
+  {
+   "label": "LLC 45/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "Kp (40 °C)",
+   "value": 0.000519,
+   "sd": null,
+   "unit": "not reported",
+   "src": "Table 3"
+  },
+  {
+   "label": "LLC 30/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "skin_retention_24h (32 °C)",
+   "value": 215.33,
+   "sd": null,
+   "unit": "µg/cm2",
+   "src": "Table 4"
+  },
+  {
+   "label": "LLC 30/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "skin_retention_24h (40 °C)",
+   "value": 169.36,
+   "sd": null,
+   "unit": "µg/cm2",
+   "src": "Table 4"
+  },
+  {
+   "label": "LLC 40/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "skin_retention_24h (32 °C)",
+   "value": 163.38,
+   "sd": null,
+   "unit": "µg/cm2",
+   "src": "Table 4"
+  },
+  {
+   "label": "LLC 40/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "skin_retention_24h (40 °C)",
+   "value": 201.47,
+   "sd": null,
+   "unit": "µg/cm2",
+   "src": "Table 4"
+  },
+  {
+   "label": "LLC 45/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "skin_retention_24h (32 °C)",
+   "value": 267.58,
+   "sd": null,
+   "unit": "µg/cm2",
+   "src": "Table 4"
+  },
+  {
+   "label": "LLC 45/CA",
+   "membrane": "rabbit ear skin (full-thickness)",
+   "metric": "skin_retention_24h (40 °C)",
+   "value": 90.35,
+   "sd": null,
+   "unit": "µg/cm2",
+   "src": "Table 4"
+  }
+ ],
+ "invivo": [],
+ "digitize": [
+  "Fig 7A: cellulose membrane diffusion curves (μg/cm2) of 3 formulations over 24 h at 32 °C",
+  "Fig 7B: cellulose membrane diffusion curves (μg/cm2) of 3 formulations over 24 h at 40 °C",
+  "Fig 8A: rabbit ear skin permeation curves (μg/cm2) of 3 formulations over 24 h at 32 °C",
+  "Fig 8B: rabbit ear skin permeation curves (μg/cm2) of 3 formulations over 24 h at 40 °C"
+ ],
+ "flags": [
+  "Table 3 labels 'LLC 30', 'LLC 40', 'LLC 45' mapped to 'LLC 30/CA', 'LLC 40/CA', 'LLC 45/CA' per Section 2.3 (blanks lack drug).",
+  "In vitro diffusion release is reported only in μg/cm2 without Franz cell area, so cumulative % drug released cannot be determined.",
+  "Table 3 omits units for Jss and Kp; Tables 2–4 omit SD values despite Methods stating mean ± SD.",
+  "Table 2 Higuchi diffusion coefficients (~10^-15 cm2/s) appear unusually small; Eq. 1 defines Q as molar flow rather than cumulative amount/area.",
+  "Cubic and hexagonal phases were assigned via POM, 2H-NMR, and literature P123 phase diagram without SAXS; P123/water forms normal I1 and H1 phases.",
+  "For 2H-NMR only, water contained 5 wt% D2O, and temperatures were 25, 35, 40 °C vs 25, 32, 40 °C in rheology.",
+  "Section 3 claims Jss increased and skin retention decreased at 40 °C for all formulations, contradicting Tables 3–4 for LLC 40/CA.",
+  "Table 1 viscosity of LLC 30 and LLC 30/CA drops from 3e5 Pa s (25 °C) to 0.18–0.3 Pa s (32–40 °C)."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

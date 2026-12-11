@@ -1,0 +1,755 @@
+{
+ "study_id": "42860573",
+ "formulations": [
+  {
+   "label": "MLO100SE0",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 60.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 40.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "SE-free Pn3m cubic mesophase gel produced by mixing MLO (60% w/w) and PBS (40% w/w); SE content is 0%."
+  },
+  {
+   "label": "MLO100SE0_IFX",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 60.0,
+     "how": "reported"
+    },
+    {
+     "raw": "IFX solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": null,
+     "raw": "IFX solution (40% w/w of gel)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Produced by mixing MLO (60% w/w) and IFX solution (40% w/w); SE content is 0%. The IFX concentration in the hydrating solution (and resulting mg IFX per 100 mg gel) was not specified for this SE-free comparator, so the split of the 40% w/w IFX solution between aqueous buffer and infliximab cannot be determined."
+  },
+  {
+   "label": "MLO70SE30",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 35.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": 15.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "MLO/SE lipid mixture (70:30 w/w) at 50% w/w of gel hydrated with PBS at 50% w/w of gel."
+  },
+  {
+   "label": "MLO65SE35",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 32.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": 17.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "MLO/SE lipid mixture (65:35 w/w) at 50% w/w of gel hydrated with PBS at 50% w/w of gel."
+  },
+  {
+   "label": "SE40",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 30.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": 20.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Upper endpoint (40% w/w SE in the binary MLO/SE lipid mixture) of the 0%-40% SE printing screen; MLO is unambiguously the remaining 60% w/w of the lipid mixture. Lipid mixture (50% w/w of gel) hydrated with PBS (50% w/w of gel)."
+  },
+  {
+   "label": "InflixiGel",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 35.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": 15.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "IFX solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 48.5,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": 1.5,
+     "raw": "1.5 mg IFX per 100 mg of gel (50% w/w of gel, 30 mg/mL)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "MLO/SE lipid mixture (70:30 w/w, 50% w/w of gel) hydrated with 30 mg/mL IFX solution (50% w/w of gel), delivering 1.5 mg IFX per 100 mg of gel (1.5 wt%, matching 1.00 g/mL solution density) and 48.5 wt% aqueous buffer phase."
+  },
+  {
+   "label": "MLO70SE30_IFX100",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 35.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": 15.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "IFX solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 45.0,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": 5.0,
+     "raw": "50% w/w of gel, 100 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "MLO/SE lipid mixture (70:30 w/w, 50% w/w of gel) hydrated with 100 mg/mL IFX solution (50% w/w of gel). Assumed 1.00 g/mL density for the aqueous 100 mg/mL IFX solution (10% w/w IFX and 90% w/w aqueous buffer in the hydrating solution, yielding 5.0 wt% IFX and 45.0 wt% aqueous buffer in the gel)."
+  },
+  {
+   "label": "S80/VitE_LMP",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "S80",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "vitamin E",
+     "canonical": "vitamin_E",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "Gastro-resistant mixed lamellar/hexagonal LMP gel with 20% w/w water and 80% w/w combined lipid content (phospholipid S80 and vitamin E). Individual S80 and vitamin E percentages are deferred to Supporting Information / ref [34] and are not stated in the article."
+  },
+  {
+   "label": "InflixiPrint",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "S80",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "vitamin E",
+     "canonical": "vitamin_E",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "IFX solution / water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": null,
+     "raw": "7 mg per tablet (50% w/w of core, 100 mg/mL IFX solution)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Human-sized 3D-printed semisolid-extruded core-shell tablet (printlet). The core is MLO70SE30_IFX100 gel (35.0% MLO, 15.0% SE, 45.0% water, 5.0% IFX assuming 1.00 g/mL solution density; ~140 mg core for 7 mg IFX) and the 1 mm gastro-resistant shell is S80/VitE_LMP gel (80% S80 + vitamin E, 20% water). Whole-tablet wt% cannot be determined because numerical core, shell, and total printlet weights (shown only graphically in Fig 1M-O) and the S80:vitamin E ratio in the shell are not stated in the text."
+  },
+  {
+   "label": "InflixiCaps",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "IFX solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "size 4 gelatine",
+     "canonical": "other:gelatin",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Eudragit FS30D",
+     "canonical": "other:Eudragit_FS30D",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": null,
+     "raw": "7 mg per capsule (50% w/w of fill, 100 mg/mL IFX solution)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Human-sized Size 4 gelatin capsule filled with MLO70SE30_IFX100 gel (fill alone: 35.0% MLO, 15.0% SE, 45.0% water, 5.0% IFX assuming 1.00 g/mL solution density; ~140 mg fill for 7 mg IFX) and dip-coated with Eudragit FS30D (five cycles). Whole-capsule wt% as tested cannot be determined because the masses of the Size 4 gelatin capsule shell and dried Eudragit FS30D coating are not reported."
+  },
+  {
+   "label": "InflixiPrint_rat",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "S80",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "vitamin E",
+     "canonical": "vitamin_E",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "IFX solution / water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": null,
+     "raw": "IFX solution (50% w/w of core), designed for 2 mg/kg",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Miniaturized rat-sized 3D-printed core-shell printlet (Size 9 dimensions; 0.2 mm S80/VitE_LMP shell; core made of 50% w/w MLO/SE 70:30 lipid mixture and 50% w/w IFX solution, designed for 2 mg/kg). Missing numerical core, shell, and total printlet weights (plotted in Fig 2I-K), S80:vitamin E ratio in the shell, and exact IFX concentration in the hydrating solution used for the rat gel."
+  },
+  {
+   "label": "InflixiCaps_rat",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "IFX solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "size 9 gelatine",
+     "canonical": "other:gelatin",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Eudragit FS30D",
+     "canonical": "other:Eudragit_FS30D",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": null,
+     "raw": "IFX solution (50% w/w of fill), designed for 2 mg/kg",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Rat-sized Size 9 gelatin capsule filled with the same MLO70SE30 LMP gel as the rat printed core (50% w/w MLO/SE 70:30 lipid mixture + 50% w/w IFX solution, designed for 2 mg/kg) and dip-coated with Eudragit FS30D (five cycles). Missing numerical fill, capsule shell, coating, and total capsule weights (plotted in Fig 2L) and the exact hydrating IFX solution concentration."
+  },
+  {
+   "label": "InflixiCaps_rat_BaSO4",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "barium sulfate",
+     "canonical": "other:barium_sulfate",
+     "class": "other",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "size 9 gelatine",
+     "canonical": "other:gelatin",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Eudragit FS30D",
+     "canonical": "other:Eudragit_FS30D",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "CT GI-transit variant of Eudragit FS30D-coated Size 9 gelatin capsule containing MLO70SE30 LMP loaded with 3 mg/capsule barium sulfate (IFX co-loading not reported). Missing total capsule weight, LMP fill weight, capsule shell weight, coating weight, and exact hydration details for the BaSO4-loaded matrix."
+  },
+  {
+   "label": "InflixiGel_DiD",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MLO",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 34.99,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "SE",
+     "canonical": "other:sucrose_stearate",
+     "class": "surfactant",
+     "wt_pct": 15.0,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "IFX solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 48.49,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "DiD dye",
+     "canonical": "other:DiD",
+     "class": "other",
+     "wt_pct": 0.02,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": 1.5,
+     "raw": "1.5 mg IFX per 100 mg of gel",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Fluorescently labelled InflixiGel containing 0.02 mg DiD dye per 100 mg of formulation (0.02 wt%); InflixiGel components (35.0% MLO, 15.0% SE, 48.5% aqueous buffer, 1.5% IFX) scaled by 0.9998."
+  },
+  {
+   "label": "PowderCaps",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "mannitol",
+     "canonical": "other:mannitol",
+     "class": "other",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "IFX solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "size 9 gelatine",
+     "canonical": "other:gelatin",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Eudragit FS30D",
+     "canonical": "other:Eudragit_FS30D",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "infliximab",
+     "wt_pct": null,
+     "raw": "IFX solution (10 µL, 80 mg/mL; volume adjusted to rat weight for 2 mg/kg)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Rat-sized Size 9 gelatin capsule filled with a wet powder mixture of mannitol and IFX solution (10 µL of 80 mg/mL = 0.8 mg IFX; volume adjusted to rat weight for 2 mg/kg in vivo) and dip-coated with Eudragit FS30D (five cycles). Masses of mannitol, gelatin capsule shell, Eudragit FS30D coating, and total capsule (shown graphically in Fig 2M) are not stated numerically in the text."
+  }
+ ],
+ "doses": [
+  {
+   "test": "Human printlet, acid then PBS",
+   "label": "InflixiPrint",
+   "dose_mg": 7.0,
+   "sample_amount": "1 printlet (tablet)",
+   "area_cm2": null,
+   "how": "reported directly as 7 mg IFX per tablet, tested individually",
+   "evidence": "The LMP gel was hydrated with a 100 mg/mL IFX solution, delivering 7 mg of IFX per tablet/capsule. ... InflixiPrints were tested individually in 800 mL of medium"
+  },
+  {
+   "test": "Human printlet, acid then FaSSIF",
+   "label": "InflixiPrint",
+   "dose_mg": 7.0,
+   "sample_amount": "1 printlet (tablet)",
+   "area_cm2": null,
+   "how": "reported directly as 7 mg IFX per tablet, tested individually",
+   "evidence": "The LMP gel was hydrated with a 100 mg/mL IFX solution, delivering 7 mg of IFX per tablet/capsule. ... InflixiPrints were tested individually in 800 mL of medium"
+  },
+  {
+   "test": "Human printlet, acid then FeSSIF",
+   "label": "InflixiPrint",
+   "dose_mg": 7.0,
+   "sample_amount": "1 printlet (tablet)",
+   "area_cm2": null,
+   "how": "reported directly as 7 mg IFX per tablet, tested individually",
+   "evidence": "The LMP gel was hydrated with a 100 mg/mL IFX solution, delivering 7 mg of IFX per tablet/capsule. ... InflixiPrints were tested individually in 800 mL of medium"
+  },
+  {
+   "test": "Human printlet and capsule, sequential gastrointestinal dissolution",
+   "label": "InflixiPrint",
+   "dose_mg": 7.0,
+   "sample_amount": "1 printlet (tablet)",
+   "area_cm2": null,
+   "how": "reported directly as 7 mg IFX per tablet, tested individually",
+   "evidence": "The LMP gel was hydrated with a 100 mg/mL IFX solution, delivering 7 mg of IFX per tablet/capsule. ... Using the same experimental setup, the dissolution profile of InflixiPrint was compared with that of coated capsules"
+  },
+  {
+   "test": "Human printlet and capsule, sequential gastrointestinal dissolution",
+   "label": "InflixiCaps",
+   "dose_mg": 7.0,
+   "sample_amount": "1 coated capsule",
+   "area_cm2": null,
+   "how": "reported directly as 7 mg IFX per capsule, tested individually",
+   "evidence": "The LMP gel was hydrated with a 100 mg/mL IFX solution, delivering 7 mg of IFX per tablet/capsule. ... Using the same experimental setup, the dissolution profile of InflixiPrint was compared with that of coated capsules"
+  },
+  {
+   "test": "Rectal gel in PBS",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg gel",
+   "area_cm2": null,
+   "how": "reported directly (100 mg gel containing 1.5 mg IFX)",
+   "evidence": "InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets, placed inside Falcon tubes containing 5 mL of release media"
+  },
+  {
+   "test": "Rectal gel in FaSSCoF",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg gel",
+   "area_cm2": null,
+   "how": "reported directly (100 mg gel containing 1.5 mg IFX)",
+   "evidence": "InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets, placed inside Falcon tubes containing 5 mL of release media"
+  },
+  {
+   "test": "Rectal gel in FeSSCoF",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg gel",
+   "area_cm2": null,
+   "how": "reported directly (100 mg gel containing 1.5 mg IFX)",
+   "evidence": "InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets, placed inside Falcon tubes containing 5 mL of release media"
+  },
+  {
+   "test": "Rectal gel in PBS with lipase",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg gel",
+   "area_cm2": null,
+   "how": "reported directly (100 mg gel containing 1.5 mg IFX)",
+   "evidence": "InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets, placed inside Falcon tubes containing 5 mL of release media"
+  },
+  {
+   "test": "Rectal gel in FaSSCoF with lipase",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg gel",
+   "area_cm2": null,
+   "how": "reported directly (100 mg gel containing 1.5 mg IFX)",
+   "evidence": "InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets, placed inside Falcon tubes containing 5 mL of release media"
+  },
+  {
+   "test": "Rectal gel in FeSSCoF with lipase",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg gel",
+   "area_cm2": null,
+   "how": "reported directly (100 mg gel containing 1.5 mg IFX)",
+   "evidence": "Drug release was evaluated in PBS, FaSSCoF and fed-state simulated colonic fluid (FeSSCoF), both with and without lipase (5000 U/mL) ... InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets"
+  },
+  {
+   "test": "Effect of SE on rectal gel release",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg gel",
+   "area_cm2": null,
+   "how": "reported directly (100 mg gel containing 1.5 mg IFX)",
+   "evidence": "InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets, placed inside Falcon tubes containing 5 mL of release media"
+  },
+  {
+   "test": "Fresh versus stored rectal gel",
+   "label": "InflixiGel",
+   "dose_mg": 1.5,
+   "sample_amount": "100 mg gel",
+   "area_cm2": null,
+   "how": "reported directly (100 mg gel containing 1.5 mg IFX)",
+   "evidence": "InflixiGel (100 mg, 1.5 mg IFX) was weighed inside metallic baskets, placed inside Falcon tubes containing 5 mL of release media"
+  },
+  {
+   "test": "Rat-sized oral powder control, sequential gastrointestinal dissolution",
+   "label": "PowderCaps",
+   "dose_mg": 0.8,
+   "sample_amount": "1 coated capsule containing mannitol and 10 µL of 80 mg/mL IFX solution",
+   "area_cm2": null,
+   "how": "0.010 mL x 80 mg/mL = 0.8 mg (baseline capsule specification; volume was adjusted to rat body weight for 2 mg/kg in vivo)",
+   "evidence": "Capsules were filled with mannitol and IFX solution (10 µL, 80 mg/mL) and coated with Eudragit FS30D following the same procedure described above."
+  },
+  {
+   "test": "R1_HCl_phase [agy] Fig 2B",
+   "label": "InflixiPrint",
+   "dose_mg": 7.0,
+   "sample_amount": "1 printlet (tablet)",
+   "area_cm2": null,
+   "how": "reported directly as 7 mg IFX per tablet, tested individually",
+   "evidence": "The LMP gel was hydrated with a 100 mg/mL IFX solution, delivering 7 mg of IFX per tablet/capsule. ... InflixiPrints were tested individually in 800 mL of medium"
+  }
+ ],
+ "flags": [
+  "S80 in S80/VitE_LMP is explicitly described in the article as 'the phospholipid S80' (Lipoid S80, soybean phosphatidylcholine, mapped to SPC), NOT Span 80.",
+  "IFX hydrating solutions were prepared from lyophilized IFX powder containing phosphate salts (NaH2PO4 and Na2HPO4; commercial Remicade also contains excipients whose reconstitution details are in Supporting Information); the non-drug portion of the hydrating solution is mapped to canonical 'water' assuming a 1.00 g/mL solution density.",
+  "Finished oral dosage forms (InflixiPrint, InflixiCaps, InflixiPrint_rat, InflixiCaps_rat, InflixiCaps_rat_BaSO4, PowderCaps) are marked complete: false at the whole-dosage-form level because printlet core/shell weights, capsule shell weights, Eudragit FS30D coating weights, and total unit weights are only plotted graphically (Fig 1M-O, Fig 2I-M) and the S80:vitamin E ratio is deferred to ref [34]/Supporting Information; the human oral gel core/fill itself is completely specified under MLO70SE30_IFX100.",
+  "Hydrating IFX concentrations and exact in vitro dissolution doses (dose_mg) are not stated in the main text for MLO100SE0_IFX (Fig 2F) or for rat-sized LMP dosage forms InflixiPrint_rat and InflixiCaps_rat (Fig 2N; circular dichroism tested 30, 100, and 180 mg/mL IFX solutions, suggesting 180 mg/mL or weight-adjusted solutions may have been used for rat gels).",
+  "For PowderCaps (Fig 2N), 0.8 mg IFX is computed from the stated baseline fill of 10 µL x 80 mg/mL IFX solution, though the text notes that IFX solution volume was adjusted to rat weight to achieve 2 mg/kg for in vivo studies."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

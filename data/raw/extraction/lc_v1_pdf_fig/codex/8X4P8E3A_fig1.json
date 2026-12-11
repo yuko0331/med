@@ -1,0 +1,2967 @@
+{
+ "task_id": "8X4P8E3A_fig1",
+ "image_size": [
+  1828,
+  1405
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    294,
+    267,
+    887,
+    638
+   ],
+   "x_axis": {
+    "title": "% water in phytantriol (w/w)",
+    "unit": "wt%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 302
+     },
+     {
+      "value": 5,
+      "px": 381
+     },
+     {
+      "value": 10,
+      "px": 460
+     },
+     {
+      "value": 15,
+      "px": 539
+     },
+     {
+      "value": 20,
+      "px": 618
+     },
+     {
+      "value": 25,
+      "px": 697
+     },
+     {
+      "value": 30,
+      "px": 776
+     },
+     {
+      "value": 35,
+      "px": 855
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 20,
+      "px": 627
+     },
+     {
+      "value": 30,
+      "px": 569
+     },
+     {
+      "value": 40,
+      "px": 511
+     },
+     {
+      "value": 50,
+      "px": 453
+     },
+     {
+      "value": 60,
+      "px": 395
+     },
+     {
+      "value": 70,
+      "px": 337
+     },
+     {
+      "value": 80,
+      "px": 278
+     }
+    ]
+   },
+   "series": null,
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "L₂",
+     "phase": "L2",
+     "polygon_px": [
+      [
+       318,
+       569
+      ],
+      [
+       348,
+       278
+      ],
+      [
+       550,
+       278
+      ],
+      [
+       844,
+       278
+      ],
+      [
+       844,
+       371
+      ],
+      [
+       813,
+       373
+      ],
+      [
+       797,
+       375
+      ],
+      [
+       754,
+       380
+      ],
+      [
+       731,
+       382
+      ],
+      [
+       713,
+       386
+      ],
+      [
+       679,
+       397
+      ],
+      [
+       629,
+       417
+      ],
+      [
+       583,
+       439
+      ],
+      [
+       550,
+       495
+      ],
+      [
+       519,
+       494
+      ],
+      [
+       465,
+       510
+      ],
+      [
+       429,
+       546
+      ],
+      [
+       376,
+       616
+      ],
+      [
+       376,
+       627
+      ],
+      [
+       348,
+       627
+      ],
+      [
+       318,
+       627
+      ]
+     ],
+     "note": "The upper, left and right edges close the polygon at the sampled extent. The lower edge follows the uppermost transition line."
+    },
+    {
+     "raw": "Lα",
+     "phase": "Lalpha",
+     "polygon_px": [
+      [
+       376,
+       627
+      ],
+      [
+       402,
+       588
+      ],
+      [
+       429,
+       557
+      ],
+      [
+       465,
+       534
+      ],
+      [
+       479,
+       522
+      ],
+      [
+       519,
+       505
+      ],
+      [
+       535,
+       523
+      ],
+      [
+       550,
+       540
+      ],
+      [
+       550,
+       579
+      ],
+      [
+       550,
+       627
+      ],
+      [
+       465,
+       627
+      ]
+     ],
+     "note": "The square markers obscure parts of the upper boundary."
+    },
+    {
+     "raw": "QIa3d",
+     "phase": "Ia3d",
+     "polygon_px": [
+      [
+       575,
+       491
+      ],
+      [
+       583,
+       465
+      ],
+      [
+       629,
+       450
+      ],
+      [
+       695,
+       425
+      ],
+      [
+       705,
+       422
+      ],
+      [
+       705,
+       459
+      ],
+      [
+       706,
+       502
+      ],
+      [
+       707,
+       523
+      ],
+      [
+       713,
+       535
+      ],
+      [
+       731,
+       561
+      ],
+      [
+       742,
+       570
+      ],
+      [
+       743,
+       626
+      ],
+      [
+       681,
+       626
+      ],
+      [
+       609,
+       626
+      ],
+      [
+       596,
+       603
+      ],
+      [
+       582,
+       581
+      ],
+      [
+       576,
+       573
+      ],
+      [
+       576,
+       535
+      ]
+     ],
+     "note": "The lower edge closes at the lowest sampled temperature. Both Q labels use subscripts in the figure."
+    },
+    {
+     "raw": "QPn3m",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       754,
+       402
+      ],
+      [
+       778,
+       407
+      ],
+      [
+       812,
+       414
+      ],
+      [
+       844,
+       420
+      ],
+      [
+       844,
+       490
+      ],
+      [
+       844,
+       623
+      ],
+      [
+       818,
+       598
+      ],
+      [
+       797,
+       577
+      ],
+      [
+       775,
+       555
+      ],
+      [
+       757,
+       536
+      ],
+      [
+       756,
+       506
+      ],
+      [
+       755,
+       461
+      ]
+     ],
+     "note": "The right edge closes at the last sampled composition. Upright triangles cover the nearly vertical left boundary."
+    },
+    {
+     "raw": "QIa3d + QPn3m",
+     "phase": "Ia3d+Pn3m",
+     "polygon_px": [
+      [
+       705,
+       422
+      ],
+      [
+       720,
+       417
+      ],
+      [
+       737,
+       409
+      ],
+      [
+       754,
+       402
+      ],
+      [
+       755,
+       465
+      ],
+      [
+       756,
+       508
+      ],
+      [
+       757,
+       536
+      ],
+      [
+       776,
+       555
+      ],
+      [
+       798,
+       577
+      ],
+      [
+       820,
+       599
+      ],
+      [
+       844,
+       623
+      ],
+      [
+       844,
+       627
+      ],
+      [
+       743,
+       627
+      ],
+      [
+       742,
+       569
+      ],
+      [
+       731,
+       559
+      ],
+      [
+       713,
+       535
+      ],
+      [
+       707,
+       523
+      ],
+      [
+       706,
+       503
+      ],
+      [
+       705,
+       465
+      ]
+     ],
+     "note": "The printed label occupies the wider, low-temperature end of the region. The narrow upper part contains two columns of open diamonds."
+    },
+    {
+     "raw": "HⅡ",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       772,
+       392
+      ],
+      [
+       795,
+       390
+      ],
+      [
+       817,
+       388
+      ],
+      [
+       844,
+       386
+      ],
+      [
+       844,
+       404
+      ],
+      [
+       820,
+       401
+      ],
+      [
+       795,
+       397
+      ]
+     ],
+     "note": "The arrow points into this narrow wedge. Its shaft and several markers obscure parts of the boundary."
+    }
+   ],
+   "marks": [
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      348,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      376,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      429,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      465,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      479,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      519,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      550,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      583,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      629,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      679,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      695,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      713,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      731,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      754,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      797,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      813,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      844,
+      278
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      318,
+      569
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      318,
+      627
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      348,
+      627
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      376,
+      616
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      429,
+      546
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      465,
+      511
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      479,
+      522
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      519,
+      493
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      550,
+      493
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      583,
+      436
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      629,
+      418
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      679,
+      383
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      695,
+      401
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      713,
+      389
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      731,
+      383
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      754,
+      376
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      797,
+      371
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      813,
+      371
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "L2",
+     "px": [
+      844,
+      371
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      797,
+      383
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "H2",
+     "px": [
+      797,
+      395
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "H2",
+     "px": [
+      813,
+      395
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "H2",
+     "px": [
+      844,
+      395
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Lalpha",
+     "px": [
+      376,
+      627
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Lalpha",
+     "px": [
+      429,
+      627
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Lalpha",
+     "px": [
+      465,
+      627
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Lalpha",
+     "px": [
+      479,
+      627
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Lalpha",
+     "px": [
+      519,
+      627
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Lalpha",
+     "px": [
+      550,
+      627
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Lalpha",
+     "px": [
+      429,
+      557
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Lalpha",
+     "px": [
+      465,
+      534
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Lalpha",
+     "px": [
+      479,
+      534
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Lalpha",
+     "px": [
+      519,
+      505
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Lalpha",
+     "px": [
+      550,
+      540
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      583,
+      465
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      583,
+      483
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      583,
+      494
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      583,
+      505
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      583,
+      517
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      583,
+      529
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      583,
+      540
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      583,
+      558
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      583,
+      575
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      629,
+      471
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      629,
+      627
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      679,
+      627
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      695,
+      424
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      695,
+      436
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      695,
+      453
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      695,
+      465
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      695,
+      482
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      695,
+      500
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      695,
+      511
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      695,
+      528
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      695,
+      627
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      713,
+      535
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      713,
+      627
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      731,
+      569
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      731,
+      599
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d",
+     "px": [
+      731,
+      627
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Pn3m",
+     "px": [
+      754,
+      401
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Pn3m",
+     "px": [
+      754,
+      418
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Pn3m",
+     "px": [
+      754,
+      436
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Pn3m",
+     "px": [
+      754,
+      453
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Pn3m",
+     "px": [
+      754,
+      470
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Pn3m",
+     "px": [
+      754,
+      487
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Pn3m",
+     "px": [
+      754,
+      505
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Pn3m",
+     "px": [
+      754,
+      522
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Pn3m",
+     "px": [
+      754,
+      540
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Pn3m",
+     "px": [
+      797,
+      407
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Pn3m",
+     "px": [
+      813,
+      418
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Pn3m",
+     "px": [
+      844,
+      418
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Pn3m",
+     "px": [
+      797,
+      569
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Pn3m",
+     "px": [
+      813,
+      569
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Pn3m",
+     "px": [
+      844,
+      626
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      465,
+      522
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      550,
+      505
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      550,
+      528
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      583,
+      448
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      583,
+      587
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      583,
+      616
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      629,
+      436
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      679,
+      401
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      679,
+      418
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      695,
+      406
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      713,
+      401
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      713,
+      424
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      713,
+      436
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      713,
+      453
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      713,
+      465
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      713,
+      482
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      713,
+      500
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      713,
+      511
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      731,
+      390
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      731,
+      401
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      731,
+      413
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      731,
+      424
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      731,
+      436
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      731,
+      453
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      731,
+      465
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      731,
+      482
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      731,
+      500
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      731,
+      511
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      731,
+      534
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      731,
+      540
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      754,
+      384
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      754,
+      557
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      754,
+      575
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      754,
+      592
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      754,
+      610
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      754,
+      627
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      813,
+      384
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      844,
+      384
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      813,
+      407
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": null,
+     "px": [
+      844,
+      407
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      797,
+      599
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      813,
+      599
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      797,
+      627
+     ]
+    },
+    {
+     "phase_raw": null,
+     "phase": "Ia3d+Pn3m",
+     "px": [
+      813,
+      627
+     ]
+    }
+   ],
+   "quality": "poor",
+   "note": "Phytantriol (PHYT). No symbol legend is visible. Non-null mark phases are inferred from labelled regions and repeated marker shapes. Marks are listed in groups: filled round or polygonal marks, squares, downward triangles, upward triangles, then open diamonds. Several diamonds overlap boundaries or printed text, particularly at x = 731 and 754 px. Their centres are approximate."
+  },
+  {
+   "panel": "B",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    1153,
+    266,
+    1444,
+    618
+   ],
+   "x_axis": {
+    "title": "% (w/w) water",
+    "unit": "wt%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 20,
+      "px": 1239
+     },
+     {
+      "value": 40,
+      "px": 1324
+     },
+     {
+      "value": 100,
+      "px": 1443
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature °C",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 40,
+      "px": 1153
+     },
+     {
+      "value": 60,
+      "px": 449
+     },
+     {
+      "value": 80,
+      "px": 365
+     },
+     {
+      "value": 100,
+      "px": 281
+     }
+    ]
+   },
+   "series": null,
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "L2",
+     "phase": "L2",
+     "polygon_px": [
+      [
+       1159,
+       267
+      ],
+      [
+       1239,
+       267
+      ],
+      [
+       1246,
+       276
+      ],
+      [
+       1256,
+       287
+      ],
+      [
+       1245,
+       288
+      ],
+      [
+       1236,
+       289
+      ],
+      [
+       1228,
+       295
+      ],
+      [
+       1223,
+       304
+      ],
+      [
+       1221,
+       314
+      ],
+      [
+       1222,
+       324
+      ],
+      [
+       1226,
+       333
+      ],
+      [
+       1232,
+       339
+      ],
+      [
+       1227,
+       353
+      ],
+      [
+       1220,
+       379
+      ],
+      [
+       1212,
+       409
+      ],
+      [
+       1204,
+       442
+      ],
+      [
+       1201,
+       467
+      ],
+      [
+       1201,
+       485
+      ],
+      [
+       1202,
+       496
+      ],
+      [
+       1194,
+       507
+      ],
+      [
+       1188,
+       521
+      ],
+      [
+       1184,
+       538
+      ],
+      [
+       1179,
+       567
+      ],
+      [
+       1174,
+       597
+      ],
+      [
+       1173,
+       616
+      ],
+      [
+       1167,
+       616
+      ],
+      [
+       1164,
+       595
+      ],
+      [
+       1161,
+       572
+      ],
+      [
+       1157,
+       560
+      ],
+      [
+       1154,
+       554
+      ],
+      [
+       1155,
+       531
+      ],
+      [
+       1156,
+       449
+      ],
+      [
+       1158,
+       365
+      ]
+     ],
+     "note": "The narrow low-temperature extension lies between the crystal-containing wedge and the hatched band beside Lα."
+    },
+    {
+     "raw": "L2 + H₂O",
+     "phase": "L2+other",
+     "polygon_px": [
+      [
+       1239,
+       267
+      ],
+      [
+       1309,
+       267
+      ],
+      [
+       1364,
+       267
+      ],
+      [
+       1444,
+       268
+      ],
+      [
+       1444,
+       284
+      ],
+      [
+       1336,
+       286
+      ],
+      [
+       1256,
+       287
+      ],
+      [
+       1248,
+       277
+      ]
+     ],
+     "note": "The second component is excess water. The horizontal extent crosses the axis break."
+    },
+    {
+     "raw": "HⅡ",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       1232,
+       304
+      ],
+      [
+       1235,
+       293
+      ],
+      [
+       1243,
+       289
+      ],
+      [
+       1256,
+       287
+      ],
+      [
+       1261,
+       295
+      ],
+      [
+       1266,
+       307
+      ],
+      [
+       1269,
+       322
+      ],
+      [
+       1273,
+       337
+      ],
+      [
+       1276,
+       348
+      ],
+      [
+       1269,
+       339
+      ],
+      [
+       1261,
+       333
+      ],
+      [
+       1254,
+       331
+      ],
+      [
+       1246,
+       331
+      ],
+      [
+       1236,
+       335
+      ],
+      [
+       1233,
+       337
+      ],
+      [
+       1230,
+       329
+      ],
+      [
+       1230,
+       317
+      ]
+     ],
+     "note": "The polygon follows the inner edge of the hatched bands."
+    },
+    {
+     "raw": "HⅡ + H₂O",
+     "phase": "H2+other",
+     "polygon_px": [
+      [
+       1257,
+       287
+      ],
+      [
+       1335,
+       286
+      ],
+      [
+       1408,
+       285
+      ],
+      [
+       1444,
+       284
+      ],
+      [
+       1444,
+       346
+      ],
+      [
+       1408,
+       349
+      ],
+      [
+       1346,
+       350
+      ],
+      [
+       1276,
+       350
+      ],
+      [
+       1274,
+       338
+      ],
+      [
+       1271,
+       324
+      ],
+      [
+       1267,
+       307
+      ],
+      [
+       1263,
+       296
+      ]
+     ],
+     "note": "The second component is excess water."
+    },
+    {
+     "raw": "G",
+     "phase": "Ia3d",
+     "polygon_px": [
+      [
+       1204,
+       496
+      ],
+      [
+       1207,
+       468
+      ],
+      [
+       1211,
+       444
+      ],
+      [
+       1218,
+       414
+      ],
+      [
+       1223,
+       388
+      ],
+      [
+       1229,
+       363
+      ],
+      [
+       1236,
+       343
+      ],
+      [
+       1244,
+       340
+      ],
+      [
+       1252,
+       334
+      ],
+      [
+       1255,
+       335
+      ],
+      [
+       1256,
+       360
+      ],
+      [
+       1259,
+       385
+      ],
+      [
+       1265,
+       404
+      ],
+      [
+       1271,
+       424
+      ],
+      [
+       1280,
+       447
+      ],
+      [
+       1287,
+       473
+      ],
+      [
+       1291,
+       495
+      ],
+      [
+       1292,
+       526
+      ],
+      [
+       1292,
+       557
+      ],
+      [
+       1294,
+       588
+      ],
+      [
+       1295,
+       616
+      ],
+      [
+       1261,
+       616
+      ],
+      [
+       1249,
+       586
+      ],
+      [
+       1236,
+       553
+      ],
+      [
+       1221,
+       525
+      ],
+      [
+       1210,
+       506
+      ]
+     ],
+     "note": "G is interpreted as the gyroid cubic phase."
+    },
+    {
+     "raw": "D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       1259,
+       338
+      ],
+      [
+       1268,
+       346
+      ],
+      [
+       1277,
+       352
+      ],
+      [
+       1280,
+       375
+      ],
+      [
+       1285,
+       402
+      ],
+      [
+       1292,
+       431
+      ],
+      [
+       1297,
+       456
+      ],
+      [
+       1303,
+       484
+      ],
+      [
+       1308,
+       513
+      ],
+      [
+       1313,
+       542
+      ],
+      [
+       1319,
+       580
+      ],
+      [
+       1324,
+       610
+      ],
+      [
+       1324,
+       616
+      ],
+      [
+       1302,
+       616
+      ],
+      [
+       1299,
+       580
+      ],
+      [
+       1298,
+       547
+      ],
+      [
+       1298,
+       512
+      ],
+      [
+       1296,
+       489
+      ],
+      [
+       1291,
+       468
+      ],
+      [
+       1284,
+       443
+      ],
+      [
+       1274,
+       415
+      ],
+      [
+       1267,
+       392
+      ],
+      [
+       1263,
+       370
+      ]
+     ],
+     "note": "D is interpreted as the diamond cubic phase. Its upper tip is narrow."
+    },
+    {
+     "raw": "D + H₂O",
+     "phase": "Pn3m+other",
+     "polygon_px": [
+      [
+       1277,
+       351
+      ],
+      [
+       1343,
+       350
+      ],
+      [
+       1408,
+       349
+      ],
+      [
+       1444,
+       346
+      ],
+      [
+       1443,
+       470
+      ],
+      [
+       1443,
+       618
+      ],
+      [
+       1408,
+       618
+      ],
+      [
+       1324,
+       617
+      ],
+      [
+       1323,
+       603
+      ],
+      [
+       1320,
+       583
+      ],
+      [
+       1315,
+       555
+      ],
+      [
+       1311,
+       527
+      ],
+      [
+       1306,
+       500
+      ],
+      [
+       1301,
+       474
+      ],
+      [
+       1295,
+       446
+      ],
+      [
+       1289,
+       419
+      ],
+      [
+       1283,
+       395
+      ],
+      [
+       1279,
+       369
+      ]
+     ],
+     "note": "The second component is excess water."
+    },
+    {
+     "raw": "Lα",
+     "phase": "Lalpha",
+     "polygon_px": [
+      [
+       1180,
+       616
+      ],
+      [
+       1181,
+       594
+      ],
+      [
+       1185,
+       570
+      ],
+      [
+       1189,
+       545
+      ],
+      [
+       1193,
+       525
+      ],
+      [
+       1197,
+       511
+      ],
+      [
+       1202,
+       499
+      ],
+      [
+       1209,
+       510
+      ],
+      [
+       1215,
+       527
+      ],
+      [
+       1221,
+       547
+      ],
+      [
+       1226,
+       564
+      ],
+      [
+       1234,
+       588
+      ],
+      [
+       1246,
+       616
+      ],
+      [
+       1215,
+       616
+      ]
+     ],
+     "note": "The polygon follows the unhatched interior."
+    },
+    {
+     "raw": "Crystals + H₂O",
+     "phase": "crystal+other",
+     "polygon_px": [
+      [
+       1154,
+       615
+      ],
+      [
+       1154,
+       599
+      ],
+      [
+       1155,
+       582
+      ],
+      [
+       1155,
+       555
+      ],
+      [
+       1158,
+       564
+      ],
+      [
+       1161,
+       576
+      ],
+      [
+       1163,
+       594
+      ],
+      [
+       1166,
+       615
+      ]
+     ],
+     "note": "The boxed label points into the hatched wedge at the lower left. The second component is water."
+    }
+   ],
+   "marks": [],
+   "quality": "fair",
+   "note": "Glycerol Monooleate (GMO). The 40 °C tick is at y = 531 px. The composition axis has a break near x = 1411 px. Use the 20 and 40 wt% ticks for calibration on the left segment. The right segment has only the 100 wt% tick. Other narrow hatched transition bands have no individual labels."
+  },
+  {
+   "panel": "C",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    369,
+    929,
+    830,
+    1250
+   ],
+   "x_axis": {
+    "title": "Composition, % (w/w) water",
+    "unit": "wt%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 369
+     },
+     {
+      "value": 10,
+      "px": 462
+     },
+     {
+      "value": 20,
+      "px": 554
+     },
+     {
+      "value": 30,
+      "px": 646
+     },
+     {
+      "value": 40,
+      "px": 738
+     },
+     {
+      "value": 50,
+      "px": 830
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 20,
+      "px": 1250
+     },
+     {
+      "value": 30,
+      "px": 1204
+     },
+     {
+      "value": 40,
+      "px": 1158
+     },
+     {
+      "value": 50,
+      "px": 1112
+     },
+     {
+      "value": 60,
+      "px": 1066
+     },
+     {
+      "value": 70,
+      "px": 1021
+     },
+     {
+      "value": 80,
+      "px": 975
+     },
+     {
+      "value": 90,
+      "px": 929
+     }
+    ]
+   },
+   "series": null,
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "L₂",
+     "phase": "L2",
+     "polygon_px": [
+      [
+       369,
+       969
+      ],
+      [
+       555,
+       969
+      ],
+      [
+       561,
+       992
+      ],
+      [
+       568,
+       1020
+      ],
+      [
+       575,
+       1046
+      ],
+      [
+       562,
+       1047
+      ],
+      [
+       550,
+       1050
+      ],
+      [
+       535,
+       1056
+      ],
+      [
+       523,
+       1064
+      ],
+      [
+       513,
+       1075
+      ],
+      [
+       503,
+       1089
+      ],
+      [
+       495,
+       1106
+      ],
+      [
+       487,
+       1129
+      ],
+      [
+       481,
+       1154
+      ],
+      [
+       477,
+       1181
+      ],
+      [
+       475,
+       1205
+      ],
+      [
+       474,
+       1229
+      ],
+      [
+       369,
+       1229
+      ]
+     ],
+     "note": "The upper-right boundary is dashed above the junction. The polygon stops at the visible upper and lower ends of the boundaries."
+    },
+    {
+     "raw": "HⅡ",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       491,
+       1232
+      ],
+      [
+       491,
+       1214
+      ],
+      [
+       492,
+       1190
+      ],
+      [
+       495,
+       1166
+      ],
+      [
+       499,
+       1142
+      ],
+      [
+       505,
+       1119
+      ],
+      [
+       512,
+       1099
+      ],
+      [
+       521,
+       1081
+      ],
+      [
+       531,
+       1067
+      ],
+      [
+       542,
+       1057
+      ],
+      [
+       554,
+       1050
+      ],
+      [
+       565,
+       1047
+      ],
+      [
+       575,
+       1046
+      ],
+      [
+       586,
+       1090
+      ],
+      [
+       597,
+       1137
+      ],
+      [
+       609,
+       1185
+      ],
+      [
+       620,
+       1227
+      ]
+     ],
+     "note": "The left edge follows the right-hand curve of the narrow unlabelled band. The bottom joins the two visible line ends."
+    },
+    {
+     "raw": "L₂ + H₂O",
+     "phase": "L2+other",
+     "polygon_px": [
+      [
+       555,
+       969
+      ],
+      [
+       692,
+       969
+      ],
+      [
+       830,
+       969
+      ],
+      [
+       830,
+       1046
+      ],
+      [
+       700,
+       1046
+      ],
+      [
+       575,
+       1046
+      ],
+      [
+       567,
+       1015
+      ],
+      [
+       561,
+       992
+      ]
+     ],
+     "note": "The second component is excess water. The polygon is clipped at the upper end of the dashed boundary."
+    },
+    {
+     "raw": "HⅡ + H₂O",
+     "phase": "H2+other",
+     "polygon_px": [
+      [
+       575,
+       1046
+      ],
+      [
+       696,
+       1046
+      ],
+      [
+       830,
+       1046
+      ],
+      [
+       830,
+       1138
+      ],
+      [
+       830,
+       1227
+      ],
+      [
+       620,
+       1227
+      ],
+      [
+       610,
+       1187
+      ],
+      [
+       597,
+       1135
+      ],
+      [
+       586,
+       1091
+      ]
+     ],
+     "note": "The second component is excess water. The lower edge is clipped at the visible end of the inclined boundary."
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "Selachyl Alcohol (SA). The four fields are directly labelled. The narrow band between the two curved boundaries has no phase label. The frame extends beyond the endpoints of the drawn phase boundaries."
+  },
+  {
+   "panel": "D",
+   "kind": "phase_xy",
+   "plot_bbox_px": [
+    1156,
+    960,
+    1469,
+    1323
+   ],
+   "x_axis": {
+    "title": "T [°C]",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1156
+     },
+     {
+      "value": 20,
+      "px": 1218
+     },
+     {
+      "value": 40,
+      "px": 1280
+     },
+     {
+      "value": 60,
+      "px": 1342
+     },
+     {
+      "value": 80,
+      "px": 1404
+     },
+     {
+      "value": 100,
+      "px": 1466
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "a [Å]",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1323
+     },
+     {
+      "value": 50,
+      "px": 1250
+     },
+     {
+      "value": 100,
+      "px": 1178
+     },
+     {
+      "value": 150,
+      "px": 1105
+     },
+     {
+      "value": 200,
+      "px": 1032
+     },
+     {
+      "value": 250,
+      "px": 960
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "Lβ",
+     "label": "ME",
+     "style": "Four filled black circles joined by a slightly rising solid line at the lower left.",
+     "points": [
+      {
+       "x": 6.0,
+       "y": 61,
+       "y_err": null,
+       "px": [
+        1175,
+        1234
+       ]
+      },
+      {
+       "x": 10.8,
+       "y": 63,
+       "y_err": null,
+       "px": [
+        1190,
+        1232
+       ]
+      },
+      {
+       "x": 15.6,
+       "y": 63,
+       "y_err": null,
+       "px": [
+        1205,
+        1231
+       ]
+      },
+      {
+       "x": 20.5,
+       "y": 65,
+       "y_err": null,
+       "px": [
+        1220,
+        1229
+       ]
+      }
+     ],
+     "note": "Direct phase label above the markers."
+    },
+    {
+     "legend": "Lα",
+     "label": "ME",
+     "style": "Four filled black circles joined by a nearly horizontal solid line near 50 Å.",
+     "points": [
+      {
+       "x": 25.0,
+       "y": 52,
+       "y_err": null,
+       "px": [
+        1234,
+        1247
+       ]
+      },
+      {
+       "x": 29.8,
+       "y": 52,
+       "y_err": null,
+       "px": [
+        1249,
+        1247
+       ]
+      },
+      {
+       "x": 34.7,
+       "y": 52,
+       "y_err": null,
+       "px": [
+        1264,
+        1248
+       ]
+      },
+      {
+       "x": 39.5,
+       "y": 50,
+       "y_err": null,
+       "px": [
+        1279,
+        1250
+       ]
+      }
+     ],
+     "note": "Direct phase label below the markers."
+    },
+    {
+     "legend": "Pn3m",
+     "label": "ME",
+     "style": "Two filled black circles joined by a short, steeply descending solid line to the left of the dashed branch.",
+     "points": [
+      {
+       "x": 39.4,
+       "y": 171,
+       "y_err": null,
+       "px": [
+        1280,
+        1075
+       ]
+      },
+      {
+       "x": 44.3,
+       "y": 143,
+       "y_err": null,
+       "px": [
+        1295,
+        1115
+       ]
+      }
+     ],
+     "note": "The figure labels this branch separately from the higher-temperature Pn3m branch."
+    },
+    {
+     "legend": "Im3m",
+     "label": "ME",
+     "style": "Four filled black circles on a descending dashed line in the upper middle.",
+     "points": [
+      {
+       "x": 39.5,
+       "y": 222,
+       "y_err": null,
+       "px": [
+        1281,
+        1000
+       ]
+      },
+      {
+       "x": 49.4,
+       "y": 171,
+       "y_err": null,
+       "px": [
+        1311,
+        1075
+       ]
+      },
+      {
+       "x": 54.3,
+       "y": 160,
+       "y_err": null,
+       "px": [
+        1326,
+        1090
+       ]
+      },
+      {
+       "x": 59.2,
+       "y": 140,
+       "y_err": null,
+       "px": [
+        1341,
+        1119
+       ]
+      }
+     ],
+     "note": "Im3m is printed twice along the same dashed branch."
+    },
+    {
+     "legend": "Pn3m",
+     "label": "ME",
+     "style": "Four filled black circles joined by a gently descending solid line at the right.",
+     "points": [
+      {
+       "x": 63.9,
+       "y": 97,
+       "y_err": null,
+       "px": [
+        1355,
+        1182
+       ]
+      },
+      {
+       "x": 74.0,
+       "y": 88,
+       "y_err": null,
+       "px": [
+        1386,
+        1195
+       ]
+      },
+      {
+       "x": 83.6,
+       "y": 82,
+       "y_err": null,
+       "px": [
+        1416,
+        1204
+       ]
+      },
+      {
+       "x": 93.0,
+       "y": 79,
+       "y_err": null,
+       "px": [
+        1445,
+        1209
+       ]
+      }
+     ],
+     "note": "Direct phase label below the line."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Monoelaidin (ME). The lattice parameter a is in ångströms. Temperature readings account for the slight rightward tilt of the vertical frame towards the top. No error bars are visible."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "Panel A has no visible marker key. Its mark-level phase assignments are based on spatial correspondence with labelled fields.",
+  "Panel B has a broken composition axis. A single linear calibration across the full width would give incorrect compositions.",
+  "In coexistence labels containing H₂O, other denotes water."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "8X4P8E3A_fig1.png",
+  "size": [
+   1828,
+   1405
+  ],
+  "scale": 1,
+  "step": 200,
+  "minor": 40,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

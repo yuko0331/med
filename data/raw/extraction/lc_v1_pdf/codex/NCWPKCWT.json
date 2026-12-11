@@ -1,0 +1,359 @@
+{
+ "pmid": "31521813",
+ "pmcid": null,
+ "doi": "10.1016/j.actbio.2019.09.011",
+ "year": 2019,
+ "journal": "Acta Biomaterialia",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "An injectable LLC precursor forms a bulk inverse bicontinuous cubic gel upon hydration and releases VEGF over approximately 7 days."
+ },
+ "system": "Glycerol monooleate (GMO), N-N-dimethylacetamide (DMAC), octyl glucoside (OG), and phosphate buffer solution (PBS), with or without VEGF",
+ "route": {
+  "intended": "subcutaneous injection at a tissue defect site",
+  "in_vivo": "dorsal subcutaneous injection in Sprague Dawley rats"
+ },
+ "drugs": [
+  {
+   "name": "recombinant human vascular endothelial growth factor (VEGF)",
+   "salt_form": null,
+   "loading_raw": "1 µg in 0.1 mL precursor for the animal experiment",
+   "src": "Sections 2.1 and 2.11"
+  }
+ ],
+ "comp_unit": "% OG as reported; percentage basis unspecified",
+ "formulations": [
+  {
+   "label": "F1",
+   "comp": {
+    "OG": 0
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Standard GMO, DMAC, and PBS formulation without OG.",
+   "src": "Sections 2.2, 3.2, and 3.4; Table 1; Fig. 4 caption"
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "OG": 3.15
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "GMO, DMAC, and PBS amounts unavailable.",
+   "src": "Sections 2.2, 3.2, and 3.4; Table 1; Fig. 4 caption"
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "OG": 6.3
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "GMO, DMAC, and PBS amounts unavailable.",
+   "src": "Sections 2.2, 3.2, and 3.4; Table 1; Fig. 4 caption"
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "OG": 9.45
+   },
+   "extra": {
+    "VEGF": "1 µg in 0.1 mL precursor for the animal experiment"
+   },
+   "drug_loaded": true,
+   "note": "Selected for cellular and animal experiments. Loading for the in vitro release test was unspecified.",
+   "src": "Sections 2.2, 2.11, 3.3, and 3.4; Table 1"
+  },
+  {
+   "label": "blank LLC",
+   "comp": {
+    "OG": 9.45
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Drug-free F4 comparator used for biodegradation and angiogenesis studies.",
+   "src": "Sections 2.11, 3.4, 3.6, and 3.7"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F1",
+   "state": "completely swollen gel",
+   "temp_raw": "37.0 ± 0.5 °C",
+   "with_drug": null,
+   "phase": "Pn3m",
+   "spacing_value": 8.97,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Sections 2.4 and 3.2"
+  },
+  {
+   "label": "F2",
+   "state": "completely swollen gel",
+   "temp_raw": "37.0 ± 0.5 °C",
+   "with_drug": null,
+   "phase": "Pn3m",
+   "spacing_value": 9.89,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Sections 2.4 and 3.2"
+  },
+  {
+   "label": "F3",
+   "state": "completely swollen gel",
+   "temp_raw": "37.0 ± 0.5 °C",
+   "with_drug": null,
+   "phase": "Pn3m",
+   "spacing_value": 11.8,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Sections 2.4 and 3.2"
+  },
+  {
+   "label": "F4",
+   "state": "completely swollen gel",
+   "temp_raw": "37.0 ± 0.5 °C",
+   "with_drug": null,
+   "phase": "Pn3m",
+   "spacing_value": 15.11,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Sections 2.4 and 3.2"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "<200",
+   "sd": null,
+   "unit": "cp",
+   "cond": "At 10 s⁻¹. Shear-thinning curves measured at 25 °C and 37 °C.",
+   "src": "Section 3.3; Fig. 3A caption"
+  },
+  {
+   "label": "F1",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": "≈100",
+   "sd": null,
+   "unit": "kPa",
+   "cond": "Fully swollen gel, 0.5% strain, 0.1 to 100 Hz sweep. Frequency for the quoted value unspecified.",
+   "src": "Sections 2.6 and 3.3; Fig. 3F"
+  },
+  {
+   "label": "F4",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": "≈1.2",
+   "sd": null,
+   "unit": "kPa",
+   "cond": "Fully swollen gel, 0.5% strain, 0.1 to 100 Hz sweep. Frequency for the quoted value unspecified.",
+   "src": "Sections 2.6 and 3.3; Fig. 3F"
+  },
+  {
+   "label": "F4",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": "≈1.2",
+   "sd": null,
+   "unit": "kPa",
+   "cond": "Initial low-strain state at 0.5% strain and 1 Hz in the step-strain test.",
+   "src": "Sections 2.6 and 3.3; Fig. 3G"
+  },
+  {
+   "label": "F4",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": "≈0.06",
+   "sd": null,
+   "unit": "kPa",
+   "cond": "High-strain step at 100% strain and 1 Hz for 100 s.",
+   "src": "Sections 2.6 and 3.3; Fig. 3G"
+  },
+  {
+   "label": "F4",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": "≈1.2",
+   "sd": null,
+   "unit": "kPa",
+   "cond": "Recovery step at 0.5% strain and 1.0 Hz after 100% strain.",
+   "src": "Sections 2.6 and 3.3; Fig. 3G"
+  }
+ ],
+ "release": [
+  {
+   "test": "In vitro cumulative VEGF release measured by ELISA",
+   "labels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "100 µL VEGF-LLC precursor injected into a PET Transwell culture insert in a 24-well plate",
+   "medium": null,
+   "medium_ph": null,
+   "volume_ml": 1,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": "Release medium collected and replaced with 1 mL fresh medium at each sampling.",
+   "duration_raw": "approximately 7 days",
+   "sampling_raw": null,
+   "figure": "Fig. 4A, C–F",
+   "src": "Sections 2.7 and 3.4; Fig. 4 caption",
+   "points": [
+    {
+     "label": "F1",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 9.18,
+     "pct_hi": null,
+     "sd": 0.18,
+     "src": "Section 3.4, cumulative release and approximate study duration"
+    },
+    {
+     "label": "F4",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 64.52,
+     "pct_hi": null,
+     "sd": 5.22,
+     "src": "Section 3.4, cumulative release and approximate study duration"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "F1",
+     "model": "Ritger-Peppas",
+     "params": "n = 0.5526",
+     "src": "Section 3.4; Fig. 4C"
+    },
+    {
+     "label": "F2",
+     "model": "Ritger-Peppas",
+     "params": "n = 0.5524",
+     "src": "Section 3.4; Fig. 4D"
+    },
+    {
+     "label": "F3",
+     "model": "first-order",
+     "params": null,
+     "src": "Section 3.4; Fig. 4E"
+    },
+    {
+     "label": "F4",
+     "model": "first-order",
+     "params": null,
+     "src": "Section 3.4; Fig. 4F"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "F4",
+   "is_control": false,
+   "species": "Sprague Dawley rat",
+   "route": "dorsal subcutaneous injection",
+   "dose_raw": "0.1 mL precursor containing 1 µg VEGF",
+   "sampling_raw": "1, 3, 7, and 14 days for histology and gel volume; 14 days for angiogenesis",
+   "metrics": [
+    {
+     "name": "residual gel volume at day 14",
+     "value": "≈10",
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "gel degradation rate",
+     "value": "≈6.42",
+     "sd": null,
+     "unit": "% per day"
+    },
+    {
+     "name": "mature blood vessels per unit area at day 14 relative to control",
+     "value": "≈4",
+     "sd": null,
+     "unit": "times"
+    }
+   ],
+   "note": "Local inflammation was greater than with free VEGF on days 1 and 3. The difference was no longer significant on day 14.",
+   "src": "Sections 2.11, 3.4, 3.6, and 3.7; Figs. 7 and 8"
+  },
+  {
+   "label": "blank LLC",
+   "is_control": true,
+   "species": "Sprague Dawley rat",
+   "route": "dorsal subcutaneous injection",
+   "dose_raw": "0.1 mL precursor without VEGF",
+   "sampling_raw": "1, 3, 7, and 14 days for gel volume; 14 days for angiogenesis",
+   "metrics": [
+    {
+     "name": "residual gel volume at day 14",
+     "value": "≈30",
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Vessel number at day 14 showed no significant difference from control (p > 0.05).",
+   "src": "Sections 2.11, 3.6, and 3.7; Figs. 7D and 8C"
+  },
+  {
+   "label": "free VEGF",
+   "is_control": true,
+   "species": "Sprague Dawley rat",
+   "route": "subcutaneous injection",
+   "dose_raw": null,
+   "sampling_raw": "1, 3, 7, and 14 days for local histology; 14 days for angiogenesis",
+   "metrics": [],
+   "note": "Vessel number at day 14 showed no significant difference from control.",
+   "src": "Sections 3.6 and 3.7; Fig. 7 caption"
+  },
+  {
+   "label": "control",
+   "is_control": true,
+   "species": "Sprague Dawley rat",
+   "route": null,
+   "dose_raw": null,
+   "sampling_raw": "14 days",
+   "metrics": [],
+   "note": "Reference group for mature blood vessel density. Section 3.7 does not specify a control injection.",
+   "src": "Section 3.7; Fig. 8C"
+  }
+ ],
+ "digitize": [
+  "Fig. 4A shows four cumulative VEGF release curves, F1–F4, over approximately 7 days (n = 3). Section 3.4 gives only F1 and F4 endpoints.",
+  "Fig. 4C–F shows release-model fits for F1–F4, one formulation per panel, over the approximately 7-day experiment. The caption omits the number of fitted curves."
+ ],
+ "flags": [
+  "Section 2.2 refers to Table S1 for detailed compositions. The supplied article omits Tables S1–S3.",
+  "F1–F3 map to ascending OG percentages by inference from Table 1 and Section 3.4. Section 3.3 explicitly identifies F4 as 9.45% OG.",
+  "Sections 2.3 and 3.2 report Lalpha by PLM at 25 °C and a dark hydrated gel at 37 °C. Fig. 1 omits formulation identity.",
+  "Sections 2.4 and 2.6 do not specify VEGF loading for SAXS or rheology specimens. Labels link those measurements by OG content.",
+  "Table 1 omits units. The lattice parameter unit follows from q in nm⁻¹ and Eq. (1) in Section 2.4.",
+  "Table 1 reports q values of 0.99, 0.90, 0.75, and 0.59 for ascending OG concentrations.",
+  "Sections 3.2 and 3.4 report calculated water-channel diameters of 3.69, 4.52, 5.90, and 8.28 nm for ascending OG concentrations.",
+  "Fig. 2D illustrates 33% water at 0% OG and 54% water at 9.45% OG in swollen gels. These percentages describe hydrated states.",
+  "Section 3.3 reports similar precursor viscosity curves across formulations. Only F4 is plotted. G′ exceeded G″ throughout the frequency sweep for all four gels.",
+  "Section 2.7 prints the PET pore diameter as 0.4 mm. Release medium, pH, temperature, and agitation are unspecified; Section 2.5 describes water uptake separately.",
+  "Section 3.4 associates the endpoint percentages with approximately 7 days. F4 release intervals are explicitly 0–24 h, 24–72 h, and 72–168 h.",
+  "Section 2.11 mentions mice once. Sections 2.1, 3.6, and 3.7 identify the experimental animals as Sprague Dawley rats.",
+  "Section 3.6 identifies blank LLC as the biodegradation comparator before calling it 'blank VEGF'. Fig. 7D measures residual gel volume, not VEGF release.",
+  "Fig. 7B caption identifies free VEGF as the organ histology comparator. Section 3.6 identifies untreated rats."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

@@ -1,0 +1,280 @@
+{
+ "pmid": "26188153",
+ "pmcid": null,
+ "doi": "10.1016/j.jconrel.2015.07.008",
+ "year": 2015,
+ "journal": "Journal of Controlled Release",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Pre-formed lamellar coagel (2% w/v 6-O-ascorbyl palmitate in 5% dextrose) forming soft curds and a subcutaneous sustained-release vaccine depot"
+ },
+ "system": "6-O-ascorbyl palmitate (ASC16) in 5% dextrose aqueous solution (Coa-ASC16 coagel)",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": "subcutaneous (mouse, hind limbs or 5 sites); intraperitoneal (mouse, inflammation assays)"
+ },
+ "drugs": [
+  {
+   "name": "ovalbumin (OVA)",
+   "salt_form": null,
+   "loading_raw": "24 μg in 1 mL (in vitro release); 6.6 μg per 250 μL dose (immunization)",
+   "src": "Sections 2.5 and 2.12"
+  },
+  {
+   "name": "IRDye 680RD-labeled ovalbumin (dye-OVA)",
+   "salt_form": null,
+   "loading_raw": "1.2 μg per 50 μL injection",
+   "src": "Section 2.6"
+  },
+  {
+   "name": "CpG-ODN (1826)",
+   "salt_form": null,
+   "loading_raw": "75 μg per 250 μL dose (co-loaded with OVA)",
+   "src": "Sections 2.2 and 2.12"
+  }
+ ],
+ "comp_unit": "% (w/v)",
+ "formulations": [
+  {
+   "label": "Coa-ASC16",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "5% dextrose solution": "aqueous medium"
+   },
+   "drug_loaded": false,
+   "note": "Blank coagel prepared by heating at 72 °C for 15 min in ultrasonic bath then cooling to room temperature",
+   "src": "Section 2.3"
+  },
+  {
+   "label": "OVA/Coa-ASC16 (E-SEM)",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "5% dextrose solution": "aqueous medium",
+    "OVA": "amount not reported"
+   },
+   "drug_loaded": true,
+   "note": "OVA-loaded coagel examined by E-SEM; exact OVA concentration not stated in Section 2.4",
+   "src": "Sections 2.3 and 2.4"
+  },
+  {
+   "label": "OVA/Coa-ASC16 (release)",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "5% dextrose solution": "aqueous medium",
+    "OVA": "24 μg per 1 mL formulation"
+   },
+   "drug_loaded": true,
+   "note": "OVA-loaded coagel used in modified Franz cell in vitro release assay",
+   "src": "Sections 2.3 and 2.5"
+  },
+  {
+   "label": "dye-OVA/Coa-ASC16",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "5% dextrose solution": "aqueous medium",
+    "IRDye 680RD OVA": "1.2 μg per 50 μL dose"
+   },
+   "drug_loaded": true,
+   "note": "Fluorescent dye-labeled OVA coagel for in vivo injection-site persistence imaging",
+   "src": "Sections 2.3 and 2.6"
+  },
+  {
+   "label": "OVA/Coa-ASC16",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "5% dextrose solution": "aqueous medium",
+    "OVA": "6.6 μg per 250 μL dose"
+   },
+   "drug_loaded": true,
+   "note": "OVA-loaded coagel used for subcutaneous mouse immunizations (50 μL/site at 5 sites)",
+   "src": "Sections 2.3 and 2.12"
+  },
+  {
+   "label": "OVA/CpG-ODN/Coa-ASC16",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "5% dextrose solution": "aqueous medium",
+    "OVA": "6.6 μg per 250 μL dose",
+    "CpG-ODN": "75 μg per 250 μL dose"
+   },
+   "drug_loaded": true,
+   "note": "Co-loaded OVA and TLR9 agonist CpG-ODN coagel used for subcutaneous mouse immunizations",
+   "src": "Sections 2.3 and 2.12"
+  }
+ ],
+ "phase": [
+  {
+   "label": "Coa-ASC16",
+   "state": "during preparation above critical micelle temperature",
+   "temp_raw": "> 72 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation",
+   "src": "Sections 1 and 2.3"
+  },
+  {
+   "label": "Coa-ASC16",
+   "state": "coagel at 2% (w/v) ASC16 in 5% dextrose after cooling to room temperature",
+   "temp_raw": "6 °C (E-SEM, 6 Torr)",
+   "with_drug": false,
+   "phase": "lamellar (coagel)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "E-SEM (lamellar XRD and optical birefringence cited from [1,2])",
+   "src": "Sections 1, 2.4, and 3.1; Fig 1C"
+  },
+  {
+   "label": "OVA/Coa-ASC16 (E-SEM)",
+   "state": "OVA-loaded coagel at 2% (w/v) ASC16 in 5% dextrose after cooling to room temperature",
+   "temp_raw": "6 °C (E-SEM, 6 Torr)",
+   "with_drug": true,
+   "phase": "lamellar (coagel)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "E-SEM",
+   "src": "Sections 2.4 and 3.1; Fig 1C"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "OVA/Coa-ASC16 (release)"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": null,
+   "sample": "1 mL (containing 24 μg OVA)",
+   "medium": "Tris-HCl buffer",
+   "medium_ph": 7.2,
+   "volume_ml": 4.3,
+   "temp_c": 37,
+   "agitation": "200 rpm magnetic stirring",
+   "replacement": "0.4 mL withdrawn and replaced by equal volume of receptor medium",
+   "duration_raw": null,
+   "sampling_raw": "periodically, 0.4 mL aliquots",
+   "figure": "Fig 1E",
+   "points": [],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "dye-OVA/Coa-ASC16",
+   "is_control": false,
+   "species": "mouse (C57BL/6)",
+   "route": "subcutaneous (hind limb)",
+   "dose_raw": "50 μL/site (1.2 μg IRDye 680RD OVA/site/mouse)",
+   "sampling_raw": "different times after administration (Fig 1F)",
+   "metrics": [],
+   "note": "Sustained retention of dye-OVA at injection site for several days; numeric curve only in Fig 1F",
+   "src": "Sections 2.6 and 3.1; Fig 1F"
+  },
+  {
+   "label": "dye-OVA in 5% dextrose",
+   "is_control": true,
+   "species": "mouse (C57BL/6)",
+   "route": "subcutaneous (hind limb)",
+   "dose_raw": "50 μL/site (1.2 μg IRDye 680RD OVA/site/mouse)",
+   "sampling_raw": "different times after administration (Fig 1F)",
+   "metrics": [
+    {
+     "name": "injection_site_fluorescence_within_0.3d",
+     "value": "< 5",
+     "sd": null,
+     "unit": "% of initial value"
+    }
+   ],
+   "note": "Rapidly cleared from injection site within 0.3 days",
+   "src": "Sections 2.6 and 3.1; Fig 1F"
+  },
+  {
+   "label": "Coa-ASC16",
+   "is_control": false,
+   "species": "mouse",
+   "route": "subcutaneous",
+   "dose_raw": "50 μL/site",
+   "sampling_raw": "43 h",
+   "metrics": [],
+   "note": "Formed subcutaneous depot nodule immediately after injection, retrieved intact at 43 h",
+   "src": "Sections 2.6 and 3.1; Fig 1D"
+  },
+  {
+   "label": "OVA/Coa-ASC16",
+   "is_control": false,
+   "species": "mouse (WT, Myd88-/-, Tlr4-/-, Il-6-/-)",
+   "route": "subcutaneous (5 sites)",
+   "dose_raw": "250 μL/dose (6.6 μg OVA/mouse/dose) at days 0, 7, 14",
+   "sampling_raw": "day 21",
+   "metrics": [],
+   "note": "Induced anti-OVA IgG1, IgG2c, and IFN-γ in WT; IgG2c and IFN-γ abolished in Myd88-/-; IgG2c abolished in Il-6-/-",
+   "src": "Sections 2.12 and 3.7; Fig 6"
+  },
+  {
+   "label": "OVA/CpG-ODN/Coa-ASC16",
+   "is_control": false,
+   "species": "mouse (WT, Myd88-/-)",
+   "route": "subcutaneous (5 sites)",
+   "dose_raw": "250 μL/dose (6.6 μg OVA, 75 μg CpG-ODN) at days 0, 7, 14",
+   "sampling_raw": "day 21",
+   "metrics": [],
+   "note": "Significantly higher anti-OVA IgG2c titers than OVA/Coa-ASC16 in WT mice (p < 0.001)",
+   "src": "Sections 2.12 and 3.7; Fig 6"
+  },
+  {
+   "label": "OVA solution",
+   "is_control": true,
+   "species": "mouse (WT, Myd88-/-, Il-6-/-)",
+   "route": "subcutaneous (5 sites)",
+   "dose_raw": "250 μL/dose (6.6 μg OVA/mouse/dose) at days 0, 7, 14",
+   "sampling_raw": "day 21",
+   "metrics": [],
+   "note": "Unformulated soluble OVA control; quantitative antibody titers and IFN-γ only in Fig 6",
+   "src": "Sections 2.12 and 3.7; Fig 6"
+  },
+  {
+   "label": "Coa-ASC16",
+   "is_control": false,
+   "species": "mouse (WT, Myd88-/-, Tlr2-/-, Tlr4-/-, Tlr9-/-, Il-6-/-, Ccr2-/-, Nlrp3-/-)",
+   "route": "intraperitoneal",
+   "dose_raw": "50 μL",
+   "sampling_raw": "10 min, 2 h, 6 h",
+   "metrics": [],
+   "note": "Induced cell death, dsDNA release, MyD88-dependent leukocyte recruitment, and TLR9/dsDNA-dependent IL-6 and IL-12 production",
+   "src": "Sections 2.7 and 3.2-3.6; Figs 2-5"
+  }
+ ],
+ "digitize": [
+  "Fig 1E: in vitro OVA release curves of 2 formulations (OVA/Coa-ASC16 and OVA dextrose solution; time span not stated in text)",
+  "Fig 1F: in vivo injection-site fluorescence retention curves of 2 groups (dye-OVA/Coa-ASC16 and dye-OVA dextrose solution) over 21 days",
+  "Fig 6A-C: OVA-specific IgG1 and IgG2c antibody titers and splenocyte IFN-γ production at day 21 across immunization groups"
+ ],
+ "flags": [
+  "PMCID is not reported (article converted from publisher PDF)",
+  "Coa-ASC16 is a hydrated crystalline lamellar coagel below its 72 °C critical micelle temperature rather than fluid-chain Lalpha, though authors call it liquid crystal",
+  "Lamellar XRD and birefringence are cited from prior work [1,2]; only E-SEM morphology was measured in this study",
+  "Separate labels OVA/Coa-ASC16 (E-SEM), OVA/Coa-ASC16 (release), and OVA/Coa-ASC16 were assigned because OVA loading differed (unspecified, 24 μg/mL, and 6.6 μg/250 μL)",
+  "In vitro release (Fig 1E) used plain sintered disc and non-physiological Tris-HCl pH 7.2, omitted duration in text, and included soluble OVA dextrose control"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

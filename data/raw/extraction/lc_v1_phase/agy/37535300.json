@@ -1,0 +1,1043 @@
+{
+ "pmid": "37535300",
+ "pmcid": "PMC10400704",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "other",
+  "reason": "Biophysical phase-behavior study of drug-free hydrated binary lipid bilayers and cubic phases; no drug or dosage form tested"
+ },
+ "system": "Binary lipid mixtures (GMO/DOTAP, phytantriol/DOTAP, GMO/18:1 EthylPC, DOPC/DOTAP) hydrated in water or aqueous NaCl",
+ "route": {
+  "intended": "topical",
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "mol% of lipid mixture",
+ "formulations": [
+  {
+   "label": "90GMOD_25mM",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 25 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": "Multilamellar vesicular structures in CLSM; swelling unmeasurable by USAXS below 50 mM",
+   "src": "Results: 90GMOD dilution behavior; Fig 1A"
+  },
+  {
+   "label": "90GMOD_50mM",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 50 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": "Maximum USAXS-measured lamellar d-spacing in 90GMOD dilution series",
+   "src": "Results: 90GMOD dilution behavior; Fig 1B"
+  },
+  {
+   "label": "90GMOD_130mM",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 130 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": "Shows bimodal coexisting lamellar phases farther from sample meniscus",
+   "src": "Results: 90GMOD dilution behavior; Fig 1D"
+  },
+  {
+   "label": "90GMOD_140mM",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 140 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": "Highest reported concentration in 90GMOD dilution series",
+   "src": "Results: 90GMOD dilution behavior; Fig 1B"
+  },
+  {
+   "label": "0GMOD_50mM",
+   "comp": {
+    "GMO": 0,
+    "DOTAP": 100
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 50 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": "No lamellar phase detected at 50 mM",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "0GMOD_75mM",
+   "comp": {
+    "GMO": 0,
+    "DOTAP": 100
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 75 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "0GMOD_100mM",
+   "comp": {
+    "GMO": 0,
+    "DOTAP": 100
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 100 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "0GMOD_125mM",
+   "comp": {
+    "GMO": 0,
+    "DOTAP": 100
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 125 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "0GMOD_150mM",
+   "comp": {
+    "GMO": 0,
+    "DOTAP": 100
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 150 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "20GMOD_50mM",
+   "comp": {
+    "GMO": 20,
+    "DOTAP": 80
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 50 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": "No lamellar phase detected at 50 mM",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "20GMOD_75mM",
+   "comp": {
+    "GMO": 20,
+    "DOTAP": 80
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 75 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "20GMOD_100mM",
+   "comp": {
+    "GMO": 20,
+    "DOTAP": 80
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 100 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "20GMOD_125mM",
+   "comp": {
+    "GMO": 20,
+    "DOTAP": 80
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 125 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "20GMOD_150mM",
+   "comp": {
+    "GMO": 20,
+    "DOTAP": 80
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 150 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "40GMOD_50mM",
+   "comp": {
+    "GMO": 40,
+    "DOTAP": 60
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 50 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": "No lamellar phase detected at 50 mM",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "40GMOD_75mM",
+   "comp": {
+    "GMO": 40,
+    "DOTAP": 60
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 75 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "40GMOD_100mM",
+   "comp": {
+    "GMO": 40,
+    "DOTAP": 60
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 100 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "40GMOD_125mM",
+   "comp": {
+    "GMO": 40,
+    "DOTAP": 60
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 125 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "40GMOD_150mM",
+   "comp": {
+    "GMO": 40,
+    "DOTAP": 60
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 150 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "60GMOD_50mM",
+   "comp": {
+    "GMO": 60,
+    "DOTAP": 40
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 50 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": "Lamellar repeat distance remained at or below about 100 nm",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "60GMOD_75mM",
+   "comp": {
+    "GMO": 60,
+    "DOTAP": 40
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 75 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "60GMOD_100mM",
+   "comp": {
+    "GMO": 60,
+    "DOTAP": 40
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 100 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "60GMOD_125mM",
+   "comp": {
+    "GMO": 60,
+    "DOTAP": 40
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 125 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "60GMOD_150mM",
+   "comp": {
+    "GMO": 60,
+    "DOTAP": 40
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 150 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "80GMOD_50mM",
+   "comp": {
+    "GMO": 80,
+    "DOTAP": 20
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 50 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": "Only xGMOD composition (0–80 mol% GMO) reaching lamellar d-spacing above about 100 nm",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "80GMOD_75mM",
+   "comp": {
+    "GMO": 80,
+    "DOTAP": 20
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 75 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "80GMOD_100mM",
+   "comp": {
+    "GMO": 80,
+    "DOTAP": 20
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 100 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "80GMOD_125mM",
+   "comp": {
+    "GMO": 80,
+    "DOTAP": 20
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 125 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "80GMOD_150mM",
+   "comp": {
+    "GMO": 80,
+    "DOTAP": 20
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 150 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "90Phyt_10DOTAP",
+   "comp": {
+    "phytantriol": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "water": "10 μL Millipore water added (varied total lipid concentration, Fig 3A)"
+   },
+   "drug_loaded": false,
+   "note": "Swells near-linearly with dilution to upwards of 150 nm lamellar repeat distance",
+   "src": "Results: Dilution behavior of analogous lipid systems; Fig 3A"
+  },
+  {
+   "label": "90GMO_10EthylPC",
+   "comp": {
+    "GMO": 90,
+    "18:1 EthylPC": 10
+   },
+   "extra": {
+    "water": "10 μL Millipore water added (varied total lipid concentration, Fig 3B)"
+   },
+   "drug_loaded": false,
+   "note": "Similar maximum lamellar swelling (>150 nm) to phytantriol/DOTAP, achieved at higher lipid concentration",
+   "src": "Results: Dilution behavior of analogous lipid systems; Fig 3B"
+  },
+  {
+   "label": "90DOPC_10DOTAP_125mM",
+   "comp": {
+    "DOPC": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach 125 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": "Lack of crystalline order detected during USAXS at 125 mM",
+   "src": "Results: Dilution behavior of analogous lipid systems; Fig 3C"
+  },
+  {
+   "label": "90DOPC_10DOTAP_100mM",
+   "comp": {
+    "DOPC": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "water": "10 μL Millipore water added to reach ≤100 mM total lipid"
+   },
+   "drug_loaded": false,
+   "note": "Scattered lamellar crystallites found inconsistently across vertical scans at and below 100 mM",
+   "src": "Results: Dilution behavior of analogous lipid systems; Fig 3C"
+  },
+  {
+   "label": "90GMOD_125mM_NaCl_0.01mM",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "water": "10 μL deionized water added to reach 125 mM total lipid",
+    "NaCl": "0.01 mM in diluent water"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: Effects of salt on 90GMOD swelling behavior; Fig 4"
+  },
+  {
+   "label": "90GMOD_125mM_NaCl_0.1mM",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "water": "10 μL deionized water added to reach 125 mM total lipid",
+    "NaCl": "0.1 mM in diluent water"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: Effects of salt on 90GMOD swelling behavior; Fig 4"
+  },
+  {
+   "label": "90GMOD_125mM_NaCl_1mM",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "water": "10 μL deionized water added to reach 125 mM total lipid",
+    "NaCl": "1 mM in diluent water"
+   },
+   "drug_loaded": false,
+   "note": "Debye length approximately 9.6 nm",
+   "src": "Results: Effects of salt on 90GMOD swelling behavior; Fig 4"
+  },
+  {
+   "label": "90GMOD_125mM_NaCl_10mM",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "water": "10 μL deionized water added to reach 125 mM total lipid",
+    "NaCl": "10 mM in diluent water"
+   },
+   "drug_loaded": false,
+   "note": "Debye length approximately 3.0 nm; condenses from lamellar into double diamond cubic phase",
+   "src": "Results: Effects of salt on 90GMOD swelling behavior; Fig 4"
+  },
+  {
+   "label": "90GMOD_125mM_NaCl_100mM",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "water": "10 μL deionized water added to reach 125 mM total lipid",
+    "NaCl": "100 mM in diluent water"
+   },
+   "drug_loaded": false,
+   "note": "Debye length approximately 9.6 Å",
+   "src": "Results: Effects of salt on 90GMOD swelling behavior; Fig 4"
+  },
+  {
+   "label": "90GMOD_125mM_NaCl_1000mM",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "water": "10 μL deionized water added to reach 125 mM total lipid",
+    "NaCl": "1000 mM in diluent water"
+   },
+   "drug_loaded": false,
+   "note": "Salt increased past 100 mM yields primitive bicontinuous cubic phase",
+   "src": "Results: Effects of salt on 90GMOD swelling behavior; Fig 4"
+  }
+ ],
+ "phase": [
+  {
+   "label": "90GMOD_25mM",
+   "state": "25 mM total lipid in water, equilibrated (multilamellar vesicular structures)",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 340,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "CLSM",
+   "src": "Results: 90GMOD dilution behavior; Fig 1A"
+  },
+  {
+   "label": "90GMOD_50mM",
+   "state": "50 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 206,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "USAXS",
+   "src": "Results: 90GMOD dilution behavior"
+  },
+  {
+   "label": "90GMOD_130mM",
+   "state": "130 mM total lipid in water (bimodal coexisting lamellar phases away from meniscus)",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: 90GMOD dilution behavior; Fig 1D"
+  },
+  {
+   "label": "90GMOD_140mM",
+   "state": "140 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: 90GMOD dilution behavior; Fig 1B"
+  },
+  {
+   "label": "0GMOD_50mM",
+   "state": "50 mM total lipid in water (no lamellar phase; delaminated/disordered)",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "0GMOD_75mM",
+   "state": "75 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "0GMOD_100mM",
+   "state": "100 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "0GMOD_125mM",
+   "state": "125 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "0GMOD_150mM",
+   "state": "150 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "20GMOD_50mM",
+   "state": "50 mM total lipid in water (no lamellar phase; delaminated/disordered)",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "20GMOD_75mM",
+   "state": "75 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "20GMOD_100mM",
+   "state": "100 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "20GMOD_125mM",
+   "state": "125 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "20GMOD_150mM",
+   "state": "150 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "40GMOD_50mM",
+   "state": "50 mM total lipid in water (no lamellar phase; delaminated/disordered)",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "40GMOD_75mM",
+   "state": "75 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "40GMOD_100mM",
+   "state": "100 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "40GMOD_125mM",
+   "state": "125 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "40GMOD_150mM",
+   "state": "150 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "60GMOD_50mM",
+   "state": "50 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "60GMOD_75mM",
+   "state": "75 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "60GMOD_100mM",
+   "state": "100 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "60GMOD_125mM",
+   "state": "125 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "60GMOD_150mM",
+   "state": "150 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "80GMOD_50mM",
+   "state": "50 mM total lipid in water, equilibrated (d > ~100 nm)",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "80GMOD_75mM",
+   "state": "75 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "80GMOD_100mM",
+   "state": "100 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "80GMOD_125mM",
+   "state": "125 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "80GMOD_150mM",
+   "state": "150 mM total lipid in water, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: xGMOD dilution behavior; Fig 2A"
+  },
+  {
+   "label": "90Phyt_10DOTAP",
+   "state": "aqueous dilution series in water (swells to >150 nm d-spacing)",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: Dilution behavior of analogous lipid systems; Fig 3A"
+  },
+  {
+   "label": "90GMO_10EthylPC",
+   "state": "aqueous dilution series in water (swells to >150 nm d-spacing)",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: Dilution behavior of analogous lipid systems; Fig 3B"
+  },
+  {
+   "label": "90DOPC_10DOTAP_125mM",
+   "state": "125 mM total lipid in water (lack of crystalline order)",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: Dilution behavior of analogous lipid systems; Fig 3C"
+  },
+  {
+   "label": "90DOPC_10DOTAP_100mM",
+   "state": "≤100 mM total lipid in water (inconsistent lamellar crystallites across vertical scans)",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha+isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: Dilution behavior of analogous lipid systems; Fig 3C"
+  },
+  {
+   "label": "90GMOD_125mM_NaCl_0.01mM",
+   "state": "125 mM total lipid in 0.01 mM aqueous NaCl, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 97,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "USAXS",
+   "src": "Results: Effects of salt on 90GMOD swelling behavior; Fig 4"
+  },
+  {
+   "label": "90GMOD_125mM_NaCl_0.1mM",
+   "state": "125 mM total lipid in 0.1 mM aqueous NaCl, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: Effects of salt on 90GMOD swelling behavior; Fig 4"
+  },
+  {
+   "label": "90GMOD_125mM_NaCl_1mM",
+   "state": "125 mM total lipid in 1 mM aqueous NaCl, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 72,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "USAXS",
+   "src": "Results: Effects of salt on 90GMOD swelling behavior; Fig 4"
+  },
+  {
+   "label": "90GMOD_125mM_NaCl_10mM",
+   "state": "125 mM total lipid in 10 mM aqueous NaCl, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: Effects of salt on 90GMOD swelling behavior; Fig 4"
+  },
+  {
+   "label": "90GMOD_125mM_NaCl_100mM",
+   "state": "125 mM total lipid in 100 mM aqueous NaCl, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: Effects of salt on 90GMOD swelling behavior; Fig 4"
+  },
+  {
+   "label": "90GMOD_125mM_NaCl_1000mM",
+   "state": "125 mM total lipid in 1000 mM aqueous NaCl, equilibrated",
+   "temp_raw": "ambient temperature",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "USAXS",
+   "src": "Results: Effects of salt on 90GMOD swelling behavior; Fig 4"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Lamellar d-spacing swelling curve of 90GMOD (90:10 mol% GMO/DOTAP) vs lipid concentration (50–140 mM) at ambient temperature",
+   "src": "Fig 1B"
+  },
+  {
+   "what": "Lamellar d-spacing and stability map of xGMOD (0–80 mol% GMO in DOTAP) vs concentration (50–150 mM) at ambient temperature",
+   "src": "Fig 2A"
+  },
+  {
+   "what": "Lamellar d-spacing and stability plots vs lipid concentration for 90:10 mol% phytantriol/DOTAP, GMO/18:1 EthylPC, and DOPC/DOTAP",
+   "src": "Fig 3A-C"
+  },
+  {
+   "what": "Salt-dependent phase progression and SAXS profiles of 125 mM 90GMOD vs NaCl (0.01–1000 mM): Lalpha, Pn3m (QIID), Im3m (QIIP)",
+   "src": "Fig 4"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 1B-C: lamellar d-spacing of 90GMOD vs lipid concentration (50–140 mM) and inverse volume fraction",
+  "Fig 1D: vertical-scan USAXS profiles of 130 mM 90GMOD showing bimodal lamellar peaks",
+  "Fig 2A-B: lamellar d-spacing of 0GMOD–80GMOD vs concentration (50–150 mM) and inverse volume fraction",
+  "Fig 3A-C: lamellar d-spacing vs lipid concentration for 90:10 mol% phytantriol/DOTAP, GMO/18:1 EthylPC, and DOPC/DOTAP",
+  "Fig 4: SAXS/USAXS profiles of 125 mM 90GMOD across 0.01–1000 mM NaCl (Lalpha, Pn3m, Im3m)"
+ ],
+ "flags": [
+  "No drug or release data; article studies fundamental swelling and phase behavior of drug-free binary lipid mixtures",
+  "DOTAP mol% in xGMOD (100, 80, 60, 40, 20) and 90:10 mol% in analogous systems follow stated remainder/90GMOD ratios",
+  "Samples lacking lamellar Bragg peaks (0GMOD/20GMOD/40GMOD at 50 mM; DOPC/DOTAP at 125 mM) are coded as isotropic (delaminated/disordered)",
+  "In 90GMOD salt series (0.01–1000 mM NaCl), d decreased from 97 nm (assigned to 0.01 mM) to 72 nm at 1 mM",
+  "Text states 125 mM 90GMOD forms QIID (Pn3m) at 10 mM NaCl and QIIP (Im3m) past 100 mM (assigned to 1000 mM)",
+  "In xGMOD (50–150 mM, step 25 mM), 75–150 mM phases are Lalpha per linear swelling text; verify individual points in Fig 2A",
+  "Phytantriol supplier, CLSM fluorophore, and counterions of cationic lipids DOTAP and 18:1 EthylPC are not specified in Methods"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1+prompt_v1_phase_addendum.md"
+}

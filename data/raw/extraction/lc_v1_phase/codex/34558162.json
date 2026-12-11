@@ -1,0 +1,193 @@
+{
+ "pmid": "34558162",
+ "pmcid": "PMC9298331",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Drug-free bulk monolinolein–water LLCs were studied for temperature-dependent phase structure and confined-water dynamics."
+ },
+ "system": "Monolinolein–water lyotropic liquid crystals",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "wt %",
+ "formulations": [
+  {
+   "label": "LLC with 30 wt % water",
+   "comp": {
+    "water": 30
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Monolinolein is the lipid. Its mass percentage is not stated.",
+   "src": "Fig 1a–c caption and accompanying SAXS text"
+  },
+  {
+   "label": "Di65-W35",
+   "comp": {
+    "water": 35
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "The text identifies monolinolein as the lipid and explicitly quantifies water.",
+   "src": "Fig 1d–f caption and accompanying SAXS text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LLC with 30 wt % water",
+   "state": "Bulk LLC during heating",
+   "temp_raw": "room temperature; stable up to 31 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 1a accompanying SAXS text"
+  },
+  {
+   "label": "LLC with 30 wt % water",
+   "state": "Bulk LLC used for dielectric measurements",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS phase assignment; GHz BDS measurement",
+   "src": "Fig 1a accompanying SAXS text; Fig 4d caption"
+  },
+  {
+   "label": "LLC with 30 wt % water",
+   "state": "Bulk LLC used for FTIR fitting example",
+   "temp_raw": "28 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS phase interval applied to FTIR condition",
+   "src": "Fig 1a accompanying SAXS text; Fig 3a caption"
+  },
+  {
+   "label": "LLC with 30 wt % water",
+   "state": "Bulk LLC after gyroid-to-diamond transition",
+   "temp_raw": "above 31 °C, up to 49 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 1a accompanying SAXS text"
+  },
+  {
+   "label": "LLC with 30 wt % water",
+   "state": "Bulk LLC during diamond-to-reverse-hexagonal transition",
+   "temp_raw": "49–67 °C",
+   "with_drug": false,
+   "phase": "Pn3m+H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 1a accompanying SAXS text"
+  },
+  {
+   "label": "LLC with 30 wt % water",
+   "state": "Bulk LLC at discontinuity in OH stretching fractions",
+   "temp_raw": "58 °C",
+   "with_drug": false,
+   "phase": "Pn3m+H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS coexistence interval applied to FTIR condition",
+   "src": "Fig 1a accompanying SAXS text; Fig 3c accompanying FTIR text"
+  },
+  {
+   "label": "LLC with 30 wt % water",
+   "state": "Bulk LLC at completion of transition",
+   "temp_raw": "67 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 1a accompanying SAXS text"
+  },
+  {
+   "label": "LLC with 30 wt % water",
+   "state": "Bulk LLC used for dielectric measurements",
+   "temp_raw": "75 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Author-assigned phase for GHz BDS measurement",
+   "src": "Fig 4c–d caption"
+  },
+  {
+   "label": "Di65-W35",
+   "state": "Bulk LLC before diamond-to-reverse-hexagonal transition",
+   "temp_raw": "from 25 °C to transition onset at 49 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 1d–f caption and accompanying SAXS text"
+  },
+  {
+   "label": "Di65-W35",
+   "state": "Bulk LLC during diamond-to-reverse-hexagonal transition",
+   "temp_raw": "49–67 °C",
+   "with_drug": false,
+   "phase": "Pn3m+H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS; same transition interval reported for both samples",
+   "src": "Fig 1d–f caption and accompanying SAXS text"
+  },
+  {
+   "label": "Di65-W35",
+   "state": "Bulk LLC at upper end of transition interval",
+   "temp_raw": "67 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 1d–f caption and accompanying SAXS text"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 1a,d: temperature-resolved SAXS profiles for 30 wt % and 35 wt % water over 25–67 °C; profile counts unspecified.",
+  "Fig 1b,c,e,f: phase-specific water channel diameters and lipid chain lengths versus temperature for both compositions over 25–67 °C."
+ ],
+ "flags": [
+  "Fig 1 text cites the phase diagram from reference 34. Fig 1 presents SAXS profiles and structural dimensions.",
+  "Fig 1 reports relative Bragg peak positions. Water channel diameter and lipid chain length are distinct from lattice parameters and d-spacings.",
+  "Fig 1 text explicitly describes coexistence for 30 wt % water. The 35 wt % coexistence assignment follows the reported matching transition interval.",
+  "Fig 1 and Fig 3: assignments at 28 °C and 58 °C use SAXS intervals. FTIR detects a discontinuity at 58 °C.",
+  "Fig 2a,d: pure monolinolein served as a dielectric reference; no lyotropic phase was assigned.",
+  "Fig 2 discussion attributes storage and loss modulus comparisons to reference 34."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1+prompt_v1_phase_addendum.md"
+}

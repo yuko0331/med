@@ -1,0 +1,516 @@
+{
+ "pmid": "26257519",
+ "pmcid": "PMC4525803",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "In situ forming mucoadhesive liquid crystal precursor for vaginal delivery of curcumin"
+ },
+ "system": "PPG-5-CETETH-20, oleic acid, and 0.5% chitosan dispersion with 16% poloxamer 407",
+ "route": {
+  "intended": "vaginal",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "curcumin",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Materials and methods: Ternary phase diagram construction"
+  }
+ ],
+ "comp_unit": "% wt/wt of ternary base (poloxamer 407 and AVM in extra; drug added)",
+ "formulations": [
+  {
+   "label": "F",
+   "comp": {
+    "PPG-5-CETETH-20": 40,
+    "oleic acid": 50,
+    "0.5% chitosan dispersion": 10
+   },
+   "extra": {
+    "poloxamer 407": "16% added to formulation"
+   },
+   "drug_loaded": false,
+   "note": "Unloaded LC precursor, pH 5.5",
+   "src": "Abstract; Materials and methods; Results"
+  },
+  {
+   "label": "F30",
+   "comp": {
+    "PPG-5-CETETH-20": 40,
+    "oleic acid": 50,
+    "0.5% chitosan dispersion": 10
+   },
+   "extra": {
+    "poloxamer 407": "16% added to formulation",
+    "artificial vaginal mucus": "1:3 (wt/wt) dilution (also reported as 3:1 wt/wt or 30% wt/wt)"
+   },
+   "drug_loaded": false,
+   "note": "F diluted with artificial vaginal mucus (AVM)",
+   "src": "Abstract; Materials and methods; Fig 1 caption"
+  },
+  {
+   "label": "F100",
+   "comp": {
+    "PPG-5-CETETH-20": 40,
+    "oleic acid": 50,
+    "0.5% chitosan dispersion": 10
+   },
+   "extra": {
+    "poloxamer 407": "16% added to formulation",
+    "artificial vaginal mucus": "1:1 (wt/wt) dilution (100% wt/wt)"
+   },
+   "drug_loaded": false,
+   "note": "F diluted with artificial vaginal mucus (AVM)",
+   "src": "Abstract; Materials and methods; Fig 1 caption"
+  },
+  {
+   "label": "FC",
+   "comp": {
+    "PPG-5-CETETH-20": 40,
+    "oleic acid": 50,
+    "0.5% chitosan dispersion": 10
+   },
+   "extra": {
+    "poloxamer 407": "16% added to formulation"
+   },
+   "drug_loaded": true,
+   "note": "CUR-loaded LC precursor, pH 5.5; CUR loading not reported",
+   "src": "Materials and methods: Ternary phase diagram construction"
+  },
+  {
+   "label": "FC30",
+   "comp": {
+    "PPG-5-CETETH-20": 40,
+    "oleic acid": 50,
+    "0.5% chitosan dispersion": 10
+   },
+   "extra": {
+    "poloxamer 407": "16% added to formulation",
+    "artificial vaginal mucus": "1:3 (wt/wt) dilution (also reported as 3:1 wt/wt or 30% wt/wt)"
+   },
+   "drug_loaded": true,
+   "note": "FC diluted with artificial vaginal mucus (AVM)",
+   "src": "Materials and methods: Ternary phase diagram construction"
+  },
+  {
+   "label": "FC100",
+   "comp": {
+    "PPG-5-CETETH-20": 40,
+    "oleic acid": 50,
+    "0.5% chitosan dispersion": 10
+   },
+   "extra": {
+    "poloxamer 407": "16% added to formulation",
+    "artificial vaginal mucus": "1:1 (wt/wt) dilution (100% wt/wt)"
+   },
+   "drug_loaded": true,
+   "note": "FC diluted with artificial vaginal mucus (AVM)",
+   "src": "Materials and methods: Ternary phase diagram construction"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F",
+   "state": "precursor before dilution",
+   "temp_raw": "25°C±0.5°C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Structural characterization PLM; Fig 2"
+  },
+  {
+   "label": "F30",
+   "state": "diluted with AVM (1:3 wt/wt or 30% wt/wt)",
+   "temp_raw": "25°C±0.5°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Structural characterization PLM; Fig 2"
+  },
+  {
+   "label": "F100",
+   "state": "diluted with AVM (1:1 wt/wt or 100% wt/wt)",
+   "temp_raw": "25°C±0.5°C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Structural characterization PLM; Fig 2"
+  },
+  {
+   "label": "FC",
+   "state": "precursor before dilution",
+   "temp_raw": "25°C±0.5°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Structural characterization PLM"
+  },
+  {
+   "label": "FC30",
+   "state": "diluted with AVM (1:3 wt/wt or 30% wt/wt)",
+   "temp_raw": "25°C±0.5°C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Structural characterization PLM"
+  },
+  {
+   "label": "FC100",
+   "state": "diluted with AVM (1:1 wt/wt or 100% wt/wt)",
+   "temp_raw": "25°C±0.5°C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Structural characterization PLM"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Ternary phase diagram of PPG-5-CETETH-20, oleic acid, and 0.5% chitosan dispersion (plus 16% poloxamer 407) at 25°C",
+   "src": "Fig 1; Results: Ternary phase diagram construction"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "F",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.2,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "flow index η (power law τ=κ·γ^η), shear rate 0.01–100 s−1, 37°C",
+   "src": "Table 1"
+  },
+  {
+   "label": "F",
+   "sample": "precursor",
+   "test": "other",
+   "value": 33.2,
+   "sd": null,
+   "unit": "Pa·s",
+   "cond": "consistency index k (power law τ=κ·γ^η), shear rate 0.01–100 s−1, 37°C",
+   "src": "Table 1"
+  },
+  {
+   "label": "F30",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.23,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "flow index η (power law τ=κ·γ^η), shear rate 0.01–100 s−1, 37°C",
+   "src": "Table 1"
+  },
+  {
+   "label": "F30",
+   "sample": "gel",
+   "test": "other",
+   "value": 189.2,
+   "sd": null,
+   "unit": "Pa·s",
+   "cond": "consistency index k (power law τ=κ·γ^η), shear rate 0.01–100 s−1, 37°C",
+   "src": "Table 1"
+  },
+  {
+   "label": "F100",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.21,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "flow index η (power law τ=κ·γ^η), shear rate 0.01–100 s−1, 37°C",
+   "src": "Table 1"
+  },
+  {
+   "label": "F100",
+   "sample": "gel",
+   "test": "other",
+   "value": 2151.0,
+   "sd": null,
+   "unit": "Pa·s",
+   "cond": "consistency index k (power law τ=κ·γ^η), shear rate 0.01–100 s−1, 37°C",
+   "src": "Table 1"
+  },
+  {
+   "label": "FC",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.25,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "flow index η (power law τ=κ·γ^η), shear rate 0.01–100 s−1, 37°C",
+   "src": "Table 1"
+  },
+  {
+   "label": "FC",
+   "sample": "precursor",
+   "test": "other",
+   "value": 7.7,
+   "sd": null,
+   "unit": "Pa·s",
+   "cond": "consistency index k (power law τ=κ·γ^η), shear rate 0.01–100 s−1, 37°C",
+   "src": "Table 1"
+  },
+  {
+   "label": "FC30",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.41,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "flow index η (power law τ=κ·γ^η), shear rate 0.01–100 s−1, 37°C",
+   "src": "Table 1"
+  },
+  {
+   "label": "FC30",
+   "sample": "gel",
+   "test": "other",
+   "value": 73.6,
+   "sd": null,
+   "unit": "Pa·s",
+   "cond": "consistency index k (power law τ=κ·γ^η), shear rate 0.01–100 s−1, 37°C",
+   "src": "Table 1"
+  },
+  {
+   "label": "FC100",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.41,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "flow index η (power law τ=κ·γ^η), shear rate 0.01–100 s−1, 37°C",
+   "src": "Table 1"
+  },
+  {
+   "label": "FC100",
+   "sample": "gel",
+   "test": "other",
+   "value": 971.0,
+   "sd": null,
+   "unit": "Pa·s",
+   "cond": "consistency index k (power law τ=κ·γ^η), shear rate 0.01–100 s−1, 37°C",
+   "src": "Table 1"
+  },
+  {
+   "label": "F",
+   "sample": "precursor",
+   "test": "G_prime",
+   "value": 1.51,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "storage modulus G', shear stress 1 Pa, frequency sweep 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "F",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.41,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "formulation strength S (G'=S·ω^n), shear stress 1 Pa, 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "F",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.42,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "viscoelastic exponent n (G'=S·ω^n), shear stress 1 Pa, 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "F30",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 6879.42,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "storage modulus G', shear stress 1 Pa, frequency sweep 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "F30",
+   "sample": "gel",
+   "test": "other",
+   "value": 2910.11,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "formulation strength S (G'=S·ω^n), shear stress 1 Pa, 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "F30",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.28,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "viscoelastic exponent n (G'=S·ω^n), shear stress 1 Pa, 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "F100",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 683.43,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "storage modulus G', shear stress 1 Pa, frequency sweep 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "F100",
+   "sample": "gel",
+   "test": "other",
+   "value": 394.34,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "formulation strength S (G'=S·ω^n), shear stress 1 Pa, 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "F100",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.18,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "viscoelastic exponent n (G'=S·ω^n), shear stress 1 Pa, 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "FC",
+   "sample": "precursor",
+   "test": "G_prime",
+   "value": 1.85,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "storage modulus G', shear stress 1 Pa, frequency sweep 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "FC",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.25,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "formulation strength S (G'=S·ω^n), shear stress 1 Pa, 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "FC",
+   "sample": "precursor",
+   "test": "other",
+   "value": 0.59,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "viscoelastic exponent n (G'=S·ω^n), shear stress 1 Pa, 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "FC30",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 3154.17,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "storage modulus G', shear stress 1 Pa, frequency sweep 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "FC30",
+   "sample": "gel",
+   "test": "other",
+   "value": 2105.23,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "formulation strength S (G'=S·ω^n), shear stress 1 Pa, 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "FC30",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.14,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "viscoelastic exponent n (G'=S·ω^n), shear stress 1 Pa, 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "FC100",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 434.74,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "storage modulus G', shear stress 1 Pa, frequency sweep 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "FC100",
+   "sample": "gel",
+   "test": "other",
+   "value": 327.26,
+   "sd": null,
+   "unit": "not reported",
+   "cond": "formulation strength S (G'=S·ω^n), shear stress 1 Pa, 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  },
+  {
+   "label": "FC100",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.1,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "viscoelastic exponent n (G'=S·ω^n), shear stress 1 Pa, 0.1–10 Hz, 37°C",
+   "src": "Table 2"
+  }
+ ],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3: mucoadhesion work (N·s) of 6 formulations (F, F30, F100, FC, FC30, FC100) at 37°C",
+  "Fig 4: flow rheograms (up and down curves, 0.01–100 s−1) of 6 formulations at 37°C",
+  "Fig 5: frequency sweep profiles (G' and G'', 0.1–10 Hz) of 6 formulations at 37°C"
+ ],
+ "flags": [
+  "No drug release, permeation, or in vivo study reported; only phase, mucoadhesion, rheology, and in vitro Candida albicans MIC evaluated",
+  "Curcumin loading concentration in FC, FC30, and FC100 is not reported in preparation methods",
+  "AVM dilution for F30/FC30 inconsistently stated as 1:3 wt/wt (Abstract, Methods), 3:1 wt/wt (Fig 1 caption), and 30% AVM (Results)",
+  "16% poloxamer 407 basis is ambiguous (added after mixing 40% PPG-5-CETETH-20, 50% oleic acid, and 10% chitosan dispersion)",
+  "F100 and FC100 hexagonal phase identified by PLM striated texture alone without SAXS to distinguish H1 vs H2; coded as H2",
+  "Table 2 omits units for G' and S and does not specify the oscillation frequency for tabulated G' values",
+  "MIC methods state serial dilutions of 1,000 to 7.8 mg/mL, whereas Table 3 reports MICs in µg/mL (likely unit typo)"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

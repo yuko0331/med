@@ -1,0 +1,506 @@
+{
+ "pmid": "28794904",
+ "pmcid": "PMC5545811",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "matrix_or_solid",
+  "reason": "The oral dosage form is a spray-dried powder precursor. Hydration produces dispersed double-diamond cubic nanoparticles."
+ },
+ "system": "GMO, Pluronic F127, and lactose monohydrate spray-dried with tenofovir disoproxil fumarate",
+ "route": {
+  "intended": "oral",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "tenofovir disoproxil",
+   "salt_form": "fumarate",
+   "loading_raw": "0.5 g TDF per batch; optimized powder contained 36.82 ± 0.542%w/w TDF",
+   "src": "QbD approach; Results, Particle size"
+  }
+ ],
+ "comp_unit": "g per batch",
+ "formulations": [
+  {
+   "label": "B1",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 1.5
+   },
+   "extra": {
+    "Pluronic F127": "100 mg",
+    "measured TDF content": "1.43 ± 0.16 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; QbD approach"
+  },
+  {
+   "label": "B2",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 1.5
+   },
+   "extra": {
+    "Pluronic F127": "60 mg",
+    "measured TDF content": "2.98 ± 0.2 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; QbD approach"
+  },
+  {
+   "label": "B3",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 1.5
+   },
+   "extra": {
+    "Pluronic F127": "20 mg",
+    "measured TDF content": "2.58 ± 0.22 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; QbD approach"
+  },
+  {
+   "label": "B4",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 1
+   },
+   "extra": {
+    "Pluronic F127": "100 mg",
+    "measured TDF content": "2.89 ± 0.46 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; QbD approach"
+  },
+  {
+   "label": "B5",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 1
+   },
+   "extra": {
+    "Pluronic F127": "60 mg",
+    "measured TDF content": "3.68 ± 0.54 mg/10 mg powder",
+    "reported excipient composition": "48.50% w/w GMO, 48.50% w/w lactose monohydrate, and 3% w/w Pluronic F127"
+   },
+   "drug_loaded": true,
+   "note": "Optimized batch.",
+   "src": "Table 1; QbD approach; Results, Particle size"
+  },
+  {
+   "label": "B6",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 1
+   },
+   "extra": {
+    "Pluronic F127": "20 mg",
+    "measured TDF content": "2.6 ± 0.43 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; QbD approach"
+  },
+  {
+   "label": "B7",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 0.5
+   },
+   "extra": {
+    "Pluronic F127": "100 mg",
+    "measured TDF content": "0.98 ± 0.21 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; QbD approach"
+  },
+  {
+   "label": "B8",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 0.5
+   },
+   "extra": {
+    "Pluronic F127": "60 mg",
+    "measured TDF content": "1.14 ± 0.26 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; QbD approach"
+  },
+  {
+   "label": "B9",
+   "comp": {
+    "GMO": 1,
+    "lactose monohydrate": 0.5
+   },
+   "extra": {
+    "Pluronic F127": "20 mg",
+    "measured TDF content": "0.87 ± 0.23 mg/10 mg powder"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; QbD approach"
+  }
+ ],
+ "phase": [
+  {
+   "label": "B5",
+   "state": "300 mg in 5 mL phosphate buffer, pH 6.8; images after 1 h, 10 h, and 24 h",
+   "temp_raw": "room temperature for imaging; 37 ± 0.5 °C for 10 h hydration",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Characterization, Polarized light microscopy; Results, Plane polarized light microscopy; Fig. 2 caption"
+  },
+  {
+   "label": "B5",
+   "state": "hydrated spray-dried powder, cubosome dispersion",
+   "temp_raw": "25 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Characterization and Results, Small angle X-ray scattering; Fig. 3A"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "Dynamic dialysis, optimized LCP",
+   "labels": [
+    "B5"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "LCP equivalent to 10 mg TDF dispersed in water; bag MWCO 14,000 Da",
+   "medium": "phosphate buffer saline",
+   "medium_ph": 7.4,
+   "volume_ml": 200,
+   "temp_c": 37,
+   "agitation": "continuous magnetic stirring at 100 rpm",
+   "replacement": null,
+   "duration_raw": "10 h",
+   "sampling_raw": "3 mL aliquots at predetermined intervals",
+   "figure": "Fig. 6A",
+   "points": [
+    {
+     "label": "B5",
+     "t_raw": 1,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 40,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Discussion, interpretation of initial burst as a loading dose"
+    },
+    {
+     "label": "B5",
+     "t_raw": 10,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 99,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, In vitro drug release"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "B5",
+     "model": "zero order",
+     "params": "R2 = 0.998",
+     "src": "Results, In vitro drug release"
+    }
+   ],
+   "src": "Characterization, In-vitro drug release study; Results, In vitro drug release; Discussion"
+  },
+  {
+   "test": "Dynamic dialysis, solution comparator",
+   "labels": [
+    "TDF solution"
+   ],
+   "is_control": true,
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "TDF solution; bag MWCO 14,000 Da",
+   "medium": "phosphate buffer saline",
+   "medium_ph": 7.4,
+   "volume_ml": 200,
+   "temp_c": 37,
+   "agitation": "continuous magnetic stirring at 100 rpm",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "3 mL aliquots at predetermined intervals",
+   "figure": "Fig. 6A",
+   "points": [
+    {
+     "label": "TDF solution",
+     "t_raw": 2,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "is_control": true,
+     "src": "Results, In vitro drug release"
+    }
+   ],
+   "kinetics": [],
+   "src": "Characterization, In-vitro drug release study; Results, In vitro drug release"
+  },
+  {
+   "test": "Additional pH study",
+   "labels": [
+    "B5"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": null,
+   "medium_ph": 1.2,
+   "volume_ml": null,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": null,
+   "points": [],
+   "kinetics": [
+    {
+     "label": "B5",
+     "model": "zero order",
+     "params": null,
+     "src": "Results, In vitro drug release"
+    }
+   ],
+   "src": "Results, In vitro drug release; data not shown"
+  },
+  {
+   "test": "Additional pH study",
+   "labels": [
+    "B5"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": null,
+   "medium_ph": 4.5,
+   "volume_ml": null,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": null,
+   "points": [],
+   "kinetics": [
+    {
+     "label": "B5",
+     "model": "zero order",
+     "params": null,
+     "src": "Results, In vitro drug release"
+    }
+   ],
+   "src": "Results, In vitro drug release; data not shown"
+  },
+  {
+   "test": "Additional pH study",
+   "labels": [
+    "B5"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": null,
+   "medium_ph": 6.8,
+   "volume_ml": null,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": null,
+   "points": [],
+   "kinetics": [
+    {
+     "label": "B5",
+     "model": "zero order",
+     "params": null,
+     "src": "Results, In vitro drug release"
+    }
+   ],
+   "src": "Results, In vitro drug release; data not shown"
+  }
+ ],
+ "permeation": [
+  {
+   "label": "B5",
+   "membrane": "goat intestinal membrane, Franz cell",
+   "metric": "cumulative TDF permeated at 10 h",
+   "value": 98.54,
+   "sd": 1,
+   "unit": "%",
+   "src": "Results, In vitro intestine permeation study; Fig. 6B"
+  },
+  {
+   "label": "B5",
+   "membrane": "goat intestinal membrane, Franz cell",
+   "metric": "average permeation flux",
+   "value": 0.21,
+   "sd": 0.12,
+   "unit": "%/h",
+   "src": "Results, In vitro intestine permeation study"
+  },
+  {
+   "label": "B5",
+   "membrane": "non-everted goat intestinal sac, without digestive enzyme",
+   "metric": "cumulative TDF permeated at 6 h",
+   "value": 86,
+   "sd": 1.5,
+   "unit": "%",
+   "src": "Results, Ex vivo permeation study by non-everted intestine sac method"
+  },
+  {
+   "label": "B5",
+   "membrane": "non-everted goat intestinal sac, with pancreatic extract",
+   "metric": "cumulative TDF permeated at 6 h",
+   "value": 98,
+   "sd": 1,
+   "unit": "%",
+   "src": "Results, Ex vivo permeation study by non-everted intestine sac method"
+  },
+  {
+   "label": "B5",
+   "membrane": "non-everted goat intestinal sac, without digestive enzyme",
+   "metric": "permeation flux",
+   "value": 17.45,
+   "sd": 1.34,
+   "unit": "%/h",
+   "src": "Table 2"
+  },
+  {
+   "label": "B5",
+   "membrane": "non-everted goat intestinal sac, with pancreatic extract",
+   "metric": "permeation flux",
+   "value": 21.86,
+   "sd": 1.0,
+   "unit": "%/h",
+   "src": "Table 2"
+  },
+  {
+   "label": "B5",
+   "membrane": "non-everted goat intestinal sac, without digestive enzyme",
+   "metric": "apparent permeation coefficient",
+   "value": 11.11,
+   "sd": 2.2,
+   "unit": "cm/h",
+   "src": "Table 2"
+  },
+  {
+   "label": "B5",
+   "membrane": "non-everted goat intestinal sac, with pancreatic extract",
+   "metric": "apparent permeation coefficient",
+   "value": 13.91,
+   "sd": 2.31,
+   "unit": "cm/h",
+   "src": "Table 2"
+  },
+  {
+   "label": "B5",
+   "membrane": "everted goat intestinal sac, without digestive enzyme",
+   "metric": "cumulative TDF permeated at 10 h",
+   "value": 79,
+   "sd": 1.5,
+   "unit": "%",
+   "src": "Results, Ex vivo permeation everted intestine sac method"
+  },
+  {
+   "label": "B5",
+   "membrane": "everted goat intestinal sac, with pancreatic extract",
+   "metric": "cumulative TDF permeated at 6 h",
+   "value": 97,
+   "sd": 1,
+   "unit": "%",
+   "src": "Results, Ex vivo permeation everted intestine sac method"
+  },
+  {
+   "label": "B5",
+   "membrane": "everted goat intestinal sac, without digestive enzyme",
+   "metric": "permeation flux",
+   "value": 11.94,
+   "sd": 1.28,
+   "unit": "%/h",
+   "src": "Table 2"
+  },
+  {
+   "label": "B5",
+   "membrane": "everted goat intestinal sac, with pancreatic extract",
+   "metric": "permeation flux",
+   "value": 16.86,
+   "sd": 1.34,
+   "unit": "%/h",
+   "src": "Table 2"
+  },
+  {
+   "label": "B5",
+   "membrane": "everted goat intestinal sac, without digestive enzyme",
+   "metric": "apparent permeation coefficient",
+   "value": 7.6,
+   "sd": 1.57,
+   "unit": "cm/h",
+   "src": "Table 2"
+  },
+  {
+   "label": "B5",
+   "membrane": "everted goat intestinal sac, with pancreatic extract",
+   "metric": "apparent permeation coefficient",
+   "value": 10.73,
+   "sd": 1.84,
+   "unit": "cm/h",
+   "src": "Table 2"
+  }
+ ],
+ "invivo": [],
+ "digitize": [
+  "Fig. 6A: Two dialysis release curves, B5 and TDF solution. B5 release is reported through 10 h.",
+  "Fig. 6B: Two Franz-cell permeation curves, B5 and TDF solution. Results describe 10 h; Methods specify sampling for 12 h.",
+  "Fig. 7A: Four non-everted intestinal sac permeation curves over 10 h, B5 and TDF solution each with and without digestive enzyme.",
+  "Fig. 7B: Four everted intestinal sac permeation curves over 10 h, B5 and TDF solution each with and without digestive enzyme."
+ ],
+ "flags": [
+  "Results, Particle size: B5 was selected as optimized. Subsequent measurements labeled only “TDF loaded LCP” are assigned to B5.",
+  "Results, Particle size: B5 measured 98.042 ± 1.54 µm dry and 74.5 ± 0.068 nm hydrated. No bulk hydrated gel was characterized.",
+  "Results, SAXS: Pn3m is inferred from the reported double-diamond architecture and √2:√3:√4:√6:√8:√9 peak sequence.",
+  "Discussion: Around 40% within 1 h is the authors’ interpretation of the release profile as a potential loading dose.",
+  "Results, In vitro drug release: Dialysis is inferred for additional pH tests from the common release method. Individual protocols and fit coefficients are unreported.",
+  "Results, Particle size: B5 yield was 43.41% in text and 49.37 ± 2.45% in Table 1.",
+  "Results, In vitro intestine permeation: TDF solution reached 37.98 ± 1.5% at 10 h, with average flux 0.04 ± 0.02%/h.",
+  "Results, In vitro intestine permeation: B5 zero-order R2 = 0.994 and Korsmeyer-Peppas R2 = 0.991, n = 0.631 describe Franz-cell transport.",
+  "Results, Non-everted sac: TDF solution reached 26 ± 2% at 10 h with and without enzyme. B5 zero-order R2 = 0.990.",
+  "Results, Everted sac: TDF solution reached 31 ± 2% at 10 h with and without enzyme.",
+  "Results, Everted sac: B5 zero-order R2 = 0.996 and Korsmeyer-Peppas R2 = 0.992, n = 0.477 describe intestinal transport.",
+  "Table 2: Non-everted TDF solution flux without/with enzyme was 3.41 ± 0.21/3.62 ± 0.37 %/h. Corresponding coefficients were 2.17 ± 1.04/2.3 ± 1.11 cm/h.",
+  "Table 2: Everted TDF solution flux without/with enzyme was 3.07 ± 1.03/3.70 ± 1.34 %/h. Corresponding coefficients were 1.95 ± 1.27/2.35 ± 1.18 cm/h.",
+  "Table 2 coefficient heading has a trailing “2” after “(cm/h)”. Methods give cm/min for the coefficient and µg/mL for flux.",
+  "Non-everted sac text gives 21.86 ± 1.01%/h and coefficient 11.11 ± 2.19. Table 2 gives SDs of 1.0 and 2.2, respectively.",
+  "Ex vivo sac methods: The bath contained Krebs-Ringer phosphate buffer saline and isopropyl alcohol (7:3, v/v). Enzyme-treated sacs contained 2 mL pancreatic extract."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

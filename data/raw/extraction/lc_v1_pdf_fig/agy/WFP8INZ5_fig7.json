@@ -1,0 +1,485 @@
+{
+ "task_id": "WFP8INZ5_fig7",
+ "image_size": [
+  929,
+  730
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "release",
+   "plot_bbox_px": [
+    199,
+    42,
+    818,
+    454
+   ],
+   "x_axis": {
+    "title": "Time (hour)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 199
+     },
+     {
+      "value": 50,
+      "px": 323
+     },
+     {
+      "value": 100,
+      "px": 446
+     },
+     {
+      "value": 150,
+      "px": 570
+     },
+     {
+      "value": 200,
+      "px": 694
+     },
+     {
+      "value": 250,
+      "px": 818
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 454
+     },
+     {
+      "value": 2,
+      "px": 385
+     },
+     {
+      "value": 4,
+      "px": 317
+     },
+     {
+      "value": 6,
+      "px": 248
+     },
+     {
+      "value": 8,
+      "px": 179
+     },
+     {
+      "value": 10,
+      "px": 110
+     },
+     {
+      "value": 12,
+      "px": 42
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "CE-forming ME",
+     "label": "CE-forming ME (progesterone)",
+     "style": "filled black circles, solid black regression line with dashed 95% confidence bands",
+     "points": [
+      {
+       "x": 0.8,
+       "y": 0.09,
+       "y_err": null,
+       "px": [
+        201,
+        451
+       ]
+      },
+      {
+       "x": 2.01,
+       "y": 0.25,
+       "y_err": null,
+       "px": [
+        204,
+        445
+       ]
+      },
+      {
+       "x": 3.83,
+       "y": 0.41,
+       "y_err": null,
+       "px": [
+        208,
+        440
+       ]
+      },
+      {
+       "x": 6.25,
+       "y": 0.6,
+       "y_err": null,
+       "px": [
+        214,
+        433
+       ]
+      },
+      {
+       "x": 10.9,
+       "y": 0.89,
+       "y_err": null,
+       "px": [
+        226,
+        423
+       ]
+      },
+      {
+       "x": 23.63,
+       "y": 1.85,
+       "y_err": 0.31,
+       "px": [
+        257,
+        390
+       ]
+      },
+      {
+       "x": 50.09,
+       "y": 3.61,
+       "y_err": null,
+       "px": [
+        323,
+        330
+       ]
+      },
+      {
+       "x": 75.95,
+       "y": 5.04,
+       "y_err": null,
+       "px": [
+        387,
+        281
+       ]
+      },
+      {
+       "x": 99.98,
+       "y": 6.14,
+       "y_err": 0.2,
+       "px": [
+        446,
+        243
+       ]
+      },
+      {
+       "x": 123.22,
+       "y": 7.17,
+       "y_err": null,
+       "px": [
+        504,
+        207
+       ]
+      },
+      {
+       "x": 146.85,
+       "y": 8.16,
+       "y_err": null,
+       "px": [
+        562,
+        173
+       ]
+      },
+      {
+       "x": 176.14,
+       "y": 9.23,
+       "y_err": 0.35,
+       "px": [
+        635,
+        137
+       ]
+      },
+      {
+       "x": 244.02,
+       "y": 10.93,
+       "y_err": 0.42,
+       "px": [
+        803,
+        78
+       ]
+      }
+     ],
+     "note": "Series identified from printed figure caption; early markers at t <= 11 h partially overlap with the other series, and error bars are only visible where SD exceeds symbol size (at ~24 h and ~100 h only the upper cap is unobstructed)."
+    },
+    {
+     "legend": "LC-forming ME",
+     "label": "LC-forming ME (progesterone)",
+     "style": "filled black diamonds, solid black regression line with dashed 95% confidence bands",
+     "points": [
+      {
+       "x": 0.8,
+       "y": 0.06,
+       "y_err": null,
+       "px": [
+        201,
+        452
+       ]
+      },
+      {
+       "x": 2.01,
+       "y": 0.16,
+       "y_err": null,
+       "px": [
+        204,
+        448
+       ]
+      },
+      {
+       "x": 4.03,
+       "y": 0.28,
+       "y_err": null,
+       "px": [
+        209,
+        444
+       ]
+      },
+      {
+       "x": 6.45,
+       "y": 0.44,
+       "y_err": null,
+       "px": [
+        215,
+        439
+       ]
+      },
+      {
+       "x": 10.9,
+       "y": 0.7,
+       "y_err": null,
+       "px": [
+        226,
+        430
+       ]
+      },
+      {
+       "x": 24.23,
+       "y": 1.4,
+       "y_err": null,
+       "px": [
+        259,
+        406
+       ]
+      },
+      {
+       "x": 50.29,
+       "y": 2.69,
+       "y_err": null,
+       "px": [
+        323,
+        361
+       ]
+      },
+      {
+       "x": 76.15,
+       "y": 3.65,
+       "y_err": null,
+       "px": [
+        387,
+        328
+       ]
+      },
+      {
+       "x": 100.19,
+       "y": 4.32,
+       "y_err": null,
+       "px": [
+        447,
+        305
+       ]
+      },
+      {
+       "x": 123.22,
+       "y": 4.93,
+       "y_err": 0.33,
+       "px": [
+        504,
+        284
+       ]
+      },
+      {
+       "x": 147.05,
+       "y": 5.62,
+       "y_err": null,
+       "px": [
+        563,
+        261
+       ]
+      },
+      {
+       "x": 176.14,
+       "y": 6.45,
+       "y_err": null,
+       "px": [
+        635,
+        232
+       ]
+      },
+      {
+       "x": 244.02,
+       "y": 7.55,
+       "y_err": null,
+       "px": [
+        803,
+        194
+       ]
+      }
+     ],
+     "note": "Series identified from printed figure caption; diamond markers at t <= 25 h are partially occluded by overlapping markers and regression curves, with best readings estimated from exposed diamond vertices and curve trajectory."
+    },
+    {
+     "legend": "oil solution",
+     "label": "oil solution",
+     "style": "filled black upward triangles, solid black regression line with dashed 95% confidence bands",
+     "points": [
+      {
+       "x": 0.8,
+       "y": 0.06,
+       "y_err": null,
+       "px": [
+        201,
+        452
+       ]
+      },
+      {
+       "x": 2.01,
+       "y": 0.15,
+       "y_err": null,
+       "px": [
+        204,
+        449
+       ]
+      },
+      {
+       "x": 4.03,
+       "y": 0.25,
+       "y_err": null,
+       "px": [
+        209,
+        445
+       ]
+      },
+      {
+       "x": 6.45,
+       "y": 0.41,
+       "y_err": null,
+       "px": [
+        215,
+        440
+       ]
+      },
+      {
+       "x": 10.9,
+       "y": 0.61,
+       "y_err": null,
+       "px": [
+        226,
+        433
+       ]
+      },
+      {
+       "x": 26.66,
+       "y": 1.4,
+       "y_err": null,
+       "px": [
+        265,
+        406
+       ]
+      },
+      {
+       "x": 51.91,
+       "y": 2.36,
+       "y_err": null,
+       "px": [
+        327,
+        373
+       ]
+      },
+      {
+       "x": 75.95,
+       "y": 3.11,
+       "y_err": null,
+       "px": [
+        387,
+        347
+       ]
+      },
+      {
+       "x": 100.19,
+       "y": 3.73,
+       "y_err": null,
+       "px": [
+        447,
+        326
+       ]
+      },
+      {
+       "x": 123.22,
+       "y": 4.22,
+       "y_err": null,
+       "px": [
+        504,
+        309
+       ]
+      },
+      {
+       "x": 147.05,
+       "y": 4.72,
+       "y_err": null,
+       "px": [
+        563,
+        292
+       ]
+      },
+      {
+       "x": 176.14,
+       "y": 5.18,
+       "y_err": null,
+       "px": [
+        635,
+        276
+       ]
+      },
+      {
+       "x": 244.02,
+       "y": 6.0,
+       "y_err": null,
+       "px": [
+        803,
+        248
+       ]
+      }
+     ],
+     "note": "Series identified from printed figure caption; early markers at t <= 27 h partially overlap with the other series, with positions read from the exposed lower base corners of each upward triangle."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "No in-plot legend box; series symbols are specified in the printed caption below the plot. Solid curves are nonlinear first-order regression fits and dashed lines are 95% confidence bands. Early points (t <= 11 h and ~24-27 h) overlap partially across series."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "WFP8INZ5_fig7.png",
+  "size": [
+   929,
+   730
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

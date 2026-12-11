@@ -1,0 +1,659 @@
+{
+ "pmid": "unknown",
+ "pmcid": "unknown",
+ "doi": "10.31083/ph.2017.6190",
+ "year": 2017,
+ "journal": "Pharmazie",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable in situ reversed hexagonal LC precursor forming H2 gel upon water absorption in periodontal pocket"
+ },
+ "system": "Phytantriol (PT), propylene glycol (PG), water, and vitamin E acetate (VitEA)",
+ "route": {
+  "intended": "periodontal pocket (local intra-pocket injection)",
+  "in_vivo": "periodontal pocket (rat, local intra-pocket injection)"
+ },
+ "drugs": [
+  {
+   "name": "minocycline",
+   "salt_form": "hydrochloride",
+   "loading_raw": "20 mg·g-1",
+   "src": "Table 1; Section 3.2"
+  }
+ ],
+ "comp_unit": "wt% of vehicle (drug in mg·g-1)",
+ "formulations": [
+  {
+   "label": "F1",
+   "comp": {
+    "PT": 56,
+    "PG": 27,
+    "VitEA": 7,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg·g-1"
+   },
+   "drug_loaded": true,
+   "note": "Optimal ISH2; homogeneous transparent fluid after 72 h; pH 5.37±0.06",
+   "src": "Table 1; Table 2; Section 2.1"
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "PT": 54,
+    "PG": 27,
+    "VitEA": 9,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg·g-1"
+   },
+   "drug_loaded": true,
+   "note": "Homogeneous transparent fluid after 72 h; pH 5.25±0.05",
+   "src": "Table 1; Table 2; Section 2.1"
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "PT": 52,
+    "PG": 27,
+    "VitEA": 11,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg·g-1"
+   },
+   "drug_loaded": true,
+   "note": "Homogeneous transparent fluid after 72 h; pH 5.30±0.04",
+   "src": "Table 1; Table 2; Section 2.1"
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "PT": 50,
+    "PG": 27,
+    "VitEA": 13,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg·g-1"
+   },
+   "drug_loaded": true,
+   "note": "Homogeneous transparent fluid after 72 h; pH 5.18±0.07",
+   "src": "Table 1; Table 2; Section 2.1"
+  },
+  {
+   "label": "F5",
+   "comp": {
+    "PT": 48,
+    "PG": 27,
+    "VitEA": 15,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg·g-1"
+   },
+   "drug_loaded": true,
+   "note": "Heterogeneous, separated into two phases after 72 h standing; screened out",
+   "src": "Table 1; Section 2.1"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F1",
+   "state": "precursor after 72 h standing",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Section 2.1; Section 3.3; Fig 2a"
+  },
+  {
+   "label": "F2",
+   "state": "precursor after 72 h standing",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Section 2.1; Section 3.3"
+  },
+  {
+   "label": "F3",
+   "state": "precursor after 72 h standing",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Section 2.1; Section 3.3"
+  },
+  {
+   "label": "F4",
+   "state": "precursor after 72 h standing",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Section 2.1; Section 3.3"
+  },
+  {
+   "label": "F1",
+   "state": "in excess water",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Section 2.1; Section 3.3; Fig 2b; Fig 3"
+  },
+  {
+   "label": "F2",
+   "state": "in excess water",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Section 2.1; Section 3.3; Fig 3"
+  },
+  {
+   "label": "F3",
+   "state": "in excess water",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Section 2.1; Section 3.3; Fig 3"
+  },
+  {
+   "label": "F4",
+   "state": "in excess water",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Section 2.1; Section 3.3; Fig 3"
+  },
+  {
+   "label": "F1",
+   "state": "in excess water after 72 h",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.2; Section 3.4; Fig 4"
+  },
+  {
+   "label": "F1",
+   "state": "in excess water after 72 h",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.2; Section 3.4; Fig 4"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "dental syringe, 0.5 mm inner diameter, room temperature",
+   "src": "Table 2; Section 3.6.1"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "dental syringe, 0.5 mm inner diameter, room temperature",
+   "src": "Table 2; Section 3.6.1"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "dental syringe, 0.5 mm inner diameter, room temperature",
+   "src": "Table 2; Section 3.6.1"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "dental syringe, 0.5 mm inner diameter, room temperature",
+   "src": "Table 2; Section 3.6.1"
+  },
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "≤15",
+   "sd": null,
+   "unit": "min",
+   "cond": "in situ in rat periodontal pocket, probed at 10, 15, 30, 60, 120 min",
+   "src": "Table 2; Section 3.6.2"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "≤15",
+   "sd": null,
+   "unit": "min",
+   "cond": "in situ in rat periodontal pocket, probed at 10, 15, 30, 60, 120 min",
+   "src": "Table 2; Section 3.6.2"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "≤30",
+   "sd": null,
+   "unit": "min",
+   "cond": "in situ in rat periodontal pocket, probed at 10, 15, 30, 60, 120 min",
+   "src": "Table 2; Section 3.6.2"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "≤60",
+   "sd": null,
+   "unit": "min",
+   "cond": "in situ in rat periodontal pocket, probed at 10, 15, 30, 60, 120 min",
+   "src": "Table 2; Section 3.6.2"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 14,
+   "sample": "0.5 g formulation",
+   "medium": "PBS (0.01 M, pH 7.4)",
+   "medium_ph": 7.4,
+   "volume_ml": 6,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 60 rpm",
+   "replacement": "complete medium replacement",
+   "duration_raw": "240 h",
+   "sampling_raw": "0.5, 1, 2, 4, 6, 8, 12, 24, 48, 72, 96, 120, 144, 168, 192, 216, 240 h",
+   "figure": "Fig 7a",
+   "points": [
+    {
+     "label": "F1",
+     "t_raw": 240,
+     "t_unit": "h",
+     "op": ">",
+     "pct": 95,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.5.1 text"
+    }
+   ],
+   "kinetics": []
+  },
+  {
+   "test": "R2",
+   "labels": [
+    "F1"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 14,
+   "sample": "0.5 g formulation",
+   "medium": "PBS (0.01 M, pH 7.4)",
+   "medium_ph": 7.4,
+   "volume_ml": 6,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 60 rpm",
+   "replacement": "complete medium replacement",
+   "duration_raw": "240 h",
+   "sampling_raw": "0.5, 1, 2, 4, 6, 8, 12, 24, 48, 72, 96, 120, 144, 168, 192, 216, 240 h",
+   "figure": "Fig 7b",
+   "points": [
+    {
+     "label": "F1",
+     "t_raw": 240,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 90,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 2.5.2 text"
+    }
+   ],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "F1",
+   "is_control": false,
+   "species": "rat (male SPF, 3 months, 300±20 g)",
+   "route": "periodontal pocket (intra-pocket injection)",
+   "dose_raw": "0.5 g (10 mg MH), weekly for 28 days",
+   "sampling_raw": "1, 2, 3, 4 weeks",
+   "metrics": [
+    {
+     "name": "GI_1w",
+     "value": 2.8,
+     "sd": 0.092,
+     "unit": "score"
+    },
+    {
+     "name": "GI_2w",
+     "value": 2.062,
+     "sd": 0.112,
+     "unit": "score"
+    },
+    {
+     "name": "GI_3w",
+     "value": 1.281,
+     "sd": 0.046,
+     "unit": "score"
+    },
+    {
+     "name": "GI_4w",
+     "value": 0.567,
+     "sd": 0.033,
+     "unit": "score"
+    },
+    {
+     "name": "PD_1w",
+     "value": 1.619,
+     "sd": 0.09,
+     "unit": "mm"
+    },
+    {
+     "name": "PD_2w",
+     "value": 1.493,
+     "sd": 0.07,
+     "unit": "mm"
+    },
+    {
+     "name": "PD_3w",
+     "value": 1.168,
+     "sd": 0.089,
+     "unit": "mm"
+    },
+    {
+     "name": "PD_4w",
+     "value": 0.747,
+     "sd": 0.069,
+     "unit": "mm"
+    },
+    {
+     "name": "ABL_4w",
+     "value": 0.51,
+     "sd": 0.005,
+     "unit": "not reported"
+    }
+   ],
+   "note": "Labeled 2%MH-loaded ISH2 in Tables 3-5; chronic periodontitis model; n=5 (n=4 stated for ABL in Section 3.8)",
+   "src": "Tables 3-5; Section 2.6; Section 3.8"
+  },
+  {
+   "label": "Periocline®",
+   "is_control": true,
+   "species": "rat (male SPF, 3 months, 300±20 g)",
+   "route": "periodontal pocket (intra-pocket injection)",
+   "dose_raw": "0.5 g (10 mg MH), weekly for 28 days",
+   "sampling_raw": "1, 2, 3, 4 weeks",
+   "metrics": [
+    {
+     "name": "GI_1w",
+     "value": 2.8,
+     "sd": 0.1,
+     "unit": "score"
+    },
+    {
+     "name": "GI_2w",
+     "value": 2.067,
+     "sd": 0.251,
+     "unit": "score"
+    },
+    {
+     "name": "GI_3w",
+     "value": 1.267,
+     "sd": 0.057,
+     "unit": "score"
+    },
+    {
+     "name": "GI_4w",
+     "value": 0.633,
+     "sd": 0.058,
+     "unit": "score"
+    },
+    {
+     "name": "PD_1w",
+     "value": 1.67,
+     "sd": 0.032,
+     "unit": "mm"
+    },
+    {
+     "name": "PD_2w",
+     "value": 1.494,
+     "sd": 0.067,
+     "unit": "mm"
+    },
+    {
+     "name": "PD_3w",
+     "value": 1.121,
+     "sd": 0.047,
+     "unit": "mm"
+    },
+    {
+     "name": "PD_4w",
+     "value": 0.724,
+     "sd": 0.018,
+     "unit": "mm"
+    },
+    {
+     "name": "ABL_4w",
+     "value": 0.507,
+     "sd": 0.007,
+     "unit": "not reported"
+    }
+   ],
+   "note": "Marketed minocycline ointment positive control (labeled Reference in Tables 3-5)",
+   "src": "Tables 3-5; Section 2.6; Section 3.8"
+  },
+  {
+   "label": "Model",
+   "is_control": true,
+   "species": "rat (male SPF, 3 months, 300±20 g)",
+   "route": null,
+   "dose_raw": null,
+   "sampling_raw": "1, 2, 3, 4 weeks",
+   "metrics": [
+    {
+     "name": "GI_1w",
+     "value": 3.0,
+     "sd": 0.1,
+     "unit": "score"
+    },
+    {
+     "name": "GI_2w",
+     "value": 2.267,
+     "sd": 0.058,
+     "unit": "score"
+    },
+    {
+     "name": "GI_3w",
+     "value": 1.5,
+     "sd": 0.1,
+     "unit": "score"
+    },
+    {
+     "name": "GI_4w",
+     "value": 1.1,
+     "sd": 0.1,
+     "unit": "score"
+    },
+    {
+     "name": "PD_1w",
+     "value": 1.873,
+     "sd": 0.06,
+     "unit": "mm"
+    },
+    {
+     "name": "PD_2w",
+     "value": 1.756,
+     "sd": 0.048,
+     "unit": "mm"
+    },
+    {
+     "name": "PD_3w",
+     "value": 1.667,
+     "sd": 0.017,
+     "unit": "mm"
+    },
+    {
+     "name": "PD_4w",
+     "value": 1.516,
+     "sd": 0.032,
+     "unit": "mm"
+    },
+    {
+     "name": "ABL_4w",
+     "value": 1.812,
+     "sd": 0.076,
+     "unit": "not reported"
+    }
+   ],
+   "note": "Untreated chronic periodontitis model induced by 10-week molar silk ligation and 100 g·L-1 sucrose water",
+   "src": "Tables 3-5; Section 2.6; Section 3.8"
+  },
+  {
+   "label": "Control",
+   "is_control": true,
+   "species": "rat (male SPF, 3 months, 300±20 g)",
+   "route": null,
+   "dose_raw": null,
+   "sampling_raw": "1, 2, 3, 4 weeks",
+   "metrics": [
+    {
+     "name": "GI_1w",
+     "value": 0.5,
+     "sd": 0.1,
+     "unit": "score"
+    },
+    {
+     "name": "GI_2w",
+     "value": 0.4,
+     "sd": 0.0,
+     "unit": "score"
+    },
+    {
+     "name": "GI_3w",
+     "value": 0.433,
+     "sd": 0.058,
+     "unit": "score"
+    },
+    {
+     "name": "GI_4w",
+     "value": 0.467,
+     "sd": 0.058,
+     "unit": "score"
+    },
+    {
+     "name": "PD_1w",
+     "value": 0.629,
+     "sd": 0.021,
+     "unit": "mm"
+    },
+    {
+     "name": "PD_2w",
+     "value": 0.653,
+     "sd": 0.027,
+     "unit": "mm"
+    },
+    {
+     "name": "PD_3w",
+     "value": 0.669,
+     "sd": 0.031,
+     "unit": "mm"
+    },
+    {
+     "name": "PD_4w",
+     "value": 0.659,
+     "sd": 0.029,
+     "unit": "mm"
+    },
+    {
+     "name": "ABL_4w",
+     "value": 0.437,
+     "sd": 0.051,
+     "unit": "not reported"
+    }
+   ],
+   "note": "Normal healthy unligated rats",
+   "src": "Tables 3-5; Section 2.6"
+  }
+ ],
+ "digitize": [
+  "Fig 7a: MH release curves of 4 formulations (F1-F4) over 240 h with 0-12 h inset",
+  "Fig 7b: MH release curves of F1 (ISH2) and Periocline ointment over 240 h with 0-12 h inset",
+  "Fig 5: G' and G'' frequency sweeps (0.01-100 rad·s-1) for F1 precursor (25 °C) and hydrated gel (37 °C)",
+  "Fig 6: shear stress and viscosity flow curves (1-200 s-1, 25 °C) of F1 precursor"
+ ],
+ "flags": [
+  "Article PDF prints DOI 10.1691/ph.2017.6190; handoff header lists 10.31083/ph.2017.6190; PMID/PMCID not reported.",
+  "Table 1 lists excipients summing to 100% (w/w) and MH as 20 mg·g-1 (called 2% in Tables 3-5); MH placed in extra.",
+  "Optimal ISH2 (PT/PG/water/VitEA 56:27:10:7) mapped to F1 across rheology (Figs 5-6), release (Fig 7b), and in vivo (Tables 3-5).",
+  "F5 (15% VitEA) phase-separated after 72 h; only F1-F4 were tested for CPLM gel texture, Table 2 properties, and release.",
+  "Section 2.5.1 reports >95% MH released at 240 h for F1 (Fig 7a), whereas Section 2.5.2 reports ~90% for F1 (Fig 7b).",
+  "Non-LC marketed control Periocline ointment released 70% MH over 240 h in Fig 7b (Section 2.5.2 text).",
+  "Dialysis MWCO reported as 14,000 Da in Section 3.7 (recorded as 14 in mwco_kda); SAXS d-spacings not numerically reported.",
+  "Table 5 omits ABL units and states n=5, whereas Section 3.8 states four animals per group were analyzed for ABL."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

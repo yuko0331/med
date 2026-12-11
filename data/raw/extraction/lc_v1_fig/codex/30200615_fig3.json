@@ -1,0 +1,1177 @@
+{
+ "task_id": "30200615_fig3",
+ "image_size": [
+  783,
+  944
+ ],
+ "panels": [
+  {
+   "panel": "a",
+   "kind": "release",
+   "plot_bbox_px": [
+    85,
+    9,
+    718,
+    402
+   ],
+   "x_axis": {
+    "title": "Time(h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 85
+     },
+     {
+      "value": 24,
+      "px": 223
+     },
+     {
+      "value": 48,
+      "px": 361
+     },
+     {
+      "value": 72,
+      "px": 499
+     },
+     {
+      "value": 96,
+      "px": 637
+     },
+     {
+      "value": 108,
+      "px": 706
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "cumulative release(%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 402
+     },
+     {
+      "value": 50,
+      "px": 206
+     },
+     {
+      "value": 100,
+      "px": 9
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "F1(PT:PG=8:2, water 10%)",
+     "label": "F1",
+     "style": "Filled black circles, solid gray line.",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 11.2,
+       "y_err": null,
+       "px": [
+        88,
+        358
+       ]
+      },
+      {
+       "x": 1,
+       "y": 13.4,
+       "y_err": 1.4,
+       "px": [
+        91,
+        349.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 19.6,
+       "y_err": 1.1,
+       "px": [
+        97,
+        325
+       ]
+      },
+      {
+       "x": 4,
+       "y": 27.2,
+       "y_err": 2.4,
+       "px": [
+        108,
+        295
+       ]
+      },
+      {
+       "x": 6,
+       "y": 32.8,
+       "y_err": 1.0,
+       "px": [
+        120,
+        273
+       ]
+      },
+      {
+       "x": 8,
+       "y": 35.4,
+       "y_err": 1.0,
+       "px": [
+        131,
+        263
+       ]
+      },
+      {
+       "x": 12,
+       "y": 40.8,
+       "y_err": 1.5,
+       "px": [
+        154,
+        241.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 75.7,
+       "y_err": 2.5,
+       "px": [
+        223,
+        104.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 91.6,
+       "y_err": 2.7,
+       "px": [
+        361,
+        42
+       ]
+      },
+      {
+       "x": 72,
+       "y": 97.1,
+       "y_err": null,
+       "px": [
+        499,
+        20.5
+       ]
+      },
+      {
+       "x": 96,
+       "y": 96.6,
+       "y_err": null,
+       "px": [
+        637,
+        22.5
+       ]
+      }
+     ],
+     "note": "Lowest curve through 48 h. The 0.5 h marker overlaps F2. The 72 and 96 h positions are estimated from the adjoining lines; individual SD caps are obscured."
+    },
+    {
+     "legend": "F2(PT:PG=7:3, water 10%)",
+     "label": "F2",
+     "style": "Filled black squares, solid gray line.",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 12.0,
+       "y_err": null,
+       "px": [
+        88,
+        355
+       ]
+      },
+      {
+       "x": 1,
+       "y": 16.5,
+       "y_err": 0.9,
+       "px": [
+        91,
+        337
+       ]
+      },
+      {
+       "x": 2,
+       "y": 26.2,
+       "y_err": 1.4,
+       "px": [
+        97,
+        299
+       ]
+      },
+      {
+       "x": 4,
+       "y": 34.2,
+       "y_err": null,
+       "px": [
+        108,
+        267.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 38.9,
+       "y_err": 1.0,
+       "px": [
+        120,
+        249
+       ]
+      },
+      {
+       "x": 8,
+       "y": 44.3,
+       "y_err": null,
+       "px": [
+        131,
+        228
+       ]
+      },
+      {
+       "x": 12,
+       "y": 47.2,
+       "y_err": null,
+       "px": [
+        154,
+        216.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 78.0,
+       "y_err": null,
+       "px": [
+        223,
+        95.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 94.0,
+       "y_err": null,
+       "px": [
+        361,
+        32.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 97.8,
+       "y_err": null,
+       "px": [
+        499,
+        17.5
+       ]
+      },
+      {
+       "x": 96,
+       "y": 97.5,
+       "y_err": null,
+       "px": [
+        637,
+        19
+       ]
+      }
+     ],
+     "note": "Middle curve through 48 h. The first marker overlaps F1. Several SD caps are indistinguishable from the squares. The last two positions are estimated from the adjoining line."
+    },
+    {
+     "legend": "F3(PT:PG=6:4, water 10%)",
+     "label": "F3",
+     "style": "Filled black upward triangles, solid gray line.",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 14.5,
+       "y_err": 3.0,
+       "px": [
+        88,
+        345
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.5,
+       "y_err": 1.9,
+       "px": [
+        91,
+        313.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 31.4,
+       "y_err": 2.1,
+       "px": [
+        97,
+        278.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 38.0,
+       "y_err": 1.0,
+       "px": [
+        108,
+        252.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 43.3,
+       "y_err": 1.0,
+       "px": [
+        120,
+        232
+       ]
+      },
+      {
+       "x": 8,
+       "y": 46.1,
+       "y_err": 1.2,
+       "px": [
+        131,
+        221
+       ]
+      },
+      {
+       "x": 12,
+       "y": 51.5,
+       "y_err": 0.8,
+       "px": [
+        154,
+        199.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 81.4,
+       "y_err": 1.2,
+       "px": [
+        223,
+        82
+       ]
+      },
+      {
+       "x": 48,
+       "y": 95.0,
+       "y_err": 1.6,
+       "px": [
+        361,
+        28.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 95.7,
+       "y_err": 1.5,
+       "px": [
+        499,
+        26
+       ]
+      },
+      {
+       "x": 96,
+       "y": 96.6,
+       "y_err": null,
+       "px": [
+        637,
+        22.5
+       ]
+      }
+     ],
+     "note": "Upper curve through 48 h. The 72 h SD is estimated from the exposed lower cap. The 96 h marker overlaps F1."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "The inset helps identify the crowded early markers. Late markers and SD caps overlap near the top of the plot."
+  },
+  {
+   "panel": "a inset",
+   "kind": "release",
+   "plot_bbox_px": [
+    235,
+    183,
+    533,
+    372
+   ],
+   "x_axis": {
+    "title": "Time(h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 2,
+      "px": 268.5
+     },
+     {
+      "value": 6,
+      "px": 350.5
+     },
+     {
+      "value": 12,
+      "px": 473
+     },
+     {
+      "value": 14,
+      "px": 514
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "cumulative release(%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 372.3
+     },
+     {
+      "value": 30,
+      "px": 278
+     },
+     {
+      "value": 60,
+      "px": 183.5
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "F1(PT:PG=8:2, water 10%)",
+     "label": "F1",
+     "style": "Filled black circles, solid gray line; lower curve.",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 11.2,
+       "y_err": null,
+       "px": [
+        238,
+        337
+       ]
+      },
+      {
+       "x": 1,
+       "y": 13.4,
+       "y_err": 1.4,
+       "px": [
+        248,
+        330
+       ]
+      },
+      {
+       "x": 2,
+       "y": 19.8,
+       "y_err": 1.1,
+       "px": [
+        268.5,
+        310
+       ]
+      },
+      {
+       "x": 4,
+       "y": 27.4,
+       "y_err": 2.4,
+       "px": [
+        309.5,
+        286
+       ]
+      },
+      {
+       "x": 6,
+       "y": 33.4,
+       "y_err": 1.0,
+       "px": [
+        350.5,
+        267
+       ]
+      },
+      {
+       "x": 8,
+       "y": 35.7,
+       "y_err": 1.0,
+       "px": [
+        391.5,
+        260
+       ]
+      },
+      {
+       "x": 12,
+       "y": 41.1,
+       "y_err": 1.5,
+       "px": [
+        473,
+        242.8
+       ]
+      }
+     ],
+     "note": "The first marker partly overlaps F2."
+    },
+    {
+     "legend": "F2(PT:PG=7:3, water 10%)",
+     "label": "F2",
+     "style": "Filled black squares, solid gray line; middle curve.",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 11.8,
+       "y_err": null,
+       "px": [
+        238,
+        335
+       ]
+      },
+      {
+       "x": 1,
+       "y": 16.5,
+       "y_err": 0.9,
+       "px": [
+        248,
+        320.2
+       ]
+      },
+      {
+       "x": 2,
+       "y": 26.4,
+       "y_err": 1.4,
+       "px": [
+        268.5,
+        289.2
+       ]
+      },
+      {
+       "x": 4,
+       "y": 34.5,
+       "y_err": null,
+       "px": [
+        309.5,
+        263.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 39.4,
+       "y_err": 1.0,
+       "px": [
+        350.5,
+        248.2
+       ]
+      },
+      {
+       "x": 8,
+       "y": 44.6,
+       "y_err": null,
+       "px": [
+        391.5,
+        231.9
+       ]
+      },
+      {
+       "x": 12,
+       "y": 47.6,
+       "y_err": null,
+       "px": [
+        473,
+        222.3
+       ]
+      }
+     ],
+     "note": "The first marker partly overlaps F1. Some SD caps cannot be separated from the squares."
+    },
+    {
+     "legend": "F3(PT:PG=6:4, water 10%)",
+     "label": "F3",
+     "style": "Filled black upward triangles, solid gray line; upper curve.",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 14.8,
+       "y_err": 3.0,
+       "px": [
+        238,
+        325.8
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.7,
+       "y_err": 1.9,
+       "px": [
+        248,
+        300.9
+       ]
+      },
+      {
+       "x": 2,
+       "y": 31.8,
+       "y_err": 2.1,
+       "px": [
+        268.5,
+        272.2
+       ]
+      },
+      {
+       "x": 4,
+       "y": 38.3,
+       "y_err": 1.0,
+       "px": [
+        309.5,
+        251.9
+       ]
+      },
+      {
+       "x": 6,
+       "y": 43.6,
+       "y_err": 1.0,
+       "px": [
+        350.5,
+        235.1
+       ]
+      },
+      {
+       "x": 8,
+       "y": 46.6,
+       "y_err": 1.2,
+       "px": [
+        391.5,
+        225.6
+       ]
+      },
+      {
+       "x": 12,
+       "y": 51.7,
+       "y_err": 0.8,
+       "px": [
+        473,
+        209.5
+       ]
+      }
+     ],
+     "note": "Small SD bars are approximate to about one inset pixel."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Enlargement of the first 12 h of panel a. The inset legend is blurred; its entries are transcribed from the parent legend."
+  },
+  {
+   "panel": "b",
+   "kind": "release",
+   "plot_bbox_px": [
+    93,
+    459.5,
+    731,
+    896.7
+   ],
+   "x_axis": {
+    "title": "Time(h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 93
+     },
+     {
+      "value": 24,
+      "px": 232
+     },
+     {
+      "value": 48,
+      "px": 372
+     },
+     {
+      "value": 72,
+      "px": 511
+     },
+     {
+      "value": 96,
+      "px": 650
+     },
+     {
+      "value": 108,
+      "px": 720
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "cumulative release(%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 896.7
+     },
+     {
+      "value": 50,
+      "px": 678
+     },
+     {
+      "value": 100,
+      "px": 459.5
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "F3(PT:PG=6:4,water 10%)",
+     "label": "F3",
+     "style": "Filled black diamonds, solid gray line.",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 14.7,
+       "y_err": 3.0,
+       "px": [
+        96,
+        832.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.8,
+       "y_err": 1.9,
+       "px": [
+        99,
+        797
+       ]
+      },
+      {
+       "x": 2,
+       "y": 31.8,
+       "y_err": 2.1,
+       "px": [
+        105,
+        757.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 38.3,
+       "y_err": 1.0,
+       "px": [
+        116,
+        729
+       ]
+      },
+      {
+       "x": 6,
+       "y": 43.8,
+       "y_err": 1.0,
+       "px": [
+        128,
+        705
+       ]
+      },
+      {
+       "x": 8,
+       "y": 46.8,
+       "y_err": 1.1,
+       "px": [
+        140,
+        692
+       ]
+      },
+      {
+       "x": 12,
+       "y": 51.8,
+       "y_err": 0.8,
+       "px": [
+        163,
+        670
+       ]
+      },
+      {
+       "x": 24,
+       "y": 82.1,
+       "y_err": 1.1,
+       "px": [
+        232,
+        537.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 95.9,
+       "y_err": null,
+       "px": [
+        372,
+        477.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 96.5,
+       "y_err": null,
+       "px": [
+        511,
+        475
+       ]
+      },
+      {
+       "x": 96,
+       "y": 97.1,
+       "y_err": null,
+       "px": [
+        650,
+        472
+       ]
+      }
+     ],
+     "note": "Upper trace at 2–24 h. The 0.5 and 1 h markers overlap F4. At 48–96 h, the positions are read from the shared trace and the SD bars cannot be assigned separately."
+    },
+    {
+     "legend": "F4(PT:PG=6:4,water 20%)",
+     "label": "F4",
+     "style": "Filled black squares, solid gray line.",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 14.6,
+       "y_err": null,
+       "px": [
+        96,
+        833
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.8,
+       "y_err": null,
+       "px": [
+        99,
+        797
+       ]
+      },
+      {
+       "x": 2,
+       "y": 30.5,
+       "y_err": null,
+       "px": [
+        105,
+        763.2
+       ]
+      },
+      {
+       "x": 4,
+       "y": 34.6,
+       "y_err": 1.3,
+       "px": [
+        116,
+        745.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 40.6,
+       "y_err": null,
+       "px": [
+        128,
+        719
+       ]
+      },
+      {
+       "x": 8,
+       "y": 45.2,
+       "y_err": null,
+       "px": [
+        140,
+        699
+       ]
+      },
+      {
+       "x": 12,
+       "y": 50.2,
+       "y_err": null,
+       "px": [
+        163,
+        677
+       ]
+      },
+      {
+       "x": 24,
+       "y": 81.1,
+       "y_err": null,
+       "px": [
+        232,
+        542
+       ]
+      },
+      {
+       "x": 48,
+       "y": 95.9,
+       "y_err": null,
+       "px": [
+        372,
+        477.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 96.5,
+       "y_err": null,
+       "px": [
+        511,
+        475
+       ]
+      },
+      {
+       "x": 96,
+       "y": 97.1,
+       "y_err": null,
+       "px": [
+        650,
+        472
+       ]
+      }
+     ],
+     "note": "Lower trace at 2–24 h. At 0.5, 1, 48, 72 and 96 h its marker is partly or fully hidden. Several SD caps are obscured by the squares or by F3."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "The long-time traces coincide at this resolution. The visible combined SD half-lengths are approximately 1.3, 1.6 and 1.5 percentage points at 48, 72 and 96 h, respectively."
+  },
+  {
+   "panel": "b inset",
+   "kind": "release",
+   "plot_bbox_px": [
+    224,
+    631,
+    538,
+    847.3
+   ],
+   "x_axis": {
+    "title": "Time(h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 224
+     },
+     {
+      "value": 2,
+      "px": 266
+     },
+     {
+      "value": 6,
+      "px": 350
+     },
+     {
+      "value": 12,
+      "px": 476.5
+     },
+     {
+      "value": 14,
+      "px": 518.5
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "cumulative release(%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 847.3
+     },
+     {
+      "value": 30,
+      "px": 739.2
+     },
+     {
+      "value": 60,
+      "px": 631
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "F3(PT:PG=6:4,water 10%)",
+     "label": "F3",
+     "style": "Small filled black markers, solid gray line; upper curve from 2 to 12 h.",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 14.6,
+       "y_err": 3.0,
+       "px": [
+        234.5,
+        794.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.8,
+       "y_err": 1.9,
+       "px": [
+        245,
+        765
+       ]
+      },
+      {
+       "x": 2,
+       "y": 31.8,
+       "y_err": 2.1,
+       "px": [
+        266,
+        732.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 38.4,
+       "y_err": 1.0,
+       "px": [
+        308,
+        709
+       ]
+      },
+      {
+       "x": 6,
+       "y": 43.6,
+       "y_err": 1.0,
+       "px": [
+        350,
+        690
+       ]
+      },
+      {
+       "x": 8,
+       "y": 46.6,
+       "y_err": 1.0,
+       "px": [
+        392,
+        679.4
+       ]
+      },
+      {
+       "x": 12,
+       "y": 51.7,
+       "y_err": 0.9,
+       "px": [
+        476.5,
+        661
+       ]
+      }
+     ],
+     "note": "The first two markers overlap F4. Their SD estimates use the visible outer caps and the corresponding F3 profile in panel a."
+    },
+    {
+     "legend": "F4(PT:PG=6:4,water 20%)",
+     "label": "F4",
+     "style": "Filled black squares, solid gray line; lower curve from 2 to 12 h.",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 14.5,
+       "y_err": null,
+       "px": [
+        234.5,
+        795
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.7,
+       "y_err": null,
+       "px": [
+        245,
+        765.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 30.6,
+       "y_err": null,
+       "px": [
+        266,
+        737
+       ]
+      },
+      {
+       "x": 4,
+       "y": 34.6,
+       "y_err": 1.3,
+       "px": [
+        308,
+        722.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 40.6,
+       "y_err": null,
+       "px": [
+        350,
+        701
+       ]
+      },
+      {
+       "x": 8,
+       "y": 44.8,
+       "y_err": null,
+       "px": [
+        392,
+        685.9
+       ]
+      },
+      {
+       "x": 12,
+       "y": 49.9,
+       "y_err": null,
+       "px": [
+        476.5,
+        667.4
+       ]
+      }
+     ],
+     "note": "The first two marker centres are estimates from overlapping symbols. At several later times the SD caps are indistinguishable from the squares."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Enlargement of the first 12 h of panel b. The inset legend is blurred; its entries are transcribed from the parent legend."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "Each inset repeats observations from its parent panel. Use one reading per formulation, panel and time when importing the data.",
+  "The final drawn markers are at 96 h. The 108 h labels are axis ticks; the later protocol times have no plotted markers.",
+  "Error bars represent SD (n = 4). A null y_err indicates that no separate cap length could be read for that marker."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "molecules-23-02275-g003.jpg",
+  "size": [
+   783,
+   944
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

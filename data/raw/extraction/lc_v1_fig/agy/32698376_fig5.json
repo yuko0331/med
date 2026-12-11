@@ -1,0 +1,181 @@
+{
+ "task_id": "32698376_fig5",
+ "image_size": [
+  780,
+  521
+ ],
+ "panels": [
+  {
+   "panel": "a",
+   "kind": "phase_xy",
+   "plot_bbox_px": [
+    64,
+    7,
+    414,
+    200
+   ],
+   "x_axis": {
+    "title": "% Sucrose stearate (w/w)",
+    "unit": "wt%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 69
+     },
+     {
+      "value": 2,
+      "px": 114
+     },
+     {
+      "value": 4,
+      "px": 160
+     },
+     {
+      "value": 6,
+      "px": 205
+     },
+     {
+      "value": 8,
+      "px": 250
+     },
+     {
+      "value": 10,
+      "px": 296
+     },
+     {
+      "value": 12,
+      "px": 341
+     },
+     {
+      "value": 14,
+      "px": 386
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Channel diameter (nm)",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 2.2,
+      "px": 194
+     },
+     {
+      "value": 2.4,
+      "px": 170
+     },
+     {
+      "value": 2.6,
+      "px": 146
+     },
+     {
+      "value": 2.8,
+      "px": 122
+     },
+     {
+      "value": 3.0,
+      "px": 97
+     },
+     {
+      "value": 3.2,
+      "px": 73
+     },
+     {
+      "value": 3.4,
+      "px": 49
+     },
+     {
+      "value": 3.6,
+      "px": 25
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": null,
+     "style": "open blue squares with vertical blue error bars, accompanied by a solid black linear fit line",
+     "points": [
+      {
+       "x": 0,
+       "y": 2.3,
+       "y_err": 0.1,
+       "px": [
+        69,
+        182
+       ]
+      },
+      {
+       "x": 5,
+       "y": 2.8,
+       "y_err": 0.1,
+       "px": [
+        182,
+        122
+       ]
+      },
+      {
+       "x": 10,
+       "y": 3.0,
+       "y_err": 0.1,
+       "px": [
+        296,
+        97
+       ]
+      },
+      {
+       "x": 15,
+       "y": 3.6,
+       "y_err": 0.1,
+       "px": [
+        409,
+        25
+       ]
+      }
+     ],
+     "note": "Individual points correspond to Phyt (0%), Phyt/5% SS (5%), Phyt/10% SS (10%), and Phyt/15% SS (15%); only experimental data markers are digitized (excluding the black continuous linear fit line)."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Channel diameter of phytantriol cubic mesophases versus sucrose stearate concentration."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "b",
+   "why": "Enzymatic reaction rate (mmol/min) versus channel diameter (nm) summary plot; not release versus time, a phase diagram, or a structural quantity versus composition/temperature"
+  },
+  {
+   "panel": "c",
+   "why": "Schematic diagram of hypothesized reaction mechanism for confined substrate"
+  },
+  {
+   "panel": "d",
+   "why": "Schematic diagram of hypothesized reaction mechanism for confined enzyme"
+  }
+ ],
+ "flags": [
+  "Text extraction linked release tests R1_substrate_confinement and R2_enzyme_confinement to panel b, but panel b plots enzymatic reaction rate (mmol/min) versus channel diameter (nm) rather than drug release/permeation versus time, so it was skipped."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "ijms-21-05116-g005.jpg",
+  "size": [
+   780,
+   521
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

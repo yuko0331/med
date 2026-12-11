@@ -1,0 +1,909 @@
+{
+ "pmid": "16413980",
+ "pmcid": null,
+ "doi": "10.1016/j.ijpharm.2005.11.033",
+ "year": 2006,
+ "journal": "International Journal of Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "mixed",
+  "reason": "Pre-formed bulk reverse hexagonal and cubic matrices plus injectable L2 in situ forming depot precursors"
+ },
+ "system": "Oleyl glycerate (OG), phytanyl glycerate (PG), or glyceryl monooleate (GMO / Myverol 18-99) with water",
+ "route": {
+  "intended": "parenteral (subcutaneous, intramuscular, intraperitoneal depot)",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "paclitaxel",
+   "salt_form": null,
+   "loading_raw": "saturation in surfactant: GMO 8.2 ± 0.4 mg/g, OG 8.4 ± 0.2 mg/g, PG 5.0 ± 0.7 mg/g",
+   "src": "Section 2.4, Table 1"
+  },
+  {
+   "name": "irinotecan",
+   "salt_form": "hydrochloride",
+   "loading_raw": "saturation in surfactant: GMO 2.12 ± 0.01 mg/g, OG 9.7 ± 0.7 mg/g, PG 4.3 ± 0.4 mg/g",
+   "src": "Section 2.1, Section 2.4, Table 1"
+  },
+  {
+   "name": "irinotecan",
+   "salt_form": "base",
+   "loading_raw": "saturation in surfactant: GMO 6.9 ± 0.2 mg/g, OG 35.7 ± 1.3 mg/g, PG 64.6 ± 1.7 mg/g",
+   "src": "Section 2.1, Section 2.4, Table 1"
+  },
+  {
+   "name": "glucose",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Section 2.4, Section 3.4"
+  },
+  {
+   "name": "histidine",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Section 2.4, Section 3.4"
+  },
+  {
+   "name": "octreotide",
+   "salt_form": "acetate",
+   "loading_raw": null,
+   "src": "Section 2.1, Section 2.4, Section 3.4, Section 3.5"
+  }
+ ],
+ "comp_unit": "% (w/w) of surfactant-water vehicle",
+ "formulations": [
+  {
+   "label": "OG",
+   "comp": {
+    "OG": 100
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Neat oleyl glycerate used for phase behaviour studies",
+   "src": "Section 2.3, Section 3.2, Fig 2"
+  },
+  {
+   "label": "PG",
+   "comp": {
+    "PG": 100
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Neat phytanyl glycerate used for phase behaviour studies",
+   "src": "Section 2.3, Section 3.2, Fig 2"
+  },
+  {
+   "label": "GMO",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Neat glyceryl monooleate (Myverol 18-99) used for phase behaviour studies",
+   "src": "Section 2.1, Section 2.3, Section 3.2, Fig 2"
+  },
+  {
+   "label": "GMO_PTX_neat",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "paclitaxel": "8.2 ± 0.4 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Paclitaxel saturated in neat GMO at 37 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "OG_PTX_neat",
+   "comp": {
+    "OG": 100
+   },
+   "extra": {
+    "paclitaxel": "8.4 ± 0.2 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Paclitaxel saturated in neat OG at 37 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "PG_PTX_neat",
+   "comp": {
+    "PG": 100
+   },
+   "extra": {
+    "paclitaxel": "5.0 ± 0.7 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Paclitaxel saturated in neat PG at 37 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO_IrHCl_neat",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "irinotecan HCl": "2.12 ± 0.01 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Irinotecan HCl saturated in neat GMO at 37 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "OG_IrHCl_neat",
+   "comp": {
+    "OG": 100
+   },
+   "extra": {
+    "irinotecan HCl": "9.7 ± 0.7 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Irinotecan HCl saturated in neat OG at 37 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "PG_IrHCl_neat",
+   "comp": {
+    "PG": 100
+   },
+   "extra": {
+    "irinotecan HCl": "4.3 ± 0.4 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Irinotecan HCl saturated in neat PG at 37 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO_IrB_neat",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "irinotecan base": "6.9 ± 0.2 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Irinotecan base saturated in neat GMO at 37 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "OG_IrB_neat",
+   "comp": {
+    "OG": 100
+   },
+   "extra": {
+    "irinotecan base": "35.7 ± 1.3 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Irinotecan base saturated in neat OG at 37 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "PG_IrB_neat",
+   "comp": {
+    "PG": 100
+   },
+   "extra": {
+    "irinotecan base": "64.6 ± 1.7 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Irinotecan base saturated in neat PG at 37 °C",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO_PTX_LC",
+   "comp": {
+    "GMO": 75,
+    "water": 25
+   },
+   "extra": {
+    "paclitaxel": "8.2 ± 0.4 mg/g surfactant (saturation)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed LC matrix (25% water in Section 2.4; excess water in Section 2.5)",
+   "src": "Section 2.4, Section 3.3, Table 1, Fig 4"
+  },
+  {
+   "label": "OG_PTX_LC",
+   "comp": {
+    "OG": 75,
+    "water": 25
+   },
+   "extra": {
+    "paclitaxel": "8.4 ± 0.2 mg/g surfactant (saturation)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix (25% water in Section 2.4; excess water in Section 2.5)",
+   "src": "Section 2.4, Section 3.3, Table 1, Fig 4"
+  },
+  {
+   "label": "GMO_IrHCl_LC",
+   "comp": {
+    "GMO": 75,
+    "water": 25
+   },
+   "extra": {
+    "irinotecan HCl": "2.12 ± 0.01 mg/g surfactant (saturation)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed LC matrix (25% water in Section 2.4; excess water in Section 2.5)",
+   "src": "Section 2.4, Section 3.3, Table 1, Fig 4"
+  },
+  {
+   "label": "OG_IrHCl_LC",
+   "comp": {
+    "OG": 75,
+    "water": 25
+   },
+   "extra": {
+    "irinotecan HCl": "9.7 ± 0.7 mg/g surfactant (saturation)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix (25% water in Section 2.4; excess water in Section 2.5)",
+   "src": "Section 2.4, Section 3.3, Table 1, Fig 4, Fig 5"
+  },
+  {
+   "label": "OG_IrB_LC",
+   "comp": {
+    "OG": 75,
+    "water": 25
+   },
+   "extra": {
+    "irinotecan base": "35.7 ± 1.3 mg/g surfactant (saturation)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix (25% water in Section 2.4; excess water in Section 2.5)",
+   "src": "Section 2.4, Section 3.3, Table 1, Fig 5"
+  },
+  {
+   "label": "PG_IrB_LC",
+   "comp": {
+    "PG": 75,
+    "water": 25
+   },
+   "extra": {
+    "irinotecan base": "64.6 ± 1.7 mg/g surfactant (saturation)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix (25% water in Section 2.4; excess water in Section 2.5)",
+   "src": "Section 2.4, Section 3.3, Table 1, Fig 5"
+  },
+  {
+   "label": "OG_Glu_LC",
+   "comp": {
+    "OG": 75,
+    "water": 25
+   },
+   "extra": {
+    "glucose": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix loaded with glucose",
+   "src": "Section 2.4, Section 3.4, Table 2, Fig 6A"
+  },
+  {
+   "label": "PG_Glu_LC",
+   "comp": {
+    "PG": 75,
+    "water": 25
+   },
+   "extra": {
+    "glucose": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix loaded with glucose",
+   "src": "Section 2.4, Section 3.4, Table 2, Fig 6A"
+  },
+  {
+   "label": "GMO_Glu_LC",
+   "comp": {
+    "GMO": 75,
+    "water": 25
+   },
+   "extra": {
+    "glucose": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed LC matrix loaded with glucose",
+   "src": "Section 2.4, Section 3.4, Table 2, Fig 6A"
+  },
+  {
+   "label": "OG_His_LC",
+   "comp": {
+    "OG": 75,
+    "water": 25
+   },
+   "extra": {
+    "histidine": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix loaded with histidine",
+   "src": "Section 2.4, Section 3.4, Table 2, Fig 6B"
+  },
+  {
+   "label": "PG_His_LC",
+   "comp": {
+    "PG": 75,
+    "water": 25
+   },
+   "extra": {
+    "histidine": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix loaded with histidine",
+   "src": "Section 2.4, Section 3.4, Table 2, Fig 6B"
+  },
+  {
+   "label": "OG_Oct_LC",
+   "comp": {
+    "OG": 75,
+    "water": 25
+   },
+   "extra": {
+    "octreotide acetate": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix loaded with octreotide acetate",
+   "src": "Section 2.4, Section 3.4, Table 2, Fig 6C"
+  },
+  {
+   "label": "PG_Oct_LC",
+   "comp": {
+    "PG": 75,
+    "water": 25
+   },
+   "extra": {
+    "octreotide acetate": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix loaded with octreotide acetate",
+   "src": "Section 2.4, Section 3.4, Table 2, Fig 6C"
+  },
+  {
+   "label": "OG_Oct_L2",
+   "comp": {
+    "OG": 93,
+    "water": 7
+   },
+   "extra": {
+    "octreotide acetate": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Injectable low-viscosity L2 precursor containing 7% (w/w) aqueous solution",
+   "src": "Section 2.4, Section 3.5, Section 4, Fig 7, Fig 8"
+  },
+  {
+   "label": "PG_Oct_L2",
+   "comp": {
+    "PG": 93,
+    "water": 7
+   },
+   "extra": {
+    "octreotide acetate": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Injectable low-viscosity L2 precursor containing 7% (w/w) aqueous solution",
+   "src": "Section 2.4, Section 3.5, Section 4, Fig 8"
+  }
+ ],
+ "phase": [
+  {
+   "label": "OG",
+   "state": "mixed with large excess of water at 80 °C",
+   "temp_raw": "80 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation",
+   "src": "Section 2.3"
+  },
+  {
+   "label": "OG",
+   "state": "water content < 7 ± 1%",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual flowability",
+   "src": "Section 2.3, Section 3.2, Fig 2"
+  },
+  {
+   "label": "OG",
+   "state": "water content 7 ± 1% to 29.9 ± 1.1% and excess water (100 h)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and Karl Fischer coulometry",
+   "src": "Section 2.3, Section 3.2, Fig 2"
+  },
+  {
+   "label": "PG",
+   "state": "mixed with large excess of water at 80 °C",
+   "temp_raw": "80 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation",
+   "src": "Section 2.3"
+  },
+  {
+   "label": "PG",
+   "state": "water content < 7 ± 1% (w/w)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual flowability",
+   "src": "Section 2.3, Section 3.2, Fig 2"
+  },
+  {
+   "label": "PG",
+   "state": "water content 7 ± 1% to 39.0 ± 2.7% (w/w) and excess water (100 h)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and Karl Fischer coulometry",
+   "src": "Section 2.3, Section 3.2, Fig 2"
+  },
+  {
+   "label": "GMO",
+   "state": "excess water for 100 h (boundary 34.9 ± 4.4% (w/w) water)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and Karl Fischer coulometry",
+   "src": "Section 2.3, Section 3.2, Fig 2"
+  },
+  {
+   "label": "GMO_PTX_LC",
+   "state": "pre-formed bulk phase equilibrated at 37 °C",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.5, Section 3.3"
+  },
+  {
+   "label": "OG_PTX_LC",
+   "state": "pre-formed bulk phase equilibrated at 37 °C",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.5, Section 3.3"
+  },
+  {
+   "label": "GMO_IrHCl_LC",
+   "state": "pre-formed bulk phase equilibrated at 37 °C",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.5, Section 3.3"
+  },
+  {
+   "label": "OG_IrHCl_LC",
+   "state": "pre-formed bulk phase equilibrated at 37 °C",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.5, Section 3.3"
+  },
+  {
+   "label": "OG_IrB_LC",
+   "state": "pre-formed bulk phase equilibrated at 37 °C",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.5, Section 3.3"
+  },
+  {
+   "label": "PG_IrB_LC",
+   "state": "pre-formed bulk phase equilibrated at 37 °C",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.5, Section 3.3"
+  },
+  {
+   "label": "OG_Glu_LC",
+   "state": "pre-formed bulk phase equilibrated at 37 °C",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.5, Section 3.4"
+  },
+  {
+   "label": "PG_Glu_LC",
+   "state": "pre-formed bulk phase equilibrated at 37 °C",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.5, Section 3.4"
+  },
+  {
+   "label": "GMO_Glu_LC",
+   "state": "pre-formed bulk phase equilibrated at 37 °C",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.5, Section 3.4"
+  },
+  {
+   "label": "OG_His_LC",
+   "state": "pre-formed bulk phase equilibrated at 37 °C",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.5, Section 3.4"
+  },
+  {
+   "label": "PG_His_LC",
+   "state": "pre-formed bulk phase equilibrated at 37 °C",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.5, Section 3.4"
+  },
+  {
+   "label": "OG_Oct_LC",
+   "state": "pre-formed bulk phase equilibrated at 37 °C",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.5, Section 3.4"
+  },
+  {
+   "label": "PG_Oct_LC",
+   "state": "pre-formed bulk phase equilibrated at 37 °C",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.5, Section 3.4"
+  },
+  {
+   "label": "OG_Oct_L2",
+   "state": "precursor before hydration (7% w/w water)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual viscosity",
+   "src": "Section 2.4, Section 3.5, Fig 7"
+  },
+  {
+   "label": "OG_Oct_L2",
+   "state": "upon injection into pH 4.0 acetate buffer (~5-10 s)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.5, Fig 7"
+  },
+  {
+   "label": "PG_Oct_L2",
+   "state": "precursor before hydration (7% w/w water)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual viscosity",
+   "src": "Section 2.4, Section 3.5"
+  },
+  {
+   "label": "PG_Oct_L2",
+   "state": "in situ upon exposure to pH 4 acetate buffer",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.5, Fig 8"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "One-dimensional partial water-content phase diagrams for OG, PG, and GMO at 37 °C",
+   "src": "Fig 2, Section 3.2"
+  },
+  {
+   "what": "Excess-water boundary water content and HII-to-L2 transition vs oleyl alcohol:OG ratio at 37 °C",
+   "src": "Fig 3A, Section 3.2"
+  },
+  {
+   "what": "Excess-water boundary water content and HII-to-L2 transition vs phytanol:PG ratio at 37 °C",
+   "src": "Fig 3B, Section 3.2"
+  }
+ ],
+ "rheology": [],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "GMO_PTX_LC",
+    "OG_PTX_LC",
+    "GMO_IrHCl_LC",
+    "OG_IrHCl_LC",
+    "OG_IrB_LC",
+    "PG_IrB_LC"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "~500 mg bulk LC phase in glass microbeaker",
+   "medium": "MilliQ water",
+   "medium_ph": null,
+   "volume_ml": 500,
+   "temp_c": 37,
+   "agitation": "digital overhead propeller stirrer at 100 rpm",
+   "replacement": "100 µL (printed as 100 L) replaced with fresh medium",
+   "duration_raw": "until plateau achieved",
+   "sampling_raw": "periodically",
+   "figure": "Fig 4, Fig 5",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "GMO_PTX_LC",
+     "model": "Higuchi (% released vs t^1/2)",
+     "params": "slope = 0.658 h^-1/2",
+     "src": "Section 3.3 text, Fig 4B"
+    },
+    {
+     "label": "OG_PTX_LC",
+     "model": "Higuchi (% released vs t^1/2)",
+     "params": "slope = 0.277 h^-1/2",
+     "src": "Section 3.3 text, Fig 4B"
+    },
+    {
+     "label": "OG_IrB_LC",
+     "model": "Higuchi (% released vs t^1/2)",
+     "params": "slope = 0.658 h^-1/2",
+     "src": "Section 3.3 text, Fig 5"
+    },
+    {
+     "label": "PG_IrB_LC",
+     "model": "Higuchi (% released vs t^1/2)",
+     "params": "slope = 0.277 h^-1/2",
+     "src": "Section 3.3 text, Fig 5"
+    },
+    {
+     "label": "OG_IrHCl_LC",
+     "model": "Higuchi (% released vs t^1/2)",
+     "params": "slope very similar to OG_IrB_LC (value not stated)",
+     "src": "Section 3.3 text, Fig 5"
+    }
+   ]
+  },
+  {
+   "test": "R2",
+   "labels": [
+    "OG_Glu_LC",
+    "PG_Glu_LC",
+    "GMO_Glu_LC"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "~500 mg bulk LC phase in glass microbeaker",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 500,
+   "temp_c": 37,
+   "agitation": "digital overhead propeller stirrer at 100 rpm",
+   "replacement": "100 µL (printed as 100 L) replaced with fresh medium",
+   "duration_raw": null,
+   "sampling_raw": "periodically",
+   "figure": "Fig 6A",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "OG_Glu_LC",
+     "model": "Higuchi (% released vs release time^1/2)",
+     "params": "slope = 2.10, R2 > 0.9",
+     "src": "Table 2, Section 3.4 text, Fig 6A"
+    },
+    {
+     "label": "PG_Glu_LC",
+     "model": "Higuchi (% released vs release time^1/2)",
+     "params": "slope = 0.68, R2 > 0.9",
+     "src": "Table 2, Section 3.4 text, Fig 6A"
+    },
+    {
+     "label": "GMO_Glu_LC",
+     "model": "Higuchi (% released vs release time^1/2)",
+     "params": "slope = 6.75, R2 > 0.9",
+     "src": "Table 2, Section 3.4 text, Fig 6A"
+    }
+   ]
+  },
+  {
+   "test": "R3",
+   "labels": [
+    "OG_His_LC",
+    "PG_His_LC",
+    "OG_Oct_LC",
+    "PG_Oct_LC"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "~500 mg bulk LC phase in glass microbeaker",
+   "medium": "acetate buffer",
+   "medium_ph": 4.0,
+   "volume_ml": 500,
+   "temp_c": 37,
+   "agitation": "digital overhead propeller stirrer at 100 rpm",
+   "replacement": "100 µL (printed as 100 L) replaced with fresh medium",
+   "duration_raw": "approximately one month (octreotide)",
+   "sampling_raw": "periodically",
+   "figure": "Fig 6B, Fig 6C",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "OG_His_LC",
+     "model": "Higuchi (% released vs release time^1/2)",
+     "params": "slope = 4.56, R2 > 0.9",
+     "src": "Table 2, Section 3.4 text, Fig 6B"
+    },
+    {
+     "label": "PG_His_LC",
+     "model": "Higuchi (% released vs release time^1/2)",
+     "params": "slope = 0.19, R2 > 0.9",
+     "src": "Table 2, Section 3.4 text, Fig 6B"
+    },
+    {
+     "label": "OG_Oct_LC",
+     "model": "Higuchi (% released vs release time^1/2)",
+     "params": "slope = 3.21, R2 > 0.9",
+     "src": "Table 2, Section 3.4 text, Fig 6C"
+    },
+    {
+     "label": "PG_Oct_LC",
+     "model": "Higuchi (% released vs release time^1/2)",
+     "params": "slope = 0.59, R2 > 0.9",
+     "src": "Table 2, Section 3.4 text, Fig 6C"
+    }
+   ]
+  },
+  {
+   "test": "R4",
+   "labels": [
+    "OG_Oct_L2",
+    "PG_Oct_L2"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "L2 precursor injected into rapidly dissolving soft gel capsule",
+   "medium": "acetate buffer",
+   "medium_ph": 4,
+   "volume_ml": null,
+   "temp_c": 37,
+   "agitation": "shaking water bath (50 mL polypropylene tube)",
+   "replacement": "100 µL (printed as 100 L) replaced with fresh medium",
+   "duration_raw": ">= 4 days",
+   "sampling_raw": null,
+   "figure": "Fig 8",
+   "points": [
+    {
+     "label": "OG_Oct_L2",
+     "t_raw": 4,
+     "t_unit": "day",
+     "op": "≈",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 4 text: essentially exhausted of drug within 4 days"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "OG_Oct_L2",
+     "model": "Higuchi (% released vs time^1/2)",
+     "params": "linear fit (values only in Fig 8)",
+     "src": "Section 3.5 text, Fig 8"
+    },
+    {
+     "label": "PG_Oct_L2",
+     "model": "Higuchi (% released vs time^1/2)",
+     "params": "linear fit; extrapolated exhaustion ~10,000 h",
+     "src": "Section 3.5 text, Section 4 text, Fig 8"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 4A: release curves (% released vs time) of 4 pre-formed LC formulations (GMO_PTX_LC, OG_PTX_LC, GMO_IrHCl_LC, OG_IrHCl_LC; span not stated)",
+  "Fig 4B: release curves (% released vs t^1/2) of 2 paclitaxel pre-formed LC formulations (GMO_PTX_LC, OG_PTX_LC; span not stated)",
+  "Fig 5: release curves (% released vs t^1/2, with R2) of 3 irinotecan pre-formed LC formulations (OG_IrB_LC, PG_IrB_LC, OG_IrHCl_LC; span not stated)",
+  "Fig 6A: release curves (% released vs t^1/2, with R2) of 3 glucose pre-formed LC formulations (GMO_Glu_LC, OG_Glu_LC, PG_Glu_LC; span not stated)",
+  "Fig 6B: release curves (% released vs t^1/2, with R2) of 2 histidine pre-formed LC formulations (OG_His_LC, PG_His_LC; span not stated)",
+  "Fig 6C: release curves (% released vs t^1/2, with R2) of 2 octreotide pre-formed LC formulations (OG_Oct_LC, PG_Oct_LC; ~1 month)",
+  "Fig 8: release curves (% released vs t^1/2, with R2) of 2 octreotide L2 precursors (OG_Oct_L2, PG_Oct_L2; >= 4 days)"
+ ],
+ "flags": [
+  "Section 2.4 prepares pre-formed LC matrices at 25% water (100 h), whereas Section 2.5 equilibrates 300-400 mg lipid with 500-1000 mg aqueous phase.",
+  "Surfactant amount 75% (w/w) in pre-formed LC matrices is inferred as complement to reported 25% water in Section 2.4.",
+  "GMO was experimentally Myverol 18-99; cubic phase Q was assigned from PLM isotropy and literature without SAXS confirmation.",
+  "Identical Higuchi slopes (0.658 and 0.277 h^-1/2) appear in Section 3.3 for both paclitaxel (GMO vs OG) and irinotecan base (OG vs PG).",
+  "Table 2 Higuchi slopes (% released vs release time^1/2) do not specify the time unit.",
+  "Initial drug loading concentrations for hydrophilic drugs (glucose, histidine, octreotide acetate) are not reported.",
+  "Hydrophobic drug release used MilliQ water under non-sink conditions; sampling volume printed as '100 L' due to missing micro symbol."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

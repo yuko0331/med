@@ -1,0 +1,154 @@
+{
+ "study_id": "8UDIPV4Z",
+ "formulations": [
+  {
+   "label": "LCFS vehicle solution",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 33.0,
+     "how": "reported"
+    },
+    {
+     "raw": "phosphatidyl choline",
+     "canonical": "PC",
+     "class": "phospholipid",
+     "wt_pct": 45.0,
+     "how": "reported"
+    },
+    {
+     "raw": "tocopherol acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Drug-free liquid crystal-forming vehicle precursor prepared by mixing SMO, phosphatidyl choline (Lipoid GmbH, >94% assay, source unspecified), tocopherol acetate, Tween 80, and ethanol at 33:45:10:2:10 w/w%."
+  },
+  {
+   "label": "LCFS",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 29.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "phosphatidyl choline",
+     "canonical": "PC",
+     "class": "phospholipid",
+     "wt_pct": 40.37,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "tocopherol acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 8.97,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 1.79,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 8.97,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 6.12,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "leuprolide acetate",
+     "wt_pct": 4.17,
+     "raw": "3.75 mg in 90 μl of final LCFS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "Prepared by dissolving 3.75 mg leuprolide acetate in 5 μl DMSO and mixing with LCFS vehicle solution to obtain 90 μl of final LCFS precursor. Converted to wt% assuming ideal volume additivity, canonical densities (Span80 0.99, PC 1.03, vitamin_E_acetate 0.96, Tween80 1.07, ethanol 0.789 g/mL giving vehicle density 0.9806 g/mL; DMSO 1.1 g/mL giving 5.50 mg), and an assumed peptide density of 1.35 g/mL for leuprolide acetate (2.78 μl), yielding 82.22 μl (80.62 mg) vehicle and 89.87 mg total mass per 90 μl LCFS (vehicle scaled by 0.8971)."
+  }
+ ],
+ "doses": [
+  {
+   "test": "0% Tween 80",
+   "label": "LCFS",
+   "dose_mg": 3.75,
+   "sample_amount": "LCFS containing 3.75 mg of leuprolide acetate (90 μl precursor), preformed into mesophase in 3 ml of purified water",
+   "area_cm2": null,
+   "how": "reported directly as 3.75 mg leuprolide acetate per sample",
+   "evidence": "The LCFS containing 3.75 mg of leuprolide acetate was loaded in 3 ml of purified water to form a liquid crystalline mesophase... When the basket was fully submerged in the release medium, the liquid crystalline phase was placed in the basket."
+  },
+  {
+   "test": "0.02% Tween 80",
+   "label": "LCFS",
+   "dose_mg": 3.75,
+   "sample_amount": "LCFS containing 3.75 mg of leuprolide acetate (90 μl precursor), preformed into mesophase in 3 ml of purified water",
+   "area_cm2": null,
+   "how": "reported directly as 3.75 mg leuprolide acetate per sample",
+   "evidence": "The LCFS containing 3.75 mg of leuprolide acetate was loaded in 3 ml of purified water to form a liquid crystalline mesophase... When the basket was fully submerged in the release medium, the liquid crystalline phase was placed in the basket."
+  },
+  {
+   "test": "0.2% Tween 80",
+   "label": "LCFS",
+   "dose_mg": 3.75,
+   "sample_amount": "LCFS containing 3.75 mg of leuprolide acetate (90 μl precursor), preformed into mesophase in 3 ml of purified water",
+   "area_cm2": null,
+   "how": "reported directly as 3.75 mg leuprolide acetate per sample",
+   "evidence": "The LCFS containing 3.75 mg of leuprolide acetate was loaded in 3 ml of purified water to form a liquid crystalline mesophase... When the basket was fully submerged in the release medium, the liquid crystalline phase was placed in the basket."
+  },
+  {
+   "test": "2.0% Tween 80",
+   "label": "LCFS",
+   "dose_mg": 3.75,
+   "sample_amount": "LCFS containing 3.75 mg of leuprolide acetate (90 μl precursor), preformed into mesophase in 3 ml of purified water",
+   "area_cm2": null,
+   "how": "reported directly as 3.75 mg leuprolide acetate per sample",
+   "evidence": "The LCFS containing 3.75 mg of leuprolide acetate was loaded in 3 ml of purified water to form a liquid crystalline mesophase... When the basket was fully submerged in the release medium, the liquid crystalline phase was placed in the basket."
+  }
+ ],
+ "flags": [
+  "LCFS mass balance depends on volume-to-mass conversion of 90 μl final LCFS: assuming ideal volume additivity and peptide density 1.35 g/mL gives 89.87 mg total (4.17 wt% leuprolide acetate, 6.12 wt% DMSO, 89.71 wt% vehicle); neglecting dissolved drug volume (85 μl = 83.35 mg vehicle, 92.60 mg total) gives 4.05 wt% drug, 5.94 wt% DMSO, and 90.01 wt% vehicle (difference <= 0.18 wt% per component).",
+  "LCFS is injected subcutaneously in vivo as a liquid precursor (90 μl), whereas for the USP basket in vitro release tests (Fig. 6) one 90 μl dose (3.75 mg leuprolide acetate) was first loaded into 3 ml purified water (soaking time not stated) to preform a semi-solid mesophase before transfer into the basket; water content at transfer is unspecified.",
+  "Phosphatidyl choline (Lipoid GmbH, >94% assay) has no biological source (soy vs. egg) specified in the article and is mapped to canonical PC (density 1.03 g/mL, identical across PC/SPC/EPC).",
+  "SMO (sorbitan monooleate) functions as the primary liquid crystal-forming amphiphile in this study and maps to Span80 (class: surfactant) in the canonical table."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

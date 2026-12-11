@@ -1,0 +1,358 @@
+{
+ "pmid": null,
+ "pmcid": null,
+ "doi": "10.1039/c1sm05854a",
+ "year": 2011,
+ "journal": "Soft Matter",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Bupivacaine-loaded bulk lipid precursors form non-lamellar liquid crystalline depots upon exposure to excess phosphate buffer."
+ },
+ "system": "Myverol 18–99 K, phosphate buffer and bupivacaine free base",
+ "route": {
+  "intended": "injection",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "bupivacaine",
+   "salt_form": "free base",
+   "loading_raw": "solubilised drug to lipid weight ratio R = 0.06",
+   "src": "Experimental section, Materials and Preparation of BUP-loaded precursors"
+  }
+ ],
+ "comp_unit": "wt% of total sample",
+ "formulations": [
+  {
+   "label": "A",
+   "comp": {
+    "PBS 7.4": 5
+   },
+   "extra": {
+    "Myverol 18–99 K": "lipid",
+    "BUP": "drug to lipid weight ratio R = 0.06",
+    "PBS 7.4": "0.067 M, ionic strength 0.18 M"
+   },
+   "drug_loaded": true,
+   "note": "L2 precursor",
+   "src": "Experimental section, Materials and Preparation of BUP-loaded precursors; Results and discussion, Fig. 1a–c"
+  },
+  {
+   "label": "B",
+   "comp": {
+    "PBS 6.0": 5
+   },
+   "extra": {
+    "Myverol 18–99 K": "lipid",
+    "BUP": "drug to lipid weight ratio R = 0.06",
+    "PBS 6.0": "0.14 M, ionic strength 0.18 M"
+   },
+   "drug_loaded": true,
+   "note": "L2 precursor",
+   "src": "Experimental section, Materials and Preparation of BUP-loaded precursors; Results and discussion, Fig. 1d–f"
+  },
+  {
+   "label": "C",
+   "comp": {
+    "PBS 6.0": 16
+   },
+   "extra": {
+    "Myverol 18–99 K": "lipid",
+    "BUP": "drug to lipid weight ratio R = 0.06",
+    "PBS 6.0": "0.14 M, ionic strength 0.18 M"
+   },
+   "drug_loaded": true,
+   "note": "H2 precursor",
+   "src": "Experimental section, Materials and Preparation of BUP-loaded precursors; Fig. 3 caption"
+  },
+  {
+   "label": "PBS7.4_50_blank",
+   "comp": {
+    "PBS 7.4": 50
+   },
+   "extra": {
+    "Myverol 18–99 K": "lipid",
+    "PBS 7.4": "0.067 M, ionic strength 0.18 M"
+   },
+   "drug_loaded": false,
+   "note": "Fully hydrated equilibrium sample",
+   "src": "Experimental section, Materials; Fig. 2 caption and accompanying text"
+  },
+  {
+   "label": "PBS6.0_50_blank",
+   "comp": {
+    "PBS 6.0": 50
+   },
+   "extra": {
+    "Myverol 18–99 K": "lipid",
+    "PBS 6.0": "0.14 M, ionic strength 0.18 M"
+   },
+   "drug_loaded": false,
+   "note": "Fully hydrated equilibrium sample",
+   "src": "Experimental section, Materials; Fig. 2 caption and accompanying text"
+  },
+  {
+   "label": "PBS7.4_50_BUP",
+   "comp": {
+    "PBS 7.4": 50
+   },
+   "extra": {
+    "Myverol 18–99 K": "lipid",
+    "BUP": "drug to lipid weight ratio R = 0.06",
+    "PBS 7.4": "0.067 M, ionic strength 0.18 M"
+   },
+   "drug_loaded": true,
+   "note": "Fully hydrated equilibrium sample",
+   "src": "Experimental section, Materials; Fig. 2 caption and accompanying text"
+  },
+  {
+   "label": "PBS6.0_50_BUP",
+   "comp": {
+    "PBS 6.0": 50
+   },
+   "extra": {
+    "Myverol 18–99 K": "lipid",
+    "BUP": "drug to lipid weight ratio R = 0.06",
+    "PBS 6.0": "0.14 M, ionic strength 0.18 M"
+   },
+   "drug_loaded": true,
+   "note": "Fully hydrated equilibrium sample",
+   "src": "Experimental section, Materials; Fig. 2 caption and accompanying text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "A",
+   "state": "Before addition of excess PBS 7.4",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Synchrotron SAXS",
+   "src": "Results and discussion, Fig. 1a–c text"
+  },
+  {
+   "label": "A",
+   "state": "Early hydration in excess PBS 7.4, cubic domains emerging alongside L2",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2+Pn3m",
+   "spacing_value": 7.86,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Time-resolved synchrotron SAXS, Pn3m reflections",
+   "src": "Results and discussion, Fig. 1 text"
+  },
+  {
+   "label": "A",
+   "state": "H2 first visible at about 200–300 s during cubic-phase coexistence",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Time-resolved synchrotron SAXS",
+   "src": "Results and discussion, Fig. 1 text"
+  },
+  {
+   "label": "A",
+   "state": "Late hydration in excess PBS 7.4, approaching equilibrium structure within about 1000 s",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.71,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Time-resolved synchrotron SAXS",
+   "src": "Results and discussion, Figs. 1 and 2 text"
+  },
+  {
+   "label": "B",
+   "state": "Before addition of excess PBS 7.4",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Synchrotron SAXS",
+   "src": "Results and discussion, Fig. 1d–f text"
+  },
+  {
+   "label": "B",
+   "state": "Early hydration in excess PBS 7.4, cubic domains emerging alongside L2",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2+Pn3m",
+   "spacing_value": 7.86,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Time-resolved synchrotron SAXS, Pn3m reflections",
+   "src": "Results and discussion, Fig. 1 text"
+  },
+  {
+   "label": "B",
+   "state": "H2 first visible at about 200–300 s during cubic-phase coexistence",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Time-resolved synchrotron SAXS",
+   "src": "Results and discussion, Fig. 1 text"
+  },
+  {
+   "label": "B",
+   "state": "Late hydration in excess PBS 7.4, approaching equilibrium structure within about 1000 s",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.71,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Time-resolved synchrotron SAXS",
+   "src": "Results and discussion, Figs. 1 and 2 text"
+  },
+  {
+   "label": "B",
+   "state": "Equilibrated separately with excess PBS 7.4, final excess buffer pH 7.1",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and discussion, p. 8294, data not shown"
+  },
+  {
+   "label": "C",
+   "state": "Before addition of excess PBS 7.4",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.11,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Synchrotron SAXS",
+   "src": "Results and discussion, Fig. 3 text"
+  },
+  {
+   "label": "C",
+   "state": "About 6000 s after PBS 7.4 injection, original H2 lattice persists",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2+H2+Pn3m",
+   "spacing_value": 5.11,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Time-resolved synchrotron SAXS, original H2 reflections",
+   "src": "Fig. 3 caption and accompanying text"
+  },
+  {
+   "label": "C",
+   "state": "About 6000 s after PBS 7.4 injection, newly formed swollen H2 coexists with original H2 and Pn3m",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2+H2+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Time-resolved synchrotron SAXS, swollen H2 reflections",
+   "src": "Fig. 3 caption and accompanying text"
+  },
+  {
+   "label": "C",
+   "state": "About 6000 s after PBS 7.4 injection, cubic domains coexist with both H2 phases",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2+H2+Pn3m",
+   "spacing_value": 7.79,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Time-resolved synchrotron SAXS, Pn3m reflections",
+   "src": "Fig. 3b caption"
+  },
+  {
+   "label": "PBS7.4_50_blank",
+   "state": "Fully hydrated equilibrium sample, 50 wt% PBS 7.4",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 8.4,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Static synchrotron SAXS",
+   "src": "Results and discussion, Fig. 2 text"
+  },
+  {
+   "label": "PBS6.0_50_blank",
+   "state": "Fully hydrated equilibrium sample, 50 wt% PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 8.4,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Static synchrotron SAXS",
+   "src": "Results and discussion, Fig. 2 text"
+  },
+  {
+   "label": "PBS7.4_50_BUP",
+   "state": "Fully hydrated equilibrium sample, 50 wt% PBS 7.4",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.71,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Static synchrotron SAXS",
+   "src": "Results and discussion, Fig. 2 text"
+  },
+  {
+   "label": "PBS6.0_50_BUP",
+   "state": "Fully hydrated equilibrium sample, 50 wt% PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m+H2",
+   "spacing_value": 7.92,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Static synchrotron SAXS, Pn3m reflections",
+   "src": "Results and discussion, Fig. 2 text"
+  },
+  {
+   "label": "PBS6.0_50_BUP",
+   "state": "Fully hydrated equilibrium sample, 50 wt% PBS 6.0",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m+H2",
+   "spacing_value": 5.75,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "Static synchrotron SAXS, H2 reflections",
+   "src": "Results and discussion, Fig. 2 text"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [],
+ "flags": [
+  "Preparation of BUP-loaded precursors: samples were incubated at 37 °C for 1–2 weeks before SAXS. Individual lipid wt% values were not reported.",
+  "Fig. 1 text: 3.59 nm is the L2 characteristic distance from a broad peak around q = 1.75 nm⁻¹, rather than a Bragg spacing.",
+  "Fig. 1 text: A and B showed a 2–3 minute water-front lag. Intermediate Pn3m persisted for about 800 s.",
+  "Fig. 2: descriptive labels distinguish four unnamed equilibrium formulations by initial buffer pH and BUP loading.",
+  "Fig. 2 text: additional equilibrium samples spanned R = 0–0.06 in PBS 6.0. Individual intermediate ratios were unspecified.",
+  "Fig. 3 text: the swollen H2 lattice approached the equilibrium reference of 5.71 nm. Its value at about 6000 s was unspecified.",
+  "Conclusions: sustained release was proposed. The study reports structural measurements without drug-release, rheology, permeation or in vivo measurements."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

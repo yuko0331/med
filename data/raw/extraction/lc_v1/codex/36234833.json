@@ -1,0 +1,324 @@
+{
+ "pmid": "36234833",
+ "pmcid": "PMC9571072",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "A flowable GMO precursor swells in simulated vaginal fluid to form a non-flowing bulk matrix for local drug release."
+ },
+ "system": "GMO and water precursor with or without sertaconazole nitrate",
+ "route": {
+  "intended": "local intravaginal",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "sertaconazole",
+   "salt_form": "nitrate",
+   "loading_raw": "0.5% w/w",
+   "src": "Sections 2.1 and 3.2"
+  }
+ ],
+ "comp_unit": "% w/w of GMO and water in precursor vehicle",
+ "formulations": [
+  {
+   "label": "Empty precursor solution",
+   "comp": {
+    "GMO": 80,
+    "water": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Also studied after swelling.",
+   "src": "Sections 2.1 and 3.2"
+  },
+  {
+   "label": "Drug-loaded precursor solution",
+   "comp": {
+    "GMO": 80,
+    "water": 20
+   },
+   "extra": {
+    "sertaconazole nitrate": "0.5% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Drug dissolved in preheated GMO before water addition. Also studied after swelling.",
+   "src": "Sections 2.1 and 3.2"
+  },
+  {
+   "label": "Nile red-dyed drug-loaded precursor solution",
+   "comp": {
+    "GMO": 80,
+    "water": 20
+   },
+   "extra": {
+    "sertaconazole nitrate": "0.5% w/w",
+    "Nile red": "Amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "Dyed sample used to visualize the transition during injection.",
+   "src": "Sections 2.1 and 3.2; Fig 2g caption"
+  },
+  {
+   "label": "Drug-loaded cubic phase + PSM 4%(w/w)",
+   "comp": {
+    "GMO": 80,
+    "water": 20
+   },
+   "extra": {
+    "sertaconazole nitrate": "0.5% w/w in precursor",
+    "SVF": "Full swelling",
+    "porcine stomach mucin": "4% (w/w) PSM"
+   },
+   "drug_loaded": true,
+   "note": "Mucoadhesion test mixture. GMO and water amounts describe the starting precursor. The gel-to-mucin mixing ratio was unreported.",
+   "src": "Table 1; Sections 2.1, 3.2 and 3.5"
+  }
+ ],
+ "phase": [
+  {
+   "label": "Drug-loaded precursor solution",
+   "state": "Equilibrated precursor before SVF addition",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM; streaky texture and cruciate flowers predominated, with intervening dark areas",
+   "src": "Section 2.2; Fig 4a,b caption"
+  },
+  {
+   "label": "Drug-loaded precursor solution",
+   "state": "Fully swollen in SVF",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM; completely black field",
+   "src": "Section 2.2; Fig 4c caption"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "Nile red-dyed drug-loaded precursor solution",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Readily withdrawn and injected",
+   "sd": null,
+   "unit": null,
+   "cond": "25G insulin syringe; injected into 5 mL of SVF",
+   "src": "Sections 2.1 and 3.2; Fig 2g caption"
+  },
+  {
+   "label": "Nile red-dyed drug-loaded precursor solution",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "Instantaneous loss of flowability",
+   "sd": null,
+   "unit": null,
+   "cond": "Upon injection into SVF, pH 4.2",
+   "src": "Section 2.1; Fig 2g caption"
+  },
+  {
+   "label": "Empty precursor solution",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "Decreased with heating",
+   "sd": null,
+   "unit": null,
+   "cond": "Cone–plate; 0.01 to 10 s−1; 25 ± 0.5 °C and 37 ± 0.5 °C",
+   "src": "Sections 2.3.2 and 3.5; Fig 6a caption"
+  },
+  {
+   "label": "Drug-loaded precursor solution",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "Shear-thinning; lower viscosity than empty precursor at room temperature",
+   "sd": null,
+   "unit": null,
+   "cond": "25 ± 0.5 °C; difference significant below 0.6 s−1 and at 10 s−1",
+   "src": "Section 2.3.2; Fig 6b caption"
+  },
+  {
+   "label": "Empty precursor solution",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "Higher viscosity after swelling; profiles overlapped across temperatures",
+   "sd": null,
+   "unit": null,
+   "cond": "SVF-swollen; plate–plate; 0.01 to 10 s−1; 25 ± 0.5 °C and 37 ± 0.5 °C",
+   "src": "Sections 2.3.2 and 3.5; Fig 6a caption"
+  },
+  {
+   "label": "Drug-loaded precursor solution",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "Viscosity profiles overlapped with empty gel at both temperatures",
+   "sd": null,
+   "unit": null,
+   "cond": "SVF-swollen; plate–plate; 0.01 to 10 s−1; 25 ± 0.5 °C and 37 ± 0.5 °C",
+   "src": "Sections 2.3.2 and 3.5; Fig 6b caption"
+  },
+  {
+   "label": "Drug-loaded precursor solution",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 211,
+   "sd": 18,
+   "unit": "kPa",
+   "cond": "SVF-swollen; 0.1 Hz; 1.0 Pa",
+   "src": "Table 1, G’cp; Section 3.5"
+  },
+  {
+   "label": "Drug-loaded precursor solution",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 373,
+   "sd": 6,
+   "unit": "kPa",
+   "cond": "SVF-swollen; 1 Hz; 1.0 Pa",
+   "src": "Table 1, G’cp; Section 3.5"
+  },
+  {
+   "label": "Drug-loaded precursor solution",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 396,
+   "sd": 4,
+   "unit": "kPa",
+   "cond": "SVF-swollen; 10 Hz; 1.0 Pa",
+   "src": "Table 1, G’cp; Section 3.5"
+  },
+  {
+   "label": "Drug-loaded cubic phase + PSM 4%(w/w)",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 406,
+   "sd": 17,
+   "unit": "kPa",
+   "cond": "SVF-swollen gel with PSM; 0.1 Hz; 1.0 Pa",
+   "src": "Table 1, G’mix; Section 3.5"
+  },
+  {
+   "label": "Drug-loaded cubic phase + PSM 4%(w/w)",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 402,
+   "sd": 8,
+   "unit": "kPa",
+   "cond": "SVF-swollen gel with PSM; 1 Hz; 1.0 Pa",
+   "src": "Table 1, G’mix; Section 3.5"
+  },
+  {
+   "label": "Drug-loaded cubic phase + PSM 4%(w/w)",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 410,
+   "sd": 6,
+   "unit": "kPa",
+   "cond": "SVF-swollen gel with PSM; 10 Hz; 1.0 Pa",
+   "src": "Table 1, G’mix; Section 3.5"
+  },
+  {
+   "label": "Drug-loaded cubic phase + PSM 4%(w/w)",
+   "sample": "gel",
+   "test": "other",
+   "value": 194,
+   "sd": 2,
+   "unit": "kPa",
+   "cond": "Elastic modulus interaction term ΔG’; 0.1 Hz; 1.0 Pa",
+   "src": "Table 1, ΔG’; Section 3.5"
+  },
+  {
+   "label": "Drug-loaded cubic phase + PSM 4%(w/w)",
+   "sample": "gel",
+   "test": "other",
+   "value": 29,
+   "sd": 1,
+   "unit": "kPa",
+   "cond": "Elastic modulus interaction term ΔG’; 1 Hz; 1.0 Pa",
+   "src": "Table 1, ΔG’; Section 3.5"
+  },
+  {
+   "label": "Drug-loaded cubic phase + PSM 4%(w/w)",
+   "sample": "gel",
+   "test": "other",
+   "value": 15,
+   "sd": 2,
+   "unit": "kPa",
+   "cond": "Elastic modulus interaction term ΔG’; 10 Hz; 1.0 Pa",
+   "src": "Table 1, ΔG’; Section 3.5"
+  }
+ ],
+ "release": [
+  {
+   "test": "In vitro sertaconazole nitrate release",
+   "labels": [
+    "Drug-loaded precursor solution"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 50,
+   "sample": "Drug-loaded precursor injected into a cellulose dialysis bag; gel formed on contact with acceptor medium",
+   "medium": "SVF: methanol 75:25 v/v",
+   "medium_ph": 4.2,
+   "volume_ml": 100,
+   "temp_c": 37,
+   "agitation": "Continuous stirring",
+   "replacement": "1 mL withdrawn at each time point; remaining medium completely replaced with fresh acceptor medium",
+   "duration_raw": "72 h",
+   "sampling_raw": "0, 0.5, 1, 2, 4, 6, 8, 24, 48 and 72 h",
+   "figure": "Fig 8b",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "Drug-loaded precursor solution",
+     "model": "Zero Order",
+     "params": "Slope 0.1897, intercept 2.4178, R2 0.8836",
+     "src": "Table 2"
+    },
+    {
+     "label": "Drug-loaded precursor solution",
+     "model": "First Order",
+     "params": "Slope −0.0009, intercept 1.9894, R2 0.8962",
+     "src": "Table 2"
+    },
+    {
+     "label": "Drug-loaded precursor solution",
+     "model": "Higuchi",
+     "params": "Slope 1.7521, intercept 0.1747, R2 0.9859; best fit",
+     "src": "Table 2; Section 2.4"
+    },
+    {
+     "label": "Drug-loaded precursor solution",
+     "model": "Korsmeyer–Peppas",
+     "params": "Slope 0.5646, intercept 0.1754, R2 0.9587",
+     "src": "Table 2"
+    }
+   ],
+   "src": "Sections 2.4 and 3.7; Fig 8b caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 8b: one sertaconazole nitrate release curve, 0–72 h, mean ± standard deviation from three independent experiments (Section 3.7; Fig 8 caption).",
+  "Fig 6a,b: viscosity versus shear rate, four profiles per panel covering precursor and gel at two temperatures, 0.01 to 10 s−1 (Section 3.5)."
+ ],
+ "flags": [
+  "Sections 2.1 and 3.2 report a fixed GMO:water ratio and separate drug loading. Final component percentages after swelling are unreported.",
+  "Section 2.2 and Fig 4 describe CPLM of drug-loaded samples. Authors assign cubic structure after swelling; no SAXS confirmation or lattice parameter is reported.",
+  "Section 2.2 suggests coexisting isotropic domains in the predominantly lamellar drug-loaded precursor based on dark regions in CPLM.",
+  "Section 3.7 specifies SVF: methanol 75:25 v/v at 37 ± 0.5 °C for release. Section 3.8 uses SVF alone for degradation.",
+  "Section 2.4 reports matrix weight loss percentages. Drug release percentages appear only in Fig 8b.",
+  "Section 2.4 proposes erosion from parallel release and degradation trends, while interpreting the best-fitting Higuchi model as diffusion-controlled.",
+  "Section 2.1 describes uptake relative to initial weight, whereas Equation (1) in Section 3.3 uses swollen weight M2 as denominator."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

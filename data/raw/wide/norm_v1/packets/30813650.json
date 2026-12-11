@@ -1,0 +1,165 @@
+{
+ "study_id": "30813650",
+ "drug": {
+  "name": "fluorescein",
+  "loading_raw": "0.03% w/v aqueous fluorescein solution; also reported as 3.75 mg/mL",
+  "salt_form": "hydrochloride"
+ },
+ "comp_unit": "mg per preparation, as weighed before purification",
+ "FORMULATIONS": [
+  {
+   "label": "1",
+   "comp": {
+    "Brij 92": 90,
+    "Pluronic F68": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL distilled water or isotonic saline solution (NaCl 0.9% w/v)"
+   },
+   "drug_loaded": false,
+   "note": null
+  },
+  {
+   "label": "1 + FL",
+   "comp": {
+    "Brij 92": 90,
+    "Pluronic F68": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL",
+    "fluorescein": "0.03% w/v aqueous solution prepared in distilled water"
+   },
+   "drug_loaded": true,
+   "note": "Entrapment efficiency 85.2 ± 3.1%."
+  },
+  {
+   "label": "2",
+   "comp": {
+    "Monomuls": 90,
+    "Brij 72": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL distilled water or isotonic saline solution (NaCl 0.9% w/v)"
+   },
+   "drug_loaded": false,
+   "note": "Reported unstable over time."
+  },
+  {
+   "label": "2 + FL",
+   "comp": {
+    "Monomuls": 90,
+    "Brij 72": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL",
+    "fluorescein": "0.03% w/v aqueous solution prepared in distilled water"
+   },
+   "drug_loaded": true,
+   "note": "Entrapment efficiency 87.1 ± 2.9%."
+  },
+  {
+   "label": "3",
+   "comp": {
+    "Monomuls": 90,
+    "Symperonic": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL distilled water or isotonic saline solution (NaCl 0.9% w/v)"
+   },
+   "drug_loaded": false,
+   "note": null
+  },
+  {
+   "label": "3 + FL",
+   "comp": {
+    "Monomuls": 90,
+    "Symperonic": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL",
+    "fluorescein": "0.03% w/v aqueous solution prepared in distilled water"
+   },
+   "drug_loaded": true,
+   "note": "Entrapment efficiency 61.9 ± 4.1%."
+  },
+  {
+   "label": "4",
+   "comp": {
+    "Monomuls": 90,
+    "Pluronic 10500": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL distilled water or isotonic saline solution (NaCl 0.9% w/v)"
+   },
+   "drug_loaded": false,
+   "note": null
+  },
+  {
+   "label": "4 + FL",
+   "comp": {
+    "Monomuls": 90,
+    "Pluronic 10500": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL",
+    "fluorescein": "0.03% w/v aqueous solution prepared in distilled water"
+   },
+   "drug_loaded": true,
+   "note": "Entrapment efficiency 75.1 ± 5.1%."
+  },
+  {
+   "label": "5",
+   "comp": {
+    "Brij 92": 90,
+    "Symperonic": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL distilled water or isotonic saline solution (NaCl 0.9% w/v)"
+   },
+   "drug_loaded": false,
+   "note": null
+  },
+  {
+   "label": "5 + FL",
+   "comp": {
+    "Brij 92": 90,
+    "Symperonic": 50
+   },
+   "extra": {
+    "ethanol": "2 mL, removed during preparation",
+    "aqueous phase": "8 mL",
+    "fluorescein": "0.03% w/v aqueous solution prepared in distilled water"
+   },
+   "drug_loaded": true,
+   "note": "Entrapment efficiency 65.9 ± 5.7%."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Fluorescein release by dialysis at room temperature",
+   "labels": [
+    "1 + FL",
+    "2 + FL",
+    "3 + FL",
+    "4 + FL",
+    "5 + FL"
+   ],
+   "sample": "1 mL formulation in a sealed regenerated cellulose membrane, 25,000 Dalton molecular cut-off",
+   "medium": "Sterile isotonic saline solution (NaCl 0.9% w/v)",
+   "volume_ml": 200,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 1"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

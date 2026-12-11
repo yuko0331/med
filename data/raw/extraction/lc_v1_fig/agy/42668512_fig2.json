@@ -1,0 +1,723 @@
+{
+ "task_id": "42668512_fig2",
+ "image_size": [
+  1600,
+  2186
+ ],
+ "panels": [
+  {
+   "panel": "B",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    72,
+    455,
+    690,
+    783
+   ],
+   "x_axis": {
+    "title": "water relative to PG oil (%)",
+    "unit": "other",
+    "scale": "categorical",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 72
+     },
+     {
+      "value": 5,
+      "px": 142
+     },
+     {
+      "value": 33,
+      "px": 273
+     },
+     {
+      "value": 500,
+      "px": 445
+     }
+    ]
+   },
+   "y_axis": null,
+   "series": null,
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "Oil solution",
+     "phase": "isotropic",
+     "polygon_px": [
+      [
+       72,
+       455
+      ],
+      [
+       107,
+       455
+      ],
+      [
+       142,
+       455
+      ],
+      [
+       142,
+       619
+      ],
+      [
+       142,
+       783
+      ],
+      [
+       107,
+       783
+      ],
+      [
+       72,
+       783
+      ],
+      [
+       72,
+       619
+      ]
+     ],
+     "note": "0% to 5% water relative to PG oil"
+    },
+    {
+     "raw": "W/O emulsion",
+     "phase": "emulsion",
+     "polygon_px": [
+      [
+       142,
+       455
+      ],
+      [
+       208,
+       455
+      ],
+      [
+       273,
+       455
+      ],
+      [
+       273,
+       619
+      ],
+      [
+       273,
+       783
+      ],
+      [
+       208,
+       783
+      ],
+      [
+       142,
+       783
+      ],
+      [
+       142,
+       619
+      ]
+     ],
+     "note": "5% to 33% water relative to PG oil"
+    },
+    {
+     "raw": "Semisolid gel",
+     "phase": "gel",
+     "polygon_px": [
+      [
+       273,
+       455
+      ],
+      [
+       359,
+       455
+      ],
+      [
+       445,
+       455
+      ],
+      [
+       445,
+       619
+      ],
+      [
+       445,
+       783
+      ],
+      [
+       359,
+       783
+      ],
+      [
+       273,
+       783
+      ],
+      [
+       273,
+       619
+      ]
+     ],
+     "note": "33% to 500% water relative to PG oil"
+    },
+    {
+     "raw": "O/W emulsion",
+     "phase": "emulsion",
+     "polygon_px": [
+      [
+       445,
+       455
+      ],
+      [
+       568,
+       455
+      ],
+      [
+       690,
+       455
+      ],
+      [
+       690,
+       619
+      ],
+      [
+       690,
+       783
+      ],
+      [
+       568,
+       783
+      ],
+      [
+       445,
+       783
+      ],
+      [
+       445,
+       619
+      ]
+     ],
+     "note": ">500% water relative to PG oil"
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "Schematic 1D composition phase diagram drawn as four vertical colored bands. X-axis boundary labels (0, 5, 33, 500) are not proportionally spaced; x-axis unit is printed as '%' (water relative to PG oil). Vertical axis has an upward arrow titled 'PG oil' with no tick marks or quantitative scale."
+  },
+  {
+   "panel": "J",
+   "kind": "release",
+   "plot_bbox_px": [
+    1185,
+    1724,
+    1594,
+    2061
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1185
+     },
+     {
+      "value": 20,
+      "px": 1239
+     },
+     {
+      "value": 40,
+      "px": 1294
+     },
+     {
+      "value": 60,
+      "px": 1348
+     },
+     {
+      "value": 80,
+      "px": 1402
+     },
+     {
+      "value": 100,
+      "px": 1457
+     },
+     {
+      "value": 120,
+      "px": 1511
+     },
+     {
+      "value": 140,
+      "px": 1566
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative release of drugs (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 2061
+     },
+     {
+      "value": 20,
+      "px": 1994
+     },
+     {
+      "value": 40,
+      "px": 1926
+     },
+     {
+      "value": 60,
+      "px": 1859
+     },
+     {
+      "value": 80,
+      "px": 1792
+     },
+     {
+      "value": 100,
+      "px": 1724
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "BUD",
+     "label": "BUD",
+     "style": "filled blue circles with black outlines, solid blue line",
+     "points": [
+      {
+       "x": 1,
+       "y": 22.3,
+       "y_err": null,
+       "px": [
+        1187,
+        1986
+       ]
+      },
+      {
+       "x": 3,
+       "y": 30.6,
+       "y_err": null,
+       "px": [
+        1193,
+        1958
+       ]
+      },
+      {
+       "x": 5,
+       "y": 36.6,
+       "y_err": null,
+       "px": [
+        1198,
+        1938
+       ]
+      },
+      {
+       "x": 7,
+       "y": 42.8,
+       "y_err": null,
+       "px": [
+        1204,
+        1917
+       ]
+      },
+      {
+       "x": 9,
+       "y": 46.7,
+       "y_err": null,
+       "px": [
+        1209,
+        1904
+       ]
+      },
+      {
+       "x": 11,
+       "y": 51.8,
+       "y_err": null,
+       "px": [
+        1214,
+        1887
+       ]
+      },
+      {
+       "x": 13,
+       "y": 63.4,
+       "y_err": null,
+       "px": [
+        1220,
+        1848
+       ]
+      },
+      {
+       "x": 15,
+       "y": 76.0,
+       "y_err": null,
+       "px": [
+        1225,
+        1805
+       ]
+      },
+      {
+       "x": 25,
+       "y": 84.7,
+       "y_err": null,
+       "px": [
+        1253,
+        1776
+       ]
+      },
+      {
+       "x": 30,
+       "y": 90.6,
+       "y_err": null,
+       "px": [
+        1266,
+        1756
+       ]
+      },
+      {
+       "x": 35,
+       "y": 91.8,
+       "y_err": null,
+       "px": [
+        1280,
+        1752
+       ]
+      },
+      {
+       "x": 50,
+       "y": 91.8,
+       "y_err": null,
+       "px": [
+        1321,
+        1752
+       ]
+      },
+      {
+       "x": 60,
+       "y": 94.0,
+       "y_err": null,
+       "px": [
+        1348,
+        1745
+       ]
+      },
+      {
+       "x": 75,
+       "y": 94.3,
+       "y_err": null,
+       "px": [
+        1389,
+        1744
+       ]
+      },
+      {
+       "x": 85,
+       "y": 94.3,
+       "y_err": null,
+       "px": [
+        1416,
+        1744
+       ]
+      },
+      {
+       "x": 96,
+       "y": 94.3,
+       "y_err": null,
+       "px": [
+        1446,
+        1744
+       ]
+      },
+      {
+       "x": 100,
+       "y": 94.3,
+       "y_err": null,
+       "px": [
+        1457,
+        1744
+       ]
+      },
+      {
+       "x": 109,
+       "y": 94.3,
+       "y_err": null,
+       "px": [
+        1481,
+        1744
+       ]
+      },
+      {
+       "x": 120,
+       "y": 94.3,
+       "y_err": null,
+       "px": [
+        1511,
+        1744
+       ]
+      },
+      {
+       "x": 125,
+       "y": 94.3,
+       "y_err": null,
+       "px": [
+        1525,
+        1744
+       ]
+      }
+     ],
+     "note": "No visible error bars are drawn beyond the markers."
+    },
+    {
+     "legend": "BUD-PG",
+     "label": "BUD-PG",
+     "style": "filled pink circles with black outlines, solid pink line",
+     "points": [
+      {
+       "x": 1,
+       "y": 12.2,
+       "y_err": null,
+       "px": [
+        1187,
+        2020
+       ]
+      },
+      {
+       "x": 3,
+       "y": 22.3,
+       "y_err": null,
+       "px": [
+        1193,
+        1986
+       ]
+      },
+      {
+       "x": 5,
+       "y": 29.6,
+       "y_err": null,
+       "px": [
+        1198,
+        1961
+       ]
+      },
+      {
+       "x": 7,
+       "y": 33.9,
+       "y_err": null,
+       "px": [
+        1204,
+        1947
+       ]
+      },
+      {
+       "x": 9,
+       "y": 35.7,
+       "y_err": null,
+       "px": [
+        1209,
+        1941
+       ]
+      },
+      {
+       "x": 11,
+       "y": 36.6,
+       "y_err": null,
+       "px": [
+        1214,
+        1938
+       ]
+      },
+      {
+       "x": 13,
+       "y": 37.2,
+       "y_err": null,
+       "px": [
+        1220,
+        1936
+       ]
+      },
+      {
+       "x": 15,
+       "y": 38.6,
+       "y_err": null,
+       "px": [
+        1225,
+        1931
+       ]
+      },
+      {
+       "x": 25,
+       "y": 42.4,
+       "y_err": null,
+       "px": [
+        1253,
+        1918
+       ]
+      },
+      {
+       "x": 30,
+       "y": 45.5,
+       "y_err": null,
+       "px": [
+        1266,
+        1908
+       ]
+      },
+      {
+       "x": 35,
+       "y": 47.9,
+       "y_err": null,
+       "px": [
+        1280,
+        1900
+       ]
+      },
+      {
+       "x": 50,
+       "y": 52.4,
+       "y_err": null,
+       "px": [
+        1321,
+        1885
+       ]
+      },
+      {
+       "x": 60,
+       "y": 55.7,
+       "y_err": null,
+       "px": [
+        1348,
+        1874
+       ]
+      },
+      {
+       "x": 75,
+       "y": 57.1,
+       "y_err": null,
+       "px": [
+        1389,
+        1869
+       ]
+      },
+      {
+       "x": 85,
+       "y": 58.6,
+       "y_err": null,
+       "px": [
+        1416,
+        1864
+       ]
+      },
+      {
+       "x": 96,
+       "y": 59.0,
+       "y_err": null,
+       "px": [
+        1446,
+        1863
+       ]
+      },
+      {
+       "x": 100,
+       "y": 60.1,
+       "y_err": null,
+       "px": [
+        1457,
+        1859
+       ]
+      },
+      {
+       "x": 109,
+       "y": 60.7,
+       "y_err": null,
+       "px": [
+        1481,
+        1857
+       ]
+      },
+      {
+       "x": 120,
+       "y": 61.2,
+       "y_err": null,
+       "px": [
+        1511,
+        1855
+       ]
+      },
+      {
+       "x": 125,
+       "y": 61.3,
+       "y_err": null,
+       "px": [
+        1525,
+        1855
+       ]
+      }
+     ],
+     "note": "Markers at x = 3 h and x = 5 h are partially occluded on their left sides by the BUD markers at x = 1 h and x = 3 h, respectively; centers were measured from their visible right rims. Markers from 7 h to 15 h overlap slightly with adjacent markers in the same series. No visible error bars are drawn."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Caption mentions n = 3 and statistical significance stars, but neither error bars nor significance symbols are drawn in panel J. Plotted release data extend to 125 h (whereas text extraction reported 48 h)."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "A",
+   "why": "Macroscopic photographs of tilted vials at various water percentages"
+  },
+  {
+   "panel": "C",
+   "why": "Macroscopic photograph of PG gel-like film on water interface"
+  },
+  {
+   "panel": "D",
+   "why": "CLSM micrograph of PG gel-like film"
+  },
+  {
+   "panel": "E",
+   "why": "Polarized light micrograph of PG gel-like film"
+  },
+  {
+   "panel": "F",
+   "why": "Contact angle droplet photographs on four substrates"
+  },
+  {
+   "panel": "G",
+   "why": "Quantitative contact angle bar chart"
+  },
+  {
+   "panel": "H",
+   "why": "Macroscopic photographs of PG oil and BUD-PG oil vials"
+  },
+  {
+   "panel": "I",
+   "why": "Optical micrographs (50x and 400x) of formulations"
+  }
+ ],
+ "flags": [
+  "Plotted release duration in Fig. 2J is 125 h, differing from 48 h reported in text extraction.",
+  "Caption states n = 3 and significance levels for Fig. 2J, but no error bars or significance markers are drawn on the plot."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "gr2.webp",
+  "size": [
+   1600,
+   2186
+  ],
+  "scale": 1,
+  "step": 200,
+  "minor": 40,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

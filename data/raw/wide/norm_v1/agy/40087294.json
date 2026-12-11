@@ -1,0 +1,590 @@
+{
+ "study_id": "40087294",
+ "formulations": [
+  {
+   "label": "TW ME",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 60.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Drug-free base vehicle from Table 1 (w/w). Menthol serves as the oily phase (other:menthol, class oil). Thermoresponsive system: firm gel at 10 °C, viscous liquid crystal at 22–25 °C (1476 cps), and fluid W/O microemulsion at the 32 °C preparation and testing temperature (165.5 cps)."
+  },
+  {
+   "label": "TW-Ethanol ME",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 30.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Drug-free base W/O microemulsion vehicle from Table 1 (1:1 w/w Tween 80/ethanol surfactant-cosurfactant mixture). Menthol serves as the oily phase."
+  },
+  {
+   "label": "TW-PG ME",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 30.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Drug-free base W/O microemulsion vehicle from Table 1 (1:1 w/w Tween 80/propylene glycol surfactant-cosurfactant mixture). Menthol serves as the oily phase."
+  },
+  {
+   "label": "TW ME (finasteride)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 59.4,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "finasteride",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Base vehicle TW ME (20/20/60 w/w) scaled by 0.99 for 1% w/w finasteride in the final formulation ('added with mixing to develop 1% w/w of each drug'; 'tested microemulsions contained fixed concentration (1% w/w)'). At 32 °C test temperature the vehicle is a W/O microemulsion (LC at 22–25 °C), and finasteride at 10 mg/g exceeds its 8.82 mg/g solubility so excess drug crystals remain suspended."
+  },
+  {
+   "label": "TW-Ethanol ME (finasteride)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "finasteride",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Base vehicle TW-Ethanol ME (20/20/30/30 w/w) scaled by 0.99 for 1% w/w finasteride in the final W/O microemulsion (fully dissolved; solubility 40.65 mg/g)."
+  },
+  {
+   "label": "TW-PG ME (finasteride)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "finasteride",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Base vehicle TW-PG ME (20/20/30/30 w/w) scaled by 0.99 for 1% w/w finasteride in the final W/O microemulsion (fully dissolved; solubility 22.17 mg/g)."
+  },
+  {
+   "label": "TW ME (silodosin)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 59.4,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "silodosin",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Base vehicle TW ME (20/20/60 w/w) scaled by 0.99 for 1% w/w silodosin (subsaturated) in the final formulation; W/O microemulsion at 32 °C test temperature (LC at 22–25 °C)."
+  },
+  {
+   "label": "TW-Ethanol ME (silodosin)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "silodosin",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Base vehicle TW-Ethanol ME (20/20/30/30 w/w) scaled by 0.99 for 1% w/w silodosin (subsaturated) in the final W/O microemulsion."
+  },
+  {
+   "label": "TW-PG ME (silodosin)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "silodosin",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Base vehicle TW-PG ME (20/20/30/30 w/w) scaled by 0.99 for 1% w/w silodosin (subsaturated) in the final W/O microemulsion."
+  },
+  {
+   "label": "TW ME (combination)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 58.8,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "finasteride",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    },
+    {
+     "name": "silodosin",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Base vehicle TW ME (20/20/60 w/w) scaled by 0.98 for 1% w/w finasteride + 1% w/w silodosin in the final formulation. W/O microemulsion at 32 °C test temperature (LC at 22–25 °C); presence of 1% w/w silodosin increases finasteride solubility in TW ME to 14.14 mg/g (> 10 mg/g), so both drugs are solubilized."
+  },
+  {
+   "label": "TW-Ethanol ME (combination)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 29.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 29.4,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "finasteride",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    },
+    {
+     "name": "silodosin",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Base vehicle TW-Ethanol ME (20/20/30/30 w/w) scaled by 0.98 for 1% w/w finasteride + 1% w/w silodosin in the final W/O microemulsion."
+  },
+  {
+   "label": "TW-PG ME (combination)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "menthol",
+     "canonical": "other:menthol",
+     "class": "oil",
+     "wt_pct": 19.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 29.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 29.4,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "finasteride",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    },
+    {
+     "name": "silodosin",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Base vehicle TW-PG ME (20/20/30/30 w/w) scaled by 0.98 for 1% w/w finasteride + 1% w/w silodosin in the final W/O microemulsion."
+  },
+  {
+   "label": "Aqueous control (combination)",
+   "state": "suspension",
+   "complete": false,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "finasteride",
+     "wt_pct": null,
+     "raw": "saturated aqueous suspension",
+     "how": "inferred_from_text"
+    },
+    {
+     "name": "silodosin",
+     "wt_pct": null,
+     "raw": "saturated aqueous suspension",
+     "how": "inferred_from_text"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Described in the article as a 'saturated aqueous solution' / 'simple aqueous suspension' of finasteride and silodosin in combination 'which contained excess crystals that maintained saturation'. Neither the total added mass/wt% of each drug nor their saturated aqueous concentrations are stated, so exact wt% values are missing."
+  }
+ ],
+ "doses": [
+  {
+   "test": "Finasteride and silodosin release through cellulose membrane",
+   "label": "Aqueous control (combination)",
+   "dose_mg": null,
+   "sample_amount": "2 ml formulation",
+   "area_cm2": 2.27,
+   "how": null,
+   "evidence": "The diffusional area of these cells was 2.27 cm2 ... the selected formulation (2 ml) was introduced to the donor chamber ... saturated aqueous solution ... which contained excess crystals that maintained saturation"
+  },
+  {
+   "test": "Finasteride and silodosin release through cellulose membrane",
+   "label": "TW-PG ME (combination)",
+   "dose_mg": 20.17,
+   "sample_amount": "2 ml formulation",
+   "area_cm2": 2.27,
+   "how": "Per-drug dose (finasteride or silodosin, each 1% w/w = 10 mg/g): 2 mL x 1.009 g/mL x 10 mg/g = 20.17 mg, with ideal-mixing density 1 / (0.196/0.89 + 0.196/1.00 + 0.294/1.07 + 0.294/1.036 + 0.02/1.20) = 1.009 g/mL assuming 0.89 g/mL for menthol and 1.20 g/mL for drugs (20.0 mg if density = 1.00 g/mL is assumed).",
+   "evidence": "Finasteride and/or silodosin were added with mixing to develop 1% w/w of each drug ... The diffusional area of these cells was 2.27 cm2 ... the selected formulation (2 ml) was introduced to the donor chamber"
+  },
+  {
+   "test": "Finasteride and silodosin release through cellulose membrane",
+   "label": "TW-Ethanol ME (combination)",
+   "dose_mg": 18.51,
+   "sample_amount": "2 ml formulation",
+   "area_cm2": 2.27,
+   "how": "Per-drug dose (finasteride or silodosin, each 1% w/w = 10 mg/g): 2 mL x 0.926 g/mL x 10 mg/g = 18.51 mg, with ideal-mixing density 1 / (0.196/0.89 + 0.196/1.00 + 0.294/1.07 + 0.294/0.789 + 0.02/1.20) = 0.926 g/mL assuming 0.89 g/mL for menthol and 1.20 g/mL for drugs (20.0 mg if density = 1.00 g/mL is assumed).",
+   "evidence": "Finasteride and/or silodosin were added with mixing to develop 1% w/w of each drug ... The diffusional area of these cells was 2.27 cm2 ... the selected formulation (2 ml) was introduced to the donor chamber"
+  },
+  {
+   "test": "Finasteride and silodosin release through cellulose membrane",
+   "label": "TW ME (combination)",
+   "dose_mg": 20.36,
+   "sample_amount": "2 ml formulation",
+   "area_cm2": 2.27,
+   "how": "Per-drug dose (finasteride or silodosin, each 1% w/w = 10 mg/g): 2 mL x 1.018 g/mL x 10 mg/g = 20.36 mg, with ideal-mixing density 1 / (0.196/0.89 + 0.196/1.00 + 0.588/1.07 + 0.02/1.20) = 1.018 g/mL assuming 0.89 g/mL for menthol and 1.20 g/mL for drugs (20.0 mg if density = 1.00 g/mL is assumed).",
+   "evidence": "Finasteride and/or silodosin were added with mixing to develop 1% w/w of each drug ... The diffusional area of these cells was 2.27 cm2 ... the selected formulation (2 ml) was introduced to the donor chamber"
+  }
+ ],
+ "flags": [
+  "Menthol is not in the canonical component table; mapped to 'other:menthol' with class 'oil' per the article's designation as the oily phase.",
+  "Table 1 gives base vehicle percentages summing to 100, and drugs 'were added with mixing to develop 1% w/w of each drug' ('tested microemulsions contained fixed concentration (1% w/w)'). Treated as 1.00 wt% per drug of the final formulation (vehicle scaled by 0.99 for single-drug and 0.98 for combination); if interpreted as 1 part per drug added to 100 parts pre-made vehicle, drug wt% would be 0.99% (single) or 0.98% each (combination).",
+  "Cosurfactant-free TW ME formulations are thermoresponsive: firm gel at 10 °C, viscous bulk liquid crystal at 22–25 °C (1476 cps), and fluid W/O microemulsion at the 32 °C preparation and release/permeation test temperature (165.5 cps); classified as 'dispersion' as tested at 32 °C. In TW ME (finasteride) alone, 1% w/w (10 mg/g) exceeds finasteride solubility (8.82 mg/g) so excess crystals are suspended in the microemulsion, whereas in TW ME (combination) 1% w/w silodosin raises finasteride solubility to 14.14 mg/g.",
+  "Aqueous control (combination) is a saturated aqueous suspension containing an unstated amount of excess finasteride and silodosin crystals; exact composition wt% and donor dose_mg cannot be determined from the article.",
+  "Donor sample in the release test was given by volume (2 ml) while drug loading was 1% w/w without measured formulation densities; dose_mg was computed per individual analyte (finasteride or silodosin, each 1% w/w; NON_PERCENT_SERIES max values ~198–709 µg/cm² correspond to finasteride in Fig. 6a, while Fig. 6b tracks silodosin from the same combination formulations; combined total drug mass in donor is 2x dose_mg) using ideal-mixing densities from canonical table values plus assumed densities of 0.89 g/mL for menthol and 1.20 g/mL for drugs."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

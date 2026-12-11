@@ -1,0 +1,219 @@
+{
+ "study_id": "40872557",
+ "formulations": [
+  {
+   "label": "F",
+   "state": "precursor",
+   "complete": false,
+   "components": [],
+   "drugs": [],
+   "sum_wt_pct": 0.0,
+   "notes": "Blank liquid crystal precursor (microemulsion) composed of PPG-5-CETETH-20 (Procetyl® AWS, surfactant; canonical other:PPG-5-CETETH-20), oleic acid (oil), and 0.5% (w/v) aqueous chitosan dispersion (chitosan + water). Exact proportions of surfactant, oil, and aqueous phase were reported only in Supplementary Table S1, which is not included in the article text."
+  },
+  {
+   "label": "F30",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "artificial saliva",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 23.08,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 23.08,
+   "notes": "Hexagonal/lamellar liquid crystalline gel formed by diluting precursor F with artificial saliva at a 3:10 ratio (30 parts saliva per 100 parts F; stated as 30% w/w in Section 2.1 and 30% v/v in Section 4.2). Assuming density 1.00 g/mL for both pH 6.8 artificial saliva buffer (8 g/L NaCl, 0.19 g/L KH2PO4, 2.28 g/L Na2HPO4; mapped to water) and precursor F gives 30/130 = 23.08 wt% added artificial saliva. The remaining 76.92 wt% is precursor F (PPG-5-CETETH-20, oleic acid, and 0.5% w/v aqueous chitosan dispersion including additional water), whose exact composition is missing (Table S1 unavailable)."
+  },
+  {
+   "label": "F100",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "artificial saliva",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 50.0,
+   "notes": "Cubic liquid crystalline gel formed by diluting precursor F with artificial saliva at a 1:1 ratio (100 parts saliva per 100 parts F; stated as 100% w/w in Section 2.1 and 100% v/v in Section 4.2). Assuming density 1.00 g/mL for both pH 6.8 artificial saliva buffer (mapped to water) and precursor F gives 100/200 = 50.0 wt% added artificial saliva. The remaining 50.0 wt% is precursor F (PPG-5-CETETH-20, oleic acid, and 0.5% w/v aqueous chitosan dispersion including additional water), whose exact composition is missing (Table S1 unavailable)."
+  },
+  {
+   "label": "FL",
+   "state": "precursor",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "lidocaine hydrochloride",
+     "wt_pct": 5.0,
+     "raw": "5% (w/w)",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 5.0,
+   "notes": "Lidocaine-loaded liquid crystal precursor (microemulsion) containing 5% (w/w) lidocaine hydrochloride (introduced into the aqueous phase during preparation). Exact proportions of the remaining 95.0 wt% excipients—PPG-5-CETETH-20 (Procetyl® AWS), oleic acid, and 0.5% (w/v) aqueous chitosan dispersion—were reported only in Supplementary Table S1, which is unavailable."
+  },
+  {
+   "label": "FL30",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "artificial saliva",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 23.08,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "lidocaine hydrochloride",
+     "wt_pct": 3.85,
+     "raw": "5% (w/w) in undiluted FL",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 26.93,
+   "notes": "Lamellar liquid crystalline gel formed by diluting FL with artificial saliva at a 3:10 ratio (30 parts saliva per 100 parts FL; stated as 30% w/w in Section 2.1 and 30% v/v in Section 4.2). Assuming density 1.00 g/mL for both pH 6.8 artificial saliva buffer (mapped to water) and FL gives 23.08 wt% added artificial saliva and 76.92 wt% FL, scaling lidocaine hydrochloride from 5.0% to 3.85 wt%. The remaining 73.07 wt% consists of PPG-5-CETETH-20, oleic acid, and 0.5% (w/v) aqueous chitosan dispersion (including additional water), whose proportions are missing (Table S1 unavailable)."
+  },
+  {
+   "label": "FL100",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "artificial saliva",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "lidocaine hydrochloride",
+     "wt_pct": 2.5,
+     "raw": "5% (w/w) in undiluted FL",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 52.5,
+   "notes": "Cubic/lamellar liquid crystalline gel formed by diluting FL with artificial saliva at a 1:1 ratio (100 parts saliva per 100 parts FL; stated as 100% w/w in Section 2.1 and 100% v/v in Section 4.2). Assuming density 1.00 g/mL for both pH 6.8 artificial saliva buffer (mapped to water) and FL gives 50.0 wt% added artificial saliva and 50.0 wt% FL, scaling lidocaine hydrochloride from 5.0% to 2.5 wt%. The remaining 47.5 wt% consists of PPG-5-CETETH-20, oleic acid, and 0.5% (w/v) aqueous chitosan dispersion (including additional water), whose proportions are missing (Table S1 unavailable)."
+  },
+  {
+   "label": "FLE",
+   "state": "precursor",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "lidocaine hydrochloride",
+     "wt_pct": 5.0,
+     "raw": "5% (w/w)",
+     "how": "reported"
+    },
+    {
+     "name": "epinephrine",
+     "wt_pct": 0.001,
+     "raw": "0.001% (w/w)",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 5.0,
+   "notes": "Co-loaded liquid crystal precursor (microemulsion) containing 5% (w/w) lidocaine hydrochloride (introduced into the aqueous phase) and 0.001% (w/w) epinephrine (introduced into the oil phase; kept at 3 decimals so trace drug is not rounded to 0). Exact proportions of the remaining ~95.0 wt% excipients—PPG-5-CETETH-20 (Procetyl® AWS), oleic acid, and 0.5% (w/v) aqueous chitosan dispersion—were reported only in Supplementary Table S1, which is unavailable."
+  },
+  {
+   "label": "FLE30",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "artificial saliva",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 23.08,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "lidocaine hydrochloride",
+     "wt_pct": 3.85,
+     "raw": "5% (w/w) in undiluted FLE",
+     "how": "scaled_from_submixture"
+    },
+    {
+     "name": "epinephrine",
+     "wt_pct": 0.0008,
+     "raw": "0.001% (w/w) in undiluted FLE",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 26.93,
+   "notes": "Lamellar liquid crystalline gel formed by diluting FLE with artificial saliva at a 3:10 ratio (30 parts saliva per 100 parts FLE; stated as 30% w/w in Section 2.1 and 30% v/v in Section 4.2). Assuming density 1.00 g/mL for both pH 6.8 artificial saliva buffer (mapped to water) and FLE gives 23.08 wt% added artificial saliva and 76.92 wt% FLE, scaling lidocaine hydrochloride to 3.85 wt% and epinephrine to 0.0008 wt% (kept unrounded to 0). The remaining 73.07 wt% consists of PPG-5-CETETH-20, oleic acid, and 0.5% (w/v) aqueous chitosan dispersion (including additional water), whose proportions are missing (Table S1 unavailable)."
+  },
+  {
+   "label": "FLE100",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "artificial saliva",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "lidocaine hydrochloride",
+     "wt_pct": 2.5,
+     "raw": "5% (w/w) in undiluted FLE",
+     "how": "scaled_from_submixture"
+    },
+    {
+     "name": "epinephrine",
+     "wt_pct": 0.0005,
+     "raw": "0.001% (w/w) in undiluted FLE",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 52.5,
+   "notes": "Cubic/lamellar liquid crystalline gel formed by diluting FLE with artificial saliva at a 1:1 ratio (100 parts saliva per 100 parts FLE; stated as 100% w/w in Section 2.1 and 100% v/v in Section 4.2). Assuming density 1.00 g/mL for both pH 6.8 artificial saliva buffer (mapped to water) and FLE gives 50.0 wt% added artificial saliva and 50.0 wt% FLE, scaling lidocaine hydrochloride to 2.5 wt% and epinephrine to 0.0005 wt% (kept unrounded to 0). The remaining 47.5 wt% consists of PPG-5-CETETH-20, oleic acid, and 0.5% (w/v) aqueous chitosan dispersion (including additional water), whose proportions are missing (Table S1 unavailable)."
+  },
+  {
+   "label": "FC",
+   "state": "other",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "lidocaine",
+     "wt_pct": 5.0,
+     "raw": "50 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 5.0,
+   "notes": "Commercial comparator: EMS lidocaine 50 mg/g orange-flavor dermatological ointment (5.0 wt% drug; Section 4.1 names it lidocaine 50 mg/g ointment whereas Section 2.3 refers to both FC and FL as containing 5% lidocaine hydrochloride). Section 3 states it is an ointment based on macrogol (PEG), but the specific macrogol grade(s), flavoring, and quantitative excipient percentages making up the remaining 95.0 wt% are not reported in the article text."
+  }
+ ],
+ "doses": [],
+ "flags": [
+  "Supplementary Table S1 is missing from the article text; it holds the exact surfactant (PPG-5-CETETH-20 / Procetyl® AWS), oil (oleic acid), and aqueous phase (0.5% w/v chitosan dispersion) percentages for F, FL, FLE, and the saliva-diluted formulations, so all formulations are marked complete: false.",
+  "Artificial saliva dilution basis is reported inconsistently in the article: Section 2.1 states 30% (w/w) and 100% (w/w) artificial saliva, whereas Section 4.2 states 30% and 100% (v/v) corresponding to 3:10 and 1:1 ratios of artificial saliva to precursor; under a 1.00 g/mL density assumption for precursor and saliva both give 23.08 wt% and 50.0 wt% added artificial saliva.",
+  "Trace epinephrine loadings in FLE (0.001 wt%), FLE30 (0.0008 wt%), and FLE100 (0.0005 wt%) were retained beyond 2 decimal places so that drug content would not round to 0.0.",
+  "Check Supplementary Table S1 to verify whether 5% (w/w) lidocaine hydrochloride and 0.001% (w/w) epinephrine in FL and FLE are exact percentages of the final undiluted precursor (as indicated in Section 2.3 and figure captions) rather than parts added per 100 parts of blank F, and whether commercial FC contains lidocaine free base (per product label 'lidocaine 50 mg/g') or hydrochloride salt (per Section 2.3).",
+  "For the in vitro release tests in Section 4.6 (Fig 5, FL and FC), the article specifies only 'infinite dose conditions' across a 1.77 cm2 membrane without giving donor sample mass or drug dose_mg (whereas the separate ex vivo porcine buccal permeation assay in Section 4.7, Fig 6, specifies 0.5 g FL [= 25 mg lidocaine HCl] and 0.7 g FC [= 35 mg lidocaine] in the Franz cell dosing ring); no dose_mg was guessed for Section 4.6."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

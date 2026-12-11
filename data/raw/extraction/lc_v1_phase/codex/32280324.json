@@ -1,0 +1,823 @@
+{
+ "pmid": "32280324",
+ "pmcid": "PMC7133060",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "bulk_gel",
+  "reason": "Bulk lyotropic mesophases were characterized for membrane protein crystallogenesis. The study used GDN as a detergent and included no therapeutic payload."
+ },
+ "system": "Hydrated monoolein with graded aqueous glyco-diosgenin (GDN) concentrations",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "%(w/w) of sample",
+ "formulations": [
+  {
+   "label": "GDN0",
+   "comp": {
+    "monoolein": 60,
+    "water": 40
+   },
+   "extra": {
+    "GDN": "0 mM in aqueous component"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Sample preparation; Table 1"
+  },
+  {
+   "label": "GDN10",
+   "comp": {
+    "monoolein": 60,
+    "aqueous GDN solution": 40
+   },
+   "extra": {
+    "GDN": "10 mM in aqueous solution"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Sample preparation; Table 1"
+  },
+  {
+   "label": "GDN20",
+   "comp": {
+    "monoolein": 60,
+    "aqueous GDN solution": 40
+   },
+   "extra": {
+    "GDN": "20 mM in aqueous solution"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Sample preparation; Table 1"
+  },
+  {
+   "label": "GDN100",
+   "comp": {
+    "monoolein": 60,
+    "aqueous GDN solution": 40
+   },
+   "extra": {
+    "GDN": "100 mM [11.65%(w/v)] in aqueous solution"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Sample preparation; Results text; Table 1"
+  }
+ ],
+ "phase": [
+  {
+   "label": "GDN0",
+   "state": "cooling series, Pn3m+Ia3d",
+   "temp_raw": "23°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 102.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN0",
+   "state": "cooling series, Pn3m+Ia3d",
+   "temp_raw": "23°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 162.2,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN10",
+   "state": "cooling series",
+   "temp_raw": "23°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 106.8,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN20",
+   "state": "cooling series, Pn3m+Ia3d",
+   "temp_raw": "23°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 102.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN20",
+   "state": "cooling series, Pn3m+Ia3d",
+   "temp_raw": "23°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 162.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN0",
+   "state": "cooling series",
+   "temp_raw": "20°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 102.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN10",
+   "state": "cooling series",
+   "temp_raw": "20°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 106.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Fig 4a,f caption"
+  },
+  {
+   "label": "GDN20",
+   "state": "cooling series, Pn3m+Ia3d",
+   "temp_raw": "20°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 102.6,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN20",
+   "state": "cooling series, Pn3m+Ia3d",
+   "temp_raw": "20°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 162.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "cooling series, Ia3d+Lalpha",
+   "temp_raw": "20°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 175.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "cooling series, Ia3d+Lalpha",
+   "temp_raw": "20°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 58.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN0",
+   "state": "cooling series",
+   "temp_raw": "15°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 102.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN10",
+   "state": "cooling series",
+   "temp_raw": "15°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 106.4,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN20",
+   "state": "cooling series, Pn3m+Ia3d",
+   "temp_raw": "15°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 102.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Fig 4c caption"
+  },
+  {
+   "label": "GDN20",
+   "state": "cooling series, Pn3m+Ia3d",
+   "temp_raw": "15°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 161.4,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Fig 4c caption"
+  },
+  {
+   "label": "GDN100",
+   "state": "cooling series, Ia3d+Lalpha",
+   "temp_raw": "15°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 177.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "cooling series, Ia3d+Lalpha",
+   "temp_raw": "15°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 58.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN0",
+   "state": "cooling series",
+   "temp_raw": "10°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 101.6,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN10",
+   "state": "cooling series",
+   "temp_raw": "10°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 106.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN20",
+   "state": "cooling series, Pn3m+Ia3d",
+   "temp_raw": "10°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 102.4,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN20",
+   "state": "cooling series, Pn3m+Ia3d",
+   "temp_raw": "10°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 160.8,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "cooling series, Ia3d+Lalpha",
+   "temp_raw": "10°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 179.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "cooling series, Ia3d+Lalpha",
+   "temp_raw": "10°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 58.8,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN0",
+   "state": "cooling series",
+   "temp_raw": "5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 101.4,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN10",
+   "state": "cooling series",
+   "temp_raw": "5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 105.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN20",
+   "state": "cooling series",
+   "temp_raw": "5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 102.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "cooling series, Ia3d+Lalpha",
+   "temp_raw": "5°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 181.4,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "cooling series, Ia3d+Lalpha",
+   "temp_raw": "5°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 59.2,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN0",
+   "state": "cooling series",
+   "temp_raw": "0°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 101.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN10",
+   "state": "cooling series",
+   "temp_raw": "0°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 105.4,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN20",
+   "state": "cooling series",
+   "temp_raw": "0°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 102.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "cooling series, Ia3d+Lalpha, Lalpha dominant",
+   "temp_raw": "0°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 183.8,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Fig 4d caption"
+  },
+  {
+   "label": "GDN100",
+   "state": "cooling series, Ia3d+Lalpha, Lalpha dominant",
+   "temp_raw": "0°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 59.6,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Fig 4d,f caption"
+  },
+  {
+   "label": "GDN0",
+   "state": "heating series",
+   "temp_raw": "23°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 102.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN10",
+   "state": "heating series",
+   "temp_raw": "23°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 106.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN20",
+   "state": "heating series",
+   "temp_raw": "23°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 163.4,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "heating series, Ia3d+Lalpha",
+   "temp_raw": "23°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 173.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "heating series, Ia3d+Lalpha",
+   "temp_raw": "23°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 57.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN0",
+   "state": "heating series, Pn3m+Ia3d",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 102.2,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN0",
+   "state": "heating series, Pn3m+Ia3d",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 163.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN10",
+   "state": "heating series",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 106.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN20",
+   "state": "heating series",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 163.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "heating series, Ia3d+Lalpha",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 173.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "heating series, Ia3d+Lalpha",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 57.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN0",
+   "state": "heating series, Pn3m+Ia3d",
+   "temp_raw": "30°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 101.4,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN0",
+   "state": "heating series, Pn3m+Ia3d",
+   "temp_raw": "30°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 163.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN10",
+   "state": "heating series",
+   "temp_raw": "30°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 105.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN20",
+   "state": "heating series",
+   "temp_raw": "30°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 162.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Fig 4b,f caption"
+  },
+  {
+   "label": "GDN100",
+   "state": "heating series, Ia3d+Lalpha",
+   "temp_raw": "30°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 171.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "heating series, Ia3d+Lalpha",
+   "temp_raw": "30°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 57.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN0",
+   "state": "heating series",
+   "temp_raw": "35°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 99.8,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN10",
+   "state": "heating series",
+   "temp_raw": "35°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 102.2,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN20",
+   "state": "heating series",
+   "temp_raw": "35°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 160.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "heating series, Ia3d+Lalpha, Ia3d dominant",
+   "temp_raw": "35°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 164.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Fig 4e caption"
+  },
+  {
+   "label": "GDN100",
+   "state": "heating series, Ia3d+Lalpha, Ia3d dominant",
+   "temp_raw": "35°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 56.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Fig 4e caption"
+  },
+  {
+   "label": "GDN0",
+   "state": "heating series",
+   "temp_raw": "40°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 94.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN10",
+   "state": "heating series",
+   "temp_raw": "40°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 95.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN20",
+   "state": "heating series",
+   "temp_raw": "40°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 159.6,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "heating series, Ia3d+Lalpha",
+   "temp_raw": "40°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 160.8,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GDN100",
+   "state": "heating series, Ia3d+Lalpha",
+   "temp_raw": "40°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 56.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Adapted monoolein/water diagram, 0 to 60%(w/w) water versus 0 to 110°C. Phases include Lc, FI, Pn3m, Ia3d, HII and Lα.",
+   "src": "Fig 2 caption; Results text"
+  },
+  {
+   "what": "Hydrated monoolein, 3/2 lipid/solution weight ratio. Aqueous GDN concentration, 0 to 100 mM, versus temperature, 0 to 40°C. Regions include Pn3m, Ia3d, Pn3m+Ia3d and Ia3d+Lalpha.",
+   "src": "Fig 3 caption; Results text; Table 1"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 2: adapted monoolein/water phase boundaries, 0 to 60%(w/w) water and 0 to 110°C. Heating and cooling from 20°C.",
+  "Fig 3: hydrated monoolein phase map, 0 to 100 mM aqueous GDN and 0 to 40°C. Heating and cooling from 23°C.",
+  "Fig 4a–f: SAXS profiles for five conditions and indexed diffraction data for three selected phases. Individual reflection d-spacings require the figure."
+ ],
+ "flags": [
+  "Sample preparation and Table 1: formulation labels denote GDN concentration in the aqueous component before mixing.",
+  "Table 1: coexisting phases have separate lattice parameters. Entries sharing formulation, temperature and thermal series describe the same condition.",
+  "Table 1: at 23°C, the cooling and heating series give different phase assignments for 0 and 20 mM GDN.",
+  "Table 1: the 100 mM GDN sample has a 23°C entry only in the heating series.",
+  "Fig 2 caption: liquid crystalline phases below ∼17°C are undercooled. The binary diagram was adapted from prior work.",
+  "X-ray diffraction text: reported Pn3m lattice-parameter error is ±2.5 Å. Prior hydrated reference samples varied from 101 to 106 Å at 20°C across lots."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1+prompt_v1_phase_addendum.md"
+}

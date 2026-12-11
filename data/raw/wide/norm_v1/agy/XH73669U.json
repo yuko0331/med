@@ -1,0 +1,511 @@
+{
+ "study_id": "XH73669U",
+ "formulations": [
+  {
+   "label": "blank",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 72.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "tricaprylin",
+     "class": "oil",
+     "wt_pct": 8.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed reverse hexagonal (HII) mesophase composed of 72 wt% GMO, 8 wt% tricaprylin (TAG; 9:1 GMO/TAG w/w), and 20 wt% water."
+  },
+  {
+   "label": "PPI-Mal-G2",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 72.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "tricaprylin",
+     "class": "oil",
+     "wt_pct": 8.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PPI-Mal-G2",
+     "canonical": "other:PPI-Mal-G2",
+     "class": "polymer",
+     "wt_pct": 0.1,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "HII mesophase composed of 72 wt% GMO, 8 wt% TAG, and 20 wt% aqueous phase (0.5 wt% PPI-Mal-G2 solubilized in water prior to incorporation, yielding 0.10 wt% PPI-Mal-G2 and 19.90 wt% water in the whole formulation; confirmed by the reported HII water/PPI-Mal-G2 molar ratio of 33,620/1)."
+  },
+  {
+   "label": "PPI-Mal-G3",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 72.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "tricaprylin",
+     "class": "oil",
+     "wt_pct": 8.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PPI-Mal-G3",
+     "canonical": "other:PPI-Mal-G3",
+     "class": "polymer",
+     "wt_pct": 0.1,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "HII mesophase composed of 72 wt% GMO, 8 wt% TAG, and 20 wt% aqueous phase (0.5 wt% PPI-Mal-G3 solubilized in water prior to incorporation, yielding 0.10 wt% PPI-Mal-G3 and 19.90 wt% water in the whole formulation; confirmed by the reported HII water/PPI-Mal-G3 molar ratio of 68,820/1)."
+  },
+  {
+   "label": "PPI-Mal-G5",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 72.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "tricaprylin",
+     "class": "oil",
+     "wt_pct": 8.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PPI-Mal-G5",
+     "canonical": "other:PPI-Mal-G5",
+     "class": "polymer",
+     "wt_pct": 0.1,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "HII mesophase composed of 72 wt% GMO, 8 wt% TAG, and 20 wt% aqueous phase (0.5 wt% PPI-Mal-G5 solubilized in water prior to incorporation, yielding 0.10 wt% PPI-Mal-G5 and 19.90 wt% water in the whole formulation; confirmed by the reported HII water/PPI-Mal-G5 molar ratio of 255,240/1)."
+  },
+  {
+   "label": "blank +Na-DFC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 71.78,
+     "how": "reported"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "tricaprylin",
+     "class": "oil",
+     "wt_pct": 7.98,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sodium diclofenac",
+     "wt_pct": 0.25,
+     "raw": "0.25 wt % Na-DFC",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "Dendrimer-free HII release reference: reported as 71.775 wt% GMO (rounded to 71.78), 7.975 wt% TAG (rounded to 7.98), 0.25 wt% Na-DFC, and 20 wt% water (unrounded sum 100.000%)."
+  },
+  {
+   "label": "PPI-Mal-G2 +Na-DFC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 71.78,
+     "how": "reported"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "tricaprylin",
+     "class": "oil",
+     "wt_pct": 7.98,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PPI-Mal-G2",
+     "canonical": "other:PPI-Mal-G2",
+     "class": "polymer",
+     "wt_pct": 0.1,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sodium diclofenac",
+     "wt_pct": 0.25,
+     "raw": "0.25 wt % Na-DFC",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "HII mesophase with 71.775 wt% GMO (71.78), 7.975 wt% TAG (7.98), and 0.25 wt% Na-DFC in the lipid melt, plus 20 wt% aqueous phase containing 0.5 wt% PPI-Mal-G2 in water (0.10 wt% PPI-Mal-G2 and 19.90 wt% water; unrounded sum 100.000%)."
+  },
+  {
+   "label": "PPI-Mal-G3 +Na-DFC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 71.78,
+     "how": "reported"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "tricaprylin",
+     "class": "oil",
+     "wt_pct": 7.98,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PPI-Mal-G3",
+     "canonical": "other:PPI-Mal-G3",
+     "class": "polymer",
+     "wt_pct": 0.1,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sodium diclofenac",
+     "wt_pct": 0.25,
+     "raw": "0.25 wt % Na-DFC",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "HII mesophase with 71.775 wt% GMO (71.78), 7.975 wt% TAG (7.98), and 0.25 wt% Na-DFC in the lipid melt, plus 20 wt% aqueous phase containing 0.5 wt% PPI-Mal-G3 in water (0.10 wt% PPI-Mal-G3 and 19.90 wt% water; unrounded sum 100.000%)."
+  },
+  {
+   "label": "PPI-Mal-G5 +Na-DFC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 71.78,
+     "how": "reported"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "tricaprylin",
+     "class": "oil",
+     "wt_pct": 7.98,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PPI-Mal-G5",
+     "canonical": "other:PPI-Mal-G5",
+     "class": "polymer",
+     "wt_pct": 0.1,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sodium diclofenac",
+     "wt_pct": 0.25,
+     "raw": "0.25 wt % Na-DFC",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "HII mesophase with 71.775 wt% GMO (71.78), 7.975 wt% TAG (7.98), and 0.25 wt% Na-DFC in the lipid melt, plus 20 wt% aqueous phase containing 0.5 wt% PPI-Mal-G5 in water (0.10 wt% PPI-Mal-G5 and 19.90 wt% water; unrounded sum 100.000%)."
+  },
+  {
+   "label": "blank (D2O)",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 72.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "tricaprylin",
+     "class": "oil",
+     "wt_pct": 8.0,
+     "how": "reported"
+    },
+    {
+     "raw": "D2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "ATR-FTIR HII sample prepared with 72 wt% GMO, 8 wt% TAG, and 20 wt% D2O (mapped to canonical 'water' with raw 'D2O')."
+  },
+  {
+   "label": "PPI-Mal-G2 (D2O)",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 72.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "tricaprylin",
+     "class": "oil",
+     "wt_pct": 8.0,
+     "how": "reported"
+    },
+    {
+     "raw": "D2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PPI-Mal-G2",
+     "canonical": "other:PPI-Mal-G2",
+     "class": "polymer",
+     "wt_pct": 0.1,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "ATR-FTIR HII sample: 72 wt% GMO, 8 wt% TAG, and 20 wt% D2O aqueous phase containing 0.5 wt% PPI-Mal-G2 (0.10 wt% PPI-Mal-G2 and 19.90 wt% D2O, mapped to canonical 'water')."
+  },
+  {
+   "label": "PPI-Mal-G3 (D2O)",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 72.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "tricaprylin",
+     "class": "oil",
+     "wt_pct": 8.0,
+     "how": "reported"
+    },
+    {
+     "raw": "D2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PPI-Mal-G3",
+     "canonical": "other:PPI-Mal-G3",
+     "class": "polymer",
+     "wt_pct": 0.1,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "ATR-FTIR HII sample: 72 wt% GMO, 8 wt% TAG, and 20 wt% D2O aqueous phase containing 0.5 wt% PPI-Mal-G3 (0.10 wt% PPI-Mal-G3 and 19.90 wt% D2O, mapped to canonical 'water')."
+  },
+  {
+   "label": "PPI-Mal-G5 (D2O)",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 72.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "tricaprylin",
+     "class": "oil",
+     "wt_pct": 8.0,
+     "how": "reported"
+    },
+    {
+     "raw": "D2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PPI-Mal-G5",
+     "canonical": "other:PPI-Mal-G5",
+     "class": "polymer",
+     "wt_pct": 0.1,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "ATR-FTIR HII sample: 72 wt% GMO, 8 wt% TAG, and 20 wt% D2O aqueous phase containing 0.5 wt% PPI-Mal-G5 (0.10 wt% PPI-Mal-G5 and 19.90 wt% D2O, mapped to canonical 'water')."
+  }
+ ],
+ "doses": [
+  {
+   "test": "Cumulative Na-DFC release into PBS",
+   "label": "blank +Na-DFC",
+   "dose_mg": 1.25,
+   "sample_amount": "500 mg of LLC containing 0.25 wt % Na-DFC",
+   "area_cm2": null,
+   "how": "500 mg x 0.25 wt% = 1.25 mg",
+   "evidence": "500 mg of LLC containing 0.25 wt % Na-DFC with 0.5 wt % PPI-Mal (second, third, and fifth generations) was prepared, covered with 10 mL of PBS (pH 7.4), and kept at 25 °C. Each system was compared with its reference (without PPI-Mal)"
+  },
+  {
+   "test": "Cumulative Na-DFC release into PBS",
+   "label": "PPI-Mal-G2 +Na-DFC",
+   "dose_mg": 1.25,
+   "sample_amount": "500 mg of LLC containing 0.25 wt % Na-DFC",
+   "area_cm2": null,
+   "how": "500 mg x 0.25 wt% = 1.25 mg",
+   "evidence": "500 mg of LLC containing 0.25 wt % Na-DFC with 0.5 wt % PPI-Mal (second, third, and fifth generations) was prepared, covered with 10 mL of PBS (pH 7.4), and kept at 25 °C."
+  },
+  {
+   "test": "Cumulative Na-DFC release into PBS",
+   "label": "PPI-Mal-G3 +Na-DFC",
+   "dose_mg": 1.25,
+   "sample_amount": "500 mg of LLC containing 0.25 wt % Na-DFC",
+   "area_cm2": null,
+   "how": "500 mg x 0.25 wt% = 1.25 mg",
+   "evidence": "500 mg of LLC containing 0.25 wt % Na-DFC with 0.5 wt % PPI-Mal (second, third, and fifth generations) was prepared, covered with 10 mL of PBS (pH 7.4), and kept at 25 °C."
+  },
+  {
+   "test": "Cumulative Na-DFC release into PBS",
+   "label": "PPI-Mal-G5 +Na-DFC",
+   "dose_mg": 1.25,
+   "sample_amount": "500 mg of LLC containing 0.25 wt % Na-DFC",
+   "area_cm2": null,
+   "how": "500 mg x 0.25 wt% = 1.25 mg",
+   "evidence": "500 mg of LLC containing 0.25 wt % Na-DFC with 0.5 wt % PPI-Mal (second, third, and fifth generations) was prepared, covered with 10 mL of PBS (pH 7.4), and kept at 25 °C."
+  }
+ ],
+ "flags": [
+  "PPI-Mal basis ('0.5 wt % PPI-Mal'): Sample Preparation states '0.5 wt % PPI-Mal ... was solubilized in water prior to its incorporation into the HII mesophases', Figures 2, 3, and 5 define all dendrimer-loaded HII mixtures as '72 wt % GMO, 8 wt % tricaprylin, and 20 wt % aqueous phase', lipid fractions with 0.25 wt% Na-DFC are adjusted only for the drug (71.775 + 7.975 + 0.25 + 20 = 100.000 wt%), and the reported HII water/PPI-Mal molar ratios (33,620/1, 68,820/1, and 255,240/1 for open-shell G2 ~3.04 kDa, G3 ~6.23 kDa, and G5 ~23.1 kDa) correspond strictly to 99.5:0.5 w/w water:PPI-Mal. Thus 0.5 wt% is the concentration in the 20 wt% aqueous stock solution (0.10 wt% PPI-Mal and 19.90 wt% water/D2O in the total HII). If a reviewer instead interpreted '0.5 wt%' as of the whole formulation, PPI-Mal would be 0.50 wt% (with 19.50 wt% water, or 71.64/7.96/19.90/0.50 if 0.5 parts were added to 100 parts).",
+  "Four ATR-FTIR characterization formulations ('blank (D2O)', 'PPI-Mal-G2 (D2O)', 'PPI-Mal-G3 (D2O)', 'PPI-Mal-G5 (D2O)') use D2O in place of H2O; D2O is mapped to canonical 'water' with raw 'D2O'."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

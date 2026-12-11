@@ -1,0 +1,917 @@
+{
+ "task_id": "8X4P8E3A_fig10",
+ "image_size": [
+  1828,
+  717
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    266,
+    153,
+    882,
+    597
+   ],
+   "x_axis": {
+    "title": "lysoPC concentration in PHYT (mol%)",
+    "unit": "mol%",
+    "scale": "categorical",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 369
+     },
+     {
+      "value": 10.8,
+      "px": 472
+     },
+     {
+      "value": 19.7,
+      "px": 574
+     },
+     {
+      "value": 28.3,
+      "px": 677
+     },
+     {
+      "value": 100,
+      "px": 779
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 30,
+      "px": 589
+     },
+     {
+      "value": 40,
+      "px": 501
+     },
+     {
+      "value": 50,
+      "px": 415
+     },
+     {
+      "value": 60,
+      "px": 328
+     },
+     {
+      "value": 70,
+      "px": 241
+     },
+     {
+      "value": 80,
+      "px": 154
+     }
+    ]
+   },
+   "series": [],
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "V₂D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       320,
+       445
+      ],
+      [
+       369,
+       445
+      ],
+      [
+       418,
+       445
+      ],
+      [
+       418,
+       597
+      ],
+      [
+       369,
+       597
+      ],
+      [
+       320,
+       597
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "V₂D+H₂",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       320,
+       406
+      ],
+      [
+       369,
+       406
+      ],
+      [
+       418,
+       406
+      ],
+      [
+       418,
+       445
+      ],
+      [
+       369,
+       445
+      ],
+      [
+       320,
+       445
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "H₂",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       320,
+       269
+      ],
+      [
+       369,
+       269
+      ],
+      [
+       418,
+       269
+      ],
+      [
+       418,
+       406
+      ],
+      [
+       369,
+       406
+      ],
+      [
+       320,
+       406
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "H₂+L₂",
+     "phase": "H2+L2",
+     "polygon_px": [
+      [
+       320,
+       246
+      ],
+      [
+       369,
+       246
+      ],
+      [
+       418,
+       246
+      ],
+      [
+       418,
+       269
+      ],
+      [
+       369,
+       269
+      ],
+      [
+       320,
+       269
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "L₂",
+     "phase": "L2",
+     "polygon_px": [
+      [
+       320,
+       154
+      ],
+      [
+       369,
+       154
+      ],
+      [
+       418,
+       154
+      ],
+      [
+       418,
+       246
+      ],
+      [
+       369,
+       246
+      ],
+      [
+       320,
+       246
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "V₂D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       423,
+       425
+      ],
+      [
+       472,
+       425
+      ],
+      [
+       521,
+       425
+      ],
+      [
+       521,
+       597
+      ],
+      [
+       472,
+       597
+      ],
+      [
+       423,
+       597
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "V₂D+V₂G",
+     "phase": "Pn3m+Ia3d",
+     "polygon_px": [
+      [
+       423,
+       406
+      ],
+      [
+       472,
+       406
+      ],
+      [
+       521,
+       406
+      ],
+      [
+       521,
+       425
+      ],
+      [
+       472,
+       425
+      ],
+      [
+       423,
+       425
+      ]
+     ],
+     "note": "The subscripts extend below the lower edge of this narrow band."
+    },
+    {
+     "raw": "V₂G",
+     "phase": "Ia3d",
+     "polygon_px": [
+      [
+       423,
+       367
+      ],
+      [
+       472,
+       367
+      ],
+      [
+       521,
+       367
+      ],
+      [
+       521,
+       406
+      ],
+      [
+       472,
+       406
+      ],
+      [
+       423,
+       406
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "V₂G+H₂",
+     "phase": "Ia3d+H2",
+     "polygon_px": [
+      [
+       423,
+       309
+      ],
+      [
+       472,
+       309
+      ],
+      [
+       521,
+       309
+      ],
+      [
+       521,
+       367
+      ],
+      [
+       472,
+       367
+      ],
+      [
+       423,
+       367
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "H₂",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       423,
+       154
+      ],
+      [
+       472,
+       154
+      ],
+      [
+       521,
+       154
+      ],
+      [
+       521,
+       309
+      ],
+      [
+       472,
+       309
+      ],
+      [
+       423,
+       309
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "V₂G+H₂",
+     "phase": "Ia3d+H2",
+     "polygon_px": [
+      [
+       525,
+       386
+      ],
+      [
+       574,
+       386
+      ],
+      [
+       624,
+       386
+      ],
+      [
+       624,
+       597
+      ],
+      [
+       574,
+       597
+      ],
+      [
+       525,
+       597
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "V₂G",
+     "phase": "Ia3d",
+     "polygon_px": [
+      [
+       525,
+       193
+      ],
+      [
+       574,
+       193
+      ],
+      [
+       624,
+       193
+      ],
+      [
+       624,
+       386
+      ],
+      [
+       574,
+       386
+      ],
+      [
+       525,
+       386
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "V₂G+H₂",
+     "phase": "Ia3d+H2",
+     "polygon_px": [
+      [
+       525,
+       154
+      ],
+      [
+       574,
+       154
+      ],
+      [
+       624,
+       154
+      ],
+      [
+       624,
+       193
+      ],
+      [
+       574,
+       193
+      ],
+      [
+       525,
+       193
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "Lα",
+     "phase": "Lalpha",
+     "polygon_px": [
+      [
+       628,
+       154
+      ],
+      [
+       677,
+       154
+      ],
+      [
+       726,
+       154
+      ],
+      [
+       726,
+       597
+      ],
+      [
+       677,
+       597
+      ],
+      [
+       628,
+       597
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "Vesicles",
+     "phase": "other",
+     "polygon_px": [
+      [
+       730,
+       309
+      ],
+      [
+       779,
+       309
+      ],
+      [
+       829,
+       309
+      ],
+      [
+       829,
+       597
+      ],
+      [
+       779,
+       597
+      ],
+      [
+       730,
+       597
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "Vesicles+H₂",
+     "phase": "other+H2",
+     "polygon_px": [
+      [
+       730,
+       154
+      ],
+      [
+       779,
+       154
+      ],
+      [
+       829,
+       154
+      ],
+      [
+       829,
+       309
+      ],
+      [
+       779,
+       309
+      ],
+      [
+       730,
+       309
+      ]
+     ],
+     "note": "The label is printed on two lines."
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "Each column represents the single concentration at its tick. The column bottoms lie slightly below the 30 °C tick."
+  },
+  {
+   "panel": "B",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    1044,
+    155,
+    1654,
+    594
+   ],
+   "x_axis": {
+    "title": "lysoPC concentration in GMO (mol%)",
+    "unit": "mol%",
+    "scale": "categorical",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1166
+     },
+     {
+      "value": 11.1,
+      "px": 1288
+     },
+     {
+      "value": 19.7,
+      "px": 1410
+     },
+     {
+      "value": 30.0,
+      "px": 1532
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 30,
+      "px": 585
+     },
+     {
+      "value": 40,
+      "px": 500
+     },
+     {
+      "value": 50,
+      "px": 413
+     },
+     {
+      "value": 60,
+      "px": 327
+     },
+     {
+      "value": 70,
+      "px": 241
+     },
+     {
+      "value": 80,
+      "px": 155
+     }
+    ]
+   },
+   "series": [],
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "V₂D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       1111,
+       413
+      ],
+      [
+       1166,
+       413
+      ],
+      [
+       1221,
+       413
+      ],
+      [
+       1221,
+       594
+      ],
+      [
+       1166,
+       594
+      ],
+      [
+       1111,
+       594
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "V₂D+H₂",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       1111,
+       344
+      ],
+      [
+       1166,
+       344
+      ],
+      [
+       1221,
+       344
+      ],
+      [
+       1221,
+       413
+      ],
+      [
+       1166,
+       413
+      ],
+      [
+       1111,
+       413
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "H₂",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       1111,
+       155
+      ],
+      [
+       1166,
+       155
+      ],
+      [
+       1221,
+       155
+      ],
+      [
+       1221,
+       344
+      ],
+      [
+       1166,
+       344
+      ],
+      [
+       1111,
+       344
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "V₂D",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       1233,
+       155
+      ],
+      [
+       1288,
+       155
+      ],
+      [
+       1343,
+       155
+      ],
+      [
+       1343,
+       594
+      ],
+      [
+       1288,
+       594
+      ],
+      [
+       1233,
+       594
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "V₂D+Lα",
+     "phase": "Pn3m+Lalpha",
+     "polygon_px": [
+      [
+       1355,
+       328
+      ],
+      [
+       1410,
+       328
+      ],
+      [
+       1465,
+       328
+      ],
+      [
+       1465,
+       594
+      ],
+      [
+       1410,
+       594
+      ],
+      [
+       1355,
+       594
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "Lα",
+     "phase": "Lalpha",
+     "polygon_px": [
+      [
+       1355,
+       309
+      ],
+      [
+       1410,
+       309
+      ],
+      [
+       1465,
+       309
+      ],
+      [
+       1465,
+       328
+      ],
+      [
+       1410,
+       328
+      ],
+      [
+       1355,
+       328
+      ]
+     ],
+     "note": "The L overlaps the lower boundary and the subscript α extends below it."
+    },
+    {
+     "raw": "Vesicles",
+     "phase": "other",
+     "polygon_px": [
+      [
+       1355,
+       155
+      ],
+      [
+       1410,
+       155
+      ],
+      [
+       1465,
+       155
+      ],
+      [
+       1465,
+       309
+      ],
+      [
+       1410,
+       309
+      ],
+      [
+       1355,
+       309
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "Lα",
+     "phase": "Lalpha",
+     "polygon_px": [
+      [
+       1477,
+       155
+      ],
+      [
+       1532,
+       155
+      ],
+      [
+       1587,
+       155
+      ],
+      [
+       1587,
+       594
+      ],
+      [
+       1532,
+       594
+      ],
+      [
+       1477,
+       594
+      ]
+     ],
+     "note": null
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "Each column represents the single concentration at its tick. The column bottoms lie slightly below the 30 °C tick."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "8X4P8E3A_fig10.png",
+  "size": [
+   1828,
+   717
+  ],
+  "scale": 1,
+  "step": 200,
+  "minor": 40,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

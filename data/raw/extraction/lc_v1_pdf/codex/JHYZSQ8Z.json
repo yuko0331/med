@@ -1,0 +1,264 @@
+{
+ "pmid": "26188153",
+ "pmcid": null,
+ "doi": "10.1016/j.jconrel.2015.07.008",
+ "year": 2015,
+ "journal": "Journal of Controlled Release",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "A preformed lamellar ascorbyl palmitate coagel controlled ovalbumin release in vitro and prolonged antigen retention after subcutaneous injection."
+ },
+ "system": "6-O-ascorbyl palmitate (ASC16) coagel in 5% dextrose solution",
+ "route": {
+  "intended": "subcutaneous immunization",
+  "in_vivo": "subcutaneous for antigen persistence and immunization, intraperitoneal for blank coagel inflammation studies"
+ },
+ "drugs": [
+  {
+   "name": "ovalbumin (OVA)",
+   "salt_form": null,
+   "loading_raw": "24 μg in 1 mL for release, 6.6 μg/mouse/dose in 250 μL for immunization",
+   "src": "Sections 2.5 and 2.12"
+  },
+  {
+   "name": "IRDye® 680RD-labeled OVA",
+   "salt_form": null,
+   "loading_raw": "1.2 μg/site/mouse in 50 μL/site",
+   "src": "Sections 2.2 and 2.6"
+  },
+  {
+   "name": "CpG-ODN",
+   "salt_form": null,
+   "loading_raw": "75 μg/mouse/dose in 250 μL",
+   "src": "Section 2.12"
+  }
+ ],
+ "comp_unit": "% (w/v) in final formulation",
+ "formulations": [
+  {
+   "label": "Coa-ASC16",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "vehicle": "5% dextrose solution"
+   },
+   "drug_loaded": false,
+   "note": "White, soft curds remained homogeneous for at least 15 days.",
+   "src": "Sections 2.3 and 3.1"
+  },
+  {
+   "label": "OVA/Coa-ASC16",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "vehicle": "5% dextrose solution",
+    "OVA": "24 μg in 1 mL for release"
+   },
+   "drug_loaded": true,
+   "note": "The E-SEM sample shares this article label. Its OVA loading was unspecified.",
+   "src": "Sections 2.3–2.5"
+  },
+  {
+   "label": "dye-OVA/Coa-ASC16",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "vehicle": "5% dextrose solution",
+    "IRDye® 680RD OVA": "1.2 μg/site/mouse in 50 μL/site"
+   },
+   "drug_loaded": true,
+   "note": "Fluorescent antigen used for injection-site imaging.",
+   "src": "Sections 2.3 and 2.6"
+  },
+  {
+   "label": "OVA/Coa-ASC16 (immunization)",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "vehicle": "5% dextrose solution",
+    "OVA": "6.6 μg/mouse/dose in 250 μL"
+   },
+   "drug_loaded": true,
+   "note": "Immunization suffix distinguishes the reported loading from the release assay.",
+   "src": "Sections 2.3 and 2.12"
+  },
+  {
+   "label": "OVA/CpG-ODN/Coa-ASC16",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "vehicle": "5% dextrose solution",
+    "OVA": "6.6 μg/mouse/dose in 250 μL",
+    "CpG-ODN": "75 μg/mouse/dose in 250 μL"
+   },
+   "drug_loaded": true,
+   "note": "CpG-ODN was a co-loaded adjuvant.",
+   "src": "Sections 2.2, 2.3 and 2.12"
+  }
+ ],
+ "phase": [
+  {
+   "label": "Coa-ASC16",
+   "state": "preformed coagel after cooling to room temperature",
+   "temp_raw": "6 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "E-SEM, entangled crystalline plates",
+   "src": "Sections 2.3, 2.4 and 3.1, Fig 1C"
+  },
+  {
+   "label": "OVA/Coa-ASC16",
+   "state": "preformed coagel after cooling to room temperature, E-SEM loading unspecified",
+   "temp_raw": "6 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "E-SEM, lamellar morphology preserved after OVA incorporation",
+   "src": "Sections 2.3, 2.4 and 3.1, Fig 1C"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "ASC16 in water, described in previous work and referenced here.",
+   "src": "Section 1"
+  }
+ ],
+ "rheology": [],
+ "release": [
+  {
+   "test": "In vitro OVA release",
+   "labels": [
+    "OVA/Coa-ASC16"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": null,
+   "sample": "1 mL of coagel containing 24 μg OVA, separated from receptor by a plain sintered disc",
+   "medium": "Tris–HCl buffer",
+   "medium_ph": 7.2,
+   "volume_ml": 4.3,
+   "temp_c": 37,
+   "agitation": "200 rpm with a teflon-coated magnetic stirring bar",
+   "replacement": "0.4 mL aliquots replaced with the same volume of receptor medium, with dilution correction",
+   "duration_raw": null,
+   "sampling_raw": "Periodically",
+   "figure": "Fig 1E",
+   "points": [],
+   "kinetics": [],
+   "src": "Section 2.5, Section 3.1 and Fig 1E caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "dye-OVA/Coa-ASC16",
+   "is_control": false,
+   "species": "C57BL/6 mice",
+   "route": "subcutaneous, right hind limb",
+   "dose_raw": "1.2 μg/site/mouse in 50 μL/site",
+   "sampling_raw": "0, 0.3, 1, 2, 5, 7, 12, 16 and 21 days",
+   "metrics": [
+    {
+     "name": "Injection-site antigen persistence",
+     "value": "several days",
+     "sd": null,
+     "unit": null
+    }
+   ],
+   "note": "Near-infrared imaging tracked local dye-OVA. The left hind limb received blank Coa-ASC16.",
+   "src": "Section 2.6, Section 3.1 and Fig 1F"
+  },
+  {
+   "label": "dye-OVA in 5% dextrose",
+   "is_control": true,
+   "species": "C57BL/6 mice",
+   "route": "subcutaneous, right hind limb",
+   "dose_raw": "1.2 μg/site/mouse in 50 μL/site",
+   "sampling_raw": "0, 0.3, 1, 2, 5, 7, 12, 16 and 21 days",
+   "metrics": [
+    {
+     "name": "Injection-site fluorescence within 0.3 days",
+     "value": "<5",
+     "sd": null,
+     "unit": "% of initial value"
+    }
+   ],
+   "note": "The left hind limb received 5% dextrose.",
+   "src": "Section 2.6, Section 3.1 and Fig 1F"
+  },
+  {
+   "label": "Coa-ASC16",
+   "is_control": false,
+   "species": "mouse",
+   "route": "subcutaneous",
+   "dose_raw": null,
+   "sampling_raw": "43 h after injection",
+   "metrics": [
+    {
+     "name": "Nodule retrieval time",
+     "value": 43,
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "A nodule formed immediately after injection.",
+   "src": "Section 3.1 and Fig 1D caption"
+  },
+  {
+   "label": "Coa-ASC16",
+   "is_control": false,
+   "species": "wild-type and knockout mice",
+   "route": "intraperitoneal",
+   "dose_raw": "50 μL",
+   "sampling_raw": "10 min, 2 or 6 h post-injection",
+   "metrics": [],
+   "note": "Blank coagel elicited MyD88-dependent leukocyte recruitment and cytokine production. TLR9 deficiency abolished IL-6 and IL-12 production.",
+   "src": "Sections 2.7 and 3.2–3.6, Figs 2–5"
+  },
+  {
+   "label": "OVA/Coa-ASC16 (immunization)",
+   "is_control": false,
+   "species": "wild-type and knockout mice",
+   "route": "subcutaneous at five sites",
+   "dose_raw": "6.6 μg OVA/mouse/dose in 250 μL, 50 μL/site, days 0, 7 and 14",
+   "sampling_raw": "day 21 after the first immunization",
+   "metrics": [],
+   "note": "Wild-type mice produced OVA-specific IgG1, IgG2c and IFN-γ.",
+   "src": "Sections 2.12 and 3.7, Fig 6 caption"
+  },
+  {
+   "label": "OVA/CpG-ODN/Coa-ASC16",
+   "is_control": false,
+   "species": "wild-type and Myd88-deficient mice",
+   "route": "subcutaneous at five sites",
+   "dose_raw": "6.6 μg OVA/mouse/dose and 75 μg CpG-ODN/mouse/dose in 250 μL, 50 μL/site, days 0, 7 and 14",
+   "sampling_raw": "day 21 after the first immunization",
+   "metrics": [],
+   "note": "Wild-type mice had higher OVA-specific IgG2c titers than with OVA/Coa-ASC16 alone.",
+   "src": "Sections 2.12 and 3.7, Fig 6 caption"
+  }
+ ],
+ "digitize": [
+  "Fig 1E: Two in vitro OVA release curves, coagel and dextrose solution. The supplied text omits the time span.",
+  "Fig 1F: Two injection-site fluorescence curves, dye-OVA/Coa-ASC16 and soluble dye-OVA, over 0–21 days. Error bars represent SEM."
+ ],
+ "flags": [
+  "Sections 2.4 and 3.1 describe a lamellar crystalline coagel. Lalpha denotes lamellar morphology here; the fluid Lalpha subtype was not established.",
+  "Fig 1B depicts a hexagonal molecular arrangement within the coagel. The authors identify the bulk morphology as lamellar in Section 3.1.",
+  "Section 2.3 specifies 5% dextrose solution as the starting vehicle. The final dextrose concentration is unspecified.",
+  "Section 2.5 reports 37 ± 1 °C, a 17 mm diameter, 5 mm thick sintered disc, triplicate assays and Bradford quantification.",
+  "Section 2.5 and Fig 1E identify the release control as 24 μg OVA in 1 mL of dextrose solution.",
+  "Fig 1F expresses fluorescence relative to the maximum. Section 3.1 reports the soluble control relative to its initial signal. Neither measures cumulative percent released."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

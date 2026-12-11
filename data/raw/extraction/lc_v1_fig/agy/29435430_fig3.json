@@ -1,0 +1,937 @@
+{
+ "task_id": "29435430_fig3",
+ "image_size": [
+  702,
+  922
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    87,
+    40,
+    652,
+    408
+   ],
+   "x_axis": {
+    "title": "T1/2 (h)",
+    "unit": "sqrt_h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 87
+     },
+     {
+      "value": 0.5,
+      "px": 181
+     },
+     {
+      "value": 1,
+      "px": 275
+     },
+     {
+      "value": 1.5,
+      "px": 369
+     },
+     {
+      "value": 2,
+      "px": 463
+     },
+     {
+      "value": 2.5,
+      "px": 557
+     },
+     {
+      "value": 3,
+      "px": 652
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative percent release of Exemestane from LC gel formulation",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 408
+     },
+     {
+      "value": 10,
+      "px": 362
+     },
+     {
+      "value": 20,
+      "px": 316
+     },
+     {
+      "value": 30,
+      "px": 270
+     },
+     {
+      "value": 40,
+      "px": 224
+     },
+     {
+      "value": 50,
+      "px": 178
+     },
+     {
+      "value": 60,
+      "px": 132
+     },
+     {
+      "value": 70,
+      "px": 86
+     },
+     {
+      "value": 80,
+      "px": 40
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "A1",
+     "label": "A1",
+     "style": "filled blue diamonds, solid black linear trendline",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        87,
+        408
+       ]
+      },
+      {
+       "x": 1,
+       "y": 5.59,
+       "y_err": 1.85,
+       "px": [
+        275,
+        382
+       ]
+      },
+      {
+       "x": 1.4,
+       "y": 8.63,
+       "y_err": 1.41,
+       "px": [
+        351,
+        368
+       ]
+      },
+      {
+       "x": 1.7,
+       "y": 11.52,
+       "y_err": 1.85,
+       "px": [
+        407,
+        355
+       ]
+      },
+      {
+       "x": 2,
+       "y": 14.43,
+       "y_err": 1.61,
+       "px": [
+        463,
+        342
+       ]
+      },
+      {
+       "x": 2.2,
+       "y": 17.32,
+       "y_err": 1.59,
+       "px": [
+        501,
+        328
+       ]
+      },
+      {
+       "x": 2.4,
+       "y": 20.73,
+       "y_err": 1.57,
+       "px": [
+        539,
+        313
+       ]
+      },
+      {
+       "x": 2.6,
+       "y": 23.4,
+       "y_err": 1.54,
+       "px": [
+        576,
+        300
+       ]
+      },
+      {
+       "x": 2.8,
+       "y": 26.22,
+       "y_err": 1.72,
+       "px": [
+        614,
+        288
+       ]
+      }
+     ],
+     "note": "Marker at x=0 is occluded behind overlapping series at (0, 0); marker at x=1 is partially behind B1 (left/right vertices visible); marker at x=1.7 is hidden behind the A2 red square at ~11.5%; marker at x=1.4 and x=2 partially overlap A2."
+    },
+    {
+     "legend": "A2",
+     "label": "A2",
+     "style": "filled red squares, solid black linear trendline",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        87,
+        408
+       ]
+      },
+      {
+       "x": 1,
+       "y": 3.64,
+       "y_err": 1.87,
+       "px": [
+        275,
+        392
+       ]
+      },
+      {
+       "x": 1.4,
+       "y": 7.0,
+       "y_err": 1.76,
+       "px": [
+        351,
+        376
+       ]
+      },
+      {
+       "x": 1.7,
+       "y": 11.56,
+       "y_err": 1.86,
+       "px": [
+        407,
+        355
+       ]
+      },
+      {
+       "x": 2,
+       "y": 15.91,
+       "y_err": 1.52,
+       "px": [
+        463,
+        335
+       ]
+      },
+      {
+       "x": 2.2,
+       "y": 19.75,
+       "y_err": 1.68,
+       "px": [
+        501,
+        317
+       ]
+      },
+      {
+       "x": 2.4,
+       "y": 23.94,
+       "y_err": 1.65,
+       "px": [
+        539,
+        298
+       ]
+      },
+      {
+       "x": 2.6,
+       "y": 27.31,
+       "y_err": 2.0,
+       "px": [
+        576,
+        282
+       ]
+      },
+      {
+       "x": 2.8,
+       "y": 31.11,
+       "y_err": 2.21,
+       "px": [
+        614,
+        265
+       ]
+      }
+     ],
+     "note": "Overlaps other series at (0, 0); upper edge at x=1 is partially behind B1; at x=2.8 only the upper error bar is drawn."
+    },
+    {
+     "legend": "B1",
+     "label": "B1",
+     "style": "filled green triangles, solid black linear trendline",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        87,
+        408
+       ]
+      },
+      {
+       "x": 1,
+       "y": 5.48,
+       "y_err": 1.3,
+       "px": [
+        275,
+        383
+       ]
+      },
+      {
+       "x": 1.4,
+       "y": 14.39,
+       "y_err": 1.95,
+       "px": [
+        351,
+        342
+       ]
+      },
+      {
+       "x": 1.7,
+       "y": 20.55,
+       "y_err": 1.41,
+       "px": [
+        407,
+        314
+       ]
+      },
+      {
+       "x": 2,
+       "y": 26.22,
+       "y_err": 2.08,
+       "px": [
+        463,
+        288
+       ]
+      },
+      {
+       "x": 2.2,
+       "y": 34.47,
+       "y_err": 1.61,
+       "px": [
+        501,
+        250
+       ]
+      },
+      {
+       "x": 2.4,
+       "y": 38.88,
+       "y_err": 1.8,
+       "px": [
+        539,
+        229
+       ]
+      },
+      {
+       "x": 2.6,
+       "y": 46.31,
+       "y_err": 1.63,
+       "px": [
+        576,
+        195
+       ]
+      },
+      {
+       "x": 2.8,
+       "y": 52.06,
+       "y_err": 1.61,
+       "px": [
+        614,
+        168
+       ]
+      }
+     ],
+     "note": "Overlaps other series at (0, 0) and overlaps A1/A2 at x=1."
+    },
+    {
+     "legend": "B2",
+     "label": "B2",
+     "style": "black crosses (X), solid black linear trendline",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        87,
+        408
+       ]
+      },
+      {
+       "x": 1,
+       "y": 10.37,
+       "y_err": 2.06,
+       "px": [
+        275,
+        360
+       ]
+      },
+      {
+       "x": 1.4,
+       "y": 16.88,
+       "y_err": 1.85,
+       "px": [
+        351,
+        330
+       ]
+      },
+      {
+       "x": 1.7,
+       "y": 25.72,
+       "y_err": 1.54,
+       "px": [
+        407,
+        290
+       ]
+      },
+      {
+       "x": 2,
+       "y": 31.22,
+       "y_err": 1.74,
+       "px": [
+        463,
+        264
+       ]
+      },
+      {
+       "x": 2.2,
+       "y": 39.69,
+       "y_err": 1.74,
+       "px": [
+        501,
+        226
+       ]
+      },
+      {
+       "x": 2.4,
+       "y": 48.87,
+       "y_err": 1.85,
+       "px": [
+        539,
+        183
+       ]
+      },
+      {
+       "x": 2.6,
+       "y": 57.4,
+       "y_err": 1.53,
+       "px": [
+        576,
+        144
+       ]
+      },
+      {
+       "x": 2.8,
+       "y": 66.37,
+       "y_err": 2.05,
+       "px": [
+        614,
+        103
+       ]
+      }
+     ],
+     "note": "Overlaps other series at (0, 0); lower error bar cap at x=1.4 is occluded by the B1 marker."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Points are plotted at rounded T^(1/2) values (0, 1, 1.4, 1.7, 2, 2.2, 2.4, 2.6, 2.8) corresponding to 0-8 h hourly sampling, with straight black linear regression trendlines overlaid. A1 is occluded behind A2 at x=1.7."
+  },
+  {
+   "panel": "B",
+   "kind": "release",
+   "plot_bbox_px": [
+    86,
+    489,
+    647,
+    859
+   ],
+   "x_axis": {
+    "title": "T1/2 (h)",
+    "unit": "sqrt_h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 86
+     },
+     {
+      "value": 0.5,
+      "px": 180
+     },
+     {
+      "value": 1,
+      "px": 273
+     },
+     {
+      "value": 1.5,
+      "px": 367
+     },
+     {
+      "value": 2,
+      "px": 460
+     },
+     {
+      "value": 2.5,
+      "px": 554
+     },
+     {
+      "value": 3,
+      "px": 647
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative percent release of Exemestane from LC gel formulation",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 859
+     },
+     {
+      "value": 10,
+      "px": 822
+     },
+     {
+      "value": 20,
+      "px": 785
+     },
+     {
+      "value": 30,
+      "px": 748
+     },
+     {
+      "value": 40,
+      "px": 711
+     },
+     {
+      "value": 50,
+      "px": 674
+     },
+     {
+      "value": 60,
+      "px": 637
+     },
+     {
+      "value": 70,
+      "px": 600
+     },
+     {
+      "value": 80,
+      "px": 563
+     },
+     {
+      "value": 90,
+      "px": 526
+     },
+     {
+      "value": 100,
+      "px": 489
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "A1",
+     "label": "A1",
+     "style": "filled blue diamonds, solid black linear trendline",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        86,
+        859
+       ]
+      },
+      {
+       "x": 1,
+       "y": 2.42,
+       "y_err": 1.35,
+       "px": [
+        273,
+        850
+       ]
+      },
+      {
+       "x": 1.4,
+       "y": 3.36,
+       "y_err": 1.84,
+       "px": [
+        348,
+        847
+       ]
+      },
+      {
+       "x": 1.7,
+       "y": 5.39,
+       "y_err": 1.95,
+       "px": [
+        404,
+        840
+       ]
+      },
+      {
+       "x": 2,
+       "y": 8.36,
+       "y_err": 2.03,
+       "px": [
+        460,
+        828
+       ]
+      },
+      {
+       "x": 2.2,
+       "y": 10.18,
+       "y_err": 2.16,
+       "px": [
+        498,
+        822
+       ]
+      },
+      {
+       "x": 2.4,
+       "y": 12.07,
+       "y_err": 1.65,
+       "px": [
+        535,
+        815
+       ]
+      },
+      {
+       "x": 2.6,
+       "y": 13.04,
+       "y_err": 2.05,
+       "px": [
+        572,
+        811
+       ]
+      },
+      {
+       "x": 2.8,
+       "y": 15.12,
+       "y_err": 1.68,
+       "px": [
+        610,
+        804
+       ]
+      }
+     ],
+     "note": "Marker at x=0 is occluded behind overlapping series at (0, 0)."
+    },
+    {
+     "legend": "A2",
+     "label": "A2",
+     "style": "filled red squares, solid black linear trendline",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        86,
+        859
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.07,
+       "y_err": 2.14,
+       "px": [
+        273,
+        778
+       ]
+      },
+      {
+       "x": 1.4,
+       "y": 22.01,
+       "y_err": 1.62,
+       "px": [
+        348,
+        778
+       ]
+      },
+      {
+       "x": 1.7,
+       "y": 28.36,
+       "y_err": 1.76,
+       "px": [
+        404,
+        754
+       ]
+      },
+      {
+       "x": 2,
+       "y": 33.77,
+       "y_err": null,
+       "px": [
+        460,
+        734
+       ]
+      },
+      {
+       "x": 2.2,
+       "y": 39.99,
+       "y_err": 2.08,
+       "px": [
+        498,
+        712
+       ]
+      },
+      {
+       "x": 2.4,
+       "y": 44.72,
+       "y_err": null,
+       "px": [
+        535,
+        694
+       ]
+      },
+      {
+       "x": 2.6,
+       "y": 52.15,
+       "y_err": 1.76,
+       "px": [
+        572,
+        666
+       ]
+      },
+      {
+       "x": 2.8,
+       "y": 55.93,
+       "y_err": 2.3,
+       "px": [
+        610,
+        652
+       ]
+      }
+     ],
+     "note": "Overlaps other series at (0, 0) and coincides with B2 at x=1; upper edge partially behind B1 at x=1.4 and x=1.7; no error bars extend beyond the square marker at x=2 and x=2.4; at x=2.8 only the lower error bar is visible."
+    },
+    {
+     "legend": "B1",
+     "label": "B1",
+     "style": "filled green triangles, solid black linear trendline",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        86,
+        859
+       ]
+      },
+      {
+       "x": 1,
+       "y": 16.07,
+       "y_err": 1.78,
+       "px": [
+        273,
+        800
+       ]
+      },
+      {
+       "x": 1.4,
+       "y": 24.23,
+       "y_err": 2.32,
+       "px": [
+        348,
+        770
+       ]
+      },
+      {
+       "x": 1.7,
+       "y": 31.07,
+       "y_err": 1.49,
+       "px": [
+        404,
+        744
+       ]
+      },
+      {
+       "x": 2,
+       "y": 38.93,
+       "y_err": 2.03,
+       "px": [
+        460,
+        715
+       ]
+      },
+      {
+       "x": 2.2,
+       "y": 47.2,
+       "y_err": 1.62,
+       "px": [
+        498,
+        685
+       ]
+      },
+      {
+       "x": 2.4,
+       "y": 57.15,
+       "y_err": 1.89,
+       "px": [
+        535,
+        648
+       ]
+      },
+      {
+       "x": 2.6,
+       "y": 70.88,
+       "y_err": 1.89,
+       "px": [
+        572,
+        597
+       ]
+      },
+      {
+       "x": 2.8,
+       "y": 80.66,
+       "y_err": 1.84,
+       "px": [
+        610,
+        561
+       ]
+      }
+     ],
+     "note": "Overlaps other series at (0, 0); slightly overlaps the top of A2 at x=1.4 and x=1.7."
+    },
+    {
+     "legend": "B2",
+     "label": "B2",
+     "style": "black crosses (X), solid black linear trendline",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        86,
+        859
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.07,
+       "y_err": 2.16,
+       "px": [
+        273,
+        778
+       ]
+      },
+      {
+       "x": 1.4,
+       "y": 29.99,
+       "y_err": 1.95,
+       "px": [
+        348,
+        748
+       ]
+      },
+      {
+       "x": 1.7,
+       "y": 36.47,
+       "y_err": 1.51,
+       "px": [
+        404,
+        724
+       ]
+      },
+      {
+       "x": 2,
+       "y": 53.85,
+       "y_err": 1.84,
+       "px": [
+        460,
+        660
+       ]
+      },
+      {
+       "x": 2.2,
+       "y": 61.88,
+       "y_err": 1.76,
+       "px": [
+        498,
+        630
+       ]
+      },
+      {
+       "x": 2.4,
+       "y": 83.04,
+       "y_err": 1.89,
+       "px": [
+        535,
+        552
+       ]
+      },
+      {
+       "x": 2.6,
+       "y": 85.2,
+       "y_err": 1.76,
+       "px": [
+        572,
+        544
+       ]
+      },
+      {
+       "x": 2.8,
+       "y": 88.8,
+       "y_err": 2.14,
+       "px": [
+        610,
+        531
+       ]
+      }
+     ],
+     "note": "Overlaps other series at (0, 0) and is drawn directly over the A2 red square at x=1."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Points are plotted at rounded T^(1/2) values (0, 1, 1.4, 1.7, 2, 2.2, 2.4, 2.6, 2.8) corresponding to 0-8 h hourly sampling, with straight black linear regression trendlines overlaid. B2 and A2 coincide at x=1."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "bi-7-227-g003.jpg",
+  "size": [
+   702,
+   922
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

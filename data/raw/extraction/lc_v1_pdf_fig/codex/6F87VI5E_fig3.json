@@ -1,0 +1,242 @@
+{
+ "task_id": "6F87VI5E_fig3",
+ "image_size": [
+  1005,
+  754
+ ],
+ "panels": [
+  {
+   "panel": "a",
+   "kind": "phase_xy",
+   "plot_bbox_px": [
+    356,
+    118,
+    646,
+    288
+   ],
+   "x_axis": {
+    "title": "+/- ratio",
+    "unit": "ratio",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 4,
+      "px": 369
+     },
+     {
+      "value": 2.5,
+      "px": 407
+     },
+     {
+      "value": 2,
+      "px": 455
+     },
+     {
+      "value": 1.5,
+      "px": 503
+     },
+     {
+      "value": 1,
+      "px": 551
+     },
+     {
+      "value": 0.5,
+      "px": 599
+     },
+     {
+      "value": 0,
+      "px": 646
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "d-spacing [Å]",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 70,
+      "px": 246
+     },
+     {
+      "value": 80,
+      "px": 189
+     },
+     {
+      "value": 90,
+      "px": 132
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "2.5 mol% DOTAP",
+     "label": null,
+     "style": "Open black squares",
+     "points": [
+      {
+       "x": 1,
+       "y": 71.6,
+       "y_err": null,
+       "px": [
+        550,
+        237
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 77.5,
+       "y_err": null,
+       "px": [
+        598,
+        203
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 78.8,
+       "y_err": null,
+       "px": [
+        622,
+        196
+       ]
+      },
+      {
+       "x": 0.125,
+       "y": 89.1,
+       "y_err": null,
+       "px": [
+        635,
+        137
+       ]
+      }
+     ],
+     "note": null
+    },
+    {
+     "legend": "5 mol% DOTAP",
+     "label": null,
+     "style": "Open red circles",
+     "points": [
+      {
+       "x": 2,
+       "y": 66.7,
+       "y_err": null,
+       "px": [
+        455,
+        265
+       ]
+      },
+      {
+       "x": 1,
+       "y": 68.6,
+       "y_err": null,
+       "px": [
+        551,
+        254
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 74.9,
+       "y_err": null,
+       "px": [
+        598,
+        218
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 81.1,
+       "y_err": null,
+       "px": [
+        622,
+        183
+       ]
+      }
+     ],
+     "note": "At ratios 2 and 1, the circles overlap blue triangles and the black curve. Their centres are approximate."
+    },
+    {
+     "legend": "10 mol% DOTAP",
+     "label": null,
+     "style": "Open blue upward-pointing triangles",
+     "points": [
+      {
+       "x": 4,
+       "y": 66.8,
+       "y_err": null,
+       "px": [
+        369,
+        264
+       ]
+      },
+      {
+       "x": 2,
+       "y": 66.8,
+       "y_err": null,
+       "px": [
+        455,
+        264
+       ]
+      },
+      {
+       "x": 1,
+       "y": 68.8,
+       "y_err": null,
+       "px": [
+        551,
+        253
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 73.0,
+       "y_err": null,
+       "px": [
+        598,
+        229
+       ]
+      }
+     ],
+     "note": "The black curve crosses several triangles. At ratios 2 and 1, red circles also overlap the triangles."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "The shared x-axis decreases from left to right and has a break between the labelled ticks 4 and 2.5. Use the ticks from 2.5 to 0 for linear interpolation on the right segment. The solid black curve has no separate legend entry."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "b",
+   "why": "Zeta potential versus charge ratio measures an electrokinetic property."
+  },
+  {
+   "panel": "c",
+   "why": "Free mRNA percentage is measured across charge ratios at a single condition. The panel has no time axis or release profile."
+  }
+ ],
+ "flags": [
+  "broken_x_axis",
+  "overlapping_markers"
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "6F87VI5E_fig3.png",
+  "size": [
+   1005,
+   754
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

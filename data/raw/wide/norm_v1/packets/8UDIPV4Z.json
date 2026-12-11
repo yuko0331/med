@@ -1,0 +1,88 @@
+{
+ "study_id": "8UDIPV4Z",
+ "drug": {
+  "name": "leuprolide",
+  "loading_raw": "3.75 mg of leuprolide acetate in 90 μl",
+  "salt_form": "acetate"
+ },
+ "comp_unit": "w/w% of LCFS vehicle solution before adding the drug solution",
+ "FORMULATIONS": [
+  {
+   "label": "LCFS vehicle solution",
+   "comp": {
+    "SMO": 33,
+    "phosphatidyl choline": 45,
+    "tocopherol acetate": 10,
+    "Tween 80": 2,
+    "ethanol": 10
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Drug-free preparation intermediate."
+  },
+  {
+   "label": "LCFS",
+   "comp": {
+    "SMO": 33,
+    "phosphatidyl choline": 45,
+    "tocopherol acetate": 10,
+    "Tween 80": 2,
+    "ethanol": 10
+   },
+   "extra": {
+    "DMSO": "5 μl per 3.75 mg of leuprolide acetate",
+    "leuprolide acetate": "3.75 mg in 90 μl of final LCFS"
+   },
+   "drug_loaded": true,
+   "note": "One month dose."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "0% Tween 80",
+   "labels": [
+    "LCFS"
+   ],
+   "sample": "Mesophase preformed from LCFS containing 3.75 mg of leuprolide acetate in 3 ml of purified water",
+   "medium": "20.95 ml triethylamine in 1000 ml water, adjusted with 85% phosphoric acid, plus 0.02% sodium azide and 0% (w/v) Tween 80",
+   "volume_ml": 500,
+   "apparatus": "USP_basket",
+   "figure": "Fig. 6"
+  },
+  {
+   "test": "0.02% Tween 80",
+   "labels": [
+    "LCFS"
+   ],
+   "sample": "Mesophase preformed from LCFS containing 3.75 mg of leuprolide acetate in 3 ml of purified water",
+   "medium": "20.95 ml triethylamine in 1000 ml water, adjusted with 85% phosphoric acid, plus 0.02% sodium azide and 0.02% (w/v) Tween 80",
+   "volume_ml": 500,
+   "apparatus": "USP_basket",
+   "figure": "Fig. 6"
+  },
+  {
+   "test": "0.2% Tween 80",
+   "labels": [
+    "LCFS"
+   ],
+   "sample": "Mesophase preformed from LCFS containing 3.75 mg of leuprolide acetate in 3 ml of purified water",
+   "medium": "20.95 ml triethylamine in 1000 ml water, adjusted with 85% phosphoric acid, plus 0.02% sodium azide and 0.2% (w/v) Tween 80",
+   "volume_ml": 500,
+   "apparatus": "USP_basket",
+   "figure": "Fig. 6"
+  },
+  {
+   "test": "2.0% Tween 80",
+   "labels": [
+    "LCFS"
+   ],
+   "sample": "Mesophase preformed from LCFS containing 3.75 mg of leuprolide acetate in 3 ml of purified water",
+   "medium": "20.95 ml triethylamine in 1000 ml water, adjusted with 85% phosphoric acid, plus 0.02% sodium azide and 2.0% (w/v) Tween 80",
+   "volume_ml": 500,
+   "apparatus": "USP_basket",
+   "figure": "Fig. 6"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

@@ -1,0 +1,513 @@
+{
+ "study_id": "32698376",
+ "formulations": [
+  {
+   "label": "0% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 65.22,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 0.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.78,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "按第 3.3.1 节的空白配方计算：30 mg 植烷三醇加 16 µL 水，水密度取 1.00 g/mL。表 1 中该组的晶格参数引自文献 [37]。"
+  },
+  {
+   "label": "5% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 63.05,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 3.32,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.63,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "蔗糖硬脂酸酯占干脂质混合物的 5%，用量为 30 × 0.05/0.95 mg。加入 16 µL 水，水密度取 1.00 g/mL。"
+  },
+  {
+   "label": "10% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 60.81,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 6.76,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 32.43,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "蔗糖硬脂酸酯占干脂质混合物的 10%，用量为 30 × 0.10/0.90 mg。加入 16 µL 水，水密度取 1.00 g/mL。"
+  },
+  {
+   "label": "15% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 58.49,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 10.32,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.19,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "蔗糖硬脂酸酯占干脂质混合物的 15%，用量为 30 × 0.15/0.85 mg。加入 16 µL 水，水密度取 1.00 g/mL。"
+  },
+  {
+   "label": "Phyt",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 65.93,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 0.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.02,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "p-nitrophenyl phosphate",
+     "wt_pct": 0.04,
+     "raw": "31 µL of 5 × 10−3 M",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "植烷三醇用量加倍至 60 mg。31 µL 水化液按 1.00 g/mL 计为 31 mg，其中底物为 0.155 µmol；按文中分子量 263.05 g/mol 折合 0.04077 mg。缓冲液质量已扣除底物。"
+  },
+  {
+   "label": "Phyt/5% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 63.72,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 3.35,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 32.88,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "p-nitrophenyl phosphate",
+     "wt_pct": 0.04,
+     "raw": "31 µL of 5 × 10−3 M",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "干脂质总量为 60/0.95 mg。31 µL 水化液按 1.00 g/mL 计为 31 mg，其中底物为 0.04077 mg（分子量 263.05 g/mol），其余计入缓冲液。"
+  },
+  {
+   "label": "Phyt/10% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 61.43,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 6.83,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.7,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "p-nitrophenyl phosphate",
+     "wt_pct": 0.04,
+     "raw": "31 µL of 5 × 10−3 M",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "干脂质总量为 60/0.90 mg。31 µL 水化液按 1.00 g/mL 计为 31 mg，其中底物为 0.04077 mg（分子量 263.05 g/mol），其余计入缓冲液。"
+  },
+  {
+   "label": "Phyt/15% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 59.06,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 10.42,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.48,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "p-nitrophenyl phosphate",
+     "wt_pct": 0.04,
+     "raw": "31 µL of 5 × 10−3 M",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "干脂质总量为 60/0.85 mg。31 µL 水化液按 1.00 g/mL 计为 31 mg，其中底物为 0.04077 mg（分子量 263.05 g/mol），其余计入缓冲液。"
+  },
+  {
+   "label": "Phyt_AP",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 65.75,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 0.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alkaline phosphatase",
+     "wt_pct": null,
+     "raw": "16 U/mL AP enzyme",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "由理论总酶活 0.2 U/mL × 2.5 mL = 0.50 U，反推 16 U/mL 水化液约 31.25 µL。按 1.00 g/mL 估算，含酶水化液占整份凝胶的 34.25%。文中缺少酶的比活性（U/mg），无法拆分酶和缓冲液的质量。"
+  },
+  {
+   "label": "Phyt/5% SS_AP",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 63.55,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 3.34,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alkaline phosphatase",
+     "wt_pct": null,
+     "raw": "16 U/mL AP enzyme",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "干脂质总量为 60/0.95 mg。由理论总酶活 0.50 U 反推水化液约 31.25 µL。按 1.00 g/mL 估算，含酶水化液占 33.10%。缺少酶的比活性（U/mg），无法拆分酶和缓冲液的质量。"
+  },
+  {
+   "label": "Phyt/10% SS_AP",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 61.28,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 6.81,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alkaline phosphatase",
+     "wt_pct": null,
+     "raw": "16 U/mL AP enzyme",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "干脂质总量为 60/0.90 mg。由理论总酶活 0.50 U 反推水化液约 31.25 µL。按 1.00 g/mL 估算，含酶水化液占 31.91%。缺少酶的比活性（U/mg），无法拆分酶和缓冲液的质量。"
+  },
+  {
+   "label": "Phyt/15% SS_AP",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 58.92,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 10.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alkaline phosphatase",
+     "wt_pct": null,
+     "raw": "16 U/mL AP enzyme",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "干脂质总量为 60/0.85 mg。由理论总酶活 0.50 U 反推水化液约 31.25 µL。按 1.00 g/mL 估算，含酶水化液占 30.69%。缺少酶的比活性（U/mg），无法拆分酶和缓冲液的质量。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "R1_substrate_confinement",
+   "label": "Phyt",
+   "dose_mg": null,
+   "sample_amount": "60 mg 植烷三醇形成的脂质膜，以 31 µL 底物溶液水化",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "UV–vis absorbance of p-nitrophenol in solution, recorded at 400 nm"
+  },
+  {
+   "test": "R1_substrate_confinement",
+   "label": "Phyt/5% SS",
+   "dose_mg": null,
+   "sample_amount": "60 mg 植烷三醇与占干脂质 5% 的 SS 形成的脂质膜，以 31 µL 底物溶液水化",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "UV–vis absorbance of p-nitrophenol in solution, recorded at 400 nm"
+  },
+  {
+   "test": "R1_substrate_confinement",
+   "label": "Phyt/10% SS",
+   "dose_mg": null,
+   "sample_amount": "60 mg 植烷三醇与占干脂质 10% 的 SS 形成的脂质膜，以 31 µL 底物溶液水化",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "UV–vis absorbance of p-nitrophenol in solution, recorded at 400 nm"
+  },
+  {
+   "test": "R1_substrate_confinement",
+   "label": "Phyt/15% SS",
+   "dose_mg": null,
+   "sample_amount": "60 mg 植烷三醇与占干脂质 15% 的 SS 形成的脂质膜，以 31 µL 底物溶液水化",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "UV–vis absorbance of p-nitrophenol in solution, recorded at 400 nm"
+  },
+  {
+   "test": "R2_enzyme_confinement",
+   "label": "Phyt_AP",
+   "dose_mg": null,
+   "sample_amount": "60 mg 植烷三醇形成的脂质膜，以 16 U/mL 酶液水化，理论总酶活 0.50 U",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "UV–vis absorbance of p-nitrophenol in solution, recorder at 400 nm"
+  },
+  {
+   "test": "R2_enzyme_confinement",
+   "label": "Phyt/5% SS_AP",
+   "dose_mg": null,
+   "sample_amount": "60 mg 植烷三醇与占干脂质 5% 的 SS 形成的脂质膜，以 16 U/mL 酶液水化，理论总酶活 0.50 U",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "UV–vis absorbance of p-nitrophenol in solution, recorder at 400 nm"
+  },
+  {
+   "test": "R2_enzyme_confinement",
+   "label": "Phyt/10% SS_AP",
+   "dose_mg": null,
+   "sample_amount": "60 mg 植烷三醇与占干脂质 10% 的 SS 形成的脂质膜，以 16 U/mL 酶液水化，理论总酶活 0.50 U",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "UV–vis absorbance of p-nitrophenol in solution, recorder at 400 nm"
+  },
+  {
+   "test": "R2_enzyme_confinement",
+   "label": "Phyt/15% SS_AP",
+   "dose_mg": null,
+   "sample_amount": "60 mg 植烷三醇与占干脂质 15% 的 SS 形成的脂质膜，以 16 U/mL 酶液水化，理论总酶活 0.50 U",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "UV–vis absorbance of p-nitrophenol in solution, recorder at 400 nm"
+  }
+ ],
+ "flags": [
+  "R1 的四条序列均不能直接换算为累计释放百分比。图 3b、3c 的 400 nm 吸光度反映产物生成；图 3d 的 310 nm 吸光度反映外液中尚未转化的底物。图 5b 给出反应速率。每份凝胶的名义底物装载量为 0.04077 mg，仅用于配方核算。",
+  "R2 的四条序列均不能直接换算为酶的累计释放百分比。图 4b–d 的 400 nm 吸光度反映产物生成，凝胶内保留的酶也能催化反应。图 5b 给出反应速率。0.50 U 是初始理论酶活，换液后凝胶内剩余的酶质量未知。",
+  "所有 wt% 均按水化时投入的整份样品计算。文中未单独称量过量水条件下平衡后立方相实际保留的水。比色皿中的 2.5 mL 外液及破坏凝胶所用的 Triton X 100 均不计入配方。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

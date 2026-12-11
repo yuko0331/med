@@ -1,0 +1,824 @@
+{
+ "task_id": "32280324_fig2",
+ "image_size": [
+  693,
+  534
+ ],
+ "panels": [
+  {
+   "panel": "Central phase diagram",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    174,
+    180,
+    509,
+    452
+   ],
+   "x_axis": {
+    "title": "Composition, %(w/w) Water",
+    "unit": "wt%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 174
+     },
+     {
+      "value": 10,
+      "px": 244
+     },
+     {
+      "value": 20,
+      "px": 311
+     },
+     {
+      "value": 30,
+      "px": 378
+     },
+     {
+      "value": 40,
+      "px": 445
+     },
+     {
+      "value": 50,
+      "px": 509
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature, °C",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 452
+     },
+     {
+      "value": 20,
+      "px": 407
+     },
+     {
+      "value": 40,
+      "px": 361
+     },
+     {
+      "value": 60,
+      "px": 316
+     },
+     {
+      "value": 80,
+      "px": 271
+     },
+     {
+      "value": 100,
+      "px": 226
+     },
+     {
+      "value": 120,
+      "px": 180
+     }
+    ]
+   },
+   "series": null,
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "Lc",
+     "phase": "crystal",
+     "polygon_px": [
+      [
+       174,
+       373
+      ],
+      [
+       181,
+       378
+      ],
+      [
+       191,
+       386
+      ],
+      [
+       200,
+       391
+      ],
+      [
+       209,
+       399
+      ],
+      [
+       221,
+       406
+      ],
+      [
+       234,
+       413
+      ],
+      [
+       242,
+       419
+      ],
+      [
+       250,
+       428
+      ],
+      [
+       257,
+       438
+      ],
+      [
+       261,
+       446
+      ],
+      [
+       262,
+       452
+      ],
+      [
+       174,
+       452
+      ]
+     ],
+     "note": "Pale yellow region at the lower left."
+    },
+    {
+     "raw": "Lα",
+     "phase": "Lalpha",
+     "polygon_px": [
+      [
+       205,
+       391
+      ],
+      [
+       211,
+       372
+      ],
+      [
+       219,
+       351
+      ],
+      [
+       229,
+       332
+      ],
+      [
+       239,
+       318
+      ],
+      [
+       247,
+       331
+      ],
+      [
+       258,
+       345
+      ],
+      [
+       270,
+       359
+      ],
+      [
+       283,
+       374
+      ],
+      [
+       296,
+       390
+      ],
+      [
+       307,
+       408
+      ],
+      [
+       317,
+       427
+      ],
+      [
+       325,
+       446
+      ],
+      [
+       328,
+       452
+      ],
+      [
+       297,
+       452
+      ],
+      [
+       292,
+       444
+      ],
+      [
+       282,
+       434
+      ],
+      [
+       269,
+       424
+      ],
+      [
+       254,
+       415
+      ],
+      [
+       239,
+       407
+      ],
+      [
+       225,
+       399
+      ],
+      [
+       214,
+       396
+      ]
+     ],
+     "note": "Red lamellar region."
+    },
+    {
+     "raw": "FI",
+     "phase": "isotropic",
+     "polygon_px": [
+      [
+       174,
+       180
+      ],
+      [
+       305,
+       180
+      ],
+      [
+       309,
+       200
+      ],
+      [
+       315,
+       222
+      ],
+      [
+       305,
+       224
+      ],
+      [
+       295,
+       229
+      ],
+      [
+       284,
+       237
+      ],
+      [
+       274,
+       246
+      ],
+      [
+       264,
+       257
+      ],
+      [
+       256,
+       270
+      ],
+      [
+       249,
+       284
+      ],
+      [
+       242,
+       301
+      ],
+      [
+       236,
+       317
+      ],
+      [
+       227,
+       331
+      ],
+      [
+       218,
+       347
+      ],
+      [
+       211,
+       365
+      ],
+      [
+       204,
+       383
+      ],
+      [
+       200,
+       390
+      ],
+      [
+       191,
+       382
+      ],
+      [
+       182,
+       375
+      ],
+      [
+       174,
+       372
+      ]
+     ],
+     "note": "Gray liquid region."
+    },
+    {
+     "raw": "HII",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       267,
+       258
+      ],
+      [
+       276,
+       248
+      ],
+      [
+       286,
+       239
+      ],
+      [
+       296,
+       231
+      ],
+      [
+       306,
+       225
+      ],
+      [
+       315,
+       222
+      ],
+      [
+       322,
+       225
+      ],
+      [
+       329,
+       232
+      ],
+      [
+       336,
+       242
+      ],
+      [
+       341,
+       250
+      ],
+      [
+       329,
+       253
+      ],
+      [
+       313,
+       256
+      ],
+      [
+       292,
+       258
+      ]
+     ],
+     "note": "Orange inverse hexagonal region. The orange callout dot obscures part of its upper-right boundary."
+    },
+    {
+     "raw": "Cubic 2",
+     "phase": "Ia3d",
+     "polygon_px": [
+      [
+       267,
+       259
+      ],
+      [
+       288,
+       259
+      ],
+      [
+       311,
+       257
+      ],
+      [
+       315,
+       273
+      ],
+      [
+       321,
+       291
+      ],
+      [
+       330,
+       308
+      ],
+      [
+       342,
+       325
+      ],
+      [
+       357,
+       343
+      ],
+      [
+       374,
+       361
+      ],
+      [
+       392,
+       380
+      ],
+      [
+       412,
+       399
+      ],
+      [
+       431,
+       417
+      ],
+      [
+       450,
+       435
+      ],
+      [
+       466,
+       447
+      ],
+      [
+       474,
+       452
+      ],
+      [
+       418,
+       452
+      ],
+      [
+       398,
+       444
+      ],
+      [
+       378,
+       435
+      ],
+      [
+       358,
+       424
+      ],
+      [
+       338,
+       411
+      ],
+      [
+       319,
+       398
+      ],
+      [
+       300,
+       384
+      ],
+      [
+       282,
+       369
+      ],
+      [
+       266,
+       355
+      ],
+      [
+       253,
+       341
+      ],
+      [
+       244,
+       328
+      ],
+      [
+       239,
+       318
+      ],
+      [
+       244,
+       301
+      ],
+      [
+       250,
+       284
+      ],
+      [
+       258,
+       270
+      ]
+     ],
+     "note": "Light green region. The caption identifies Cubic 2 as Ia3d."
+    },
+    {
+     "raw": "Cubic 1",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       315,
+       257
+      ],
+      [
+       327,
+       254
+      ],
+      [
+       341,
+       250
+      ],
+      [
+       348,
+       266
+      ],
+      [
+       356,
+       283
+      ],
+      [
+       366,
+       300
+      ],
+      [
+       378,
+       318
+      ],
+      [
+       391,
+       336
+      ],
+      [
+       406,
+       355
+      ],
+      [
+       423,
+       374
+      ],
+      [
+       441,
+       394
+      ],
+      [
+       459,
+       413
+      ],
+      [
+       477,
+       432
+      ],
+      [
+       497,
+       452
+      ],
+      [
+       485,
+       452
+      ],
+      [
+       468,
+       435
+      ],
+      [
+       451,
+       419
+      ],
+      [
+       434,
+       403
+      ],
+      [
+       415,
+       385
+      ],
+      [
+       397,
+       368
+      ],
+      [
+       381,
+       352
+      ],
+      [
+       365,
+       335
+      ],
+      [
+       349,
+       316
+      ],
+      [
+       336,
+       298
+      ],
+      [
+       326,
+       281
+      ],
+      [
+       320,
+       269
+      ]
+     ],
+     "note": "Purple band identified by the white arrow. The caption identifies Cubic 1 as Pn3m. The boundary beneath the arrowhead is approximate."
+    },
+    {
+     "raw": "FI + Aq.",
+     "phase": "isotropic+other",
+     "polygon_px": [
+      [
+       305,
+       180
+      ],
+      [
+       407,
+       180
+      ],
+      [
+       509,
+       180
+      ],
+      [
+       509,
+       222
+      ],
+      [
+       411,
+       222
+      ],
+      [
+       315,
+       222
+      ],
+      [
+       310,
+       202
+      ]
+     ],
+     "note": "Light gray region. The aqueous phase is encoded as other."
+    },
+    {
+     "raw": "HII + Aq.",
+     "phase": "H2+other",
+     "polygon_px": [
+      [
+       315,
+       222
+      ],
+      [
+       412,
+       222
+      ],
+      [
+       509,
+       222
+      ],
+      [
+       509,
+       250
+      ],
+      [
+       424,
+       250
+      ],
+      [
+       341,
+       250
+      ],
+      [
+       336,
+       241
+      ],
+      [
+       329,
+       232
+      ],
+      [
+       322,
+       225
+      ]
+     ],
+     "note": "Teal region. The aqueous phase is encoded as other."
+    },
+    {
+     "raw": "Cubic 1 + Aq.",
+     "phase": "Pn3m+other",
+     "polygon_px": [
+      [
+       341,
+       250
+      ],
+      [
+       423,
+       250
+      ],
+      [
+       509,
+       250
+      ],
+      [
+       509,
+       452
+      ],
+      [
+       497,
+       452
+      ],
+      [
+       477,
+       432
+      ],
+      [
+       459,
+       413
+      ],
+      [
+       441,
+       394
+      ],
+      [
+       423,
+       374
+      ],
+      [
+       406,
+       355
+      ],
+      [
+       391,
+       336
+      ],
+      [
+       378,
+       318
+      ],
+      [
+       366,
+       300
+      ],
+      [
+       356,
+       283
+      ],
+      [
+       348,
+       266
+      ]
+     ],
+     "note": "Cyan region. The aqueous phase is encoded as other."
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "The printed axes span 0–50 wt% water and 0–120 °C. Six colored dots anchor the surrounding cartoons: Lc at [188,438], Lα at [243,362], FI at [216,213], HII at [320,235], Cubic 1 at [342,282], and Cubic 2 at [331,371]. The figure does not identify them as tested compositions. The narrow white bands have no printed phase labels."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "Upper-left red inset",
+   "why": "Cartoon of the Lα lamellar phase."
+  },
+  {
+   "panel": "Lower-left yellow inset",
+   "why": "Cartoon of the Lc solid phase."
+  },
+  {
+   "panel": "Top-center gray inset",
+   "why": "Cartoon of the FI liquid phase."
+  },
+  {
+   "panel": "Upper-right orange inset",
+   "why": "Cartoon of the HII inverse hexagonal phase."
+  },
+  {
+   "panel": "Middle-right purple inset",
+   "why": "Cartoon of the Cubic 1 (Pn3m) phase."
+  },
+  {
+   "panel": "Lower-right green inset",
+   "why": "Cartoon of the Cubic 2 (Ia3d) phase."
+  }
+ ],
+ "flags": [
+  "The earlier text extraction gives different axis limits. Calibration uses the tick labels printed in the figure."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "j-53-00530-fig2.jpg",
+  "size": [
+   693,
+   534
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

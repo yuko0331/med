@@ -1,0 +1,1713 @@
+{
+ "task_id": "40066714_fig8",
+ "image_size": [
+  777,
+  431
+ ],
+ "panels": [
+  {
+   "panel": "main",
+   "kind": "release",
+   "plot_bbox_px": [
+    71,
+    52,
+    417,
+    282
+   ],
+   "x_axis": {
+    "title": "Time (days)",
+    "unit": "d",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 71.0
+     },
+     {
+      "value": 5,
+      "px": 186.2
+     },
+     {
+      "value": 10,
+      "px": 301.7
+     },
+     {
+      "value": 15,
+      "px": 417.1
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "% of released peptide drug Tα1",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 282.0
+     },
+     {
+      "value": 20,
+      "px": 235.8
+     },
+     {
+      "value": 50,
+      "px": 166.5
+     },
+     {
+      "value": 80,
+      "px": 97.3
+     },
+     {
+      "value": 100,
+      "px": 51.8
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "(E/L)Go50+Tα1",
+     "label": "(E/L)Go50 Tα1",
+     "style": "filled dark blue upward triangles, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        71.0,
+        282.0
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 0.37,
+       "y_err": null,
+       "px": [
+        74.7,
+        281.1
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 0.84,
+       "y_err": null,
+       "px": [
+        76.7,
+        280.1
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 1.74,
+       "y_err": null,
+       "px": [
+        82.5,
+        278.0
+       ]
+      },
+      {
+       "x": 1,
+       "y": 3.34,
+       "y_err": null,
+       "px": [
+        94.0,
+        274.3
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 4.5,
+       "y_err": 1.61,
+       "px": [
+        105.6,
+        271.6
+       ]
+      },
+      {
+       "x": 2,
+       "y": 5.25,
+       "y_err": 1.9,
+       "px": [
+        117.1,
+        269.9
+       ]
+      },
+      {
+       "x": 3,
+       "y": 6.02,
+       "y_err": 2.08,
+       "px": [
+        140.2,
+        268.1
+       ]
+      },
+      {
+       "x": 7,
+       "y": 7.15,
+       "y_err": 2.35,
+       "px": [
+        232.5,
+        265.5
+       ]
+      },
+      {
+       "x": 10,
+       "y": 7.68,
+       "y_err": 2.38,
+       "px": [
+        301.7,
+        264.3
+       ]
+      },
+      {
+       "x": 14,
+       "y": 8.28,
+       "y_err": 2.5,
+       "px": [
+        394.0,
+        262.9
+       ]
+      }
+     ],
+     "note": "Markers below 10% heavily overlap in the main panel (cross-checked with the zoomed inset); error bars smaller than symbol size are not visible in the main panel. First post-zero point is plotted at x=0.16 d (1 h in text)."
+    },
+    {
+     "legend": "(E/L)Gl50+Tα1",
+     "label": "(E/L)Gl50 Tα1",
+     "style": "filled sky blue downward triangles, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        71.0,
+        282.0
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 6.14,
+       "y_err": 3.75,
+       "px": [
+        74.7,
+        267.8
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 6.37,
+       "y_err": 3.98,
+       "px": [
+        76.7,
+        267.3
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 6.61,
+       "y_err": 3.98,
+       "px": [
+        82.5,
+        266.8
+       ]
+      },
+      {
+       "x": 1,
+       "y": 6.97,
+       "y_err": 4.4,
+       "px": [
+        94.0,
+        265.9
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 7.09,
+       "y_err": 3.69,
+       "px": [
+        105.6,
+        265.6
+       ]
+      },
+      {
+       "x": 2,
+       "y": 7.32,
+       "y_err": 3.86,
+       "px": [
+        117.1,
+        265.1
+       ]
+      },
+      {
+       "x": 3,
+       "y": 7.56,
+       "y_err": 4.04,
+       "px": [
+        140.2,
+        264.6
+       ]
+      },
+      {
+       "x": 7,
+       "y": 7.62,
+       "y_err": 3.57,
+       "px": [
+        232.5,
+        264.4
+       ]
+      },
+      {
+       "x": 10,
+       "y": 7.7,
+       "y_err": 3.45,
+       "px": [
+        301.7,
+        264.2
+       ]
+      },
+      {
+       "x": 14,
+       "y": 7.8,
+       "y_err": 3.33,
+       "px": [
+        394.0,
+        264.0
+       ]
+      }
+     ],
+     "note": "Markers below 10% heavily overlap in the main panel (cross-checked with the zoomed inset). First post-zero point is plotted at x=0.16 d (1 h in text)."
+    },
+    {
+     "legend": "(E/L)Go60+Tα1",
+     "label": "(E/L)Go60 Tα1",
+     "style": "filled orange squares, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        71.0,
+        282.0
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 3.88,
+       "y_err": null,
+       "px": [
+        74.7,
+        273.0
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 4.35,
+       "y_err": 1.37,
+       "px": [
+        76.7,
+        272.0
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 4.47,
+       "y_err": 1.37,
+       "px": [
+        82.5,
+        271.7
+       ]
+      },
+      {
+       "x": 1,
+       "y": 4.59,
+       "y_err": null,
+       "px": [
+        94.0,
+        271.4
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 4.71,
+       "y_err": 1.25,
+       "px": [
+        105.6,
+        271.1
+       ]
+      },
+      {
+       "x": 2,
+       "y": 4.71,
+       "y_err": null,
+       "px": [
+        117.1,
+        271.1
+       ]
+      },
+      {
+       "x": 3,
+       "y": 4.83,
+       "y_err": null,
+       "px": [
+        140.2,
+        270.9
+       ]
+      },
+      {
+       "x": 7,
+       "y": 5.07,
+       "y_err": 1.31,
+       "px": [
+        232.5,
+        270.3
+       ]
+      },
+      {
+       "x": 10,
+       "y": 5.21,
+       "y_err": null,
+       "px": [
+        301.7,
+        270.0
+       ]
+      },
+      {
+       "x": 14,
+       "y": 5.45,
+       "y_err": 1.21,
+       "px": [
+        394.0,
+        269.4
+       ]
+      }
+     ],
+     "note": "Markers below 10% heavily overlap in the main panel (cross-checked with the zoomed inset); error bars smaller than symbol size are not visible in the main panel. First post-zero point is plotted at x=0.16 d (1 h in text)."
+    },
+    {
+     "legend": "(E/L)Gl60+Tα1",
+     "label": "(E/L)Gl60 Tα1",
+     "style": "filled light orange/peach squares, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        71.0,
+        282.0
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 1.74,
+       "y_err": null,
+       "px": [
+        74.7,
+        278.0
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 3.52,
+       "y_err": null,
+       "px": [
+        76.7,
+        273.9
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 3.99,
+       "y_err": null,
+       "px": [
+        82.5,
+        272.8
+       ]
+      },
+      {
+       "x": 1,
+       "y": 4.23,
+       "y_err": null,
+       "px": [
+        94.0,
+        272.2
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 4.83,
+       "y_err": null,
+       "px": [
+        105.6,
+        270.9
+       ]
+      },
+      {
+       "x": 2,
+       "y": 5.3,
+       "y_err": null,
+       "px": [
+        117.1,
+        269.8
+       ]
+      },
+      {
+       "x": 3,
+       "y": 4.95,
+       "y_err": null,
+       "px": [
+        140.2,
+        270.6
+       ]
+      },
+      {
+       "x": 7,
+       "y": 5.54,
+       "y_err": null,
+       "px": [
+        232.5,
+        269.2
+       ]
+      },
+      {
+       "x": 10,
+       "y": 5.66,
+       "y_err": null,
+       "px": [
+        301.7,
+        268.9
+       ]
+      },
+      {
+       "x": 14,
+       "y": 5.78,
+       "y_err": null,
+       "px": [
+        394.0,
+        268.7
+       ]
+      }
+     ],
+     "note": "Markers below 10% are largely occluded by (E/L)Go60+Tα1 and (E/L)Go50+Tα1 in the main panel and cross-checked with the zoomed inset; error bars are smaller than symbol size in the main panel. First post-zero point is plotted at x=0.16 d (1 h in text)."
+    },
+    {
+     "legend": "(E/L)Go70+Tα1",
+     "label": "(E/L)Go70 Tα1",
+     "style": "filled dark green circles, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        71.0,
+        282.0
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 6.32,
+       "y_err": null,
+       "px": [
+        74.7,
+        267.4
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 9.38,
+       "y_err": null,
+       "px": [
+        76.7,
+        260.4
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 13.45,
+       "y_err": null,
+       "px": [
+        82.5,
+        251.0
+       ]
+      },
+      {
+       "x": 1,
+       "y": 14.88,
+       "y_err": null,
+       "px": [
+        94.0,
+        247.7
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 15.23,
+       "y_err": null,
+       "px": [
+        105.6,
+        246.9
+       ]
+      },
+      {
+       "x": 2,
+       "y": 15.83,
+       "y_err": null,
+       "px": [
+        117.1,
+        245.5
+       ]
+      },
+      {
+       "x": 3,
+       "y": 16.48,
+       "y_err": null,
+       "px": [
+        140.2,
+        244.0
+       ]
+      },
+      {
+       "x": 7,
+       "y": 17.79,
+       "y_err": null,
+       "px": [
+        232.5,
+        241.0
+       ]
+      },
+      {
+       "x": 10,
+       "y": 18.38,
+       "y_err": null,
+       "px": [
+        301.7,
+        239.6
+       ]
+      },
+      {
+       "x": 14,
+       "y": 19.1,
+       "y_err": null,
+       "px": [
+        394.0,
+        238.0
+       ]
+      }
+     ],
+     "note": "t=0 marker is stacked at origin; x=0.16 d marker is occluded behind (E/L)Gl50+Tα1 and (E/L)Gl70+Tα1. Error bars do not protrude beyond the circle markers at the main panel scale and are resolved in the inset."
+    },
+    {
+     "legend": "(E/L)Gl70+Tα1",
+     "label": "(E/L)Gl70 Tα1",
+     "style": "filled bright green circles, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        71.0,
+        282.0
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 4.95,
+       "y_err": null,
+       "px": [
+        74.7,
+        270.6
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 6.61,
+       "y_err": null,
+       "px": [
+        76.7,
+        266.8
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 7.14,
+       "y_err": 1.84,
+       "px": [
+        82.5,
+        265.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 7.32,
+       "y_err": 1.72,
+       "px": [
+        94.0,
+        265.1
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 7.44,
+       "y_err": 1.78,
+       "px": [
+        105.6,
+        264.8
+       ]
+      },
+      {
+       "x": 2,
+       "y": 7.68,
+       "y_err": 1.78,
+       "px": [
+        117.1,
+        264.3
+       ]
+      },
+      {
+       "x": 3,
+       "y": 7.92,
+       "y_err": 1.72,
+       "px": [
+        140.2,
+        263.7
+       ]
+      },
+      {
+       "x": 7,
+       "y": 8.04,
+       "y_err": 1.66,
+       "px": [
+        232.5,
+        263.5
+       ]
+      },
+      {
+       "x": 10,
+       "y": 8.28,
+       "y_err": 1.66,
+       "px": [
+        301.7,
+        262.9
+       ]
+      },
+      {
+       "x": 14,
+       "y": 8.39,
+       "y_err": 1.55,
+       "px": [
+        394.0,
+        262.6
+       ]
+      }
+     ],
+     "note": "Markers below 10% overlap closely with (E/L)Gl50+Tα1 and (E/L)Go50+Tα1 in the main panel (cross-checked with the zoomed inset). First post-zero point is plotted at x=0.16 d (1 h in text)."
+    },
+    {
+     "legend": "(E/L)Go80+Tα1",
+     "label": "(E/L)Go80 Tα1",
+     "style": "filled red diamonds, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        71.0,
+        282.0
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 11.14,
+       "y_err": 7.07,
+       "px": [
+        74.7,
+        256.3
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 72.09,
+       "y_err": 1.74,
+       "px": [
+        76.7,
+        115.8
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 76.12,
+       "y_err": 3.25,
+       "px": [
+        82.5,
+        106.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 78.6,
+       "y_err": null,
+       "px": [
+        94.0,
+        100.8
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 80.42,
+       "y_err": null,
+       "px": [
+        105.6,
+        96.6
+       ]
+      },
+      {
+       "x": 2,
+       "y": 82.24,
+       "y_err": null,
+       "px": [
+        117.1,
+        92.4
+       ]
+      },
+      {
+       "x": 3,
+       "y": 82.41,
+       "y_err": null,
+       "px": [
+        140.2,
+        92.0
+       ]
+      },
+      {
+       "x": 7,
+       "y": 83.02,
+       "y_err": null,
+       "px": [
+        232.5,
+        90.6
+       ]
+      },
+      {
+       "x": 10,
+       "y": 82.98,
+       "y_err": null,
+       "px": [
+        301.7,
+        90.7
+       ]
+      },
+      {
+       "x": 14,
+       "y": 83.28,
+       "y_err": null,
+       "px": [
+        394.0,
+        90.0
+       ]
+      }
+     ],
+     "note": "t=0 marker is stacked at origin. First post-zero point is plotted at x=0.16 d (1 h in text). No error bars extend beyond markers for t >= 1 d."
+    },
+    {
+     "legend": "(E/L)Gl80+Tα1",
+     "label": "(E/L)Gl80 Tα1",
+     "style": "filled light pink diamonds, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        71.0,
+        282.0
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 15.83,
+       "y_err": 2.82,
+       "px": [
+        74.7,
+        245.5
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 65.5,
+       "y_err": 8.24,
+       "px": [
+        76.7,
+        131.0
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 72.65,
+       "y_err": 8.46,
+       "px": [
+        82.5,
+        114.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 80.03,
+       "y_err": 7.27,
+       "px": [
+        94.0,
+        97.5
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 83.07,
+       "y_err": 6.72,
+       "px": [
+        105.6,
+        90.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 87.71,
+       "y_err": 7.27,
+       "px": [
+        117.1,
+        79.8
+       ]
+      },
+      {
+       "x": 3,
+       "y": 90.87,
+       "y_err": 7.59,
+       "px": [
+        140.2,
+        72.5
+       ]
+      },
+      {
+       "x": 7,
+       "y": 92.04,
+       "y_err": 4.88,
+       "px": [
+        232.5,
+        69.8
+       ]
+      },
+      {
+       "x": 10,
+       "y": 92.74,
+       "y_err": 4.88,
+       "px": [
+        301.7,
+        68.2
+       ]
+      },
+      {
+       "x": 14,
+       "y": 93.48,
+       "y_err": 4.12,
+       "px": [
+        394.0,
+        66.5
+       ]
+      }
+     ],
+     "note": "t=0 marker is stacked at origin. First post-zero point is plotted at x=0.16 d (1 h in text). Marker at x=0.5 d is partially crossed by the bottom error bar cap of (E/L)Go80+Tα1."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Main full-scale release panel (0-100%). (E/L)Go80+Tα1 and (E/L)Gl80+Tα1 are clearly resolved, whereas the six slow-release series below 20% overlap closely and are expanded in the inset panel on the right. First post-zero sampling point (1 h = 0.042 d in text) is plotted at x ≈ 0.16 d."
+  },
+  {
+   "panel": "inset",
+   "kind": "release",
+   "plot_bbox_px": [
+    507,
+    208,
+    760,
+    377
+   ],
+   "x_axis": {
+    "title": "Time (days)",
+    "unit": "d",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 507.0
+     },
+     {
+      "value": 5,
+      "px": 591.4
+     },
+     {
+      "value": 10,
+      "px": 675.1
+     },
+     {
+      "value": 15,
+      "px": 759.5
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "% of released peptide drug Tα1",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 376.6
+     },
+     {
+      "value": 5,
+      "px": 334.4
+     },
+     {
+      "value": 10,
+      "px": 292.8
+     },
+     {
+      "value": 15,
+      "px": 250.7
+     },
+     {
+      "value": 20,
+      "px": 208.4
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "(E/L)Go50+Tα1",
+     "label": "(E/L)Go50 Tα1",
+     "style": "filled dark blue upward triangles, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        507.0,
+        376.6
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 0.37,
+       "y_err": null,
+       "px": [
+        509.7,
+        373.5
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 0.84,
+       "y_err": null,
+       "px": [
+        511.2,
+        369.5
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 1.74,
+       "y_err": 0.83,
+       "px": [
+        515.4,
+        362.0
+       ]
+      },
+      {
+       "x": 1,
+       "y": 3.34,
+       "y_err": 1.01,
+       "px": [
+        523.9,
+        348.5
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 4.5,
+       "y_err": 1.61,
+       "px": [
+        532.3,
+        338.8
+       ]
+      },
+      {
+       "x": 2,
+       "y": 5.25,
+       "y_err": 1.9,
+       "px": [
+        540.7,
+        332.4
+       ]
+      },
+      {
+       "x": 3,
+       "y": 6.02,
+       "y_err": 2.08,
+       "px": [
+        557.5,
+        326.0
+       ]
+      },
+      {
+       "x": 7,
+       "y": 7.15,
+       "y_err": 2.35,
+       "px": [
+        624.9,
+        316.5
+       ]
+      },
+      {
+       "x": 10,
+       "y": 7.68,
+       "y_err": 2.38,
+       "px": [
+        675.4,
+        312.0
+       ]
+      },
+      {
+       "x": 14,
+       "y": 8.28,
+       "y_err": 2.5,
+       "px": [
+        742.7,
+        307.0
+       ]
+      }
+     ],
+     "note": "t=0 marker is stacked at origin; first post-zero point is plotted at x=0.16 d (1 h in text)."
+    },
+    {
+     "legend": "(E/L)Gl50+Tα1",
+     "label": "(E/L)Gl50 Tα1",
+     "style": "filled sky blue downward triangles, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        507.0,
+        376.6
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 6.14,
+       "y_err": 3.75,
+       "px": [
+        509.7,
+        325.0
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 6.37,
+       "y_err": 3.98,
+       "px": [
+        511.2,
+        323.0
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 6.61,
+       "y_err": 3.98,
+       "px": [
+        515.4,
+        321.0
+       ]
+      },
+      {
+       "x": 1,
+       "y": 6.97,
+       "y_err": 4.4,
+       "px": [
+        523.9,
+        318.0
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 7.09,
+       "y_err": 3.69,
+       "px": [
+        532.3,
+        317.0
+       ]
+      },
+      {
+       "x": 2,
+       "y": 7.32,
+       "y_err": 3.86,
+       "px": [
+        540.7,
+        315.0
+       ]
+      },
+      {
+       "x": 3,
+       "y": 7.56,
+       "y_err": 4.04,
+       "px": [
+        557.5,
+        313.0
+       ]
+      },
+      {
+       "x": 7,
+       "y": 7.62,
+       "y_err": 3.57,
+       "px": [
+        624.9,
+        312.5
+       ]
+      },
+      {
+       "x": 10,
+       "y": 7.7,
+       "y_err": 3.45,
+       "px": [
+        675.4,
+        311.8
+       ]
+      },
+      {
+       "x": 14,
+       "y": 7.8,
+       "y_err": 3.33,
+       "px": [
+        742.7,
+        311.0
+       ]
+      }
+     ],
+     "note": "t=0 marker is stacked at origin; first post-zero point is plotted at x=0.16 d (1 h in text). Partial marker/error-bar overlap with adjacent slow-release series."
+    },
+    {
+     "legend": "(E/L)Go60+Tα1",
+     "label": "(E/L)Go60 Tα1",
+     "style": "filled orange squares, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        507.0,
+        376.6
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 3.88,
+       "y_err": 0.83,
+       "px": [
+        509.7,
+        344.0
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 4.35,
+       "y_err": 1.37,
+       "px": [
+        511.2,
+        340.0
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 4.47,
+       "y_err": 1.37,
+       "px": [
+        515.4,
+        339.0
+       ]
+      },
+      {
+       "x": 1,
+       "y": 4.59,
+       "y_err": 0.71,
+       "px": [
+        523.9,
+        338.0
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 4.71,
+       "y_err": 1.25,
+       "px": [
+        532.3,
+        337.0
+       ]
+      },
+      {
+       "x": 2,
+       "y": 4.71,
+       "y_err": 1.13,
+       "px": [
+        540.7,
+        337.0
+       ]
+      },
+      {
+       "x": 3,
+       "y": 4.83,
+       "y_err": 1.07,
+       "px": [
+        557.5,
+        336.0
+       ]
+      },
+      {
+       "x": 7,
+       "y": 5.07,
+       "y_err": 1.31,
+       "px": [
+        624.9,
+        334.0
+       ]
+      },
+      {
+       "x": 10,
+       "y": 5.21,
+       "y_err": 1.19,
+       "px": [
+        675.4,
+        332.8
+       ]
+      },
+      {
+       "x": 14,
+       "y": 5.45,
+       "y_err": 1.21,
+       "px": [
+        742.7,
+        330.8
+       ]
+      }
+     ],
+     "note": "t=0 marker is stacked at origin; first post-zero point is plotted at x=0.16 d (1 h in text). Partial marker/error-bar overlap with adjacent slow-release series."
+    },
+    {
+     "legend": "(E/L)Gl60+Tα1",
+     "label": "(E/L)Gl60 Tα1",
+     "style": "filled light orange/peach squares, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        507.0,
+        376.6
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 1.74,
+       "y_err": null,
+       "px": [
+        509.7,
+        362.0
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 3.52,
+       "y_err": 0.83,
+       "px": [
+        511.2,
+        347.0
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 3.99,
+       "y_err": 0.48,
+       "px": [
+        515.4,
+        343.0
+       ]
+      },
+      {
+       "x": 1,
+       "y": 4.23,
+       "y_err": 0.48,
+       "px": [
+        523.9,
+        341.0
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 4.83,
+       "y_err": 1.01,
+       "px": [
+        532.3,
+        336.0
+       ]
+      },
+      {
+       "x": 2,
+       "y": 5.3,
+       "y_err": 0.59,
+       "px": [
+        540.7,
+        332.0
+       ]
+      },
+      {
+       "x": 3,
+       "y": 4.95,
+       "y_err": 0.65,
+       "px": [
+        557.5,
+        335.0
+       ]
+      },
+      {
+       "x": 7,
+       "y": 5.54,
+       "y_err": 0.77,
+       "px": [
+        624.9,
+        330.0
+       ]
+      },
+      {
+       "x": 10,
+       "y": 5.66,
+       "y_err": 0.83,
+       "px": [
+        675.4,
+        329.0
+       ]
+      },
+      {
+       "x": 14,
+       "y": 5.78,
+       "y_err": 0.74,
+       "px": [
+        742.7,
+        328.0
+       ]
+      }
+     ],
+     "note": "t=0 marker is stacked at origin; first post-zero point is plotted at x=0.16 d (1 h in text). Partial marker/error-bar overlap with adjacent slow-release series."
+    },
+    {
+     "legend": "(E/L)Go70+Tα1",
+     "label": "(E/L)Go70 Tα1",
+     "style": "filled dark green circles, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        507.0,
+        376.6
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 6.32,
+       "y_err": 0.65,
+       "px": [
+        509.7,
+        323.5
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 9.38,
+       "y_err": 0.57,
+       "px": [
+        511.2,
+        297.7
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 13.45,
+       "y_err": 0.42,
+       "px": [
+        515.4,
+        263.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 14.88,
+       "y_err": 0.77,
+       "px": [
+        523.9,
+        251.5
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 15.23,
+       "y_err": 0.65,
+       "px": [
+        532.3,
+        248.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 15.83,
+       "y_err": 0.54,
+       "px": [
+        540.7,
+        243.5
+       ]
+      },
+      {
+       "x": 3,
+       "y": 16.48,
+       "y_err": 0.83,
+       "px": [
+        557.5,
+        238.0
+       ]
+      },
+      {
+       "x": 7,
+       "y": 17.79,
+       "y_err": 0.54,
+       "px": [
+        624.9,
+        227.0
+       ]
+      },
+      {
+       "x": 10,
+       "y": 18.38,
+       "y_err": 0.83,
+       "px": [
+        675.4,
+        222.0
+       ]
+      },
+      {
+       "x": 14,
+       "y": 19.1,
+       "y_err": 0.77,
+       "px": [
+        742.7,
+        216.0
+       ]
+      }
+     ],
+     "note": "t=0 marker is stacked at origin; first post-zero point is plotted at x=0.16 d (1 h in text). Marker at x=0.16 d is partially occluded behind (E/L)Gl50+Tα1 and (E/L)Gl70+Tα1."
+    },
+    {
+     "legend": "(E/L)Gl70+Tα1",
+     "label": "(E/L)Gl70 Tα1",
+     "style": "filled bright green circles, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        507.0,
+        376.6
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 4.95,
+       "y_err": 0.65,
+       "px": [
+        509.7,
+        335.0
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 6.61,
+       "y_err": 1.07,
+       "px": [
+        511.2,
+        321.0
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 7.14,
+       "y_err": 1.84,
+       "px": [
+        515.4,
+        316.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 7.32,
+       "y_err": 1.72,
+       "px": [
+        523.9,
+        315.0
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 7.44,
+       "y_err": 1.78,
+       "px": [
+        532.3,
+        314.0
+       ]
+      },
+      {
+       "x": 2,
+       "y": 7.68,
+       "y_err": 1.78,
+       "px": [
+        540.7,
+        312.0
+       ]
+      },
+      {
+       "x": 3,
+       "y": 7.92,
+       "y_err": 1.72,
+       "px": [
+        557.5,
+        310.0
+       ]
+      },
+      {
+       "x": 7,
+       "y": 8.04,
+       "y_err": 1.66,
+       "px": [
+        624.9,
+        309.0
+       ]
+      },
+      {
+       "x": 10,
+       "y": 8.28,
+       "y_err": 1.66,
+       "px": [
+        675.4,
+        307.0
+       ]
+      },
+      {
+       "x": 14,
+       "y": 8.39,
+       "y_err": 1.55,
+       "px": [
+        742.7,
+        306.0
+       ]
+      }
+     ],
+     "note": "t=0 marker is stacked at origin; first post-zero point is plotted at x=0.16 d (1 h in text). Partial marker/error-bar overlap with adjacent slow-release series."
+    },
+    {
+     "legend": "(E/L)Go80+Tα1",
+     "label": "(E/L)Go80 Tα1",
+     "style": "filled red diamonds, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        507.0,
+        376.6
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 10.95,
+       "y_err": 7.31,
+       "px": [
+        509.7,
+        284.5
+       ]
+      }
+     ],
+     "note": "Only t=0 and x=0.16 d points fall within the 0-20% y-axis range of this inset; later points (>65%) are outside the y-axis range and shown in the main panel."
+    },
+    {
+     "legend": "(E/L)Gl80+Tα1",
+     "label": "(E/L)Gl80 Tα1",
+     "style": "filled light pink diamonds, no line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        507.0,
+        376.6
+       ]
+      },
+      {
+       "x": 0.16,
+       "y": 15.71,
+       "y_err": 2.79,
+       "px": [
+        509.7,
+        244.5
+       ]
+      }
+     ],
+     "note": "Only t=0 and x=0.16 d points fall within the 0-20% y-axis range of this inset; later points (>65%) are outside the y-axis range and shown in the main panel."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Zoomed-in inset panel (y-axis 0-20%) expanding the dashed region of the main panel to resolve (E/L)Go50+Tα1 through (E/L)Gl70+Tα1 and the initial points of (E/L)Go80+Tα1 and (E/L)Gl80+Tα1. First post-zero sampling point (1 h = 0.042 d in text) is plotted at x ≈ 0.16 d."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "First post-zero sampling time is stated as 1 h (0.042 d) in the text, but is plotted at x ≈ 0.16 d in both main and inset panels."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "IDRD_A_2460708_F0008_C.jpg",
+  "size": [
+   777,
+   431
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

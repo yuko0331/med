@@ -1,0 +1,76 @@
+{
+ "study_id": "FMXQ2MPR",
+ "drug": {
+  "name": "naltrexone",
+  "loading_raw": "200 mg NTX dissolved in 200 mg NMP per LLC batch",
+  "salt_form": "free base"
+ },
+ "comp_unit": "mg per batch",
+ "FORMULATIONS": [
+  {
+   "label": "LLC-GDO",
+   "comp": {
+    "SPC": 500,
+    "GDO": 500,
+    "NMP": 200
+   },
+   "extra": {
+    "NTX": "200 mg"
+   },
+   "drug_loaded": true,
+   "note": "Group III in vivo."
+  },
+  {
+   "label": "LLC-SMO",
+   "comp": {
+    "SPC": 500,
+    "SMO": 500,
+    "NMP": 200
+   },
+   "extra": {
+    "NTX": "200 mg"
+   },
+   "drug_loaded": true,
+   "note": "Group V in vivo."
+  },
+  {
+   "label": "LLC-GDO without NTX",
+   "comp": {
+    "SPC": 500,
+    "GDO": 500
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Group IV. Lipid amounts are from the LLC-GDO vehicle recipe. Blank-specific NMP amount was not reported."
+  },
+  {
+   "label": "LLC-SMO without NTX",
+   "comp": {
+    "SPC": 500,
+    "SMO": 500
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Group VI. Lipid amounts are from the LLC-SMO vehicle recipe. Blank-specific NMP amount was not reported."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Cumulative in vitro NTX release",
+   "labels": [
+    "LLC-GDO",
+    "LLC-SMO",
+    "Vivitrol®"
+   ],
+   "sample": "Each formulation contained 100 mg of NTX and was injected into a dialysis bag through a 20-gauge needle.",
+   "medium": "75 μL PBS containing Tween 80 (2% w/w)",
+   "volume_ml": null,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 4A"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "Vivitrol®"
+ ],
+ "NON_PERCENT_SERIES": []
+}

@@ -1,0 +1,141 @@
+{
+ "task_id": "32698376_fig5",
+ "image_size": [
+  780,
+  521
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "phase_xy",
+   "plot_bbox_px": [
+    64,
+    7,
+    415,
+    200
+   ],
+   "x_axis": {
+    "title": "% Sucrose stearate (w/w)",
+    "unit": "wt%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 69.5
+     },
+     {
+      "value": 10,
+      "px": 296
+     },
+     {
+      "value": 14,
+      "px": 386
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Channel diameter (nm)",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 2.2,
+      "px": 194.5
+     },
+     {
+      "value": 3.0,
+      "px": 97.5
+     },
+     {
+      "value": 3.6,
+      "px": 24.5
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": null,
+     "style": "Open blue squares with capped vertical blue error bars. The solid black line is a linear fit.",
+     "points": [
+      {
+       "x": 0,
+       "y": 2.3,
+       "y_err": 0.1,
+       "px": [
+        69.5,
+        182.5
+       ]
+      },
+      {
+       "x": 5,
+       "y": 2.8,
+       "y_err": 0.1,
+       "px": [
+        183,
+        122
+       ]
+      },
+      {
+       "x": 10,
+       "y": 3.0,
+       "y_err": 0.1,
+       "px": [
+        296,
+        97.5
+       ]
+      },
+      {
+       "x": 15,
+       "y": 3.6,
+       "y_err": 0.1,
+       "px": [
+        409.5,
+        24.5
+       ]
+      }
+     ],
+     "note": "The four markers represent different sucrose stearate contents within one series."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": null
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "B",
+   "why": "Plots enzymatic reaction rate versus channel diameter. Neither axis represents time."
+  },
+  {
+   "panel": "C",
+   "why": "Schematic of the proposed reaction mechanism for confined substrate."
+  },
+  {
+   "panel": "D",
+   "why": "Schematic of the proposed reaction mechanisms for confined enzyme."
+  }
+ ],
+ "flags": [
+  "The text extraction identifies panel B as a release test, but the plotted variables show a reaction-rate comparison."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "ijms-21-05116-g005.jpg",
+  "size": [
+   780,
+   521
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

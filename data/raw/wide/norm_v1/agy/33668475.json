@@ -1,0 +1,397 @@
+{
+ "study_id": "33668475",
+ "formulations": [
+  {
+   "label": "M1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl_oleate",
+     "class": "oil",
+     "wt_pct": 33.76,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Epikuron® 200",
+     "canonical": "lecithin",
+     "class": "phospholipid",
+     "wt_pct": 23.73,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 26.32,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 16.18,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 99.99,
+   "notes": "Blank W/O microemulsion (927 mg total batch in Table 3) designed as a low-viscosity in situ LLC-forming precursor that converts to a lamellar liquid crystal upon aqueous/tear dilution."
+  },
+  {
+   "label": "M2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl_oleate",
+     "class": "oil",
+     "wt_pct": 34.17,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Epikuron® 200",
+     "canonical": "lecithin",
+     "class": "phospholipid",
+     "wt_pct": 24.02,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 25.44,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Avastin® (aqueous vehicle)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 16.24,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": 0.14,
+     "raw": "150 µL Avastin® diluted to 8.33 mg/mL BVZ",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "BVZ-loaded W/O microemulsion precursor that transforms into a lamellar liquid crystal upon tear dilution. Assumed density 1.00 g/mL for 150 µL diluted Avastin® (8.33 mg/mL BVZ = 1.25 mg BVZ + 148.75 mg aqueous vehicle; total batch 916 mg). Unquantified buffer/stabilizer solutes in the Avastin® vehicle (trehalose dihydrate, monobasic/dibasic sodium phosphate, polysorbate 20) are included under water."
+  },
+  {
+   "label": "LC1",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl_oleate",
+     "class": "oil",
+     "wt_pct": 26.78,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Epikuron® 200",
+     "canonical": "lecithin",
+     "class": "phospholipid",
+     "wt_pct": 18.82,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 24.47,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.94,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.01,
+   "notes": "Blank preformed lamellar liquid crystal bulk mesophase (1169 mg total batch in Table 3)."
+  },
+  {
+   "label": "LC2",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl_oleate",
+     "class": "oil",
+     "wt_pct": 28.2,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Epikuron® 200",
+     "canonical": "lecithin",
+     "class": "phospholipid",
+     "wt_pct": 20.45,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 22.52,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Water + Avastin® (aqueous vehicle)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 28.72,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": 0.11,
+     "raw": "150 µL Avastin® diluted to 8.33 mg/mL BVZ",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed BVZ-loaded lamellar liquid crystal bulk mesophase. Assumed density 1.00 g/mL for 150 µL diluted Avastin® (8.33 mg/mL BVZ = 1.25 mg BVZ + 148.75 mg aqueous vehicle); combined with 170 mg water = 318.75 mg total aqueous phase in 1110 mg total batch. Unquantified Avastin® vehicle solutes are included under water."
+  },
+  {
+   "label": "PL1",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl_oleate",
+     "class": "oil",
+     "wt_pct": 1.36,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Labrasol®",
+     "canonical": "Labrasol",
+     "class": "surfactant",
+     "wt_pct": 2.4,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 21.22,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Pluronic® F-127 (from 20% w/w Pluronic® F-127 solution)",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 15.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Water (from 20% w/w Pluronic® F-127 solution)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 60.02,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank thermogelling O/W microemulsion dispersion (low-viscosity liquid at 18 °C, gels at 32 °C). Total batch 1249 mg in Table 3; 937 mg of 20% w/w Pluronic® F-127 aqueous/vehicle solution split into 187.4 mg F127 and 749.6 mg water."
+  },
+  {
+   "label": "PL2",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Ethyl oleate",
+     "canonical": "other:ethyl_oleate",
+     "class": "oil",
+     "wt_pct": 1.4,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Labrasol®",
+     "canonical": "Labrasol",
+     "class": "surfactant",
+     "wt_pct": 2.46,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 26.11,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Pluronic® F-127 (from 20% w/w Pluronic® F-127 solution)",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 12.69,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Aqueous phase (from 20% w/w Pluronic® F-127 solution + Avastin®)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 57.18,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": 0.16,
+     "raw": "80 µL Avastin® (2 mg BVZ; 1.6 mg/mL in O/W ME)",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Thermogelling O/W microemulsion dispersion with free BVZ in the external phase. From Table 3 and Section 2.4, 80 µL undiluted Avastin® (25 mg/mL; assumed density 1.00 g/mL = 80 mg) contains 2.0 mg BVZ and 78.0 mg aqueous vehicle; 773 mg of 20% w/w Pluronic® F-127 solution contributes 154.6 mg F127 and 618.4 mg water/vehicle (696.4 mg total aqueous phase in 1218 mg total batch). Unquantified Avastin® vehicle solutes are included under water."
+  },
+  {
+   "label": "PL2 BVZ–AOT (1:150)",
+   "state": "dispersion",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": 0.16,
+     "raw": "1.6 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 0.16,
+   "notes": "Thermogelling O/W microemulsion dispersion containing dried precipitated BVZ–AOT (1:150 reaction molar ratio; dioctyl sodium sulfosuccinate counter-ion) dissolved in the inner ethyl oleate oil phase. Section 2.6 states 1.6 mg/mL BVZ in O/W ME (0.16 wt% assuming density 1.00 g/mL), but exact masses of ethyl oleate, Labrasol®, polysorbate 80, Pluronic® F-127, water, and co-precipitated AOT are not tabulated in Table 3 (where PL2 includes 80 µL liquid Avastin®, omitted here in favor of solid precipitate; Table 2 also notes a 91.7% precipitation yield)."
+  },
+  {
+   "label": "PL2 BVZ–CEF (1:150)",
+   "state": "dispersion",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "bevacizumab",
+     "wt_pct": 0.16,
+     "raw": "1.6 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 0.16,
+   "notes": "Thermogelling O/W microemulsion dispersion containing dried precipitated BVZ–CEF (1:150 reaction molar ratio; cefuroxime counter-ion) dissolved in the inner ethyl oleate oil phase. Section 2.6 states 1.6 mg/mL BVZ in O/W ME (0.16 wt% assuming density 1.00 g/mL), but exact masses of ethyl oleate, Labrasol®, polysorbate 80, Pluronic® F-127, water, and co-precipitated cefuroxime are not tabulated in Table 3 (where PL2 includes 80 µL liquid Avastin®, omitted here in favor of solid precipitate; Table 2 also notes a 76.0% precipitation yield)."
+  },
+  {
+   "label": "Pluronic F127 gel",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Pluronic F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 20.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 80.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank thermoreversible polymer gel reference stated in text (Sections 2.6, 2.9, 3.5) as 20% w/w Pluronic® F127 in aqueous/vehicle solution; remaining 80% w/w filled as water."
+  },
+  {
+   "label": "Pluronic F127 + BVZ",
+   "state": "gel",
+   "complete": false,
+   "components": [],
+   "drugs": [],
+   "sum_wt_pct": 0.0,
+   "notes": "BVZ-loaded thermoreversible polymer gel reference prepared from 20% w/w Pluronic® F127 aqueous/vehicle solution and Avastin®. Exact wt% of F127, water, and bevacizumab cannot be determined because the article does not specify the BVZ concentration or volume of Avastin® added to the 20% w/w Pluronic® F127 solution."
+  },
+  {
+   "label": "Pluronic® F127 + BVZ",
+   "state": "gel",
+   "complete": false,
+   "components": [],
+   "drugs": [],
+   "sum_wt_pct": 0.0,
+   "notes": "Release-only label (Table 5) corresponding to the BVZ-loaded 20% w/w Pluronic® F127 aqueous/vehicle polymer gel reference (same formulation as 'Pluronic F127 + BVZ'). Exact wt% of F127, water, and bevacizumab cannot be determined because the article does not specify the BVZ concentration or volume of Avastin® incorporated."
+  }
+ ],
+ "doses": [
+  {
+   "test": "O/W microemulsion release at 32 °C",
+   "label": "PL2",
+   "dose_mg": 1.6,
+   "sample_amount": "1 mL ME",
+   "area_cm2": null,
+   "how": "1 mL ME x 1.6 mg/mL BVZ in O/W ME",
+   "evidence": "The final BVZ concentration in O/W ME was 1.6 mg/mL... test tubes were filled with 1 mL ME, gently covered with 1 mL of pH 7.2 phosphate buffer (0.1 M) as receiving phase and placed in an incubator at 32 °C ± 0.5 °C"
+  },
+  {
+   "test": "O/W microemulsion release at 32 °C",
+   "label": "PL2 BVZ–AOT (1:150)",
+   "dose_mg": 1.6,
+   "sample_amount": "1 mL ME",
+   "area_cm2": null,
+   "how": "1 mL ME x 1.6 mg/mL BVZ in O/W ME",
+   "evidence": "The final BVZ concentration in O/W ME was 1.6 mg/mL. BVZ was added in O/W ME free and as a hydrophobic ion pair... test tubes were filled with 1 mL ME"
+  },
+  {
+   "test": "O/W microemulsion release at 32 °C",
+   "label": "PL2 BVZ–CEF (1:150)",
+   "dose_mg": 1.6,
+   "sample_amount": "1 mL ME",
+   "area_cm2": null,
+   "how": "1 mL ME x 1.6 mg/mL BVZ in O/W ME",
+   "evidence": "The final BVZ concentration in O/W ME was 1.6 mg/mL. BVZ was added in O/W ME free and as a hydrophobic ion pair... test tubes were filled with 1 mL ME"
+  },
+  {
+   "test": "O/W microemulsion release at 18 °C",
+   "label": "PL2 BVZ–AOT (1:150)",
+   "dose_mg": 1.6,
+   "sample_amount": "1 mL ME",
+   "area_cm2": null,
+   "how": "1 mL ME x 1.6 mg/mL BVZ in O/W ME",
+   "evidence": "The final BVZ concentration in O/W ME was 1.6 mg/mL... test tubes were filled with 1 mL ME... The release of BVZ as an ion pair from O/W ME was also investigated at 18 °C ± 0.5 °C."
+  },
+  {
+   "test": "O/W microemulsion release at 18 °C",
+   "label": "PL2 BVZ–CEF (1:150)",
+   "dose_mg": 1.6,
+   "sample_amount": "1 mL ME",
+   "area_cm2": null,
+   "how": "1 mL ME x 1.6 mg/mL BVZ in O/W ME",
+   "evidence": "The final BVZ concentration in O/W ME was 1.6 mg/mL... test tubes were filled with 1 mL ME... The release of BVZ as an ion pair from O/W ME was also investigated at 18 °C ± 0.5 °C."
+  }
+ ],
+ "flags": [
+  "Avastin® commercial vehicle excipients (trehalose dihydrate, monobasic sodium phosphate, dibasic sodium phosphate, and polysorbate 20; Section 2.2) have no concentrations stated in the article; the non-drug portion of Avastin®/vehicle solutions was mapped to water (aqueous) assuming 1.00 g/mL density.",
+  "Section 2.6 states the 20% w/w Pluronic® F127 polymeric solution was prepared in 'vehicle', whereas Sections 2.9, 3.4, and Tables 3–4 describe it as a 20% w/w aqueous solution; in both cases the 80% w/w solvent portion maps to water.",
+  "In PL2 (Table 3), 80 µL of undiluted Avastin® (2.0 mg BVZ per Section 2.4, i.e., 25 mg/mL) in a 1218 mg batch gives 1.64 mg/g (~1.68 mg/mL), slightly above the rounded 1.6 mg/mL stated in Section 2.6.",
+  "For 'PL2 BVZ–AOT (1:150)' and 'PL2 BVZ–CEF (1:150)', Table 3 omits variant-specific excipient masses after replacing 80 µL liquid Avastin® with dried solid ion-pair precipitate, and Table 2 reports precipitation yields of 91.7% (BVZ–AOT 1:150) and 76.0% (BVZ–CEF 1:150); it is unstated whether precipitate quantities were scaled to keep 1.6 mg/mL BVZ (used for wt_pct and dose_mg per Section 2.6) or taken directly from a single 80 µL Avastin® precipitation (~1.83 mg and ~1.52 mg BVZ). Note also cefuroxime (CEF) is an active antibiotic used here as a hydrophobic counter-ion.",
+  "'Pluronic F127 + BVZ' (in FORMULATIONS) and 'Pluronic® F127 + BVZ' (in RELEASE_ONLY_LABELS / Table 5) refer to the same polymer gel control differing only by the ® symbol; neither its BVZ concentration nor its exact sample volume in 'Polymer reference release at 32 °C' is stated in the text."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

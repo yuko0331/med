@@ -1,0 +1,152 @@
+{
+ "pmid": "36795462",
+ "pmcid": "PMC9986874",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "dispersion",
+  "reason": "Fundamental self-assembly study of dilute Pluronic F127-stabilized micrometer-sized lipid dispersions as artificial organelle models; no bulk phase or drug"
+ },
+ "system": "Monoolein (MO) or synthetic thioester/amide MO isosteres dispersed in aqueous Pluronic F127 solution",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "mM (final lipid concentration in aqueous dispersion)",
+ "formulations": [
+  {
+   "label": "MO 1",
+   "comp": {
+    "MO": 10
+   },
+   "extra": {
+    "Pluronic F127": "15 μM in water"
+   },
+   "drug_loaded": false,
+   "note": "1-monoolein (ester); dry lipid film hydrated, vortexed and heated at 75 °C for 2 min",
+   "src": "Methods: General Preparation Protocol of Lipid Dispersions"
+  },
+  {
+   "label": "thioester 2",
+   "comp": {
+    "thioester 2": 10
+   },
+   "extra": {
+    "Pluronic F127": "15 μM in water"
+   },
+   "drug_loaded": false,
+   "note": "thioester isostere of MO; dry lipid film hydrated, vortexed and heated at 75 °C for 2 min",
+   "src": "Methods: General Preparation Protocol of Lipid Dispersions"
+  },
+  {
+   "label": "amide 3",
+   "comp": {
+    "amide 3": 10
+   },
+   "extra": {
+    "Pluronic F127": "15 μM in water"
+   },
+   "drug_loaded": false,
+   "note": "amide isostere of MO; dry lipid film hydrated, vortexed and heated at 75 °C for 2 min",
+   "src": "Methods: General Preparation Protocol of Lipid Dispersions"
+  },
+  {
+   "label": "MO 1 + Laurdan",
+   "comp": {
+    "MO": 10
+   },
+   "extra": {
+    "Pluronic F127": "15 μM in water",
+    "Laurdan": "0.05 mol %"
+   },
+   "drug_loaded": false,
+   "note": "contains 0.05 mol % Laurdan dye to probe membrane polarity",
+   "src": "Methods: Fluorescence Spectroscopy of Laurdan"
+  },
+  {
+   "label": "thioester 2 + Laurdan",
+   "comp": {
+    "thioester 2": 10
+   },
+   "extra": {
+    "Pluronic F127": "15 μM in water",
+    "Laurdan": "0.05 mol %"
+   },
+   "drug_loaded": false,
+   "note": "contains 0.05 mol % Laurdan dye to probe membrane polarity",
+   "src": "Methods: Fluorescence Spectroscopy of Laurdan"
+  },
+  {
+   "label": "amide 3 + Laurdan",
+   "comp": {
+    "amide 3": 10
+   },
+   "extra": {
+    "Pluronic F127": "15 μM in water",
+    "Laurdan": "0.05 mol %"
+   },
+   "drug_loaded": false,
+   "note": "contains 0.05 mol % Laurdan dye to probe membrane polarity",
+   "src": "Methods: Fluorescence Spectroscopy of Laurdan"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MO 1",
+   "state": "aqueous dispersion (10 mM lipid in 15 μM Pluronic F127)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS, cryo-EM, phase contrast microscopy",
+   "src": "Results and Discussion; Fig 1C,D; Fig 2A"
+  },
+  {
+   "label": "thioester 2",
+   "state": "aqueous dispersion (10 mM lipid in 15 μM Pluronic F127)",
+   "temp_raw": "room temperature / 25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "cryo-EM and phase contrast microscopy (SAXS inconclusive)",
+   "src": "Results and Discussion; Fig 1C,D; Fig 2B; Conclusion"
+  },
+  {
+   "label": "amide 3",
+   "state": "aqueous dispersion (10 mM lipid in 15 μM Pluronic F127)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS, cryo-EM, phase contrast microscopy",
+   "src": "Results and Discussion; Fig 1C,D; Fig 2C"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 2: SAXS intensity profiles at 25 °C for MO 1 (A), thioester 2 (B), and amide 3 (C)",
+  "Fig 3: Laurdan GP values at 10, 25, 37, and 50 °C for MO 1, thioester 2, and amide 3"
+ ],
+ "flags": [
+  "No drug or bulk phase; dilute micrometer-sized dispersions (10 mM lipid in 15 μM aqueous Pluronic F127) studied as model membranes",
+  "SAXS measured at 10, 25, 37, and 50 °C per Methods, but main text only reports 25 °C phases without numerical spacings",
+  "Thioester 2 SAXS at 25 °C was inconclusive (single peak plus broad distribution); H2 assigned from cryo-EM and light microscopy",
+  "Amide 3 light microscopy also showed sponge-like droplets alongside multilamellar vesicles, while cryo-EM and SAXS confirmed Lalpha",
+  "Dispersion instability: thioester 2 precipitated at 10–25 °C; amide 3 precipitated at 10–37 °C (tau 40 min at 25 °C), stable at 50 °C",
+  "FTIR in D2O (5–50 °C, concentration unstated in main text) indicated MO 1 stayed in one phase while amide 3 changed above 45 °C"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1+prompt_v1_phase_addendum.md"
+}

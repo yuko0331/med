@@ -1,0 +1,440 @@
+{
+ "pmid": "34748809",
+ "pmcid": null,
+ "doi": "10.1016/j.ijpharm.2021.121275",
+ "year": 2022,
+ "journal": "International Journal of Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "In situ forming injectable LLC depot precursor (GDO or SMO with SPC and NMP) for sustained subcutaneous naltrexone release"
+ },
+ "system": "Glycerol dioleate (GDO) or sorbitan monooleate (SMO) with soy phosphatidylcholine (SPC) and N-methyl-2-pyrrolidone (NMP)",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": "subcutaneous (rat, dorsal, 21G)"
+ },
+ "drugs": [
+  {
+   "name": "naltrexone",
+   "salt_form": "free base (converted from NTX-HCl)",
+   "loading_raw": "200 mg NTX in 200 mg NMP mixed into PC (500 mg) and GDO or SMO (500 mg)",
+   "src": "Section 2.2, Section 3.1"
+  }
+ ],
+ "comp_unit": "mg (excipients per batch; drug added in NMP)",
+ "formulations": [
+  {
+   "label": "LLC-GDO",
+   "comp": {
+    "SPC": 500,
+    "GDO": 500,
+    "NMP": 200
+   },
+   "extra": {
+    "NTX": "200 mg"
+   },
+   "drug_loaded": true,
+   "note": "Drug-loaded formulation (Group III in vivo); SPC written as PC in Section 2.2",
+   "src": "Section 2.2"
+  },
+  {
+   "label": "LLC-SMO",
+   "comp": {
+    "SPC": 500,
+    "SMO": 500,
+    "NMP": 200
+   },
+   "extra": {
+    "NTX": "200 mg"
+   },
+   "drug_loaded": true,
+   "note": "Drug-loaded formulation (Group V in vivo); SPC written as PC in Section 2.2",
+   "src": "Section 2.2"
+  },
+  {
+   "label": "LLC-GDO without NTX",
+   "comp": {
+    "SPC": 500,
+    "GDO": 500
+   },
+   "extra": {
+    "NMP": "amount in blank not explicitly stated (200 mg in drug-loaded)"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free formulation used for in vitro degradation, MTT assay, and Group IV histopathology",
+   "src": "Section 2.2, Section 2.4, Table 4"
+  },
+  {
+   "label": "LLC-SMO without NTX",
+   "comp": {
+    "SPC": 500,
+    "SMO": 500
+   },
+   "extra": {
+    "NMP": "amount in blank not explicitly stated (200 mg in drug-loaded)"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free formulation used for in vitro degradation, MTT assay, and Group VI histopathology",
+   "src": "Section 2.2, Section 2.4, Table 4"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LLC-GDO",
+   "state": "15 μL film immersed in double-distilled H2O for 10 min",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3, Section 3.1, Fig 3"
+  },
+  {
+   "label": "LLC-SMO",
+   "state": "15 μL film immersed in double-distilled H2O for 10 min",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3, Section 3.1, Fig 3"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "LLC-GDO",
+   "sample": "precursor",
+   "test": "injection_force",
+   "value": 15.34,
+   "sd": null,
+   "unit": "N",
+   "cond": "maximum syringe extrusion force (Fmax) at 20 mm/min (n=3)",
+   "src": "Table 1, Section 2.3"
+  },
+  {
+   "label": "LLC-GDO",
+   "sample": "precursor",
+   "test": "other",
+   "value": 10.53,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "yield point from syringe force-extension curve at 20 mm/min",
+   "src": "Table 1, Section 2.3"
+  },
+  {
+   "label": "LLC-GDO",
+   "sample": "precursor",
+   "test": "other",
+   "value": 74.8,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "mechanical elastic modulus from syringe force-extension curve at 20 mm/min",
+   "src": "Table 1, Section 2.3"
+  },
+  {
+   "label": "LLC-SMO",
+   "sample": "precursor",
+   "test": "injection_force",
+   "value": 13.17,
+   "sd": null,
+   "unit": "N",
+   "cond": "maximum syringe extrusion force (Fmax) at 20 mm/min (n=3)",
+   "src": "Table 1, Section 2.3"
+  },
+  {
+   "label": "LLC-SMO",
+   "sample": "precursor",
+   "test": "other",
+   "value": 10.06,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "yield point from syringe force-extension curve at 20 mm/min",
+   "src": "Table 1, Section 2.3"
+  },
+  {
+   "label": "LLC-SMO",
+   "sample": "precursor",
+   "test": "other",
+   "value": 77.2,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "mechanical elastic modulus from syringe force-extension curve at 20 mm/min",
+   "src": "Table 1, Section 2.3"
+  },
+  {
+   "label": "LLC-GDO",
+   "sample": "gel",
+   "test": "other",
+   "value": 31.48,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "yield point of gel formed from 100 μL precursor in 5 mL PBS (pH 7, 25 °C)",
+   "src": "Table 1, Section 2.3"
+  },
+  {
+   "label": "LLC-GDO",
+   "sample": "gel",
+   "test": "other",
+   "value": 102.3,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "mechanical elastic modulus of gel formed from 100 μL precursor in 5 mL PBS (pH 7, 25 °C)",
+   "src": "Table 1, Section 2.3"
+  },
+  {
+   "label": "LLC-SMO",
+   "sample": "gel",
+   "test": "other",
+   "value": 29.73,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "yield point of gel formed from 100 μL precursor in 5 mL PBS (pH 7, 25 °C)",
+   "src": "Table 1, Section 2.3"
+  },
+  {
+   "label": "LLC-SMO",
+   "sample": "gel",
+   "test": "other",
+   "value": 108.5,
+   "sd": null,
+   "unit": "MPa",
+   "cond": "mechanical elastic modulus of gel formed from 100 μL precursor in 5 mL PBS (pH 7, 25 °C)",
+   "src": "Table 1, Section 2.3"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "LLC-GDO",
+    "LLC-SMO"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 12,
+   "sample": "formulation containing 100 mg NTX injected via 20G needle",
+   "medium": "PBS containing Tween 80 (2% w/w)",
+   "medium_ph": 7.4,
+   "volume_ml": null,
+   "temp_c": 37,
+   "agitation": "shaking water bath at 100 RPM",
+   "replacement": "2 mL exchanged with fresh medium",
+   "duration_raw": "35 days",
+   "sampling_raw": "2, 4, 6, 8, 12, 18, 24, 32, 36 h; 2, 3, 4, 5, 7, 10, 14, 17, 21, 24, 28, 30, 32, 35 days",
+   "figure": "Fig 4A",
+   "points": [
+    {
+     "label": "LLC-GDO",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 8.33,
+     "pct_hi": null,
+     "sd": 0.88,
+     "src": "Table 2"
+    },
+    {
+     "label": "LLC-GDO",
+     "t_raw": 14,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 50.71,
+     "pct_hi": null,
+     "sd": 3.23,
+     "src": "Table 2"
+    },
+    {
+     "label": "LLC-SMO",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 5.58,
+     "pct_hi": null,
+     "sd": 0.27,
+     "src": "Table 2"
+    },
+    {
+     "label": "LLC-SMO",
+     "t_raw": 14,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 40.08,
+     "pct_hi": null,
+     "sd": 3.29,
+     "src": "Table 2"
+    }
+   ],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "LLC-SMO",
+   "is_control": false,
+   "species": "rat (Wistar, male, 260–300 g)",
+   "route": "subcutaneous",
+   "dose_raw": "100 mg/kg",
+   "sampling_raw": "2, 6, 8, 10, 12, 18, 24 h; 2, 3, 4, 5, 7, 10, 14, 16, 18, 21, 28, 35 days",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 27.59,
+     "sd": 2.48,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 36.0,
+     "sd": 1.48,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 827.58,
+     "sd": 23.46,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 561.31,
+     "sd": 21.69,
+     "unit": "h"
+    },
+    {
+     "name": "AUC 0-t",
+     "value": 13609.63,
+     "sd": 425.25,
+     "unit": "ng.h/mL"
+    },
+    {
+     "name": "AUC 0-∞",
+     "value": 23742.99,
+     "sd": 789.52,
+     "unit": "ng.h/mL"
+    }
+   ],
+   "note": "n=5 in Table 3 (6/group in Section 2.5); ~70% depot remaining (~30% erosion) at 35 days",
+   "src": "Table 3, Section 2.5, Section 3.3"
+  },
+  {
+   "label": "LLC-GDO",
+   "is_control": false,
+   "species": "rat (Wistar, male, 260–300 g)",
+   "route": "subcutaneous",
+   "dose_raw": "100 mg/kg",
+   "sampling_raw": "2, 6, 8, 10, 12, 18, 24 h; 2, 3, 4, 5, 7, 10, 14, 16, 18, 21, 28, 35 days",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 27.63,
+     "sd": 3.25,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 36.0,
+     "sd": 1.73,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 672.73,
+     "sd": 18.69,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 435.06,
+     "sd": 15.86,
+     "unit": "h"
+    },
+    {
+     "name": "AUC 0-t",
+     "value": 13218.28,
+     "sd": 301.84,
+     "unit": "ng.h/mL"
+    },
+    {
+     "name": "AUC 0-∞",
+     "value": 22622.61,
+     "sd": 825.69,
+     "unit": "ng.h/mL"
+    }
+   ],
+   "note": "n=5 in Table 3 (6/group in Section 2.5); ~60% depot remaining (~40% erosion) at 35 days",
+   "src": "Table 3, Section 2.5, Section 3.3"
+  },
+  {
+   "label": "Vivitrol®",
+   "is_control": true,
+   "species": "rat (Wistar, male, 260–300 g)",
+   "route": "intramuscular (gluteus maximus; Section 2.5)",
+   "dose_raw": "100 mg/kg",
+   "sampling_raw": "2, 6, 8, 10, 12, 18, 24 h; 2, 3, 4, 5, 7, 10, 14, 16, 18, 21, 28, 35 days",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 32.91,
+     "sd": 2.21,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 48.0,
+     "sd": 2.01,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 866.61,
+     "sd": 25.62,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 583.53,
+     "sd": 22.09,
+     "unit": "h"
+    },
+    {
+     "name": "AUC 0-t",
+     "value": 12790.633,
+     "sd": 356.84,
+     "unit": "ng.h/mL"
+    },
+    {
+     "name": "AUC 0-∞",
+     "value": 21145.39,
+     "sd": 748.59,
+     "unit": "ng.h/mL"
+    }
+   ],
+   "note": "Commercial PLGA microsphere control (34% w/w NTX); intramuscular in Section 2.5, called subcutaneous in Section 3.2",
+   "src": "Table 3, Section 2.5, Section 3.2"
+  }
+ ],
+ "digitize": [
+  "Fig 4A: cumulative in vitro NTX release curves of 3 formulations (LLC-GDO, LLC-SMO, Vivitrol®) over 35 days",
+  "Fig 4B: cumulative in vitro NMP release curves of 2 formulations (LLC-GDO, LLC-SMO) over 35 days",
+  "Fig 4C: in vitro weight-loss degradation curves of 3 formulations (LLC-GDO, LLC-SMO, Vivitrol®) over 35 days",
+  "Fig 6: rat serum NTX concentration-time profiles of 3 groups (LLC-SMO, LLC-GDO, Vivitrol®) over 35 days",
+  "Fig 7: log serum NTX concentration-time profiles of 3 groups (LLC-SMO, LLC-GDO, Vivitrol®) over 35 days"
+ ],
+ "flags": [
+  "Section 2.4 prints release medium volume as '75 μL PBS' while replacing 2 mL per sampling point (typo for 75 mL)",
+  "Section 3.1 text claims 24 h NTX burst of LLC-SMO/Vivitrol® exceeded LLC-GDO, contradicting Table 2 (8.33% vs 5.58% and 4.21%)",
+  "Section 2.2 mixes 200 mg NTX in 200 mg NMP at 60 °C, exceeding reported NTX solubility in NMP (100 ± 3.14 mg/mL)",
+  "In vitro release medium contains 2% w/w Tween 80 in PBS, potentially accelerating lipid solubilization or erosion",
+  "Vivitrol® PLGA microsphere control in vitro NTX release (Table 2): 4.21 ± 0.84% (24 h), 17.83 ± 2.09% (14 days)",
+  "NMP cosolvent release (Table 2): LLC-GDO 25.17 ± 2.16% at 24 h (100% in 10 d); LLC-SMO 17.51 ± 0.78% (100% in 24 d)",
+  "Table 1 elastic modulus (MPa) is mechanical from force-extension curves (no SD reported), not oscillatory G'; H2 phase identified by PLM only",
+  "Paper typos: Section 1 says rabbits (study used male Wistar rats); Fig 3 caption prints GMO for GDO; Fig 5 says L929 vs NIH 3T3"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

@@ -1,0 +1,250 @@
+{
+ "task_id": "5ER97CGU_fig5",
+ "image_size": [
+  1551,
+  751
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    510,
+    187,
+    926,
+    632
+   ],
+   "x_axis": {
+    "title": "Time (Days)",
+    "unit": "d",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 510
+     },
+     {
+      "value": 3,
+      "px": 594
+     },
+     {
+      "value": 6,
+      "px": 677
+     },
+     {
+      "value": 9,
+      "px": 760
+     },
+     {
+      "value": 12,
+      "px": 843
+     },
+     {
+      "value": 15,
+      "px": 926
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative drug release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 632
+     },
+     {
+      "value": 25,
+      "px": 521
+     },
+     {
+      "value": 50,
+      "px": 409
+     },
+     {
+      "value": 75,
+      "px": 298
+     },
+     {
+      "value": 100,
+      "px": 187
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "#101",
+     "label": "Depot #101",
+     "style": "Filled green circles with black outlines, joined by a solid green line.",
+     "points": [
+      {
+       "x": 0,
+       "y": 3.8,
+       "y_err": null,
+       "px": [
+        510,
+        615
+       ]
+      },
+      {
+       "x": 1,
+       "y": 23.4,
+       "y_err": null,
+       "px": [
+        538,
+        528
+       ]
+      },
+      {
+       "x": 3,
+       "y": 31.7,
+       "y_err": null,
+       "px": [
+        594,
+        491
+       ]
+      },
+      {
+       "x": 7,
+       "y": 43.6,
+       "y_err": null,
+       "px": [
+        704,
+        438
+       ]
+      },
+      {
+       "x": 9,
+       "y": 73.0,
+       "y_err": 3.7,
+       "px": [
+        760,
+        307
+       ]
+      },
+      {
+       "x": 14,
+       "y": 95.7,
+       "y_err": 20.9,
+       "px": [
+        898,
+        206
+       ]
+      }
+     ],
+     "note": "The fifth marker aligns with the day 9 tick. At day 14 the upper error bar is clipped at 100%, so y_err is measured from the marker to the lower cap."
+    },
+    {
+     "legend": "#102",
+     "label": "Depot #102",
+     "style": "Filled red upward-pointing triangles with black outlines, joined by a solid red line.",
+     "points": [
+      {
+       "x": 0,
+       "y": 23.8,
+       "y_err": null,
+       "px": [
+        510,
+        526
+       ]
+      },
+      {
+       "x": 1,
+       "y": 61.1,
+       "y_err": 4.1,
+       "px": [
+        538,
+        360
+       ]
+      },
+      {
+       "x": 3,
+       "y": 84.7,
+       "y_err": null,
+       "px": [
+        594,
+        255
+       ]
+      },
+      {
+       "x": 7,
+       "y": 91.2,
+       "y_err": 4.0,
+       "px": [
+        704,
+        226
+       ]
+      }
+     ],
+     "note": "The black trace partly covers the day 0 triangle. The orange 72-hour guide crosses the day 3 triangle. No separate error-bar caps are distinguishable at either point."
+    },
+    {
+     "legend": "#103",
+     "label": "Depot #103",
+     "style": "Filled black diamonds joined by a solid black line.",
+     "points": [
+      {
+       "x": 0,
+       "y": 21.1,
+       "y_err": 4.4,
+       "px": [
+        510,
+        538
+       ]
+      },
+      {
+       "x": 1,
+       "y": 87.0,
+       "y_err": 8.1,
+       "px": [
+        538,
+        245
+       ]
+      },
+      {
+       "x": 3,
+       "y": 91.2,
+       "y_err": 1.9,
+       "px": [
+        594,
+        226
+       ]
+      }
+     ],
+     "note": "The day 0 error bar overlaps the y-axis and the red triangle. Its half-length is estimated from the lower cap. The orange guide partly covers the day 3 diamond and error bar."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Marker centers are readable. Uncertainty is greatest for error bars that overlap the y-axis or the 72-hour guide."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "B",
+   "why": "Scattering intensity versus scattering vector q, with an inset showing peak positions."
+  }
+ ],
+ "flags": [
+  "The supplied sampling schedule lists day 10, but the plotted Depot #101 marker aligns with day 9. The digitized time follows the figure."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "5ER97CGU_fig5.png",
+  "size": [
+   1551,
+   751
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

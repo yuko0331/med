@@ -1,0 +1,847 @@
+{
+ "pmid": "40838067",
+ "pmcid": null,
+ "doi": "10.3389/fddev.2023.1270584",
+ "year": 2023,
+ "journal": "Frontiers in Drug Delivery",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable lipid precursors formed bulk non-lamellar liquid crystalline depots on contact with PBS and sustained leuprolide acetate release.",
+  "src": "Sections 2.3, 2.5, 3.2 and 3.3"
+ },
+ "system": "SPC, DOPG sodium salt, and sorbitan trioleate (Span 85), with ethanol used to dissolve SPC",
+ "route": {
+  "intended": "subcutaneous depot injection",
+  "in_vivo": "subcutaneous, dorsal region, 23G needle",
+  "src": "Abstract and Section 2.8"
+ },
+ "drugs": [
+  {
+   "name": "leuprolide",
+   "salt_form": "acetate",
+   "loading_raw": "3.75 mg per 100 µL of lipid solution",
+   "src": "Abstract and Section 2.3"
+  }
+ ],
+ "comp_unit": "% of SPC/DOPG/Span 85 mixture by weight, excluding ethanol and LA",
+ "formulations": [
+  {
+   "label": "F85:5:10",
+   "comp": {
+    "SPC": 85,
+    "DOPG": 5,
+    "Span 85": 10
+   },
+   "extra": {
+    "ethanol": "50 μL for 85 mg SPC, 5 mg DOPG and 10 mg Span 85",
+    "LA": "3.75 mg per 100 µL of lipid solution"
+   },
+   "drug_loaded": true,
+   "note": "Explicitly illustrated preparation.",
+   "src": "Table 1 and Section 2.3"
+  },
+  {
+   "label": "F70:5:25",
+   "comp": {
+    "SPC": 70,
+    "DOPG": 5,
+    "Span 85": 25
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC",
+    "LA": "3.75 mg per 100 µL of lipid solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 and Section 2.3"
+  },
+  {
+   "label": "F55:5:40",
+   "comp": {
+    "SPC": 55,
+    "DOPG": 5,
+    "Span 85": 40
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC",
+    "LA": "3.75 mg per 100 µL of lipid solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 and Section 2.3"
+  },
+  {
+   "label": "F75:15:10",
+   "comp": {
+    "SPC": 75,
+    "DOPG": 15,
+    "Span 85": 10
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC",
+    "LA": "3.75 mg per 100 µL of lipid solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 and Section 2.3"
+  },
+  {
+   "label": "F60:15:25",
+   "comp": {
+    "SPC": 60,
+    "DOPG": 15,
+    "Span 85": 25
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC",
+    "LA": "3.75 mg per 100 µL of lipid solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 and Section 2.3"
+  },
+  {
+   "label": "F45:15:40",
+   "comp": {
+    "SPC": 45,
+    "DOPG": 15,
+    "Span 85": 40
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC",
+    "LA": "3.75 mg per 100 µL of lipid solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 and Section 2.3"
+  },
+  {
+   "label": "F65:25:10",
+   "comp": {
+    "SPC": 65,
+    "DOPG": 25,
+    "Span 85": 10
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC",
+    "LA": "3.75 mg per 100 µL of lipid solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 and Section 2.3"
+  },
+  {
+   "label": "F50:25:25",
+   "comp": {
+    "SPC": 50,
+    "DOPG": 25,
+    "Span 85": 25
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC",
+    "LA": "3.75 mg per 100 µL of lipid solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 and Section 2.3"
+  },
+  {
+   "label": "F35:25:40",
+   "comp": {
+    "SPC": 35,
+    "DOPG": 25,
+    "Span 85": 40
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC",
+    "LA": "3.75 mg per 100 µL of lipid solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 and Section 2.3"
+  },
+  {
+   "label": "F25:25:50",
+   "comp": {
+    "SPC": 25,
+    "DOPG": 25,
+    "Span 85": 50
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC",
+    "LA": "3.75 mg per 100 µL of lipid solution"
+   },
+   "drug_loaded": true,
+   "note": "No birefringence after PBS contact.",
+   "src": "Table 1 and Sections 2.3 and 3.1"
+  },
+  {
+   "label": "F12.5:25:62.5",
+   "comp": {
+    "SPC": 12.5,
+    "DOPG": 25,
+    "Span 85": 62.5
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC",
+    "LA": "3.75 mg per 100 µL of lipid solution"
+   },
+   "drug_loaded": true,
+   "note": "No birefringence after PBS contact.",
+   "src": "Table 1 and Sections 2.3 and 3.1"
+  },
+  {
+   "label": "F55:35:10",
+   "comp": {
+    "SPC": 55,
+    "DOPG": 35,
+    "Span 85": 10
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC",
+    "LA": "3.75 mg per 100 µL of lipid solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 and Section 2.3"
+  },
+  {
+   "label": "F25:50:25",
+   "comp": {
+    "SPC": 25,
+    "DOPG": 50,
+    "Span 85": 25
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC",
+    "LA": "3.75 mg per 100 µL of lipid solution"
+   },
+   "drug_loaded": true,
+   "note": "High viscosity made passage through a 23 G needle difficult.",
+   "src": "Table 1 and Sections 2.3 and 3.1"
+  },
+  {
+   "label": "F12.5:75:12.5",
+   "comp": {
+    "SPC": 12.5,
+    "DOPG": 75,
+    "Span 85": 12.5
+   },
+   "extra": {
+    "ethanol": "50 µL to dissolve SPC",
+    "LA": "3.75 mg per 100 µL of lipid solution"
+   },
+   "drug_loaded": true,
+   "note": "High viscosity made passage through a 23 G needle difficult.",
+   "src": "Table 1 and Sections 2.3 and 3.1"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F85:5:10",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F70:5:25",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F55:5:40",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F75:15:10",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F60:15:25",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F45:15:40",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F65:25:10",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F50:25:25",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F35:25:40",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F25:25:50",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F12.5:25:62.5",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F55:35:10",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F25:50:25",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F12.5:75:12.5",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F25:25:50",
+   "state": "10 µL formulation, equal volume PBS, pH 7.4, observed at 5 min",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F12.5:25:62.5",
+   "state": "10 µL formulation, equal volume PBS, pH 7.4, observed at 5 min",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Sections 2.4 and 3.1"
+  },
+  {
+   "label": "F85:5:10",
+   "state": "4 h in 3 mL of PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": 2.75,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2 and Section 2.5"
+  },
+  {
+   "label": "F70:5:25",
+   "state": "4 h in 3 mL of PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 4.12,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2 and Section 2.5"
+  },
+  {
+   "label": "F55:5:40",
+   "state": "4 h in 3 mL of PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 4.63,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2 and Section 2.5"
+  },
+  {
+   "label": "F75:15:10",
+   "state": "4 h in 3 mL of PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 3.02,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2 and Section 2.5"
+  },
+  {
+   "label": "F60:15:25",
+   "state": "4 h in 3 mL of PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Fd3m",
+   "spacing_value": 3.51,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2 and Section 2.5"
+  },
+  {
+   "label": "F45:15:40",
+   "state": "4 h in 3 mL of PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Fd3m",
+   "spacing_value": 3.87,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2 and Section 2.5"
+  },
+  {
+   "label": "F65:25:10",
+   "state": "4 h in 3 mL of PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Fd3m",
+   "spacing_value": 2.61,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2 and Section 2.5"
+  },
+  {
+   "label": "F50:25:25",
+   "state": "4 h in 3 mL of PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Fd3m",
+   "spacing_value": 3.23,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2 and Section 2.5"
+  },
+  {
+   "label": "F35:25:40",
+   "state": "4 h in 3 mL of PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Fd3m",
+   "spacing_value": 2.78,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2 and Section 2.5"
+  },
+  {
+   "label": "F55:35:10",
+   "state": "4 h in 3 mL of PBS",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Fd3m",
+   "spacing_value": 1.29,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2 and Section 2.5"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "F65:25:10",
+   "sample": "precursor",
+   "test": "injection_force",
+   "value": 7.38,
+   "sd": null,
+   "unit": "N",
+   "cond": "Mean maximum force at plateau, 1 mL syringe, 23G needle, 1 mm/s, 10 kg load cell, n = 3.",
+   "src": "Sections 2.7 and 3.5, Fig 5 caption"
+  },
+  {
+   "label": "F55:35:10",
+   "sample": "precursor",
+   "test": "injection_force",
+   "value": 7.37,
+   "sd": null,
+   "unit": "N",
+   "cond": "Mean maximum force at plateau, 1 mL syringe, 23G needle, 1 mm/s, 10 kg load cell, n = 3.",
+   "src": "Sections 2.7 and 3.5, Fig 5 caption"
+  },
+  {
+   "label": "F55:5:40",
+   "sample": "precursor",
+   "test": "injection_force",
+   "value": 7.07,
+   "sd": null,
+   "unit": "N",
+   "cond": "Mean maximum force at plateau, 1 mL syringe, 23G needle, 1 mm/s, 10 kg load cell, n = 3.",
+   "src": "Sections 2.7 and 3.5, Fig 5 caption"
+  },
+  {
+   "label": "F25:50:25",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Difficult to pass",
+   "sd": null,
+   "unit": null,
+   "cond": "23 G needle, qualitative high-viscosity observation",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "F12.5:75:12.5",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Difficult to pass",
+   "sd": null,
+   "unit": null,
+   "cond": "23 G needle, qualitative high-viscosity observation",
+   "src": "Section 3.1"
+  }
+ ],
+ "release": [
+  {
+   "test": "Cumulative percentage of loaded LA released",
+   "labels": [
+    "F85:5:10",
+    "F75:15:10",
+    "F65:25:10",
+    "F55:35:10",
+    "F55:5:40",
+    "F45:15:40",
+    "F35:25:40",
+    "F70:5:25",
+    "F60:15:25",
+    "F50:25:25"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "100 μL formulation in Pur-A-Lyzer Mini dialysis tubing, molecular cut-off 12,000",
+   "medium": "PBS",
+   "medium_ph": null,
+   "volume_ml": 20,
+   "temp_c": 37,
+   "agitation": "Receiver stirred with a stir bar throughout and mixed by pipet for 10 s before each sampling.",
+   "replacement": "500 µL sampled and the same amount of fresh PBS added.",
+   "duration_raw": "7 days",
+   "sampling_raw": "Periodically",
+   "figure": "Fig 3A–C",
+   "points": [
+    {
+     "label": "F85:5:10",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "<",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3, more than 50% remained"
+    },
+    {
+     "label": "F75:15:10",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "<",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3, more than 50% remained"
+    },
+    {
+     "label": "F65:25:10",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "<",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3, more than 50% remained"
+    },
+    {
+     "label": "F55:35:10",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "<",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3, more than 50% remained"
+    },
+    {
+     "label": "F55:5:40",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 44,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3 text discussing Fig 3B"
+    },
+    {
+     "label": "F45:15:40",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 33,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3 text discussing Fig 3B"
+    },
+    {
+     "label": "F35:25:40",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 23,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3 text discussing Fig 3B"
+    },
+    {
+     "label": "F70:5:25",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "<",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3, more than 50% remained"
+    },
+    {
+     "label": "F60:15:25",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "<",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3, more than 50% remained"
+    },
+    {
+     "label": "F50:25:25",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "<",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3, more than 50% remained"
+    }
+   ],
+   "kinetics": [],
+   "src": "Sections 2.6 and 3.3, Fig 3 caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "LA solution",
+   "is_control": true,
+   "species": "male Wistar rat",
+   "route": "subcutaneous",
+   "dose_raw": null,
+   "sampling_raw": "100 μL blood periodically until 28 days after injection",
+   "metrics": [
+    {
+     "name": "AUC21days",
+     "value": 0.61,
+     "sd": 0.08,
+     "unit": "μg・h/mL",
+     "src": "Section 3.4"
+    },
+    {
+     "name": "Plasma LA at detection limit at 8 h",
+     "value": 1,
+     "sd": null,
+     "unit": "ng/mL",
+     "src": "Section 3.4"
+    }
+   ],
+   "note": "37.5 mg/mL LA in saline containing 5% dimethyl sulfoxide.",
+   "src": "Sections 2.2, 2.8 and 3.4"
+  },
+  {
+   "label": "F65:25:10",
+   "is_control": false,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, dorsal region, 23G needle",
+   "dose_raw": "18.75 mg/kg",
+   "sampling_raw": "100 μL blood periodically until 28 days after injection",
+   "metrics": [
+    {
+     "name": "AUC21days",
+     "value": 1.47,
+     "sd": 0.44,
+     "unit": "μg•h/mL",
+     "src": "Section 3.4"
+    }
+   ],
+   "note": "Plasma LA sustained over 21 days. Depot visible at 7 days and no longer clearly visible at 28 days.",
+   "src": "Sections 2.2, 2.8, 3.4 and 4, Fig 6C,E caption"
+  },
+  {
+   "label": "F55:35:10",
+   "is_control": false,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, dorsal region, 23G needle",
+   "dose_raw": "18.75 mg/kg",
+   "sampling_raw": "100 μL blood periodically until 28 days after injection",
+   "metrics": [
+    {
+     "name": "AUC21days",
+     "value": 2.2,
+     "sd": 0.42,
+     "unit": "μg•h/mL",
+     "src": "Section 3.4"
+    }
+   ],
+   "note": "Plasma LA sustained over 21 days. Depot visible at 7 days and no longer clearly visible at 28 days.",
+   "src": "Sections 2.2, 2.8, 3.4 and 4, Fig 6B,D caption"
+  },
+  {
+   "label": "F55:5:40",
+   "is_control": false,
+   "species": "male Wistar rat",
+   "route": "subcutaneous, dorsal region, 23G needle",
+   "dose_raw": "18.75 mg/kg",
+   "sampling_raw": "100 μL blood periodically until 28 days after injection",
+   "metrics": [
+    {
+     "name": "AUC21days",
+     "value": 0.84,
+     "sd": 0.12,
+     "unit": "μg•h/mL",
+     "src": "Section 3.4"
+    }
+   ],
+   "note": "No retained depot observed at 7 days. Plasma LA detection duration differs between Results and Discussion.",
+   "src": "Sections 2.2, 2.8, 3.4 and 4, Fig 6A caption"
+  }
+ ],
+ "digitize": [
+  "Fig 3A caption: 4 LA release curves over 7 days at 10% Span 85, mean ± S.D. (n = 3).",
+  "Fig 3B caption: 3 LA release curves over 7 days at 40% Span 85, mean ± S.D. (n = 3).",
+  "Fig 3C caption: 3 LA release curves over 7 days at 25% Span 85, mean ± S.D. (n = 3).",
+  "Fig 4 caption: 4 plasma LA concentration–time curves over 21 days, including LA solution, mean ± S.E. (n = 3–5)."
+ ],
+ "flags": [
+  "Table 1 and Section 2.3: weight basis inferred from weighed components in the preparation example. Only F85:5:10 has explicit batch masses.",
+  "Section 3.1: screening text says more than 50%, but includes F25:25:50 for Span 85 and F25:50:25 for DOPG at exactly 50%.",
+  "Section 3.1: all formulations yielding polarization images were described as injectable.",
+  "Section 3.2 repeats the H2 spacing ratio for the remaining formulations. Phase assignments and interplanar spacings follow Table 2.",
+  "Section 2.6: molecular cut-off printed as 12,000 without a unit. Water bath temperature was 37°C ± 0.02°C.",
+  "Sections 2.4 and 2.6: PBS pH 7.4 is explicit for microscopy. Release-medium pH is unspecified.",
+  "Sections 3.3 and 3.4 disagree on the relative 7-day release of F65:25:10 and F55:35:10.",
+  "Section 4 cites 29G, less than 10 N overall, and around 7 N for F55:35:10 and F65:25:10. Section 2.7 and Fig 5 specify 23G.",
+  "Section 3.5: water was the injection-force control. Its numerical force was not stated.",
+  "Section 2.8 gives 18.75 mg/kg for the prepared formulation without separately specifying the LA solution dose.",
+  "Sections 3.4 and 4: F55:5:40 had detectable LA until 24 h in Results, but reached the detection limit within 8 h in Discussion.",
+  "Sections 2.10 and 3.4: AUC uncertainty recorded as SD under the general methods. Fig 4 specifies SE for plasma concentration points."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

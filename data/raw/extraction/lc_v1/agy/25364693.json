@@ -1,0 +1,339 @@
+{
+ "pmid": "25364693",
+ "pmcid": "PMC4215478",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Preformed monoolein-water cubic liquid crystalline bulk gels as biodegradable implants for chronic osteomyelitis"
+ },
+ "system": "Glycerol monooleate (GMO, Rylo MG PHARMA 20) and deionized water",
+ "route": {
+  "intended": "local bone implant (chronic osteomyelitis)",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "ciprofloxacin",
+   "salt_form": "hydrochloride",
+   "loading_raw": "5% w/w (Gel 1); 75.0 mg in 1500.0 mg (Gel 1) or 750.0 mg (Gel 2) gel",
+   "src": "Conclusion; Methods: Assay of the ciprofloxacin and gentamicin contents of gels"
+  },
+  {
+   "name": "gentamicin",
+   "salt_form": "sulfate",
+   "loading_raw": "75.0 mg in 1500.0 mg (Gel 3) or 750.0 mg (Gel 4) gel",
+   "src": "Methods: Assay of the ciprofloxacin and gentamicin contents of gels"
+  }
+ ],
+ "comp_unit": "% w/w",
+ "formulations": [
+  {
+   "label": "REF",
+   "comp": {},
+   "extra": {
+    "GMO": "not in text (Table 1 body missing)",
+    "water": "not in text (Table 1 body missing)"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free reference (Blanc) gel; Table 1 rows missing in source XML",
+   "src": "Methods: Formulation of the gels; Table 1 caption; Fig 3 caption"
+  },
+  {
+   "label": "Gel 1",
+   "comp": {
+    "ciprofloxacin hydrochloride": 5,
+    "GMO": 80,
+    "water": 15
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Ciprofloxacin HCl dispersed as crystalline rod-shaped particles in gel",
+   "src": "Abstract; Conclusion; Methods: Assay"
+  },
+  {
+   "label": "Gel 2",
+   "comp": {
+    "water": 15
+   },
+   "extra": {
+    "ciprofloxacin hydrochloride": "75.0 mg per 750.0 mg gel",
+    "GMO": "not in text (Table 1 body missing)"
+   },
+   "drug_loaded": true,
+   "note": "Table 1 rows missing in source XML; drug dispersed in gel",
+   "src": "Methods: Assay; Discussion: Water content"
+  },
+  {
+   "label": "Gel 3",
+   "comp": {
+    "water": 15
+   },
+   "extra": {
+    "gentamicin sulfate": "75.0 mg per 1500.0 mg gel",
+    "GMO": "not in text (Table 1 body missing)"
+   },
+   "drug_loaded": true,
+   "note": "Table 1 rows missing in source XML; drug dissolved in gel",
+   "src": "Methods: Assay; Discussion: Water content"
+  },
+  {
+   "label": "Gel 4",
+   "comp": {
+    "water": 15
+   },
+   "extra": {
+    "gentamicin sulfate": "75.0 mg per 750.0 mg gel",
+    "GMO": "not in text (Table 1 body missing)"
+   },
+   "drug_loaded": true,
+   "note": "Table 1 rows missing in source XML; drug dissolved in gel",
+   "src": "Methods: Assay; Discussion: Water content"
+  }
+ ],
+ "phase": [
+  {
+   "label": "REF",
+   "state": "as-prepared gel (residual water <13% w/w by Karl-Fischer)",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, XRD",
+   "src": "Discussion: Microscopic observation, X-ray diffraction; Figs 2-3"
+  },
+  {
+   "label": "Gel 1",
+   "state": "as-prepared gel (15% w/w theoretical water; <13% w/w by Karl-Fischer)",
+   "temp_raw": "25°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, XRD",
+   "src": "Discussion: Microscopic observation, X-ray diffraction; Figs 2-3"
+  },
+  {
+   "label": "Gel 2",
+   "state": "as-prepared gel (15% w/w theoretical water; <13% w/w by Karl-Fischer)",
+   "temp_raw": "25°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, XRD",
+   "src": "Discussion: Microscopic observation, X-ray diffraction; Figs 2-3"
+  },
+  {
+   "label": "Gel 3",
+   "state": "as-prepared gel (15% w/w theoretical water; <13% w/w by Karl-Fischer)",
+   "temp_raw": "25°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, XRD",
+   "src": "Discussion: Microscopic observation, X-ray diffraction; Figs 2-3"
+  },
+  {
+   "label": "Gel 4",
+   "state": "as-prepared gel (15% w/w theoretical water; <13% w/w by Karl-Fischer)",
+   "temp_raw": "25°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, XRD",
+   "src": "Discussion: Microscopic observation, X-ray diffraction; Figs 2-3"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "Gel 1",
+   "sample": "gel",
+   "test": "other",
+   "value": "non-Newtonian, pseudoplastic",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "37.0 ± 0.1°C, Brookfield LVDV-II+ viscometer, SC-25/SC4-25 spindle, 2-200 rpm",
+   "src": "Methods: Rheological studies; Discussion: Rheological studies; Fig 5"
+  },
+  {
+   "label": "Gel 2",
+   "sample": "gel",
+   "test": "other",
+   "value": "non-Newtonian, pseudoplastic",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "37.0 ± 0.1°C, Brookfield LVDV-II+ viscometer, SC-25/SC4-25 spindle, 2-200 rpm",
+   "src": "Methods: Rheological studies; Discussion: Rheological studies; Fig 5"
+  },
+  {
+   "label": "Gel 3",
+   "sample": "gel",
+   "test": "other",
+   "value": "non-Newtonian, pseudoplastic",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "37.0 ± 0.1°C, Brookfield LVDV-II+ viscometer, SC-25/SC4-25 spindle, 2-200 rpm",
+   "src": "Methods: Rheological studies; Discussion: Rheological studies; Fig 5"
+  },
+  {
+   "label": "Gel 4",
+   "sample": "gel",
+   "test": "other",
+   "value": "non-Newtonian, pseudoplastic",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "37.0 ± 0.1°C, Brookfield LVDV-II+ viscometer, SC-25/SC4-25 spindle, 2-200 rpm",
+   "src": "Methods: Rheological studies; Discussion: Rheological studies; Fig 5"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1_ciprofloxacin",
+   "labels": [
+    "Gel 1",
+    "Gel 2"
+   ],
+   "apparatus": "USP_paddle",
+   "mwco_kda": null,
+   "sample": "about 1.5 [g] gel (about 75.0 or 150.0 mg drug) in Distek topical dissolution cell",
+   "medium": "pH 7.0 buffer phosphate (50 mM) with 0.05% w/v polysorbate 20 and 0.02% w/v sodium azide",
+   "medium_ph": 7.0,
+   "volume_ml": 1000.0,
+   "temp_c": 37.0,
+   "agitation": "60 rpm",
+   "replacement": "150 ml withdrawn and replaced immediately with fresh medium at 37°C",
+   "duration_raw": "480 hours",
+   "sampling_raw": "3, 6, 24, 48, 96, 168, 240, 336, 384, and 480 hours",
+   "figure": "Fig 6",
+   "points": [
+    {
+     "label": "Gel 1",
+     "t_raw": 16,
+     "t_unit": "day",
+     "op": "≈",
+     "pct": 85,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Abstract; Conclusion"
+    },
+    {
+     "label": "Gel 1",
+     "t_raw": 480,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 80,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results text"
+    },
+    {
+     "label": "Gel 2",
+     "t_raw": 480,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 80,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results text"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "Gel 1",
+     "model": "Fickian diffusion (matrix-type) with partial gel erosion",
+     "params": "not reported",
+     "src": "Discussion: In vitro drug release"
+    },
+    {
+     "label": "Gel 2",
+     "model": "Fickian diffusion (matrix-type) with partial gel erosion",
+     "params": "not reported",
+     "src": "Discussion: In vitro drug release"
+    }
+   ]
+  },
+  {
+   "test": "R2_gentamicin",
+   "labels": [
+    "Gel 3",
+    "Gel 4"
+   ],
+   "apparatus": "USP_paddle",
+   "mwco_kda": null,
+   "sample": "about 1.5 [g] gel (about 75.0 or 150.0 mg drug) in Distek topical dissolution cell",
+   "medium": "pH 7.0 buffer phosphate (50 mM) with 0.05% w/v polysorbate 20 and 0.02% w/v sodium azide",
+   "medium_ph": 7.0,
+   "volume_ml": 500.0,
+   "temp_c": 37.0,
+   "agitation": "60 rpm",
+   "replacement": "15 ml withdrawn and replaced immediately with fresh medium at 37°C",
+   "duration_raw": "480 hours",
+   "sampling_raw": "3, 6, 24, 48, 96, 168, 240, 336, 384, and 480 hours",
+   "figure": "Fig 6",
+   "points": [
+    {
+     "label": "Gel 3",
+     "t_raw": 480,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results text"
+    },
+    {
+     "label": "Gel 4",
+     "t_raw": 480,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results text"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "Gel 3",
+     "model": "Fickian diffusion (matrix-type)",
+     "params": "not reported",
+     "src": "Discussion: In vitro drug release"
+    },
+    {
+     "label": "Gel 4",
+     "model": "Fickian diffusion (matrix-type)",
+     "params": "not reported",
+     "src": "Discussion: In vitro drug release"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 5: rheograms (viscosity vs shear rate at 37°C) of 5 formulations (Gel 1, Gel 2, Gel 3, Gel 4, REF)",
+  "Fig 6: dissolution profiles of 4 formulations (Gel 1, Gel 2, Gel 3, Gel 4) over 480 h"
+ ],
+ "flags": [
+  "Table 1 (compositions) and Table 2 (physicochemical/viscosity values) lack table rows in converted JATS XML",
+  "Only Gel 1 full % w/w (5:80:15) is in text; Gels 2-4 loadings given as mg drug per mg gel in Assay",
+  "Authors assign cubic phase from PLM isotropy and high viscosity without SAXS space-group indexing; recorded as isotropic (PLM)",
+  "Gel 1 release reported as ~85% after 16 days (Abstract/Conclusion) vs ~80% after 480 h for Gels 1-2 (Results)",
+  "Methods prints sample mass as 'about 1.5 weighed gels' (unit 'g' omitted; matches 1500.0 mg gel in Assay)",
+  "Release medium contains 0.05% w/v polysorbate 20 and 0.02% w/v sodium azide",
+  "Ethanol 96% (denatured with isopropanol) listed in Materials, likely evaporated during 50°C low-pressure preparation"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

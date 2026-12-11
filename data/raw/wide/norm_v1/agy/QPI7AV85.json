@@ -1,0 +1,238 @@
+{
+ "study_id": "QPI7AV85",
+ "formulations": [
+  {
+   "label": "GMO6_EtOH4_BUP2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 58.8,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 39.2,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine hydrochloride",
+     "wt_pct": 2.0,
+     "raw": "2% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "In situ forming precursor before water contact. Vehicle is GMO (DIMODAN MO/D, 98 wt% monoglycerides):ethanol at 6:4 w/w (60%/40% of vehicle), scaled by 0.98 for 2% w/w bupivacaine hydrochloride (BUP) in the precursor."
+  },
+  {
+   "label": "GMO7_EtOH3_BUP2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 68.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 29.4,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine hydrochloride",
+     "wt_pct": 2.0,
+     "raw": "2% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "In situ forming precursor before water contact. Vehicle is GMO (DIMODAN MO/D):ethanol at 7:3 w/w (70%/30% of vehicle), scaled by 0.98 for 2% w/w bupivacaine hydrochloride (BUP) in the precursor."
+  },
+  {
+   "label": "GMO8_EtOH2_BUP2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 78.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 19.6,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine hydrochloride",
+     "wt_pct": 2.0,
+     "raw": "2% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Default Fig. 2 in situ forming precursor before water contact (injected into dialysis bags or directly into PBS in the membraneless arm). Vehicle is GMO (DIMODAN MO/D):ethanol at 8:2 w/w (80%/20% of vehicle), scaled by 0.98 for 2% w/w bupivacaine hydrochloride (BUP)."
+  },
+  {
+   "label": "GMO8_EtOH2_BUP1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 79.2,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 19.8,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine hydrochloride",
+     "wt_pct": 1.0,
+     "raw": "1% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "In situ forming precursor for Fig. 2H loading comparison (GMO:ethanol 8:2 w/w per Fig. 2 caption default), scaled by 0.99 for 1% w/w bupivacaine hydrochloride (BUP)."
+  },
+  {
+   "label": "BUP-ISFG",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 76.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 19.0,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine hydrochloride",
+     "wt_pct": 5.0,
+     "raw": "5% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Optimized in situ forming precursor administered in vivo and tested in Fig. 2H (before water contact). Vehicle is GMO (DIMODAN MO/D):ethanol at 8:2 w/w (80%/20% of vehicle), scaled by 0.95 for 5% w/w bupivacaine hydrochloride (BUP)."
+  },
+  {
+   "label": "ISFG",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 20.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Drug-free in situ forming precursor (GMO:ethanol 8:2 w/w normalised to 100 wt% before contact with water; also hydrated in excess PBS for SAXS characterization)."
+  },
+  {
+   "label": "BUP10_screen",
+   "state": "precursor",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "bupivacaine hydrochloride",
+     "wt_pct": 10.0,
+     "raw": "10% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 10.0,
+   "notes": "Turbid, suspension-like precursor containing 10% w/w bupivacaine hydrochloride (Section 3.1). Missing information: the remaining 90% w/w consists of GMO and ethanol, whose mass ratio (among the tested 6:4, 7:3, or 8:2 w/w ratios) is not specified for this general screening observation."
+  },
+  {
+   "label": "BUP-ISFG_8_2_BUP10",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 72.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 18.0,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "bupivacaine hydrochloride",
+     "wt_pct": 10.0,
+     "raw": "10% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Screened-out turbid, suspension-like precursor exceeding BUP solubilization capacity. Vehicle is GMO (DIMODAN MO/D):ethanol at 8:2 w/w, scaled by 0.90 for 10% w/w bupivacaine hydrochloride (BUP)."
+  }
+ ],
+ "doses": [],
+ "flags": [
+  "Drug loading basis: Section 2.2 states 'BUP was incorporated into the precursor at different concentrations of 1%, 2%, 5% and 10% w/w', while Section 3.1 and Fig. 2 caption state 'Precursor solutions containing up to 5% w/w of BUP', 'drug loading content of 10%', 'the amount of BUP in ISFG was kept at 5% w/w', and 'prepared with mass ratio of GMO to ethanol at 8:2 and contained 2% BUP'. BUP wt% was treated as % w/w of the final precursor (vehicle scaled by (100 - x)/100) rather than x parts added per 100 parts blank vehicle (100/(100 + x) scaling).",
+  "Overlapping 10% w/w screening records: BUP10_screen (unspecified GMO:ethanol ratio, complete: false) and BUP-ISFG_8_2_BUP10 (8:2 w/w GMO:ethanol) both correspond to the turbid, suspension-like 10% w/w BUP precursor screening observation in Sections 2.2 and 3.1.",
+  "In vitro release dose not reported: Section 2.3 does not state the mass or volume of precursor injected into each dialysis bag or 10 mL PBS tube (0.5 mL in 5 mL PBS is given only for the tube-inversion gelation test in Section 2.2, and ~0.2 mL in 5 mL PBS only for the water-uptake test in Section 2.3); all release curves are already reported in % (NON_PERCENT_SERIES is empty)."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

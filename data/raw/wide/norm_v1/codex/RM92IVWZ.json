@@ -1,0 +1,232 @@
+{
+ "study_id": "RM92IVWZ",
+ "formulations": [
+  {
+   "label": "F1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 29.36,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "PC",
+     "canonical": "PC",
+     "class": "phospholipid",
+     "wt_pct": 34.25,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": 34.25,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alendronate sodium",
+     "wt_pct": 2.14,
+     "raw": "17.5 mg of alendronate powder per 800 mg LLC base",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按表 1 的投料质量计算。240 mg NMP、280 mg PC、280 mg GDO 与 17.5 mg 阿仑膦酸钠合计 817.5 mg。"
+  },
+  {
+   "label": "F2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 29.36,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "PC",
+     "canonical": "PC",
+     "class": "phospholipid",
+     "wt_pct": 34.25,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 34.25,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alendronate sodium",
+     "wt_pct": 2.14,
+     "raw": "17.5 mg of alendronate powder per 800 mg LLC base",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按表 1 的投料总质量 817.5 mg 计算。第 2.1 节明确 SMO 为山梨坦单油酸酯（Span 80）。F2 用于体内评价。"
+  },
+  {
+   "label": "F3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 29.36,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "PC",
+     "canonical": "PC",
+     "class": "phospholipid",
+     "wt_pct": 34.25,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": 34.25,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alendronate sodium",
+     "wt_pct": 2.14,
+     "raw": "17.5 mg of alendronate powder per 800 mg LLC base",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按表 1 的投料总质量 817.5 mg 计算，其中无水乙醇为 240 mg。"
+  },
+  {
+   "label": "F4",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 29.36,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "PC",
+     "canonical": "PC",
+     "class": "phospholipid",
+     "wt_pct": 34.25,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 34.25,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alendronate sodium",
+     "wt_pct": 2.14,
+     "raw": "17.5 mg of alendronate powder per 800 mg LLC base",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按表 1 的投料总质量 817.5 mg 计算，其中无水乙醇为 240 mg，SMO 为 280 mg。"
+  },
+  {
+   "label": "LLC Base",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PC",
+     "canonical": "PC",
+     "class": "phospholipid",
+     "wt_pct": 35.0,
+     "how": "reported"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 35.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "第 2.6.3 节将空白组定义为所选制剂的无药基质，第 3.2 节确认所选制剂为 F2。百分比取自第 2.3 节报告的基质组成。每只动物的基质注射质量未报告。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Cumulative in-vitro alendronate release",
+   "label": "F1",
+   "dose_mg": 17.5,
+   "sample_amount": "800 mg LLC 基质加 17.5 mg 阿仑膦酸钠粉末，合计 817.5 mg 前体",
+   "area_cm2": null,
+   "how": "第 2.5 节直接报告每个透析袋的初始药量为 17.5 mg。",
+   "evidence": "Each liquid crystal formulation containing 17.5 mg of alendronate was added to a 12 k Da dialysis bag."
+  },
+  {
+   "test": "Cumulative in-vitro alendronate release",
+   "label": "F2",
+   "dose_mg": 17.5,
+   "sample_amount": "800 mg LLC 基质加 17.5 mg 阿仑膦酸钠粉末，合计 817.5 mg 前体",
+   "area_cm2": null,
+   "how": "第 2.5 节直接报告每个透析袋的初始药量为 17.5 mg。",
+   "evidence": "Each liquid crystal formulation containing 17.5 mg of alendronate was added to a 12 k Da dialysis bag."
+  },
+  {
+   "test": "Cumulative in-vitro alendronate release",
+   "label": "F3",
+   "dose_mg": 17.5,
+   "sample_amount": "800 mg LLC 基质加 17.5 mg 阿仑膦酸钠粉末，合计 817.5 mg 前体",
+   "area_cm2": null,
+   "how": "第 2.5 节直接报告每个透析袋的初始药量为 17.5 mg。",
+   "evidence": "Each liquid crystal formulation containing 17.5 mg of alendronate was added to a 12 k Da dialysis bag."
+  },
+  {
+   "test": "Cumulative in-vitro alendronate release",
+   "label": "F4",
+   "dose_mg": 17.5,
+   "sample_amount": "800 mg LLC 基质加 17.5 mg 阿仑膦酸钠粉末，合计 817.5 mg 前体",
+   "area_cm2": null,
+   "how": "第 2.5 节直接报告每个透析袋的初始药量为 17.5 mg。",
+   "evidence": "Each liquid crystal formulation containing 17.5 mg of alendronate was added to a 12 k Da dialysis bag."
+  }
+ ],
+ "flags": [
+  "F1 至 F4 的组成均按接触缓冲液前的名义投料量计算。混合后的前体为可注射混悬液，接触缓冲液后成胶。PBS 和 2%（w/v）Tween 80 属于袋外释放介质。",
+  "第 3.1 节称前体接触释放介质前的吸水量约低于 3%，未给出各配方的精确值，因此无法按实测水分校正名义质量分数。",
+  "文章仅说明 PC 购自 Lipoid，未注明其生物来源或商品等级，故保留通用名 PC。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

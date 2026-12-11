@@ -1,0 +1,194 @@
+{
+ "study_id": "31544551",
+ "formulations": [
+  {
+   "label": "FQ",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 67.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.1,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "pilocarpine nitrate",
+     "wt_pct": 3.0,
+     "raw": "50 mg of each of the LC gels containing 1.50 mg PN",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按释放试验样品计算，1.50 mg PN 占 50 mg 凝胶的 3.00%。其余 97.00% 按无药载体中 PYT 与水的 70∶30 质量比分配。制备段给出的载药基准与试验段有差异，详见 flags。"
+  },
+  {
+   "label": "FH",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 69.02,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 3.73,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.25,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "pilocarpine nitrate",
+     "wt_pct": 3.0,
+     "raw": "50 mg of each of the LC gels containing 1.50 mg PN",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按释放试验样品计算，1.50 mg PN 占 50 mg 凝胶的 3.00%。其余 97.00% 按 PYT、TAG 和水的 71.15∶3.85∶25 质量比分配。TAG 按文中所述的中链脂肪酸甘油三酯归入 MCT，具体分子种类未报告。"
+  },
+  {
+   "label": "FQ_fluorescein",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 69.3,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "sodium fluorescein",
+     "canonical": "other:sodium fluorescein",
+     "class": "tracer",
+     "wt_pct": 1.0,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "荧光素钠替代 PN 用作示踪剂。按给药量计算，0.50 mg 示踪剂占 50 mg 凝胶的 1.00%。其余 99.00% 按 FQ 的无药载体质量比分配。"
+  },
+  {
+   "label": "FH_fluorescein",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 70.44,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TAG",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 3.81,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.75,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "sodium fluorescein",
+     "canonical": "other:sodium fluorescein",
+     "class": "tracer",
+     "wt_pct": 1.0,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "荧光素钠替代 PN 用作示踪剂。按给药量计算，0.50 mg 示踪剂占 50 mg 凝胶的 1.00%。其余 99.00% 按 FH 的无药载体质量比分配。"
+  },
+  {
+   "label": "Eye drops",
+   "state": "solution",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "pilocarpine nitrate",
+     "wt_pct": 1.0,
+     "raw": "150 μL of eye drops containing 1.50 mg PN",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 1.0,
+   "notes": "1.50 mg PN / 0.150 mL = 10.00 mg/mL。假设滴眼液密度为 1.00 g/mL，折合 1.00 wt%。原文未披露该市售滴眼液的辅料组成，余下约 99.00% 中水和其他辅料的各自占比未知。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "PN release into simulated tear fluid",
+   "label": "FQ",
+   "dose_mg": 1.5,
+   "sample_amount": "50 mg gel",
+   "area_cm2": null,
+   "how": "原文直接给出每份凝胶的 PN 剂量为 1.50 mg。",
+   "evidence": "50 mg of each of the LC gels containing 1.50 mg PN was placed in the dialysis membrane"
+  },
+  {
+   "test": "PN release into simulated tear fluid",
+   "label": "FH",
+   "dose_mg": 1.5,
+   "sample_amount": "50 mg gel",
+   "area_cm2": null,
+   "how": "原文直接给出每份凝胶的 PN 剂量为 1.50 mg。",
+   "evidence": "50 mg of each of the LC gels containing 1.50 mg PN was placed in the dialysis membrane"
+  },
+  {
+   "test": "PN release into simulated tear fluid",
+   "label": "Eye drops",
+   "dose_mg": 1.5,
+   "sample_amount": "150 μL commercial eye drops",
+   "area_cm2": null,
+   "how": "原文直接给出每份滴眼液的 PN 剂量为 1.50 mg，剂量本身无需密度换算。",
+   "evidence": "150 μL of eye drops containing 1.50 mg PN was used as the control group"
+  }
+ ],
+ "flags": [
+  "FQ 制备段写明 PN 为 PYT/水二元载体质量的 3%。按该处方，每 100 g 载体加入 3 g PN，成品为 PYT 67.96%、水 29.13%、PN 2.91%。上表采用释放试验明确给出的成品剂量，即每 50 mg 凝胶含 1.50 mg PN。",
+  "两种示踪凝胶的制备描述为“1 wt% sodium fluorescein in the aqueous phase”。若以水相质量为分母，会与给药段所述的每 50 mg 凝胶含 0.50 mg 示踪剂不符。上表按给药段取成品浓度 1.00 wt%。",
+  "文中的 0.71 cm² 是离体角膜渗透试验的有效扩散面积。模拟泪液释放试验仅报告透析膜截留分子量，未报告膜面积。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

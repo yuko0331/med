@@ -1,0 +1,1332 @@
+{
+ "task_id": "30200615_fig3",
+ "image_size": [
+  783,
+  944
+ ],
+ "panels": [
+  {
+   "panel": "a",
+   "kind": "release",
+   "plot_bbox_px": [
+    85,
+    8,
+    717,
+    402
+   ],
+   "x_axis": {
+    "title": "Time(h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 85
+     },
+     {
+      "value": 12,
+      "px": 154
+     },
+     {
+      "value": 24,
+      "px": 223
+     },
+     {
+      "value": 36,
+      "px": 293
+     },
+     {
+      "value": 48,
+      "px": 361
+     },
+     {
+      "value": 60,
+      "px": 430
+     },
+     {
+      "value": 72,
+      "px": 499
+     },
+     {
+      "value": 84,
+      "px": 568
+     },
+     {
+      "value": 96,
+      "px": 637
+     },
+     {
+      "value": 108,
+      "px": 707
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "cumulative release(%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 402
+     },
+     {
+      "value": 10,
+      "px": 363
+     },
+     {
+      "value": 20,
+      "px": 324
+     },
+     {
+      "value": 30,
+      "px": 285
+     },
+     {
+      "value": 40,
+      "px": 246
+     },
+     {
+      "value": 50,
+      "px": 207
+     },
+     {
+      "value": 60,
+      "px": 168
+     },
+     {
+      "value": 70,
+      "px": 129
+     },
+     {
+      "value": 80,
+      "px": 90
+     },
+     {
+      "value": 90,
+      "px": 51
+     },
+     {
+      "value": 100,
+      "px": 12
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "F1(PT:PG=8:2, water 10%)",
+     "label": "F1",
+     "style": "filled black circles/diamonds, solid grey line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 11.3,
+       "y_err": 1.3,
+       "px": [
+        88,
+        358
+       ]
+      },
+      {
+       "x": 1,
+       "y": 13.3,
+       "y_err": 1.2,
+       "px": [
+        91,
+        350
+       ]
+      },
+      {
+       "x": 2,
+       "y": 19.7,
+       "y_err": 1.0,
+       "px": [
+        97,
+        325
+       ]
+      },
+      {
+       "x": 4,
+       "y": 27.2,
+       "y_err": 2.3,
+       "px": [
+        108,
+        296
+       ]
+      },
+      {
+       "x": 6,
+       "y": 33.1,
+       "y_err": 1.0,
+       "px": [
+        120,
+        273
+       ]
+      },
+      {
+       "x": 8,
+       "y": 35.4,
+       "y_err": 1.0,
+       "px": [
+        131,
+        264
+       ]
+      },
+      {
+       "x": 12,
+       "y": 41.0,
+       "y_err": 1.4,
+       "px": [
+        154,
+        242
+       ]
+      },
+      {
+       "x": 24,
+       "y": 76.2,
+       "y_err": 2.4,
+       "px": [
+        223,
+        105
+       ]
+      },
+      {
+       "x": 48,
+       "y": 92.3,
+       "y_err": 2.7,
+       "px": [
+        361,
+        42
+       ]
+      },
+      {
+       "x": 72,
+       "y": 97.9,
+       "y_err": 1.5,
+       "px": [
+        499,
+        20
+       ]
+      },
+      {
+       "x": 96,
+       "y": 97.4,
+       "y_err": 1.3,
+       "px": [
+        637,
+        22
+       ]
+      }
+     ],
+     "note": "Markers at 0.5 h, 72 h and 96 h partially overlap with F2 and F3; upper error bar at 48 h overlaps F2."
+    },
+    {
+     "legend": "F2(PT:PG=7:3, water 10%)",
+     "label": "F2",
+     "style": "filled black squares, solid grey line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 11.8,
+       "y_err": 1.5,
+       "px": [
+        88,
+        356
+       ]
+      },
+      {
+       "x": 1,
+       "y": 16.4,
+       "y_err": 1.0,
+       "px": [
+        91,
+        338
+       ]
+      },
+      {
+       "x": 2,
+       "y": 26.2,
+       "y_err": 1.3,
+       "px": [
+        97,
+        300
+       ]
+      },
+      {
+       "x": 4,
+       "y": 34.4,
+       "y_err": 0.7,
+       "px": [
+        108,
+        268
+       ]
+      },
+      {
+       "x": 6,
+       "y": 39.2,
+       "y_err": 1.0,
+       "px": [
+        120,
+        249
+       ]
+      },
+      {
+       "x": 8,
+       "y": 44.6,
+       "y_err": 0.8,
+       "px": [
+        131,
+        228
+       ]
+      },
+      {
+       "x": 12,
+       "y": 47.7,
+       "y_err": 0.6,
+       "px": [
+        154,
+        216
+       ]
+      },
+      {
+       "x": 24,
+       "y": 78.7,
+       "y_err": 0.8,
+       "px": [
+        223,
+        95
+       ]
+      },
+      {
+       "x": 48,
+       "y": 94.6,
+       "y_err": 1.5,
+       "px": [
+        361,
+        33
+       ]
+      },
+      {
+       "x": 72,
+       "y": 98.5,
+       "y_err": 1.0,
+       "px": [
+        499,
+        18
+       ]
+      },
+      {
+       "x": 96,
+       "y": 98.2,
+       "y_err": 0.8,
+       "px": [
+        637,
+        19
+       ]
+      }
+     ],
+     "note": "Small error bars at 4–24 h barely extend past the square markers in the main plot; markers partially overlap at 0.5 h and 48–96 h."
+    },
+    {
+     "legend": "F3(PT:PG=6:4, water 10%)",
+     "label": "F3",
+     "style": "filled black upward triangles, solid grey line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 14.6,
+       "y_err": 3.0,
+       "px": [
+        88,
+        345
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.6,
+       "y_err": 1.9,
+       "px": [
+        91,
+        314
+       ]
+      },
+      {
+       "x": 2,
+       "y": 31.8,
+       "y_err": 2.0,
+       "px": [
+        97,
+        278
+       ]
+      },
+      {
+       "x": 4,
+       "y": 38.2,
+       "y_err": 1.0,
+       "px": [
+        108,
+        253
+       ]
+      },
+      {
+       "x": 6,
+       "y": 43.3,
+       "y_err": 1.0,
+       "px": [
+        120,
+        233
+       ]
+      },
+      {
+       "x": 8,
+       "y": 46.4,
+       "y_err": 1.0,
+       "px": [
+        131,
+        221
+       ]
+      },
+      {
+       "x": 12,
+       "y": 51.8,
+       "y_err": 0.8,
+       "px": [
+        154,
+        200
+       ]
+      },
+      {
+       "x": 24,
+       "y": 81.8,
+       "y_err": 1.4,
+       "px": [
+        223,
+        83
+       ]
+      },
+      {
+       "x": 48,
+       "y": 95.4,
+       "y_err": 1.9,
+       "px": [
+        361,
+        30
+       ]
+      },
+      {
+       "x": 72,
+       "y": 96.4,
+       "y_err": 1.3,
+       "px": [
+        499,
+        26
+       ]
+      },
+      {
+       "x": 96,
+       "y": 97.2,
+       "y_err": 1.0,
+       "px": [
+        637,
+        23
+       ]
+      }
+     ],
+     "note": "Crosses below F1 and F2 between 48 h and 72 h; markers partially overlap at 48 h and 96 h."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Main panel a (0–96 h plotted; protocol lists sampling up to 240 h, not shown). Points in 0.5–12 h are compressed horizontally and shown enlarged in panel a_inset; markers also overlap near the plateau at 48–96 h."
+  },
+  {
+   "panel": "a_inset",
+   "kind": "release",
+   "plot_bbox_px": [
+    235,
+    183,
+    532,
+    372
+   ],
+   "x_axis": {
+    "title": "Time(h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 226
+     },
+     {
+      "value": 2,
+      "px": 267
+     },
+     {
+      "value": 4,
+      "px": 308
+     },
+     {
+      "value": 6,
+      "px": 349
+     },
+     {
+      "value": 8,
+      "px": 390
+     },
+     {
+      "value": 10,
+      "px": 430
+     },
+     {
+      "value": 12,
+      "px": 471
+     },
+     {
+      "value": 14,
+      "px": 512
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "cumulative release(%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 372
+     },
+     {
+      "value": 10,
+      "px": 341
+     },
+     {
+      "value": 20,
+      "px": 309
+     },
+     {
+      "value": 30,
+      "px": 278
+     },
+     {
+      "value": 40,
+      "px": 246
+     },
+     {
+      "value": 50,
+      "px": 215
+     },
+     {
+      "value": 60,
+      "px": 183
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "F1(PT:PG=8:2,Water 10%)",
+     "label": "F1",
+     "style": "filled black circles/diamonds, solid grey line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 11.4,
+       "y_err": 1.3,
+       "px": [
+        238,
+        336
+       ]
+      },
+      {
+       "x": 1,
+       "y": 13.3,
+       "y_err": 1.1,
+       "px": [
+        248,
+        330
+       ]
+      },
+      {
+       "x": 2,
+       "y": 19.7,
+       "y_err": 1.0,
+       "px": [
+        269,
+        310
+       ]
+      },
+      {
+       "x": 4,
+       "y": 27.3,
+       "y_err": 2.3,
+       "px": [
+        309,
+        286
+       ]
+      },
+      {
+       "x": 6,
+       "y": 33.3,
+       "y_err": 1.0,
+       "px": [
+        350,
+        267
+       ]
+      },
+      {
+       "x": 8,
+       "y": 35.6,
+       "y_err": 1.0,
+       "px": [
+        391,
+        260
+       ]
+      },
+      {
+       "x": 12,
+       "y": 41.0,
+       "y_err": 1.3,
+       "px": [
+        473,
+        243
+       ]
+      }
+     ],
+     "note": "Overlaps with F2 at 0.5 h."
+    },
+    {
+     "legend": "F2(PT:PG=7:3,Water 10%)",
+     "label": "F2",
+     "style": "filled black squares, solid grey line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 11.7,
+       "y_err": 1.5,
+       "px": [
+        238,
+        335
+       ]
+      },
+      {
+       "x": 1,
+       "y": 16.5,
+       "y_err": 1.0,
+       "px": [
+        248,
+        320
+       ]
+      },
+      {
+       "x": 2,
+       "y": 26.3,
+       "y_err": 1.3,
+       "px": [
+        269,
+        289
+       ]
+      },
+      {
+       "x": 4,
+       "y": 34.3,
+       "y_err": 0.7,
+       "px": [
+        309,
+        264
+       ]
+      },
+      {
+       "x": 6,
+       "y": 39.4,
+       "y_err": 1.0,
+       "px": [
+        350,
+        248
+       ]
+      },
+      {
+       "x": 8,
+       "y": 44.4,
+       "y_err": 0.8,
+       "px": [
+        391,
+        232
+       ]
+      },
+      {
+       "x": 12,
+       "y": 47.6,
+       "y_err": 0.6,
+       "px": [
+        473,
+        222
+       ]
+      }
+     ],
+     "note": "Overlaps with F1 at 0.5 h."
+    },
+    {
+     "legend": "F3(PT:PG=6:4,Water 10%)",
+     "label": "F3",
+     "style": "filled black upward triangles, solid grey line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 14.6,
+       "y_err": 2.9,
+       "px": [
+        238,
+        326
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.5,
+       "y_err": 1.8,
+       "px": [
+        248,
+        301
+       ]
+      },
+      {
+       "x": 2,
+       "y": 31.7,
+       "y_err": 2.0,
+       "px": [
+        269,
+        272
+       ]
+      },
+      {
+       "x": 4,
+       "y": 38.1,
+       "y_err": 1.0,
+       "px": [
+        309,
+        252
+       ]
+      },
+      {
+       "x": 6,
+       "y": 43.2,
+       "y_err": 1.0,
+       "px": [
+        350,
+        236
+       ]
+      },
+      {
+       "x": 8,
+       "y": 46.3,
+       "y_err": 1.0,
+       "px": [
+        391,
+        226
+       ]
+      },
+      {
+       "x": 12,
+       "y": 51.4,
+       "y_err": 0.7,
+       "px": [
+        473,
+        210
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Inserted panel inside panel a showing zoomed-in release profiles in the first 12 h (same 0.5–12 h data as panel a). In the published graphic, the vertical y-axis line is drawn at x=235 px while the x-axis 0 label sits at x=226 px, and plotted markers are ~2 px (~0.1 h) right of the x-axis ticks."
+  },
+  {
+   "panel": "b",
+   "kind": "release",
+   "plot_bbox_px": [
+    94,
+    460,
+    731,
+    897
+   ],
+   "x_axis": {
+    "title": "Time(h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 94
+     },
+     {
+      "value": 12,
+      "px": 163
+     },
+     {
+      "value": 24,
+      "px": 232
+     },
+     {
+      "value": 36,
+      "px": 302
+     },
+     {
+      "value": 48,
+      "px": 372
+     },
+     {
+      "value": 60,
+      "px": 442
+     },
+     {
+      "value": 72,
+      "px": 511
+     },
+     {
+      "value": 84,
+      "px": 581
+     },
+     {
+      "value": 96,
+      "px": 650
+     },
+     {
+      "value": 108,
+      "px": 720
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "cumulative release(%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 897
+     },
+     {
+      "value": 10,
+      "px": 853
+     },
+     {
+      "value": 20,
+      "px": 809
+     },
+     {
+      "value": 30,
+      "px": 765
+     },
+     {
+      "value": 40,
+      "px": 722
+     },
+     {
+      "value": 50,
+      "px": 678
+     },
+     {
+      "value": 60,
+      "px": 634
+     },
+     {
+      "value": 70,
+      "px": 590
+     },
+     {
+      "value": 80,
+      "px": 546
+     },
+     {
+      "value": 90,
+      "px": 503
+     },
+     {
+      "value": 100,
+      "px": 460
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "F3(PT:PG=6:4,water 10%)",
+     "label": "F3",
+     "style": "filled black upward triangles on plot (diamond/circle in outer legend), solid grey line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 14.8,
+       "y_err": 3.0,
+       "px": [
+        96,
+        832
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.8,
+       "y_err": 1.9,
+       "px": [
+        99,
+        797
+       ]
+      },
+      {
+       "x": 2,
+       "y": 31.7,
+       "y_err": 1.9,
+       "px": [
+        105,
+        758
+       ]
+      },
+      {
+       "x": 4,
+       "y": 38.4,
+       "y_err": 1.0,
+       "px": [
+        117,
+        729
+       ]
+      },
+      {
+       "x": 6,
+       "y": 43.6,
+       "y_err": 0.9,
+       "px": [
+        128,
+        706
+       ]
+      },
+      {
+       "x": 8,
+       "y": 46.6,
+       "y_err": 0.9,
+       "px": [
+        140,
+        693
+       ]
+      },
+      {
+       "x": 12,
+       "y": 52.1,
+       "y_err": 0.8,
+       "px": [
+        163,
+        669
+       ]
+      },
+      {
+       "x": 24,
+       "y": 82.1,
+       "y_err": 1.3,
+       "px": [
+        232,
+        538
+       ]
+      },
+      {
+       "x": 48,
+       "y": 96.1,
+       "y_err": 1.4,
+       "px": [
+        372,
+        477
+       ]
+      },
+      {
+       "x": 72,
+       "y": 96.6,
+       "y_err": 1.5,
+       "px": [
+        511,
+        475
+       ]
+      },
+      {
+       "x": 96,
+       "y": 97.3,
+       "y_err": 1.6,
+       "px": [
+        650,
+        472
+       ]
+      }
+     ],
+     "note": "Overlaps closely with F4 at 0.5 h, 1 h, and 48–96 h."
+    },
+    {
+     "legend": "F4(PT:PG=6:4,water 20%)",
+     "label": "F4",
+     "style": "filled black squares, solid grey line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 14.8,
+       "y_err": 1.7,
+       "px": [
+        96,
+        832
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.8,
+       "y_err": 0.8,
+       "px": [
+        99,
+        797
+       ]
+      },
+      {
+       "x": 2,
+       "y": 30.6,
+       "y_err": 0.8,
+       "px": [
+        105,
+        763
+       ]
+      },
+      {
+       "x": 4,
+       "y": 34.7,
+       "y_err": 1.3,
+       "px": [
+        117,
+        745
+       ]
+      },
+      {
+       "x": 6,
+       "y": 40.7,
+       "y_err": 0.5,
+       "px": [
+        128,
+        719
+       ]
+      },
+      {
+       "x": 8,
+       "y": 45.0,
+       "y_err": 0.5,
+       "px": [
+        140,
+        700
+       ]
+      },
+      {
+       "x": 12,
+       "y": 50.1,
+       "y_err": 0.5,
+       "px": [
+        163,
+        678
+       ]
+      },
+      {
+       "x": 24,
+       "y": 81.2,
+       "y_err": 0.7,
+       "px": [
+        232,
+        542
+       ]
+      },
+      {
+       "x": 48,
+       "y": 96.1,
+       "y_err": 1.1,
+       "px": [
+        372,
+        477
+       ]
+      },
+      {
+       "x": 72,
+       "y": 96.3,
+       "y_err": 1.4,
+       "px": [
+        511,
+        476
+       ]
+      },
+      {
+       "x": 96,
+       "y": 97.0,
+       "y_err": 1.0,
+       "px": [
+        650,
+        473
+       ]
+      }
+     ],
+     "note": "Overlaps closely with F3 at 0.5 h, 1 h, and 48–96 h; small error bars at 6–24 h are partially obscured by the square markers in the main plot."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Main panel b (0–96 h plotted). Points in 0.5–12 h are compressed horizontally and shown enlarged in panel b_inset; F3 and F4 overlap at 0.5–1 h and 48–96 h."
+  },
+  {
+   "panel": "b_inset",
+   "kind": "release",
+   "plot_bbox_px": [
+    224,
+    631,
+    539,
+    847
+   ],
+   "x_axis": {
+    "title": "Time(h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 224
+     },
+     {
+      "value": 2,
+      "px": 266
+     },
+     {
+      "value": 4,
+      "px": 308
+     },
+     {
+      "value": 6,
+      "px": 350
+     },
+     {
+      "value": 8,
+      "px": 392
+     },
+     {
+      "value": 10,
+      "px": 435
+     },
+     {
+      "value": 12,
+      "px": 476
+     },
+     {
+      "value": 14,
+      "px": 518
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "cumulative release(%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 847
+     },
+     {
+      "value": 10,
+      "px": 811
+     },
+     {
+      "value": 20,
+      "px": 775
+     },
+     {
+      "value": 30,
+      "px": 739
+     },
+     {
+      "value": 40,
+      "px": 703
+     },
+     {
+      "value": 50,
+      "px": 667
+     },
+     {
+      "value": 60,
+      "px": 631
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "F3(PT:PG=6:4,Water 10%)",
+     "label": "F3",
+     "style": "filled black upward triangles, solid grey line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 14.7,
+       "y_err": 2.9,
+       "px": [
+        234,
+        794
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.8,
+       "y_err": 1.9,
+       "px": [
+        245,
+        765
+       ]
+      },
+      {
+       "x": 2,
+       "y": 31.9,
+       "y_err": 1.9,
+       "px": [
+        266,
+        732
+       ]
+      },
+      {
+       "x": 4,
+       "y": 38.3,
+       "y_err": 0.9,
+       "px": [
+        308,
+        709
+       ]
+      },
+      {
+       "x": 6,
+       "y": 43.6,
+       "y_err": 0.9,
+       "px": [
+        350,
+        690
+       ]
+      },
+      {
+       "x": 8,
+       "y": 46.4,
+       "y_err": 0.8,
+       "px": [
+        392,
+        680
+       ]
+      },
+      {
+       "x": 12,
+       "y": 51.7,
+       "y_err": 0.7,
+       "px": [
+        476,
+        661
+       ]
+      }
+     ],
+     "note": "Overlaps with F4 at 0.5 h and 1 h."
+    },
+    {
+     "legend": "F4(PT:PG=6:4,Water 20%)",
+     "label": "F4",
+     "style": "filled black squares, solid grey line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 14.7,
+       "y_err": 1.7,
+       "px": [
+        234,
+        794
+       ]
+      },
+      {
+       "x": 1,
+       "y": 22.8,
+       "y_err": 0.8,
+       "px": [
+        245,
+        765
+       ]
+      },
+      {
+       "x": 2,
+       "y": 30.6,
+       "y_err": 0.8,
+       "px": [
+        266,
+        737
+       ]
+      },
+      {
+       "x": 4,
+       "y": 34.7,
+       "y_err": 1.3,
+       "px": [
+        308,
+        722
+       ]
+      },
+      {
+       "x": 6,
+       "y": 40.6,
+       "y_err": 0.5,
+       "px": [
+        350,
+        701
+       ]
+      },
+      {
+       "x": 8,
+       "y": 44.7,
+       "y_err": 0.4,
+       "px": [
+        392,
+        686
+       ]
+      },
+      {
+       "x": 12,
+       "y": 50.0,
+       "y_err": 0.4,
+       "px": [
+        476,
+        667
+       ]
+      }
+     ],
+     "note": "Overlaps with F3 at 0.5 h and 1 h."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Inserted panel inside panel b showing zoomed-in release profiles in the first 12 h (same 0.5–12 h data as panel b)."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "Protocol in text lists sampling up to 240 h, whereas Figure 3a and 3b only plot data up to 96 h (axis range 0–108 h).",
+  "Inserted 0–12 h zoom panels in a and b are digitized separately as a_inset and b_inset in addition to full 0–96 h series in a and b."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "molecules-23-02275-g003.jpg",
+  "size": [
+   783,
+   944
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

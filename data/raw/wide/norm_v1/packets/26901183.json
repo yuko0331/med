@@ -1,0 +1,163 @@
+{
+ "study_id": "26901183",
+ "drug": {
+  "name": "methotrexate",
+  "loading_raw": "1.25% wt/wt added in the oil phase",
+  "salt_form": ""
+ },
+ "comp_unit": "% w/w as listed in Table 5",
+ "FORMULATIONS": [
+  {
+   "label": "F1",
+   "comp": {
+    "aqueous phase": 30,
+    "SFGC": 40,
+    "PFS": 30
+   },
+   "extra": {
+    "aqueous phase": "5% (wt/wt) C971 dispersion",
+    "O:S ratio": "1.33"
+   },
+   "drug_loaded": false,
+   "note": "Microemulsion",
+   "comp_alias": {
+    "C971 dispersion": 30,
+    "SFGC": 40,
+    "PFS": 30
+   }
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "aqueous phase": 30,
+    "SFGC": 30,
+    "PFS": 40
+   },
+   "extra": {
+    "aqueous phase": "5% (wt/wt) C971 dispersion",
+    "O:S ratio": "0.75"
+   },
+   "drug_loaded": false,
+   "note": "Lamellar liquid crystal",
+   "comp_alias": {
+    "C971 dispersion": 30,
+    "SFGC": 30,
+    "PFS": 40
+   }
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "aqueous phase": 30,
+    "SFGC": 10,
+    "PFS": 60
+   },
+   "extra": {
+    "aqueous phase": "5% (wt/wt) C971 dispersion",
+    "O:S ratio": "0.17"
+   },
+   "drug_loaded": false,
+   "note": "Hexagonal liquid crystal",
+   "comp_alias": {
+    "C971 dispersion": 30,
+    "SFGC": 10,
+    "PFS": 60
+   }
+  },
+  {
+   "label": "F1M",
+   "comp": {
+    "aqueous phase": 30,
+    "SFGC": 40,
+    "PFS": 30,
+    "methotrexate": 1.25
+   },
+   "extra": {
+    "aqueous phase": "5% (wt/wt) C971 dispersion",
+    "O:S ratio": "1.33"
+   },
+   "drug_loaded": true,
+   "note": "Microemulsion",
+   "comp_alias": {
+    "C971 dispersion": 30,
+    "SFGC": 40,
+    "PFS": 30,
+    "methotrexate": 1.25
+   }
+  },
+  {
+   "label": "F2M",
+   "comp": {
+    "aqueous phase": 30,
+    "SFGC": 30,
+    "PFS": 40,
+    "methotrexate": 1.25
+   },
+   "extra": {
+    "aqueous phase": "5% (wt/wt) C971 dispersion",
+    "O:S ratio": "0.75"
+   },
+   "drug_loaded": true,
+   "note": "Lamellar liquid crystal",
+   "comp_alias": {
+    "C971 dispersion": 30,
+    "SFGC": 30,
+    "PFS": 40,
+    "methotrexate": 1.25
+   }
+  },
+  {
+   "label": "F3M",
+   "comp": {
+    "aqueous phase": 30,
+    "SFGC": 10,
+    "PFS": 60,
+    "methotrexate": 1.25
+   },
+   "extra": {
+    "aqueous phase": "5% (wt/wt) C971 dispersion",
+    "O:S ratio": "0.17"
+   },
+   "drug_loaded": true,
+   "note": "Hexagonal liquid crystal",
+   "comp_alias": {
+    "C971 dispersion": 30,
+    "SFGC": 10,
+    "PFS": 60,
+    "methotrexate": 1.25
+   }
+  },
+  {
+   "label": "EM",
+   "comp": {
+    "C971 dispersion": 60,
+    "SFGC": 10,
+    "PFS": 30
+   },
+   "extra": {
+    "C971": "0.5% wt/wt aqueous dispersion (pH adjusted to 6.0 with triethanolamine)",
+    "methotrexate": "loaded as release control (exact % not repeated; 1.25% wt/wt in F1M–F3M)"
+   },
+   "drug_loaded": true,
+   "note": "Emulsion control used in drug release study"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro MTX release",
+   "labels": [
+    "F1M",
+    "F2M",
+    "F3M",
+    "EM"
+   ],
+   "sample": "about 300 mg on a 1.77 cm2 synthetic cellulose acetate membrane, cut-off 12–14 kDa",
+   "medium": "0.2 M pH 7.4 phosphate buffer",
+   "volume_ml": 7,
+   "apparatus": "franz_cell",
+   "figure": "Fig 6"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

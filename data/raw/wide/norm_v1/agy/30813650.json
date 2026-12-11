@@ -1,0 +1,405 @@
+{
+ "study_id": "30813650",
+ "formulations": [
+  {
+   "label": "1",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Brij 92",
+     "canonical": "Brij",
+     "class": "surfactant",
+     "wt_pct": 1.11,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Pluronic F68",
+     "canonical": "F68",
+     "class": "surfactant",
+     "wt_pct": 0.61,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "distilled water or isotonic saline solution (NaCl 0.9% w/v)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 98.28,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Nominal pre-dialysis dispersion composition after ethanol evaporation: 90 mg Brij 92 + 50 mg Pluronic F68 (called Pluronic PE 6800 in Section 2.1) + 8 mL aqueous phase (assumed density 1.00 g/mL = 8000 mg; total 8140 mg). 2 mL ethanol used during emulsification was removed by 48 h stirring; unquantified surfactant losses and volume changes during 48 h dialysis (50 kDa MWCO against 0.9% w/v NaCl) are not reported."
+  },
+  {
+   "label": "1 + FL",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Brij 92",
+     "canonical": "Brij",
+     "class": "surfactant",
+     "wt_pct": 1.11,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Pluronic F68",
+     "canonical": "F68",
+     "class": "surfactant",
+     "wt_pct": 0.61,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "distilled water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 98.25,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fluorescein hydrochloride",
+     "wt_pct": 0.03,
+     "raw": "0.03% w/v aqueous solution prepared in distilled water",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Nominal pre-dialysis composition after ethanol removal (2 mL evaporated during 48 h stirring): 90 mg Brij 92 + 50 mg Pluronic F68 + 8 mL of 0.03% w/v aqueous fluorescein HCl solution (assumed density 1.00 g/mL = 8000 mg solution containing 2.40 mg drug and 7997.60 mg water; total 8140 mg). Scaling drug by EE (85.2%) also rounds to 0.03 wt%. Sections 2.3 and 3.1 contradictorily state 0.03% w/v corresponded to 3.75 mg/mL (30 mg/8 mL, which would give 0.37 wt% nominal or 0.31 wt% entrapped at 3.19 mg/mL); unquantified losses during 48 h dialysis (50 kDa MWCO) are not reported."
+  },
+  {
+   "label": "2",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Monomuls",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.11,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Brij 72",
+     "canonical": "Brij",
+     "class": "surfactant",
+     "wt_pct": 0.61,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "distilled water or isotonic saline solution (NaCl 0.9% w/v)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 98.28,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Nominal pre-dialysis dispersion composition after ethanol evaporation: 90 mg Monomuls 90-O18 (glyceryl monooleate) + 50 mg Brij 72 + 8 mL aqueous phase (assumed density 1.00 g/mL = 8000 mg; total 8140 mg). 2 mL ethanol was removed by 48 h stirring; unquantified surfactant losses and volume changes during 48 h dialysis (50 kDa MWCO) are not reported. Formulation reported unstable over time."
+  },
+  {
+   "label": "2 + FL",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Monomuls",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.11,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Brij 72",
+     "canonical": "Brij",
+     "class": "surfactant",
+     "wt_pct": 0.61,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "distilled water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 98.25,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fluorescein hydrochloride",
+     "wt_pct": 0.03,
+     "raw": "0.03% w/v aqueous solution prepared in distilled water",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Nominal pre-dialysis composition after ethanol removal (2 mL evaporated during 48 h stirring): 90 mg Monomuls 90-O18 + 50 mg Brij 72 + 8 mL of 0.03% w/v aqueous fluorescein HCl solution (assumed density 1.00 g/mL = 8000 mg solution containing 2.40 mg drug and 7997.60 mg water; total 8140 mg). Scaling drug by EE (87.1%) also rounds to 0.03 wt%. Sections 2.3 and 3.1 contradictorily state 0.03% w/v corresponded to 3.75 mg/mL (30 mg/8 mL, which would give 0.37 wt% nominal or 0.32 wt% entrapped at 3.27 mg/mL); unquantified losses during 48 h dialysis (50 kDa MWCO) are not reported."
+  },
+  {
+   "label": "3",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Monomuls",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.11,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Symperonic",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.61,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "distilled water or isotonic saline solution (NaCl 0.9% w/v)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 98.28,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Nominal pre-dialysis dispersion composition after ethanol evaporation: 90 mg Monomuls 90-O18 + 50 mg Symperonic PE/F127 (poloxamer 407) + 8 mL aqueous phase (assumed density 1.00 g/mL = 8000 mg; total 8140 mg). 2 mL ethanol was removed by 48 h stirring; unquantified surfactant losses and volume changes during 48 h dialysis (50 kDa MWCO) are not reported."
+  },
+  {
+   "label": "3 + FL",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Monomuls",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.11,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Symperonic",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.61,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "distilled water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 98.25,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fluorescein hydrochloride",
+     "wt_pct": 0.03,
+     "raw": "0.03% w/v aqueous solution prepared in distilled water",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Nominal pre-dialysis composition after ethanol removal (2 mL evaporated during 48 h stirring): 90 mg Monomuls 90-O18 + 50 mg Symperonic PE/F127 + 8 mL of 0.03% w/v aqueous fluorescein HCl solution (assumed density 1.00 g/mL = 8000 mg solution containing 2.40 mg drug and 7997.60 mg water; total 8140 mg). Scaling drug by EE (61.9% in Table 2; 60% in text) gives 0.02 wt%. Sections 2.3 and 3.1 contradictorily state 0.03% w/v corresponded to 3.75 mg/mL (30 mg/8 mL, which would give 0.37 wt% nominal or 0.22-0.23 wt% entrapped at 2.25 mg/mL); unquantified losses during 48 h dialysis (50 kDa MWCO) are not reported."
+  },
+  {
+   "label": "4",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Monomuls",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.11,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Pluronic 10500",
+     "canonical": "other:Pluronic_PE_10500",
+     "class": "surfactant",
+     "wt_pct": 0.61,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "distilled water or isotonic saline solution (NaCl 0.9% w/v)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 98.28,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Nominal pre-dialysis dispersion composition after ethanol evaporation: 90 mg Monomuls 90-O18 + 50 mg Pluronic PE 10500 (poloxamer 335 / Pluronic P105) + 8 mL aqueous phase (assumed density 1.00 g/mL = 8000 mg; total 8140 mg). 2 mL ethanol was removed by 48 h stirring; unquantified surfactant losses and volume changes during 48 h dialysis (50 kDa MWCO) are not reported."
+  },
+  {
+   "label": "4 + FL",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Monomuls",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.11,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Pluronic 10500",
+     "canonical": "other:Pluronic_PE_10500",
+     "class": "surfactant",
+     "wt_pct": 0.61,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "distilled water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 98.25,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fluorescein hydrochloride",
+     "wt_pct": 0.03,
+     "raw": "0.03% w/v aqueous solution prepared in distilled water",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Nominal pre-dialysis composition after ethanol removal (2 mL evaporated during 48 h stirring): 90 mg Monomuls 90-O18 + 50 mg Pluronic PE 10500 + 8 mL of 0.03% w/v aqueous fluorescein HCl solution (assumed density 1.00 g/mL = 8000 mg solution containing 2.40 mg drug and 7997.60 mg water; total 8140 mg). Scaling drug by EE (75.1%) gives 0.02 wt%. Sections 2.3 and 3.1 contradictorily state 0.03% w/v corresponded to 3.75 mg/mL (30 mg/8 mL, which would give 0.37 wt% nominal or 0.28 wt% entrapped at 2.81 mg/mL); unquantified losses during 48 h dialysis (50 kDa MWCO) are not reported."
+  },
+  {
+   "label": "5",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Brij 92",
+     "canonical": "Brij",
+     "class": "surfactant",
+     "wt_pct": 1.11,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Symperonic",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.61,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "distilled water or isotonic saline solution (NaCl 0.9% w/v)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 98.28,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Nominal pre-dialysis dispersion composition after ethanol evaporation: 90 mg Brij 92 + 50 mg Symperonic PE/F127 (poloxamer 407) + 8 mL aqueous phase (assumed density 1.00 g/mL = 8000 mg; total 8140 mg). 2 mL ethanol was removed by 48 h stirring; unquantified surfactant losses and volume changes during 48 h dialysis (50 kDa MWCO) are not reported."
+  },
+  {
+   "label": "5 + FL",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Brij 92",
+     "canonical": "Brij",
+     "class": "surfactant",
+     "wt_pct": 1.11,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Symperonic",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.61,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "distilled water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 98.25,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fluorescein hydrochloride",
+     "wt_pct": 0.03,
+     "raw": "0.03% w/v aqueous solution prepared in distilled water",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Nominal pre-dialysis composition after ethanol removal (2 mL evaporated during 48 h stirring): 90 mg Brij 92 + 50 mg Symperonic PE/F127 + 8 mL of 0.03% w/v aqueous fluorescein HCl solution (assumed density 1.00 g/mL = 8000 mg solution containing 2.40 mg drug and 7997.60 mg water; total 8140 mg). Scaling drug by EE (65.9% in Table 2; 64% in text) gives 0.02 wt%. Sections 2.3 and 3.1 contradictorily state 0.03% w/v corresponded to 3.75 mg/mL (30 mg/8 mL, which would give 0.37 wt% nominal or 0.24 wt% entrapped at 2.4 mg/mL); unquantified losses during 48 h dialysis (50 kDa MWCO) are not reported."
+  }
+ ],
+ "doses": [
+  {
+   "test": "Fluorescein release by dialysis at room temperature",
+   "label": "1 + FL",
+   "dose_mg": null,
+   "sample_amount": "1 mL formulation",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "Membranes were then filled with 1 mL of different formulations, sealed with dialysis clips, and then placed in a pyrex glass beaker containing 200 mL of sterile isotonic saline solution."
+  },
+  {
+   "test": "Fluorescein release by dialysis at room temperature",
+   "label": "2 + FL",
+   "dose_mg": null,
+   "sample_amount": "1 mL formulation",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "Membranes were then filled with 1 mL of different formulations, sealed with dialysis clips, and then placed in a pyrex glass beaker containing 200 mL of sterile isotonic saline solution."
+  },
+  {
+   "test": "Fluorescein release by dialysis at room temperature",
+   "label": "3 + FL",
+   "dose_mg": null,
+   "sample_amount": "1 mL formulation",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "Membranes were then filled with 1 mL of different formulations, sealed with dialysis clips, and then placed in a pyrex glass beaker containing 200 mL of sterile isotonic saline solution."
+  },
+  {
+   "test": "Fluorescein release by dialysis at room temperature",
+   "label": "4 + FL",
+   "dose_mg": null,
+   "sample_amount": "1 mL formulation",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "Membranes were then filled with 1 mL of different formulations, sealed with dialysis clips, and then placed in a pyrex glass beaker containing 200 mL of sterile isotonic saline solution."
+  },
+  {
+   "test": "Fluorescein release by dialysis at room temperature",
+   "label": "5 + FL",
+   "dose_mg": null,
+   "sample_amount": "1 mL formulation",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "Membranes were then filled with 1 mL of different formulations, sealed with dialysis clips, and then placed in a pyrex glass beaker containing 200 mL of sterile isotonic saline solution."
+  }
+ ],
+ "flags": [
+  "12.5-fold drug concentration contradiction in article: Section 2.2 states 8 mL of 0.03% w/v aqueous fluorescein solution (= 0.30 mg/mL, 2.40 mg per batch, 0.03 wt%), whereas Sections 2.3 and 3.1 state that 0.03% (w/v) 'corresponded to 3.75 mg/mL' (= 30 mg in 8 mL, 0.375% w/v, 0.37 wt% nominal or 0.22-0.32 wt% entrapped), apparently dividing 0.03 g by 8 mL instead of 100 mL (or mislabeling 0.03 g per batch as 0.03% w/v). Because of this unresolved 12.5x discrepancy and pre- vs post-dialysis ambiguity, dose_mg in doses is left null (1 mL sample would contain 0.30 mg nominal / 0.19-0.26 mg entrapped at 0.03% w/v, vs 3.75 mg nominal / 2.25-3.27 mg entrapped at 3.75 mg/mL).",
+  "Unquantified purification changes and methodological inconsistency: After 48 h stirring to evaporate 2 mL ethanol, formulations were dialyzed for 48 h through a 50,000 Da MWCO membrane against 200 mL isotonic saline (replaced every 8 h) to remove unassembled surfactants and free drug. Post-dialysis surfactant retention and final volume were not measured (nominal pre-dialysis proportions reported), and 48 h dialysis in 200 mL saline through 50 kDa MWCO conflicts with complete fluorescein release within 6 h in 200 mL saline through 25 kDa MWCO in Section 2.4/Section 4.",
+  "Entrapment efficiency discrepancies between Table 2 and Section 3.1 text: Table 2 reports EE of 85.2, 87.1, 61.9, 75.1, and 65.9% for formulations 1+FL through 5+FL, whereas Section 3.1 reports 85% (3.19 mg/mL), 87% (3.27 mg/mL), 60% (2.25 mg/mL), 75% (2.81 mg/mL), and 64% (2.4 mg/mL).",
+  "Release curve normalization: Section 3.2 states release curves in Figure 1 were normalized by setting the amount released at 6 h (plateau) as m_inf = 100%, rather than normalizing to initial or entrapped drug dose.",
+  "Surfactant naming and count discrepancies: Section 2.1 lists 'Pluronic PE 6800' (BASF European code for Pluronic F68 / poloxamer 188) while Table 1 lists 'Pluronic F68'; 'Pluronic 10500' (Pluronic PE 10500 / poloxamer 335) has no canonical table entry and is mapped to 'other:Pluronic_PE_10500'; Section 2.2 mentions 'Four different formulations were prepared as reported in Table 1' whereas Table 1 contains five formulations (1-5)."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

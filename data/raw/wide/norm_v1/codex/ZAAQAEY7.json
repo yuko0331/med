@@ -1,0 +1,431 @@
+{
+ "study_id": "ZAAQAEY7",
+ "formulations": [
+  {
+   "label": "Dimodan_pH2",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Dimodan",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 70.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "偏光显微镜温度扫描用凝胶。70:30 取自对应的脂质与水相对照条件，原文未单列纯 Dimodan 对照的称量值。水相为 pH 2 缓冲液。"
+  },
+  {
+   "label": "Dimodan_pH7",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Dimodan",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 70.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "偏光显微镜温度扫描用凝胶。70:30 取自对应的脂质与水相对照条件，原文未单列纯 Dimodan 对照的称量值。水相为 pH 7 缓冲液。"
+  },
+  {
+   "label": "97_3_pH2_blank",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Dimodan",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "初配凝胶含 Dimodan 67.90 wt%、亚油酸 2.10 wt%、pH 2 缓冲液 30.00 wt%。扩散和空白测量使用经无药过量缓冲液平衡的凝胶，平衡后含水量未报告。"
+  },
+  {
+   "label": "97_3_pH7_blank",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Dimodan",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "初配凝胶含 Dimodan 67.90 wt%、亚油酸 2.10 wt%、pH 7 缓冲液 30.00 wt%。扩散和空白测量使用经无药过量缓冲液平衡的凝胶，平衡后含水量未报告。"
+  },
+  {
+   "label": "97_3_pH2_loaded",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Dimodan",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "phloroglucinol",
+     "wt_pct": null,
+     "raw": "0.25 wt % in water solution",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "初配凝胶含 Dimodan 67.90 wt%、亚油酸 2.10 wt%、缓冲液 29.93 wt%、间苯三酚 0.08 wt%。随后在 pH 2 过量含药溶液中平衡 3 天，释放开始时凝胶的含水量和载药量未报告。"
+  },
+  {
+   "label": "97_3_pH7_loaded",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Dimodan",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "phloroglucinol",
+     "wt_pct": null,
+     "raw": "0.25 wt % in water solution",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "初配凝胶含 Dimodan 67.90 wt%、亚油酸 2.10 wt%、缓冲液 29.93 wt%、间苯三酚 0.08 wt%。随后在 pH 7 过量含药溶液中平衡 3 天，固定 pH 和顺序切换 pH 两项试验开始时凝胶的含水量和载药量均未报告。"
+  },
+  {
+   "label": "ML97_LA3_pH7_drug",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "monolinolein",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "phloroglucinol",
+     "wt_pct": null,
+     "raw": "0.25 wt % phloroglucinol",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "3.50 g 脂质混合物与 1.50 g 含药水相配成的整批凝胶含 MLO 67.90 wt%、亚油酸 2.10 wt%、缓冲液 29.93 wt%、间苯三酚 0.08 wt%。释放用样品另经 pH 7 过量含药溶液平衡 3 天，平衡后的凝胶组成未知。"
+  },
+  {
+   "label": "ML97_LA3_pH2_drug",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "monolinolein",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "phloroglucinol",
+     "wt_pct": null,
+     "raw": "0.25 wt % phloroglucinol",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "3.50 g 脂质混合物与 1.50 g 含药水相配成的整批凝胶含 MLO 67.90 wt%、亚油酸 2.10 wt%、缓冲液 29.93 wt%、间苯三酚 0.08 wt%。释放用样品另经 pH 2 过量含药溶液平衡 3 天，平衡后的凝胶组成未知。"
+  },
+  {
+   "label": "ML97_LA3_pH7_blank",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monolinolein",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 67.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic acid",
+     "class": "oil",
+     "wt_pct": 2.1,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "完整组成适用于偏光显微镜实际测试的 pH 7 凝胶。脂质占整体 70.00 wt%，其中 MLO 与亚油酸的质量比为 97:3。同标签另含过量水相平衡后的 SAXS、扩散和背景空白样品，这些样品的最终含水量未知。"
+  },
+  {
+   "label": "ML97_LA3_pH2_blank",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monolinolein",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 67.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "linoleic acid",
+     "canonical": "other:linoleic acid",
+     "class": "oil",
+     "wt_pct": 2.1,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "完整组成适用于偏光显微镜实际测试的 pH 2 凝胶。脂质占整体 70.00 wt%，其中 MLO 与亚油酸的质量比为 97:3。同标签另含过量水相平衡后的 SAXS、扩散和背景空白样品，这些样品的最终含水量未知。"
+  },
+  {
+   "label": "ML100_pH7_blank",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monolinolein",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 70.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "pH 7 偏光显微镜对照。100% 指脂质部分全部使用 Dimodan U/J。整块凝胶的脂质与水相按对应对照条件取 70:30。"
+  },
+  {
+   "label": "ML100_pH2_blank",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monolinolein",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 70.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "water solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "pH 2 偏光显微镜对照。100% 指脂质部分全部使用 Dimodan U/J。整块凝胶的脂质与水相按对应对照条件取 70:30。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Fixed pH 2 release",
+   "label": "97_3_pH2_loaded",
+   "dose_mg": null,
+   "sample_amount": "0.19 cm³ bulk mesophase",
+   "area_cm2": 0.77,
+   "how": "两端总暴露面积为 2 × 0.385 cm²。文中未给出平衡后每管凝胶所含药物的质量。",
+   "evidence": "The LLC sample with a volume of 0.19 cm3 was exposed to the excess solution with a volume of 2.31 cm3 via two free surfaces of 0.385 cm2 each."
+  },
+  {
+   "test": "Fixed pH 7 release",
+   "label": "97_3_pH7_loaded",
+   "dose_mg": null,
+   "sample_amount": "0.19 cm³ bulk mesophase",
+   "area_cm2": 0.77,
+   "how": "两端总暴露面积为 2 × 0.385 cm²。文中未给出平衡后每管凝胶所含药物的质量。",
+   "evidence": "The LLC sample with a volume of 0.19 cm3 was exposed to the excess solution with a volume of 2.31 cm3 via two free surfaces of 0.385 cm2 each."
+  },
+  {
+   "test": "Sequential pH 7 → 2 → 7 release",
+   "label": "97_3_pH7_loaded",
+   "dose_mg": null,
+   "sample_amount": "0.19 cm³ bulk mesophase",
+   "area_cm2": 0.77,
+   "how": "顺序切换试验沿用同一装置，两端总暴露面积为 0.77 cm²。起始 pH 7 凝胶在平衡后的单管载药量未报告。",
+   "evidence": "the release study was also carried out by switching the pH between the values of 7 and 2 using the same setup"
+  },
+  {
+   "test": "R1_pH7 [agy] Fig 5a, Fig 5b",
+   "label": "ML97_LA3_pH7_drug",
+   "dose_mg": null,
+   "sample_amount": "0.19 cm³ bulk mesophase",
+   "area_cm2": 0.77,
+   "how": "对应图 5 的固定 pH 7 试验。两端总暴露面积为 0.77 cm²。单管平衡后载药量未报告。",
+   "evidence": "The LLC sample with a volume of 0.19 cm3 was exposed to the excess solution with a volume of 2.31 cm3 via two free surfaces of 0.385 cm2 each."
+  },
+  {
+   "test": "R2_pH2 [agy] Fig 5a, Fig 5b",
+   "label": "ML97_LA3_pH2_drug",
+   "dose_mg": null,
+   "sample_amount": "0.19 cm³ bulk mesophase",
+   "area_cm2": 0.77,
+   "how": "对应图 5 的固定 pH 2 试验。两端总暴露面积为 0.77 cm²。单管平衡后载药量未报告。",
+   "evidence": "The LLC sample with a volume of 0.19 cm3 was exposed to the excess solution with a volume of 2.31 cm3 via two free surfaces of 0.385 cm2 each."
+  }
+ ],
+ "flags": [
+  "water 汇总 KCl/HEPES 缓冲水相，150 mM 指总离子强度。pH 2 用盐酸调节，pH 7 用氢氧化钠调节。混合脂质所用乙醇已蒸除，随后又经真空干燥。",
+  "初配含药凝胶的间苯三酚质量分数为 30% × 0.25% = 0.075 wt%，扣除药物后的缓冲液为 29.925 wt%。两项分别保留两位小数后，初配组成合计 100.01 wt%。5.00 g 整批初配凝胶含药 3.75 mg，单个释放池仅取其中一部分，并另经含药外液平衡。",
+  "图 5a 的百分数以长时间平台归一化，作者假设最终释放 100%。图 5b 明确以 mol/cm² 表示释放量。外侧 2.31 cm³ 含药平衡液在释放开始前被换出，其药量不能计入单管凝胶剂量。",
+  "图 6 对应顺序切换 pH 的释放曲线，正文另报各阶段斜率。所给图注仅明确横轴为时间平方根，缺少纵轴单位。提取记录的 unit 为 other，max_value 为 0.0，与正文的正斜率不符。需核对原图纵轴和数字化点值后才能换算。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

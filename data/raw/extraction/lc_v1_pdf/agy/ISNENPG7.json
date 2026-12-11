@@ -1,0 +1,943 @@
+{
+ "pmid": "42735822",
+ "pmcid": null,
+ "doi": "10.1016/j.ijpharm.2026.127386",
+ "year": 2026,
+ "journal": "International Journal of Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable solvent-exchange LLC precursor forming a bicontinuous cubic depot in situ for prolonged postoperative analgesia"
+ },
+ "system": "GMO and SPC (plus screened GTO, SMO, PC) with ethanol, Tween 20, and PEG400",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": "subcutaneous (rat, dorsal, 25G)"
+ },
+ "drugs": [
+  {
+   "name": "bupivacaine",
+   "salt_form": "base",
+   "loading_raw": "130 mg/g optimized; 100, 130, 160, and ≥170 mg/g screened",
+   "src": "Sections 2.1, 2.2, 3.1, 3.2"
+  }
+ ],
+ "comp_unit": "% (w/w)",
+ "formulations": [
+  {
+   "label": "BUP-LLC",
+   "comp": {
+    "ethanol": 30,
+    "Tween 20": 5,
+    "PEG400": 5
+   },
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 3:7",
+    "SPC": "GMO:SPC mass ratio 3:7",
+    "BUP": "130 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Optimized precursor (pH 6.9); also tested after moist-heat sterilization at 121 °C",
+   "src": "Section 2.2"
+  },
+  {
+   "label": "BUP-LLC_100",
+   "comp": {
+    "ethanol": 30,
+    "Tween 20": 5,
+    "PEG400": 5
+   },
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 3:7",
+    "SPC": "GMO:SPC mass ratio 3:7",
+    "BUP": "100 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Finalized matrix with 100 mg/g BUP loading",
+   "src": "Section 3.2, Fig 3I"
+  },
+  {
+   "label": "BUP-LLC_160",
+   "comp": {
+    "ethanol": 30,
+    "Tween 20": 5,
+    "PEG400": 5
+   },
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 3:7",
+    "SPC": "GMO:SPC mass ratio 3:7",
+    "BUP": "160 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Finalized matrix with 160 mg/g BUP loading",
+   "src": "Section 3.2, Fig 3I"
+  },
+  {
+   "label": "GMO2_SPC8_RM",
+   "comp": {
+    "ethanol": 30,
+    "Tween 20": 5,
+    "PEG400": 5
+   },
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 2:8",
+    "SPC": "GMO:SPC mass ratio 2:8",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Final ratio screening with 5% PEG400 and 5% Tween 20",
+   "src": "Section 3.2, Fig 3H"
+  },
+  {
+   "label": "GMO3_SPC7_RM",
+   "comp": {
+    "ethanol": 30,
+    "Tween 20": 5,
+    "PEG400": 5
+   },
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 3:7",
+    "SPC": "GMO:SPC mass ratio 3:7",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "3:7 ratio in Fig 3H screening prior to drug-loading optimization in Fig 3I",
+   "src": "Section 3.2, Fig 3H"
+  },
+  {
+   "label": "GMO5_SPC5_RM",
+   "comp": {
+    "ethanol": 30,
+    "Tween 20": 5,
+    "PEG400": 5
+   },
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 5:5",
+    "SPC": "GMO:SPC mass ratio 5:5",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Final ratio screening with 5% PEG400 and 5% Tween 20",
+   "src": "Section 3.2, Fig 3H"
+  },
+  {
+   "label": "PEG3_TW5",
+   "comp": {
+    "ethanol": 30,
+    "Tween 20": 5,
+    "PEG400": 3
+   },
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "PEG400 concentration screening with 5% Tween 20",
+   "src": "Section 3.2, Fig 3G"
+  },
+  {
+   "label": "PEG5_TW5",
+   "comp": {
+    "ethanol": 30,
+    "Tween 20": 5,
+    "PEG400": 5
+   },
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Mixed release-modifier screening with 5% PEG400 and 5% Tween 20",
+   "src": "Section 3.2, Fig 3F, Fig 3G"
+  },
+  {
+   "label": "PEG7_TW5",
+   "comp": {
+    "ethanol": 30,
+    "Tween 20": 5,
+    "PEG400": 7
+   },
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "PEG400 concentration screening with 5% Tween 20",
+   "src": "Section 3.2, Fig 3G"
+  },
+  {
+   "label": "GMO/SPC",
+   "comp": {},
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "ethanol": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Base GMO/SPC BUP-LLC screening formulation without release modifiers",
+   "src": "Sections 3.1, 3.2, Fig 1A, Fig 2A"
+  },
+  {
+   "label": "GTO/SPC",
+   "comp": {},
+   "extra": {
+    "GTO": "amount not stated",
+    "SPC": "amount not stated",
+    "ethanol": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Screened triolein (GTO) / SPC BUP-LLC formulation",
+   "src": "Sections 3.1, 3.2, Fig 1B, Fig 3A"
+  },
+  {
+   "label": "SMO/SPC",
+   "comp": {},
+   "extra": {
+    "SMO": "amount not stated",
+    "SPC": "amount not stated",
+    "ethanol": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Screened sorbitan monooleate (SMO) / SPC BUP-LLC formulation",
+   "src": "Sections 3.1, 3.2, Fig 1C, Fig 3A"
+  },
+  {
+   "label": "GMO/PC",
+   "comp": {},
+   "extra": {
+    "GMO": "amount not stated",
+    "PC": "amount not stated",
+    "ethanol": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Screened GMO with egg yolk phosphatidylcholine (PC, Lipoid E80)",
+   "src": "Sections 3.1, 3.2, Fig 1D, Fig 3B"
+  },
+  {
+   "label": "GMO/SPC_MCT",
+   "comp": {},
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "ethanol": "amount not stated",
+    "MCT": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "GMO/SPC BUP-LLC with MCT as release modifier",
+   "src": "Sections 3.1, 3.2, Fig 2B, Fig 3E"
+  },
+  {
+   "label": "GMO/SPC_Triacetin",
+   "comp": {},
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "ethanol": "amount not stated",
+    "triacetin": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "GMO/SPC BUP-LLC with triacetin as release modifier",
+   "src": "Sections 3.1, 3.2, Fig 2C, Fig 3E"
+  },
+  {
+   "label": "GMO/SPC_PEG400",
+   "comp": {},
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "ethanol": "amount not stated",
+    "PEG400": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "GMO/SPC BUP-LLC with PEG400 alone as release modifier",
+   "src": "Sections 3.1, 3.2, Fig 2D, Fig 3E"
+  },
+  {
+   "label": "GMO/SPC_MaleicAcid",
+   "comp": {},
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "ethanol": "amount not stated",
+    "maleic acid": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Listed as malic acid in Section 2.1 and maleic acid in Fig 2E and text",
+   "src": "Sections 3.1, 3.2, Fig 2E, Fig 3E"
+  },
+  {
+   "label": "GMO/SPC_Tween20",
+   "comp": {},
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "ethanol": "amount not stated",
+    "Tween 20": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "GMO/SPC BUP-LLC with Tween 20 alone as release modifier",
+   "src": "Sections 3.1, 3.2, Fig 2F, Fig 3E"
+  },
+  {
+   "label": "GMO3_SPC7",
+   "comp": {},
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 3:7",
+    "SPC": "GMO:SPC mass ratio 3:7",
+    "ethanol": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Initial GMO:SPC 3:7 ratio screening without release modifiers",
+   "src": "Section 3.2, Fig 3C"
+  },
+  {
+   "label": "GMO5_SPC5",
+   "comp": {},
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 5:5",
+    "SPC": "GMO:SPC mass ratio 5:5",
+    "ethanol": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Initial GMO:SPC 5:5 ratio screening without release modifiers",
+   "src": "Section 3.2, Fig 3C"
+  },
+  {
+   "label": "EtOH20",
+   "comp": {
+    "ethanol": 20
+   },
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Ethanol concentration screening (20% w/w)",
+   "src": "Section 3.2, Fig 3D"
+  },
+  {
+   "label": "EtOH30",
+   "comp": {
+    "ethanol": 30
+   },
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Ethanol concentration screening (30% w/w)",
+   "src": "Section 3.2, Fig 3D"
+  },
+  {
+   "label": "EtOH40",
+   "comp": {
+    "ethanol": 40
+   },
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "BUP": "amount not stated"
+   },
+   "drug_loaded": true,
+   "note": "Ethanol concentration screening (40% w/w)",
+   "src": "Section 3.2, Fig 3D"
+  },
+  {
+   "label": "GMO1_SPC9",
+   "comp": {},
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 1:9",
+    "SPC": "GMO:SPC mass ratio 1:9",
+    "ethanol": "amount not stated"
+   },
+   "drug_loaded": false,
+   "note": "Screened out due to solidification; drug presence not stated",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GMO9_SPC1",
+   "comp": {},
+   "extra": {
+    "GMO": "GMO:SPC mass ratio 9:1",
+    "SPC": "GMO:SPC mass ratio 9:1",
+    "ethanol": "amount not stated"
+   },
+   "drug_loaded": false,
+   "note": "Screened out due to macroscopic phase separation; drug presence not stated",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GMO/SPC_BnOH",
+   "comp": {},
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "benzyl alcohol": "amount not stated"
+   },
+   "drug_loaded": false,
+   "note": "Screened out; gelled poorly into fragile discontinuous structures",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GMO/SPC_PG",
+   "comp": {},
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "propylene glycol": "amount not stated"
+   },
+   "drug_loaded": false,
+   "note": "Screened out; inadequate lipid solvency and precipitation",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GMO/SPC_NMP",
+   "comp": {},
+   "extra": {
+    "GMO": "amount not stated",
+    "SPC": "amount not stated",
+    "NMP": "amount not stated"
+   },
+   "drug_loaded": false,
+   "note": "Screened out; spontaneously solidified upon standing",
+   "src": "Section 3.1"
+  }
+ ],
+ "phase": [
+  {
+   "label": "BUP-LLC",
+   "state": "precursor before hydration",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, SAXS",
+   "src": "Sections 2.3, 3.4, Fig 5A, Fig 6A"
+  },
+  {
+   "label": "BUP-LLC",
+   "state": "hydrated gel after contact with PBS (pH 7.4, 37 °C)",
+   "temp_raw": "25 °C (SAXS)",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, SAXS",
+   "src": "Sections 2.3, 3.4, Fig 5B-C, Fig 6B"
+  },
+  {
+   "label": "BUP-LLC",
+   "state": "precursor after moist-heat sterilization (121 °C, 8–20 min)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.4, Fig 8A"
+  },
+  {
+   "label": "BUP-LLC",
+   "state": "hydrated gel from sterilized precursor (121 °C)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.4, Fig 8B-C"
+  },
+  {
+   "label": "BUP-LLC",
+   "state": "ex vivo subcutaneous depot at 30 min, 1 h, 24 h, and 72 h",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.5.2, Fig 10A-D"
+  },
+  {
+   "label": "GMO/SPC",
+   "state": "hydrated gel",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.1, Fig 1A, Fig 2A"
+  },
+  {
+   "label": "GTO/SPC",
+   "state": "hydrated gel",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.1, Fig 1B"
+  },
+  {
+   "label": "SMO/SPC",
+   "state": "hydrated gel",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.1, Fig 1C"
+  },
+  {
+   "label": "GMO/PC",
+   "state": "hydrated gel",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.1, Fig 1D"
+  },
+  {
+   "label": "GMO/SPC_MCT",
+   "state": "hydrated gel",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.1, Fig 2B"
+  },
+  {
+   "label": "GMO/SPC_Triacetin",
+   "state": "hydrated gel",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "mixed (unspecified)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.1, Fig 2C"
+  },
+  {
+   "label": "GMO/SPC_PEG400",
+   "state": "hydrated gel",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.1, Fig 2D"
+  },
+  {
+   "label": "GMO/SPC_MaleicAcid",
+   "state": "hydrated gel",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.1, Fig 2E"
+  },
+  {
+   "label": "GMO/SPC_Tween20",
+   "state": "hydrated gel",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.1, Fig 2F"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "BUP-LLC",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 30.51,
+   "sd": 0.36,
+   "unit": "mPa.s",
+   "cond": "before sterilization (n = 3)",
+   "src": "Table 1"
+  },
+  {
+   "label": "BUP-LLC",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 32.46,
+   "sd": 1.42,
+   "unit": "mPa.s",
+   "cond": "after sterilization at 121 °C for 20 min (F0 = 20, n = 3)",
+   "src": "Table 1"
+  },
+  {
+   "label": "BUP-LLC",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 27.16,
+   "sd": 3.08,
+   "unit": "mPa.s",
+   "cond": "after sterilization at 121 °C for 15 min (F0 = 15, n = 3)",
+   "src": "Table 1"
+  },
+  {
+   "label": "BUP-LLC",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 30.24,
+   "sd": 1.65,
+   "unit": "mPa.s",
+   "cond": "after sterilization at 121 °C for 12 min (F0 = 12, n = 3)",
+   "src": "Table 1"
+  },
+  {
+   "label": "BUP-LLC",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 30.41,
+   "sd": 3.69,
+   "unit": "mPa.s",
+   "cond": "after sterilization at 121 °C for 10 min (F0 = 10, n = 3)",
+   "src": "Table 1"
+  },
+  {
+   "label": "BUP-LLC",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 30.6,
+   "sd": 5.1,
+   "unit": "mPa.s",
+   "cond": "after sterilization at 121 °C for 8 min (F0 = 8, n = 3)",
+   "src": "Table 1"
+  },
+  {
+   "label": "BUP-LLC",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "within 1",
+   "sd": null,
+   "unit": "min",
+   "cond": "in PBS (pH 7.4, 37 °C)",
+   "src": "Section 3.4"
+  },
+  {
+   "label": "BUP-LLC",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable through 22G and 25G needles",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "22G at room temperature in vitro; 25G in vivo",
+   "src": "Sections 2.3, 2.10.2"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "BUP-LLC",
+    "BUP-LLC_100",
+    "BUP-LLC_160",
+    "GMO2_SPC8_RM",
+    "GMO3_SPC7_RM",
+    "GMO5_SPC5_RM",
+    "PEG3_TW5",
+    "PEG5_TW5",
+    "PEG7_TW5",
+    "GMO/SPC",
+    "GTO/SPC",
+    "SMO/SPC",
+    "GMO/PC",
+    "GMO/SPC_MCT",
+    "GMO/SPC_Triacetin",
+    "GMO/SPC_PEG400",
+    "GMO/SPC_MaleicAcid",
+    "GMO/SPC_Tween20",
+    "GMO3_SPC7",
+    "GMO5_SPC5",
+    "EtOH20",
+    "EtOH30",
+    "EtOH40"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 300,
+   "sample": "0.5 mL precursor",
+   "medium": "PBS containing 0.3% (w/v) SDS",
+   "medium_ph": 7.4,
+   "volume_ml": 40,
+   "temp_c": 37,
+   "agitation": "80 rpm",
+   "replacement": "2 mL replaced with equal volume of fresh medium",
+   "duration_raw": "72 h",
+   "sampling_raw": "1, 4, 8, 12, 24, 36, 48, 60, and 72 h",
+   "figure": "Fig 3, Fig 4",
+   "points": [
+    {
+     "label": "GMO/SPC",
+     "t_raw": 72,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 52,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2 (Fig 3A)"
+    },
+    {
+     "label": "GTO/SPC",
+     "t_raw": 72,
+     "t_unit": "h",
+     "op": "between",
+     "pct": 40,
+     "pct_hi": 45,
+     "sd": null,
+     "src": "Section 3.2 (Fig 3A)"
+    },
+    {
+     "label": "SMO/SPC",
+     "t_raw": 72,
+     "t_unit": "h",
+     "op": "between",
+     "pct": 40,
+     "pct_hi": 45,
+     "sd": null,
+     "src": "Section 3.2 (Fig 3A)"
+    },
+    {
+     "label": "GMO/PC",
+     "t_raw": 72,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 41,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2 (Fig 3B)"
+    },
+    {
+     "label": "GMO3_SPC7_RM",
+     "t_raw": 72,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 80.4,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2 (Fig 3H)"
+    },
+    {
+     "label": "BUP-LLC_100",
+     "t_raw": 72,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 84,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2 (Fig 3I)"
+    },
+    {
+     "label": "BUP-LLC",
+     "t_raw": 72,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 84,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Abstract, Section 3.2 (Fig 3I)"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "BUP-LLC",
+     "model": "Ritger-Peppas",
+     "params": "R2 = 0.9945 (0–72 h); n = 0.55 (0–8 h); n < 0.45 (8–72 h)",
+     "src": "Section 3.3, Fig 4D"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "BUP-LLC",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 275–300 g)",
+   "route": "subcutaneous",
+   "dose_raw": "0.2 mL precursor",
+   "sampling_raw": "1, 3, and 7 days",
+   "metrics": [
+    {
+     "name": "depot_integrity_duration",
+     "value": "> 72",
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "complete_biodegradation_time",
+     "value": "≤ 7",
+     "sd": null,
+     "unit": "day"
+    }
+   ],
+   "note": "Mild reversible local erythema/congestion on Days 1 and 3, normal by Day 7; no hepatorenal toxicity",
+   "src": "Sections 2.10.2, 3.5.1, 3.6, Table 3"
+  },
+  {
+   "label": "BUP-LLC",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 275–300 g)",
+   "route": "subcutaneous",
+   "dose_raw": null,
+   "sampling_raw": "1, 6, 12, 24, 48, and 72 h",
+   "metrics": [
+    {
+     "name": "local_retention_12h",
+     "value": "≈ 85",
+     "sd": null,
+     "unit": "% of dose"
+    },
+    {
+     "name": "local_retention_24h",
+     "value": "≈ 59",
+     "sd": null,
+     "unit": "% of dose"
+    },
+    {
+     "name": "local_retention_48h",
+     "value": 33,
+     "sd": null,
+     "unit": "% of dose"
+    },
+    {
+     "name": "local_retention_72h",
+     "value": "≈ 8",
+     "sd": null,
+     "unit": "% of dose"
+    }
+   ],
+   "note": "Local drug remaining at subcutaneous injection site (n = 3 per time point)",
+   "src": "Sections 2.10.4, 3.5.3, Fig 11"
+  },
+  {
+   "label": "BUP-HCl injection",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 275–300 g)",
+   "route": "subcutaneous",
+   "dose_raw": null,
+   "sampling_raw": "1, 6, 12, 24, 48, and 72 h",
+   "metrics": [
+    {
+     "name": "local_retention_12h",
+     "value": "< 20",
+     "sd": null,
+     "unit": "% of dose"
+    }
+   ],
+   "note": "Commercial 5 mg/mL BUP-HCl injection; negligible local levels detectable beyond 24 h",
+   "src": "Sections 2.1, 2.10.4, 3.5.3, Fig 11"
+  },
+  {
+   "label": "BUP-LLC",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 275–300 g)",
+   "route": "subcutaneous",
+   "dose_raw": "13 mg/kg (equivalent BUP base)",
+   "sampling_raw": "0.5, 1, 2, 4, 8, 12, 24, 36, 48, 72, and 96 h",
+   "metrics": [
+    {
+     "name": "effective_analgesia_duration",
+     "value": "> 96",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Cutaneous pinprick withdrawal test (n = 5); pain response remained below 3/6 threshold past 96 h",
+   "src": "Sections 2.10.3, 3.5.4, Fig 12"
+  },
+  {
+   "label": "BUP-HCl injection",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 275–300 g)",
+   "route": "subcutaneous",
+   "dose_raw": "13 mg/kg (equivalent BUP base)",
+   "sampling_raw": "0.5, 1, 2, 4, 8, 12, 24, 36, 48, 72, and 96 h",
+   "metrics": [
+    {
+     "name": "effective_analgesia_duration",
+     "value": 24,
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Commercial 5 mg/mL BUP-HCl injection (n = 5); mean pain response exceeded 3/6 after 24 h",
+   "src": "Sections 2.1, 2.10.3, 3.5.4, Fig 12"
+  }
+ ],
+ "digitize": [
+  "Fig 3A: release curves of 3 formulations (GMO/SPC, GTO/SPC, SMO/SPC) over 72 h",
+  "Fig 3B: release curves of 2 formulations (GMO/SPC, GMO/PC) over 72 h",
+  "Fig 3C: release curves for GMO:SPC mass ratio screening over 72 h",
+  "Fig 3D: release curves for ethanol concentration screening (20–40% w/w) over 72 h",
+  "Fig 3E: release curves for single release modifiers over 72 h",
+  "Fig 3F: release curves for single vs mixed release modifiers over 72 h",
+  "Fig 3G: release curves of 3 PEG400 concentrations (3%, 5%, 7% with 5% Tween 20) over 72 h",
+  "Fig 3H: release curves of 3 GMO:SPC ratios (2:8, 3:7, 5:5 with 5% PEG400 + 5% Tween 20) over 72 h",
+  "Fig 3I: release curves of 3 BUP loadings (100, 130, 160 mg/g) over 72 h",
+  "Fig 4A-D: 4 kinetic model fit plots of BUP-LLC release over 72 h",
+  "Fig 6A-B: 2 SAXS scattering curves (BUP-LLC precursor and hydrated gel)",
+  "Fig 7A-D: 4 rheological plots (steady-shear viscosity, frequency sweep G'/G'', temperature sweep) of BUP-LLC",
+  "Fig 11: 2 in vivo local BUP retention curves (BUP-LLC and BUP-HCl) over 72 h",
+  "Fig 12: 2 cutaneous pain response curves (BUP-LLC and BUP-HCl) over 96 h"
+ ],
+ "flags": [
+  "No composition table; % (w/w) for ethanol/modifiers, GMO:SPC mass ratio, and mg/g BUP basis (vehicle vs total) is not explicitly specified.",
+  "Single-factor screening formulations in Sections 3.1–3.2 (Figs 1–3) omit fixed baseline concentrations of lipids, ethanol, modifiers, or BUP.",
+  "Additive is listed as malic acid in Section 2.1 Materials but called maleic acid in Fig 2E and Sections 3.1–3.2.",
+  "In vitro release medium (PBS pH 7.4) contained 0.3% (w/v) SDS surfactant to maintain sink conditions.",
+  "GMO:SPC 3:7 with 5% PEG400 + 5% Tween 20 released ~80.4% at 72 h (Fig 3H) vs ~84% in Fig 3I.",
+  "Only hydrated optimal BUP-LLC was confirmed Pn3m by SAXS; PLM-only dark observations are recorded as isotropic (PLM).",
+  "Fig 7 caption swaps panels C and D relative to Section 3.4 text (shear-thinning vs frequency sweep G'/G'').",
+  "Table 1 precursor viscosity values (~27–32 mPa.s) do not specify measurement shear rate or temperature.",
+  "BUP-LLC uses bupivacaine base, whereas commercial in vivo control is bupivacaine HCl injection (dosed at equivalent base in analgesia test).",
+  "Fig 10 caption lists 30 min, 1, 24, and 72 h depots, whereas Section 3.5.2 mentions 1, 24, and 72 h."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

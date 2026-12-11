@@ -1,0 +1,147 @@
+{
+ "study_id": "RCFMX8HR",
+ "drug": {
+  "name": "alpha-beta arteether",
+  "loading_raw": "100 mg dissolved in 1mL of preconcentrate",
+  "salt_form": ""
+ },
+ "comp_unit": "mL per 1mL preconcentrate mixture",
+ "FORMULATIONS": [
+  {
+   "label": "LLCPr blank",
+   "comp": {
+    "ethyl oleate and DBS": 0.4,
+    "Tween 80": 0.4,
+    "Soluphor P": 0.2
+   },
+   "extra": {
+    "ethyl oleate:DBS": "1:1"
+   },
+   "drug_loaded": false,
+   "note": "Polymer-free vehicle before ART addition."
+  },
+  {
+   "label": "P-LLCPr blank",
+   "comp": {
+    "ethyl oleate and DBS": 0.4,
+    "Tween 80": 0.4,
+    "Soluphor P": 0.2
+   },
+   "extra": {
+    "ethyl oleate:DBS": "1:1",
+    "PLGA": "Present, amount unreported"
+   },
+   "drug_loaded": false,
+   "note": "Polymer-containing vehicle before ART addition."
+  },
+  {
+   "label": "LLCPr",
+   "comp": {
+    "ethyl oleate and DBS": 0.4,
+    "Tween 80": 0.4,
+    "Soluphor P": 0.2,
+    "ethyl oleate": 0.2,
+    "DBS": 0.2
+   },
+   "extra": {
+    "ethyl oleate:DBS": "1:1",
+    "ART": "100 mg in 1mL mixture"
+   },
+   "drug_loaded": true,
+   "note": "Measured ART content 98.6±2 mg/mL (98.6%).",
+   "comp_sources": {
+    "codex": {
+     "ethyl oleate and DBS": 0.4,
+     "Tween 80": 0.4,
+     "Soluphor P": 0.2
+    },
+    "agy": {
+     "ethyl oleate": 0.2,
+     "DBS": 0.2,
+     "Tween 80": 0.4,
+     "Soluphor P": 0.2
+    }
+   }
+  },
+  {
+   "label": "P-LLCPr",
+   "comp": {
+    "ethyl oleate and DBS": 0.4,
+    "Tween 80": 0.4,
+    "Soluphor P": 0.2,
+    "ethyl oleate": 0.2,
+    "DBS": 0.2
+   },
+   "extra": {
+    "ethyl oleate:DBS": "1:1",
+    "PLGA": "Present, amount unreported",
+    "ART": "100 mg in 1mL mixture"
+   },
+   "drug_loaded": true,
+   "note": "Measured ART content 99.8±0.3 mg/mL (99.8 %).",
+   "comp_sources": {
+    "codex": {
+     "ethyl oleate and DBS": 0.4,
+     "Tween 80": 0.4,
+     "Soluphor P": 0.2
+    },
+    "agy": {
+     "ethyl oleate": 0.2,
+     "DBS": 0.2,
+     "Tween 80": 0.4,
+     "Soluphor P": 0.2
+    }
+   }
+  },
+  {
+   "label": "Coumarin loaded LLCPr",
+   "comp": {
+    "ethyl oleate and DBS": 0.4,
+    "Tween 80": 0.4,
+    "Soluphor P": 0.2
+   },
+   "extra": {
+    "ethyl oleate:DBS": "1:1",
+    "ART": "100 mg in 1mL mixture",
+    "coumarin": "1mg/mL"
+   },
+   "drug_loaded": true,
+   "note": "Tracer added to drug-loaded precursor for implant visualization."
+  },
+  {
+   "label": "Coumarin loaded P-LLCPr",
+   "comp": {
+    "ethyl oleate and DBS": 0.4,
+    "Tween 80": 0.4,
+    "Soluphor P": 0.2
+   },
+   "extra": {
+    "ethyl oleate:DBS": "1:1",
+    "PLGA": "Present, amount unreported",
+    "ART": "100 mg in 1mL mixture",
+    "coumarin": "1mg/mL"
+   },
+   "drug_loaded": true,
+   "note": "Tracer added to drug-loaded precursor for implant visualization."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Ex vivo release from excised Gallus gallus domesticus extensor digitorum longus muscle in an organ bath",
+   "labels": [
+    "ART solution",
+    "LLCPr",
+    "P-LLCPr"
+   ],
+   "sample": "Equivalent to 10mg of ART injected 0.75mm into muscle through a 21G needle",
+   "medium": "PBS comprising 0.5% Tween 80",
+   "volume_ml": 50,
+   "apparatus": "other",
+   "figure": "Fig 8"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "ART solution"
+ ],
+ "NON_PERCENT_SERIES": []
+}

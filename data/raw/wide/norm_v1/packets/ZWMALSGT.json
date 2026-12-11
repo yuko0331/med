@@ -1,0 +1,213 @@
+{
+ "study_id": "ZWMALSGT",
+ "drug": {
+  "name": "sinomenine",
+  "loading_raw": "6, 8, and 12 mg/g",
+  "salt_form": "hydrochloride"
+ },
+ "comp_unit": "% by weight of vehicle",
+ "FORMULATIONS": [
+  {
+   "label": "F1",
+   "comp": {
+    "PT": 64,
+    "ET": 16,
+    "water": 20
+   },
+   "extra": {
+    "SMH": "6 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Optimal ISV2. Precursor pH 5.20±0.06.",
+   "comp_alias": {
+    "phytantriol": 64,
+    "ethanol": 16,
+    "water": 20
+   }
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "PT": 56,
+    "ET": 24,
+    "water": 20
+   },
+   "extra": {
+    "SMH": "6 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Precursor pH 5.14±0.05.",
+   "comp_alias": {
+    "phytantriol": 56,
+    "ethanol": 24,
+    "water": 20
+   }
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "PT": 48,
+    "ET": 32,
+    "water": 20
+   },
+   "extra": {
+    "SMH": "6 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Precursor pH 5.08±0.04.",
+   "comp_alias": {
+    "phytantriol": 48,
+    "ethanol": 32,
+    "water": 20
+   }
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "PT": 68,
+    "ET": 17,
+    "water": 15
+   },
+   "extra": {
+    "SMH": "6 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Precursor pH 5.23±0.07.",
+   "comp_alias": {
+    "phytantriol": 68,
+    "ethanol": 17,
+    "water": 15
+   }
+  },
+  {
+   "label": "F5",
+   "comp": {
+    "PT": 72,
+    "ET": 18,
+    "water": 10
+   },
+   "extra": {
+    "SMH": "6 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Precursor pH 5.26±0.04.",
+   "comp_alias": {
+    "phytantriol": 72,
+    "ethanol": 18,
+    "water": 10
+   }
+  },
+  {
+   "label": "F1_8mg/g",
+   "comp": {
+    "PT": 64,
+    "ET": 16,
+    "water": 20
+   },
+   "extra": {
+    "SMH": "8 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Drug-loading comparison.",
+   "comp_alias": {
+    "phytantriol": 64,
+    "ethanol": 16,
+    "water": 20
+   }
+  },
+  {
+   "label": "F1_12mg/g",
+   "comp": {
+    "PT": 64,
+    "ET": 16,
+    "water": 20
+   },
+   "extra": {
+    "SMH": "12 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Drug-loading comparison.",
+   "comp_alias": {
+    "phytantriol": 64,
+    "ethanol": 16,
+    "water": 20
+   }
+  },
+  {
+   "label": "F1_blank",
+   "comp": {
+    "PT": 64,
+    "ET": 16,
+    "water": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Drug-free SAXS comparison.",
+   "comp_alias": {
+    "phytantriol": 64,
+    "ethanol": 16,
+    "water": 20
+   }
+  },
+  {
+   "label": "ISH2",
+   "comp": {
+    "PT": 60.8,
+    "VitEA": 3.2,
+    "ET": 16,
+    "water": 20
+   },
+   "extra": {
+    "SMH": "6 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Precursor pH 5.51.",
+   "comp_alias": {
+    "phytantriol": 60.8,
+    "vitamin E acetate": 3.2,
+    "ethanol": 16,
+    "water": 20
+   }
+  },
+  {
+   "label": "ISH2_blank",
+   "comp": {
+    "PT": 60.8,
+    "VitEA": 3.2,
+    "ET": 16,
+    "water": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Drug-free SAXS comparison.",
+   "comp_alias": {
+    "phytantriol": 60.8,
+    "vitamin E acetate": 3.2,
+    "ethanol": 16,
+    "water": 20
+   }
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro SMH release by dialysis membrane diffusion",
+   "labels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F1_8mg/g",
+    "F1_12mg/g",
+    "ISH2"
+   ],
+   "sample": "0.5 g formulation per 6-cm dialysis bag (14,000 Da MWCO), in triplicate",
+   "medium": "PBS with sodium azide (0.02%, w/v)",
+   "volume_ml": 6,
+   "apparatus": "dialysis_bag",
+   "figure": "Figs. 3, 4, 5, and 8"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

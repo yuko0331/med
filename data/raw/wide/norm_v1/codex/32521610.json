@@ -1,0 +1,470 @@
+{
+ "study_id": "32521610",
+ "formulations": [
+  {
+   "label": "Hexagonal phase without tuning agent",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin oil",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": null,
+     "raw": "VHCl",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 63.0,
+   "notes": "表 1 的文献 [37] 对照行仅定量列出 MO。讨论提到沿用了相同的水浓度，但未明确给出历史对照所用 VHCl 水溶液的浓度。其余 37.00 wt% 无法唯一分配给石蜡油、水和药物。"
+  },
+  {
+   "label": "PE10",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 53.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PE",
+     "canonical": "other:polyglycerol fatty acid esters",
+     "class": "surfactant",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin oil",
+     "class": "oil",
+     "wt_pct": 7.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water for injection",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 27.15,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 2.85,
+     "raw": "9.5% w/w VHCl in aqueous solution",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "每 100 g 凝胶含 30 g 药液，其中盐酸万古霉素 2.85 g、注射用水 27.15 g。PE 为聚甘油脂肪酸酯混合物。"
+  },
+  {
+   "label": "PE20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 43.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PE",
+     "canonical": "other:polyglycerol fatty acid esters",
+     "class": "surfactant",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin oil",
+     "class": "oil",
+     "wt_pct": 7.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water for injection",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 27.15,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 2.85,
+     "raw": "9.5% w/w VHCl in aqueous solution",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "图 2a 明列药液占凝胶的 30 wt%。药液中盐酸万古霉素占 9.5 wt%，水占 90.5 wt%。"
+  },
+  {
+   "label": "PE25",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 38.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PE",
+     "canonical": "other:polyglycerol fatty acid esters",
+     "class": "surfactant",
+     "wt_pct": 25.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin oil",
+     "class": "oil",
+     "wt_pct": 7.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water for injection",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 27.15,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 2.85,
+     "raw": "9.5% w/w VHCl in aqueous solution",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "MO、PE 和 PO 合计 70 wt%。其余 30 wt% 为含 9.5 wt% 盐酸万古霉素的水溶液。"
+  },
+  {
+   "label": "PE30",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 33.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PE",
+     "canonical": "other:polyglycerol fatty acid esters",
+     "class": "surfactant",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin oil",
+     "class": "oil",
+     "wt_pct": 7.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water for injection",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 27.15,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 2.85,
+     "raw": "9.5% w/w VHCl in aqueous solution",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "试验 II 明确给出药液占凝胶的 30 wt%，药液含 9.5 wt% 盐酸万古霉素。"
+  },
+  {
+   "label": "TC1",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin oil",
+     "class": "oil",
+     "wt_pct": 7.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TC (Lutrol® F 127)",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.3,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water for injection",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 26.85,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 2.85,
+     "raw": "9.5% w/w VHCl in aqueous solution",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "水相占凝胶的 30 wt%。水相中 TC 占 1 wt%，盐酸万古霉素占 9.5 wt%，余下 89.5 wt% 为水。"
+  },
+  {
+   "label": "TC5",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin oil",
+     "class": "oil",
+     "wt_pct": 7.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TC (Lutrol® F 127)",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 1.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water for injection",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.65,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 2.85,
+     "raw": "9.5% w/w VHCl in aqueous solution",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "水相占凝胶的 30 wt%。水相中 TC 占 5 wt%，盐酸万古霉素占 9.5 wt%，余下 85.5 wt% 为水。"
+  },
+  {
+   "label": "TC10",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PO",
+     "canonical": "other:paraffin oil",
+     "class": "oil",
+     "wt_pct": 7.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TC (Lutrol® F 127)",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 3.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water for injection",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.15,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 2.85,
+     "raw": "9.5% w/w VHCl in aqueous solution",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "图 2b 和制备方法均表明，含 10 wt% TC 和 9.5 wt% 盐酸万古霉素的水相占凝胶的 30 wt%。"
+  },
+  {
+   "label": "VHCl solution",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 94.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "vancomycin hydrochloride",
+     "wt_pct": 6.0,
+     "raw": "6 g/100 mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "试验 II 单独注入的对照药液浓度为 6 g/100 mL。按水溶液密度 1.00 g/mL 估算，100 mL 药液含盐酸万古霉素 6 g，余下 94 g 为水。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro VHCl release test I",
+   "label": "PE20",
+   "dose_mg": null,
+   "sample_amount": "10–20 mg insert",
+   "area_cm2": null,
+   "how": "10–20 mg × 0.0285 = 0.285–0.570 mg 盐酸万古霉素。单管称样量未报告。",
+   "evidence": "filled with 1 mL of the release medium and an insert (10–20 mg)"
+  },
+  {
+   "test": "In vitro VHCl release test I",
+   "label": "PE25",
+   "dose_mg": null,
+   "sample_amount": "10–20 mg insert",
+   "area_cm2": null,
+   "how": "10–20 mg × 0.0285 = 0.285–0.570 mg 盐酸万古霉素。单管称样量未报告。",
+   "evidence": "filled with 1 mL of the release medium and an insert (10–20 mg)"
+  },
+  {
+   "test": "In vitro VHCl release test I",
+   "label": "PE30",
+   "dose_mg": null,
+   "sample_amount": "10–20 mg insert",
+   "area_cm2": null,
+   "how": "10–20 mg × 0.0285 = 0.285–0.570 mg 盐酸万古霉素。单管称样量未报告。",
+   "evidence": "filled with 1 mL of the release medium and an insert (10–20 mg)"
+  },
+  {
+   "test": "In vitro VHCl release test I",
+   "label": "TC1",
+   "dose_mg": null,
+   "sample_amount": "10–20 mg insert",
+   "area_cm2": null,
+   "how": "10–20 mg × 0.0285 = 0.285–0.570 mg 盐酸万古霉素。单管称样量未报告。",
+   "evidence": "filled with 1 mL of the release medium and an insert (10–20 mg)"
+  },
+  {
+   "test": "In vitro VHCl release test I",
+   "label": "TC5",
+   "dose_mg": null,
+   "sample_amount": "10–20 mg insert",
+   "area_cm2": null,
+   "how": "10–20 mg × 0.0285 = 0.285–0.570 mg 盐酸万古霉素。单管称样量未报告。",
+   "evidence": "filled with 1 mL of the release medium and an insert (10–20 mg)"
+  },
+  {
+   "test": "In vitro VHCl release test I",
+   "label": "TC10",
+   "dose_mg": null,
+   "sample_amount": "10–20 mg insert",
+   "area_cm2": null,
+   "how": "10–20 mg × 0.0285 = 0.285–0.570 mg 盐酸万古霉素。单管称样量未报告。",
+   "evidence": "filled with 1 mL of the release medium and an insert (10–20 mg)"
+  },
+  {
+   "test": "Historical topical ocular release comparator [37]",
+   "label": "Hexagonal phase without tuning agent",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": null,
+   "how": null,
+   "evidence": "2.73 ± 0.3% VHCl released after 1440 min (24 h) [37]"
+  },
+  {
+   "test": "In vitro VHCl release test II, Scissor simulated intravitreal administration",
+   "label": "PE30",
+   "dose_mg": 28.5,
+   "sample_amount": "about 1 g",
+   "area_cm2": null,
+   "how": "约 1000 mg 凝胶 × 0.30 × 0.095 ≈ 28.50 mg 盐酸万古霉素。",
+   "evidence": "The quantity of the sample injected is about 1 g. … the bulk LCP with PE contained 30% w/w of the VHCl solution 9.5% w/w."
+  },
+  {
+   "test": "In vitro VHCl release test II, Scissor simulated intravitreal administration",
+   "label": "VHCl solution",
+   "dose_mg": 60.0,
+   "sample_amount": "about 1 g",
+   "area_cm2": null,
+   "how": "约 1 g 药液 ÷ 假定密度 1.00 g/mL × 60 mg/mL ≈ 60.00 mg 盐酸万古霉素。",
+   "evidence": "The quantity of the sample injected is about 1 g. The concentration of VHCl solution was 6 g/100 mL"
+  }
+ ],
+ "flags": [
+  "历史对照的完整组成和单管剂量需核对文献 [37]。本文给出的 2.73% 是 1440 min 时的释放百分比。",
+  "试验 I 仅能确定单管投药范围。试验 II 的两个剂量均按约 1 g 注入量估算，其中溶液对照还采用了 1.00 g/mL 的密度假设。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

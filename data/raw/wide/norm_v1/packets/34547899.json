@@ -1,0 +1,547 @@
+{
+ "study_id": "34547899",
+ "drug": {
+  "name": "diphenhydramine; carbinoxamine; azelastine; cetirizine",
+  "loading_raw": "1 mg per 100 mg of hydrated gel; 1 mg per 100 mg of hydrated gel; 1 mg for 100 mg of gel total; 1 mg for 100 mg of gel total",
+  "salt_form": "hydrochloride; maleate; hydrochloride; dihydrochloride"
+ },
+ "comp_unit": "wt % of hydrated bulk gel; cubosome drug loading refers to the gel before fragmentation",
+ "FORMULATIONS": [
+  {
+   "label": "MO_blank_bulk",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "MO": "60 mg/sample",
+    "water": "40 μL"
+   },
+   "drug_loaded": false,
+   "note": "Blank bulk gel.",
+   "comp_sources": {
+    "codex": {},
+    "agy": {
+     "MO": 60
+    }
+   }
+  },
+  {
+   "label": "MO_DPH_bulk",
+   "comp": {
+    "DPH": 1,
+    "MO": 60
+   },
+   "extra": {
+    "MO": "60 mg/sample",
+    "DPH aqueous stock": "40 μL; 100 mg in 4 mL of water",
+    "aqueous phase": "≥40 wt %"
+   },
+   "drug_loaded": true,
+   "note": "DPH was dissolved in water before addition to molten MO.",
+   "comp_sources": {
+    "codex": {
+     "DPH": 1
+    },
+    "agy": {
+     "MO": 60
+    }
+   }
+  },
+  {
+   "label": "MO_CBX_bulk",
+   "comp": {
+    "CBX": 1,
+    "MO": 60
+   },
+   "extra": {
+    "MO": "60 mg/sample",
+    "CBX aqueous stock": "40 μL; 100 mg in 4 mL of water",
+    "aqueous phase": "≥40 wt %"
+   },
+   "drug_loaded": true,
+   "note": "CBX was dissolved in water before addition to molten MO.",
+   "comp_sources": {
+    "codex": {
+     "CBX": 1
+    },
+    "agy": {
+     "MO": 60
+    }
+   }
+  },
+  {
+   "label": "MO_CZH_bulk",
+   "comp": {
+    "CZH": 1,
+    "MO": 60
+   },
+   "extra": {
+    "MO": "60 mg/sample",
+    "Milli-Q water": "40 μL"
+   },
+   "drug_loaded": true,
+   "note": "1 mg CZH was added to molten MO before hydration.",
+   "comp_sources": {
+    "codex": {
+     "CZH": 1
+    },
+    "agy": {
+     "MO": 60
+    }
+   }
+  },
+  {
+   "label": "MO_AZL_bulk",
+   "comp": {
+    "AZL": 1,
+    "MO": 60
+   },
+   "extra": {
+    "MO": "60 mg/sample",
+    "Milli-Q water": "40 μL"
+   },
+   "drug_loaded": true,
+   "note": "1 mg AZL was added to molten MO before hydration.",
+   "comp_sources": {
+    "codex": {
+     "AZL": 1
+    },
+    "agy": {
+     "MO": 60
+    }
+   }
+  },
+  {
+   "label": "MPL_blank_bulk",
+   "comp": {
+    "MPL": 50
+   },
+   "extra": {
+    "MPL": "50 mg/sample",
+    "water": "50 μL"
+   },
+   "drug_loaded": false,
+   "note": "Blank bulk gel.",
+   "comp_sources": {
+    "codex": {},
+    "agy": {
+     "MPL": 50
+    }
+   }
+  },
+  {
+   "label": "MPL_DPH_bulk",
+   "comp": {
+    "DPH": 1,
+    "MPL": 50
+   },
+   "extra": {
+    "MPL": "50 mg/sample",
+    "DPH aqueous stock": "50 μL; 80 mg in 4 mL of water",
+    "aqueous phase": "≥50 wt %"
+   },
+   "drug_loaded": true,
+   "note": "DPH was dissolved in water before addition to molten MPL.",
+   "comp_sources": {
+    "codex": {
+     "DPH": 1
+    },
+    "agy": {
+     "MPL": 50
+    }
+   }
+  },
+  {
+   "label": "MPL_CBX_bulk",
+   "comp": {
+    "CBX": 1,
+    "MPL": 50
+   },
+   "extra": {
+    "MPL": "50 mg/sample",
+    "CBX aqueous stock": "50 μL; 80 mg in 4 mL of water",
+    "aqueous phase": "≥50 wt %"
+   },
+   "drug_loaded": true,
+   "note": "CBX was dissolved in water before addition to molten MPL.",
+   "comp_sources": {
+    "codex": {
+     "CBX": 1
+    },
+    "agy": {
+     "MPL": 50
+    }
+   }
+  },
+  {
+   "label": "MPL_CZH_bulk",
+   "comp": {
+    "CZH": 1,
+    "MPL": 50
+   },
+   "extra": {
+    "MPL": "50 mg/sample",
+    "Milli-Q water": "50 μL"
+   },
+   "drug_loaded": true,
+   "note": "1 mg CZH was added to molten MPL before hydration.",
+   "comp_sources": {
+    "codex": {
+     "CZH": 1
+    },
+    "agy": {
+     "MPL": 50
+    }
+   }
+  },
+  {
+   "label": "MPL_AZL_bulk",
+   "comp": {
+    "AZL": 1,
+    "MPL": 50
+   },
+   "extra": {
+    "MPL": "50 mg/sample",
+    "Milli-Q water": "50 μL"
+   },
+   "drug_loaded": true,
+   "note": "1 mg AZL was added to molten MPL before hydration.",
+   "comp_sources": {
+    "codex": {
+     "AZL": 1
+    },
+    "agy": {
+     "MPL": 50
+    }
+   }
+  },
+  {
+   "label": "MO_blank_cub_F0",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "MO_blank_bulk": "500 mg",
+    "Pluronic F-127": "0 wt %",
+    "dispersant": "PBS"
+   },
+   "drug_loaded": false,
+   "note": "Unstabilized blank cubosomes.",
+   "comp_sources": {
+    "codex": {},
+    "agy": {
+     "MO": 60
+    }
+   }
+  },
+  {
+   "label": "MO_DPH_cub_F0",
+   "comp": {
+    "DPH": 1,
+    "MO": 60
+   },
+   "extra": {
+    "MO_DPH_bulk": "500 mg",
+    "Pluronic F-127": "0 wt %",
+    "dispersant": "PBS"
+   },
+   "drug_loaded": true,
+   "note": "Unstabilized cubosomes. EE 87.5 ± 1.4%.",
+   "comp_sources": {
+    "codex": {
+     "DPH": 1
+    },
+    "agy": {
+     "MO": 60
+    }
+   }
+  },
+  {
+   "label": "MO_CBX_cub_F0",
+   "comp": {
+    "CBX": 1,
+    "MO": 60
+   },
+   "extra": {
+    "MO_CBX_bulk": "500 mg",
+    "Pluronic F-127": "0 wt %",
+    "dispersant": "PBS"
+   },
+   "drug_loaded": true,
+   "note": "Unstabilized cubosomes. EE 90.5 ± 1.2%.",
+   "comp_sources": {
+    "codex": {
+     "CBX": 1
+    },
+    "agy": {
+     "MO": 60
+    }
+   }
+  },
+  {
+   "label": "MO_CZH_cub_F0",
+   "comp": {
+    "CZH": 1,
+    "MO": 60
+   },
+   "extra": {
+    "MO_CZH_bulk": "500 mg",
+    "Pluronic F-127": "0 wt %",
+    "dispersant": "PBS"
+   },
+   "drug_loaded": true,
+   "note": "Unstabilized cubosomes. EE 94.9 ± 0.7%.",
+   "comp_sources": {
+    "codex": {
+     "CZH": 1
+    },
+    "agy": {
+     "MO": 60
+    }
+   }
+  },
+  {
+   "label": "MO_AZL_cub_F0",
+   "comp": {
+    "AZL": 1,
+    "MO": 60
+   },
+   "extra": {
+    "MO_AZL_bulk": "500 mg",
+    "Pluronic F-127": "0 wt %",
+    "dispersant": "PBS"
+   },
+   "drug_loaded": true,
+   "note": "Unstabilized cubosomes. EE 93.1 ± 0.7%.",
+   "comp_sources": {
+    "codex": {
+     "AZL": 1
+    },
+    "agy": {
+     "MO": 60
+    }
+   }
+  },
+  {
+   "label": "MO_blank_cub_F1",
+   "comp": {
+    "MO": 60
+   },
+   "extra": {
+    "MO_blank_bulk": "500 mg",
+    "Pluronic F-127": "20 mL of 1 wt % solution in PBS"
+   },
+   "drug_loaded": false,
+   "note": "Stabilized blank cubosomes.",
+   "comp_sources": {
+    "codex": {},
+    "agy": {
+     "MO": 60
+    }
+   }
+  },
+  {
+   "label": "MO_DPH_cub_F1",
+   "comp": {
+    "DPH": 1,
+    "MO": 60
+   },
+   "extra": {
+    "MO_DPH_bulk": "500 mg",
+    "Pluronic F-127": "20 mL of 1 wt % solution in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Stabilized cubosomes. EE 87.5 ± 1.4%.",
+   "comp_sources": {
+    "codex": {
+     "DPH": 1
+    },
+    "agy": {
+     "MO": 60
+    }
+   }
+  },
+  {
+   "label": "MO_CBX_cub_F1",
+   "comp": {
+    "CBX": 1,
+    "MO": 60
+   },
+   "extra": {
+    "MO_CBX_bulk": "500 mg",
+    "Pluronic F-127": "20 mL of 1 wt % solution in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Stabilized cubosomes. EE 90.5 ± 1.2%.",
+   "comp_sources": {
+    "codex": {
+     "CBX": 1
+    },
+    "agy": {
+     "MO": 60
+    }
+   }
+  },
+  {
+   "label": "MO_CZH_cub_F1",
+   "comp": {
+    "CZH": 1,
+    "MO": 60
+   },
+   "extra": {
+    "MO_CZH_bulk": "500 mg",
+    "Pluronic F-127": "20 mL of 1 wt % solution in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Stabilized cubosomes. EE 94.9 ± 0.7%.",
+   "comp_sources": {
+    "codex": {
+     "CZH": 1
+    },
+    "agy": {
+     "MO": 60
+    }
+   }
+  },
+  {
+   "label": "MO_AZL_cub_F1",
+   "comp": {
+    "AZL": 1,
+    "MO": 60
+   },
+   "extra": {
+    "MO_AZL_bulk": "500 mg",
+    "Pluronic F-127": "20 mL of 1 wt % solution in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Stabilized cubosomes. EE 93.1 ± 0.7%.",
+   "comp_sources": {
+    "codex": {
+     "AZL": 1
+    },
+    "agy": {
+     "MO": 60
+    }
+   }
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Bulk gel release in PBS",
+   "labels": [
+    "MO_DPH_bulk",
+    "MPL_DPH_bulk",
+    "MO_CBX_bulk",
+    "MPL_CBX_bulk",
+    "MO_CZH_bulk",
+    "MPL_CZH_bulk",
+    "MO_AZL_bulk",
+    "MPL_AZL_bulk"
+   ],
+   "sample": "bulk gel at 1 wt % drug loading",
+   "medium": "PBS",
+   "volume_ml": null,
+   "apparatus": "membraneless",
+   "figure": "Fig 6"
+  },
+  {
+   "test": "Bulk gel release in SNF",
+   "labels": [
+    "MO_DPH_bulk",
+    "MPL_DPH_bulk",
+    "MO_CBX_bulk",
+    "MPL_CBX_bulk",
+    "MO_CZH_bulk",
+    "MPL_CZH_bulk",
+    "MO_AZL_bulk",
+    "MPL_AZL_bulk"
+   ],
+   "sample": "bulk gel at 1 wt % drug loading",
+   "medium": "simulated nasal fluid (SNF)",
+   "volume_ml": null,
+   "apparatus": "membraneless",
+   "figure": "Fig 6"
+  },
+  {
+   "test": "Bulk gel release in FaSSGF",
+   "labels": [
+    "MO_DPH_bulk",
+    "MPL_DPH_bulk",
+    "MO_CBX_bulk",
+    "MPL_CBX_bulk",
+    "MO_CZH_bulk",
+    "MPL_CZH_bulk",
+    "MO_AZL_bulk",
+    "MPL_AZL_bulk"
+   ],
+   "sample": "bulk gel at 1 wt % drug loading",
+   "medium": "fasted state simulated gastric fluid (FaSSGF)",
+   "volume_ml": null,
+   "apparatus": "membraneless",
+   "figure": "Fig 6"
+  },
+  {
+   "test": "MO cubosome release in PBS",
+   "labels": [
+    "MO_DPH_cub_F1",
+    "MO_CBX_cub_F1",
+    "MO_CZH_cub_F1",
+    "MO_AZL_cub_F1"
+   ],
+   "sample": "MO cubosome dispersion in a Pur-A-Lyzer dialysis device, MWCO 6–8 kDa",
+   "medium": "PBS",
+   "volume_ml": 15,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 7"
+  },
+  {
+   "test": "MO cubosome release in SNF",
+   "labels": [
+    "MO_DPH_cub_F1",
+    "MO_CBX_cub_F1",
+    "MO_CZH_cub_F1",
+    "MO_AZL_cub_F1"
+   ],
+   "sample": "MO cubosome dispersion in a Pur-A-Lyzer dialysis device, MWCO 6–8 kDa",
+   "medium": "simulated nasal fluid (SNF)",
+   "volume_ml": 15,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 7"
+  },
+  {
+   "test": "MO cubosome release in FaSSGF",
+   "labels": [
+    "MO_DPH_cub_F1",
+    "MO_CBX_cub_F1",
+    "MO_CZH_cub_F1",
+    "MO_AZL_cub_F1"
+   ],
+   "sample": "MO cubosome dispersion in a Pur-A-Lyzer dialysis device, MWCO 6–8 kDa",
+   "medium": "fasted state simulated gastric fluid (FaSSGF)",
+   "volume_ml": 15,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 7"
+  },
+  {
+   "test": "As-received crystalline drug dissolution",
+   "labels": [
+    "free DPH",
+    "free CBX",
+    "free CZH",
+    "free AZL"
+   ],
+   "sample": "as-received crystalline drug in Duran flasks under sink conditions",
+   "medium": "PBS, SNF, and FaSSGF tested separately; medium for the quoted AZL percentages unspecified",
+   "volume_ml": 100,
+   "apparatus": "other",
+   "figure": "Fig 5"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "free DPH",
+  "free CBX",
+  "free CZH",
+  "free AZL"
+ ],
+ "NON_PERCENT_SERIES": []
+}

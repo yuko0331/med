@@ -1,0 +1,244 @@
+{
+ "study_id": "32698376",
+ "drug": {
+  "name": "p-nitrophenyl phosphate; alkaline phosphatase",
+  "loading_raw": "31 µL of 5 × 10−3 M in TRIS pH 7.5 per doubled lipid film (theoretical 6 × 10−5 M in 2.5 mL); 16 U/mL in TRIS pH 7.5 hydrating doubled lipid film (theoretical 0.2 U/mL in 2.5 mL cuvette)",
+  "salt_form": ""
+ },
+ "comp_unit": "% w/w in final lipid mixture",
+ "FORMULATIONS": [
+  {
+   "label": "0% SS",
+   "comp": {
+    "sucrose stearate": 0
+   },
+   "extra": {
+    "phytantriol": "30 mg",
+    "Milli-Q water": "16 μL (excess water)"
+   },
+   "drug_loaded": false,
+   "note": "Blank Phyt/H2O mesophase; Table 1 lattice parameters from ref [37]"
+  },
+  {
+   "label": "5% SS",
+   "comp": {
+    "sucrose stearate": 5
+   },
+   "extra": {
+    "phytantriol": "30 mg",
+    "Milli-Q water": "16 μL (excess water)"
+   },
+   "drug_loaded": false,
+   "note": "Blank Phyt/SS/H2O mesophase for SAXS"
+  },
+  {
+   "label": "10% SS",
+   "comp": {
+    "sucrose stearate": 10
+   },
+   "extra": {
+    "phytantriol": "30 mg",
+    "Milli-Q water": "16 μL (excess water)"
+   },
+   "drug_loaded": false,
+   "note": "Blank Phyt/SS/H2O mesophase for SAXS"
+  },
+  {
+   "label": "15% SS",
+   "comp": {
+    "sucrose stearate": 15
+   },
+   "extra": {
+    "phytantriol": "30 mg",
+    "Milli-Q water": "16 μL (excess water)"
+   },
+   "drug_loaded": false,
+   "note": "Blank Phyt/SS/H2O mesophase for SAXS"
+  },
+  {
+   "label": "Phyt",
+   "comp": {
+    "sucrose stearate": 0
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "31 µL containing 5 × 10−3 M p-nitrophenyl phosphate"
+   },
+   "drug_loaded": true,
+   "note": "p-nitrophenyl phosphate confined in bulk cubic phase"
+  },
+  {
+   "label": "Phyt/5% SS",
+   "comp": {
+    "sucrose stearate": 5
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "31 µL containing 5 × 10−3 M p-nitrophenyl phosphate"
+   },
+   "drug_loaded": true,
+   "note": "p-nitrophenyl phosphate confined in bulk cubic phase"
+  },
+  {
+   "label": "Phyt/10% SS",
+   "comp": {
+    "sucrose stearate": 10
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "31 µL containing 5 × 10−3 M p-nitrophenyl phosphate"
+   },
+   "drug_loaded": true,
+   "note": "p-nitrophenyl phosphate confined in bulk cubic phase"
+  },
+  {
+   "label": "Phyt/15% SS",
+   "comp": {
+    "sucrose stearate": 15
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "31 µL containing 5 × 10−3 M p-nitrophenyl phosphate"
+   },
+   "drug_loaded": true,
+   "note": "p-nitrophenyl phosphate confined in bulk cubic phase"
+  },
+  {
+   "label": "Phyt_AP",
+   "comp": {
+    "sucrose stearate": 0
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "16 U/mL alkaline phosphatase solution (theoretical 0.2 U/mL in 2.5 mL)"
+   },
+   "drug_loaded": true,
+   "note": "Alkaline phosphatase confined in bulk cubic phase"
+  },
+  {
+   "label": "Phyt/5% SS_AP",
+   "comp": {
+    "sucrose stearate": 5
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "16 U/mL alkaline phosphatase solution (theoretical 0.2 U/mL in 2.5 mL)"
+   },
+   "drug_loaded": true,
+   "note": "Alkaline phosphatase confined in bulk cubic phase"
+  },
+  {
+   "label": "Phyt/10% SS_AP",
+   "comp": {
+    "sucrose stearate": 10
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "16 U/mL alkaline phosphatase solution (theoretical 0.2 U/mL in 2.5 mL)"
+   },
+   "drug_loaded": true,
+   "note": "Alkaline phosphatase confined in bulk cubic phase"
+  },
+  {
+   "label": "Phyt/15% SS_AP",
+   "comp": {
+    "sucrose stearate": 15
+   },
+   "extra": {
+    "phytantriol": "doubled amount vs 30 mg SAXS protocol",
+    "TRIS buffer pH 7.5": "16 U/mL alkaline phosphatase solution (theoretical 0.2 U/mL in 2.5 mL)"
+   },
+   "drug_loaded": true,
+   "note": "Alkaline phosphatase confined in bulk cubic phase"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "R1_substrate_confinement",
+   "labels": [
+    "Phyt",
+    "Phyt/5% SS",
+    "Phyt/10% SS",
+    "Phyt/15% SS"
+   ],
+   "sample": "bulk cubic phase in plastic ring at top of cuvette",
+   "medium": "0.2 U/mL alkaline phosphatase in TRIS buffer",
+   "volume_ml": 2.5,
+   "apparatus": "membraneless",
+   "figure": "Fig 3b, Fig 3c, Fig 3d, Fig 5b"
+  },
+  {
+   "test": "R2_enzyme_confinement",
+   "labels": [
+    "Phyt_AP",
+    "Phyt/5% SS_AP",
+    "Phyt/10% SS_AP",
+    "Phyt/15% SS_AP"
+   ],
+   "sample": "bulk cubic phase in plastic ring at top of cuvette",
+   "medium": "6 × 10−5 M p-nitrophenyl phosphate in TRIS buffer",
+   "volume_ml": 2.5,
+   "apparatus": "membraneless",
+   "figure": "Fig 4b, Fig 4c, Fig 4d, Fig 5b"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": [
+  {
+   "test": "R1_substrate_confinement",
+   "label": "Phyt",
+   "unit": "other",
+   "n_points": 27,
+   "max_value": 0.302
+  },
+  {
+   "test": "R1_substrate_confinement",
+   "label": "Phyt/5% SS",
+   "unit": "other",
+   "n_points": 25,
+   "max_value": 0.321
+  },
+  {
+   "test": "R1_substrate_confinement",
+   "label": "Phyt/10% SS",
+   "unit": "other",
+   "n_points": 26,
+   "max_value": 0.354
+  },
+  {
+   "test": "R1_substrate_confinement",
+   "label": "Phyt/15% SS",
+   "unit": "other",
+   "n_points": 25,
+   "max_value": 0.424
+  },
+  {
+   "test": "R2_enzyme_confinement",
+   "label": "Phyt/10% SS_AP",
+   "unit": "other",
+   "n_points": 53,
+   "max_value": 0.3195
+  },
+  {
+   "test": "R2_enzyme_confinement",
+   "label": "Phyt_AP",
+   "unit": "other",
+   "n_points": 54,
+   "max_value": 0.268
+  },
+  {
+   "test": "R2_enzyme_confinement",
+   "label": "Phyt/5% SS_AP",
+   "unit": "other",
+   "n_points": 57,
+   "max_value": 0.269
+  },
+  {
+   "test": "R2_enzyme_confinement",
+   "label": "Phyt/15% SS_AP",
+   "unit": "other",
+   "n_points": 59,
+   "max_value": 0.3755
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "study_id": "RM92IVWZ",
+ "drug": {
+  "name": "alendronate",
+  "loading_raw": "17.5 mg of alendronate powder per 800 mg LLC base",
+  "salt_form": "sodium"
+ },
+ "comp_unit": "mg per formulation batch",
+ "FORMULATIONS": [
+  {
+   "label": "F1",
+   "comp": {
+    "alendronate": 17.5,
+    "NMP": 240,
+    "PC": 280,
+    "GDO": 280
+   },
+   "extra": {
+    "NMP": "30%w/w of LLC base",
+    "PC": "35 % w/w of LLC base",
+    "GDO": "35 % w/w of LLC base"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "alendronate": 17.5,
+    "NMP": 240,
+    "PC": 280,
+    "SMO": 280
+   },
+   "extra": {
+    "NMP": "30%w/w of LLC base",
+    "PC": "35 % w/w of LLC base",
+    "SMO": "35 % w/w of LLC base"
+   },
+   "drug_loaded": true,
+   "note": "Selected for in vivo evaluation."
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "alendronate": 17.5,
+    "ethanol": 240,
+    "PC": 280,
+    "GDO": 280
+   },
+   "extra": {
+    "ethanol": "30%w/w of LLC base",
+    "PC": "35 % w/w of LLC base",
+    "GDO": "35 % w/w of LLC base"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "alendronate": 17.5,
+    "ethanol": 240,
+    "PC": 280,
+    "SMO": 280
+   },
+   "extra": {
+    "ethanol": "30%w/w of LLC base",
+    "PC": "35 % w/w of LLC base",
+    "SMO": "35 % w/w of LLC base"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "LLC Base",
+   "comp": {
+    "NMP": 240,
+    "PC": 280,
+    "SMO": 280
+   },
+   "extra": {
+    "NMP": "30%w/w of LLC base",
+    "PC": "35 % w/w of LLC base",
+    "SMO": "35 % w/w of LLC base"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free control. Batch amounts inferred from the selected F2 vehicle. Injected vehicle mass was not reported."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Cumulative in-vitro alendronate release",
+   "labels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "sample": "Formulation containing 17.5 mg alendronate and 800 mg LLC base, gelled upon buffer contact",
+   "medium": "PBS with 2 % (w/v) Tween 80",
+   "volume_ml": 75,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig. 3"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

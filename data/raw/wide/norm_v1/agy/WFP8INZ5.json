@@ -1,0 +1,620 @@
+{
+ "study_id": "WFP8INZ5",
+ "formulations": [
+  {
+   "label": "CE-forming ME",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 8.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 41.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 34.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 11.3,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 5.7,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Directly reported in Table 1 (%, w/w). Low-viscosity microemulsion comparator (~70 nm droplets) tested neat before hydration; forms a coarse emulsion rather than LLC on contact with water."
+  },
+  {
+   "label": "LC-forming ME",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 15.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 43.3,
+     "how": "reported"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 14.5,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 7.2,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Directly reported in Table 1 (%, w/w). Low-viscosity microemulsion precursor before contact with water; transitions in situ to lamellar LC upon hydration."
+  },
+  {
+   "label": "CE",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 31.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 25.67,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 8.56,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 4.28,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.01,
+   "notes": "Preformed coarse emulsion along dilution line A with 30% w/w water (Table 2). Non-aqueous 70% w/w has oil:(surfactant/cosurfactant) = 45:55 w/w (Section 2.3), and surfactant/cosurfactant is Solutol HS 15:Span 80:ethanol = 3:1:0.5 w/w (Section 2.2.1)."
+  },
+  {
+   "label": "LC (23% water)",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 23.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 15.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 41.07,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 13.69,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 6.84,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed semisolid lamellar LC mesophase along dilution line B with 23% w/w water (Table 2). Non-aqueous 77% w/w has oil:(surfactant/cosurfactant) = 20:80 w/w (Section 2.3), with Solutol HS 15:Span 80:ethanol = 3:1:0.5 w/w (Section 2.2.1)."
+  },
+  {
+   "label": "LC (30% water)",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 14.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 37.33,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 12.44,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 6.22,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 99.99,
+   "notes": "Preformed semisolid lamellar LC mesophase along dilution line B with 30% w/w water (Table 2). Non-aqueous 70% w/w has oil:(surfactant/cosurfactant) = 20:80 w/w (Section 2.3), with Solutol HS 15:Span 80:ethanol = 3:1:0.5 w/w (Section 2.2.1)."
+  },
+  {
+   "label": "CE-forming ME (progesterone)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 7.92,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 40.59,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 33.66,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 11.19,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 5.64,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "progesterone",
+     "wt_pct": 1.0,
+     "raw": "1% (w/w) final concentration",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Final progesterone concentration is 1% (w/w) of the formulation (Section 2.6); CE-forming ME vehicle components from Table 1 scaled by 0.99."
+  },
+  {
+   "label": "LC-forming ME (progesterone)",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.8,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 14.85,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 42.87,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 14.36,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 7.13,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "progesterone",
+     "wt_pct": 1.0,
+     "raw": "1% (w/w) final concentration",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "Final progesterone concentration is 1% (w/w) of the formulation (Section 2.6); LC-forming ME precursor vehicle components from Table 1 scaled by 0.99."
+  },
+  {
+   "label": "CE-forming ME (99mTc)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 9.89,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 40.16,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 33.3,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 11.07,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 5.58,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sodium pertechnetate (99mTc)",
+     "wt_pct": 0.0,
+     "raw": "20 MBq/ml final concentration from 1000 MBq/ml aqueous stock",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Spiking CE-forming ME with 1000 MBq/ml aqueous 99mTc stock to 20 MBq/ml final concentration corresponds to 2% v/v aqueous stock + 98% v/v ME vehicle (assuming ideal volume additivity). Converted to mass fractions using canonical component densities (vehicle density 0.973 g/ml, water 1.00 g/ml); carrier-free sodium pertechnetate (99mTc) mass is negligible (~2e-8 wt%, 0.00 wt%)."
+  },
+  {
+   "label": "LC-forming ME (99mTc)",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 21.63,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 14.7,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 42.42,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 14.21,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 7.05,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sodium pertechnetate (99mTc)",
+     "wt_pct": 0.0,
+     "raw": "20 MBq/ml final concentration from 1000 MBq/ml aqueous stock",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "Spiking LC-forming ME with 1000 MBq/ml aqueous 99mTc stock to 20 MBq/ml final concentration corresponds to 2% v/v aqueous stock + 98% v/v ME vehicle (assuming ideal volume additivity). Converted to mass fractions using canonical component densities (vehicle density 0.984 g/ml, water 1.00 g/ml); carrier-free sodium pertechnetate (99mTc) mass is negligible (~2e-8 wt%, 0.00 wt%)."
+  },
+  {
+   "label": "CE-forming ME (Nile Red)",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 8.0,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 41.0,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 34.0,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 11.3,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 5.7,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "Nile Red",
+     "canonical": "other:Nile_Red",
+     "class": "dye",
+     "wt_pct": 0.01,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.01,
+   "notes": "Dyed with 50 μg/ml Nile Red (Section 2.4.2). Using vehicle density 0.973 g/ml estimated from canonical component densities (assuming negligible volume change on dissolving trace dye), Nile Red is 0.0051 wt% (rounds to 0.01 wt%) and vehicle components scaled by 0.99995 remain unchanged at 2 decimals."
+  },
+  {
+   "label": "LC-forming ME (Nile Red)",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 15.0,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "Solutol HS 15",
+     "canonical": "Solutol_HS15",
+     "class": "surfactant",
+     "wt_pct": 43.3,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "Span 80",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 14.5,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 7.2,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "Nile Red",
+     "canonical": "other:Nile_Red",
+     "class": "dye",
+     "wt_pct": 0.01,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.01,
+   "notes": "Dyed with 50 μg/ml Nile Red (Section 2.4.2). Using vehicle density 0.984 g/ml estimated from canonical component densities (assuming negligible volume change on dissolving trace dye), Nile Red is 0.0051 wt% (rounds to 0.01 wt%) and vehicle components scaled by 0.99995 remain unchanged at 2 decimals."
+  },
+  {
+   "label": "oil solution",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Miglyol 812N",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 99.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "progesterone",
+     "wt_pct": 1.0,
+     "raw": "1%, w/w",
+     "how": "inferred_from_text"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Control oil solution stated in Section 2.6 as progesterone dissolved in Miglyol 812N (1%, w/w); Miglyol 812N filled as 99.0 wt% remainder."
+  }
+ ],
+ "doses": [
+  {
+   "test": "99mTc gamma-scintigraphy of activity remaining at the application site",
+   "label": "CE-forming ME (99mTc)",
+   "dose_mg": null,
+   "sample_amount": "100 μl",
+   "area_cm2": null,
+   "how": "Activity dose is 2.0 MBq (100 μl x 20 MBq/ml); chemical mass dose in mg is not reported (trace radiotracer)",
+   "evidence": "The final concentration of 99mTc in both MEs formulations was 20 MBq/ml... Aliquots of 100 μl of each ME formulation were added into the distilled water at the center of the Petri-dish using a pipette."
+  },
+  {
+   "test": "99mTc gamma-scintigraphy of activity remaining at the application site",
+   "label": "LC-forming ME (99mTc)",
+   "dose_mg": null,
+   "sample_amount": "100 μl",
+   "area_cm2": null,
+   "how": "Activity dose is 2.0 MBq (100 μl x 20 MBq/ml); chemical mass dose in mg is not reported (trace radiotracer)",
+   "evidence": "The final concentration of 99mTc in both MEs formulations was 20 MBq/ml... Aliquots of 100 μl of each ME formulation were added into the distilled water at the center of the Petri-dish using a pipette."
+  },
+  {
+   "test": "Progesterone release across a dialysis membrane",
+   "label": "CE-forming ME (progesterone)",
+   "dose_mg": 19.45,
+   "sample_amount": "2 ml",
+   "area_cm2": 1.77,
+   "how": "2 ml x 0.973 g/ml (estimated from canonical component densities) x 10 mg/g (1% w/w)",
+   "evidence": "The final progesterone concentration of 1% (w/w) was selected... Franz diffusion cells... with a 15-mm-diameter orifice (providing a diffusion area of 1.77 cm2)... The donor chamber was charged with 2 ml of formulations"
+  },
+  {
+   "test": "Progesterone release across a dialysis membrane",
+   "label": "LC-forming ME (progesterone)",
+   "dose_mg": 19.68,
+   "sample_amount": "2 ml",
+   "area_cm2": 1.77,
+   "how": "2 ml x 0.984 g/ml (estimated from canonical component densities) x 10 mg/g (1% w/w)",
+   "evidence": "The final progesterone concentration of 1% (w/w) was selected... Franz diffusion cells... with a 15-mm-diameter orifice (providing a diffusion area of 1.77 cm2)... The donor chamber was charged with 2 ml of formulations"
+  },
+  {
+   "test": "Progesterone release across a dialysis membrane",
+   "label": "oil solution",
+   "dose_mg": 19.0,
+   "sample_amount": "2 ml",
+   "area_cm2": 1.77,
+   "how": "2 ml x 0.95 g/ml (MCT density from canonical table) x 10 mg/g (1% w/w)",
+   "evidence": "with a 15-mm-diameter orifice (providing a diffusion area of 1.77 cm2)... The donor chamber was charged with 2 ml of formulations... Progesterone dissolved in Migloyol 812N (1%, w/w) was used as a control solution."
+  }
+ ],
+ "flags": [
+  "Slight discrepancy between Table 1 oil:(surfactant/cosurfactant) ratios (41:51 = 44.6:55.4 for CE-forming ME; 15:65 = 18.75:81.25 for LC-forming ME) and Section 2.3 stated dilution line A and B ratios (45:55 and 20:80 w/w, used for CE, LC (23% water), and LC (30% water)).",
+  "For CE-forming ME (99mTc) and LC-forming ME (99mTc), spiking preformed MEs with 1000 MBq/ml aqueous stock to 20 MBq/ml final concentration adds 2% v/v water, raising LC-forming ME water content from 20.0% to 21.63% wt% (near the 23% LC boundary); Section 2.5 describes the stock as in water, though Mo-99/Tc-99m generators typically elute in 0.9% NaCl saline.",
+  "CE-forming ME and its loaded variants do not form an LLC upon hydration (they transition to a coarse emulsion) and are assigned state 'dispersion', whereas LC-forming ME transitions in situ to a lamellar LLC and is assigned state 'precursor'.",
+  "In the Franz cell progesterone release test, donor loading is given by volume (2 ml) while drug concentration is by weight (1% w/w); dose_mg values rely on densities estimated from canonical component densities (all release curves in the article are already reported as %)."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

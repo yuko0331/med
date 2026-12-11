@@ -1,0 +1,615 @@
+{
+ "task_id": "ZWMALSGT_fig8",
+ "image_size": [
+  1239,
+  873
+ ],
+ "panels": [
+  {
+   "panel": "Main",
+   "kind": "release",
+   "plot_bbox_px": [
+    138,
+    35,
+    1151,
+    746
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 138
+     },
+     {
+      "value": 24,
+      "px": 240
+     },
+     {
+      "value": 120,
+      "px": 645
+     },
+     {
+      "value": 240,
+      "px": 1151
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 746
+     },
+     {
+      "value": 50,
+      "px": 423
+     },
+     {
+      "value": 100,
+      "px": 100
+     },
+     {
+      "value": 110,
+      "px": 35
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "ISV₂",
+     "label": "F1",
+     "style": "Filled black diamonds joined by a solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        138,
+        746
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 28.5,
+       "y_err": 1.8,
+       "px": [
+        140,
+        562
+       ]
+      },
+      {
+       "x": 1,
+       "y": 37.4,
+       "y_err": 2.5,
+       "px": [
+        142,
+        504
+       ]
+      },
+      {
+       "x": 2,
+       "y": 45.2,
+       "y_err": 1.6,
+       "px": [
+        146,
+        454
+       ]
+      },
+      {
+       "x": 4,
+       "y": 57.6,
+       "y_err": 3.5,
+       "px": [
+        155,
+        374
+       ]
+      },
+      {
+       "x": 6,
+       "y": 62.1,
+       "y_err": 2.8,
+       "px": [
+        163,
+        345
+       ]
+      },
+      {
+       "x": 12,
+       "y": 69.8,
+       "y_err": 4.6,
+       "px": [
+        189,
+        295
+       ]
+      },
+      {
+       "x": 24,
+       "y": 81.2,
+       "y_err": 3.5,
+       "px": [
+        240,
+        221
+       ]
+      },
+      {
+       "x": 48,
+       "y": 87.4,
+       "y_err": 3.2,
+       "px": [
+        341,
+        181
+       ]
+      },
+      {
+       "x": 72,
+       "y": 89.6,
+       "y_err": 2.2,
+       "px": [
+        442,
+        167
+       ]
+      },
+      {
+       "x": 96,
+       "y": 90.7,
+       "y_err": 3.1,
+       "px": [
+        544,
+        160
+       ]
+      },
+      {
+       "x": 120,
+       "y": 91.4,
+       "y_err": 4.3,
+       "px": [
+        645,
+        155
+       ]
+      },
+      {
+       "x": 144,
+       "y": 91.4,
+       "y_err": 3.6,
+       "px": [
+        747,
+        155
+       ]
+      },
+      {
+       "x": 168,
+       "y": 91.4,
+       "y_err": 2.7,
+       "px": [
+        848,
+        155
+       ]
+      },
+      {
+       "x": 192,
+       "y": 91.3,
+       "y_err": null,
+       "px": [
+        949,
+        156
+       ]
+      },
+      {
+       "x": 216,
+       "y": 91.4,
+       "y_err": null,
+       "px": [
+        1050,
+        155
+       ]
+      },
+      {
+       "x": 240,
+       "y": 91.4,
+       "y_err": null,
+       "px": [
+        1151,
+        155
+       ]
+      }
+     ],
+     "note": "The supplied context identifies ISV₂ as F1. The square obscures the diamond at the origin. At 192–240 h the diamonds overlap the squares, so their centers are estimated from the line and their error bars cannot be distinguished individually."
+    },
+    {
+     "legend": "ISH₂",
+     "label": "ISH2",
+     "style": "Filled black squares joined by a solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        138,
+        746
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 37.8,
+       "y_err": null,
+       "px": [
+        140,
+        502
+       ]
+      },
+      {
+       "x": 1,
+       "y": 50.7,
+       "y_err": null,
+       "px": [
+        142,
+        418
+       ]
+      },
+      {
+       "x": 2,
+       "y": 58.2,
+       "y_err": 4.4,
+       "px": [
+        146,
+        370
+       ]
+      },
+      {
+       "x": 4,
+       "y": 60.9,
+       "y_err": null,
+       "px": [
+        155,
+        352
+       ]
+      },
+      {
+       "x": 6,
+       "y": 63.4,
+       "y_err": 2.7,
+       "px": [
+        163,
+        336
+       ]
+      },
+      {
+       "x": 12,
+       "y": 67.3,
+       "y_err": 3.8,
+       "px": [
+        189,
+        311
+       ]
+      },
+      {
+       "x": 24,
+       "y": 75.5,
+       "y_err": 3.8,
+       "px": [
+        240,
+        258
+       ]
+      },
+      {
+       "x": 48,
+       "y": 81.2,
+       "y_err": 3.8,
+       "px": [
+        341,
+        221
+       ]
+      },
+      {
+       "x": 72,
+       "y": 84.6,
+       "y_err": 3.2,
+       "px": [
+        442,
+        199
+       ]
+      },
+      {
+       "x": 96,
+       "y": 86.8,
+       "y_err": 3.2,
+       "px": [
+        544,
+        185
+       ]
+      },
+      {
+       "x": 120,
+       "y": 88.4,
+       "y_err": 3.8,
+       "px": [
+        645,
+        175
+       ]
+      },
+      {
+       "x": 144,
+       "y": 89.4,
+       "y_err": 4.0,
+       "px": [
+        747,
+        168
+       ]
+      },
+      {
+       "x": 168,
+       "y": 90.5,
+       "y_err": 4.0,
+       "px": [
+        848,
+        161
+       ]
+      },
+      {
+       "x": 192,
+       "y": 91.1,
+       "y_err": 3.1,
+       "px": [
+        949,
+        157
+       ]
+      },
+      {
+       "x": 216,
+       "y": 91.6,
+       "y_err": 3.1,
+       "px": [
+        1050,
+        154
+       ]
+      },
+      {
+       "x": 240,
+       "y": 91.9,
+       "y_err": 3.6,
+       "px": [
+        1151,
+        152
+       ]
+      }
+     ],
+     "note": "Early square markers are crowded against the y-axis. At 192–240 h the error estimates use the visible outer caps, whose assignment to the squares is uncertain."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "The inset helps resolve the sampling times and marker identities in the shaded 0–12 h interval. Error-bar half-lengths are approximate percentage points."
+  },
+  {
+   "panel": "Inset",
+   "kind": "release",
+   "plot_bbox_px": [
+    468,
+    293,
+    840,
+    603
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 468
+     },
+     {
+      "value": 2,
+      "px": 531
+     },
+     {
+      "value": 6,
+      "px": 655
+     },
+     {
+      "value": 12,
+      "px": 840
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 603
+     },
+     {
+      "value": 40,
+      "px": 448
+     },
+     {
+      "value": 80,
+      "px": 293
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "ISV₂",
+     "label": "F1",
+     "style": "Filled black diamonds joined by a solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        468,
+        603
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 28.5,
+       "y_err": 1.8,
+       "px": [
+        484,
+        492.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 37.4,
+       "y_err": 2.5,
+       "px": [
+        500,
+        458
+       ]
+      },
+      {
+       "x": 2,
+       "y": 45.3,
+       "y_err": 1.6,
+       "px": [
+        531,
+        427.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 57.5,
+       "y_err": 3.5,
+       "px": [
+        592,
+        380
+       ]
+      },
+      {
+       "x": 6,
+       "y": 62.1,
+       "y_err": 2.8,
+       "px": [
+        655,
+        362.5
+       ]
+      },
+      {
+       "x": 12,
+       "y": 70.5,
+       "y_err": 4.0,
+       "px": [
+        840,
+        330
+       ]
+      }
+     ],
+     "note": "Both curves start at the same pixel. The diamond at 6 h overlaps the lower part of the square, making its center and error-bar tips approximate."
+    },
+    {
+     "legend": "ISH₂",
+     "label": "ISH2",
+     "style": "Filled black squares joined by a solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        468,
+        603
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 37.8,
+       "y_err": null,
+       "px": [
+        484,
+        456.5
+       ]
+      },
+      {
+       "x": 1,
+       "y": 50.8,
+       "y_err": null,
+       "px": [
+        500,
+        406
+       ]
+      },
+      {
+       "x": 2,
+       "y": 58.3,
+       "y_err": 4.4,
+       "px": [
+        531,
+        377
+       ]
+      },
+      {
+       "x": 4,
+       "y": 60.9,
+       "y_err": null,
+       "px": [
+        592,
+        367
+       ]
+      },
+      {
+       "x": 6,
+       "y": 63.5,
+       "y_err": 2.8,
+       "px": [
+        655,
+        357
+       ]
+      },
+      {
+       "x": 12,
+       "y": 67.2,
+       "y_err": 3.7,
+       "px": [
+        840,
+        342.5
+       ]
+      }
+     ],
+     "note": "No distinct square-series error-bar caps can be resolved at 0.5, 1 or 4 h. Caps overlap near 6 h."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "This is an enlarged view of the main panel's early samples. The shared legend identifies both series."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "The inset repeats the 0–12 h samples. Count each repeated time point only once per formulation."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "ZWMALSGT_fig8.png",
+  "size": [
+   1239,
+   873
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

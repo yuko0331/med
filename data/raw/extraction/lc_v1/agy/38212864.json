@@ -1,0 +1,617 @@
+{
+ "pmid": "38212864",
+ "pmcid": "PMC10785446",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "In situ gel-forming GDO/SPC/NMP precursor transforming into liquid crystal phase upon aqueous contact for oral gastric delivery"
+ },
+ "system": "Glycerol dioleate (GDO), soy phosphatidylcholine (SPC), and N-methyl-2-pyrrolidone (NMP)",
+ "route": {
+  "intended": "oral",
+  "in_vivo": "oral gavage (mouse)"
+ },
+ "drugs": [
+  {
+   "name": "pexiganan",
+   "salt_form": null,
+   "loading_raw": "10 mg dissolved in NMP combined with 250 mg SPC and 250 mg GDO",
+   "src": "Materials and methods: Preparation of formulations"
+  },
+  {
+   "name": "clarithromycin",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Fig 2 caption; Table 2"
+  }
+ ],
+ "comp_unit": "mg",
+ "formulations": [
+  {
+   "label": "LLC-GDO",
+   "comp": {
+    "SPC": 250,
+    "GDO": 250,
+    "pexiganan": 10
+   },
+   "extra": {
+    "NMP": "amount not reported (solvent for 10 mg pexiganan)"
+   },
+   "drug_loaded": true,
+   "note": "Also called LLC-pexiganan, LLC-Pex, Pex-LLCs, and Pexiganan:LLC in text, figures, and Table 2",
+   "src": "Materials and methods: Preparation of formulations"
+  },
+  {
+   "label": "LLC_vehicle",
+   "comp": {
+    "SPC": 250,
+    "GDO": 250
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank SPC and GDO lipid vehicle before adding pexiganan NMP solution",
+   "src": "Materials and methods: Preparation of formulations"
+  },
+  {
+   "label": "GDO",
+   "comp": {},
+   "extra": {
+    "GDO": "neat GDO without NMP, PC, or pexiganan (amount not reported)"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free GDO vehicle without NMP or SPC; evaluated by PLM and in vivo",
+   "src": "Results: Characteristics of LLC formulations; Table 2"
+  },
+  {
+   "label": "Clarithromycin:LLC",
+   "comp": {},
+   "extra": {
+    "clarithromycin": "amount not reported (dosed at 20 mg.kg)",
+    "LLC": "vehicle composition not reported in Methods"
+   },
+   "drug_loaded": true,
+   "note": "Tested in vivo in Table 2; preparation details not reported in Methods",
+   "src": "Table 2"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LLC-GDO",
+   "state": "at high water percentages",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Characteristics of LLC formulations; Fig 1"
+  },
+  {
+   "label": "GDO",
+   "state": "vehicle without NMP, PC, or pexiganan",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Characteristics of LLC formulations; Fig 1"
+  },
+  {
+   "label": "LLC-GDO",
+   "state": "after injection into PBS, stable for at least 4 weeks",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Characteristics of LLC formulations"
+  },
+  {
+   "label": "LLC-GDO",
+   "state": "over 35 days in PBS after water diffusion",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Characteristics of LLC formulations"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "LLC-GDO"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": null,
+   "medium": "PBS with Tween 80 (2% w/w), pH adjusted with HCl",
+   "medium_ph": 3.2,
+   "volume_ml": 75,
+   "temp_c": 37,
+   "agitation": "shaking incubator at 100 RPM",
+   "replacement": "2 mL sample replaced with equivalent volume of fresh medium",
+   "duration_raw": "36 h",
+   "sampling_raw": "2, 4, 6, 8, 12, 18, 24, 32, and 36 h",
+   "figure": "Fig 2",
+   "points": [],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "LLC-GDO",
+   "is_control": false,
+   "species": "mouse (C57BL/6, male, uninfected)",
+   "route": "oral",
+   "dose_raw": "approximately 10 mg/kg",
+   "sampling_raw": "4 h",
+   "metrics": [
+    {
+     "name": "remaining_percentage_in_stomach",
+     "value": 72.8,
+     "sd": 15,
+     "unit": "%"
+    }
+   ],
+   "note": "In vivo gastric bioadhesivity assay in 24 h fasted mice",
+   "src": "Results: In Vivo Bioadhesivity; Fig 3"
+  },
+  {
+   "label": "Pexiganan",
+   "is_control": true,
+   "species": "mouse (C57BL/6, male, uninfected)",
+   "route": "oral",
+   "dose_raw": "approximately 10 mg/kg",
+   "sampling_raw": "4 h",
+   "metrics": [
+    {
+     "name": "remaining_percentage_in_stomach",
+     "value": 26.5,
+     "sd": 0.45,
+     "unit": "%"
+    }
+   ],
+   "note": "Unformulated pexiganan control in gastric bioadhesivity assay",
+   "src": "Results: In Vivo Bioadhesivity; Fig 3"
+  },
+  {
+   "label": "Pexiganan",
+   "is_control": true,
+   "species": "mouse (C57BL/6, male)",
+   "route": "oral gavage",
+   "dose_raw": "2.18, 4.37, 8.75, 17.5, and 35 mg/kg",
+   "sampling_raw": "5 days",
+   "metrics": [
+    {
+     "name": "LD50",
+     "value": 19.68,
+     "sd": null,
+     "unit": "mg/kg"
+    },
+    {
+     "name": "maximal_sub_lethal_dosage",
+     "value": 10.7,
+     "sd": null,
+     "unit": "mg/kg"
+    }
+   ],
+   "note": "Single-dose acute oral toxicity study of unformulated pexiganan",
+   "src": "Results: In vitro toxicity results; Fig 4"
+  },
+  {
+   "label": "Control",
+   "is_control": true,
+   "species": "mouse (C57BL/6, male)",
+   "route": "oral gavage",
+   "dose_raw": null,
+   "sampling_raw": "5 days",
+   "metrics": [
+    {
+     "name": "Urea",
+     "value": 47.39,
+     "sd": 4.33,
+     "unit": "mg/dL"
+    },
+    {
+     "name": "Creatinine",
+     "value": 0.57,
+     "sd": 3.25,
+     "unit": "mg/dL"
+    },
+    {
+     "name": "AST",
+     "value": 77.63,
+     "sd": 21.42,
+     "unit": "U/L"
+    },
+    {
+     "name": "ALT",
+     "value": 59.19,
+     "sd": 21.37,
+     "unit": "U/L"
+    },
+    {
+     "name": "RBC",
+     "value": 9.27,
+     "sd": 0.61,
+     "unit": "10^6/µL (printed 106/µL)"
+    },
+    {
+     "name": "WBC",
+     "value": 5.83,
+     "sd": 0.02,
+     "unit": "10^3/µL (printed 103/µL)"
+    }
+   ],
+   "note": "Untreated control group in 5-day sub-acute toxicity study",
+   "src": "Table 1"
+  },
+  {
+   "label": "Pexiganan",
+   "is_control": true,
+   "species": "mouse (C57BL/6, male)",
+   "route": "oral gavage",
+   "dose_raw": "10.7 mg/kg once daily for 5 days",
+   "sampling_raw": "5 days",
+   "metrics": [
+    {
+     "name": "Urea",
+     "value": 45.25,
+     "sd": 7.51,
+     "unit": "mg/dL"
+    },
+    {
+     "name": "Creatinine",
+     "value": 0.58,
+     "sd": 2.37,
+     "unit": "mg/dL"
+    },
+    {
+     "name": "AST",
+     "value": 75.02,
+     "sd": 23.63,
+     "unit": "U/L"
+    },
+    {
+     "name": "ALT",
+     "value": 57.23,
+     "sd": 13.35,
+     "unit": "U/L"
+    },
+    {
+     "name": "RBC",
+     "value": 9.15,
+     "sd": 0.89,
+     "unit": "10^6/µL (printed 106/µL)"
+    },
+    {
+     "name": "WBC",
+     "value": 5.13,
+     "sd": 0.52,
+     "unit": "10^3/µL (printed 103/µL)"
+    }
+   ],
+   "note": "Unformulated pexiganan in 5-day sub-acute oral toxicity study",
+   "src": "Table 1"
+  },
+  {
+   "label": "Placebo",
+   "is_control": true,
+   "species": "mouse (C57BL/6, male, H. pylori-infected)",
+   "route": "oral gavage",
+   "dose_raw": "NA",
+   "sampling_raw": "after 14 days of once-daily treatment",
+   "metrics": [
+    {
+     "name": "cure_rate",
+     "value": 0,
+     "sd": null,
+     "unit": "% (0/6)"
+    },
+    {
+     "name": "mean_bacterial_count",
+     "value": 7.78,
+     "sd": 0.61,
+     "unit": "Log CFU/stomach"
+    }
+   ],
+   "note": "PBS buffer placebo in H. pylori eradication study (n = 6)",
+   "src": "Table 2"
+  },
+  {
+   "label": "NMP",
+   "is_control": true,
+   "species": "mouse (C57BL/6, male, H. pylori-infected)",
+   "route": "oral gavage",
+   "dose_raw": "NA",
+   "sampling_raw": "after 14 days of once-daily treatment",
+   "metrics": [
+    {
+     "name": "cure_rate",
+     "value": 0,
+     "sd": null,
+     "unit": "% (0/6)"
+    },
+    {
+     "name": "mean_bacterial_count",
+     "value": 7.18,
+     "sd": 0.37,
+     "unit": "Log CFU/stomach"
+    }
+   ],
+   "note": "NMP solvent control in H. pylori eradication study (n = 6)",
+   "src": "Table 2"
+  },
+  {
+   "label": "GDO",
+   "is_control": true,
+   "species": "mouse (C57BL/6, male, H. pylori-infected)",
+   "route": "oral gavage",
+   "dose_raw": "NA",
+   "sampling_raw": "after 14 days of once-daily treatment",
+   "metrics": [
+    {
+     "name": "cure_rate",
+     "value": 0,
+     "sd": null,
+     "unit": "% (0/6)"
+    },
+    {
+     "name": "mean_bacterial_count",
+     "value": 7.23,
+     "sd": 0.56,
+     "unit": "Log CFU/stomach"
+    }
+   ],
+   "note": "Drug-free GDO vehicle control in H. pylori eradication study (n = 6)",
+   "src": "Table 2"
+  },
+  {
+   "label": "Pexiganan",
+   "is_control": true,
+   "species": "mouse (C57BL/6, male, H. pylori-infected)",
+   "route": "oral gavage",
+   "dose_raw": "2 mg.kg",
+   "sampling_raw": "after 14 days of once-daily treatment",
+   "metrics": [
+    {
+     "name": "cure_rate",
+     "value": 0,
+     "sd": null,
+     "unit": "% (0/6)"
+    },
+    {
+     "name": "mean_bacterial_count",
+     "value": 6.68,
+     "sd": 0.12,
+     "unit": "Log CFU/stomach"
+    }
+   ],
+   "note": "Unformulated pexiganan once daily for 14 days (n = 6)",
+   "src": "Table 2"
+  },
+  {
+   "label": "Pexiganan",
+   "is_control": true,
+   "species": "mouse (C57BL/6, male, H. pylori-infected)",
+   "route": "oral gavage",
+   "dose_raw": "5 mg.kg",
+   "sampling_raw": "after 14 days of once-daily treatment",
+   "metrics": [
+    {
+     "name": "cure_rate",
+     "value": 0,
+     "sd": null,
+     "unit": "% (0/6)"
+    },
+    {
+     "name": "mean_bacterial_count",
+     "value": 6.28,
+     "sd": 0.35,
+     "unit": "Log CFU/stomach"
+    }
+   ],
+   "note": "Unformulated pexiganan once daily for 14 days (n = 6)",
+   "src": "Table 2"
+  },
+  {
+   "label": "Pexiganan",
+   "is_control": true,
+   "species": "mouse (C57BL/6, male, H. pylori-infected)",
+   "route": "oral gavage",
+   "dose_raw": "10 mg.kg",
+   "sampling_raw": "after 14 days of once-daily treatment",
+   "metrics": [
+    {
+     "name": "cure_rate",
+     "value": 33.3,
+     "sd": null,
+     "unit": "% (2/6)"
+    },
+    {
+     "name": "mean_bacterial_count",
+     "value": 4.26,
+     "sd": 0.18,
+     "unit": "Log CFU/stomach"
+    }
+   ],
+   "note": "Unformulated pexiganan once daily for 14 days (n = 6)",
+   "src": "Table 2"
+  },
+  {
+   "label": "Clarithromycin",
+   "is_control": true,
+   "species": "mouse (C57BL/6, male, H. pylori-infected)",
+   "route": "oral gavage",
+   "dose_raw": "20 mg.kg",
+   "sampling_raw": "after 14 days of once-daily treatment",
+   "metrics": [
+    {
+     "name": "cure_rate",
+     "value": 83.3,
+     "sd": null,
+     "unit": "% (5/6)"
+    },
+    {
+     "name": "mean_bacterial_count",
+     "value": 2.16,
+     "sd": 0.57,
+     "unit": "Log CFU/stomach"
+    }
+   ],
+   "note": "Clarithromycin positive control once daily for 14 days (n = 6)",
+   "src": "Table 2"
+  },
+  {
+   "label": "Clarithromycin:Pexiganan",
+   "is_control": true,
+   "species": "mouse (C57BL/6, male, H. pylori-infected)",
+   "route": "oral gavage",
+   "dose_raw": "20:10 mg.kg",
+   "sampling_raw": "after 14 days of once-daily treatment",
+   "metrics": [
+    {
+     "name": "cure_rate",
+     "value": 100,
+     "sd": null,
+     "unit": "% (6/6)"
+    },
+    {
+     "name": "mean_bacterial_count",
+     "value": 0,
+     "sd": null,
+     "unit": "Log CFU/stomach"
+    }
+   ],
+   "note": "Unformulated clarithromycin + pexiganan combination once daily for 14 days (n = 6)",
+   "src": "Table 2"
+  },
+  {
+   "label": "Clarithromycin:LLC",
+   "is_control": false,
+   "species": "mouse (C57BL/6, male, H. pylori-infected)",
+   "route": "oral gavage",
+   "dose_raw": "20 mg.kg",
+   "sampling_raw": "after 14 days of once-daily treatment",
+   "metrics": [
+    {
+     "name": "cure_rate",
+     "value": 100,
+     "sd": null,
+     "unit": "% (6/6)"
+    },
+    {
+     "name": "mean_bacterial_count",
+     "value": 0,
+     "sd": null,
+     "unit": "Log CFU/stomach"
+    }
+   ],
+   "note": "Clarithromycin with LLC once daily for 14 days (n = 6)",
+   "src": "Table 2"
+  },
+  {
+   "label": "LLC-GDO",
+   "is_control": false,
+   "species": "mouse (C57BL/6, male, H. pylori-infected)",
+   "route": "oral gavage",
+   "dose_raw": "2 mg.kg",
+   "sampling_raw": "after 14 days of once-daily treatment",
+   "metrics": [
+    {
+     "name": "cure_rate",
+     "value": 17,
+     "sd": null,
+     "unit": "% (1/6)"
+    },
+    {
+     "name": "mean_bacterial_count",
+     "value": 5.12,
+     "sd": 0.36,
+     "unit": "Log CFU/stomach"
+    }
+   ],
+   "note": "Table 2 label: Pexiganan:LLC; once daily for 14 days (n = 6)",
+   "src": "Table 2"
+  },
+  {
+   "label": "LLC-GDO",
+   "is_control": false,
+   "species": "mouse (C57BL/6, male, H. pylori-infected)",
+   "route": "oral gavage",
+   "dose_raw": "5 mg.kg",
+   "sampling_raw": "after 14 days of once-daily treatment",
+   "metrics": [
+    {
+     "name": "cure_rate",
+     "value": 33.3,
+     "sd": null,
+     "unit": "% (2/6)"
+    },
+    {
+     "name": "mean_bacterial_count",
+     "value": 4.82,
+     "sd": 0.16,
+     "unit": "Log CFU/stomach"
+    }
+   ],
+   "note": "Table 2 label: Pexiganan:LLC; once daily for 14 days (n = 6)",
+   "src": "Table 2"
+  },
+  {
+   "label": "LLC-GDO",
+   "is_control": false,
+   "species": "mouse (C57BL/6, male, H. pylori-infected)",
+   "route": "oral gavage",
+   "dose_raw": "10 mg.kg",
+   "sampling_raw": "after 14 days of once-daily treatment",
+   "metrics": [
+    {
+     "name": "cure_rate",
+     "value": 67,
+     "sd": null,
+     "unit": "% (4/6)"
+    },
+    {
+     "name": "mean_bacterial_count",
+     "value": 3.61,
+     "sd": 0.23,
+     "unit": "Log CFU/stomach"
+    }
+   ],
+   "note": "Table 2 label: Pexiganan:LLC; once daily for 14 days (n = 6)",
+   "src": "Table 2"
+  }
+ ],
+ "digitize": [
+  "Fig 2: cumulative in vitro release curves of 3 samples (Cla, Pex, LLC-Pex) over 36 h",
+  "Fig 5: gastric urease activity (OD 550 nm) across H. pylori-infected mouse treatment groups",
+  "Fig 6: gastric histopathological alteration grades across mouse intervention groups"
+ ],
+ "flags": [
+  "LLC-GDO (Methods) is also called LLC-pexiganan, LLC-Pex, Pex-LLCs, and Pexiganan:LLC across text, figures, and Table 2",
+  "NMP amount in LLC-GDO and formulation sample amount injected into 75 mL release medium are not reported",
+  "Fig 2 caption reports 20% pexiganan release from LLC without explicit time; free Pex and Cla reach >90% before 4 h",
+  "Release medium uses acidic PBS (pH 3.2) with 2% w/w Tween 80",
+  "Transition to cubic phase over 35 days was inferred solely from PLM dark background without SAXS; recorded as isotropic (PLM)",
+  "Authors inconsistently describe bulk GDO/SPC/NMP precursor as LCNs, phase dispersion, and Liposome-like Carriers (LLCs)",
+  "Clarithromycin:LLC in Table 2 lacks preparation details in Methods; Methods mentions 10 groups (1-10 mg/kg) while Table 2 lists 12 rows",
+  "Statistical analysis states mean ± SE; Table 1 creatinine SDs exceed means; Table 2 prints mg.kg and Log CFU/stomach vs log CFU/g in text"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

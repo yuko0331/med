@@ -1,0 +1,573 @@
+{
+ "study_id": "34103913",
+ "formulations": [
+  {
+   "label": "P1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 64.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 16.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体中 PYT、乙醇和水的质量比为 64:16:20。"
+  },
+  {
+   "label": "P2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 48.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 32.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体中 PYT、乙醇和水的质量比为 48:32:20。"
+  },
+  {
+   "label": "P3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 16.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 64.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "空白前体中 PYT、乙醇和水的质量比为 16:64:20。"
+  },
+  {
+   "label": "SN-Loaded P1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 63.68,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 15.92,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sinomenine",
+     "wt_pct": 0.5,
+     "raw": "0.5% SN",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "SN 占最终前体的 0.50%，其余 99.50% 按 P1 的质量比 64:16:20 分配。"
+  },
+  {
+   "label": "SN-Loaded P2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 47.76,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 31.84,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sinomenine",
+     "wt_pct": 0.5,
+     "raw": "0.5% SN",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "SN 占最终前体的 0.50%，其余 99.50% 按 P2 的质量比 48:32:20 分配。"
+  },
+  {
+   "label": "SN-Loaded P3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 15.92,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 63.68,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sinomenine",
+     "wt_pct": 0.5,
+     "raw": "0.5% SN",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "SN 占最终前体的 0.50%，其余 99.50% 按 P3 的质量比 16:64:20 分配。"
+  },
+  {
+   "label": "5-FU-Loaded P1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 63.84,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 15.96,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.95,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "5-fluorouracil",
+     "wt_pct": 0.25,
+     "raw": "0.25% 5-FU",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "5-FU 占最终前体的 0.25%，其余 99.75% 按 P1 的质量比 64:16:20 分配。"
+  },
+  {
+   "label": "5-FU-Loaded P2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 47.88,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 31.92,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.95,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "5-fluorouracil",
+     "wt_pct": 0.25,
+     "raw": "0.25% 5-FU",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "5-FU 占最终前体的 0.25%，其余 99.75% 按 P2 的质量比 48:32:20 分配。"
+  },
+  {
+   "label": "5-FU-Loaded P3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 15.96,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 63.84,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.95,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "5-fluorouracil",
+     "wt_pct": 0.25,
+     "raw": "0.25% 5-FU",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "5-FU 占最终前体的 0.25%，其余 99.75% 按 P3 的质量比 16:64:20 分配。"
+  },
+  {
+   "label": "SN+5-FU-Loaded P1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 63.52,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 15.88,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.85,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sinomenine",
+     "wt_pct": 0.5,
+     "raw": "0.5% SN",
+     "how": "reported"
+    },
+    {
+     "name": "5-fluorouracil",
+     "wt_pct": 0.25,
+     "raw": "0.25% 5-FU",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "两药合计占最终前体的 0.75%，其余 99.25% 按 P1 的质量比 64:16:20 分配。"
+  },
+  {
+   "label": "SN+5-FU-Loaded P2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 47.64,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 31.76,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.85,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sinomenine",
+     "wt_pct": 0.5,
+     "raw": "0.5% SN",
+     "how": "reported"
+    },
+    {
+     "name": "5-fluorouracil",
+     "wt_pct": 0.25,
+     "raw": "0.25% 5-FU",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "两药合计占最终前体的 0.75%，其余 99.25% 按 P2 的质量比 48:32:20 分配。"
+  },
+  {
+   "label": "SN+5-FU-Loaded P3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 15.88,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 63.52,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.85,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sinomenine",
+     "wt_pct": 0.5,
+     "raw": "0.5% SN",
+     "how": "reported"
+    },
+    {
+     "name": "5-fluorouracil",
+     "wt_pct": 0.25,
+     "raw": "0.25% 5-FU",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "两药合计占最终前体的 0.75%，其余 99.25% 按 P3 的质量比 16:64:20 分配。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "SN cumulative release",
+   "label": "SN-Loaded P1",
+   "dose_mg": 2.5,
+   "sample_amount": "approximately 0.5 g of the precursor injection",
+   "area_cm2": null,
+   "how": "约 0.5 g × 5 mg/g ≈ 2.50 mg SN",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag"
+  },
+  {
+   "test": "SN cumulative release",
+   "label": "SN-Loaded P2",
+   "dose_mg": 2.5,
+   "sample_amount": "approximately 0.5 g of the precursor injection",
+   "area_cm2": null,
+   "how": "约 0.5 g × 5 mg/g ≈ 2.50 mg SN",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag"
+  },
+  {
+   "test": "SN cumulative release",
+   "label": "SN-Loaded P3",
+   "dose_mg": 2.5,
+   "sample_amount": "approximately 0.5 g of the precursor injection",
+   "area_cm2": null,
+   "how": "约 0.5 g × 5 mg/g ≈ 2.50 mg SN",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag"
+  },
+  {
+   "test": "SN cumulative release",
+   "label": "SN+5-FU-Loaded P1",
+   "dose_mg": 2.5,
+   "sample_amount": "approximately 0.5 g of the precursor injection",
+   "area_cm2": null,
+   "how": "约 0.5 g × 5 mg/g ≈ 2.50 mg SN",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag"
+  },
+  {
+   "test": "SN cumulative release",
+   "label": "SN+5-FU-Loaded P2",
+   "dose_mg": 2.5,
+   "sample_amount": "approximately 0.5 g of the precursor injection",
+   "area_cm2": null,
+   "how": "约 0.5 g × 5 mg/g ≈ 2.50 mg SN",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag"
+  },
+  {
+   "test": "SN cumulative release",
+   "label": "SN+5-FU-Loaded P3",
+   "dose_mg": 2.5,
+   "sample_amount": "approximately 0.5 g of the precursor injection",
+   "area_cm2": null,
+   "how": "约 0.5 g × 5 mg/g ≈ 2.50 mg SN",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag"
+  },
+  {
+   "test": "5-FU cumulative release",
+   "label": "5-FU-Loaded P1",
+   "dose_mg": 1.25,
+   "sample_amount": "approximately 0.5 g of the precursor injection",
+   "area_cm2": null,
+   "how": "约 0.5 g × 2.5 mg/g ≈ 1.25 mg 5-FU",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag"
+  },
+  {
+   "test": "5-FU cumulative release",
+   "label": "5-FU-Loaded P2",
+   "dose_mg": 1.25,
+   "sample_amount": "approximately 0.5 g of the precursor injection",
+   "area_cm2": null,
+   "how": "约 0.5 g × 2.5 mg/g ≈ 1.25 mg 5-FU",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag"
+  },
+  {
+   "test": "5-FU cumulative release",
+   "label": "5-FU-Loaded P3",
+   "dose_mg": 1.25,
+   "sample_amount": "approximately 0.5 g of the precursor injection",
+   "area_cm2": null,
+   "how": "约 0.5 g × 2.5 mg/g ≈ 1.25 mg 5-FU",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag"
+  },
+  {
+   "test": "5-FU cumulative release",
+   "label": "SN+5-FU-Loaded P1",
+   "dose_mg": 1.25,
+   "sample_amount": "approximately 0.5 g of the precursor injection",
+   "area_cm2": null,
+   "how": "约 0.5 g × 2.5 mg/g ≈ 1.25 mg 5-FU",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag"
+  },
+  {
+   "test": "5-FU cumulative release",
+   "label": "SN+5-FU-Loaded P2",
+   "dose_mg": 1.25,
+   "sample_amount": "approximately 0.5 g of the precursor injection",
+   "area_cm2": null,
+   "how": "约 0.5 g × 2.5 mg/g ≈ 1.25 mg 5-FU",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag"
+  },
+  {
+   "test": "5-FU cumulative release",
+   "label": "SN+5-FU-Loaded P3",
+   "dose_mg": 1.25,
+   "sample_amount": "approximately 0.5 g of the precursor injection",
+   "area_cm2": null,
+   "how": "约 0.5 g × 2.5 mg/g ≈ 1.25 mg 5-FU",
+   "evidence": "approximately 0.5 g of the precursor injection containing SN and/or 5-FU was injected into a dialysis bag"
+  }
+ ],
+ "flags": [
+  "原文将 0.5% SN 和 0.25% 5-FU 表述为成品制剂中的含量。换算时将其解释为最终前体的质量分数，并按原载体质量比分配剩余质量。",
+  "每袋前体取样量约为 0.5 g，因此 dose_mg 为各药物的近似投料量。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

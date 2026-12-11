@@ -1,0 +1,208 @@
+{
+ "study_id": "FMXQ2MPR",
+ "formulations": [
+  {
+   "label": "LLC-GDO",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 35.71,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": 35.71,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 14.29,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "naltrexone",
+     "wt_pct": 14.29,
+     "raw": "200 mg NTX",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按接触水相前的前体计算。每批含 SPC 500 mg、GDO 500 mg、NMP 200 mg 和游离碱形式的 NTX 200 mg，总质量为 1400 mg。"
+  },
+  {
+   "label": "LLC-SMO",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 35.71,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 35.71,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 14.29,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "naltrexone",
+     "wt_pct": 14.29,
+     "raw": "200 mg NTX",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按接触水相前的前体计算。每批含 SPC 500 mg、SMO 500 mg、NMP 200 mg 和游离碱形式的 NTX 200 mg，总质量为 1400 mg。原文将 SMO 定义为山梨坦单油酸酯。"
+  },
+  {
+   "label": "LLC-GDO without NTX",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "第 IV 组明确不含 NTX。载体配方中 SPC 和 GDO 各为 500 mg，质量比为 1∶1。空白前体的 NMP 用量未报告，因此无法确定各组分占完整前体的质量百分比。"
+  },
+  {
+   "label": "LLC-SMO without NTX",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "第 VI 组明确不含 NTX。载体配方中 SPC 和 SMO 各为 500 mg，质量比为 1∶1。空白前体的 NMP 用量未报告，因此无法确定各组分占完整前体的质量百分比。"
+  },
+  {
+   "label": "Vivitrol®",
+   "state": "suspension",
+   "complete": false,
+   "components": [
+    {
+     "raw": "poly-(D, L-lactide-co-glycolide)",
+     "canonical": "PLGA",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "aqueous diluent",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "naltrexone",
+     "wt_pct": null,
+     "raw": "NTX 34% w/w",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "原文报告干微球含 NTX 34.00 wt%，按所述两组分组成推得 PLGA 占干微球的 66.00 wt%。微球用水性稀释液复悬后注射。文中未给出稀释液的用量或详细组成，无法换算为整份混悬液的 wt%。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Cumulative in vitro NTX release",
+   "label": "LLC-GDO",
+   "dose_mg": 100.0,
+   "sample_amount": "含 100 mg NTX 的前体",
+   "area_cm2": null,
+   "how": "第 2.4 节直接报告每袋的 NTX 剂量。按批配方折算，对应前体质量为 100 mg × 1400/200 = 700 mg。",
+   "evidence": "all formulations containing 100 mg of NTX"
+  },
+  {
+   "test": "Cumulative in vitro NTX release",
+   "label": "LLC-SMO",
+   "dose_mg": 100.0,
+   "sample_amount": "含 100 mg NTX 的前体",
+   "area_cm2": null,
+   "how": "第 2.4 节直接报告每袋的 NTX 剂量。按批配方折算，对应前体质量为 100 mg × 1400/200 = 700 mg。",
+   "evidence": "all formulations containing 100 mg of NTX"
+  },
+  {
+   "test": "Cumulative in vitro NTX release",
+   "label": "Vivitrol®",
+   "dose_mg": 100.0,
+   "sample_amount": "含 100 mg NTX 的混悬液",
+   "area_cm2": null,
+   "how": "第 2.4 节直接报告每袋的 NTX 剂量。按干微球载药量折算，对应干微球质量为 100 mg / 0.34 = 294.12 mg。复悬后的样品总质量未报告。",
+   "evidence": "all formulations containing 100 mg of NTX"
+  }
+ ],
+ "flags": [
+  "第 2.4 节记载每瓶有 75 μL 释放介质，但每次取换 2 mL，两个体积不相容。每袋 100 mg NTX 的剂量由原文独立给出。",
+  "第 2.2 节称 200 mg NTX 溶于 200 mg NMP，第 3.1 节报告 NTX 在 NMP 中的溶解度为 100 ± 3.14 mg/mL。两处数据需核对。载药前体的 wt% 按第 2.2 节的名义投料质量计算。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

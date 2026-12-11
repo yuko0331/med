@@ -1,0 +1,456 @@
+{
+ "pmid": "29290736",
+ "pmcid": "PMC5743208",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "bulk_gel",
+  "reason": "Bulk LCP host lipids synthesized for membrane protein X-ray crystallization, not a pharmaceutical drug delivery formulation."
+ },
+ "system": "Amide-linked isoprenoid lipids (GlyNCOC15+4, GlyNMeCOC15+4), cholesterol, and monoolein with water, HEPES buffer, or crystallization precipitants",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "v/v ratio parts",
+ "formulations": [
+  {
+   "label": "GlyNCOC15+4_W_1_2",
+   "comp": {
+    "GlyNCOC15+4": 1,
+    "water": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Lipid 16 pre-screened by PLM at excess hydration",
+   "src": "Experimental: Polarized Light Microscopy; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNMeCOC15+4_W_1_2",
+   "comp": {
+    "GlyNMeCOC15+4": 1,
+    "water": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Lipid 18 (1:9 cis:trans amide isomer mixture) pre-screened by PLM",
+   "src": "Experimental: Polarized Light Microscopy; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNCOC15+4_HEPES_2_3",
+   "comp": {
+    "GlyNCOC15+4": 2,
+    "25 mM HEPES pH 7.0": 3
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Capillary SAXS sample in excess buffer",
+   "src": "Experimental: Small-angle X-ray scattering (Samples in capillaries)"
+  },
+  {
+   "label": "GlyNMeCOC15+4_HEPES_2_3",
+   "comp": {
+    "GlyNMeCOC15+4": 2,
+    "25 mM HEPES pH 7.0": 3
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Capillary SAXS sample in excess buffer",
+   "src": "Experimental: Small-angle X-ray scattering (Samples in capillaries)"
+  },
+  {
+   "label": "GlyNCOC15+4_W_full_hyd",
+   "comp": {},
+   "extra": {
+    "GlyNCOC15+4": "Φl = 0.56±0.01 (lipid volume fraction)",
+    "water": "44±2% (v/v water)"
+   },
+   "drug_loaded": false,
+   "note": "Full hydration boundary composition determined from hydration series",
+   "src": "Results: PLM and SAXS analysis; LCP lattice parameters of GlyNCOC15+4"
+  },
+  {
+   "label": "GlyNCOC15+4_W_3_2",
+   "comp": {
+    "GlyNCOC15+4": 3,
+    "water": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Base LCP dispensed (50 nL) and overlaid with 800 nL crystallization precipitants",
+   "src": "Experimental: Samples in 96-well sandwich plates"
+  },
+  {
+   "label": "GlyNMeCOC15+4_W_3_2",
+   "comp": {
+    "GlyNMeCOC15+4": 3,
+    "water": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Base LCP dispensed (50 nL) and overlaid with 800 nL crystallization precipitants",
+   "src": "Experimental: Samples in 96-well sandwich plates"
+  },
+  {
+   "label": "GlyNCOC15+4_W_pH",
+   "comp": {},
+   "extra": {
+    "GlyNCOC15+4": "mixed with water to produce LCP (ratio not stated in Fig 1)",
+    "water": "mixed with lipid to produce LCP"
+   },
+   "drug_loaded": false,
+   "note": "LCP bolus covered with 150 mM NaCl, 30% PEG400, 100 mM buffer (pH 2.2-11)",
+   "src": "Figure 1 caption; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "monoolein_W_pH",
+   "comp": {},
+   "extra": {
+    "monoolein": "mixed with water to produce LCP (ratio not stated in Fig 1)",
+    "water": "mixed with lipid to produce LCP"
+   },
+   "drug_loaded": false,
+   "note": "Reference 9.9 MAG LCP bolus covered with pH 2.2-11 PEG400/NaCl buffers",
+   "src": "Figure 1 caption; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNCOC15+4_bR_3_2",
+   "comp": {
+    "GlyNCOC15+4": 3,
+    "bR solution": 2
+   },
+   "extra": {
+    "bR": "30 mg/ml in 50 mM sodium phosphate buffer (pH 6.9) with 1.2% (w/v) β-octylglucoside"
+   },
+   "drug_loaded": false,
+   "note": "Bacteriorhodopsin crystallization LCP (200 nL LCP + 0.8 μL phosphate/MPD/OG precipitant)",
+   "src": "Experimental: Expression, purification and crystallization of bR"
+  },
+  {
+   "label": "GlyNCOC15+4_Chol_9_1",
+   "comp": {},
+   "extra": {
+    "GlyNCOC15+4": "9 parts (w/w)",
+    "cholesterol": "1 part (w/w) (10% by weight)"
+   },
+   "drug_loaded": false,
+   "note": "Dry/molten host lipid blend prepared via chloroform evaporation and vacuum drying",
+   "src": "Experimental: A2AAR; Results: Crystallization of membrane proteins"
+  },
+  {
+   "label": "GlyNCOC15+4_Chol_A2AAR_3_2",
+   "comp": {
+    "GlyNCOC15+4/cholesterol": 3,
+    "A2AAR-ZM241385 solution": 2
+   },
+   "extra": {
+    "GlyNCOC15+4:cholesterol": "9:1 (w/w)",
+    "A2AAR_elution_buffer": "25 mM HEPES pH 7.5, 800 mM NaCl, 10% v/v glycerol, 220 mM imidazole, 0.025% w/v DDM, 0.005% w/v CHS, 25 μM ZM241385"
+   },
+   "drug_loaded": false,
+   "note": "A2AAR-BRIL crystallization LCP (50 nL LCP + 0.8 μL PEG400/NaSCN/hexanediol/citrate precipitant)",
+   "src": "Experimental: Expression, purification and crystallization of A2AAR"
+  }
+ ],
+ "phase": [
+  {
+   "label": "GlyNCOC15+4_W_1_2",
+   "state": "excess hydration (1:2 v/v lipid:water)",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Polarized Light Microscopy and SAXS analysis"
+  },
+  {
+   "label": "GlyNMeCOC15+4_W_1_2",
+   "state": "excess hydration (1:2 v/v lipid:water)",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Polarized Light Microscopy and SAXS analysis"
+  },
+  {
+   "label": "GlyNCOC15+4_HEPES_2_3",
+   "state": "excess buffer (2:3 v/v lipid:25 mM HEPES pH 7.0), incubated 1 h",
+   "temp_raw": "4 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental: Samples in capillaries; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNCOC15+4_HEPES_2_3",
+   "state": "excess buffer (2:3 v/v lipid:25 mM HEPES pH 7.0), incubated 30 min (heating)",
+   "temp_raw": "10 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental: Samples in capillaries; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNCOC15+4_HEPES_2_3",
+   "state": "excess buffer (2:3 v/v lipid:25 mM HEPES pH 7.0), incubated 30 min (heating)",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental: Samples in capillaries; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNCOC15+4_HEPES_2_3",
+   "state": "excess buffer (2:3 v/v lipid:25 mM HEPES pH 7.0), incubated 30 min (heating)",
+   "temp_raw": "30 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental: Samples in capillaries; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNCOC15+4_HEPES_2_3",
+   "state": "excess buffer (2:3 v/v lipid:25 mM HEPES pH 7.0), incubated 30 min (heating)",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental: Samples in capillaries; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNMeCOC15+4_HEPES_2_3",
+   "state": "excess buffer (2:3 v/v lipid:25 mM HEPES pH 7.0), heating scan",
+   "temp_raw": "low temperatures (<30 °C; 4, 10, 20 °C scanned)",
+   "with_drug": false,
+   "phase": "Lalpha+cubic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental: Samples in capillaries; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNMeCOC15+4_HEPES_2_3",
+   "state": "excess buffer (2:3 v/v lipid:25 mM HEPES pH 7.0), incubated 30 min (heating)",
+   "temp_raw": "30 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental: Samples in capillaries; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNMeCOC15+4_HEPES_2_3",
+   "state": "excess buffer (2:3 v/v lipid:25 mM HEPES pH 7.0), incubated 30 min (heating)",
+   "temp_raw": "40 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental: Samples in capillaries; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNCOC15+4_W_full_hyd",
+   "state": "full hydration boundary (44±2% v/v water, Φl = 0.56±0.01)",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 106.2,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results: PLM and SAXS analysis; LCP lattice parameters of GlyNCOC15+4"
+  },
+  {
+   "label": "GlyNCOC15+4_W_3_2",
+   "state": "50 nL LCP + 800 nL precipitant screens (predominant cubic symmetry; a = 68-128 Å)",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental: Samples in 96-well sandwich plates; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNCOC15+4_W_3_2",
+   "state": "50 nL LCP + 800 nL precipitant screens (predominant cubic symmetry; a = 106-156 Å)",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental: Samples in 96-well sandwich plates; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNCOC15+4_W_3_2",
+   "state": "50 nL LCP + 800 nL high-alcohol precipitant conditions",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "sponge",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Crystallization of membrane proteins using designed lipid"
+  },
+  {
+   "label": "GlyNMeCOC15+4_W_3_2",
+   "state": "50 nL LCP + 800 nL compatible precipitant screens (a = 68-128 Å)",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental: Samples in 96-well sandwich plates; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNMeCOC15+4_W_3_2",
+   "state": "50 nL LCP + 800 nL compatible precipitant screens (a = 106-156 Å)",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental: Samples in 96-well sandwich plates; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNMeCOC15+4_W_3_2",
+   "state": "50 nL LCP + 800 nL precipitants containing PEG MW ≥ 4,000 Da",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Polarized Light Microscopy and SAXS analysis"
+  },
+  {
+   "label": "GlyNMeCOC15+4_W_3_2",
+   "state": "50 nL LCP + 800 nL high-alcohol precipitant conditions",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "sponge",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Crystallization of membrane proteins using designed lipid"
+  },
+  {
+   "label": "GlyNCOC15+4_W_pH",
+   "state": "LCP bolus covered with 150 mM NaCl, 30% PEG400, 100 mM buffer (pH 2.2-11) for ≥4 weeks",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "cubic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "not specified (Fig 1 stability assay)",
+   "src": "Figure 1 caption; Results: PLM and SAXS analysis"
+  },
+  {
+   "label": "GlyNCOC15+4_bR_3_2",
+   "state": "syringe-mixed protein/lipid LCP overlaid with 1.9-3.0 M Na/K phosphate pH 5.6, 3.5% v/v MPD, 0.5% w/v OG",
+   "temp_raw": "4 °C and 20 °C",
+   "with_drug": false,
+   "phase": "cubic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "crystallization setup",
+   "src": "Experimental: bR; Results: Crystallization of membrane proteins"
+  },
+  {
+   "label": "GlyNCOC15+4_Chol_A2AAR_3_2",
+   "state": "syringe-mixed protein/lipid LCP overlaid with 25-28% v/v PEG 400, 0.04-0.06 M NaSCN, 2% v/v 2,5-hexanediol, 100 mM citrate pH 5.0",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "cubic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM / crystallization setup (Fig 5)",
+   "src": "Experimental: A2AAR; Figure 5 caption"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "LCP stability of GlyNCOC15+4 and monoolein across pH 2.2-11 buffers (with 150 mM NaCl, 30% PEG400) over ≥4 weeks",
+   "src": "Figure 1"
+  },
+  {
+   "what": "SAXS phase identity and lattice parameters of GlyNCOC15+4 and GlyNMeCOC15+4 (2:3 v/v in 25 mM HEPES pH 7.0) at 4-40 °C",
+   "src": "Figure S3 (referenced in Results, Supplemental Information)"
+  },
+  {
+   "what": "High-throughput SAXS phases (Pn3m, Ia3d, lamellar, sponge) and lattice parameters of GlyNCOC15+4 and GlyNMeCOC15+4 across 4 crystallization screens at 20 °C",
+   "src": "Figure S4 (referenced in Results, Supplemental Information)"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "GlyNCOC15+4_Chol_9_1",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "relatively high viscosity (transferred into syringe mixer using a spatula)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "molten 9:1 (w/w) GlyNCOC15+4/cholesterol mixture before mixing with protein",
+   "src": "Experimental: Expression, purification and crystallization of A2AAR"
+  }
+ ],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Figure 1: LCP pH stability comparison of GlyNCOC15+4 and monoolein from pH 2.2 to 11 over ≥4 weeks",
+  "Figure S3 (Supplemental Information): SAXS phase and lattice parameter vs temperature (4, 10, 20, 30, 40 °C) for GlyNCOC15+4 and GlyNMeCOC15+4",
+  "Figure S4 (Supplemental Information): 96-well SAXS phases and lattice parameters across 4 crystallization precipitant screens at 20 °C"
+ ],
+ "flags": [
+  "Membrane protein X-ray crystallization study (bacteriorhodopsin, A2AAR-BRIL with ligand ZM241385), not a pharmaceutical drug delivery study.",
+  "31 additional synthesized amide-linked lipids screened by PLM (1:2 v/v lipid:water, 20 °C) did not form LCP; structures/data only in Table S1.",
+  "Hydration-series compositions of GlyNCOC15+4 in water are in Table S2 (Supplemental Information); only full hydration boundary (44±2% v/v water, a=106.2±1.0 Å) is in text.",
+  "At full hydration (20 °C), GlyNCOC15+4 Pn3m (a=106.2±1.0 Å) has derived lipid length 16.3±0.3 Å, bilayer thickness 32.6±0.6 Å, water channel radius 25.2±0.5 Å.",
+  "Across precipitant screens, Pn3m a=68-128 Å and Ia3d a=106-156 Å; FRAP pH 7 shrunk Pn3m by 15 Å (GlyNCOC15+4) and 20 Å (GlyNMeCOC15+4).",
+  "Table 1 unit cells (space groups R3 and P21) are macromolecular bacteriorhodopsin crystal parameters, not lyotropic liquid crystal SAXS lattice parameters.",
+  "In Results text, 'Wizard Cubic LCP' screen (Methods) is once referred to as 'Emerald Cubic LCP' screen from Rigaku."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1+prompt_v1_phase_addendum.md"
+}

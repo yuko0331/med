@@ -1,0 +1,884 @@
+{
+ "study_id": "MI6NWFC2",
+ "formulations": [
+  {
+   "label": "reference sample",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 65.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 35.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Drug-free preformed bulk cubic phase gel (GMO:water 65:35 % w/w, Table 1). GMO is commercial grade GMO-90 (>=95% monoglycerides, >=88% glyceryl monooleate)."
+  },
+  {
+   "label": "1%, micronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 64.35,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.65,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 1.0,
+     "raw": "1% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel containing 1% w/w micronized acyclovir (1.95 m2/g) suspended in GMO:water 65:35 w/w vehicle (99% w/w of formulation; Table 1 confirms drug % w/w is of the final formulation)."
+  },
+  {
+   "label": "1%, nonmicronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 64.35,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.65,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 1.0,
+     "raw": "1% w/w, nonmicronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel containing 1% w/w nonmicronized acyclovir (0.35 m2/g) suspended in GMO:water 65:35 w/w vehicle (99% w/w of formulation)."
+  },
+  {
+   "label": "2%, micronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.3,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 2.0,
+     "raw": "2% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel containing 2% w/w micronized acyclovir suspended in GMO:water 65:35 w/w vehicle (98% w/w of formulation)."
+  },
+  {
+   "label": "2.5%, micronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.12,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 2.5,
+     "raw": "2.5% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel for XRD containing 2.5% w/w micronized acyclovir suspended in GMO:water 65:35 w/w vehicle (97.5% w/w of formulation: 63.375% GMO, 34.125% water)."
+  },
+  {
+   "label": "2.5%, nonmicronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.12,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 2.5,
+     "raw": "2.5% w/w, nonmicronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel for XRD containing 2.5% w/w nonmicronized acyclovir suspended in GMO:water 65:35 w/w vehicle (97.5% w/w of formulation: 63.375% GMO, 34.125% water)."
+  },
+  {
+   "label": "3%, micronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.05,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.95,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 3.0,
+     "raw": "3% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel containing 3% w/w micronized acyclovir suspended in GMO:water 65:35 w/w vehicle (97% w/w of formulation)."
+  },
+  {
+   "label": "4%, micronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 62.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.6,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 4.0,
+     "raw": "4% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel containing 4% w/w micronized acyclovir suspended in GMO:water 65:35 w/w vehicle (96% w/w of formulation)."
+  },
+  {
+   "label": "5%, micronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 61.8,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.3,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 5.0,
+     "raw": "5.0% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.1,
+   "notes": "Preformed bulk cubic phase gel with micronized acyclovir suspended in matrix; directly reported in Table 1 as 61.8:33.3:5.0 % w/w (unrounded 65:35 vehicle x 0.95 gives 61.75% GMO and 33.25% water; sum 100.1% is due to 1-decimal rounding in Table 1)."
+  },
+  {
+   "label": "5%, nonmicronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 61.8,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.3,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 5.0,
+     "raw": "5.0% w/w, nonmicronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.1,
+   "notes": "Preformed bulk cubic phase gel with nonmicronized acyclovir suspended in matrix; directly reported in Table 1 as 61.8:33.3:5.0 % w/w (unrounded 65:35 vehicle x 0.95 gives 61.75% GMO and 33.25% water; sum 100.1% is due to 1-decimal rounding in Table 1)."
+  },
+  {
+   "label": "10.0%, micronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 58.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.5,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 10.0,
+     "raw": "10.0% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel for XRD containing 10.0% w/w micronized acyclovir suspended in GMO:water 65:35 w/w vehicle (90% w/w of formulation)."
+  },
+  {
+   "label": "10.0%, nonmicronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 58.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.5,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 10.0,
+     "raw": "10.0% w/w, nonmicronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel for XRD containing 10.0% w/w nonmicronized acyclovir suspended in GMO:water 65:35 w/w vehicle (90% w/w of formulation)."
+  },
+  {
+   "label": "40%",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 39.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 21.0,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 40.0,
+     "raw": "40% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel (upper endpoint of PLM screening) containing 40% w/w acyclovir suspended in GMO:water 65:35 w/w vehicle (60% w/w of formulation)."
+  },
+  {
+   "label": "ACV1_mic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 64.35,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.65,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 1.0,
+     "raw": "1% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel containing 1% w/w micronized acyclovir (1.95 m2/g) suspended in GMO:water 65:35 w/w vehicle (99% w/w of formulation). Duplicate formulation of '1%, micronized'."
+  },
+  {
+   "label": "ACV1_nonmic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 64.35,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.65,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 1.0,
+     "raw": "1% w/w, nonmicronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel containing 1% w/w nonmicronized acyclovir (0.35 m2/g) suspended in GMO:water 65:35 w/w vehicle (99% w/w of formulation). Duplicate formulation of '1%, nonmicronized'."
+  },
+  {
+   "label": "ACV2_mic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.3,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 2.0,
+     "raw": "2% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel containing 2% w/w micronized acyclovir suspended in GMO:water 65:35 w/w vehicle (98% w/w of formulation). Duplicate formulation of '2%, micronized'."
+  },
+  {
+   "label": "ACV2.5_mic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.12,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 2.5,
+     "raw": "2.5% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel for XRD containing 2.5% w/w micronized acyclovir suspended in GMO:water 65:35 w/w vehicle (97.5% w/w of formulation). Duplicate formulation of '2.5%, micronized'."
+  },
+  {
+   "label": "ACV2.5_nonmic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.12,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 2.5,
+     "raw": "2.5% w/w, nonmicronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel for XRD containing 2.5% w/w nonmicronized acyclovir suspended in GMO:water 65:35 w/w vehicle (97.5% w/w of formulation). Duplicate formulation of '2.5%, nonmicronized'."
+  },
+  {
+   "label": "ACV3_mic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.05,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.95,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 3.0,
+     "raw": "3% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel containing 3% w/w micronized acyclovir suspended in GMO:water 65:35 w/w vehicle (97% w/w of formulation). Duplicate formulation of '3%, micronized'."
+  },
+  {
+   "label": "ACV4_mic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 62.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.6,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 4.0,
+     "raw": "4% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel containing 4% w/w micronized acyclovir suspended in GMO:water 65:35 w/w vehicle (96% w/w of formulation). Duplicate formulation of '4%, micronized'."
+  },
+  {
+   "label": "ACV10_mic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 58.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.5,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 10.0,
+     "raw": "10.0% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel for XRD containing 10.0% w/w micronized acyclovir suspended in GMO:water 65:35 w/w vehicle (90% w/w of formulation). Duplicate formulation of '10.0%, micronized'."
+  },
+  {
+   "label": "ACV10_nonmic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 58.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.5,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 10.0,
+     "raw": "10.0% w/w, nonmicronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel for XRD containing 10.0% w/w nonmicronized acyclovir suspended in GMO:water 65:35 w/w vehicle (90% w/w of formulation). Duplicate formulation of '10.0%, nonmicronized'."
+  },
+  {
+   "label": "ACV40_mic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 39.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 21.0,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 40.0,
+     "raw": "40% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel for PLM containing 40% w/w micronized acyclovir suspended in GMO:water 65:35 w/w vehicle (60% w/w of formulation)."
+  },
+  {
+   "label": "ACV40_nonmic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 39.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 21.0,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 40.0,
+     "raw": "40% w/w, nonmicronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic phase gel for PLM containing 40% w/w nonmicronized acyclovir suspended in GMO:water 65:35 w/w vehicle (60% w/w of formulation)."
+  },
+  {
+   "label": "Zovir cream, 5%",
+   "state": "dispersion",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 5.0,
+     "raw": "5% micronized acyclovir",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 5.0,
+   "notes": "Commercial oil-in-water emulsion comparator (Zovir cream, Glaxo-Wellcome) containing 5% w/w micronized acyclovir. Excipients (cetyl and stearyl alcohols, sodium lauryl sulfate, paraffin liquid, poloxamer 407, propylene glycol, petrolatum, and water; 95% w/w combined) are listed only qualitatively without individual wt% values."
+  }
+ ],
+ "doses": [
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "1%, micronized",
+   "dose_mg": 3.25,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "325 mg (midpoint of 300–350 mg) x 1% w/w = 3.25 mg (range 3.0–3.5 mg)",
+   "evidence": "Franz diffusion cells with a diffusion area of 1.8 cm2 ... about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "1%, nonmicronized",
+   "dose_mg": 3.25,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "325 mg (midpoint of 300–350 mg) x 1% w/w = 3.25 mg (range 3.0–3.5 mg)",
+   "evidence": "Franz diffusion cells with a diffusion area of 1.8 cm2 ... about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "2%, micronized",
+   "dose_mg": 6.5,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "325 mg (midpoint of 300–350 mg) x 2% w/w = 6.5 mg (range 6.0–7.0 mg)",
+   "evidence": "Franz diffusion cells with a diffusion area of 1.8 cm2 ... about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "3%, micronized",
+   "dose_mg": 9.75,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "325 mg (midpoint of 300–350 mg) x 3% w/w = 9.75 mg (range 9.0–10.5 mg)",
+   "evidence": "Franz diffusion cells with a diffusion area of 1.8 cm2 ... about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "4%, micronized",
+   "dose_mg": 13.0,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "325 mg (midpoint of 300–350 mg) x 4% w/w = 13.0 mg (range 12.0–14.0 mg)",
+   "evidence": "Franz diffusion cells with a diffusion area of 1.8 cm2 ... about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "5%, micronized",
+   "dose_mg": 16.25,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "325 mg (midpoint of 300–350 mg) x 5% w/w = 16.25 mg (range 15.0–17.5 mg)",
+   "evidence": "Franz diffusion cells with a diffusion area of 1.8 cm2 ... about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "5%, nonmicronized",
+   "dose_mg": 16.25,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "325 mg (midpoint of 300–350 mg) x 5% w/w = 16.25 mg (range 15.0–17.5 mg)",
+   "evidence": "Franz diffusion cells with a diffusion area of 1.8 cm2 ... about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "ACV1_mic",
+   "dose_mg": 3.25,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "325 mg (midpoint of 300–350 mg) x 1% w/w = 3.25 mg (range 3.0–3.5 mg)",
+   "evidence": "Franz diffusion cells with a diffusion area of 1.8 cm2 ... about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "ACV1_nonmic",
+   "dose_mg": 3.25,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "325 mg (midpoint of 300–350 mg) x 1% w/w = 3.25 mg (range 3.0–3.5 mg)",
+   "evidence": "Franz diffusion cells with a diffusion area of 1.8 cm2 ... about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "ACV2_mic",
+   "dose_mg": 6.5,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "325 mg (midpoint of 300–350 mg) x 2% w/w = 6.5 mg (range 6.0–7.0 mg)",
+   "evidence": "Franz diffusion cells with a diffusion area of 1.8 cm2 ... about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "ACV3_mic",
+   "dose_mg": 9.75,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "325 mg (midpoint of 300–350 mg) x 3% w/w = 9.75 mg (range 9.0–10.5 mg)",
+   "evidence": "Franz diffusion cells with a diffusion area of 1.8 cm2 ... about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "ACV4_mic",
+   "dose_mg": 13.0,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "325 mg (midpoint of 300–350 mg) x 4% w/w = 13.0 mg (range 12.0–14.0 mg)",
+   "evidence": "Franz diffusion cells with a diffusion area of 1.8 cm2 ... about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from commercial comparator",
+   "label": "Zovir cream, 5%",
+   "dose_mg": 16.25,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "325 mg (midpoint of 300–350 mg) x 5% w/w = 16.25 mg (range 15.0–17.5 mg)",
+   "evidence": "Franz diffusion cells with a diffusion area of 1.8 cm2 ... about 300–350 mg of the composition to be tested was applied"
+  }
+ ],
+ "flags": [
+  "Sample mass applied to the Franz diffusion cell is reported as a range ('about 300–350 mg'); dose_mg values were calculated using the 325 mg midpoint (±7.7% uncertainty), which aligns with the authors' reported 25%–50% release at 24 h.",
+  "FORMULATIONS contains duplicate records of the same acyclovir cubic phase formulations under two naming schemes (e.g., '1%, micronized' and 'ACV1_mic', and '40%' vs 'ACV40_mic'/'ACV40_nonmic'); all input labels were preserved.",
+  "Commercial comparator 'Zovir cream, 5%' has only qualitative excipient information (cetyl and stearyl alcohols, sodium lauryl sulfate, paraffin liquid, poloxamer 407, propylene glycol, petrolatum, and water) in addition to 5% w/w micronized acyclovir, so complete is set to false.",
+  "In the published article, the captions of Figure 2 and Figure 3 are transposed relative to their plots, and replicate count n for 5% micronized cubic phase is reported as n=4 in Figures 1 and 3 vs n=5 in Table 2."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

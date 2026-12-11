@@ -1,0 +1,744 @@
+{
+ "pmid": "21963475",
+ "pmcid": null,
+ "doi": "10.1016/j.ijpharm.2011.09.022",
+ "year": 2011,
+ "journal": "International Journal of Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "matrix_or_solid",
+  "reason": "Preformed bulk GMO matrices with four mesophase structures were compared for glucose release."
+ },
+ "system": "GMO or phytantriol with n-hexadecane and water; glucose-loaded GMO matrices contained aqueous PBS.",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "d-glucose",
+   "salt_form": null,
+   "loading_raw": "170 mg non-radiolabelled glucose per gram of matrix",
+   "src": "Sections 2.1 and 2.3"
+  },
+  {
+   "name": "14C-glucose",
+   "salt_form": null,
+   "loading_raw": "approximately 10 µCi (10 ng) 14C-glucose per gram of matrix",
+   "src": "Section 2.3"
+  }
+ ],
+ "comp_unit": "% (w/w) of lipid mixture before aqueous addition",
+ "formulations": [
+  {
+   "label": "V2",
+   "comp": {
+    "HD": 2
+   },
+   "extra": {
+    "lipid": "70% (w/w) GMO/HD mixture",
+    "aqueous solution": "30% (w/w) glucose solution in PBS at pH 7.4"
+   },
+   "drug_loaded": true,
+   "note": "Bicontinuous cubic release matrix.",
+   "src": "Sections 2.3 and 3.1; Table 1"
+  },
+  {
+   "label": "H2",
+   "comp": {
+    "HD": 15
+   },
+   "extra": {
+    "lipid": "70% (w/w) GMO/HD mixture",
+    "aqueous solution": "30% (w/w) glucose solution in PBS at pH 7.4"
+   },
+   "drug_loaded": true,
+   "note": "Inverse hexagonal release matrix.",
+   "src": "Sections 2.3 and 3.1; Table 1"
+  },
+  {
+   "label": "I2",
+   "comp": {
+    "HD": 35
+   },
+   "extra": {
+    "lipid": "70% (w/w) GMO/HD mixture",
+    "aqueous solution": "30% (w/w) glucose solution in PBS at pH 7.4"
+   },
+   "drug_loaded": true,
+   "note": "Inverse micellar cubic release matrix.",
+   "src": "Sections 2.3 and 3.1; Table 1"
+  },
+  {
+   "label": "L2",
+   "comp": {
+    "HD": 50
+   },
+   "extra": {
+    "lipid": "70% (w/w) GMO/HD mixture",
+    "aqueous solution": "30% (w/w) glucose solution in PBS at pH 7.4"
+   },
+   "drug_loaded": true,
+   "note": "Inverse micellar release matrix.",
+   "src": "Sections 2.3 and 3.1; Table 1"
+  },
+  {
+   "label": "GMO_HD0",
+   "comp": {
+    "HD": 0
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "GMO in excess water.",
+   "src": "Section 2.2; Fig 2 profile labels"
+  },
+  {
+   "label": "GMO_HD2",
+   "comp": {
+    "HD": 2
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "GMO in excess water.",
+   "src": "Section 2.2; Fig 2 profile labels"
+  },
+  {
+   "label": "GMO_HD4",
+   "comp": {
+    "HD": 4
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Reported V2/H2 range boundary.",
+   "src": "Sections 2.2 and 3.1; Fig 2 profile labels"
+  },
+  {
+   "label": "GMO_HD5",
+   "comp": {
+    "HD": 5
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "GMO in excess water.",
+   "src": "Section 2.2; Fig 2 profile labels"
+  },
+  {
+   "label": "GMO_HD15",
+   "comp": {
+    "HD": 15
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "GMO in excess water.",
+   "src": "Section 2.2; Fig 2 profile labels"
+  },
+  {
+   "label": "GMO_HD20",
+   "comp": {
+    "HD": 20
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "GMO in excess water.",
+   "src": "Section 2.2; Fig 2 profile labels"
+  },
+  {
+   "label": "GMO_HD25",
+   "comp": {
+    "HD": 25
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Reported H2/I2 range boundary.",
+   "src": "Sections 2.2 and 3.1; Fig 2 profile labels"
+  },
+  {
+   "label": "GMO_HD28",
+   "comp": {
+    "HD": 28
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "GMO in excess water.",
+   "src": "Section 2.2; Fig 2 profile labels"
+  },
+  {
+   "label": "GMO_HD32",
+   "comp": {
+    "HD": 32
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "GMO in excess water.",
+   "src": "Section 2.2; Fig 2 profile labels"
+  },
+  {
+   "label": "GMO_HD35",
+   "comp": {
+    "HD": 35
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "GMO in excess water.",
+   "src": "Section 2.2; Fig 2 profile labels"
+  },
+  {
+   "label": "GMO_HD37",
+   "comp": {
+    "HD": 37
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "GMO in excess water.",
+   "src": "Section 2.2; Fig 2 profile labels"
+  },
+  {
+   "label": "GMO_HD39",
+   "comp": {
+    "HD": 39
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "GMO in excess water.",
+   "src": "Section 2.2; Fig 2 profile labels"
+  },
+  {
+   "label": "GMO_HD40",
+   "comp": {
+    "HD": 40
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Upper end of reported I2 range.",
+   "src": "Sections 2.2 and 3.1; Fig 2 profile labels"
+  },
+  {
+   "label": "GMO_HD45",
+   "comp": {
+    "HD": 45
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "GMO in excess water.",
+   "src": "Section 2.2; Fig 2 profile labels"
+  },
+  {
+   "label": "Phytantriol_HD0",
+   "comp": {
+    "HD": 0
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Phytantriol in excess water.",
+   "src": "Sections 2.2 and 3.1; Fig 5"
+  },
+  {
+   "label": "Phytantriol_HD2",
+   "comp": {
+    "HD": 2
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Phytantriol in excess water.",
+   "src": "Sections 2.2 and 3.1; Fig 5"
+  },
+  {
+   "label": "Phytantriol_HD20",
+   "comp": {
+    "HD": 20
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Phytantriol in excess water.",
+   "src": "Section 2.2; Fig 5 profile labels"
+  },
+  {
+   "label": "Phytantriol_HD25",
+   "comp": {
+    "HD": 25
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Phytantriol in excess water.",
+   "src": "Section 2.2; Fig 5; Section 4"
+  },
+  {
+   "label": "Phytantriol_HD28",
+   "comp": {
+    "HD": 28
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Phytantriol in excess water.",
+   "src": "Section 2.2; Fig 5; Section 4"
+  },
+  {
+   "label": "Phytantriol_HD30",
+   "comp": {
+    "HD": 30
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Phytantriol in excess water.",
+   "src": "Section 2.2; Fig 5 profile labels"
+  },
+  {
+   "label": "Phytantriol_HD40",
+   "comp": {
+    "HD": 40
+   },
+   "extra": {
+    "water": "2 mL per 0.25 mL lipid mixture"
+   },
+   "drug_loaded": false,
+   "note": "Phytantriol in excess water.",
+   "src": "Section 2.2; Fig 5 profile labels"
+  }
+ ],
+ "phase": [
+  {
+   "label": "V2",
+   "state": "30% (w/w) aqueous glucose solution in PBS, equilibrated for ≥48 h",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Assigned from blank excess-water SAXS diagram",
+   "src": "Sections 2.3 and 3.1"
+  },
+  {
+   "label": "H2",
+   "state": "30% (w/w) aqueous glucose solution in PBS, equilibrated for ≥48 h",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Assigned from blank excess-water SAXS diagram",
+   "src": "Sections 2.3 and 3.1"
+  },
+  {
+   "label": "I2",
+   "state": "30% (w/w) aqueous glucose solution in PBS, equilibrated for ≥48 h",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Fd3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Assigned from blank excess-water SAXS diagram",
+   "src": "Sections 2.3 and 3.1"
+  },
+  {
+   "label": "L2",
+   "state": "30% (w/w) aqueous glucose solution in PBS, equilibrated for ≥48 h",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Assigned from blank excess-water SAXS diagram",
+   "src": "Sections 2.3 and 3.1"
+  },
+  {
+   "label": "GMO_HD0",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1; Fig 2"
+  },
+  {
+   "label": "GMO_HD2",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1; Fig 2"
+  },
+  {
+   "label": "GMO_HD5",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1; Fig 2"
+  },
+  {
+   "label": "GMO_HD15",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1; Fig 2"
+  },
+  {
+   "label": "GMO_HD20",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1; Fig 2"
+  },
+  {
+   "label": "GMO_HD28",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "Fd3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1; Fig 2"
+  },
+  {
+   "label": "GMO_HD32",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "Fd3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1; Fig 2"
+  },
+  {
+   "label": "GMO_HD35",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "Fd3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1; Fig 2"
+  },
+  {
+   "label": "GMO_HD37",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "Fd3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1; Fig 2"
+  },
+  {
+   "label": "GMO_HD39",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "Fd3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1; Fig 2"
+  },
+  {
+   "label": "GMO_HD40",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "Fd3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS; reported composition range",
+   "src": "Abstract; Section 3.1; Fig 2"
+  },
+  {
+   "label": "GMO_HD45",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1; Fig 2"
+  },
+  {
+   "label": "Phytantriol_HD0",
+   "state": "excess water; dominant bicontinuous cubic phase with minor H2",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "V2+H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS; minor H2 peak at q ∼ 0.16 Å−1",
+   "src": "Section 3.1; Fig 5"
+  },
+  {
+   "label": "Phytantriol_HD2",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1; Fig 5"
+  },
+  {
+   "label": "Phytantriol_HD20",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1; Fig 5"
+  },
+  {
+   "label": "Phytantriol_HD25",
+   "state": "excess water; coexisting phases",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "H2+L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 4; Fig 5"
+  },
+  {
+   "label": "Phytantriol_HD28",
+   "state": "excess water; possible trace residual H2",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Sections 3.1 and 4; Fig 5"
+  },
+  {
+   "label": "Phytantriol_HD30",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1; Fig 5"
+  },
+  {
+   "label": "Phytantriol_HD40",
+   "state": "excess water",
+   "temp_raw": "35 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1; Fig 5"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "GMO/HD in excess water, 20–80 °C; SAXS pseudobinary diagram includes mixed-phase regions.",
+   "src": "Section 3.1; Fig 3 caption"
+  },
+  {
+   "what": "At 25 °C, GMO formed Pn3m at 0–4%, H2 at 4–25%, Fd3m at 25–40%, and L2 at >40% (w/w) HD.",
+   "src": "Abstract; Section 3.1"
+  },
+  {
+   "what": "Phytantriol/HD in excess water, 20–80 °C; SAXS pseudobinary diagram showed V2, H2, L2 and coexistence, with no I2 region.",
+   "src": "Sections 3.1 and 4; Fig 6"
+  }
+ ],
+ "rheology": [],
+ "release": [
+  {
+   "test": "Single-sided glucose release from bulk GMO matrices, n = 3",
+   "labels": [
+    "V2",
+    "H2",
+    "I2",
+    "L2"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "Approximately 200 mg of bulk phase in a suspended cylindrical microbeaker; exposed surface area 0.6362 cm²",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 20,
+   "temp_c": 22,
+   "agitation": "magnetically stirred at 100 rpm",
+   "replacement": "100 µL removed and replaced with fresh PBS to maintain constant volume",
+   "duration_raw": "five days",
+   "sampling_raw": "predetermined time intervals",
+   "figure": "Fig 7",
+   "src": "Sections 2.3, 2.3.1 and 3.2; Fig 7 caption",
+   "points": [
+    {
+     "label": "V2",
+     "t_raw": 50,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "L2",
+     "t_raw": 50,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 3,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "H2",
+     "t_raw": 50,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 2.5,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "I2",
+     "t_raw": 50,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0.8,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2 text"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "V2",
+     "model": "Single-sided Higuchi diffusion",
+     "params": "D = (36.3 ± 4.6) ×10−8 cm² s−1; first 36 h; mean ± S.D., n = 3",
+     "src": "Section 2.3.1 Eq. (1); Section 3.2; Table 1"
+    },
+    {
+     "label": "L2",
+     "model": "Single-sided Higuchi diffusion",
+     "params": "D = (2.95 ± 1.61) ×10−8 cm² s−1; first 36 h; mean ± S.D., n = 3",
+     "src": "Section 2.3.1 Eq. (1); Section 3.2; Table 1"
+    },
+    {
+     "label": "H2",
+     "model": "Single-sided Higuchi diffusion",
+     "params": "D = (1.72 ± 0.44) ×10−8 cm² s−1; first 36 h; mean ± S.D., n = 3",
+     "src": "Section 2.3.1 Eq. (1); Section 3.2; Table 1"
+    },
+    {
+     "label": "I2",
+     "model": "Single-sided Higuchi diffusion",
+     "params": "D = (0.12 ± 0.03) ×10−8 cm² s−1; first 36 h; mean ± S.D., n = 3",
+     "src": "Section 2.3.1 Eq. (1); Section 3.2; Table 1"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 7: Four cumulative glucose-release curves versus square root of time; five-day experiment, mean ± S.D., n = 3 (Sections 2.3 and 3.2).",
+  "Fig 4: Composition-specific GMO lattice parameters versus HD content for four mesophases; caption gives 25 °C, Section 3.1 gives 35 °C."
+ ],
+ "flags": [
+  "Section 2.1: GMO denotes Rylo MG19 Pharma, containing 98% monoesters, of which >80% is GMO.",
+  "Sections 2.2–2.3: HD percentages describe the lipid mixture. The 70% lipid and 30% aqueous fractions describe the complete release matrix.",
+  "Sections 2.2–2.3: SAXS used drug-free matrices in excess water. Loaded-matrix phase labels follow composition selection from those diagrams.",
+  "Section 3.1: GMO phase ranges share endpoints at 4% and 25% HD; exact phase assignments at those boundaries are ambiguous.",
+  "Section 3.1: Phase-level GMO lattice parameters were V2 89.0 ± 2.5 Å, H2 56.7 ± 0.5 Å, and I2 219.7 ± 2.3 Å.",
+  "Section 3.1: Authors also report 67.1 ± 1.5 Å for L2 as a lattice parameter despite describing one broad SAXS peak.",
+  "Section 3.1 reports lattice parameters at 35 °C; Fig 4 caption gives 25 °C. Text values summarize phases across compositions.",
+  "Section 3.1: The phytantriol V2 space group was unspecified. Authors attributed minor coexisting H2 at 0% HD to possible trace impurities.",
+  "Section 2.3.1: Percentage release of 14C-glucose was assumed to equal percentage release of total glucose.",
+  "Abstract describes first-order diffusion kinetics; Section 2.3.1 and Table 1 use the single-sided Higuchi equation.",
+  "Section 3.2: V2 release plateaued after 36 h. The reported 108% is average total glucose recovery across n = 3 samples.",
+  "Table 1: V2 diffusion coefficient differed significantly from the other three by one-way ANOVA (p < 0.05)."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

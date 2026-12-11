@@ -1,0 +1,300 @@
+{
+ "pmid": null,
+ "pmcid": null,
+ "doi": "10.1016/j.eurpolymj.2015.05.009",
+ "year": 2015,
+ "journal": "European Polymer Journal",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Bulk water-in-oil gels contained lamellar structures within dispersed aqueous droplets and were tested for controlled metronidazole release."
+ },
+ "system": "Sesame oil, aqueous polyvinyl alcohol solution, and a Span 80–Tween 80 surfactant mixture",
+ "route": {
+  "intended": "topical",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "metronidazole",
+   "salt_form": null,
+   "loading_raw": "1% w/w",
+   "src": "Section 2.2.1 and Table 1"
+  }
+ ],
+ "comp_unit": "% w/w of formulation",
+ "formulations": [
+  {
+   "label": "LC1",
+   "comp": {
+    "Polyvinyl alcohol solution": 55,
+    "Sesame oil": 5,
+    "Smix": 40
+   },
+   "extra": {
+    "Polyvinyl alcohol solution": "10% w/w aqueous solution",
+    "Smix": "Span 80–Tween 80, 1:2 w/w"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1 and Section 2.2.1"
+  },
+  {
+   "label": "LC1M",
+   "comp": {
+    "Polyvinyl alcohol solution": 54,
+    "Sesame oil": 5,
+    "Smix": 40,
+    "Metronidazole": 1
+   },
+   "extra": {
+    "Polyvinyl alcohol solution": "10% w/w aqueous solution",
+    "Smix": "Span 80–Tween 80, 1:2 w/w"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 and Section 2.2.1"
+  },
+  {
+   "label": "LC2",
+   "comp": {
+    "Polyvinyl alcohol solution": 50,
+    "Sesame oil": 5,
+    "Smix": 45
+   },
+   "extra": {
+    "Polyvinyl alcohol solution": "10% w/w aqueous solution",
+    "Smix": "Span 80–Tween 80, 1:2 w/w"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1 and Section 2.2.1"
+  },
+  {
+   "label": "LC2M",
+   "comp": {
+    "Polyvinyl alcohol solution": 49,
+    "Sesame oil": 5,
+    "Smix": 45,
+    "Metronidazole": 1
+   },
+   "extra": {
+    "Polyvinyl alcohol solution": "10% w/w aqueous solution",
+    "Smix": "Span 80–Tween 80, 1:2 w/w"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1 and Section 2.2.1"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LC1",
+   "state": "dispersed aqueous droplets in cooled water-in-oil gel",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3.3 and Fig. 2c caption"
+  },
+  {
+   "label": "LC2",
+   "state": "dispersed aqueous droplets in cooled water-in-oil gel",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3.3 and Fig. 2d caption"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Pseudoternary diagram of Smix, polyvinyl alcohol solution and sesame oil; two LLC gel compositions occurred adjacent to the opaque gel region.",
+   "src": "Fig. 1 and Section 3.1"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "LC1",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "Shear-thinning and thixotropic, with lower viscosity than LC2",
+   "sd": null,
+   "unit": null,
+   "cond": "Cone-and-plate, room temperature, 500–1000 s⁻¹ and 1000–500 s⁻¹",
+   "src": "Sections 2.2.4 and 3.4, Fig. 3a"
+  },
+  {
+   "label": "LC2",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "Shear-thinning and thixotropic, with higher viscosity than LC1",
+   "sd": null,
+   "unit": null,
+   "cond": "Cone-and-plate, room temperature, 500–1000 s⁻¹ and 1000–500 s⁻¹",
+   "src": "Sections 2.2.4 and 3.4, Fig. 3a"
+  },
+  {
+   "label": "LC1",
+   "sample": "gel",
+   "test": "other",
+   "value": "≈84.5",
+   "sd": null,
+   "unit": "%",
+   "cond": "Cyclic stress relaxation",
+   "src": "Section 3.4, Fig. 3d"
+  },
+  {
+   "label": "LC2",
+   "sample": "gel",
+   "test": "other",
+   "value": 82,
+   "sd": null,
+   "unit": "%",
+   "cond": "Cyclic stress relaxation",
+   "src": "Section 3.4, Fig. 3d"
+  },
+  {
+   "label": "LC1",
+   "sample": "gel",
+   "test": "other",
+   "value": "≈6",
+   "sd": null,
+   "unit": "%",
+   "cond": "Recovery after removal of shear stress in cyclic creep testing",
+   "src": "Section 3.4, Fig. 3h"
+  },
+  {
+   "label": "LC2",
+   "sample": "gel",
+   "test": "other",
+   "value": "≈4.7",
+   "sd": null,
+   "unit": "%",
+   "cond": "Recovery after removal of shear stress in cyclic creep testing",
+   "src": "Section 3.4, Fig. 3h"
+  },
+  {
+   "label": "LC1",
+   "sample": "gel",
+   "test": "other",
+   "value": "P0=0.177, P1=0.154, s1=18.677, P2=0.222, s2=2.171, P3=0.44, s3=0.22, R²=0.999",
+   "sd": null,
+   "unit": null,
+   "cond": "Weichert model fit to the stress relaxation profile",
+   "src": "Table 2"
+  },
+  {
+   "label": "LC2",
+   "sample": "gel",
+   "test": "other",
+   "value": "P0=0.286, P1=0.142, s1=18.708, P2=0.211, s2=2.032, P3=0.33, s3=0.203, R²=0.999",
+   "sd": null,
+   "unit": null,
+   "cond": "Weichert model fit to the stress relaxation profile",
+   "src": "Table 2"
+  }
+ ],
+ "release": [
+  {
+   "test": "Metronidazole release across activated dialysis membrane",
+   "labels": [
+    "LC1M",
+    "LC2M"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": 60,
+   "sample": "≈1 g molten gel poured into donor compartment",
+   "medium": "Phosphate buffer (pH 7.2) stated for the test; water specified for the receptor compartment",
+   "medium_ph": 7.2,
+   "volume_ml": 50,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "Complete dissolution medium replaced with fresh medium at each interval",
+   "duration_raw": null,
+   "sampling_raw": "Predetermined time intervals",
+   "figure": "Fig. 5a",
+   "src": "Sections 2.1, 2.2.7 and 3.7, Table 4",
+   "points": [
+    {
+     "label": "LC1M",
+     "t_raw": null,
+     "t_unit": null,
+     "op": "=",
+     "pct": 92.73,
+     "pct_hi": null,
+     "sd": 0.35,
+     "src": "Table 4 and Section 3.7, study endpoint"
+    },
+    {
+     "label": "LC2M",
+     "t_raw": null,
+     "t_unit": null,
+     "op": "=",
+     "pct": 87.98,
+     "pct_hi": null,
+     "sd": 1.9,
+     "src": "Table 4 and Section 3.7, study endpoint"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "LC1M",
+     "model": "Weibull",
+     "params": "a=3.03, b=0.94, r²=0.998",
+     "src": "Table 4"
+    },
+    {
+     "label": "LC2M",
+     "model": "Weibull",
+     "params": "a=4.98, b=1.05, r²=0.998",
+     "src": "Table 4"
+    },
+    {
+     "label": "LC1M",
+     "model": "Korsmeyer-Peppas",
+     "params": "K=22.99, n=0.78, r²=0.994",
+     "src": "Table 4"
+    },
+    {
+     "label": "LC2M",
+     "model": "Korsmeyer-Peppas",
+     "params": "K=19.65, n=0.77, r²=0.999",
+     "src": "Table 4"
+    },
+    {
+     "label": "LC1M",
+     "model": "Peppas-Sahlin",
+     "params": "k1=26.20, k2=0.00, s=0.68, r²=0.99",
+     "src": "Table 4"
+    },
+    {
+     "label": "LC2M",
+     "model": "Peppas-Sahlin",
+     "params": "k1=19.52, k2=0.15, s=0.75, r²=0.99",
+     "src": "Table 4"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig. 5a: two metronidazole release curves, LC1M and LC2M, extending beyond 6 h. Final time unstated. Mean ± SD, n = 3."
+ ],
+ "flags": [
+  "Section 3.7 identifies 6 h as the transition to slower release. Table 4 gives endpoint percentages without an endpoint time.",
+  "Section 2.2.7 assigns pH 7.2 to phosphate buffer but identifies the receptor liquid as water. Actual receptor pH is uncertain.",
+  "Section 2.1 gives 60 kDa for dialysis tubing. Section 2.2.7 describes an activated dialysis membrane without independently specifying its cutoff.",
+  "Section 3.3 and Fig. 2 identify lamellar structures by microscopy only in blank gels. Phase structure of the drug-loaded gels was unverified.",
+  "Section 3.1 states surfactant concentration >40%, although Table 1 lists Smix at 40 for LC1 and LC1M.",
+  "Section 3.7 uses LC1 and LC2 in the Peppas-Sahlin discussion. Table 4 identifies the tested formulations as LC1M and LC2M."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

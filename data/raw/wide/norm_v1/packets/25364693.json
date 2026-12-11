@@ -1,0 +1,98 @@
+{
+ "study_id": "25364693",
+ "drug": {
+  "name": "ciprofloxacin; gentamicin",
+  "loading_raw": "Gel 1: 5% w/w; 75.0 mg of active ingredient in approximately 1500.0 mg of Gel 3 or 750.0 mg of Gel 4",
+  "salt_form": "hydrochloride; sulfate"
+ },
+ "comp_unit": "% w/w (theoretical composition of gel)",
+ "FORMULATIONS": [
+  {
+   "label": "Gel 1",
+   "comp": {
+    "ciprofloxacin hydrochloride": 5,
+    "GMO": 80,
+    "water": 15
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Rod-shaped crystalline ciprofloxacin hydrochloride particles dispersed in the gel."
+  },
+  {
+   "label": "Gel 2",
+   "comp": {
+    "water": 15
+   },
+   "extra": {
+    "ciprofloxacin hydrochloride": "75.0 mg of active ingredient in approximately 750.0 mg of gel"
+   },
+   "drug_loaded": true,
+   "note": "GMO gel containing dispersed crystalline ciprofloxacin hydrochloride."
+  },
+  {
+   "label": "Gel 3",
+   "comp": {
+    "water": 15
+   },
+   "extra": {
+    "gentamicin sulfate": "75.0 mg of active ingredient in approximately 1500.0 mg of gel"
+   },
+   "drug_loaded": true,
+   "note": "Gentamicin sulfate dissolved in the GMO matrix."
+  },
+  {
+   "label": "Gel 4",
+   "comp": {
+    "water": 15
+   },
+   "extra": {
+    "gentamicin sulfate": "75.0 mg of active ingredient in approximately 750.0 mg of gel"
+   },
+   "drug_loaded": true,
+   "note": "Gentamicin sulfate dissolved in the GMO matrix."
+  },
+  {
+   "label": "REF",
+   "comp": {
+    "water": 15
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Drug-free GMO-water reference gel; water target reported collectively for the produced gels.",
+   "comp_sources": {
+    "codex": {
+     "water": 15
+    },
+    "agy": {}
+   }
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Ciprofloxacin hydrochloride dissolution in topical dissolution cells, triplicate",
+   "labels": [
+    "Gel 1",
+    "Gel 2"
+   ],
+   "sample": "Gel containing about 75.0 or 150.0 mg of active ingredient",
+   "medium": "Phosphate buffer (50 mM) with 0.05% w/v polysorbate 20 and 0.02% (w/v) sodium azide",
+   "volume_ml": 1000.0,
+   "apparatus": "USP_paddle",
+   "figure": "Fig 6"
+  },
+  {
+   "test": "Gentamicin sulfate dissolution in topical dissolution cells, triplicate",
+   "labels": [
+    "Gel 3",
+    "Gel 4"
+   ],
+   "sample": "Gel containing about 75.0 or 150.0 mg of active ingredient",
+   "medium": "Phosphate buffer (50 mM) with 0.05% w/v polysorbate 20 and 0.02% (w/v) sodium azide",
+   "volume_ml": 500.0,
+   "apparatus": "USP_paddle",
+   "figure": "Fig 6"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

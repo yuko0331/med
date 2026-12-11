@@ -1,0 +1,37 @@
+{
+  "pmid": "33638122", "pmcid": "PMC7909736", "doi": "10.1007/s11095-021-03014-y", "year": 2021, "journal": "Pharm Res",
+  "relevance": {"is_lc_formulation": true, "dosage_state": "bulk_precursor", "reason": "In situ non-lamellar LC depot precursor for s.c. injection"},
+  "system": "C17MGE with phospholipids (DSPC/DOPC/DOPE/DOPG), ethanol and Tween 80",
+  "route": {"intended": "subcutaneous", "in_vivo": "subcutaneous (rat, dorsal, 23G)"},
+  "drugs": [{"name": "leuprolide", "salt_form": "acetate", "loading_raw": "37.5 mg/mL in formulation", "src": "Methods: Preparation of Formulations"}],
+  "comp_unit": "wt% of vehicle (drug added on top)",
+  "formulations": [
+    {"label": "M_only", "comp": {"C17MGE": 100}, "extra": {}, "drug_loaded": true, "note": null, "src": "Table III"},
+    {"label": "M", "comp": {"C17MGE": 88, "ethanol": 10, "Tween 80": 2}, "extra": {}, "drug_loaded": true, "note": null, "src": "Table III"},
+    {"label": "M_DOPG12", "comp": {"C17MGE": 76, "DOPG": 12, "ethanol": 10, "Tween 80": 2}, "extra": {}, "drug_loaded": true, "note": null, "src": "Table III"}
+  ],
+  "phase": [
+    {"label": "M", "state": "after 6 h in PBS", "temp_raw": null, "with_drug": true, "phase": "Pn3m", "spacing_value": 4.82, "spacing_unit": "nm", "spacing_type": "d_spacing", "method": "SAXS", "src": "Table IV"},
+    {"label": "M", "state": "after 6 h in PBS", "temp_raw": null, "with_drug": false, "phase": "H2", "spacing_value": 4.36, "spacing_unit": "nm", "spacing_type": "d_spacing", "method": "SAXS", "src": "Table IV (values in parentheses)"}
+  ],
+  "phase_diagrams": [],
+  "rheology": [],
+  "release": [
+    {"test": "R1", "labels": ["M", "M_DOPG12"], "apparatus": "dialysis_bag", "mwco_kda": 12, "sample": "100 µL formulation",
+     "medium": "PBS with 0.02% Tween 80", "medium_ph": null, "volume_ml": 20, "temp_c": 37,
+     "agitation": "pipette mixing 10 s before sampling", "replacement": "equal volume of fresh medium",
+     "duration_raw": "7 days", "sampling_raw": null, "figure": "Fig 3",
+     "points": [{"label": "M_DOPG12", "t_raw": 7, "t_unit": "day", "op": "≈", "pct": 20, "pct_hi": null, "sd": null, "src": "Results text: only about 20% over 7 days"}],
+     "kinetics": [{"label": "all", "model": "linear vs square root of time (Higuchi-type)", "params": "not reported", "src": "Results text / Fig 3"}]}
+  ],
+  "permeation": [],
+  "invivo": [
+    {"label": "M_DOPG12", "is_control": false, "species": "rat (Wistar, male)", "route": "subcutaneous", "dose_raw": "18.75 mg/kg", "sampling_raw": "28 days",
+     "metrics": [{"name": "AUC_21d", "value": 754.06, "sd": 44.47, "unit": "μg/min/mL (as printed)"}, {"name": "F", "value": 89.05, "sd": 5.25, "unit": "%"}],
+     "note": "LA detected over 21 days", "src": "Table V"},
+    {"label": "LA solution", "is_control": true, "species": "rat (Wistar, male)", "route": "subcutaneous", "dose_raw": "18.75 mg/kg", "sampling_raw": "28 days",
+     "metrics": [{"name": "F", "value": 4.31, "sd": 0.54, "unit": "%"}], "note": "not detected about 6 h after dosing", "src": "Table V"}
+  ],
+  "digitize": ["Fig 3: release curves of 9 formulations over 7 days", "Fig 4: plasma concentration-time profiles of 4 groups over 21 days"],
+  "flags": ["Adding drug changed the phase from H2 to Pn3m except in DOPG formulations"]
+}

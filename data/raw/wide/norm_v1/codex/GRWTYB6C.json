@@ -1,0 +1,484 @@
+{
+ "study_id": "GRWTYB6C",
+ "formulations": [
+  {
+   "label": "F1",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 30.0,
+     "how": null
+    },
+    {
+     "raw": "phosphatidylcholine",
+     "canonical": "EPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 40.0,
+     "how": null
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 20.0,
+     "how": null
+    },
+    {
+     "raw": "TPGS",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 0.0,
+     "vehicle_recipe_pct": 0.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 10.0,
+     "how": null
+    },
+    {
+     "raw": "ammonium chloride",
+     "canonical": "other:ammonium chloride",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "doxorubicin hydrochloride",
+     "wt_pct": null,
+     "raw": "DOX (6 mg/mL)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "F1 的 TPGS 为零，加药后仍为零。其余辅料给出载体的名义配方。氯化铵用量为每毫升乙醇 1 mg。缺少载药前体密度，无法将 DOX 浓度换算为 wt% 并按最终质量缩放载体。"
+  },
+  {
+   "label": "F2",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 30.0,
+     "how": null
+    },
+    {
+     "raw": "phosphatidylcholine",
+     "canonical": "EPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 40.0,
+     "how": null
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 17.5,
+     "how": null
+    },
+    {
+     "raw": "TPGS",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 2.5,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 10.0,
+     "how": null
+    },
+    {
+     "raw": "ammonium chloride",
+     "canonical": "other:ammonium chloride",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "doxorubicin hydrochloride",
+     "wt_pct": null,
+     "raw": "DOX (6 mg/mL)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "氯化铵用量为每毫升乙醇 1 mg。论文给出了载体配方和 DOX 体积浓度，缺少 F2 载药前体的质量或密度。"
+  },
+  {
+   "label": "F3",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 30.0,
+     "how": null
+    },
+    {
+     "raw": "phosphatidylcholine",
+     "canonical": "EPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 40.0,
+     "how": null
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 15.0,
+     "how": null
+    },
+    {
+     "raw": "TPGS",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 5.0,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 10.0,
+     "how": null
+    },
+    {
+     "raw": "ammonium chloride",
+     "canonical": "other:ammonium chloride",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "doxorubicin hydrochloride",
+     "wt_pct": null,
+     "raw": "DOX (6 mg/mL)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "氯化铵用量为每毫升乙醇 1 mg。论文给出了载体配方和 DOX 体积浓度，缺少 F3 载药前体的质量或密度。"
+  },
+  {
+   "label": "F4",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 30.0,
+     "how": null
+    },
+    {
+     "raw": "phosphatidylcholine",
+     "canonical": "EPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 40.0,
+     "how": null
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 10.0,
+     "how": null
+    },
+    {
+     "raw": "TPGS",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 10.0,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 10.0,
+     "how": null
+    },
+    {
+     "raw": "ammonium chloride",
+     "canonical": "other:ammonium chloride",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "doxorubicin hydrochloride",
+     "wt_pct": null,
+     "raw": "DOX (6 mg/mL)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "抗肿瘤实验使用此 DOX 载药批次。TA 与 TPGS 的质量比为 1:1。氯化铵用量为每毫升乙醇 1 mg。缺少 F4 载药前体的质量或密度。"
+  },
+  {
+   "label": "L3C-ICG",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 30.0,
+     "how": null
+    },
+    {
+     "raw": "phosphatidylcholine",
+     "canonical": "EPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 40.0,
+     "how": null
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 10.0,
+     "how": null
+    },
+    {
+     "raw": "TPGS",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 10.0,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 10.0,
+     "how": null
+    },
+    {
+     "raw": "ammonium chloride",
+     "canonical": "other:ammonium chloride",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "indocyanine green",
+     "wt_pct": null,
+     "raw": "ICG; 0.05 mL of the ICG-loaded L3C system (5 mg kg−1 equivalent)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "成像实验使用 F4 载体，氯化铵用量为每毫升乙醇 1 mg。5 mg/kg 是按小鼠体重计的剂量。缺少对应体重、注射样品质量及 ICG 质量浓度，无法得到最终 wt%。"
+  },
+  {
+   "label": "L3C (batch unspecified)",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 30.0,
+     "how": null
+    },
+    {
+     "raw": "phosphatidylcholine",
+     "canonical": "EPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 40.0,
+     "how": null
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": null,
+     "vehicle_recipe_pct_range": [
+      10.0,
+      20.0
+     ],
+     "how": null
+    },
+    {
+     "raw": "TPGS",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": null,
+     "vehicle_recipe_pct_range": [
+      0.0,
+      10.0
+     ],
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "vehicle_recipe_pct": 10.0,
+     "how": null
+    },
+    {
+     "raw": "ammonium chloride",
+     "canonical": "other:ammonium chloride",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "表征样品的批次和载药状态均未指明。各候选批次的 TA 与 TPGS 合计占名义载体配方的 20%，氯化铵用量均为每毫升乙醇 1 mg。drugs 为空表示药物归属未知。"
+  },
+  {
+   "label": "F1_blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "phosphatidylcholine",
+     "canonical": "EPC",
+     "class": "phospholipid",
+     "wt_pct": 40.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TPGS",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 0.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.99,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ammonium chloride",
+     "canonical": "other:ammonium chloride",
+     "class": "salt",
+     "wt_pct": 0.01,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "按含盐乙醇相占空白前体 10.00 wt% 计算。采用题给乙醇密度 0.789 g/mL，每 1 mL 乙醇含 0.789 g 乙醇并加入 0.001 g 氯化铵。氯化铵占前体的 10 × 0.001/(0.789 + 0.001) = 0.01266 wt%，其余乙醇占 9.98734 wt%。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro DOX release",
+   "label": "F1",
+   "dose_mg": 3.0,
+   "sample_amount": "0.5 mL of the L3C-DOX sample",
+   "area_cm2": null,
+   "how": "每管 0.5 mL × 6 mg/mL = 3.00 mg 盐酸多柔比星。",
+   "evidence": "0.5 mL of the L3C-DOX sample was placed at the bottom of a tube."
+  },
+  {
+   "test": "In vitro DOX release",
+   "label": "F2",
+   "dose_mg": 3.0,
+   "sample_amount": "0.5 mL of the L3C-DOX sample",
+   "area_cm2": null,
+   "how": "每管 0.5 mL × 6 mg/mL = 3.00 mg 盐酸多柔比星。",
+   "evidence": "0.5 mL of the L3C-DOX sample was placed at the bottom of a tube."
+  },
+  {
+   "test": "In vitro DOX release",
+   "label": "F3",
+   "dose_mg": 3.0,
+   "sample_amount": "0.5 mL of the L3C-DOX sample",
+   "area_cm2": null,
+   "how": "每管 0.5 mL × 6 mg/mL = 3.00 mg 盐酸多柔比星。",
+   "evidence": "0.5 mL of the L3C-DOX sample was placed at the bottom of a tube."
+  },
+  {
+   "test": "In vitro DOX release",
+   "label": "F4",
+   "dose_mg": 3.0,
+   "sample_amount": "0.5 mL of the L3C-DOX sample",
+   "area_cm2": null,
+   "how": "每管 0.5 mL × 6 mg/mL = 3.00 mg 盐酸多柔比星。",
+   "evidence": "0.5 mL of the L3C-DOX sample was placed at the bottom of a tube."
+  }
+ ],
+ "flags": [
+  "表 1 将 TA 和 TPGS 标为占总制剂的 wt%，但制备段所列五种载体成分在加入 DOX 前已合计 100%。vehicle_recipe_pct 保留作者的名义配方，wt_pct 仅填写可确定的最终质量百分比。若载药前体密度为 ρ g/mL，则 6 mg/mL 对应 0.60/ρ wt%。",
+  "原文将磷脂写作 phosphatidylcholine (egg lecithin)，据此映射为 EPC。TA 在本文指 tocopherol acetate。",
+  "各记录均以水化前的可注射前体为基准。每管 10 mL PBS 属于外部释放介质。实验采用无膜法，论文未给出前体与介质的接触面积。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

@@ -1,0 +1,1164 @@
+{
+ "task_id": "BCA7A2D6_fig3",
+ "image_size": [
+  807,
+  1151
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    237,
+    135,
+    740,
+    503
+   ],
+   "x_axis": {
+    "title": "vitamin E acetate added to phytantriol (% w/w)",
+    "unit": "wt%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 2.4,
+      "px": 237
+     },
+     {
+      "value": 2.6,
+      "px": 321
+     },
+     {
+      "value": 2.8,
+      "px": 405
+     },
+     {
+      "value": 3.0,
+      "px": 489
+     },
+     {
+      "value": 3.2,
+      "px": 572
+     },
+     {
+      "value": 3.4,
+      "px": 656
+     },
+     {
+      "value": 3.6,
+      "px": 740
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 30,
+      "px": 503
+     },
+     {
+      "value": 32,
+      "px": 457
+     },
+     {
+      "value": 34,
+      "px": 411
+     },
+     {
+      "value": 36,
+      "px": 365
+     },
+     {
+      "value": 38,
+      "px": 319
+     },
+     {
+      "value": 40,
+      "px": 273
+     },
+     {
+      "value": 42,
+      "px": 227
+     },
+     {
+      "value": 44,
+      "px": 181
+     },
+     {
+      "value": 46,
+      "px": 135
+     }
+    ]
+   },
+   "series": [],
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "Q₂ + PBS",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       248,
+       289
+      ],
+      [
+       307,
+       325
+      ],
+      [
+       366,
+       361
+      ],
+      [
+       425,
+       396
+      ],
+      [
+       484,
+       432
+      ],
+      [
+       543,
+       468
+      ],
+      [
+       582,
+       491
+      ],
+      [
+       582,
+       503
+      ],
+      [
+       248,
+       503
+      ]
+     ],
+     "note": "The descending edge follows the lower solid line. The vertical and bottom edges close the polygon."
+    },
+    {
+     "raw": "Q₂ + H₂ +PBS",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       248,
+       260
+      ],
+      [
+       287,
+       265
+      ],
+      [
+       328,
+       271
+      ],
+      [
+       369,
+       277
+      ],
+      [
+       406,
+       285
+      ],
+      [
+       441,
+       295
+      ],
+      [
+       475,
+       306
+      ],
+      [
+       507,
+       318
+      ],
+      [
+       539,
+       331
+      ],
+      [
+       572,
+       346
+      ],
+      [
+       604,
+       361
+      ],
+      [
+       635,
+       376
+      ],
+      [
+       666,
+       391
+      ],
+      [
+       696,
+       407
+      ],
+      [
+       722,
+       422
+      ],
+      [
+       722,
+       503
+      ],
+      [
+       582,
+       503
+      ],
+      [
+       582,
+       491
+      ],
+      [
+       543,
+       468
+      ],
+      [
+       484,
+       432
+      ],
+      [
+       425,
+       396
+      ],
+      [
+       366,
+       361
+      ],
+      [
+       307,
+       325
+      ],
+      [
+       248,
+       289
+      ]
+     ],
+     "note": "The two solid lines bound coexistence. The lower line ends at [582,491]. Its short vertical connection to the bottom axis and the outer polygon edges are closure segments."
+    },
+    {
+     "raw": "H₂ + PBS",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       248,
+       135
+      ],
+      [
+       722,
+       135
+      ],
+      [
+       722,
+       422
+      ],
+      [
+       696,
+       407
+      ],
+      [
+       666,
+       391
+      ],
+      [
+       635,
+       376
+      ],
+      [
+       604,
+       361
+      ],
+      [
+       572,
+       346
+      ],
+      [
+       539,
+       331
+      ],
+      [
+       507,
+       318
+      ],
+      [
+       475,
+       306
+      ],
+      [
+       441,
+       295
+      ],
+      [
+       406,
+       285
+      ],
+      [
+       369,
+       277
+      ],
+      [
+       328,
+       271
+      ],
+      [
+       287,
+       265
+      ],
+      [
+       248,
+       260
+      ]
+     ],
+     "note": "The curved edge follows the upper solid line. The top and side edges close the polygon."
+    }
+   ],
+   "marks": [
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      283,
+      159
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      283,
+      205
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      283,
+      251
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      283,
+      296
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + PBS",
+     "phase": "Pn3m",
+     "px": [
+      283,
+      342
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + PBS",
+     "phase": "Pn3m",
+     "px": [
+      283,
+      388
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + PBS",
+     "phase": "Pn3m",
+     "px": [
+      283,
+      434
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + PBS",
+     "phase": "Pn3m",
+     "px": [
+      283,
+      480
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      396,
+      159
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      396,
+      205
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      396,
+      251
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      396,
+      296
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      396,
+      342
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + PBS",
+     "phase": "Pn3m",
+     "px": [
+      396,
+      388
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + PBS",
+     "phase": "Pn3m",
+     "px": [
+      396,
+      434
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + PBS",
+     "phase": "Pn3m",
+     "px": [
+      396,
+      480
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      501,
+      159
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      501,
+      205
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      501,
+      251
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      501,
+      297
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      501,
+      342
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      501,
+      388
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      501,
+      434
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + PBS",
+     "phase": "Pn3m",
+     "px": [
+      501,
+      480
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      626,
+      159
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      626,
+      205
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      626,
+      251
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      626,
+      297
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      626,
+      343
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      626,
+      388
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      626,
+      434
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      626,
+      480
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      719,
+      159
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      719,
+      205
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      719,
+      251
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      719,
+      297
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      719,
+      343
+     ]
+    },
+    {
+     "phase_raw": "H₂ + PBS",
+     "phase": "H2",
+     "px": [
+      719,
+      389
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      719,
+      434
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +PBS",
+     "phase": "Pn3m+H2",
+     "px": [
+      719,
+      480
+     ]
+    }
+   ],
+   "quality": "good",
+   "note": "Phytantriol + vitamin E acetate. The five columns correspond to approximately 2.51, 2.78, 3.03, 3.33 and 3.55 wt%. Each has marks at 45, 43, 41, 39, 37, 35, 33 and 31 °C from top to bottom. A filled black circle denotes Q₂, an open downward triangle denotes H₂, and a black circle containing a white downward triangle denotes coexistence. The supplied context identifies Q₂ as Pn3m. The dashed rectangle highlights part of the third column."
+  },
+  {
+   "panel": "B",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    238,
+    671,
+    744,
+    1035
+   ],
+   "x_axis": {
+    "title": "oleic acid added to GMO (% w/w)",
+    "unit": "wt%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 2.0,
+      "px": 280
+     },
+     {
+      "value": 2.2,
+      "px": 365
+     },
+     {
+      "value": 2.4,
+      "px": 449
+     },
+     {
+      "value": 2.6,
+      "px": 533
+     },
+     {
+      "value": 2.8,
+      "px": 617
+     },
+     {
+      "value": 3.0,
+      "px": 701
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 30,
+      "px": 1035
+     },
+     {
+      "value": 32,
+      "px": 989
+     },
+     {
+      "value": 34,
+      "px": 944
+     },
+     {
+      "value": 36,
+      "px": 899
+     },
+     {
+      "value": 38,
+      "px": 853
+     },
+     {
+      "value": 40,
+      "px": 808
+     },
+     {
+      "value": 42,
+      "px": 762
+     },
+     {
+      "value": 44,
+      "px": 717
+     },
+     {
+      "value": 46,
+      "px": 671
+     }
+    ]
+   },
+   "series": [],
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       245,
+       738
+      ],
+      [
+       323,
+       773
+      ],
+      [
+       403,
+       808
+      ],
+      [
+       483,
+       844
+      ],
+      [
+       563,
+       879
+      ],
+      [
+       643,
+       914
+      ],
+      [
+       722,
+       949
+      ],
+      [
+       722,
+       1035
+      ],
+      [
+       245,
+       1035
+      ]
+     ],
+     "note": "The descending edge follows the solid line. The bottom and side edges close the polygon."
+    },
+    {
+     "raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "polygon_px": [
+      [
+       245,
+       671
+      ],
+      [
+       722,
+       671
+      ],
+      [
+       722,
+       949
+      ],
+      [
+       643,
+       914
+      ],
+      [
+       563,
+       879
+      ],
+      [
+       483,
+       844
+      ],
+      [
+       403,
+       808
+      ],
+      [
+       323,
+       773
+      ],
+      [
+       245,
+       738
+      ]
+     ],
+     "note": "The descending boundary is shared with the Q₂ region. The top and side edges close the polygon."
+    }
+   ],
+   "marks": [
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      281,
+      694
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      281,
+      739
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      281,
+      785
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      281,
+      830
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      281,
+      875
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      281,
+      921
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      281,
+      966
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      281,
+      1012
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      407,
+      694
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      407,
+      739
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      407,
+      785
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      407,
+      830
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      407,
+      875
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      407,
+      921
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      407,
+      966
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      407,
+      1012
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      504,
+      694
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      504,
+      739
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      504,
+      785
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      504,
+      830
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      504,
+      875
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      504,
+      921
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      504,
+      966
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      504,
+      1012
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      605,
+      694
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      605,
+      739
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      605,
+      785
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      605,
+      830
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      605,
+      875
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      605,
+      921
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      605,
+      966
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      605,
+      1012
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      714,
+      694
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      714,
+      739
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      714,
+      785
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      714,
+      830
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      714,
+      875
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂ +H₂O",
+     "phase": "Pn3m+H2",
+     "px": [
+      714,
+      921
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      714,
+      966
+     ]
+    },
+    {
+     "phase_raw": "Q₂ + H₂O",
+     "phase": "Pn3m",
+     "px": [
+      714,
+      1012
+     ]
+    }
+   ],
+   "quality": "good",
+   "note": "GMO + oleic acid. The five columns correspond to approximately 2.00, 2.30, 2.53, 2.77 and 3.03 wt%. Each has marks at 45, 43, 41, 39, 37, 35, 33 and 31 °C from top to bottom. Filled black circles denote Q₂. Black circles containing white downward triangles denote Q₂ + H₂."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "Panel B labels the aqueous component H₂O in both regions. The supplied text extraction describes excess PBS. The digitization preserves the printed H₂O labels."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "BCA7A2D6_fig3.png",
+  "size": [
+   807,
+   1151
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

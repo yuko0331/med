@@ -1,0 +1,993 @@
+{
+ "task_id": "EVZZNWBL_fig2",
+ "image_size": [
+  889,
+  631
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    106,
+    36.5,
+    862,
+    535.5
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 106
+     },
+     {
+      "value": 24,
+      "px": 179
+     },
+     {
+      "value": 48,
+      "px": 251
+     },
+     {
+      "value": 72,
+      "px": 324
+     },
+     {
+      "value": 96,
+      "px": 397
+     },
+     {
+      "value": 120,
+      "px": 469
+     },
+     {
+      "value": 144,
+      "px": 541.5
+     },
+     {
+      "value": 168,
+      "px": 614
+     },
+     {
+      "value": 192,
+      "px": 686.5
+     },
+     {
+      "value": 216,
+      "px": 759
+     },
+     {
+      "value": 240,
+      "px": 831.5
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Clonidine release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 535.5
+     },
+     {
+      "value": 20,
+      "px": 435.5
+     },
+     {
+      "value": 40,
+      "px": 336
+     },
+     {
+      "value": 60,
+      "px": 236
+     },
+     {
+      "value": 80,
+      "px": 136.5
+     },
+     {
+      "value": 100,
+      "px": 36.5
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "F1",
+     "label": "F1",
+     "style": "Filled black circles with vertical error bars. The fitted curves have a separate legend entry.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        106,
+        535.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 43.3,
+       "y_err": 8.6,
+       "px": [
+        124,
+        319.5
+       ]
+      },
+      {
+       "x": 12,
+       "y": 43.9,
+       "y_err": 14.3,
+       "px": [
+        143,
+        316.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 51.8,
+       "y_err": 10.1,
+       "px": [
+        179,
+        277
+       ]
+      },
+      {
+       "x": 48,
+       "y": 75.4,
+       "y_err": 11.4,
+       "px": [
+        251,
+        159.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 89.5,
+       "y_err": 10.2,
+       "px": [
+        324,
+        89
+       ]
+      },
+      {
+       "x": 96,
+       "y": 94.5,
+       "y_err": null,
+       "px": [
+        397,
+        64
+       ]
+      },
+      {
+       "x": 144,
+       "y": 96.5,
+       "y_err": null,
+       "px": [
+        541.5,
+        54
+       ]
+      },
+      {
+       "x": 240,
+       "y": 98.6,
+       "y_err": null,
+       "px": [
+        831.5,
+        43.5
+       ]
+      }
+     ],
+     "note": "The origin is shared. At 96, 144 and 240 h the upper ends of the error bars cannot be distinguished at the top of the plot."
+    },
+    {
+     "legend": "F2",
+     "label": "F2",
+     "style": "Filled black squares.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        106,
+        535.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 23.0,
+       "y_err": null,
+       "px": [
+        124,
+        420.5
+       ]
+      },
+      {
+       "x": 12,
+       "y": 29.5,
+       "y_err": null,
+       "px": [
+        143,
+        388.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 40.3,
+       "y_err": null,
+       "px": [
+        179,
+        334.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 60.6,
+       "y_err": null,
+       "px": [
+        251,
+        233
+       ]
+      },
+      {
+       "x": 72,
+       "y": 74.4,
+       "y_err": null,
+       "px": [
+        324,
+        164.5
+       ]
+      },
+      {
+       "x": 96,
+       "y": 82.7,
+       "y_err": null,
+       "px": [
+        397,
+        123
+       ]
+      },
+      {
+       "x": 144,
+       "y": 90.1,
+       "y_err": null,
+       "px": [
+        541.5,
+        86
+       ]
+      },
+      {
+       "x": 240,
+       "y": 93.0,
+       "y_err": null,
+       "px": [
+        831.5,
+        71.5
+       ]
+      }
+     ],
+     "note": "The origin and several squares overlap other symbols. Nearby error-bar caps cannot be assigned independently to F2."
+    },
+    {
+     "legend": "F3",
+     "label": "F3",
+     "style": "Open black downward-pointing triangles.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        106,
+        535.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 18.5,
+       "y_err": null,
+       "px": [
+        124,
+        443
+       ]
+      },
+      {
+       "x": 12,
+       "y": 26.1,
+       "y_err": null,
+       "px": [
+        143,
+        405.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 37.1,
+       "y_err": 1.1,
+       "px": [
+        179,
+        350.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 57.5,
+       "y_err": 2.0,
+       "px": [
+        251,
+        248.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 77.5,
+       "y_err": null,
+       "px": [
+        324,
+        149
+       ]
+      },
+      {
+       "x": 96,
+       "y": 80.7,
+       "y_err": 3.3,
+       "px": [
+        397,
+        133
+       ]
+      },
+      {
+       "x": 144,
+       "y": 92.0,
+       "y_err": null,
+       "px": [
+        541.5,
+        76.5
+       ]
+      },
+      {
+       "x": 240,
+       "y": 90.8,
+       "y_err": 4.5,
+       "px": [
+        831.5,
+        82.5
+       ]
+      }
+     ],
+     "note": "The open triangle is partly obscured at 6, 96 and 144 h. Error-bar assignments at 24, 48, 96 and 240 h are approximate because the vertical bars share an x position with other series."
+    },
+    {
+     "legend": "F4",
+     "label": "F4",
+     "style": "Filled black upward-pointing triangles.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        106,
+        535.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 19.0,
+       "y_err": null,
+       "px": [
+        124,
+        440.5
+       ]
+      },
+      {
+       "x": 12,
+       "y": 30.1,
+       "y_err": null,
+       "px": [
+        143,
+        385.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 40.6,
+       "y_err": null,
+       "px": [
+        179,
+        333
+       ]
+      },
+      {
+       "x": 48,
+       "y": 59.0,
+       "y_err": null,
+       "px": [
+        251,
+        241
+       ]
+      },
+      {
+       "x": 72,
+       "y": 81.7,
+       "y_err": 2.1,
+       "px": [
+        324,
+        128
+       ]
+      },
+      {
+       "x": 96,
+       "y": 82.9,
+       "y_err": null,
+       "px": [
+        397,
+        122
+       ]
+      },
+      {
+       "x": 144,
+       "y": 93.6,
+       "y_err": null,
+       "px": [
+        541.5,
+        68.5
+       ]
+      },
+      {
+       "x": 240,
+       "y": 93.9,
+       "y_err": null,
+       "px": [
+        831.5,
+        67
+       ]
+      }
+     ],
+     "note": "The origin is shared. At 6, 12, 24, 96 and 240 h the triangle centres are estimates from overlapping symbols. The error-bar assignment at 72 h is approximate."
+    },
+    {
+     "legend": "Theory",
+     "label": "F1",
+     "style": "Uppermost solid black curve, without markers.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        106,
+        535.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 26.6,
+       "y_err": null,
+       "px": [
+        124,
+        403
+       ]
+      },
+      {
+       "x": 12,
+       "y": 40.1,
+       "y_err": null,
+       "px": [
+        143,
+        335.5
+       ]
+      },
+      {
+       "x": 17.2,
+       "y": 44.4,
+       "y_err": null,
+       "px": [
+        158,
+        314
+       ]
+      },
+      {
+       "x": 24,
+       "y": 54.6,
+       "y_err": null,
+       "px": [
+        179,
+        263
+       ]
+      },
+      {
+       "x": 36,
+       "y": 67.4,
+       "y_err": null,
+       "px": [
+        215,
+        199
+       ]
+      },
+      {
+       "x": 48,
+       "y": 76.0,
+       "y_err": null,
+       "px": [
+        251,
+        156.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 87.1,
+       "y_err": null,
+       "px": [
+        324,
+        101
+       ]
+      },
+      {
+       "x": 96,
+       "y": 93.0,
+       "y_err": null,
+       "px": [
+        397,
+        71.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 96.2,
+       "y_err": null,
+       "px": [
+        469,
+        55.5
+       ]
+      },
+      {
+       "x": 144,
+       "y": 97.1,
+       "y_err": null,
+       "px": [
+        541.5,
+        51
+       ]
+      },
+      {
+       "x": 168,
+       "y": 98.0,
+       "y_err": null,
+       "px": [
+        614,
+        46.5
+       ]
+      },
+      {
+       "x": 192,
+       "y": 98.3,
+       "y_err": null,
+       "px": [
+        686.5,
+        45
+       ]
+      },
+      {
+       "x": 240,
+       "y": 98.5,
+       "y_err": null,
+       "px": [
+        831.5,
+        44
+       ]
+      },
+      {
+       "x": 250.1,
+       "y": 98.5,
+       "y_err": null,
+       "px": [
+        862,
+        44
+       ]
+      }
+     ],
+     "note": "The upper curve follows the distinct F1 profile. Coordinates are readings along the drawn line."
+    },
+    {
+     "legend": "Theory",
+     "label": null,
+     "style": "Solid black curve ending second from the top, near 93.5%.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        106,
+        535.5
+       ]
+      },
+      {
+       "x": 12,
+       "y": 32.5,
+       "y_err": null,
+       "px": [
+        143,
+        373.5
+       ]
+      },
+      {
+       "x": 17.2,
+       "y": 35.5,
+       "y_err": null,
+       "px": [
+        158,
+        358.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 44.5,
+       "y_err": null,
+       "px": [
+        179,
+        313.5
+       ]
+      },
+      {
+       "x": 36,
+       "y": 55.0,
+       "y_err": null,
+       "px": [
+        215,
+        261
+       ]
+      },
+      {
+       "x": 48,
+       "y": 63.1,
+       "y_err": null,
+       "px": [
+        251,
+        220.5
+       ]
+      },
+      {
+       "x": 72,
+       "y": 74.9,
+       "y_err": null,
+       "px": [
+        324,
+        162
+       ]
+      },
+      {
+       "x": 96,
+       "y": 81.8,
+       "y_err": null,
+       "px": [
+        397,
+        127.5
+       ]
+      },
+      {
+       "x": 120,
+       "y": 87.3,
+       "y_err": null,
+       "px": [
+        469,
+        100
+       ]
+      },
+      {
+       "x": 144,
+       "y": 89.2,
+       "y_err": null,
+       "px": [
+        541.5,
+        90.5
+       ]
+      },
+      {
+       "x": 168,
+       "y": 91.0,
+       "y_err": null,
+       "px": [
+        614,
+        81.5
+       ]
+      },
+      {
+       "x": 192,
+       "y": 92.3,
+       "y_err": null,
+       "px": [
+        686.5,
+        75
+       ]
+      },
+      {
+       "x": 240,
+       "y": 93.4,
+       "y_err": null,
+       "px": [
+        831.5,
+        69.5
+       ]
+      },
+      {
+       "x": 250.1,
+       "y": 93.4,
+       "y_err": null,
+       "px": [
+        862,
+        69.5
+       ]
+      }
+     ],
+     "note": "The three lower fits overlap near the origin and use the same line style."
+    },
+    {
+     "legend": "Theory",
+     "label": null,
+     "style": "Solid black curve ending third from the top, near 92%.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        106,
+        535.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 43.3,
+       "y_err": null,
+       "px": [
+        179,
+        319.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 60.8,
+       "y_err": null,
+       "px": [
+        251,
+        232
+       ]
+      },
+      {
+       "x": 72,
+       "y": 72.3,
+       "y_err": null,
+       "px": [
+        324,
+        174.5
+       ]
+      },
+      {
+       "x": 96,
+       "y": 79.9,
+       "y_err": null,
+       "px": [
+        397,
+        137
+       ]
+      },
+      {
+       "x": 120,
+       "y": 85.5,
+       "y_err": null,
+       "px": [
+        469,
+        109
+       ]
+      },
+      {
+       "x": 144,
+       "y": 87.3,
+       "y_err": null,
+       "px": [
+        541.5,
+        100
+       ]
+      },
+      {
+       "x": 168,
+       "y": 89.1,
+       "y_err": null,
+       "px": [
+        614,
+        91
+       ]
+      },
+      {
+       "x": 192,
+       "y": 90.6,
+       "y_err": null,
+       "px": [
+        686.5,
+        83.5
+       ]
+      },
+      {
+       "x": 240,
+       "y": 92.1,
+       "y_err": null,
+       "px": [
+        831.5,
+        76
+       ]
+      },
+      {
+       "x": 250.1,
+       "y": 92.1,
+       "y_err": null,
+       "px": [
+        862,
+        76
+       ]
+      }
+     ],
+     "note": "The trace is nearly coincident with the lowest fit through 72 h. Early readings represent the visible merged line."
+    },
+    {
+     "legend": "Theory",
+     "label": null,
+     "style": "Lowest solid black curve, ending near 89%.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        106,
+        535.5
+       ]
+      },
+      {
+       "x": 12,
+       "y": 31.6,
+       "y_err": null,
+       "px": [
+        143,
+        378
+       ]
+      },
+      {
+       "x": 17.2,
+       "y": 34.1,
+       "y_err": null,
+       "px": [
+        158,
+        365.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 43.3,
+       "y_err": null,
+       "px": [
+        179,
+        319.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 60.8,
+       "y_err": null,
+       "px": [
+        251,
+        232
+       ]
+      },
+      {
+       "x": 72,
+       "y": 72.0,
+       "y_err": null,
+       "px": [
+        324,
+        176
+       ]
+      },
+      {
+       "x": 96,
+       "y": 78.9,
+       "y_err": null,
+       "px": [
+        397,
+        142
+       ]
+      },
+      {
+       "x": 120,
+       "y": 83.9,
+       "y_err": null,
+       "px": [
+        469,
+        117
+       ]
+      },
+      {
+       "x": 144,
+       "y": 85.6,
+       "y_err": null,
+       "px": [
+        541.5,
+        108.5
+       ]
+      },
+      {
+       "x": 168,
+       "y": 87.1,
+       "y_err": null,
+       "px": [
+        614,
+        101
+       ]
+      },
+      {
+       "x": 192,
+       "y": 88.4,
+       "y_err": null,
+       "px": [
+        686.5,
+        94.5
+       ]
+      },
+      {
+       "x": 240,
+       "y": 89.4,
+       "y_err": null,
+       "px": [
+        831.5,
+        89.5
+       ]
+      },
+      {
+       "x": 250.1,
+       "y": 89.4,
+       "y_err": null,
+       "px": [
+        862,
+        89.5
+       ]
+      }
+     ],
+     "note": "The early trace merges with the adjacent fit. The rightmost reading is the visible line endpoint beyond the 240 h tick."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Both axes are linear. Experimental markers end at 240 h. Overlapping black symbols and error bars limit precision, especially for F2–F4. A null y_err indicates that no separate half-length could be read for that point."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "The four fitted curves share the legend entry Theory. Individual formulation assignments for the three lower fits are uncertain."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "EVZZNWBL_fig2.png",
+  "size": [
+   889,
+   631
+  ],
+  "scale": 2,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

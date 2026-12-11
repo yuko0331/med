@@ -1,0 +1,710 @@
+{
+ "study_id": "7XL4KIIS",
+ "drug": {
+  "name": "paclitaxel; irinotecan; irinotecan; glucose; histidine; octreotide",
+  "loading_raw": "At saturation in neat surfactant before hydration; At saturation in neat surfactant before hydration; At saturation in neat surfactant before hydration",
+  "salt_form": "hydrochloride; base; acetate"
+ },
+ "comp_unit": "% water in formulation (w/w where specified)",
+ "FORMULATIONS": [
+  {
+   "label": "OG_blank_boundary",
+   "comp": {
+    "water": 29.9
+   },
+   "extra": {
+    "surfactant": "OG",
+    "water at excess-water boundary": "29.9 ± 1.1%"
+   },
+   "drug_loaded": false,
+   "note": "Equilibrated bulk phase after removal of excess water."
+  },
+  {
+   "label": "PG_blank_boundary",
+   "comp": {
+    "water": 39.0
+   },
+   "extra": {
+    "surfactant": "PG",
+    "water at excess-water boundary": "39.0 ± 2.7% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Equilibrated bulk phase after removal of excess water."
+  },
+  {
+   "label": "GMO_blank_boundary",
+   "comp": {
+    "water": 34.9
+   },
+   "extra": {
+    "surfactant": "GMO (Myverol)",
+    "water at excess-water boundary": "34.9 ± 4.4% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Equilibrated bulk phase after removal of excess water."
+  },
+  {
+   "label": "OG_blank_transition",
+   "comp": {
+    "water": 7
+   },
+   "extra": {
+    "surfactant": "OG",
+    "water at L2 to H2 transition": "7 ± 1%"
+   },
+   "drug_loaded": false,
+   "note": "Onset of reverse hexagonal phase during hydration."
+  },
+  {
+   "label": "PG_blank_transition",
+   "comp": {
+    "water": 7
+   },
+   "extra": {
+    "surfactant": "PG",
+    "water at L2 to H2 transition": "7 ± 1% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Onset of reverse hexagonal phase during hydration."
+  },
+  {
+   "label": "GMO_paclitaxel_neat",
+   "comp": {},
+   "extra": {
+    "surfactant": "GMO (Myverol)",
+    "paclitaxel solubility": "8.2 ± 0.4 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Saturated neat surfactant, solubility assay at 37 °C."
+  },
+  {
+   "label": "OG_paclitaxel_neat",
+   "comp": {},
+   "extra": {
+    "surfactant": "OG",
+    "paclitaxel solubility": "8.4 ± 0.2 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Saturated neat surfactant, solubility assay at 37 °C."
+  },
+  {
+   "label": "PG_paclitaxel_neat",
+   "comp": {},
+   "extra": {
+    "surfactant": "PG",
+    "paclitaxel solubility": "5.0 ± 0.7 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Saturated neat surfactant, solubility assay at 37 °C."
+  },
+  {
+   "label": "GMO_IrHCl_neat",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "surfactant": "GMO (Myverol)",
+    "irinotecan HCl solubility": "2.12 ± 0.01 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Saturated neat surfactant, solubility assay at 37 °C.",
+   "comp_sources": {
+    "codex": {},
+    "agy": {
+     "GMO": 100
+    }
+   }
+  },
+  {
+   "label": "OG_IrHCl_neat",
+   "comp": {
+    "OG": 100
+   },
+   "extra": {
+    "surfactant": "OG",
+    "irinotecan HCl solubility": "9.7 ± 0.7 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Saturated neat surfactant, solubility assay at 37 °C.",
+   "comp_sources": {
+    "codex": {},
+    "agy": {
+     "OG": 100
+    }
+   }
+  },
+  {
+   "label": "PG_IrHCl_neat",
+   "comp": {
+    "PG": 100
+   },
+   "extra": {
+    "surfactant": "PG",
+    "irinotecan HCl solubility": "4.3 ± 0.4 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Saturated neat surfactant, solubility assay at 37 °C.",
+   "comp_sources": {
+    "codex": {},
+    "agy": {
+     "PG": 100
+    }
+   }
+  },
+  {
+   "label": "GMO_IrB_neat",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "surfactant": "GMO (Myverol)",
+    "irinotecan base solubility": "6.9 ± 0.2 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Saturated neat surfactant, solubility assay at 37 °C.",
+   "comp_sources": {
+    "codex": {},
+    "agy": {
+     "GMO": 100
+    }
+   }
+  },
+  {
+   "label": "OG_IrB_neat",
+   "comp": {
+    "OG": 100
+   },
+   "extra": {
+    "surfactant": "OG",
+    "irinotecan base solubility": "35.7 ± 1.3 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Saturated neat surfactant, solubility assay at 37 °C.",
+   "comp_sources": {
+    "codex": {},
+    "agy": {
+     "OG": 100
+    }
+   }
+  },
+  {
+   "label": "PG_IrB_neat",
+   "comp": {
+    "PG": 100
+   },
+   "extra": {
+    "surfactant": "PG",
+    "irinotecan base solubility": "64.6 ± 1.7 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Saturated neat surfactant, solubility assay at 37 °C.",
+   "comp_sources": {
+    "codex": {},
+    "agy": {
+     "PG": 100
+    }
+   }
+  },
+  {
+   "label": "GMO_paclitaxel",
+   "comp": {
+    "water": 25
+   },
+   "extra": {
+    "surfactant": "GMO (Myverol)",
+    "paclitaxel in neat surfactant": "8.2 ± 0.4 mg/g at saturation"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed matrix."
+  },
+  {
+   "label": "OG_paclitaxel",
+   "comp": {
+    "water": 25
+   },
+   "extra": {
+    "surfactant": "OG",
+    "paclitaxel in neat surfactant": "8.4 ± 0.2 mg/g at saturation"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed matrix."
+  },
+  {
+   "label": "GMO_IrHCl",
+   "comp": {
+    "water": 25
+   },
+   "extra": {
+    "surfactant": "GMO (Myverol)",
+    "irinotecan HCl in neat surfactant": "2.12 ± 0.01 mg/g at saturation"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed matrix."
+  },
+  {
+   "label": "OG_IrHCl",
+   "comp": {
+    "water": 25
+   },
+   "extra": {
+    "surfactant": "OG",
+    "irinotecan HCl in neat surfactant": "9.7 ± 0.7 mg/g at saturation"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed matrix used in both irinotecan comparisons."
+  },
+  {
+   "label": "OG_IrB",
+   "comp": {
+    "water": 25
+   },
+   "extra": {
+    "surfactant": "OG",
+    "irinotecan base in neat surfactant": "35.7 ± 1.3 mg/g at saturation"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed matrix."
+  },
+  {
+   "label": "PG_IrB",
+   "comp": {
+    "water": 25
+   },
+   "extra": {
+    "surfactant": "PG",
+    "irinotecan base in neat surfactant": "64.6 ± 1.7 mg/g at saturation"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed matrix."
+  },
+  {
+   "label": "OG_glucose",
+   "comp": {
+    "water": 25
+   },
+   "extra": {
+    "surfactant": "OG",
+    "drug": "glucose in aqueous phase"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed matrix."
+  },
+  {
+   "label": "PG_glucose",
+   "comp": {
+    "water": 25
+   },
+   "extra": {
+    "surfactant": "PG",
+    "drug": "glucose in aqueous phase"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed matrix."
+  },
+  {
+   "label": "GMO_glucose",
+   "comp": {
+    "water": 25
+   },
+   "extra": {
+    "surfactant": "GMO (Myverol)",
+    "drug": "glucose in aqueous phase"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed matrix."
+  },
+  {
+   "label": "OG_histidine",
+   "comp": {
+    "water": 25
+   },
+   "extra": {
+    "surfactant": "OG",
+    "drug": "histidine in aqueous phase"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed matrix."
+  },
+  {
+   "label": "PG_histidine",
+   "comp": {
+    "water": 25
+   },
+   "extra": {
+    "surfactant": "PG",
+    "drug": "histidine in aqueous phase"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed matrix."
+  },
+  {
+   "label": "OG_octreotide",
+   "comp": {
+    "water": 25
+   },
+   "extra": {
+    "surfactant": "OG",
+    "drug": "octreotide acetate in aqueous phase"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed matrix."
+  },
+  {
+   "label": "PG_octreotide",
+   "comp": {
+    "water": 25
+   },
+   "extra": {
+    "surfactant": "PG",
+    "drug": "octreotide acetate in aqueous phase"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed matrix."
+  },
+  {
+   "label": "OG_octreotide_precursor",
+   "comp": {
+    "water": 7
+   },
+   "extra": {
+    "surfactant": "OG",
+    "drug": "octreotide acetate in aqueous phase"
+   },
+   "drug_loaded": true,
+   "note": "Injectable L2 precursor."
+  },
+  {
+   "label": "PG_octreotide_precursor",
+   "comp": {
+    "water": 7
+   },
+   "extra": {
+    "surfactant": "PG",
+    "drug": "octreotide acetate in aqueous phase"
+   },
+   "drug_loaded": true,
+   "note": "Injectable L2 precursor."
+  },
+  {
+   "label": "OG",
+   "comp": {
+    "OG": 100
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Neat oleyl glycerate used for phase behaviour studies"
+  },
+  {
+   "label": "PG",
+   "comp": {
+    "PG": 100
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Neat phytanyl glycerate used for phase behaviour studies"
+  },
+  {
+   "label": "GMO",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Neat glyceryl monooleate (Myverol 18-99) used for phase behaviour studies"
+  },
+  {
+   "label": "GMO_PTX_neat",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "paclitaxel": "8.2 ± 0.4 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Paclitaxel saturated in neat GMO at 37 °C"
+  },
+  {
+   "label": "OG_PTX_neat",
+   "comp": {
+    "OG": 100
+   },
+   "extra": {
+    "paclitaxel": "8.4 ± 0.2 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Paclitaxel saturated in neat OG at 37 °C"
+  },
+  {
+   "label": "PG_PTX_neat",
+   "comp": {
+    "PG": 100
+   },
+   "extra": {
+    "paclitaxel": "5.0 ± 0.7 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Paclitaxel saturated in neat PG at 37 °C"
+  },
+  {
+   "label": "GMO_PTX_LC",
+   "comp": {
+    "GMO": 75,
+    "water": 25
+   },
+   "extra": {
+    "paclitaxel": "8.2 ± 0.4 mg/g surfactant (saturation)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed LC matrix (25% water in Section 2.4; excess water in Section 2.5)"
+  },
+  {
+   "label": "OG_PTX_LC",
+   "comp": {
+    "OG": 75,
+    "water": 25
+   },
+   "extra": {
+    "paclitaxel": "8.4 ± 0.2 mg/g surfactant (saturation)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix (25% water in Section 2.4; excess water in Section 2.5)"
+  },
+  {
+   "label": "GMO_IrHCl_LC",
+   "comp": {
+    "GMO": 75,
+    "water": 25
+   },
+   "extra": {
+    "irinotecan HCl": "2.12 ± 0.01 mg/g surfactant (saturation)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed LC matrix (25% water in Section 2.4; excess water in Section 2.5)"
+  },
+  {
+   "label": "OG_IrHCl_LC",
+   "comp": {
+    "OG": 75,
+    "water": 25
+   },
+   "extra": {
+    "irinotecan HCl": "9.7 ± 0.7 mg/g surfactant (saturation)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix (25% water in Section 2.4; excess water in Section 2.5)"
+  },
+  {
+   "label": "OG_IrB_LC",
+   "comp": {
+    "OG": 75,
+    "water": 25
+   },
+   "extra": {
+    "irinotecan base": "35.7 ± 1.3 mg/g surfactant (saturation)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix (25% water in Section 2.4; excess water in Section 2.5)"
+  },
+  {
+   "label": "PG_IrB_LC",
+   "comp": {
+    "PG": 75,
+    "water": 25
+   },
+   "extra": {
+    "irinotecan base": "64.6 ± 1.7 mg/g surfactant (saturation)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix (25% water in Section 2.4; excess water in Section 2.5)"
+  },
+  {
+   "label": "OG_Glu_LC",
+   "comp": {
+    "OG": 75,
+    "water": 25
+   },
+   "extra": {
+    "glucose": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix loaded with glucose"
+  },
+  {
+   "label": "PG_Glu_LC",
+   "comp": {
+    "PG": 75,
+    "water": 25
+   },
+   "extra": {
+    "glucose": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix loaded with glucose"
+  },
+  {
+   "label": "GMO_Glu_LC",
+   "comp": {
+    "GMO": 75,
+    "water": 25
+   },
+   "extra": {
+    "glucose": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed LC matrix loaded with glucose"
+  },
+  {
+   "label": "OG_His_LC",
+   "comp": {
+    "OG": 75,
+    "water": 25
+   },
+   "extra": {
+    "histidine": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix loaded with histidine"
+  },
+  {
+   "label": "PG_His_LC",
+   "comp": {
+    "PG": 75,
+    "water": 25
+   },
+   "extra": {
+    "histidine": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix loaded with histidine"
+  },
+  {
+   "label": "OG_Oct_LC",
+   "comp": {
+    "OG": 75,
+    "water": 25
+   },
+   "extra": {
+    "octreotide acetate": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix loaded with octreotide acetate"
+  },
+  {
+   "label": "PG_Oct_LC",
+   "comp": {
+    "PG": 75,
+    "water": 25
+   },
+   "extra": {
+    "octreotide acetate": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Pre-formed HII matrix loaded with octreotide acetate"
+  },
+  {
+   "label": "OG_Oct_L2",
+   "comp": {
+    "OG": 93,
+    "water": 7
+   },
+   "extra": {
+    "octreotide acetate": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Injectable low-viscosity L2 precursor containing 7% (w/w) aqueous solution"
+  },
+  {
+   "label": "PG_Oct_L2",
+   "comp": {
+    "PG": 93,
+    "water": 7
+   },
+   "extra": {
+    "octreotide acetate": "dissolved in aqueous phase (concentration not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Injectable low-viscosity L2 precursor containing 7% (w/w) aqueous solution"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Pre-formed matrices: paclitaxel and irinotecan hydrochloride",
+   "labels": [
+    "GMO_paclitaxel",
+    "OG_paclitaxel",
+    "GMO_IrHCl",
+    "OG_IrHCl"
+   ],
+   "sample": "Bulk matrix in an anchored glass microbeaker of approximately 500 mg capacity",
+   "medium": "MilliQ water, typical protocol",
+   "volume_ml": 500,
+   "apparatus": "membraneless",
+   "figure": "Fig. 4A and B"
+  },
+  {
+   "test": "Pre-formed matrices: irinotecan base and hydrochloride",
+   "labels": [
+    "OG_IrB",
+    "PG_IrB",
+    "OG_IrHCl"
+   ],
+   "sample": "Bulk matrix in an anchored glass microbeaker of approximately 500 mg capacity",
+   "medium": "MilliQ water, typical protocol",
+   "volume_ml": 500,
+   "apparatus": "membraneless",
+   "figure": "Fig. 5"
+  },
+  {
+   "test": "Pre-formed matrices: glucose",
+   "labels": [
+    "OG_glucose",
+    "PG_glucose",
+    "GMO_glucose"
+   ],
+   "sample": "Bulk matrix in an anchored glass microbeaker of approximately 500 mg capacity",
+   "medium": "PBS",
+   "volume_ml": null,
+   "apparatus": "membraneless",
+   "figure": "Fig. 6A"
+  },
+  {
+   "test": "Pre-formed matrices: histidine",
+   "labels": [
+    "OG_histidine",
+    "PG_histidine"
+   ],
+   "sample": "Bulk matrix in an anchored glass microbeaker of approximately 500 mg capacity",
+   "medium": "acetate buffer",
+   "volume_ml": null,
+   "apparatus": "membraneless",
+   "figure": "Fig. 6B"
+  },
+  {
+   "test": "Pre-formed matrices: octreotide acetate",
+   "labels": [
+    "OG_octreotide",
+    "PG_octreotide"
+   ],
+   "sample": "Bulk matrix in an anchored glass microbeaker of approximately 500 mg capacity",
+   "medium": "acetate buffer",
+   "volume_ml": null,
+   "apparatus": "membraneless",
+   "figure": "Fig. 6C"
+  },
+  {
+   "test": "Injectable precursors: octreotide acetate",
+   "labels": [
+    "OG_octreotide_precursor",
+    "PG_octreotide_precursor",
+    "OG_Oct_L2"
+   ],
+   "sample": "L2 precursor injected into a soft gel capsule that dissolved in medium inside a 50 mL polypropylene tube",
+   "medium": "acetate buffer",
+   "volume_ml": null,
+   "apparatus": "other",
+   "figure": "Fig. 8"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

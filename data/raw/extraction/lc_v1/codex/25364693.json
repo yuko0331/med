@@ -1,0 +1,346 @@
+{
+ "pmid": "25364693",
+ "pmcid": "PMC4215478",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Preformed monoolein-water liquid crystalline gels were evaluated as sustained-release antibiotic implants for chronic osteomyelitis."
+ },
+ "system": "GMO-water gels containing dispersed ciprofloxacin hydrochloride or dissolved gentamicin sulfate",
+ "route": {
+  "intended": "local implantation for chronic osteomyelitis",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "ciprofloxacin",
+   "salt_form": "hydrochloride",
+   "loading_raw": "Gel 1: 5% w/w",
+   "src": "Materials; Conclusion"
+  },
+  {
+   "name": "gentamicin",
+   "salt_form": "sulfate",
+   "loading_raw": "75.0 mg of active ingredient in approximately 1500.0 mg of Gel 3 or 750.0 mg of Gel 4",
+   "src": "Materials; Assay of the ciprofloxacin and gentamicin contents of gels"
+  }
+ ],
+ "comp_unit": "% w/w (theoretical composition of gel)",
+ "formulations": [
+  {
+   "label": "Gel 1",
+   "comp": {
+    "ciprofloxacin hydrochloride": 5,
+    "GMO": 80,
+    "water": 15
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Rod-shaped crystalline ciprofloxacin hydrochloride particles dispersed in the gel.",
+   "src": "Conclusion; Discussion, Microscopic observation and X-ray diffraction"
+  },
+  {
+   "label": "Gel 2",
+   "comp": {
+    "water": 15
+   },
+   "extra": {
+    "ciprofloxacin hydrochloride": "75.0 mg of active ingredient in approximately 750.0 mg of gel"
+   },
+   "drug_loaded": true,
+   "note": "GMO gel containing dispersed crystalline ciprofloxacin hydrochloride.",
+   "src": "Methods, Assay of the ciprofloxacin and gentamicin contents of gels; Discussion, Water content and X-ray diffraction"
+  },
+  {
+   "label": "Gel 3",
+   "comp": {
+    "water": 15
+   },
+   "extra": {
+    "gentamicin sulfate": "75.0 mg of active ingredient in approximately 1500.0 mg of gel"
+   },
+   "drug_loaded": true,
+   "note": "Gentamicin sulfate dissolved in the GMO matrix.",
+   "src": "Methods, Assay of the ciprofloxacin and gentamicin contents of gels; Discussion, Water content and X-ray diffraction"
+  },
+  {
+   "label": "Gel 4",
+   "comp": {
+    "water": 15
+   },
+   "extra": {
+    "gentamicin sulfate": "75.0 mg of active ingredient in approximately 750.0 mg of gel"
+   },
+   "drug_loaded": true,
+   "note": "Gentamicin sulfate dissolved in the GMO matrix.",
+   "src": "Methods, Assay of the ciprofloxacin and gentamicin contents of gels; Discussion, Water content and X-ray diffraction"
+  },
+  {
+   "label": "REF",
+   "comp": {
+    "water": 15
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Drug-free GMO-water reference gel; water target reported collectively for the produced gels.",
+   "src": "Methods, Formulation of the gels; Discussion, Water content; Fig 2 caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "Gel 1",
+   "state": "prepared gel with dispersed drug crystals",
+   "temp_raw": "25°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Discussion, Microscopic observation; Fig 2"
+  },
+  {
+   "label": "Gel 2",
+   "state": "prepared gel with dispersed drug crystals",
+   "temp_raw": "25°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Discussion, Microscopic observation; Fig 2"
+  },
+  {
+   "label": "Gel 3",
+   "state": "prepared gel with dissolved drug",
+   "temp_raw": "25°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Discussion, Microscopic observation; Fig 2"
+  },
+  {
+   "label": "Gel 4",
+   "state": "prepared gel with dissolved drug",
+   "temp_raw": "25°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Discussion, Microscopic observation; Fig 2"
+  },
+  {
+   "label": "REF",
+   "state": "prepared reference gel",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Discussion, Microscopic observation; Fig 2 caption"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "Gel 1",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "Pseudoplastic; dispersed ciprofloxacin did not affect viscosity.",
+   "sd": null,
+   "unit": "mPa.s",
+   "cond": "37.0 ± 0.1°C, 2-200 rpm, triplicate",
+   "src": "Methods and Discussion, Rheological studies; Fig 5"
+  },
+  {
+   "label": "Gel 2",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "Pseudoplastic; dispersed ciprofloxacin did not affect viscosity.",
+   "sd": null,
+   "unit": "mPa.s",
+   "cond": "37.0 ± 0.1°C, 2-200 rpm, triplicate",
+   "src": "Methods and Discussion, Rheological studies; Fig 5"
+  },
+  {
+   "label": "Gel 3",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "Pseudoplastic; dissolved gentamicin sulfate increased viscosity.",
+   "sd": null,
+   "unit": "mPa.s",
+   "cond": "37.0 ± 0.1°C, 2-200 rpm, triplicate",
+   "src": "Methods and Discussion, Rheological studies; Fig 5"
+  },
+  {
+   "label": "Gel 4",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "Pseudoplastic; dissolved gentamicin sulfate increased viscosity.",
+   "sd": null,
+   "unit": "mPa.s",
+   "cond": "37.0 ± 0.1°C, 2-200 rpm, triplicate",
+   "src": "Methods and Discussion, Rheological studies; Fig 5"
+  },
+  {
+   "label": "REF",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "Reference viscosity versus shear rate shown graphically.",
+   "sd": null,
+   "unit": "mPa.s",
+   "cond": "37.0 ± 0.1°C, 2-200 rpm, triplicate",
+   "src": "Methods, Rheological studies; Fig 5 caption"
+  }
+ ],
+ "release": [
+  {
+   "test": "Ciprofloxacin hydrochloride dissolution in topical dissolution cells, triplicate",
+   "labels": [
+    "Gel 1",
+    "Gel 2"
+   ],
+   "apparatus": "USP_paddle",
+   "mwco_kda": null,
+   "sample": "Gel containing about 75.0 or 150.0 mg of active ingredient",
+   "medium": "Phosphate buffer (50 mM) with 0.05% w/v polysorbate 20 and 0.02% (w/v) sodium azide",
+   "medium_ph": 7.0,
+   "volume_ml": 1000.0,
+   "temp_c": 37.0,
+   "agitation": "60 rpm",
+   "replacement": "150 ml withdrawn; fresh dissolution medium at 37 °C added immediately",
+   "duration_raw": "480 hours",
+   "sampling_raw": "3, 6, 24, 48, 96, 168, 240, 336, 384, and 480 hours",
+   "figure": "Fig 6",
+   "points": [
+    {
+     "label": "Gel 1",
+     "t_raw": 16,
+     "t_unit": "day",
+     "op": "≈",
+     "pct": 85,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Abstract; Conclusion"
+    },
+    {
+     "label": "Gel 1",
+     "t_raw": 480,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 80,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, collective statement for Gels 1 and 2"
+    },
+    {
+     "label": "Gel 2",
+     "t_raw": 480,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 80,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, collective statement for Gels 1 and 2"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "Gel 1",
+     "model": "Fickian diffusion with partial gel erosion",
+     "params": "Author interpretation; no fitted parameters reported.",
+     "src": "Discussion, In vitro drug release"
+    },
+    {
+     "label": "Gel 2",
+     "model": "Fickian diffusion with partial gel erosion",
+     "params": "Author interpretation; no fitted parameters reported.",
+     "src": "Discussion, In vitro drug release"
+    }
+   ],
+   "src": "Methods, In vitro dissolution test; Fig 6 caption"
+  },
+  {
+   "test": "Gentamicin sulfate dissolution in topical dissolution cells, triplicate",
+   "labels": [
+    "Gel 3",
+    "Gel 4"
+   ],
+   "apparatus": "USP_paddle",
+   "mwco_kda": null,
+   "sample": "Gel containing about 75.0 or 150.0 mg of active ingredient",
+   "medium": "Phosphate buffer (50 mM) with 0.05% w/v polysorbate 20 and 0.02% (w/v) sodium azide",
+   "medium_ph": 7.0,
+   "volume_ml": 500.0,
+   "temp_c": 37.0,
+   "agitation": "60 rpm",
+   "replacement": "15 ml withdrawn; fresh dissolution medium at 37 °C added immediately",
+   "duration_raw": "480 hours",
+   "sampling_raw": "3, 6, 24, 48, 96, 168, 240, 336, 384, and 480 hours",
+   "figure": "Fig 6",
+   "points": [
+    {
+     "label": "Gel 3",
+     "t_raw": 480,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, collective statement for Gels 3 and 4"
+    },
+    {
+     "label": "Gel 4",
+     "t_raw": 480,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, collective statement for Gels 3 and 4"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "Gel 3",
+     "model": "Fickian diffusion",
+     "params": "Author interpretation; no fitted parameters reported.",
+     "src": "Discussion, In vitro drug release"
+    },
+    {
+     "label": "Gel 4",
+     "model": "Fickian diffusion",
+     "params": "Author interpretation; no fitted parameters reported.",
+     "src": "Discussion, In vitro drug release"
+    }
+   ],
+   "src": "Methods, In vitro dissolution test; Fig 6 caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 6: Four release curves, two ciprofloxacin and two gentamicin gels, through 480 hours; mean ± SD, n = 3.",
+  "Fig 5: Five viscosity versus shear rate curves for Gels 1–4 and REF at 37 °C; mean ± SD, n = 3."
+ ],
+ "flags": [
+  "Tables 1 and 2 contain captions only in the supplied text. Missing composition percentages and numerical viscosities cannot be transcribed.",
+  "Discussion, Water content: 15% (w/w) is the collective theoretical target. Karl-Fisher measurements gave below about 13% w/w.",
+  "Discussion, Microscopic observation and X-ray diffraction: Authors inferred cubic phase from isotropy and viscosity. No SAXS indexing, cubic space group, or spacing was reported.",
+  "Results and Conclusion: Gel 1 has approximately 85% release after 16 days, while both ciprofloxacin gels collectively have about 80% after 480 hours.",
+  "Methods, In vitro dissolution test: The unit is missing from the reported gel quantity “about 1.5”; the bath temperature was 37.0 ± 0.5°C.",
+  "Discussion, In vitro drug release: About 10% residual ciprofloxacin was reported in recovered gel particles; the percentage basis was unspecified."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

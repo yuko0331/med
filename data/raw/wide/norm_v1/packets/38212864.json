@@ -1,0 +1,82 @@
+{
+ "study_id": "38212864",
+ "drug": {
+  "name": "pexiganan; clarithromycin",
+  "loading_raw": "10 mg dissolved in NMP per prepared batch",
+  "salt_form": ""
+ },
+ "comp_unit": "mg per prepared batch",
+ "FORMULATIONS": [
+  {
+   "label": "LLC-GDO",
+   "comp": {
+    "soy phosphatidylcholine": 250,
+    "glycerol dioleate": 250,
+    "pexiganan": 10
+   },
+   "extra": {
+    "NMP": "amount not reported",
+    "pexiganan": "10 mg"
+   },
+   "drug_loaded": true,
+   "note": "Pexiganan solution and lipid vehicle were combined and heated to 60 °C for one hour.",
+   "comp_sources": {
+    "codex": {
+     "soy phosphatidylcholine": 250,
+     "glycerol dioleate": 250
+    },
+    "agy": {
+     "SPC": 250,
+     "GDO": 250,
+     "pexiganan": 10
+    }
+   }
+  },
+  {
+   "label": "LLC vehicle",
+   "comp": {
+    "soy phosphatidylcholine": 250,
+    "glycerol dioleate": 250
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Lipid mixture prepared before addition of the pexiganan solution."
+  },
+  {
+   "label": "GDO",
+   "comp": {},
+   "extra": {
+    "GDO": "amount not reported"
+   },
+   "drug_loaded": false,
+   "note": "GDO vehicle described as lacking NMP, PC, and pexiganan."
+  },
+  {
+   "label": "Clarithromycin:LLC",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Table 2 identifies this treatment arm. Its preparation, lipid composition, and clarithromycin loading are unspecified."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro cumulative release",
+   "labels": [
+    "LLC-GDO",
+    "Pexiganan",
+    "Clarithromycin"
+   ],
+   "sample": "Formulation injected directly into a vial through a 20-gauge needle; quantity unspecified",
+   "medium": "PBS with Tween 80 (2% w/w), acidified with HCl solution",
+   "volume_ml": 75,
+   "apparatus": "membraneless",
+   "figure": "Fig. 2"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "Pexiganan",
+  "Clarithromycin"
+ ],
+ "NON_PERCENT_SERIES": []
+}

@@ -1,0 +1,449 @@
+{
+ "task_id": "MI6NWFC2_fig3",
+ "image_size": [
+  1716,
+  1097
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    367,
+    304,
+    1445,
+    992
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 367
+     },
+     {
+      "value": 5,
+      "px": 582
+     },
+     {
+      "value": 10,
+      "px": 798
+     },
+     {
+      "value": 15,
+      "px": 1014
+     },
+     {
+      "value": 20,
+      "px": 1229
+     },
+     {
+      "value": 25,
+      "px": 1445
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative amount released (µg)",
+    "unit": "µg",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 992
+     },
+     {
+      "value": 500,
+      "px": 922
+     },
+     {
+      "value": 1000,
+      "px": 854
+     },
+     {
+      "value": 1500,
+      "px": 785
+     },
+     {
+      "value": 2000,
+      "px": 717
+     },
+     {
+      "value": 2500,
+      "px": 647
+     },
+     {
+      "value": 3000,
+      "px": 579
+     },
+     {
+      "value": 3500,
+      "px": 510
+     },
+     {
+      "value": 4000,
+      "px": 442
+     },
+     {
+      "value": 4500,
+      "px": 372
+     },
+     {
+      "value": 5000,
+      "px": 304
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "1%, micronized (n=3)",
+     "label": "1% micronized",
+     "style": "filled black diamonds, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        367,
+        992
+       ]
+      },
+      {
+       "x": 0.1,
+       "y": 105.1,
+       "y_err": null,
+       "px": [
+        371,
+        977
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 260.7,
+       "y_err": 25.4,
+       "px": [
+        388,
+        956
+       ]
+      },
+      {
+       "x": 1,
+       "y": 380.7,
+       "y_err": 47.3,
+       "px": [
+        410,
+        939
+       ]
+      },
+      {
+       "x": 2,
+       "y": 544.3,
+       "y_err": 59.6,
+       "px": [
+        453,
+        917
+       ]
+      },
+      {
+       "x": 4,
+       "y": 763.2,
+       "y_err": 93.1,
+       "px": [
+        539,
+        887
+       ]
+      },
+      {
+       "x": 6,
+       "y": 919.5,
+       "y_err": 112.7,
+       "px": [
+        626,
+        865
+       ]
+      },
+      {
+       "x": 24,
+       "y": 1683.7,
+       "y_err": 258.1,
+       "px": [
+        1402,
+        760
+       ]
+      }
+     ],
+     "note": "Markers at t=0 and t≈0.1 h are obscured by a solid black block at x=360..377, y=973..998; the t≈0.1 h vertex is inferred from the line segment entering from t=0.5 h. At t=0.5 h, the diamond overlaps the 5% nonmicronized plus marker."
+    },
+    {
+     "legend": "1%, nonmicronized (n=2)",
+     "label": "1% nonmicronized",
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        367,
+        992
+       ]
+      },
+      {
+       "x": 0.1,
+       "y": 105.1,
+       "y_err": null,
+       "px": [
+        371,
+        977
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 180.7,
+       "y_err": null,
+       "px": [
+        388,
+        967
+       ]
+      },
+      {
+       "x": 1,
+       "y": 314.5,
+       "y_err": null,
+       "px": [
+        410,
+        948
+       ]
+      },
+      {
+       "x": 2,
+       "y": 483.2,
+       "y_err": null,
+       "px": [
+        453,
+        925
+       ]
+      },
+      {
+       "x": 4,
+       "y": 708.6,
+       "y_err": null,
+       "px": [
+        539,
+        894
+       ]
+      },
+      {
+       "x": 6,
+       "y": 883.9,
+       "y_err": 37.1,
+       "px": [
+        626,
+        870
+       ]
+      },
+      {
+       "x": 24,
+       "y": 1647.3,
+       "y_err": 37.1,
+       "px": [
+        1402,
+        765
+       ]
+      }
+     ],
+     "note": "Markers at t=0 and t≈0.1 h are obscured by the solid black block at x=360..377, y=973..998. Error bar caps barely protrude outside the square marker at 6 h and 24 h (~5 px) and are not visible outside the square marker for t<=4 h."
+    },
+    {
+     "legend": "5%, micronized (n=4)",
+     "label": "5% micronized",
+     "style": "filled black circles, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        367,
+        992
+       ]
+      },
+      {
+       "x": 0.1,
+       "y": 104.4,
+       "y_err": null,
+       "px": [
+        371,
+        977
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 337.1,
+       "y_err": 109.8,
+       "px": [
+        388,
+        945
+       ]
+      },
+      {
+       "x": 1,
+       "y": 581.4,
+       "y_err": 156.3,
+       "px": [
+        410,
+        912
+       ]
+      },
+      {
+       "x": 2,
+       "y": 949.3,
+       "y_err": 225.4,
+       "px": [
+        453,
+        861
+       ]
+      },
+      {
+       "x": 4,
+       "y": 1485.2,
+       "y_err": 278.5,
+       "px": [
+        539,
+        787
+       ]
+      },
+      {
+       "x": 6,
+       "y": 1901.1,
+       "y_err": 298.1,
+       "px": [
+        626,
+        730
+       ]
+      },
+      {
+       "x": 24,
+       "y": 4132.7,
+       "y_err": 290.9,
+       "px": [
+        1402,
+        423
+       ]
+      }
+     ],
+     "note": "Markers at t=0 and t≈0.1 h are obscured by the solid black block at x=360..377, y=973..998; the t≈0.1 h vertex is inferred from the line segment entering from t=0.5 h."
+    },
+    {
+     "legend": "5%, nonmicronized (n=3)",
+     "label": "5% nonmicronized",
+     "style": "black plus (+) markers, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        367,
+        992
+       ]
+      },
+      {
+       "x": 0.1,
+       "y": 87.7,
+       "y_err": null,
+       "px": [
+        371,
+        979
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 251.3,
+       "y_err": 32.0,
+       "px": [
+        388,
+        957
+       ]
+      },
+      {
+       "x": 1,
+       "y": 497.0,
+       "y_err": 58.9,
+       "px": [
+        410,
+        923
+       ]
+      },
+      {
+       "x": 2,
+       "y": 858.4,
+       "y_err": 84.3,
+       "px": [
+        453,
+        873
+       ]
+      },
+      {
+       "x": 4,
+       "y": 1387.8,
+       "y_err": 93.8,
+       "px": [
+        539,
+        801
+       ]
+      },
+      {
+       "x": 6,
+       "y": 1749.9,
+       "y_err": 78.5,
+       "px": [
+        626,
+        751
+       ]
+      },
+      {
+       "x": 24,
+       "y": 3713.8,
+       "y_err": 122.9,
+       "px": [
+        1402,
+        481
+       ]
+      }
+     ],
+     "note": "Markers at t=0 and t≈0.1 h are obscured by the solid black block at x=360..377, y=973..998; the t≈0.1 h vertex is inferred from the line segment entering from t=0.5 h. At t=0.5 h, the plus marker overlaps the 1% micronized diamond."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Points from 0.5 h to 24 h are very crisp, but a solid black rectangle at x=360..377, y=973..998 obscures individual markers near the origin (t=0 and an early point at t≈0.1 h inferred from incoming line segments). The caption also mentions Zovir cream, which is not listed in the legend or visible as a separate curve across 0.5–24 h."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "Solid black rectangle at x=360..377, y=973..998 obscures individual markers near the origin (t=0 and t≈0.1 h).",
+  "Caption mentions Zovir cream, but only the four cubic phase formulations appear in the legend and plot from 0.5 to 24 h."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "MI6NWFC2_fig3.png",
+  "size": [
+   1716,
+   1097
+  ],
+  "scale": 1,
+  "step": 200,
+  "minor": 40,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

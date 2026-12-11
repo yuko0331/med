@@ -1,0 +1,637 @@
+{
+ "pmid": "21703826",
+ "pmcid": null,
+ "doi": "10.1016/j.colsurfb.2011.05.048",
+ "year": 2011,
+ "journal": "Colloids and Surfaces B: Biointerfaces",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "In situ gelling BRIJ 97/PG fluid precursors forming normal hexagonal phase gels upon water absorption for sustained subcutaneous drug delivery"
+ },
+ "system": "BRIJ 97 (polyoxyethylene-10-oleyl ether) with propylene glycol (PG) and water",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "naltrexone",
+   "salt_form": "hydrochloride",
+   "loading_raw": "0.5, 0.75, 1% or 5% (w/w)",
+   "src": "Section 2.1, Section 2.2.2"
+  }
+ ],
+ "comp_unit": "% (w/w) of BRIJ 97:PG precursor (drug added as % w/w)",
+ "formulations": [
+  {
+   "label": "BRIJ-95",
+   "comp": {
+    "BRIJ 97": 95,
+    "PG": 5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Isotropic fluid precursor",
+   "src": "Abstract, Section 2.2.2"
+  },
+  {
+   "label": "BRIJ-80",
+   "comp": {
+    "BRIJ 97": 80,
+    "PG": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Isotropic fluid precursor",
+   "src": "Abstract, Section 2.2.2"
+  },
+  {
+   "label": "BRIJ90_PG10",
+   "comp": {
+    "BRIJ 97": 90,
+    "PG": 10
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Screened isotropic fluid precursor",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "BRIJ60_PG40",
+   "comp": {
+    "BRIJ 97": 60,
+    "PG": 40
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Screened isotropic fluid precursor",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "BRIJ30_PG70",
+   "comp": {
+    "BRIJ 97": 30,
+    "PG": 70
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Screened high-PG endpoint precursor; no hexagonal phase above 50% PG",
+   "src": "Section 2.2.1, Section 3.1"
+  },
+  {
+   "label": "BRIJ-95_NTX0.5",
+   "comp": {
+    "BRIJ 97": 95,
+    "PG": 5
+   },
+   "extra": {
+    "naltrexone hydrochloride": "0.5% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Clear fluid precursor",
+   "src": "Section 2.2.2, Section 3.1"
+  },
+  {
+   "label": "BRIJ-95_NTX0.75",
+   "comp": {
+    "BRIJ 97": 95,
+    "PG": 5
+   },
+   "extra": {
+    "naltrexone hydrochloride": "0.75% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Clear fluid precursor",
+   "src": "Section 2.2.2, Section 3.1"
+  },
+  {
+   "label": "BRIJ-95_NTX1",
+   "comp": {
+    "BRIJ 97": 95,
+    "PG": 5
+   },
+   "extra": {
+    "naltrexone hydrochloride": "1% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Clear fluid precursor with dissolved drug",
+   "src": "Abstract, Section 2.2.2, Section 3.1"
+  },
+  {
+   "label": "BRIJ-80_NTX0.5",
+   "comp": {
+    "BRIJ 97": 80,
+    "PG": 20
+   },
+   "extra": {
+    "naltrexone hydrochloride": "0.5% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Clear fluid precursor",
+   "src": "Section 2.2.2, Section 3.1"
+  },
+  {
+   "label": "BRIJ-80_NTX0.75",
+   "comp": {
+    "BRIJ 97": 80,
+    "PG": 20
+   },
+   "extra": {
+    "naltrexone hydrochloride": "0.75% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Clear fluid precursor",
+   "src": "Section 2.2.2, Section 3.1"
+  },
+  {
+   "label": "BRIJ-80_NTX1",
+   "comp": {
+    "BRIJ 97": 80,
+    "PG": 20
+   },
+   "extra": {
+    "naltrexone hydrochloride": "1% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Clear fluid precursor with dissolved drug",
+   "src": "Abstract, Section 2.2.2, Section 3.1"
+  },
+  {
+   "label": "BRIJ-80_NTX5",
+   "comp": {
+    "BRIJ 97": 80,
+    "PG": 20
+   },
+   "extra": {
+    "naltrexone hydrochloride": "5% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Turbid precursor suspension",
+   "src": "Abstract, Section 2.2.2, Section 3.1"
+  }
+ ],
+ "phase": [
+  {
+   "label": "BRIJ-95",
+   "state": "precursor before hydration (0 h)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 2.2.2, Section 3.1, Fig 2"
+  },
+  {
+   "label": "BRIJ-80",
+   "state": "precursor before hydration (0 h)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 2.2.2, Section 3.1, Fig 2"
+  },
+  {
+   "label": "BRIJ90_PG10",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 2.2.1, Section 3.1"
+  },
+  {
+   "label": "BRIJ60_PG40",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 2.2.1, Section 3.1"
+  },
+  {
+   "label": "BRIJ30_PG70",
+   "state": "precursor before hydration",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 2.2.1, Section 3.1"
+  },
+  {
+   "label": "BRIJ-95",
+   "state": "water content 20% (w/w), equilibrated 3 days",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 2.2.2, Section 3.1, Fig 1"
+  },
+  {
+   "label": "BRIJ-95",
+   "state": "water content >30% to 60% (w/w), equilibrated 3 days",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H1",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 3.1, Section 3.2, Fig 1"
+  },
+  {
+   "label": "BRIJ-95",
+   "state": "water content >60% (w/w), equilibrated 3 days",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H1+water",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 3.2, Fig 1"
+  },
+  {
+   "label": "BRIJ-95",
+   "state": "water content >80% (w/w), equilibrated 3 days",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 3.1, Fig 1"
+  },
+  {
+   "label": "BRIJ-95",
+   "state": "water content >30% to 60% (w/w), heated 1 °C/min",
+   "temp_raw": "25–38 °C",
+   "with_drug": false,
+   "phase": "H1",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "hot-stage PLM",
+   "src": "Section 2.2.2, Section 3.1"
+  },
+  {
+   "label": "BRIJ-80",
+   "state": "water content 20% to 50% (w/w), equilibrated 3 days",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H1",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 2.2.2, Section 3.1, Section 3.2, Fig 1"
+  },
+  {
+   "label": "BRIJ-80",
+   "state": "water content >50% (w/w), equilibrated 3 days",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H1+water",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 3.2, Fig 1"
+  },
+  {
+   "label": "BRIJ-80",
+   "state": "water content >80% (w/w), equilibrated 3 days",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 3.1, Fig 1"
+  },
+  {
+   "label": "BRIJ-80",
+   "state": "water content 20% to 50% (w/w), heated 1 °C/min",
+   "temp_raw": "25–38 °C",
+   "with_drug": false,
+   "phase": "H1",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "hot-stage PLM",
+   "src": "Section 2.2.2, Section 3.1"
+  },
+  {
+   "label": "BRIJ90_PG10",
+   "state": "water content 70% (w/w), equilibrated 3 days",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H1+water",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "BRIJ60_PG40",
+   "state": "water content 30% (w/w), equilibrated 3 days",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H1+water",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "BRIJ-95_NTX1",
+   "state": "water content >20% to <60% (w/w), equilibrated 3 days",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H1",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Abstract, Section 3.1, Fig 1"
+  },
+  {
+   "label": "BRIJ-95_NTX1",
+   "state": "water content 60–70% (w/w), equilibrated 3 days",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H1+water",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 3.1, Fig 1"
+  },
+  {
+   "label": "BRIJ-80_NTX1",
+   "state": "water content >20% to <40% (w/w), equilibrated 3 days",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H1",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Abstract, Section 3.1, Fig 1"
+  },
+  {
+   "label": "BRIJ-80_NTX1",
+   "state": "water content 40–70% (w/w), equilibrated 3 days",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H1+water",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 3.1, Fig 1"
+  },
+  {
+   "label": "BRIJ-80_NTX5",
+   "state": "water content >20% to <40% (w/w), equilibrated 3 days",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H1",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Abstract, Section 3.1, Fig 1"
+  },
+  {
+   "label": "BRIJ-80_NTX5",
+   "state": "water content 40–70% (w/w), equilibrated 3 days",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H1+water",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and visual inspection",
+   "src": "Section 3.1, Fig 1"
+  },
+  {
+   "label": "BRIJ-95",
+   "state": "after 2 h contact with 2% HPC gel",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.2, Fig 2"
+  },
+  {
+   "label": "BRIJ-95",
+   "state": "after 4–96 h contact with 2% HPC gel",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H1",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.2, Fig 2"
+  },
+  {
+   "label": "BRIJ-95",
+   "state": "after 144 h contact with 2% HPC gel",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "BRIJ-80",
+   "state": "after 2–96 h contact with 2% HPC gel",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H1",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.2, Fig 2"
+  },
+  {
+   "label": "BRIJ-80",
+   "state": "after 144 h contact with 2% HPC gel",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "BRIJ-95_NTX1",
+   "state": "in Franz cell donor compartment during release",
+   "temp_raw": "37.0 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "H1",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2.4"
+  },
+  {
+   "label": "BRIJ-80_NTX1",
+   "state": "in Franz cell donor compartment during release",
+   "temp_raw": "37.0 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "H1",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2.4"
+  },
+  {
+   "label": "BRIJ-80_NTX5",
+   "state": "in Franz cell donor compartment during release",
+   "temp_raw": "37.0 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "H1",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2.4"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Ternary phase diagrams of BRIJ 97, PG, and water (0%, 1%, or 5% w/w naltrexone) at 25 °C",
+   "src": "Fig 1"
+  }
+ ],
+ "rheology": [],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "BRIJ-95_NTX1",
+    "BRIJ-80_NTX1",
+    "BRIJ-80_NTX5"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": 1,
+   "sample": null,
+   "medium": "phosphate-buffered saline (100 mM)",
+   "medium_ph": 7.2,
+   "volume_ml": null,
+   "temp_c": 37.0,
+   "agitation": "constant stirring (350 rpm)",
+   "replacement": null,
+   "duration_raw": "72 h",
+   "sampling_raw": "2, 4, 6, 8, 16, 24, 48 and 72 h",
+   "figure": "Fig 4",
+   "points": [
+    {
+     "label": "BRIJ-80_NTX1",
+     "t_raw": 72,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 67,
+     "pct_hi": null,
+     "sd": 7,
+     "src": "Section 3.3 text"
+    },
+    {
+     "label": "BRIJ-95_NTX1",
+     "t_raw": 72,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 59,
+     "pct_hi": null,
+     "sd": 4,
+     "src": "Section 3.3 text"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "BRIJ-95_NTX1",
+     "model": "Higuchi (linear vs square root of time, 0–72 h)",
+     "params": "r2 = 0.99, p < 0.0001",
+     "src": "Section 3.3 text, Fig 4C caption"
+    },
+    {
+     "label": "BRIJ-80_NTX1",
+     "model": "Higuchi (linear vs square root of time, 0–72 h)",
+     "params": "r2 = 0.99, p < 0.0001",
+     "src": "Section 3.3 text, Fig 4C caption"
+    },
+    {
+     "label": "BRIJ-80_NTX5",
+     "model": "Higuchi (linear vs square root of time, 0–72 h; also termed pseudo-first order)",
+     "params": "r2 = 0.98 (Fig 4C) / 0.985 (text), p = 0.0001",
+     "src": "Section 3.3 text, Fig 4C caption"
+    },
+    {
+     "label": "BRIJ-95_NTX1",
+     "model": "pseudo-first order and zero-order (0–8 h)",
+     "params": "r2 ≈ 0.98",
+     "src": "Section 3.3 text"
+    },
+    {
+     "label": "BRIJ-80_NTX1",
+     "model": "pseudo-first order and zero-order (0–8 h)",
+     "params": "r2 ≈ 0.98",
+     "src": "Section 3.3 text"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3A–B: water uptake and swelling rate curves of 2 unloaded precursors (BRIJ-95, BRIJ-80) over 36 h",
+  "Fig 4A: cumulative release curves of 3 groups (BRIJ-95, BRIJ-80, PBS control with 1% w/w naltrexone) over 72 h",
+  "Fig 4B: cumulative release curves of 2 groups (BRIJ-80 and PBS control with 5% w/w naltrexone) over 72 h",
+  "Fig 4C: Higuchi plots of 3 formulations (BRIJ-95 1% NTX, BRIJ-80 1% NTX, BRIJ-80 5% NTX) over 72 h"
+ ],
+ "flags": [
+  "Hexagonal phase is normal type (H1, not reverse H2), assigned from PLM fan-like/angular texture and prior BRIJ 97 literature without SAXS.",
+  "Drug loading reported as added to precursor at 0.5–5% (w/w) in text, but as final 1 or 5% (w/w) in Fig 1 caption.",
+  "Release controls (1% and 5% w/w naltrexone in PBS, Fig 4A–B) omitted from formulations; no numeric control release percentages stated in text.",
+  "Franz cell donor sample amount, receptor volume, and medium replacement volume are not reported; membrane cutoff 1000 Da recorded as 1 kDa.",
+  "Authors refer to Higuchi square-root-of-time release kinetics (Fig 4C) as pseudo-first order in Abstract and Section 3.3 (r2 = 0.985 vs 0.98).",
+  "In 2% HPC gel, water uptake at 8 h was 62 ± 7% (BRIJ-95) and 44 ± 7% (BRIJ-80); H1 collapsed by 144 h.",
+  "PDF text conversion dropped micro symbols in concentrations/volumes (e.g., 'g/mL' and 'L' printed for µg/mL and µL in Sections 2.2.4–2.2.5 and 3.4)."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

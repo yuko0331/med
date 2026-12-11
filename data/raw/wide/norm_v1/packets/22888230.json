@@ -1,0 +1,90 @@
+{
+ "study_id": "22888230",
+ "drug": {
+  "name": "paclitaxel",
+  "loading_raw": "0.5% in the total additives of the bulk matrix; LCNP loading capacity 0.45%; encapsulating efficiency 75%",
+  "salt_form": ""
+ },
+ "comp_unit": "% to total additives, w/w, during bulk matrix preparation",
+ "FORMULATIONS": [
+  {
+   "label": "blank liquid crystalline matrix",
+   "comp": {
+    "ethanol": 10
+   },
+   "extra": {
+    "HEPES solution": "20% to lipid, w/w; 20 mM HEPES, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Contains soy phosphatidylcholine, glycerol dioleate, and polysorbate 80."
+  },
+  {
+   "label": "paclitaxel-loaded liquid crystalline matrix",
+   "comp": {
+    "ethanol": 10
+   },
+   "extra": {
+    "HEPES solution": "20% to lipid, w/w; 20 mM HEPES, pH 7.4",
+    "paclitaxel": "0.5% in the total additives"
+   },
+   "drug_loaded": true,
+   "note": "Contains soy phosphatidylcholine, glycerol dioleate, and polysorbate 80."
+  },
+  {
+   "label": "blank LCNPs",
+   "comp": {},
+   "extra": {
+    "HEPES solution": "Additional dispersion medium; amount unreported"
+   },
+   "drug_loaded": false,
+   "note": "Blank liquid crystalline matrix dispersed in HEPES solution at 60°C and homogenized."
+  },
+  {
+   "label": "PTX-loaded LCNPs",
+   "comp": {},
+   "extra": {
+    "HEPES solution": "Additional dispersion medium; amount unreported",
+    "paclitaxel": "0.45% loading capacity by nanoparticle weight"
+   },
+   "drug_loaded": true,
+   "note": "Paclitaxel-loaded liquid crystalline matrix dispersed in HEPES solution at 60°C and homogenized."
+  },
+  {
+   "label": "Nile red-labeled LCNPs",
+   "comp": {},
+   "extra": {
+    "Nile red": "Fluorescent probe; single-label loading unreported"
+   },
+   "drug_loaded": false,
+   "note": "Used for cellular association and endocytosis assays."
+  },
+  {
+   "label": "dual-labeled LCNPs",
+   "comp": {},
+   "extra": {
+    "Nile red": "0.1%",
+    "NBD-PE": "1%"
+   },
+   "drug_loaded": false,
+   "note": "Fluorescent probes used for confocal microscopy; percentage basis unreported."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro paclitaxel release by equilibrium dialysis",
+   "labels": [
+    "PTX-loaded LCNPs",
+    "Taxol"
+   ],
+   "sample": "0.03 mg paclitaxel per sample; initial paclitaxel concentration 30 mg/L per Fig 4 caption",
+   "medium": "HEPES solution with 0.1% v/v polysorbate 80",
+   "volume_ml": 30,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 4"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "Taxol"
+ ],
+ "NON_PERCENT_SERIES": []
+}

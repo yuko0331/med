@@ -1,0 +1,262 @@
+{
+ "pmid": "38113389",
+ "pmcid": "PMC10786026",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Monoolein forms a lyotropic cubic paste used as an electrode coating for glucose biosensing. The study reports phase structure but no drug release."
+ },
+ "system": "Monoolein (MO) hydrated with phosphate buffer (PB), with optional Fc12 redox mediator and glucose oxidase (GOx).",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "w/w parts of prepared paste, as reported for lipid/aqueous or MO/Fc12/aqueous",
+ "formulations": [
+  {
+   "label": "MO_water_limited",
+   "comp": {},
+   "extra": {
+    "MO/water": "hydration fraction unspecified"
+   },
+   "drug_loaded": false,
+   "note": "Reference hydration schematic.",
+   "src": "Fig 1a caption"
+  },
+  {
+   "label": "MO_water_excess",
+   "comp": {},
+   "extra": {
+    "water": "bulk aqueous environment"
+   },
+   "drug_loaded": false,
+   "note": "Reference hydration schematic.",
+   "src": "Fig 1a caption"
+  },
+  {
+   "label": "0%Fc12",
+   "comp": {},
+   "extra": {
+    "Fc12": "0% in Fc12/MO",
+    "50 mM PB": "approximately 1/10 (w/v, lipid/aqueous)"
+   },
+   "drug_loaded": false,
+   "note": "MO coating hydrated directly in the SAXS capillary.",
+   "src": "Fig 2 caption and Methods, Preparation of Lipid Cubic Phases for SAXS Experiments"
+  },
+  {
+   "label": "5%Fc12/MO",
+   "comp": {},
+   "extra": {
+    "Fc12": "5 wt % in Fc12/MO",
+    "50 mM PB": "approximately 1/10 (w/v, lipid/aqueous)"
+   },
+   "drug_loaded": false,
+   "note": "Upper endpoint of the reported low-Fc12 range.",
+   "src": "Results and Discussion, Fig 2 text and SAXS preparation methods"
+  },
+  {
+   "label": "10%Fc12/MO",
+   "comp": {},
+   "extra": {
+    "Fc12": "10% in Fc12/MO",
+    "50 mM PB": "approximately 1/10 (w/v, lipid/aqueous)"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results and Discussion, Fig 2 text and SAXS preparation methods"
+  },
+  {
+   "label": "Fc12/MO_Im3m",
+   "comp": {},
+   "extra": {
+    "Fc12": "higher Fc12 content, exact loading unspecified",
+    "50 mM PB": "approximately 1/10 (w/v, lipid/aqueous)"
+   },
+   "drug_loaded": false,
+   "note": "Composition identified by the reported transition to Im3m.",
+   "src": "Results and Discussion, Fig 2 text and SAXS preparation methods"
+  },
+  {
+   "label": "MO-only",
+   "comp": {
+    "MO": 60,
+    "aqueous": 40
+   },
+   "extra": {
+    "aqueous": "50 mM PB"
+   },
+   "drug_loaded": false,
+   "note": "Blank paste. The Fig 3b electrode was subsequently soaked in electrolyte containing 1 mM Fc12.",
+   "src": "Methods, Preparation of Fc12-Doped Monoolein and Lipid Cubic Phase Paste and Fig 3b caption"
+  },
+  {
+   "label": "0.2%Fc12/MO",
+   "comp": {
+    "MO": 59.8,
+    "Fc12": 0.2,
+    "aqueous": 40
+   },
+   "extra": {
+    "aqueous": "50 mM PB"
+   },
+   "drug_loaded": false,
+   "note": "Ternary composition from Fig 1b. Fig 5b identifies the enzyme-free paste by the same nominal Fc12 label.",
+   "src": "Fig 1b and Fig 5b captions and SAXS preparation methods"
+  },
+  {
+   "label": "0.2%Fc12/MO/GOx",
+   "comp": {
+    "Fc12/MO": 60,
+    "aqueous": 40
+   },
+   "extra": {
+    "Fc12/MO": "0.2%Fc12/MO",
+    "GOx": "50 mg mL–1 in aqueous solution",
+    "PB": "50 mM, pH 7.0"
+   },
+   "drug_loaded": false,
+   "note": "GOx is the immobilized sensing enzyme.",
+   "src": "Fig 5a caption and GOx Entrapment into the Redox-Active LCP Thin Films"
+  },
+  {
+   "label": "MO/GOx",
+   "comp": {
+    "MO": 60,
+    "aqueous": 40
+   },
+   "extra": {
+    "GOx": "stock preparation: 4–5 mg in 100 μL of 50 mM PB"
+   },
+   "drug_loaded": false,
+   "note": "Fc12-free enzyme control. Fig 7c does not independently specify its GOx concentration.",
+   "src": "Fig 7c caption and Methods, Preparation of Fc12-Doped Monoolein and Lipid Cubic Phase Paste"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MO_water_limited",
+   "state": "limited hydration, water content unspecified",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "reference schematic",
+   "src": "Fig 1a caption, citing ref 24"
+  },
+  {
+   "label": "MO_water_excess",
+   "state": "bulk aqueous environment",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "reference schematic",
+   "src": "Fig 1a caption, citing ref 24"
+  },
+  {
+   "label": "0%Fc12",
+   "state": "capillary coating in excess 50 mM PB",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and Discussion, Fig 2 text: approximately 9.3–9.4 nm across compositions up to 5 wt %"
+  },
+  {
+   "label": "5%Fc12/MO",
+   "state": "capillary coating in excess 50 mM PB",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and Discussion, Fig 2 text: approximately 9.3–9.4 nm across compositions up to 5 wt %"
+  },
+  {
+   "label": "10%Fc12/MO",
+   "state": "capillary coating in excess 50 mM PB",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.8,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and Discussion, Fig 2 text"
+  },
+  {
+   "label": "Fc12/MO_Im3m",
+   "state": "capillary coating in excess 50 mM PB at higher Fc12 content",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion, Fig 2 text"
+  },
+  {
+   "label": "0.2%Fc12/MO",
+   "state": "60/40 (w/w, lipid/aqueous) paste in excess aqueous environment",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 1b caption, Fig 5b caption and GOx Entrapment text"
+  },
+  {
+   "label": "0.2%Fc12/MO/GOx",
+   "state": "60/40 (w/w, lipid/aqueous) paste topped with 10 μL of 50 mM PB",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 5a caption, GOx Entrapment text and SAXS preparation methods"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "MO/water hydration schematic at 25 °C, from limited hydration (Lalpha) to bulk aqueous conditions (Pn3m). Numerical composition boundaries are unspecified.",
+   "src": "Fig 1a caption, citing ref 24"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 1a: inspect MO/water hydration schematic at 25 °C for intermediate phase labels or hydration boundaries absent from the caption.",
+  "Fig 2: inspect Fc12/MO SAXS trace labels for additional Fc12 loadings and the Im3m composition. The caption omits the trace count.",
+  "Fig 5: two SAXS traces for 0.2%Fc12/MO with and without GOx in excess buffer. The text gives no individual lattice parameters."
+ ],
+ "flags": [
+  "Fig 1b gives MO/Fc12/aqueous as 59.8/0.2/40 w/w/w. Fig 5 describes melted 0.2%Fc12/MO mixed with aqueous solution at 60/40 w/w, leaving the Fc12 basis ambiguous.",
+  "Fig 2 text reports approximately 9.3–9.4 nm collectively through 5 wt % Fc12. Individual lattice parameters cannot be assigned from the text.",
+  "Fig 2 text places the Im3m transition after the 9.8 nm observation at 10% Fc12. The 10% Pn3m assignment follows that sequence.",
+  "Fig 5 text reports unchanged cubic structure and lattice parameter upon GOx addition. The loaded Pn3m assignment follows the enzyme-free reference.",
+  "Fig 5b prints “50 mm PB”. SAXS preparation methods specify 50 mM PB.",
+  "Fig 4 and Table 1 measure Fc12 diffusion within the lipid membrane. Stability tests measure current or enzyme activity, not cumulative release."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1+prompt_v1_phase_addendum.md"
+}

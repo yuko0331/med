@@ -1,0 +1,1043 @@
+{
+ "pmid": "42293391",
+ "pmcid": "PMC13264336",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable in situ gel-forming lyotropic liquid crystal precursor for sustained local ropivacaine delivery"
+ },
+ "system": "Phosphatidylcholine (PC, LIPOID S-100), glyceryl monooleate (GMO), corn oil (CO), and ethanol",
+ "route": {
+  "intended": "local injection (perineural around sciatic nerve and subcutaneous infiltration)",
+  "in_vivo": "perineural (rat sciatic nerve, 23G) and subcutaneous (rat dorsal; mouse)"
+ },
+ "drugs": [
+  {
+   "name": "ropivacaine",
+   "salt_form": "hydrochloride",
+   "loading_raw": "5, 10, or 20 mg Rop per 400 μL (in vivo); unstated for in vitro release",
+   "src": "Methods: Materials, Preparation of LCFS precursor solutions, Sciatic nerve block model"
+  },
+  {
+   "name": "indocyanine green",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Results: The degradability and cytocompatibility of LCFS; Methods: In vivo drug release study"
+  }
+ ],
+ "comp_unit": "mass ratio of PC:GMO lipid matrix (wt:wt); solvents and drug in extra",
+ "formulations": [
+  {
+   "label": "F1",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "CO": "7%",
+    "ethanol": "7%",
+    "ropivacaine hydrochloride": "measured amount (in vitro release)"
+   },
+   "drug_loaded": true,
+   "note": "Optimized vehicle; tested blank in PLM/rheology and Rop-loaded in in vitro release",
+   "src": "Results: Optimization of prescriptions, Drug release behavior of LCFS; Methods: Preparation of LCFS precursor solutions"
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "PC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "CO": "7%",
+    "ethanol": "7%",
+    "ropivacaine hydrochloride": "measured amount (in vitro release)"
+   },
+   "drug_loaded": true,
+   "note": "Tested blank in PLM/rheology and Rop-loaded in in vitro release",
+   "src": "Results: Optimization of prescriptions, Drug release behavior of LCFS; Methods: Preparation of LCFS precursor solutions"
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "PC": 60,
+    "GMO": 40
+   },
+   "extra": {
+    "CO": "7%",
+    "ethanol": "7%",
+    "ropivacaine hydrochloride": "measured amount (in vitro release)"
+   },
+   "drug_loaded": true,
+   "note": "Tested blank in PLM/rheology and Rop-loaded in in vitro release",
+   "src": "Results: Optimization of prescriptions, Drug release behavior of LCFS; Methods: Preparation of LCFS precursor solutions"
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "CO": "14%",
+    "ethanol": "7%",
+    "ropivacaine hydrochloride": "measured amount (in vitro release)"
+   },
+   "drug_loaded": true,
+   "note": "Tested blank in PLM/rheology and Rop-loaded in in vitro release",
+   "src": "Results: Optimization of prescriptions, Drug release behavior of LCFS; Methods: Preparation of LCFS precursor solutions"
+  },
+  {
+   "label": "F5",
+   "comp": {
+    "PC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "CO": "14%",
+    "ethanol": "7%",
+    "ropivacaine hydrochloride": "measured amount (in vitro release)"
+   },
+   "drug_loaded": true,
+   "note": "Tested blank in PLM/rheology and Rop-loaded in in vitro release",
+   "src": "Results: Optimization of prescriptions, Drug release behavior of LCFS; Methods: Preparation of LCFS precursor solutions"
+  },
+  {
+   "label": "F6",
+   "comp": {
+    "PC": 60,
+    "GMO": 40
+   },
+   "extra": {
+    "CO": "14%",
+    "ethanol": "7%",
+    "ropivacaine hydrochloride": "measured amount (in vitro release)"
+   },
+   "drug_loaded": true,
+   "note": "Tested blank in PLM/rheology and Rop-loaded in in vitro release",
+   "src": "Results: Optimization of prescriptions, Drug release behavior of LCFS; Methods: Preparation of LCFS precursor solutions"
+  },
+  {
+   "label": "F7",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "CO": "28%",
+    "ethanol": "7%"
+   },
+   "drug_loaded": false,
+   "note": "Formed gel in PBS; screened out before rheology and drug release",
+   "src": "Results: Optimization of prescriptions; Methods: Preparation of LCFS precursor solutions"
+  },
+  {
+   "label": "F8",
+   "comp": {
+    "PC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "CO": "28%",
+    "ethanol": "7%"
+   },
+   "drug_loaded": false,
+   "note": "Formed gel in PBS; screened out before rheology and drug release",
+   "src": "Results: Optimization of prescriptions; Methods: Preparation of LCFS precursor solutions"
+  },
+  {
+   "label": "F9",
+   "comp": {
+    "PC": 60,
+    "GMO": 40
+   },
+   "extra": {
+    "CO": "28%",
+    "ethanol": "7%"
+   },
+   "drug_loaded": false,
+   "note": "Remained low-viscosity solution in PBS; screened out",
+   "src": "Results: Optimization of prescriptions; Methods: Preparation of LCFS precursor solutions"
+  },
+  {
+   "label": "Blank LCFS",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "CO": "7%",
+    "ethanol": "7%"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free optimized F1 vehicle used for degradation, safety, and in vivo control",
+   "src": "Methods: Sciatic nerve block model, LCFS degradation behavior in vivo"
+  },
+  {
+   "label": "Rop@LCFS-L",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "CO": "7%",
+    "ethanol": "7%",
+    "ropivacaine hydrochloride": "5 mg Rop per 400 μL"
+   },
+   "drug_loaded": true,
+   "note": "Low-dose ropivacaine in optimized F1 vehicle",
+   "src": "Methods: Sciatic nerve block model"
+  },
+  {
+   "label": "Rop@LCFS-M",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "CO": "7%",
+    "ethanol": "7%",
+    "ropivacaine hydrochloride": "10 mg Rop per 400 μL"
+   },
+   "drug_loaded": true,
+   "note": "Medium-dose ropivacaine in optimized F1 vehicle",
+   "src": "Methods: Sciatic nerve block model, Subcutaneous infiltration anesthesia model"
+  },
+  {
+   "label": "Rop@LCFS-H",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "CO": "7%",
+    "ethanol": "7%",
+    "ropivacaine hydrochloride": "20 mg Rop per 400 μL"
+   },
+   "drug_loaded": true,
+   "note": "High-dose ropivacaine in optimized F1 vehicle",
+   "src": "Methods: Sciatic nerve block model"
+  },
+  {
+   "label": "ICG@LCFS",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "CO": "7%",
+    "ethanol": "7%",
+    "indocyanine green": "specific amount of ICG solution (unstated)"
+   },
+   "drug_loaded": true,
+   "note": "ICG fluorescent surrogate in optimized F1 vehicle",
+   "src": "Methods: In vivo drug release study"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F1",
+   "state": "after 10 min covered with PBS",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Optimization of prescriptions; Methods: Polarized light microscopy characterization; Fig 1F"
+  },
+  {
+   "label": "F1",
+   "state": "hydrated gel (hydration conditions not reported)",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Drug release behavior of LCFS; Fig 3B caption"
+  },
+  {
+   "label": "F2",
+   "state": "after 10 min covered with PBS",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Optimization of prescriptions; Methods: Polarized light microscopy characterization; Fig 1F"
+  },
+  {
+   "label": "F3",
+   "state": "after 10 min covered with PBS",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Optimization of prescriptions; Methods: Polarized light microscopy characterization; Fig 1F"
+  },
+  {
+   "label": "F4",
+   "state": "after 10 min covered with PBS",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "polycrystalline (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Optimization of prescriptions; Methods: Polarized light microscopy characterization; Fig 1F"
+  },
+  {
+   "label": "F5",
+   "state": "after 10 min covered with PBS",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Optimization of prescriptions; Methods: Polarized light microscopy characterization; Fig 1F"
+  },
+  {
+   "label": "F6",
+   "state": "after 10 min covered with PBS",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Optimization of prescriptions; Methods: Polarized light microscopy characterization; Fig 1F"
+  },
+  {
+   "label": "F7",
+   "state": "after 10 min covered with PBS",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Optimization of prescriptions; Methods: Polarized light microscopy characterization; Fig 1F"
+  },
+  {
+   "label": "F8",
+   "state": "after 10 min covered with PBS",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Optimization of prescriptions; Methods: Polarized light microscopy characterization; Fig 1F"
+  },
+  {
+   "label": "F9",
+   "state": "after 10 min covered with PBS",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Optimization of prescriptions; Methods: Polarized light microscopy characterization; Fig 1F"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "F1",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL blank precursor in 200 μL PBS, 12 h equilibration",
+   "src": "Results: Optimization of prescriptions; Methods: In situ solution-gel transition; Fig 1D"
+  },
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL blank precursor in 200 μL PBS, 12 h equilibration",
+   "src": "Results: Optimization of prescriptions; Methods: In situ solution-gel transition; Fig 1D"
+  },
+  {
+   "label": "F3",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL blank precursor in 200 μL PBS, 12 h equilibration",
+   "src": "Results: Optimization of prescriptions; Methods: In situ solution-gel transition; Fig 1D"
+  },
+  {
+   "label": "F4",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL blank precursor in 200 μL PBS, 12 h equilibration",
+   "src": "Results: Optimization of prescriptions; Methods: In situ solution-gel transition; Fig 1D"
+  },
+  {
+   "label": "F5",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL blank precursor in 200 μL PBS, 12 h equilibration",
+   "src": "Results: Optimization of prescriptions; Methods: In situ solution-gel transition; Fig 1D"
+  },
+  {
+   "label": "F6",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL blank precursor in 200 μL PBS, 12 h equilibration",
+   "src": "Results: Optimization of prescriptions; Methods: In situ solution-gel transition; Fig 1D"
+  },
+  {
+   "label": "F7",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL blank precursor in 200 μL PBS, 12 h equilibration",
+   "src": "Results: Optimization of prescriptions; Methods: In situ solution-gel transition; Fig 1D"
+  },
+  {
+   "label": "F8",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL blank precursor in 200 μL PBS, 12 h equilibration",
+   "src": "Results: Optimization of prescriptions; Methods: In situ solution-gel transition; Fig 1D"
+  },
+  {
+   "label": "F9",
+   "sample": "other",
+   "test": "other",
+   "value": "solution (flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL blank precursor in 200 μL PBS, 12 h equilibration",
+   "src": "Results: Optimization of prescriptions; Methods: In situ solution-gel transition; Fig 1D"
+  },
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "shear-thinning (numeric values only in Fig 2A-B)",
+   "sd": null,
+   "unit": "not reported in text",
+   "cond": "25 °C, shear rate 0.1-100 s^-1, 15 mm parallel plate, blank precursor",
+   "src": "Results: Rheological behavior of LCFS precursors and gels; Methods: Rheological behavior"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "shear-thinning (numeric values only in Fig 2A-B)",
+   "sd": null,
+   "unit": "not reported in text",
+   "cond": "25 °C, shear rate 0.1-100 s^-1, 15 mm parallel plate, blank precursor",
+   "src": "Results: Rheological behavior of LCFS precursors and gels; Methods: Rheological behavior"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "shear-thinning (numeric values only in Fig 2A-B)",
+   "sd": null,
+   "unit": "not reported in text",
+   "cond": "25 °C, shear rate 0.1-100 s^-1, 15 mm parallel plate, blank precursor",
+   "src": "Results: Rheological behavior of LCFS precursors and gels; Methods: Rheological behavior"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "shear-thinning (numeric values only in Fig 2A-B)",
+   "sd": null,
+   "unit": "not reported in text",
+   "cond": "25 °C, shear rate 0.1-100 s^-1, 15 mm parallel plate, blank precursor",
+   "src": "Results: Rheological behavior of LCFS precursors and gels; Methods: Rheological behavior"
+  },
+  {
+   "label": "F5",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "shear-thinning (numeric values only in Fig 2A-B)",
+   "sd": null,
+   "unit": "not reported in text",
+   "cond": "25 °C, shear rate 0.1-100 s^-1, 15 mm parallel plate, blank precursor",
+   "src": "Results: Rheological behavior of LCFS precursors and gels; Methods: Rheological behavior"
+  },
+  {
+   "label": "F6",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": "shear-thinning (numeric values only in Fig 2A-B)",
+   "sd": null,
+   "unit": "not reported in text",
+   "cond": "25 °C, shear rate 0.1-100 s^-1, 15 mm parallel plate, blank precursor",
+   "src": "Results: Rheological behavior of LCFS precursors and gels; Methods: Rheological behavior"
+  },
+  {
+   "label": "F1",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (numeric values only in Fig 2C)",
+   "sd": null,
+   "unit": "not reported in text",
+   "cond": "25 °C, 0.1-10 Hz, 0.5% strain, 1 mm gap, blank gel after 12 h in PBS",
+   "src": "Results: Rheological behavior of LCFS precursors and gels; Methods: Rheological behavior"
+  },
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (numeric values only in Fig 2C)",
+   "sd": null,
+   "unit": "not reported in text",
+   "cond": "25 °C, 0.1-10 Hz, 0.5% strain, 1 mm gap, blank gel after 12 h in PBS",
+   "src": "Results: Rheological behavior of LCFS precursors and gels; Methods: Rheological behavior"
+  },
+  {
+   "label": "F3",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (numeric values only in Fig 2C)",
+   "sd": null,
+   "unit": "not reported in text",
+   "cond": "25 °C, 0.1-10 Hz, 0.5% strain, 1 mm gap, blank gel after 12 h in PBS",
+   "src": "Results: Rheological behavior of LCFS precursors and gels; Methods: Rheological behavior"
+  },
+  {
+   "label": "F4",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (numeric values only in Fig 2C)",
+   "sd": null,
+   "unit": "not reported in text",
+   "cond": "25 °C, 0.1-10 Hz, 0.5% strain, 1 mm gap, blank gel after 12 h in PBS",
+   "src": "Results: Rheological behavior of LCFS precursors and gels; Methods: Rheological behavior"
+  },
+  {
+   "label": "F5",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (numeric values only in Fig 2C)",
+   "sd": null,
+   "unit": "not reported in text",
+   "cond": "25 °C, 0.1-10 Hz, 0.5% strain, 1 mm gap, blank gel after 12 h in PBS",
+   "src": "Results: Rheological behavior of LCFS precursors and gels; Methods: Rheological behavior"
+  },
+  {
+   "label": "F6",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G'' (numeric values only in Fig 2C)",
+   "sd": null,
+   "unit": "not reported in text",
+   "cond": "25 °C, 0.1-10 Hz, 0.5% strain, 1 mm gap, blank gel after 12 h in PBS",
+   "src": "Results: Rheological behavior of LCFS precursors and gels; Methods: Rheological behavior"
+  },
+  {
+   "label": "Blank LCFS",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "< 30",
+   "sd": null,
+   "unit": "min",
+   "cond": "100 μL blank precursor injected s.c. in KM mice",
+   "src": "Results: LCFS preparation and characterization (Fig S1)"
+  },
+  {
+   "label": "Blank LCFS",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable via 23G needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "400 μL injected perineurally via 23G needle in rats",
+   "src": "Results: Anesthetic effects of LCFS in sciatic nerve blockade model"
+  },
+  {
+   "label": "Rop@LCFS-L",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable via 23G needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "400 μL injected perineurally via 23G needle in rats",
+   "src": "Results: Anesthetic effects of LCFS in sciatic nerve blockade model"
+  },
+  {
+   "label": "Rop@LCFS-M",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable via 23G needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "400 μL injected perineurally via 23G needle in rats",
+   "src": "Results: Anesthetic effects of LCFS in sciatic nerve blockade model"
+  },
+  {
+   "label": "Rop@LCFS-H",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable via 23G needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "400 μL injected perineurally via 23G needle in rats",
+   "src": "Results: Anesthetic effects of LCFS in sciatic nerve blockade model"
+  },
+  {
+   "label": "ICG@LCFS",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable via 23G needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "400 μL injected perineurally via 23G needle in rats",
+   "src": "Methods: In vivo drug release study"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "100 μL Rop@LCFS precursor solution",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 8,
+   "temp_c": 37,
+   "agitation": "horizontal shaker at 100 rpm",
+   "replacement": "complete removal and replacement with equal volume of fresh PBS",
+   "duration_raw": "168 h (7 d)",
+   "sampling_raw": "0, 1, 2, 4, 8, 12, 24, 48, 84, 120, and 168 h",
+   "figure": "Fig 3A",
+   "points": [
+    {
+     "label": "F1",
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 53.19,
+     "pct_hi": null,
+     "sd": 2.66,
+     "src": "Results: Drug release behavior of LCFS"
+    },
+    {
+     "label": "F1",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 79.03,
+     "pct_hi": null,
+     "sd": 4.33,
+     "src": "Results: Drug release behavior of LCFS"
+    },
+    {
+     "label": "F4",
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 68.49,
+     "pct_hi": null,
+     "sd": 5.7,
+     "src": "Results: Drug release behavior of LCFS"
+    },
+    {
+     "label": "F4",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 83.66,
+     "pct_hi": null,
+     "sd": 7.76,
+     "src": "Results: Drug release behavior of LCFS"
+    }
+   ],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "ICG@LCFS",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 8 weeks)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "400 μL formulation",
+   "sampling_raw": "3, 6, 12, 24, 48, 96, and 168 h",
+   "metrics": [
+    {
+     "name": "fluorescence_retention_duration",
+     "value": "> 7",
+     "sd": null,
+     "unit": "day"
+    }
+   ],
+   "note": "Local ICG fluorescence remained detectable after 7 days (n = 3)",
+   "src": "Results: The degradability and cytocompatibility of LCFS; Methods: In vivo drug release study"
+  },
+  {
+   "label": "Free ICG",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "400 μL formulation",
+   "sampling_raw": "3, 6, 12, 24, 48, 96, and 168 h",
+   "metrics": [
+    {
+     "name": "fluorescence_clearance_time",
+     "value": "< 24",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Near-complete local fluorescence clearance within 24 h (n = 3)",
+   "src": "Results: The degradability and cytocompatibility of LCFS; Methods: In vivo drug release study"
+  },
+  {
+   "label": "Saline",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "400 μL (0.9% NaCl)",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": "none",
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": "none",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Negative control in sciatic nerve block model (n = 6)",
+   "src": "Results: Anesthetic effects of LCFS in sciatic nerve blockade model; Methods: Sciatic nerve block model"
+  },
+  {
+   "label": "Blank LCFS",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 8 weeks, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "400 μL formulation",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": "none",
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": "none",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Drug-free LCFS vehicle group in sciatic nerve block model (n = 6)",
+   "src": "Results: Anesthetic effects of LCFS in sciatic nerve blockade model; Methods: Sciatic nerve block model"
+  },
+  {
+   "label": "CBL",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "4 mg bupivacaine in 300 μL (1.3-1.6 mg/100 g)",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": 2.83,
+     "sd": 1.84,
+     "unit": "h"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": 3.67,
+     "sd": 1.51,
+     "unit": "h"
+    }
+   ],
+   "note": "Commercial bupivacaine liposome injection positive control (n = 6)",
+   "src": "Results: Anesthetic effects of LCFS in sciatic nerve blockade model; Methods: Sciatic nerve block model"
+  },
+  {
+   "label": "Free Rop-L",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "5 mg Rop in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": 2.0,
+     "sd": 1.1,
+     "unit": "h"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": 4.33,
+     "sd": 0.82,
+     "unit": "h"
+    }
+   ],
+   "note": "Sciatic nerve block model (n = 6)",
+   "src": "Results: Anesthetic effects of LCFS in sciatic nerve blockade model; Methods: Sciatic nerve block model"
+  },
+  {
+   "label": "Free Rop-M",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "10 mg Rop in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": 2.5,
+     "sd": 1.23,
+     "unit": "h"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": 4.0,
+     "sd": 1.27,
+     "unit": "h"
+    }
+   ],
+   "note": "Sciatic nerve block model (n = 6)",
+   "src": "Results: Anesthetic effects of LCFS in sciatic nerve blockade model; Methods: Sciatic nerve block model"
+  },
+  {
+   "label": "Free Rop-H",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "20 mg Rop in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "systemic_toxicity",
+     "value": "limb twitching, respiratory depression, and death within 1 h",
+     "sd": null,
+     "unit": "qualitative"
+    }
+   ],
+   "note": "Fatal systemic toxicity within 1 h post-injection (n = 6)",
+   "src": "Results: Anesthetic effects of LCFS in sciatic nerve blockade model; Fig 5 caption"
+  },
+  {
+   "label": "Rop@LCFS-L",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 8 weeks, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "5 mg Rop in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": 5.0,
+     "sd": 1.67,
+     "unit": "h"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": 5.33,
+     "sd": 1.63,
+     "unit": "h"
+    }
+   ],
+   "note": "Sciatic nerve block model (n = 6)",
+   "src": "Results: Anesthetic effects of LCFS in sciatic nerve blockade model; Methods: Sciatic nerve block model"
+  },
+  {
+   "label": "Rop@LCFS-M",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 8 weeks, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "10 mg Rop in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": 24.33,
+     "sd": 8.43,
+     "unit": "h"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": 17.33,
+     "sd": 8.91,
+     "unit": "h"
+    }
+   ],
+   "note": "Sciatic nerve block model (n = 6)",
+   "src": "Results: Anesthetic effects of LCFS in sciatic nerve blockade model; Methods: Sciatic nerve block model"
+  },
+  {
+   "label": "Rop@LCFS-H",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 8 weeks, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "20 mg Rop in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": 24.0,
+     "sd": 6.69,
+     "unit": "h"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": 21.67,
+     "sd": 8.8,
+     "unit": "h"
+    }
+   ],
+   "note": "Sciatic nerve block model; no observable systemic toxicity (n = 6)",
+   "src": "Results: Anesthetic effects of LCFS in sciatic nerve blockade model; Methods: Sciatic nerve block model"
+  },
+  {
+   "label": "Saline",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks)",
+   "route": "subcutaneous (dorsal midline)",
+   "dose_raw": "400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_infiltration_blockade_duration",
+     "value": "none",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Subcutaneous infiltration anesthesia model (n = 6)",
+   "src": "Results: Anesthetic effects of LCFS in subcutaneous infiltration anesthesia model; Methods"
+  },
+  {
+   "label": "CBL",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks)",
+   "route": "subcutaneous (dorsal midline)",
+   "dose_raw": "4 mg bupivacaine in 300 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_infiltration_blockade_duration",
+     "value": 3.0,
+     "sd": 2.37,
+     "unit": "h"
+    }
+   ],
+   "note": "Subcutaneous infiltration anesthesia model (n = 6)",
+   "src": "Results: Anesthetic effects of LCFS in subcutaneous infiltration anesthesia model; Methods"
+  },
+  {
+   "label": "Free Rop-M",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks)",
+   "route": "subcutaneous (dorsal midline)",
+   "dose_raw": "10 mg Rop in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_infiltration_blockade_duration",
+     "value": 4.67,
+     "sd": 1.03,
+     "unit": "h"
+    }
+   ],
+   "note": "Subcutaneous infiltration anesthesia model (n = 6)",
+   "src": "Results: Anesthetic effects of LCFS in subcutaneous infiltration anesthesia model; Methods"
+  },
+  {
+   "label": "Rop@LCFS-M",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 8 weeks)",
+   "route": "subcutaneous (dorsal midline)",
+   "dose_raw": "10 mg Rop in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_infiltration_blockade_duration",
+     "value": 12.33,
+     "sd": 5.85,
+     "unit": "h"
+    }
+   ],
+   "note": "Subcutaneous infiltration anesthesia model (n = 6)",
+   "src": "Results: Anesthetic effects of LCFS in subcutaneous infiltration anesthesia model; Methods"
+  }
+ ],
+ "digitize": [
+  "Fig 2A-B: precursor viscosity of F1-F6 vs formulation and vs shear rate (0.1-100 s^-1)",
+  "Fig 2C-D: frequency-sweep moduli (G', G'' over 0.1-10 Hz) and alternating-strain self-healing of F1-F6 gels",
+  "Fig 3A: cumulative Rop release curves of 6 formulations (F1-F6) over 7 days, with first-12 h inset",
+  "Fig 3B: SAXS spectrum of optimized F1 gel (PC:GMO = 40:60, 7% CO)",
+  "Fig 4B: in vivo local ICG fluorescence intensity of Free ICG and ICG@LCFS over 168 h",
+  "Fig 5B, 5E: paw withdrawal latency and motor blockade score curves of 8 surviving groups in rats",
+  "Fig 7B: pain inhibition rate curves of 4 groups in rat subcutaneous infiltration model"
+ ],
+ "flags": [
+  "PC and GMO given as mass ratios (40:60, 50:50, 60:40) alongside 7% ethanol and 7/14/28% CO mass fractions; total basis unstated.",
+  "Label mapping F1-F9: CO levels (F1-F3 7%, F4-F6 14%, F7-F9 28%) explicit; PC:GMO order (40:60, 50:50, 60:40) inferred from text order and F9=60:40.",
+  "Methods states PC:GMO ratios ranged from 3:7 to 7:3, but Results only defines and characterizes 40:60, 50:50, and 60:40 (F1-F9).",
+  "Rop loading for in vitro release (F1-F6) is not reported; in vivo doses are 5, 10, or 20 mg Rop per 400 μL.",
+  "F1-F6 were characterized drug-free in PLM and rheology, and loaded with ropivacaine hydrochloride for in vitro release.",
+  "Article calls F7 and F8 cubic phase based solely on dark PLM field without SAXS confirmation; recorded as isotropic (PLM).",
+  "Positive control CBL is generic bupivacaine liposome (Hengrui Pharmaceutical), though Discussion compares results to Exparel."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

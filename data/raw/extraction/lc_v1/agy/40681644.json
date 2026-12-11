@@ -1,0 +1,745 @@
+{
+ "pmid": "40681644",
+ "pmcid": "PMC12274345",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "In situ forming SPC/GMO/ethanol precursor (termed LLC hydrogel by authors) hydrating into LC gel for topical diabetic wound healing"
+ },
+ "system": "SPC (Phospholipid S100), GMO, and ethanol",
+ "route": {
+  "intended": "topical (diabetic wound)",
+  "in_vivo": "topical (rat dorsal full-thickness wound)"
+ },
+ "drugs": [
+  {
+   "name": "SDF-1α",
+   "salt_form": null,
+   "loading_raw": "2000 ng/g (Methods) or 2000 ng/100 µL (Results) for release; 25 and 50 ng in vitro; 300 ng in vivo",
+   "src": "Abstract; Results: In vitro release profile; Methods: SDF-1α release assay, Scratch assay, Experimental groups"
+  }
+ ],
+ "comp_unit": "weight ratio in SPC:GMO blend (50:50 w/w)",
+ "formulations": [
+  {
+   "label": "LLC hydrogel",
+   "comp": {
+    "SPC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "ethanol": "10% of total weight"
+   },
+   "drug_loaded": false,
+   "note": "Blank vehicle (water-free precursor forming LC gel upon hydration)",
+   "src": "Materials and methods: Preparation of LLC hydrogel formulations"
+  },
+  {
+   "label": "SDF-1α 2000 ng/LLC",
+   "comp": {
+    "SPC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "ethanol": "10% of total weight",
+    "SDF-1α": "2000 ng/g (Methods) or 2000 ng per 100 µL (Results)"
+   },
+   "drug_loaded": true,
+   "note": "Used in in vitro release assay; loading differs between Methods and Results",
+   "src": "Results: In vitro release profile; Materials and methods: SDF-1α release assay from LLC hydrogel"
+  },
+  {
+   "label": "SDF-1α 25 ng/LLC",
+   "comp": {
+    "SPC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "ethanol": "10% of total weight",
+    "SDF-1α": "25 ng (reported as 25 ng/mL in Results text)"
+   },
+   "drug_loaded": true,
+   "note": "Used in in vitro scratch wound healing assay",
+   "src": "Abstract; Materials and methods: Scratch wound healing assay"
+  },
+  {
+   "label": "SDF-1α 50 ng/LLC",
+   "comp": {
+    "SPC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "ethanol": "10% of total weight",
+    "SDF-1α": "50 ng (reported as 50 ng/mL in Results text)"
+   },
+   "drug_loaded": true,
+   "note": "Used in in vitro scratch wound healing assay",
+   "src": "Abstract; Materials and methods: Scratch wound healing assay"
+  },
+  {
+   "label": "SDF-1α 300 ng/LLC",
+   "comp": {
+    "SPC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "ethanol": "10% of total weight",
+    "SDF-1α": "300 ng"
+   },
+   "drug_loaded": true,
+   "note": "Called SDF-1α/LLC or SDF-1α/LLC hydrogel in in vivo sections",
+   "src": "Abstract; Materials and methods: Experimental groups and wound creation"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LLC hydrogel",
+   "state": "after 3 days incubation in sterile water",
+   "temp_raw": "room temperature",
+   "with_drug": null,
+   "phase": "H2+isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Results: Hexosome phases in hydrogel; Fig 1D-E caption; Methods: PLM analysis of LLC hydrogel"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "LLC hydrogel",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 1200,
+   "sd": null,
+   "unit": "cP",
+   "cond": "25 °C, 0 Pa shear stress, equilibrated 24 h (approximately 1200 cP)",
+   "src": "Results: Rheological characterization; Materials and methods: Rheological characterization"
+  },
+  {
+   "label": "LLC hydrogel",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 200,
+   "sd": null,
+   "unit": "cP",
+   "cond": "25 °C, 100 Pa shear stress, equilibrated 24 h",
+   "src": "Results: Rheological characterization; Materials and methods: Rheological characterization"
+  },
+  {
+   "label": "LLC hydrogel",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable through 29-gauge needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "injected into PBS vials",
+   "src": "Materials and methods: Degradation in vitro"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "SDF-1α 2000 ng/LLC"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "100 mg (2000 ng/g) in Methods; 100 µL (2000 ng) in Results",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 1,
+   "temp_c": 37,
+   "agitation": "rotator at 30 rpm",
+   "replacement": "50 µL removed and replaced with fresh PBS",
+   "duration_raw": "144 h",
+   "sampling_raw": "0, 1, 2, 4, 6, 24, 48, 72, and 144 h",
+   "figure": "Fig 2C",
+   "points": [
+    {
+     "label": "SDF-1α 2000 ng/LLC",
+     "t_raw": 0,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 9.16,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In vitro release profile"
+    },
+    {
+     "label": "SDF-1α 2000 ng/LLC",
+     "t_raw": 1,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 25.21,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In vitro release profile"
+    },
+    {
+     "label": "SDF-1α 2000 ng/LLC",
+     "t_raw": 2,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 37.32,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In vitro release profile"
+    },
+    {
+     "label": "SDF-1α 2000 ng/LLC",
+     "t_raw": 4,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 43.03,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In vitro release profile"
+    },
+    {
+     "label": "SDF-1α 2000 ng/LLC",
+     "t_raw": 6,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 46.91,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In vitro release profile"
+    },
+    {
+     "label": "SDF-1α 2000 ng/LLC",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 73.31,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In vitro release profile"
+    },
+    {
+     "label": "SDF-1α 2000 ng/LLC",
+     "t_raw": 48,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 84.97,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In vitro release profile"
+    },
+    {
+     "label": "SDF-1α 2000 ng/LLC",
+     "t_raw": 72,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 90.71,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In vitro release profile"
+    },
+    {
+     "label": "SDF-1α 2000 ng/LLC",
+     "t_raw": 144,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 94.69,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: In vitro release profile"
+    }
+   ],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "SDF-1α 300 ng/LLC",
+   "is_control": false,
+   "species": "rat (Wistar, male, STZ-induced diabetic)",
+   "route": "topical (full-thickness dorsal wound, 11 mm)",
+   "dose_raw": "300 ng SDF-1α, applied daily",
+   "sampling_raw": "days 0, 3, 7, 14, and 21",
+   "metrics": [
+    {
+     "name": "wound_closure_day3",
+     "value": 67.41,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "wound_closure_day7",
+     "value": 85.68,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "wound_closure_day14",
+     "value": 100,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "wound_closure_day21",
+     "value": 100,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "fibroblast_count_day3",
+     "value": 218.4,
+     "sd": 12.09,
+     "unit": "cells/field"
+    },
+    {
+     "name": "fibroblast_count_day7",
+     "value": 377,
+     "sd": 24.6,
+     "unit": "cells/field"
+    },
+    {
+     "name": "fibroblast_count_day14",
+     "value": 232.8,
+     "sd": 16.15,
+     "unit": "cells/field"
+    },
+    {
+     "name": "fibroblast_count_day21",
+     "value": 213.8,
+     "sd": 19.22,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day3",
+     "value": 122.8,
+     "sd": 7.42,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day7",
+     "value": 58.2,
+     "sd": 6.48,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day14",
+     "value": 9.6,
+     "sd": 2.38,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day21",
+     "value": 7.2,
+     "sd": 1.59,
+     "unit": "cells/field"
+    },
+    {
+     "name": "angiogenesis_day3",
+     "value": 5.4,
+     "sd": 0.68,
+     "unit": "vessels/field"
+    },
+    {
+     "name": "angiogenesis_day7",
+     "value": 8.33,
+     "sd": 0.76,
+     "unit": "vessels/field"
+    },
+    {
+     "name": "collagen_deposition_day14",
+     "value": 0.165,
+     "sd": 0.006,
+     "unit": "μm"
+    },
+    {
+     "name": "collagen_deposition_day21",
+     "value": 0.308,
+     "sd": 0.006,
+     "unit": "μm"
+    },
+    {
+     "name": "epithelial_thickness_day14",
+     "value": 68.46,
+     "sd": 6.6,
+     "unit": "μm"
+    },
+    {
+     "name": "epithelial_thickness_day21",
+     "value": 76.07,
+     "sd": 3.69,
+     "unit": "μm"
+    }
+   ],
+   "note": "Daily topical application; histology ± values are SEM (n = 5)",
+   "src": "Results: In vivo study on diabetic wound healing, Histopathological analysis, Enhanced epithelialization"
+  },
+  {
+   "label": "LLC hydrogel",
+   "is_control": false,
+   "species": "rat (Wistar, male, STZ-induced diabetic)",
+   "route": "topical (full-thickness dorsal wound, 11 mm)",
+   "dose_raw": "plain LLC hydrogel, applied daily",
+   "sampling_raw": "days 0, 3, 7, 14, and 21",
+   "metrics": [
+    {
+     "name": "wound_closure_day3",
+     "value": 55.11,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "wound_closure_day7",
+     "value": 72.8,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "wound_closure_day14",
+     "value": 89.15,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "wound_closure_day21",
+     "value": 100,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "fibroblast_count_day3",
+     "value": 198.2,
+     "sd": 14.63,
+     "unit": "cells/field"
+    },
+    {
+     "name": "fibroblast_count_day7",
+     "value": 323.2,
+     "sd": 28.89,
+     "unit": "cells/field"
+    },
+    {
+     "name": "fibroblast_count_day14",
+     "value": 210.6,
+     "sd": 21.44,
+     "unit": "cells/field"
+    },
+    {
+     "name": "fibroblast_count_day21",
+     "value": 202.8,
+     "sd": 3.97,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day3",
+     "value": 90.6,
+     "sd": 5.43,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day7",
+     "value": 37,
+     "sd": 5.69,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day14",
+     "value": 14.8,
+     "sd": 2.35,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day21",
+     "value": 11,
+     "sd": 1.45,
+     "unit": "cells/field"
+    },
+    {
+     "name": "angiogenesis_day3",
+     "value": 4.8,
+     "sd": 0.49,
+     "unit": "vessels/field"
+    },
+    {
+     "name": "angiogenesis_day7",
+     "value": 5.75,
+     "sd": 0.57,
+     "unit": "vessels/field"
+    },
+    {
+     "name": "collagen_deposition_day14",
+     "value": 0.107,
+     "sd": 0.01,
+     "unit": "μm"
+    },
+    {
+     "name": "collagen_deposition_day21",
+     "value": 0.258,
+     "sd": 0.011,
+     "unit": "μm"
+    },
+    {
+     "name": "epithelial_thickness_day14",
+     "value": 54.65,
+     "sd": 2.15,
+     "unit": "μm"
+    },
+    {
+     "name": "epithelial_thickness_day21",
+     "value": 60.67,
+     "sd": 5.09,
+     "unit": "μm"
+    }
+   ],
+   "note": "Blank LLC vehicle, daily topical application; histology ± values are SEM (n = 5)",
+   "src": "Results: In vivo study on diabetic wound healing, Histopathological analysis, Enhanced epithelialization"
+  },
+  {
+   "label": "PHMB",
+   "is_control": true,
+   "species": "rat (Wistar, male, STZ-induced diabetic)",
+   "route": "topical (full-thickness dorsal wound, 11 mm)",
+   "dose_raw": "applied daily",
+   "sampling_raw": "days 0, 3, 7, 14, and 21",
+   "metrics": [
+    {
+     "name": "wound_closure_day3",
+     "value": 51.38,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "wound_closure_day7",
+     "value": 68.38,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "wound_closure_day14",
+     "value": 85.81,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "wound_closure_day21",
+     "value": 97.86,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "fibroblast_count_day3",
+     "value": 169.8,
+     "sd": 4.04,
+     "unit": "cells/field"
+    },
+    {
+     "name": "fibroblast_count_day7",
+     "value": 334.8,
+     "sd": 14.66,
+     "unit": "cells/field"
+    },
+    {
+     "name": "fibroblast_count_day14",
+     "value": 208.8,
+     "sd": 7.05,
+     "unit": "cells/field"
+    },
+    {
+     "name": "fibroblast_count_day21",
+     "value": 180,
+     "sd": 3.08,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day3",
+     "value": 103.8,
+     "sd": 7.27,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day7",
+     "value": 53.2,
+     "sd": 5.71,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day14",
+     "value": 25,
+     "sd": 5.4,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day21",
+     "value": 13,
+     "sd": 1.7,
+     "unit": "cells/field"
+    },
+    {
+     "name": "angiogenesis_day7",
+     "value": 6,
+     "sd": 0.63,
+     "unit": "vessels/field"
+    },
+    {
+     "name": "collagen_deposition_day14",
+     "value": 0.103,
+     "sd": 0.004,
+     "unit": "μm"
+    },
+    {
+     "name": "collagen_deposition_day21",
+     "value": 0.244,
+     "sd": 0.01,
+     "unit": "μm"
+    },
+    {
+     "name": "epithelial_thickness_day14",
+     "value": 48.32,
+     "sd": 0.97,
+     "unit": "μm"
+    },
+    {
+     "name": "epithelial_thickness_day21",
+     "value": 56.33,
+     "sd": 4.41,
+     "unit": "μm"
+    }
+   ],
+   "note": "Commercial PHMB/betaine gel (Treetta Tebasept Wound Gel X), daily; histology ± values are SEM",
+   "src": "Results: In vivo study on diabetic wound healing, Histopathological analysis, Enhanced epithelialization"
+  },
+  {
+   "label": "control",
+   "is_control": true,
+   "species": "rat (Wistar, male, STZ-induced diabetic)",
+   "route": "topical (full-thickness dorsal wound, 11 mm)",
+   "dose_raw": "no treatment (Methods) or normal saline (Fig 4 caption)",
+   "sampling_raw": "days 0, 3, 7, 14, and 21",
+   "metrics": [
+    {
+     "name": "wound_closure_day3",
+     "value": 39.47,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "wound_closure_day7",
+     "value": 49.85,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "wound_closure_day14",
+     "value": 66.11,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "fibroblast_count_day3",
+     "value": 154.2,
+     "sd": 8.99,
+     "unit": "cells/field"
+    },
+    {
+     "name": "fibroblast_count_day7",
+     "value": 270.4,
+     "sd": 16.68,
+     "unit": "cells/field"
+    },
+    {
+     "name": "fibroblast_count_day14",
+     "value": 214.2,
+     "sd": 9.6,
+     "unit": "cells/field"
+    },
+    {
+     "name": "fibroblast_count_day21",
+     "value": 165,
+     "sd": 5.32,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day3",
+     "value": 153.8,
+     "sd": 8.45,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day7",
+     "value": 108,
+     "sd": 12.71,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day14",
+     "value": 36.8,
+     "sd": 8.92,
+     "unit": "cells/field"
+    },
+    {
+     "name": "inflammatory_cells_day21",
+     "value": 27,
+     "sd": 2.3,
+     "unit": "cells/field"
+    },
+    {
+     "name": "angiogenesis_day3",
+     "value": 2,
+     "sd": 0.37,
+     "unit": "vessels/field"
+    },
+    {
+     "name": "angiogenesis_day7",
+     "value": 3.33,
+     "sd": 0.33,
+     "unit": "vessels/field"
+    },
+    {
+     "name": "collagen_deposition_day14",
+     "value": 0.084,
+     "sd": 0.007,
+     "unit": "μm"
+    },
+    {
+     "name": "collagen_deposition_day21",
+     "value": 0.231,
+     "sd": 0.011,
+     "unit": "μm"
+    },
+    {
+     "name": "epithelial_thickness_day14",
+     "value": 41.83,
+     "sd": 1.94,
+     "unit": "μm"
+    },
+    {
+     "name": "epithelial_thickness_day21",
+     "value": 44.58,
+     "sd": 1.5,
+     "unit": "μm"
+    }
+   ],
+   "note": "No treatment (Methods) or normal saline (Fig 4 caption); histology ± values are SEM",
+   "src": "Results: In vivo study on diabetic wound healing, Histopathological analysis, Enhanced epithelialization"
+  }
+ ],
+ "digitize": [
+  "Fig 2C: SDF-1α release curve from LLC hydrogel (1 curve over 144 h; means in text, error bars in figure)",
+  "Fig 2B: LLC hydrogel degradation curve in PBS (1 curve over 60 days; days 1, 7, 21, 42 only in figure)"
+ ],
+ "flags": [
+  "Vehicle prepared from SPC:GMO (50:50 w/w) plus ethanol at 10% of total weight; authors call this water-free precursor 'LLC hydrogel'",
+  "Release sample loading discrepancy: Results states 100 µL hydrogel with 2000 ng SDF-1α; Methods states 100 mg hydrogel with 2000 ng/g",
+  "Release point at 0 h (9.16%) reported in Results text though Methods lists sampling starting at 1 h",
+  "PLM textures called hexosome and cubosome on hydrated bulk gel without SAXS; DLS run after diluting 100 µg hydrogel in water",
+  "DLS effective diameter SD discrepancy: reported as 133.80 ± 6.26 nm in Results vs 133.80 ± 3.61 nm in Discussion",
+  "Detailed viscosity data are in supplementary Table S1 (not in article); whether rheology/PLM/degradation samples contained SDF-1α is unspecified",
+  "Water uptake in PBS after 168 h was 33.2 ± 2.3%; mass degradation in PBS reached 71% by day 60",
+  "In vivo negative control described as 'no treatment' in Methods but 'normal saline' in Fig 4 caption",
+  "Histological ± values stored in invivo.metrics.sd are reported as SEM (n = 5), not SD; Fig 5B/5C text references swapped vs caption",
+  "In vivo label 'SDF-1α/LLC' in Results/figures mapped to 'SDF-1α 300 ng/LLC' from Abstract/Methods"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

@@ -1,0 +1,857 @@
+{
+ "pmid": "31544551",
+ "pmcid": "PMC6764361",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Pre-formed phytantriol-based Pn3m cubic and H2 hexagonal bulk liquid crystal gels for topical ocular delivery of pilocarpine nitrate"
+ },
+ "system": "Phytantriol (PYT) / water binary system and PYT / medium-chain triglyceride (TAG) / water ternary system",
+ "route": {
+  "intended": "topical ocular",
+  "in_vivo": "topical ocular (rabbit, lower conjunctival sac / lower fornix)"
+ },
+ "drugs": [
+  {
+   "name": "pilocarpine",
+   "salt_form": "nitrate",
+   "loading_raw": "3 wt% with respect to vehicle (1.50 mg PN per 50 mg gel)",
+   "src": "Methods: Preparation of LC gels; In vitro drug release"
+  }
+ ],
+ "comp_unit": "wt% of lipid/water vehicle (w/w)",
+ "formulations": [
+  {
+   "label": "FQ",
+   "comp": {
+    "PYT": 70,
+    "water": 30
+   },
+   "extra": {
+    "pilocarpine nitrate": "3 wt% with respect to PYT/water system (1.50 mg per 50 mg gel)"
+   },
+   "drug_loaded": true,
+   "note": "Equilibrated 1 week at room temperature; PYT = phytantriol",
+   "src": "Methods: Preparation of PN-loaded Q2 gel; Results and discussion"
+  },
+  {
+   "label": "FH",
+   "comp": {
+    "PYT": 71.15,
+    "TAG": 3.85,
+    "water": 25
+   },
+   "extra": {
+    "pilocarpine nitrate": "3 wt% with respect to lipid/water system (1.50 mg per 50 mg gel)"
+   },
+   "drug_loaded": true,
+   "note": "Equilibrated 1 week at room temperature; PYT = phytantriol, TAG = medium-chain triglyceride",
+   "src": "Methods: Preparation of PN-loaded H2 gel; Results and discussion"
+  },
+  {
+   "label": "FQ_SF",
+   "comp": {
+    "PYT": 70,
+    "water": 30
+   },
+   "extra": {
+    "sodium fluorescein": "1 wt% replacing PN (0.50 mg per 50 mg gel)"
+   },
+   "drug_loaded": false,
+   "note": "Fluorescently labeled Q2 gel replacing PN with sodium fluorescein for preocular retention",
+   "src": "Methods: Pre-ocular resident time evaluation"
+  },
+  {
+   "label": "FH_SF",
+   "comp": {
+    "PYT": 71.15,
+    "TAG": 3.85,
+    "water": 25
+   },
+   "extra": {
+    "sodium fluorescein": "1 wt% replacing PN (0.50 mg per 50 mg gel)"
+   },
+   "drug_loaded": false,
+   "note": "Fluorescently labeled H2 gel replacing PN with sodium fluorescein for preocular retention",
+   "src": "Methods: Pre-ocular resident time evaluation"
+  }
+ ],
+ "phase": [
+  {
+   "label": "FQ",
+   "state": "equilibrated gel (30 wt% water)",
+   "temp_raw": "25 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 59.69,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "CPLM, SAXS",
+   "src": "Table 1; Fig 1"
+  },
+  {
+   "label": "FQ",
+   "state": "equilibrated gel (30 wt% water)",
+   "temp_raw": "25 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 42.2,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1; Fig 1"
+  },
+  {
+   "label": "FH",
+   "state": "equilibrated gel (25 wt% water)",
+   "temp_raw": "25 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 48.73,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "CPLM, SAXS",
+   "src": "Table 1; Fig 1"
+  },
+  {
+   "label": "FH",
+   "state": "equilibrated gel (25 wt% water)",
+   "temp_raw": "25 ± 0.5 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 41.42,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1; Fig 1"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "FQ",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "shear-thinning (pseudoplastic)",
+   "sd": null,
+   "unit": "qualitative (curve in Fig 2A)",
+   "cond": "cone-plate (1°, 20 mm), shear rate 1–100 s–1 (Methods: 0.1–100 s–1), 37 ± 0.1 °C",
+   "src": "Methods: Rheological study; Results: Rheological properties; Fig 2A"
+  },
+  {
+   "label": "FH",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": "shear-thinning (pseudoplastic)",
+   "sd": null,
+   "unit": "qualitative (curve in Fig 2A)",
+   "cond": "cone-plate (1°, 20 mm), shear rate 1–100 s–1 (Methods: 0.1–100 s–1), 37 ± 0.1 °C",
+   "src": "Methods: Rheological study; Results: Rheological properties; Fig 2A"
+  },
+  {
+   "label": "FQ",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' < G'' at < 0.1 Hz; G' > G'' at > 0.5 Hz",
+   "sd": null,
+   "unit": "qualitative (curve in Fig 2C)",
+   "cond": "frequency sweep 0.01–100 rad·s–1, 2.0% strain (LVR 0.01–2.0%), 37 ± 0.1 °C",
+   "src": "Methods: Rheological study; Results: Rheological properties; Fig 2B–C"
+  },
+  {
+   "label": "FH",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' < G'' at < 0.1 Hz; G' > G'' at > 0.5 Hz",
+   "sd": null,
+   "unit": "qualitative (curve in Fig 2C)",
+   "cond": "frequency sweep 0.01–100 rad·s–1, 2.0% strain (LVR 0.01–2.0%), 37 ± 0.1 °C",
+   "src": "Methods: Rheological study; Results: Rheological properties; Fig 2B–C"
+  },
+  {
+   "label": "FQ",
+   "sample": "gel",
+   "test": "complex_viscosity",
+   "value": "shear-thinning; higher η* than FH (p < 0.05)",
+   "sd": null,
+   "unit": "qualitative (curve in Fig 2D)",
+   "cond": "angular frequency sweep, 37 ± 0.5 °C",
+   "src": "Results: Rheological properties; Fig 2D"
+  },
+  {
+   "label": "FH",
+   "sample": "gel",
+   "test": "complex_viscosity",
+   "value": "shear-thinning; lower η* than FQ (p < 0.05)",
+   "sd": null,
+   "unit": "qualitative (curve in Fig 2D)",
+   "cond": "angular frequency sweep, 37 ± 0.5 °C",
+   "src": "Results: Rheological properties; Fig 2D"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "FQ",
+    "FH"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 12,
+   "sample": "50 mg LC gel (1.50 mg PN); control: 150 μL eye drops (1.50 mg PN)",
+   "medium": "simulated tear fluid (STF: 6.78 g NaCl, 2.18 g NaHCO3, 0.084 g CaCl2·2H2O, 1.38 g KCl per 1000 mL water)",
+   "medium_ph": 7.2,
+   "volume_ml": 12,
+   "temp_c": 35,
+   "agitation": "stirring at 100 rpm",
+   "replacement": "1 mL replaced with equal volume of fresh medium",
+   "duration_raw": "48 h",
+   "sampling_raw": "0.33, 0.67, 1.00, 1.50, 2.00, 2.50, 3.50, 4.50, 5.50, 7.50, 9.50, 11.50, 24, 36, 48 h",
+   "figure": "Fig 2E",
+   "points": [
+    {
+     "label": "FQ",
+     "t_raw": 0.33,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 32.77,
+     "pct_hi": null,
+     "sd": 2.43,
+     "src": "Results: In vitro release profile and release kinetics (first point, 0.33 h)"
+    },
+    {
+     "label": "FH",
+     "t_raw": 0.33,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 32.09,
+     "pct_hi": null,
+     "sd": 4.56,
+     "src": "Results: In vitro release profile and release kinetics (first point, 0.33 h)"
+    },
+    {
+     "label": "FQ",
+     "t_raw": 48,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 86.8,
+     "pct_hi": null,
+     "sd": 2.28,
+     "src": "Results: In vitro release profile and release kinetics (inferred from FQ > FH)"
+    },
+    {
+     "label": "FH",
+     "t_raw": 48,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 78.66,
+     "pct_hi": null,
+     "sd": 2.71,
+     "src": "Results: In vitro release profile and release kinetics (inferred from FQ > FH)"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "FQ",
+     "model": "Zero order",
+     "params": "R2 = 0.8621 ± 0.038",
+     "src": "Table 2"
+    },
+    {
+     "label": "FQ",
+     "model": "First order",
+     "params": "R2 = 0.8324 ± 0.021",
+     "src": "Table 2"
+    },
+    {
+     "label": "FQ",
+     "model": "Higuchi",
+     "params": "R2 = 0.9345 ± 0.027",
+     "src": "Table 2"
+    },
+    {
+     "label": "FQ",
+     "model": "Ritger–Peppas",
+     "params": "R2 = 0.9762 ± 0.035, n = 0.3112 ± 0.022",
+     "src": "Table 2"
+    },
+    {
+     "label": "FH",
+     "model": "Zero order",
+     "params": "R2 = 0.7658 ± 0.017",
+     "src": "Table 2"
+    },
+    {
+     "label": "FH",
+     "model": "First order",
+     "params": "R2 = 0.8774 ± 0.036",
+     "src": "Table 2"
+    },
+    {
+     "label": "FH",
+     "model": "Higuchi",
+     "params": "R2 = 0.8832 ± 0.021",
+     "src": "Table 2"
+    },
+    {
+     "label": "FH",
+     "model": "Ritger–Peppas",
+     "params": "R2 = 0.9869 ± 0.028, n = 0.2541 ± 0.013",
+     "src": "Table 2"
+    }
+   ]
+  }
+ ],
+ "permeation": [
+  {
+   "label": "FQ",
+   "membrane": "excised rabbit cornea (0.71 cm2, GBR buffer, 35 ± 0.5 °C)",
+   "metric": "Jss×102",
+   "value": 47.5,
+   "sd": 0.06,
+   "unit": "μg·s–1 cm-2",
+   "src": "Table 3"
+  },
+  {
+   "label": "FQ",
+   "membrane": "excised rabbit cornea (0.71 cm2, GBR buffer, 35 ± 0.5 °C)",
+   "metric": "Papp×105",
+   "value": 4.99,
+   "sd": 0.61,
+   "unit": "cm·s–1",
+   "src": "Table 3"
+  },
+  {
+   "label": "FQ",
+   "membrane": "excised rabbit cornea (0.71 cm2, GBR buffer, 35 ± 0.5 °C)",
+   "metric": "corneal hydration level (HL)",
+   "value": 78.64,
+   "sd": 0.38,
+   "unit": "%",
+   "src": "Table 3"
+  },
+  {
+   "label": "FH",
+   "membrane": "excised rabbit cornea (0.71 cm2, GBR buffer, 35 ± 0.5 °C)",
+   "metric": "Jss×102",
+   "value": 56.36,
+   "sd": 0.06,
+   "unit": "μg·s–1 cm-2",
+   "src": "Table 3"
+  },
+  {
+   "label": "FH",
+   "membrane": "excised rabbit cornea (0.71 cm2, GBR buffer, 35 ± 0.5 °C)",
+   "metric": "Papp×105",
+   "value": 5.92,
+   "sd": 0.67,
+   "unit": "cm·s–1",
+   "src": "Table 3"
+  },
+  {
+   "label": "FH",
+   "membrane": "excised rabbit cornea (0.71 cm2, GBR buffer, 35 ± 0.5 °C)",
+   "metric": "corneal hydration level (HL)",
+   "value": 77.86,
+   "sd": 0.25,
+   "unit": "%",
+   "src": "Table 3"
+  }
+ ],
+ "invivo": [
+  {
+   "label": "FQ",
+   "is_control": false,
+   "species": "rabbit (New Zealand white, male, 2.0–3.0 kg)",
+   "route": "topical ocular (lower conjunctival sac)",
+   "dose_raw": "50 mg gel (1.50 mg PN)",
+   "sampling_raw": "0.17, 0.33, 0.50, 0.75, 1, 2, 4, 6, 8, 10, 12 h",
+   "metrics": [
+    {
+     "name": "AUC0–12 h",
+     "value": 130.62,
+     "sd": 17.45,
+     "unit": "mg/L/h"
+    },
+    {
+     "name": "Cmax",
+     "value": 32.95,
+     "sd": 5.74,
+     "unit": "mg/L"
+    },
+    {
+     "name": "Tmax",
+     "value": 0.75,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 4.63,
+     "sd": 1.32,
+     "unit": "h"
+    }
+   ],
+   "note": "Aqueous humor pharmacokinetics in normal rabbits; PN detectable at 12 h",
+   "src": "Table 4; Methods: Pharmacokinetic studies in aqueous humor"
+  },
+  {
+   "label": "FH",
+   "is_control": false,
+   "species": "rabbit (New Zealand white, male, 2.0–3.0 kg)",
+   "route": "topical ocular (lower conjunctival sac)",
+   "dose_raw": "50 mg gel (1.50 mg PN)",
+   "sampling_raw": "0.17, 0.33, 0.50, 0.75, 1, 2, 4, 6, 8, 10, 12 h",
+   "metrics": [
+    {
+     "name": "AUC0–12 h",
+     "value": 182.31,
+     "sd": 23.15,
+     "unit": "mg/L/h"
+    },
+    {
+     "name": "Cmax",
+     "value": 31.99,
+     "sd": 4.6,
+     "unit": "mg/L"
+    },
+    {
+     "name": "Tmax",
+     "value": 1.0,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 5.14,
+     "sd": 1.03,
+     "unit": "h"
+    }
+   ],
+   "note": "Aqueous humor pharmacokinetics in normal rabbits; PN detectable at 12 h",
+   "src": "Table 4; Methods: Pharmacokinetic studies in aqueous humor"
+  },
+  {
+   "label": "Eye drops",
+   "is_control": true,
+   "species": "rabbit (New Zealand white, male, 2.0–3.0 kg)",
+   "route": "topical ocular (lower conjunctival sac)",
+   "dose_raw": "150 μL eye drops (1.50 mg PN)",
+   "sampling_raw": "0.17, 0.33, 0.50, 0.75, 1, 2, 4, 6, 8, 10, 12 h",
+   "metrics": [
+    {
+     "name": "AUC0–12 h",
+     "value": 30.22,
+     "sd": 6.41,
+     "unit": "mg/L/h"
+    },
+    {
+     "name": "Cmax",
+     "value": 17.73,
+     "sd": 5.4,
+     "unit": "mg/L"
+    },
+    {
+     "name": "Tmax",
+     "value": 0.33,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 3.79,
+     "sd": 0.92,
+     "unit": "h"
+    }
+   ],
+   "note": "Commercial PN eye drops; undetectable in aqueous humor at 12 h",
+   "src": "Table 4; Results: Pharmacokinetics study"
+  },
+  {
+   "label": "FH",
+   "is_control": false,
+   "species": "rabbit (New Zealand albino, male, 2.0–3.0 kg)",
+   "route": "topical ocular (lower fornix, right eye)",
+   "dose_raw": "50 mg gel (1.50 mg PN)",
+   "sampling_raw": "480 min (8 h)",
+   "metrics": [
+    {
+     "name": "Peak miotic response",
+     "value": 53.41,
+     "sd": 3.42,
+     "unit": "%"
+    },
+    {
+     "name": "Tmax",
+     "value": 30.0,
+     "sd": null,
+     "unit": "min"
+    },
+    {
+     "name": "AUC0–480 min",
+     "value": 10102.06,
+     "sd": 2076.14,
+     "unit": "not reported"
+    },
+    {
+     "name": "MRT",
+     "value": 163.82,
+     "sd": 33.59,
+     "unit": "min"
+    }
+   ],
+   "note": "Miotic pharmacodynamics in normal rabbits",
+   "src": "Table 5"
+  },
+  {
+   "label": "FQ",
+   "is_control": false,
+   "species": "rabbit (New Zealand albino, male, 2.0–3.0 kg)",
+   "route": "topical ocular (lower fornix, right eye)",
+   "dose_raw": "50 mg gel (1.50 mg PN)",
+   "sampling_raw": "480 min (8 h)",
+   "metrics": [
+    {
+     "name": "Peak miotic response",
+     "value": 53.33,
+     "sd": 6.05,
+     "unit": "%"
+    },
+    {
+     "name": "Tmax",
+     "value": 30.0,
+     "sd": null,
+     "unit": "min"
+    },
+    {
+     "name": "AUC0–480 min",
+     "value": 6465.13,
+     "sd": 1632.49,
+     "unit": "not reported"
+    },
+    {
+     "name": "MRT",
+     "value": 125.46,
+     "sd": 51.25,
+     "unit": "min"
+    }
+   ],
+   "note": "Miotic pharmacodynamics in normal rabbits",
+   "src": "Table 5"
+  },
+  {
+   "label": "Eye drops",
+   "is_control": true,
+   "species": "rabbit (New Zealand albino, male, 2.0–3.0 kg)",
+   "route": "topical ocular (lower fornix, right eye)",
+   "dose_raw": "150 μL eye drops (1.50 mg PN)",
+   "sampling_raw": "480 min (8 h)",
+   "metrics": [
+    {
+     "name": "Peak miotic response",
+     "value": 35.42,
+     "sd": 3.39,
+     "unit": "%"
+    },
+    {
+     "name": "Tmax",
+     "value": 30.0,
+     "sd": null,
+     "unit": "min"
+    },
+    {
+     "name": "AUC0–480 min",
+     "value": 3296.09,
+     "sd": 786.23,
+     "unit": "not reported"
+    },
+    {
+     "name": "MRT",
+     "value": 80.14,
+     "sd": 15.6,
+     "unit": "min"
+    }
+   ],
+   "note": "Miotic pharmacodynamics in normal rabbits",
+   "src": "Table 5"
+  },
+  {
+   "label": "FQ",
+   "is_control": false,
+   "species": "rabbit (New Zealand white, male, 2.0–3.0 kg)",
+   "route": "topical ocular (lower conjunctival sac, right eye)",
+   "dose_raw": "50 mg gel (1.50 mg PN)",
+   "sampling_raw": "12 h",
+   "metrics": [
+    {
+     "name": "Max % decrease in IOP",
+     "value": 46.64,
+     "sd": 11.79,
+     "unit": "%"
+    },
+    {
+     "name": "Tmax",
+     "value": 1.0,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "AUC0–12 h",
+     "value": 868.67,
+     "sd": 148.07,
+     "unit": "not reported"
+    },
+    {
+     "name": "MRT",
+     "value": 3.62,
+     "sd": 0.87,
+     "unit": "h"
+    }
+   ],
+   "note": "IOP reduction in normal rabbits; effect lasted over 12 h",
+   "src": "Table 6; Results: Reduction IOP effect"
+  },
+  {
+   "label": "FH",
+   "is_control": false,
+   "species": "rabbit (New Zealand white, male, 2.0–3.0 kg)",
+   "route": "topical ocular (lower conjunctival sac, right eye)",
+   "dose_raw": "50 mg gel (1.50 mg PN)",
+   "sampling_raw": "12 h",
+   "metrics": [
+    {
+     "name": "Max % decrease in IOP",
+     "value": 60.61,
+     "sd": 17.04,
+     "unit": "%"
+    },
+    {
+     "name": "Tmax",
+     "value": 1.0,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "AUC0–12 h",
+     "value": 1264.34,
+     "sd": 180.87,
+     "unit": "not reported"
+    },
+    {
+     "name": "MRT",
+     "value": 4.0,
+     "sd": 1.65,
+     "unit": "h"
+    }
+   ],
+   "note": "IOP reduction in normal rabbits; effect lasted over 12 h",
+   "src": "Table 6; Results: Reduction IOP effect"
+  },
+  {
+   "label": "Eye drops",
+   "is_control": true,
+   "species": "rabbit (New Zealand white, male, 2.0–3.0 kg)",
+   "route": "topical ocular (lower conjunctival sac, right eye)",
+   "dose_raw": "150 μL eye drops (1.50 mg PN)",
+   "sampling_raw": "12 h",
+   "metrics": [
+    {
+     "name": "Max % decrease in IOP",
+     "value": 53.81,
+     "sd": 14.96,
+     "unit": "%"
+    },
+    {
+     "name": "Tmax",
+     "value": 1.0,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "AUC0–12 h",
+     "value": 159.45,
+     "sd": 39.5,
+     "unit": "not reported"
+    },
+    {
+     "name": "MRT",
+     "value": 2.54,
+     "sd": 0.31,
+     "unit": "h"
+    }
+   ],
+   "note": "IOP reduction in normal rabbits; effect lasted 4 h",
+   "src": "Table 6; Results: Reduction IOP effect"
+  },
+  {
+   "label": "FQ",
+   "is_control": false,
+   "species": "rabbit (New Zealand white, glaucomatous model, 2.0–3.0 kg)",
+   "route": "topical ocular",
+   "dose_raw": "50 mg gel (1.50 mg PN)",
+   "sampling_raw": "14 days",
+   "metrics": [
+    {
+     "name": "pupil contraction (day 1)",
+     "value": 30.56,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "IOP decrease (day 1)",
+     "value": 57.35,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "IOP decrease (day 14)",
+     "value": 19.73,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Dexamethasone/carbomer-induced glaucoma model",
+   "src": "Results: Antiglaucoma efficacy"
+  },
+  {
+   "label": "FH",
+   "is_control": false,
+   "species": "rabbit (New Zealand white, glaucomatous model, 2.0–3.0 kg)",
+   "route": "topical ocular",
+   "dose_raw": "50 mg gel (1.50 mg PN)",
+   "sampling_raw": "14 days",
+   "metrics": [
+    {
+     "name": "pupil contraction (day 1)",
+     "value": 45.45,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "IOP decrease (day 1)",
+     "value": 51.38,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "IOP decrease (day 14)",
+     "value": 27.53,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Dexamethasone/carbomer-induced glaucoma model",
+   "src": "Results: Antiglaucoma efficacy"
+  },
+  {
+   "label": "Eye drops",
+   "is_control": true,
+   "species": "rabbit (New Zealand white, glaucomatous model, 2.0–3.0 kg)",
+   "route": "topical ocular",
+   "dose_raw": "150 μL eye drops (1.50 mg PN)",
+   "sampling_raw": "14 days",
+   "metrics": [
+    {
+     "name": "pupil contraction (day 1)",
+     "value": 36.11,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "IOP decrease (day 1)",
+     "value": 58.1,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "IOP decrease (day 14)",
+     "value": 11.51,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Dexamethasone/carbomer-induced glaucoma model",
+   "src": "Results: Antiglaucoma efficacy"
+  },
+  {
+   "label": "FQ_SF",
+   "is_control": false,
+   "species": "rabbit (New Zealand albino, male, 2.0–3.0 kg)",
+   "route": "topical ocular (lower fornix)",
+   "dose_raw": "50 mg gel (0.50 mg sodium fluorescein)",
+   "sampling_raw": "> 3 h",
+   "metrics": [
+    {
+     "name": "preocular retention time",
+     "value": "> 3",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Strong fluorescence signal retained in lower conjunctival sac",
+   "src": "Results: In vivo preocular retention; Fig 3"
+  },
+  {
+   "label": "FH_SF",
+   "is_control": false,
+   "species": "rabbit (New Zealand albino, male, 2.0–3.0 kg)",
+   "route": "topical ocular (lower fornix)",
+   "dose_raw": "50 mg gel (0.50 mg sodium fluorescein)",
+   "sampling_raw": "> 3 h",
+   "metrics": [
+    {
+     "name": "preocular retention time",
+     "value": "> 3",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Strong fluorescence signal retained in lower conjunctival sac",
+   "src": "Results: In vivo preocular retention; Fig 3"
+  },
+  {
+   "label": "Sodium fluorescein solution",
+   "is_control": true,
+   "species": "rabbit (New Zealand albino, male, 2.0–3.0 kg)",
+   "route": "topical ocular (lower fornix)",
+   "dose_raw": "50 μL solution (0.50 mg sodium fluorescein)",
+   "sampling_raw": "> 3 h",
+   "metrics": [
+    {
+     "name": "preocular retention time",
+     "value": "≈ 10",
+     "sd": null,
+     "unit": "min"
+    }
+   ],
+   "note": "Rapidly cleared after 10 min of administration",
+   "src": "Results: In vivo preocular retention; Fig 3"
+  }
+ ],
+ "digitize": [
+  "Fig 1C–D: SAXS profiles of 2 formulations (FQ, FH) at 25 ± 0.5 °C",
+  "Fig 2A–D: flow viscosity, strain sweep, frequency sweep (G', G''), and complex viscosity curves of FQ and FH",
+  "Fig 2E: cumulative PN release curves and release flux inset of 3 groups (FQ, FH, eye drops) over 48 h",
+  "Fig 2F: ex vivo transcorneal permeation curves of 3 groups (FQ, FH, eye drops) over 450 min",
+  "Fig 5: aqueous humor PN concentration-time profiles of 3 groups (FQ, FH, eye drops) over 12 h",
+  "Fig 6B–C: miotic response over 8 h and IOP decrease over 12 h in normal rabbits (4 groups)",
+  "Fig 6D–E: pupil diameter and IOP profiles over 14 days in glaucomatous rabbits (4 groups)"
+ ],
+ "flags": [
+  "PN loading stated as 3 wt% of PYT/water vehicle in preparation, and as 1.50 mg PN per 50 mg gel (3.0 wt% total) later",
+  "TAG is only described as triglyceride containing medium-chain fatty acids (>99.0% purity); exact chemical identity not specified",
+  "Table 1 water-channel radii Rw (83.76 Å, 79.16 Å) exceed lattice parameters a (59.69 Å, 48.73 Å); printed Rw and H2 formulas appear erroneous",
+  "Dialysis membrane MWCO reported as 10–12 kDa (recorded as 12 in mwco_kda)",
+  "At 48 h, LC gels released 78.66 ± 2.71% to 86.80 ± 2.28%; assigned 86.80% to FQ and 78.66% to FH since FQ > FH",
+  "Text states Higuchi had highest R2 (0.9762–0.9869), whereas in Table 2 those R2 values belong to Ritger–Peppas",
+  "Eye drops control release: 69.59 ± 1.00% at 0.33 h and 96.87 ± 2.41% within 3.5 h",
+  "Eye drops control permeation (Table 3): Jss×102 = 9.06 ± 0.02 μg·s–1 cm-2, Papp×105 = 0.95 ± 0.07 cm·s–1, HL% = 76.71 ± 0.52",
+  "Table 4 prints AUC0–12 h unit as mg/L/h; Conclusions states PN maintained 24 h in aqueous humor vs 12 h in text/Fig 5",
+  "Fig 6 caption swaps D (IOP) and E (pupil diameter) relative to Results text (6D miotic effect, 6E IOP)",
+  "Labels FQ_SF and FH_SF were inferred for 1 wt% sodium fluorescein-loaded Q2 and H2 gels in preocular retention test"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

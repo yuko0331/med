@@ -1,0 +1,417 @@
+{
+ "pmid": "35510993",
+ "pmcid": "PMC9070699",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "bulk_gel",
+  "reason": "Bulk monoolein/water and buffer LCP studied as serial crystallography injection medium, not a drug delivery formulation"
+ },
+ "system": "Monoolein (MO) with water, bR buffer (NaH2PO4, n-octyl-beta-glucoside), and crystallization buffer (citrate buffer, PEG 2000)",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "ratio MO:solvent (reported as w/v in Section 2.1 and w/w in Section 2.5 and captions)",
+ "formulations": [
+  {
+   "label": "MO60_W40",
+   "comp": {
+    "MO": 60,
+    "water": 40
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Table 1 samples A1-A3, V1, C1-C4, plus four optical polarization samples",
+   "src": "Section 2.1, Section 2.5, Table 1"
+  },
+  {
+   "label": "MO85_W15",
+   "comp": {
+    "MO": 85,
+    "water": 15
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Table 1 sample V2",
+   "src": "Section 2.1, Table 1"
+  },
+  {
+   "label": "MO60_bR40",
+   "comp": {
+    "MO": 60,
+    "bR buffer": 40
+   },
+   "extra": {
+    "NaH2PO4": "25 mM in bR buffer (pH 5.5)",
+    "n-octyl-beta-glucoside": "1.2% (w) in bR buffer"
+   },
+   "drug_loaded": false,
+   "note": "Table 1 samples A4 and V3",
+   "src": "Section 2.1, Table 1"
+  },
+  {
+   "label": "MO60_bR40_cryst50",
+   "comp": {
+    "MO": 60,
+    "bR buffer": 40
+   },
+   "extra": {
+    "crystallization buffer": "50% (v/v) mixed 50:50 with 60:40 MO/bR buffer",
+    "NaH2PO4": "25 mM in bR buffer (pH 5.5)",
+    "n-octyl-beta-glucoside": "1.2% (w) in bR buffer",
+    "citrate buffer": "100 mM in crystallization buffer (pH 6.3)",
+    "PEG 2000": "24% (w) in crystallization buffer"
+   },
+   "drug_loaded": false,
+   "note": "Table 1 sample A5; 60:40 MO/bR buffer mixed 50:50 (v/v) with crystallization buffer",
+   "src": "Section 1, Section 2.1, Table 1"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MO60_W40",
+   "state": "sample A1: HVI stream in air, N2 sheath gas, 50 µm nozzle (coexisting Pn3m+Lc)",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 103,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 2.3, Section 3.1.1"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "sample A1: HVI stream in air, N2 sheath gas, 50 µm nozzle (coexisting Pn3m+Lc)",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Lc",
+   "spacing_value": 49,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1, Section 2.6, Section 3.1.2"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "sample A2: HVI stream in air, N2 sheath gas, 75 µm nozzle (coexisting Ia3d+Lc)",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 136,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 2.3, Section 3.1.1"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "sample A2: HVI stream in air, N2 sheath gas, 75 µm nozzle (coexisting Ia3d+Lc)",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Lc",
+   "spacing_value": 49,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1, Section 2.6, Section 3.1.2"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "sample A3: HVI stream in air, N2 sheath gas, 75 µm nozzle, transient near start of run",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 91,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 3.1.1"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "sample A3: HVI stream in air, N2 sheath gas, 75 µm nozzle, occasional phase (not concurrent with Ia3d)",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 99,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 3.1.1"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "sample A3: HVI stream in air, N2 sheath gas, 75 µm nozzle, dominant phase (not concurrent with Pn3m)",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 156,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 3.1.1"
+  },
+  {
+   "label": "MO60_bR40",
+   "state": "sample A4: HVI stream in air, N2 sheath gas, 75 µm nozzle (coexisting Ia3d+Lc)",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 149,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 3.1.3"
+  },
+  {
+   "label": "MO60_bR40",
+   "state": "sample A4: HVI stream in air, N2 sheath gas, 75 µm nozzle (coexisting Ia3d+Lc)",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Lc",
+   "spacing_value": 49,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1, Section 3.1.3, Section 3.2.1"
+  },
+  {
+   "label": "MO60_bR40_cryst50",
+   "state": "sample A5: HVI stream in air, N2 sheath gas, 75 µm nozzle, alternating phase (not concurrent with Ia3d)",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 91,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 3.1.3"
+  },
+  {
+   "label": "MO60_bR40_cryst50",
+   "state": "sample A5: HVI stream in air, N2 sheath gas, 75 µm nozzle, alternating phase (not concurrent with Pn3m)",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 147,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 3.1.3"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "sample V1: HVI stream in vacuum, He sheath gas, 75 µm nozzle (coexisting Pn3m+Ia3d+Lalpha)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 87.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 2.4, Section 3.3"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "sample V1: HVI stream in vacuum, He sheath gas, 75 µm nozzle (coexisting Pn3m+Ia3d+Lalpha)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 139.2,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 2.4"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "sample V1: HVI stream in vacuum, He sheath gas, 75 µm nozzle (coexisting Pn3m+Ia3d+Lalpha)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 44.9,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1, Section 3.2.1, Fig 4 caption"
+  },
+  {
+   "label": "MO85_W15",
+   "state": "sample V2: HVI stream in vacuum, He sheath gas, 75 µm nozzle (coexisting Lalpha+Lc)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 37.5,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1, Section 3.2.2, Fig 4 caption"
+  },
+  {
+   "label": "MO85_W15",
+   "state": "sample V2: HVI stream in vacuum, He sheath gas, 75 µm nozzle (coexisting Lalpha+Lc)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lc",
+   "spacing_value": 49.3,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1, Section 3.2.2, Fig 4 caption"
+  },
+  {
+   "label": "MO60_bR40",
+   "state": "sample V3: HVI stream in vacuum, He sheath gas, 50 µm nozzle (coexisting Pn3m+Ia3d+Lalpha)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 95.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 2.4, Section 3.3"
+  },
+  {
+   "label": "MO60_bR40",
+   "state": "sample V3: HVI stream in vacuum, He sheath gas, 50 µm nozzle (coexisting Pn3m+Ia3d+Lalpha)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 150.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 2.4, Section 3.3"
+  },
+  {
+   "label": "MO60_bR40",
+   "state": "sample V3: HVI stream in vacuum, He sheath gas, 50 µm nozzle (coexisting Pn3m+Ia3d+Lalpha)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 45.2,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1, Section 3.2.1, Fig 4 caption"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "sample C1: static control in sealed 96-well plate, 10 min post-extrusion (no HVI)",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 144.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 2.1, Section 2.3"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "sample C2: static control in sealed 96-well plate, 10 min post-extrusion (no HVI)",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 120.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 2.1, Section 2.3"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "sample C3: aged 6 days in syringe, static in 96-well plate, 10 min post-extrusion (coexisting Pn3m+Ia3d)",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 99.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 2.1, Section 2.3"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "sample C3: aged 6 days in syringe, static in 96-well plate, 10 min post-extrusion (coexisting Pn3m+Ia3d)",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 155.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 2.1, Section 2.3"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "sample C4: over-mixed (~50 pushes), static in 96-well plate, 10 min post-extrusion (no HVI)",
+   "temp_raw": "26°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 106.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 2.1, Section 2.3"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "HVI stream in air, 75 µm nozzle, HPLC flow 2 µl min-1, sheath gas off (0 psi)",
+   "temp_raw": "22°C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.5, Section 3.5, Fig 6a, Fig 7"
+  },
+  {
+   "label": "MO60_W40",
+   "state": "HVI stream in air, 75 µm nozzle, HPLC flow 2 µl min-1, sheath gas on (20-30 psi)",
+   "temp_raw": "22°C",
+   "with_drug": false,
+   "phase": "isotropic+lamellar (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.5, Section 3.5, Fig 6b, Fig 7"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Binary temperature-composition phase diagram of monoolein/water (reprinted from Briggs et al., 1996; 0-100 °C; lamellar, Ia3d, Pn3m, H2)",
+   "src": "Fig 1 caption, Section 1, Section 3.1.2"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 1: binary temperature-composition phase diagram of monoolein/water (reprinted from Briggs et al., 1996)",
+  "Fig 2: reservoir pressure and time-resolved radial SAXS profiles in air for samples A3 and A5",
+  "Fig 3: average and time-resolved radial SAXS profiles in air for samples A1 and A2",
+  "Fig 4: average and time-resolved radial SAXS profiles in vacuum for samples V1, V2, and V3",
+  "Fig 5: reservoir pressure and HPLC flow rate time-series plots (6 panels) for samples A1-A5",
+  "Fig 7: transmitted polarized light intensity and gas backing pressure (0-30 psi) versus time for MO60_W40"
+ ],
+ "flags": [
+  "Not a drug delivery study: bulk MO/water and MO/buffer LCP tested as serial crystallography carrier media in high-viscosity injectors",
+  "Composition ratio basis is inconsistent: weighed in syringes (Section 2.1), written w/v (Section 2.1, Fig 6) and w/w (Section 2.5, Figs 2, 3, 7)",
+  "Label mapping: Table 1 run IDs mapped to four compositions (MO60_W40: A1-A3, V1, C1-C4; MO85_W15: V2; MO60_bR40: A4, V3; MO60_bR40_cryst50: A5)",
+  "Coexisting phases in Table 1 (A1, A2, A4, V1-V3, C3) recorded as separate phase entries per constituent spacing",
+  "Sample V1 Ia3d lattice parameter is 139.2 Å in Table 1 versus 138 Å in Section 3.3 text (Pn3m: 87.1 Å vs 87 Å)",
+  "Fig 4 caption mislabels sample V3 as 60:40 MO/water; Table 1 and Section 2.1 identify V3 as 60:40 MO/bR buffer",
+  "Lc vs Lalpha distinguished by 49 Å sharp vs 36-45 Å broad SAXS primary peak without WAXS confirmation (Section 2.6, Section 3.1.2)",
+  "HVI reservoir pressure varied from ~200 to 4000 psi across runs (typical ~2000 psi) with no correlation to phase transitions"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1+prompt_v1_phase_addendum.md"
+}

@@ -1,0 +1,653 @@
+{
+ "pmid": "34103913",
+ "pmcid": "PMC8178703",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable phytantriol precursors formed bulk gels after hydration and were investigated as sustained-release embolic agents."
+ },
+ "system": "Phytantriol (PYT), ethanol and water precursors containing sinomenine (SN), 5-fluorouracil (5-FU), or both",
+ "route": {
+  "intended": "hepatic arterial administration for transarterial chemoembolization",
+  "in_vivo": "dorsal subcutaneous injection in rats"
+ },
+ "drugs": [
+  {
+   "name": "sinomenine",
+   "salt_form": null,
+   "loading_raw": "0.5%",
+   "src": "Results, In vitro Drug Release"
+  },
+  {
+   "name": "5-fluorouracil",
+   "salt_form": null,
+   "loading_raw": "0.25%",
+   "src": "Results, In vitro Drug Release"
+  }
+ ],
+ "comp_unit": "PYT:ethanol:water ratio (w/w)",
+ "formulations": [
+  {
+   "label": "P1",
+   "comp": {
+    "PYT": 64,
+    "ethanol": 16,
+    "water": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Methods, Preparation of Precursor Formulations"
+  },
+  {
+   "label": "P2",
+   "comp": {
+    "PYT": 48,
+    "ethanol": 32,
+    "water": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Methods, Preparation of Precursor Formulations"
+  },
+  {
+   "label": "P3",
+   "comp": {
+    "PYT": 16,
+    "ethanol": 64,
+    "water": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Methods, Preparation of Precursor Formulations"
+  },
+  {
+   "label": "SN-Loaded P1",
+   "comp": {
+    "PYT": 64,
+    "ethanol": 16,
+    "water": 20
+   },
+   "extra": {
+    "SN": "0.5%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Methods, Preparation of Precursor Formulations; Results, In vitro Drug Release; Table 4"
+  },
+  {
+   "label": "SN-Loaded P2",
+   "comp": {
+    "PYT": 48,
+    "ethanol": 32,
+    "water": 20
+   },
+   "extra": {
+    "SN": "0.5%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Methods, Preparation of Precursor Formulations; Results, In vitro Drug Release; Table 4"
+  },
+  {
+   "label": "SN-Loaded P3",
+   "comp": {
+    "PYT": 16,
+    "ethanol": 64,
+    "water": 20
+   },
+   "extra": {
+    "SN": "0.5%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Methods, Preparation of Precursor Formulations; Results, In vitro Drug Release; Table 4"
+  },
+  {
+   "label": "5-FU-Loaded P1",
+   "comp": {
+    "PYT": 64,
+    "ethanol": 16,
+    "water": 20
+   },
+   "extra": {
+    "5-FU": "0.25%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Methods, Preparation of Precursor Formulations; Results, In vitro Drug Release; Table 4"
+  },
+  {
+   "label": "5-FU-Loaded P2",
+   "comp": {
+    "PYT": 48,
+    "ethanol": 32,
+    "water": 20
+   },
+   "extra": {
+    "5-FU": "0.25%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Methods, Preparation of Precursor Formulations; Results, In vitro Drug Release; Table 4"
+  },
+  {
+   "label": "5-FU-Loaded P3",
+   "comp": {
+    "PYT": 16,
+    "ethanol": 64,
+    "water": 20
+   },
+   "extra": {
+    "5-FU": "0.25%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Methods, Preparation of Precursor Formulations; Results, In vitro Drug Release; Table 4"
+  },
+  {
+   "label": "SN+5-FU-Loaded P1",
+   "comp": {
+    "PYT": 64,
+    "ethanol": 16,
+    "water": 20
+   },
+   "extra": {
+    "SN": "0.5%",
+    "5-FU": "0.25%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Methods, Preparation of Precursor Formulations; Results, In vitro Drug Release; Table 4"
+  },
+  {
+   "label": "SN+5-FU-Loaded P2",
+   "comp": {
+    "PYT": 48,
+    "ethanol": 32,
+    "water": 20
+   },
+   "extra": {
+    "SN": "0.5%",
+    "5-FU": "0.25%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Methods, Preparation of Precursor Formulations; Results, In vitro Drug Release; Table 4"
+  },
+  {
+   "label": "SN+5-FU-Loaded P3",
+   "comp": {
+    "PYT": 16,
+    "ethanol": 64,
+    "water": 20
+   },
+   "extra": {
+    "SN": "0.5%",
+    "5-FU": "0.25%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Methods, Preparation of Precursor Formulations; Results, In vitro Drug Release; Table 4"
+  }
+ ],
+ "phase": [
+  {
+   "label": "P1",
+   "state": "precursor before excess water addition",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Precursor Formulations"
+  },
+  {
+   "label": "P2",
+   "state": "precursor before excess water addition",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Precursor Formulations"
+  },
+  {
+   "label": "P3",
+   "state": "precursor before excess water addition",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Precursor Formulations"
+  },
+  {
+   "label": "P1",
+   "state": "gel after excess water addition at 37°C and centrifugation at 8000 rpm for 10 min",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Precursor Formulations"
+  },
+  {
+   "label": "P2",
+   "state": "gel after excess water addition at 37°C and centrifugation at 8000 rpm for 10 min",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Precursor Formulations"
+  },
+  {
+   "label": "P3",
+   "state": "gel after excess water addition at 37°C and centrifugation at 8000 rpm for 10 min",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Precursor Formulations"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "SN cumulative release",
+   "labels": [
+    "SN-Loaded P1",
+    "SN-Loaded P2",
+    "SN-Loaded P3",
+    "SN+5-FU-Loaded P1",
+    "SN+5-FU-Loaded P2",
+    "SN+5-FU-Loaded P3"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "approximately 0.5 g of precursor injection",
+   "medium": "physiological saline (PS)",
+   "medium_ph": null,
+   "volume_ml": null,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "All medium was removed and replaced with an equal amount of fresh isothermal medium.",
+   "duration_raw": "48 h",
+   "sampling_raw": "predetermined intervals",
+   "figure": "Fig 7A",
+   "src": "Methods and Results, In vitro Drug Release; Fig 7A; Table 4",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "SN-Loaded P1",
+     "model": "Higuchi",
+     "params": "r = 0.9507, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN-Loaded P1",
+     "model": "first-order",
+     "params": "r = 0.9438, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN-Loaded P1",
+     "model": "zero-order",
+     "params": "r = 0.8887, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN-Loaded P2",
+     "model": "Higuchi",
+     "params": "r = 0.8772, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN-Loaded P2",
+     "model": "first-order",
+     "params": "r = 0.9228, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN-Loaded P2",
+     "model": "zero-order",
+     "params": "r = 0.7925, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN-Loaded P3",
+     "model": "Higuchi",
+     "params": "r = 0.8626, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN-Loaded P3",
+     "model": "first-order",
+     "params": "r = 0.9243, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN-Loaded P3",
+     "model": "zero-order",
+     "params": "r = 0.7704, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN+5-FU-Loaded P1",
+     "model": "Higuchi",
+     "params": "r = 0.9886, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN+5-FU-Loaded P1",
+     "model": "first-order",
+     "params": "r = 0.9856, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN+5-FU-Loaded P1",
+     "model": "zero-order",
+     "params": "r = 0.9498, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN+5-FU-Loaded P2",
+     "model": "Higuchi",
+     "params": "r = 0.9491, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN+5-FU-Loaded P2",
+     "model": "first-order",
+     "params": "r = 0.9528, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN+5-FU-Loaded P2",
+     "model": "zero-order",
+     "params": "r = 0.8843, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN+5-FU-Loaded P3",
+     "model": "Higuchi",
+     "params": "r = 0.9432, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN+5-FU-Loaded P3",
+     "model": "first-order",
+     "params": "r = 0.9618, first 12 h",
+     "src": "Table 4, SN"
+    },
+    {
+     "label": "SN+5-FU-Loaded P3",
+     "model": "zero-order",
+     "params": "r = 0.8736, first 12 h",
+     "src": "Table 4, SN"
+    }
+   ]
+  },
+  {
+   "test": "5-FU cumulative release",
+   "labels": [
+    "5-FU-Loaded P1",
+    "5-FU-Loaded P2",
+    "5-FU-Loaded P3",
+    "SN+5-FU-Loaded P1",
+    "SN+5-FU-Loaded P2",
+    "SN+5-FU-Loaded P3"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "approximately 0.5 g of precursor injection",
+   "medium": "physiological saline (PS)",
+   "medium_ph": null,
+   "volume_ml": null,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "All medium was removed and replaced with an equal amount of fresh isothermal medium.",
+   "duration_raw": "48 h",
+   "sampling_raw": "predetermined intervals",
+   "figure": "Fig 7B",
+   "src": "Methods and Results, In vitro Drug Release; Fig 7B; Table 4",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "5-FU-Loaded P1",
+     "model": "Higuchi",
+     "params": "r = 0.8926, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "5-FU-Loaded P1",
+     "model": "first-order",
+     "params": "r = 0.8917, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "5-FU-Loaded P1",
+     "model": "zero-order",
+     "params": "r = 0.8106, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "5-FU-Loaded P2",
+     "model": "Higuchi",
+     "params": "r = 0.8667, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "5-FU-Loaded P2",
+     "model": "first-order",
+     "params": "r = 0.8728, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "5-FU-Loaded P2",
+     "model": "zero-order",
+     "params": "r = 0.7776, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "5-FU-Loaded P3",
+     "model": "Higuchi",
+     "params": "r = 0.8078, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "5-FU-Loaded P3",
+     "model": "first-order",
+     "params": "r = 0.8105, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "5-FU-Loaded P3",
+     "model": "zero-order",
+     "params": "r = 0.7088, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "SN+5-FU-Loaded P1",
+     "model": "Higuchi",
+     "params": "r = 0.9241, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "SN+5-FU-Loaded P1",
+     "model": "first-order",
+     "params": "r = 0.9276, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "SN+5-FU-Loaded P1",
+     "model": "zero-order",
+     "params": "r = 0.8485, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "SN+5-FU-Loaded P2",
+     "model": "Higuchi",
+     "params": "r = 0.8627, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "SN+5-FU-Loaded P2",
+     "model": "first-order",
+     "params": "r = 0.8714, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "SN+5-FU-Loaded P2",
+     "model": "zero-order",
+     "params": "r = 0.7723, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "SN+5-FU-Loaded P3",
+     "model": "Higuchi",
+     "params": "r = 0.8279, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "SN+5-FU-Loaded P3",
+     "model": "first-order",
+     "params": "r = 0.8736, first 12 h",
+     "src": "Table 4, 5-FU"
+    },
+    {
+     "label": "SN+5-FU-Loaded P3",
+     "model": "zero-order",
+     "params": "r = 0.7332, first 12 h",
+     "src": "Table 4, 5-FU"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "P1",
+   "is_control": false,
+   "species": "Sprague-Dawley rat, male, 200 ± 20 g",
+   "route": "dorsal subcutaneous",
+   "dose_raw": "500 μL",
+   "sampling_raw": "5 min, 15 min; 1 day, 10 day, 20 day, 30 day, 40 day",
+   "metrics": [
+    {
+     "name": "Skin lesion scores in day order",
+     "value": "++, +, +, +, +",
+     "sd": null,
+     "unit": "ordinal grade",
+     "src": "Table 2"
+    },
+    {
+     "name": "HE inflammation scores in day order",
+     "value": "++, +, +, +, +",
+     "sd": null,
+     "unit": "ordinal grade",
+     "src": "Table 2"
+    }
+   ],
+   "note": "A circular bulge formed immediately. A spherical gel was observed at 15 min.",
+   "src": "Methods and Results, In vivo Injectability and Histocompatibility; Fig 3; Table 2"
+  },
+  {
+   "label": "P2",
+   "is_control": false,
+   "species": "Sprague-Dawley rat, male, 200 ± 20 g",
+   "route": "dorsal subcutaneous",
+   "dose_raw": "500 μL",
+   "sampling_raw": "5 min, 15 min; 1 day, 10 day, 20 day, 30 day, 40 day",
+   "metrics": [
+    {
+     "name": "Skin lesion scores in day order",
+     "value": "+++, ++++, ++++, ++, +",
+     "sd": null,
+     "unit": "ordinal grade",
+     "src": "Table 2"
+    },
+    {
+     "name": "HE inflammation scores in day order",
+     "value": "++, ++++, ++++, ++, +",
+     "sd": null,
+     "unit": "ordinal grade",
+     "src": "Table 2"
+    }
+   ],
+   "note": "The precursor dispersed into flakes. A plate-like gel was observed at 15 min.",
+   "src": "Methods and Results, In vivo Injectability and Histocompatibility; Fig 3; Table 2"
+  },
+  {
+   "label": "P3",
+   "is_control": false,
+   "species": "Sprague-Dawley rat, male, 200 ± 20 g",
+   "route": "dorsal subcutaneous",
+   "dose_raw": "500 μL",
+   "sampling_raw": "5 min, 15 min; 1 day, 10 day, 20 day, 30 day, 40 day",
+   "metrics": [
+    {
+     "name": "Skin lesion scores in day order",
+     "value": "+++, ++++, ++++, +++, ++",
+     "sd": null,
+     "unit": "ordinal grade",
+     "src": "Table 2"
+    },
+    {
+     "name": "HE inflammation scores in day order",
+     "value": "++, ++++, ++++, +++, ++",
+     "sd": null,
+     "unit": "ordinal grade",
+     "src": "Table 2"
+    }
+   ],
+   "note": "The precursor dispersed into flakes. A plate-like gel spread across a wider area than P2 at 15 min.",
+   "src": "Methods and Results, In vivo Injectability and Histocompatibility; Fig 3; Table 2"
+  },
+  {
+   "label": "PS",
+   "is_control": true,
+   "species": "Sprague-Dawley rat, male, 200 ± 20 g",
+   "route": "dorsal subcutaneous",
+   "dose_raw": "500 μL",
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "The physiological saline injection formed a bulge that quickly dispersed.",
+   "src": "Methods and Results, In vivo Injectability and Histocompatibility"
+  }
+ ],
+ "digitize": [
+  "Fig 7A: SN release over 48 h. Table 4 identifies six formulation curves. Methods describe a free-SN control; verify its inclusion visually.",
+  "Fig 7B: 5-FU release over 48 h. Table 4 identifies six formulation curves. Methods describe a free-5-FU control; verify its inclusion visually."
+ ],
+ "flags": [
+  "Results, In vitro Drug Release: both drugs showed >30% release at 0.5 h and approximately 90% within 48 h. Individual formulations were unspecified.",
+  "Abstract: all three preparations showed >80% cumulative release within 48 h. Single-loaded and double-loaded groups were not distinguished.",
+  "Results, In vitro Drug Release: release was close to 100% within 4 h. The text leaves attribution to free drugs or formulations unclear.",
+  "Methods, In vitro Drug Release: membrane cutoff was reported as MWCO 1000 without a unit. Shaker temperature was 37°C ± 0.5°C.",
+  "Results, Precursor Formulations: the authors interpreted dark hydrated gels as cubic. SAXS confirmation, microscopy temperature, and drug-loading status were unreported.",
+  "Discussion: Newtonian behavior and gel elasticity were attributed to previous rheological experiments. Fig 3B shows gels at 15 min without measuring gelation time.",
+  "Methods, Preparation of Precursor Formulations and In vitro Anticancer Activity: vehicle ratios specify w/w. The denominator for drug loading percentages was unspecified."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

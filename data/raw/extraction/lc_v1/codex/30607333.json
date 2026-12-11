@@ -1,0 +1,176 @@
+{
+ "pmid": "30607333",
+ "pmcid": "PMC6311634",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "dispersion",
+  "reason": "Release was measured from dispersed lamellar nanoparticles prepared by hydrating a dried IPP–SPC complex."
+ },
+ "system": "Isoleucine-Proline-Proline complexed with soy phosphatidylcholine and hydrated to form lamellar pharmacosomal nanoparticles",
+ "route": {
+  "intended": "oral",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "Isoleucine-Proline-Proline (IPP)",
+   "salt_form": null,
+   "loading_raw": "IPP was reacted with an equimolar concentration of SPC",
+   "src": "Materials and Methods, Preparation of liquid crystalline structures"
+  }
+ ],
+ "comp_unit": null,
+ "formulations": [
+  {
+   "label": "LLCPNPs",
+   "comp": {},
+   "extra": {
+    "SPC": "equimolar with IPP during complex formation",
+    "IPP": "complexed with SPC",
+    "water": "hydration at neutral pH, amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "Ethanol was the reaction medium and was removed before hydration.",
+   "src": "Materials and Methods, Preparation of liquid crystalline structures"
+  },
+  {
+   "label": "ENPs",
+   "comp": {},
+   "extra": {
+    "SPC": "amount unreported",
+    "water": "prepared by the same hydration procedure as LLCPNPs"
+   },
+   "drug_loaded": false,
+   "note": "Empty nanoparticles prepared without IPP.",
+   "src": "Materials and Methods, Preparation of liquid crystalline structures"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LLCPNPs",
+   "state": "fully hydrated precursor",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, birefringent Maltese cross pattern",
+   "src": "Materials and Methods, PLM; Results and Discussion, PLM evaluation; Fig 4a"
+  },
+  {
+   "label": "LLCPNPs",
+   "state": "nanoparticles, hydration level unspecified for SAXS",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS, broad reflection at q of 0.131 Å-1",
+   "src": "Materials and Methods, SAXS; Results and Discussion, SAXS assessments; Fig 4b"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "IPP release by dynamic dialysis",
+   "labels": [
+    "LLCPNPs"
+   ],
+   "is_control": false,
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "LLCPNPs dispersion (2 ml, 3 mg/ml)",
+   "medium": "phosphate buffer solution",
+   "medium_ph": 7.4,
+   "volume_ml": 200,
+   "temp_c": 37,
+   "agitation": "continuously stirred at 100 rpm",
+   "replacement": "2 ml withdrawn and replaced with an equal volume of fresh medium",
+   "duration_raw": null,
+   "sampling_raw": "at predetermined time intervals",
+   "figure": "Fig 6",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "LLCPNPs",
+     "model": "Zero order",
+     "params": "Q=7.7445+1.3382t, R²=0.7983",
+     "src": "Table 1"
+    },
+    {
+     "label": "LLCPNPs",
+     "model": "First order",
+     "params": "ln100-Q=4.5257-0.0166t, R²=0.8382",
+     "src": "Table 1"
+    },
+    {
+     "label": "LLCPNPs",
+     "model": "Higuchi",
+     "params": "Q = - 0.0095+ 7.5148t1/2, R²=0.9666",
+     "src": "Table 1"
+    },
+    {
+     "label": "LLCPNPs",
+     "model": "Hixon-Crowell",
+     "params": "Q1/3=4.5127-0.0238t, R²=0.8252",
+     "src": "Table 1"
+    },
+    {
+     "label": "LLCPNPs",
+     "model": "Weibull",
+     "params": "log(-ln1-Q)=0.4891+0.0084logt, R²=0.9787",
+     "src": "Table 1"
+    },
+    {
+     "label": "LLCPNPs",
+     "model": "Rittger-Peppas",
+     "params": "lnQ = 0.7751+ 0.6109lnt, R²=0.9586, n=0.6109, anomalous (non-Fickian) release",
+     "src": "Table 1 and Results and Discussion, Release kinetics"
+    }
+   ],
+   "src": "Materials and Methods, Release studies; Fig 6; Table 1"
+  },
+  {
+   "test": "Free IPP comparator in the same release medium",
+   "labels": [
+    "free IPP"
+   ],
+   "is_control": true,
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "free IPP",
+   "medium": "phosphate buffer solution",
+   "medium_ph": 7.4,
+   "volume_ml": 200,
+   "temp_c": 37,
+   "agitation": "continuously stirred at 100 rpm",
+   "replacement": "2 ml withdrawn and replaced with an equal volume of fresh medium",
+   "duration_raw": null,
+   "sampling_raw": "at predetermined time intervals",
+   "figure": "Fig 6",
+   "points": [],
+   "kinetics": [],
+   "src": "Materials and Methods, Release studies; Results and Discussion, In-vitro release studies; Fig 6"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 6: two IPP release curves, LLCPNPs and free IPP, mean±SD (n=3). Time span unreported in text and caption."
+ ],
+ "flags": [
+  "Abstract: 93.72% is incorporation efficiency. Absolute drug loading was unreported.",
+  "Release studies: 3 mg/ml describes the dispersion. The authors do not specify whether the concentration refers to IPP or total particles.",
+  "Release studies: incubation temperature was 37±0.5 °C. The free IPP comparator shares the release medium, with other protocol details inferred from the common assay.",
+  "In-vitro release studies: free IPP had a shorter t50 than LLCPNPs. Neither t50 was quantified.",
+  "Abstract highlights Higuchi kinetics. Results and Discussion identifies Weibull as the best fit, consistent with Table 1.",
+  "Table 1: equations retain the supplied notation. The time unit for fitted coefficients was unreported."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

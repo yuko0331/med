@@ -1,0 +1,1404 @@
+{
+ "study_id": "7XL4KIIS",
+ "formulations": [
+  {
+   "label": "OG_blank_boundary",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 70.1,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.9,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Equilibrated HII bulk mesophase of oleyl glycerate (OG) at 37 °C after centrifugation and removal of excess water; water content 29.9 ± 1.1% (w/w) by Karl Fischer coulometry (Section 3.2, Fig. 2), remainder OG (70.1 wt%)."
+  },
+  {
+   "label": "PG_blank_boundary",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 61.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 39.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Equilibrated HII bulk mesophase of phytanyl glycerate (PG, not propylene glycol) at 37 °C after removal of excess water; water content 39.0 ± 2.7% (w/w) by Karl Fischer coulometry (Section 3.2, Fig. 2), remainder PG (61.0 wt%)."
+  },
+  {
+   "label": "GMO_blank_boundary",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO (Myverol)",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 65.1,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.9,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Equilibrated cubic (Q) bulk mesophase of glyceryl monooleate (Myverol 18-99) at 37 °C after removal of excess water; water content 34.9 ± 4.4% (w/w) by Karl Fischer coulometry (Section 3.2, Fig. 2), remainder GMO (65.1 wt%)."
+  },
+  {
+   "label": "OG_blank_transition",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 93.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 7.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "L2 to HII phase transition boundary sample for oleyl glycerate (OG) at 37 °C: onset of reverse hexagonal phase occurred at 7 ± 1% (w/w) water (Section 3.2, Fig. 2), remainder OG (93.0 wt%)."
+  },
+  {
+   "label": "PG_blank_transition",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 93.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 7.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "L2 to HII phase transition boundary sample for phytanyl glycerate (PG, not propylene glycol) at 37 °C: onset of reverse hexagonal phase occurred at 7 ± 1% (w/w) water (Section 3.2, Fig. 2), remainder PG (93.0 wt%)."
+  },
+  {
+   "label": "GMO_paclitaxel_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO (Myverol)",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 99.19,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.81,
+     "raw": "8.2 ± 0.4 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Saturated solution of paclitaxel in neat glyceryl monooleate (Myverol 18-99) at 37 °C (Table 1 solubility 8.2 mg/g neat surfactant; vehicle scaled by 1000/1008.2)."
+  },
+  {
+   "label": "OG_paclitaxel_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 99.17,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.83,
+     "raw": "8.4 ± 0.2 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Saturated solution of paclitaxel in neat oleyl glycerate (OG) at 37 °C (Table 1 solubility 8.4 mg/g neat surfactant; vehicle scaled by 1000/1008.4)."
+  },
+  {
+   "label": "PG_paclitaxel_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 99.5,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.5,
+     "raw": "5.0 ± 0.7 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Saturated solution of paclitaxel in neat phytanyl glycerate (PG, not propylene glycol) at 37 °C (Table 1 solubility 5.0 mg/g neat surfactant; vehicle scaled by 1000/1005)."
+  },
+  {
+   "label": "GMO_IrHCl_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 99.79,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan hydrochloride",
+     "wt_pct": 0.21,
+     "raw": "2.12 ± 0.01 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Saturated solution of irinotecan hydrochloride in neat glyceryl monooleate (Myverol 18-99) at 37 °C (Table 1 solubility 2.12 mg/g neat surfactant; vehicle scaled by 1000/1002.12)."
+  },
+  {
+   "label": "OG_IrHCl_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 99.04,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan hydrochloride",
+     "wt_pct": 0.96,
+     "raw": "9.7 ± 0.7 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Saturated solution of irinotecan hydrochloride in neat oleyl glycerate (OG) at 37 °C (Table 1 solubility 9.7 mg/g neat surfactant; vehicle scaled by 1000/1009.7)."
+  },
+  {
+   "label": "PG_IrHCl_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 99.57,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan hydrochloride",
+     "wt_pct": 0.43,
+     "raw": "4.3 ± 0.4 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Saturated solution of irinotecan hydrochloride in neat phytanyl glycerate (PG, not propylene glycol) at 37 °C (Table 1 solubility 4.3 mg/g neat surfactant; vehicle scaled by 1000/1004.3)."
+  },
+  {
+   "label": "GMO_IrB_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 99.31,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan base",
+     "wt_pct": 0.69,
+     "raw": "6.9 ± 0.2 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Saturated solution of irinotecan base in neat glyceryl monooleate (Myverol 18-99) at 37 °C (Table 1 solubility 6.9 mg/g neat surfactant; vehicle scaled by 1000/1006.9)."
+  },
+  {
+   "label": "OG_IrB_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 96.55,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan base",
+     "wt_pct": 3.45,
+     "raw": "35.7 ± 1.3 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Saturated solution of irinotecan base in neat oleyl glycerate (OG) at 37 °C (Table 1 solubility 35.7 mg/g neat surfactant; vehicle scaled by 1000/1035.7)."
+  },
+  {
+   "label": "PG_IrB_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 93.93,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan base",
+     "wt_pct": 6.07,
+     "raw": "64.6 ± 1.7 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Saturated solution of irinotecan base in neat phytanyl glycerate (PG, not propylene glycol) at 37 °C (Table 1 solubility 64.6 mg/g neat surfactant; vehicle scaled by 1000/1064.6)."
+  },
+  {
+   "label": "GMO_paclitaxel",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO (Myverol)",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 74.39,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.61,
+     "raw": "8.2 ± 0.4 mg/g at saturation",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix of glyceryl monooleate (Myverol 18-99) containing 25% (w/w) water (Section 2.4) and 75% (w/w) drug-saturated lipid phase (paclitaxel at 8.2 mg/g neat surfactant, Table 1). Note: Section 2.5 alternatively describes equilibrating ~300-400 mg drug-loaded lipid with 500-1000 mg water and sampling the swollen bulk phase."
+  },
+  {
+   "label": "OG_paclitaxel",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 74.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.62,
+     "raw": "8.4 ± 0.2 mg/g at saturation",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix of oleyl glycerate (OG) containing 25% (w/w) water (Section 2.4) and 75% (w/w) drug-saturated lipid phase (paclitaxel at 8.4 mg/g neat surfactant, Table 1). Note: Section 2.5 alternatively describes equilibrating ~300-400 mg drug-loaded lipid with 500-1000 mg water and sampling the swollen bulk phase."
+  },
+  {
+   "label": "GMO_IrHCl",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO (Myverol)",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 74.84,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan hydrochloride",
+     "wt_pct": 0.16,
+     "raw": "2.12 ± 0.01 mg/g at saturation",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix of glyceryl monooleate (Myverol 18-99) containing 25% (w/w) water (Section 2.4) and 75% (w/w) drug-saturated lipid phase (irinotecan hydrochloride at 2.12 mg/g neat surfactant, Table 1). Note: Section 2.5 alternatively describes equilibrating ~300-400 mg drug-loaded lipid with 500-1000 mg water and sampling the swollen bulk phase."
+  },
+  {
+   "label": "OG_IrHCl",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 74.28,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan hydrochloride",
+     "wt_pct": 0.72,
+     "raw": "9.7 ± 0.7 mg/g at saturation",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix of oleyl glycerate (OG) containing 25% (w/w) water (Section 2.4) and 75% (w/w) drug-saturated lipid phase (irinotecan hydrochloride at 9.7 mg/g neat surfactant, Table 1). Note: Section 2.5 alternatively describes equilibrating ~300-400 mg drug-loaded lipid with 500-1000 mg water and sampling the swollen bulk phase."
+  },
+  {
+   "label": "OG_IrB",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 72.41,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan base",
+     "wt_pct": 2.59,
+     "raw": "35.7 ± 1.3 mg/g at saturation",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix of oleyl glycerate (OG) containing 25% (w/w) water (Section 2.4) and 75% (w/w) drug-saturated lipid phase (irinotecan base at 35.7 mg/g neat surfactant, Table 1). Note: Section 2.5 alternatively describes equilibrating ~300-400 mg drug-loaded lipid with 500-1000 mg water and sampling the swollen bulk phase."
+  },
+  {
+   "label": "PG_IrB",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 70.45,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan base",
+     "wt_pct": 4.55,
+     "raw": "64.6 ± 1.7 mg/g at saturation",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix of phytanyl glycerate (PG, not propylene glycol) containing 25% (w/w) water (Section 2.4) and 75% (w/w) drug-saturated lipid phase (irinotecan base at 64.6 mg/g neat surfactant, Table 1). Note: Section 2.5 alternatively describes equilibrating ~300-400 mg drug-loaded lipid with 500-1000 mg water and sampling the swollen bulk phase."
+  },
+  {
+   "label": "OG_glucose",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "glucose",
+     "wt_pct": null,
+     "raw": "glucose in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix nominally prepared with 75% oleyl glycerate (OG) and 25% (w/w) aqueous phase (Section 2.4; cf. Section 2.5 excess aqueous phase equilibration). Glucose was dissolved in the aqueous phase prior to mixing, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "PG_glucose",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "glucose",
+     "wt_pct": null,
+     "raw": "glucose in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix nominally prepared with 75% phytanyl glycerate (PG, not propylene glycol) and 25% (w/w) aqueous phase (Section 2.4; cf. Section 2.5 excess aqueous phase equilibration). Glucose was dissolved in the aqueous phase prior to mixing, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "GMO_glucose",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO (Myverol)",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "glucose",
+     "wt_pct": null,
+     "raw": "glucose in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix nominally prepared with 75% glyceryl monooleate (Myverol 18-99) and 25% (w/w) aqueous phase (Section 2.4; cf. Section 2.5 excess aqueous phase equilibration). Glucose was dissolved in the aqueous phase prior to mixing, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "OG_histidine",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "histidine",
+     "wt_pct": null,
+     "raw": "histidine in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix nominally prepared with 75% oleyl glycerate (OG) and 25% (w/w) aqueous phase (Section 2.4; cf. Section 2.5 excess aqueous phase equilibration). Histidine was dissolved in the aqueous phase prior to mixing, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "PG_histidine",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "histidine",
+     "wt_pct": null,
+     "raw": "histidine in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix nominally prepared with 75% phytanyl glycerate (PG, not propylene glycol) and 25% (w/w) aqueous phase (Section 2.4; cf. Section 2.5 excess aqueous phase equilibration). Histidine was dissolved in the aqueous phase prior to mixing, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "OG_octreotide",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "octreotide acetate in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix nominally prepared with 75% oleyl glycerate (OG) and 25% (w/w) aqueous phase (Section 2.4; cf. Section 2.5 excess aqueous phase equilibration). Octreotide acetate was dissolved in the aqueous phase prior to mixing, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "PG_octreotide",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "octreotide acetate in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix nominally prepared with 75% phytanyl glycerate (PG, not propylene glycol) and 25% (w/w) aqueous phase (Section 2.4; cf. Section 2.5 excess aqueous phase equilibration). Octreotide acetate was dissolved in the aqueous phase prior to mixing, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "OG_octreotide_precursor",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 93.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 7.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "octreotide acetate in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Injectable low-viscosity L2 precursor nominally prepared with 93% oleyl glycerate (OG) and 7% (w/w) aqueous drug solution (Section 2.4 and Section 4). Octreotide acetate was dissolved in the aqueous phase prior to addition to the surfactant, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "PG_octreotide_precursor",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 93.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 7.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "octreotide acetate in aqueous phase",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Injectable low-viscosity L2 precursor nominally prepared with 93% phytanyl glycerate (PG, not propylene glycol) and 7% (w/w) aqueous drug solution (Section 2.4 and Section 4). Octreotide acetate was dissolved in the aqueous phase prior to addition to the surfactant, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "OG",
+   "state": "other",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Neat oleyl glycerate (OG; isotropic L2 liquid at 37 °C) used for phase behaviour studies."
+  },
+  {
+   "label": "PG",
+   "state": "other",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Neat phytanyl glycerate (PG, not propylene glycol; isotropic L2 liquid at 37 °C) used for phase behaviour studies."
+  },
+  {
+   "label": "GMO",
+   "state": "other",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Neat glyceryl monooleate (Myverol 18-99; isotropic L2 liquid at 37 °C) used for phase behaviour studies."
+  },
+  {
+   "label": "GMO_PTX_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 99.19,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.81,
+     "raw": "8.2 ± 0.4 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Saturated solution of paclitaxel in neat glyceryl monooleate (Myverol 18-99) at 37 °C (Table 1 solubility 8.2 mg/g neat surfactant; vehicle scaled by 1000/1008.2)."
+  },
+  {
+   "label": "OG_PTX_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 99.17,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.83,
+     "raw": "8.4 ± 0.2 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Saturated solution of paclitaxel in neat oleyl glycerate (OG) at 37 °C (Table 1 solubility 8.4 mg/g neat surfactant; vehicle scaled by 1000/1008.4)."
+  },
+  {
+   "label": "PG_PTX_neat",
+   "state": "solution",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 99.5,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.5,
+     "raw": "5.0 ± 0.7 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Saturated solution of paclitaxel in neat phytanyl glycerate (PG, not propylene glycol) at 37 °C (Table 1 solubility 5.0 mg/g neat surfactant; vehicle scaled by 1000/1005)."
+  },
+  {
+   "label": "GMO_PTX_LC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 74.39,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.61,
+     "raw": "8.2 ± 0.4 mg/g surfactant (saturation)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix of glyceryl monooleate (Myverol 18-99) containing 25% (w/w) water (Section 2.4) and 75% (w/w) drug-saturated lipid phase (paclitaxel at 8.2 mg/g neat surfactant, Table 1). Note: Section 2.5 alternatively describes equilibrating ~300-400 mg drug-loaded lipid with 500-1000 mg water and sampling the swollen bulk phase."
+  },
+  {
+   "label": "OG_PTX_LC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 74.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.62,
+     "raw": "8.4 ± 0.2 mg/g surfactant (saturation)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix of oleyl glycerate (OG) containing 25% (w/w) water (Section 2.4) and 75% (w/w) drug-saturated lipid phase (paclitaxel at 8.4 mg/g neat surfactant, Table 1). Note: Section 2.5 alternatively describes equilibrating ~300-400 mg drug-loaded lipid with 500-1000 mg water and sampling the swollen bulk phase."
+  },
+  {
+   "label": "GMO_IrHCl_LC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 74.84,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan hydrochloride",
+     "wt_pct": 0.16,
+     "raw": "2.12 ± 0.01 mg/g surfactant (saturation)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix of glyceryl monooleate (Myverol 18-99) containing 25% (w/w) water (Section 2.4) and 75% (w/w) drug-saturated lipid phase (irinotecan hydrochloride at 2.12 mg/g neat surfactant, Table 1). Note: Section 2.5 alternatively describes equilibrating ~300-400 mg drug-loaded lipid with 500-1000 mg water and sampling the swollen bulk phase."
+  },
+  {
+   "label": "OG_IrHCl_LC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 74.28,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan hydrochloride",
+     "wt_pct": 0.72,
+     "raw": "9.7 ± 0.7 mg/g surfactant (saturation)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix of oleyl glycerate (OG) containing 25% (w/w) water (Section 2.4) and 75% (w/w) drug-saturated lipid phase (irinotecan hydrochloride at 9.7 mg/g neat surfactant, Table 1). Note: Section 2.5 alternatively describes equilibrating ~300-400 mg drug-loaded lipid with 500-1000 mg water and sampling the swollen bulk phase."
+  },
+  {
+   "label": "OG_IrB_LC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 72.41,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan base",
+     "wt_pct": 2.59,
+     "raw": "35.7 ± 1.3 mg/g surfactant (saturation)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix of oleyl glycerate (OG) containing 25% (w/w) water (Section 2.4) and 75% (w/w) drug-saturated lipid phase (irinotecan base at 35.7 mg/g neat surfactant, Table 1). Note: Section 2.5 alternatively describes equilibrating ~300-400 mg drug-loaded lipid with 500-1000 mg water and sampling the swollen bulk phase."
+  },
+  {
+   "label": "PG_IrB_LC",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 70.45,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "irinotecan base",
+     "wt_pct": 4.55,
+     "raw": "64.6 ± 1.7 mg/g surfactant (saturation)",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix of phytanyl glycerate (PG, not propylene glycol) containing 25% (w/w) water (Section 2.4) and 75% (w/w) drug-saturated lipid phase (irinotecan base at 64.6 mg/g neat surfactant, Table 1). Note: Section 2.5 alternatively describes equilibrating ~300-400 mg drug-loaded lipid with 500-1000 mg water and sampling the swollen bulk phase."
+  },
+  {
+   "label": "OG_Glu_LC",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "glucose",
+     "wt_pct": null,
+     "raw": "dissolved in aqueous phase (concentration not reported)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix nominally prepared with 75% oleyl glycerate (OG) and 25% (w/w) aqueous phase (Section 2.4; cf. Section 2.5 excess aqueous phase equilibration). Glucose was dissolved in the aqueous phase prior to mixing, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "PG_Glu_LC",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "glucose",
+     "wt_pct": null,
+     "raw": "dissolved in aqueous phase (concentration not reported)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix nominally prepared with 75% phytanyl glycerate (PG, not propylene glycol) and 25% (w/w) aqueous phase (Section 2.4; cf. Section 2.5 excess aqueous phase equilibration). Glucose was dissolved in the aqueous phase prior to mixing, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "GMO_Glu_LC",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "glucose",
+     "wt_pct": null,
+     "raw": "dissolved in aqueous phase (concentration not reported)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix nominally prepared with 75% glyceryl monooleate (Myverol 18-99) and 25% (w/w) aqueous phase (Section 2.4; cf. Section 2.5 excess aqueous phase equilibration). Glucose was dissolved in the aqueous phase prior to mixing, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "OG_His_LC",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "histidine",
+     "wt_pct": null,
+     "raw": "dissolved in aqueous phase (concentration not reported)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix nominally prepared with 75% oleyl glycerate (OG) and 25% (w/w) aqueous phase (Section 2.4; cf. Section 2.5 excess aqueous phase equilibration). Histidine was dissolved in the aqueous phase prior to mixing, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "PG_His_LC",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "histidine",
+     "wt_pct": null,
+     "raw": "dissolved in aqueous phase (concentration not reported)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix nominally prepared with 75% phytanyl glycerate (PG, not propylene glycol) and 25% (w/w) aqueous phase (Section 2.4; cf. Section 2.5 excess aqueous phase equilibration). Histidine was dissolved in the aqueous phase prior to mixing, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "OG_Oct_LC",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "dissolved in aqueous phase (concentration not reported)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix nominally prepared with 75% oleyl glycerate (OG) and 25% (w/w) aqueous phase (Section 2.4; cf. Section 2.5 excess aqueous phase equilibration). Octreotide acetate was dissolved in the aqueous phase prior to mixing, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "PG_Oct_LC",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 25.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "dissolved in aqueous phase (concentration not reported)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Pre-formed LC matrix nominally prepared with 75% phytanyl glycerate (PG, not propylene glycol) and 25% (w/w) aqueous phase (Section 2.4; cf. Section 2.5 excess aqueous phase equilibration). Octreotide acetate was dissolved in the aqueous phase prior to mixing, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "OG_Oct_L2",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:oleyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 93.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 7.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "dissolved in aqueous phase (concentration not reported)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Injectable low-viscosity L2 precursor nominally prepared with 93% oleyl glycerate (OG) and 7% (w/w) aqueous drug solution (Section 2.4 and Section 4). Octreotide acetate was dissolved in the aqueous phase prior to addition to the surfactant, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  },
+  {
+   "label": "PG_Oct_L2",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PG",
+     "canonical": "other:phytanyl_glycerate",
+     "class": "lipid",
+     "wt_pct": 93.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 7.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "octreotide acetate",
+     "wt_pct": null,
+     "raw": "dissolved in aqueous phase (concentration not reported)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Injectable low-viscosity L2 precursor nominally prepared with 93% phytanyl glycerate (PG, not propylene glycol) and 7% (w/w) aqueous drug solution (Section 2.4 and Section 4). Octreotide acetate was dissolved in the aqueous phase prior to addition to the surfactant, but its concentration/loading is not reported in the article; exact drug and water wt% cannot be determined."
+  }
+ ],
+ "doses": [],
+ "flags": [
+  "Abbreviation alert: 'PG' in this article denotes phytanyl glycerate (2,3-dihydroxypropionic acid 3,7,11,15-tetramethyl-hexadecyl ester), NOT propylene glycol, and 'OG' denotes oleyl glycerate (2,3-dihydroxypropionic acid octadec-9-enyl ester); mapped to 'other:phytanyl_glycerate' and 'other:oleyl_glycerate' (class 'lipid').",
+  "Pre-formed LC hydration protocol discrepancy (Section 2.4 vs Section 2.5): Section 2.4 specifies preparing pre-formed LC formulations with 25% (w/w) water prior to immersion in release medium, whereas Section 2.5 describes equilibrating ~300-400 mg lipid phase with 500-1000 mg aqueous phase for 4 days at 37 °C and transferring a sample of the swollen bulk LC phase (blank excess-water boundaries: 29.9% OG, 39.0% PG, 34.9% GMO). Normalisations use the explicit 25% water formulation from Section 2.4.",
+  "Missing hydrophilic drug loadings: Concentrations/loadings of glucose, histidine, and octreotide acetate in the aqueous phase are not reported anywhere in the article; all 18 hydrophilic-drug formulations are marked complete=false with nominal vehicle ratios (75/25 for pre-formed LC; 93/7 for L2 precursors) and drug wt_pct=null.",
+  "Solubility basis in Table 1: Solubilities (mg/g) in neat surfactants are converted as mg drug per g neat surfactant (100*S/(1000+S)); if HPLC supernatant 'drug content' (Section 2.2) was instead expressed per g of saturated supernatant (S/10 wt%), values differ by <=0.01 wt% for paclitaxel and irinotecan HCl and modestly for irinotecan base in OG (3.57% vs 3.45% neat; 2.68% vs 2.59% LC) and PG (6.46% vs 6.07% neat; 4.85% vs 4.55% LC).",
+  "Duplicate upstream labels: Input FORMULATIONS contains duplicate label sets representing identical physical formulations (e.g. *_paclitaxel_neat vs *_PTX_neat, *_paclitaxel/*_IrHCl/*_IrB vs *_LC, *_glucose/*_histidine/*_octreotide vs *_Glu_LC/*_His_LC/*_Oct_LC, and *_octreotide_precursor vs *_Oct_L2); all 50 labels are preserved 1-to-1.",
+  "Release doses not determinable: NON_PERCENT_SERIES is empty, and exact sample weights/volumes and doses in RELEASE_TESTS are not reported (Section 2.5 states only the approximate 500 mg capacity of the glass microbeaker rather than weighed sample mass, and Section 2.6 does not report the mass/volume of L2 precursor injected into the soft gel capsule)."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

@@ -1,0 +1,612 @@
+{
+ "pmid": "25573438",
+ "pmcid": null,
+ "doi": "10.1208/s12249-014-0277-6",
+ "year": 2015,
+ "journal": "AAPS PharmSciTech",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable in situ cubic (ISV2) and hexagonal (ISH2) liquid crystal precursors forming gels upon water absorption for intra-articular delivery"
+ },
+ "system": "Phytantriol (PT), ethanol (ET), and water, with or without vitamin E acetate (VitEA)",
+ "route": {
+  "intended": "intra-articular",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "sinomenine",
+   "salt_form": "hydrochloride",
+   "loading_raw": "6, 8, and 12 mg/g",
+   "src": "Table I; Results: The Influence of Drug Loading"
+  }
+ ],
+ "comp_unit": "% by weight of vehicle (drug reported in mg/g)",
+ "formulations": [
+  {
+   "label": "F1",
+   "comp": {
+    "phytantriol": 64,
+    "ethanol": 16,
+    "water": 20
+   },
+   "extra": {
+    "sinomenine hydrochloride": "6 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Optimal ISV2 (also labeled ISV2 in Fig 2, 5, 6a, 8); pH 5.20±0.06",
+   "src": "Table I; Table II"
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "phytantriol": 56,
+    "ethanol": 24,
+    "water": 20
+   },
+   "extra": {
+    "sinomenine hydrochloride": "6 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.14±0.05",
+   "src": "Table I; Table II"
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "phytantriol": 48,
+    "ethanol": 32,
+    "water": 20
+   },
+   "extra": {
+    "sinomenine hydrochloride": "6 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.08±0.04",
+   "src": "Table I; Table II"
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "phytantriol": 68,
+    "ethanol": 17,
+    "water": 15
+   },
+   "extra": {
+    "sinomenine hydrochloride": "6 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.23±0.07",
+   "src": "Table I; Table II"
+  },
+  {
+   "label": "F5",
+   "comp": {
+    "phytantriol": 72,
+    "ethanol": 18,
+    "water": 10
+   },
+   "extra": {
+    "sinomenine hydrochloride": "6 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.26±0.04",
+   "src": "Table I; Table II"
+  },
+  {
+   "label": "F1_blank",
+   "comp": {
+    "phytantriol": 64,
+    "ethanol": 16,
+    "water": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Drug-free ISV2 control for SAXS",
+   "src": "Results: Physicochemical Characterization; Fig 2 caption"
+  },
+  {
+   "label": "ISV2_8mg",
+   "comp": {
+    "phytantriol": 64,
+    "ethanol": 16,
+    "water": 20
+   },
+   "extra": {
+    "sinomenine hydrochloride": "8 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "ISV2 (64:16:20 w/w/w) loaded with 8 mg/g SMH",
+   "src": "Results: The Influence of Drug Loading; Fig 5"
+  },
+  {
+   "label": "ISV2_12mg",
+   "comp": {
+    "phytantriol": 64,
+    "ethanol": 16,
+    "water": 20
+   },
+   "extra": {
+    "sinomenine hydrochloride": "12 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "ISV2 (64:16:20 w/w/w) loaded with 12 mg/g SMH",
+   "src": "Results: The Influence of Drug Loading; Fig 5"
+  },
+  {
+   "label": "ISH2",
+   "comp": {
+    "phytantriol": 60.8,
+    "vitamin E acetate": 3.2,
+    "ethanol": 16,
+    "water": 20
+   },
+   "extra": {
+    "sinomenine hydrochloride": "6 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "5% VitEA in PT of optimal ISV2, with 6 mg/g SMH; pH 5.51",
+   "src": "Abstract; Results: Preparation and Characterization of ISH2"
+  },
+  {
+   "label": "ISH2_blank",
+   "comp": {
+    "phytantriol": 60.8,
+    "vitamin E acetate": 3.2,
+    "ethanol": 16,
+    "water": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Drug-free ISH2 control for SAXS",
+   "src": "Results: Preparation and Characterization of ISH2; Fig 7 caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F1",
+   "state": "precursor before hydration (equilibrated 48 h)",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation and CPLM",
+   "src": "Abstract; Methods: Visual Observation and CPLM; Results: Phase Diagram"
+  },
+  {
+   "label": "F2",
+   "state": "precursor before hydration (equilibrated 48 h)",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation and CPLM",
+   "src": "Abstract; Methods: Visual Observation and CPLM; Results: Phase Diagram"
+  },
+  {
+   "label": "F3",
+   "state": "precursor before hydration (equilibrated 48 h)",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation and CPLM",
+   "src": "Abstract; Methods: Visual Observation and CPLM; Results: Phase Diagram"
+  },
+  {
+   "label": "F4",
+   "state": "precursor before hydration (equilibrated 48 h)",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation and CPLM",
+   "src": "Abstract; Methods: Visual Observation and CPLM; Results: Phase Diagram"
+  },
+  {
+   "label": "F5",
+   "state": "precursor before hydration (equilibrated 48 h)",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation and CPLM",
+   "src": "Abstract; Methods: Visual Observation and CPLM; Results: Phase Diagram"
+  },
+  {
+   "label": "F1",
+   "state": "excess water, 48 h",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and CPLM",
+   "src": "Methods: SAXS Measurements; Results: Physicochemical Characterization; Fig 2"
+  },
+  {
+   "label": "F1_blank",
+   "state": "excess water, 48 h",
+   "temp_raw": "37°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Methods: SAXS Measurements; Results: Physicochemical Characterization; Fig 2"
+  },
+  {
+   "label": "F2",
+   "state": "excess water",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Methods: Visual Observation and CPLM; Results: Physicochemical Characterization"
+  },
+  {
+   "label": "F3",
+   "state": "excess water",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Methods: Visual Observation and CPLM; Results: Physicochemical Characterization"
+  },
+  {
+   "label": "F4",
+   "state": "excess water",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Methods: Visual Observation and CPLM; Results: Physicochemical Characterization"
+  },
+  {
+   "label": "F5",
+   "state": "excess water",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Methods: Visual Observation and CPLM; Results: Physicochemical Characterization"
+  },
+  {
+   "label": "ISH2",
+   "state": "precursor before hydration (equilibrated 48 h)",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "CPLM",
+   "src": "Results: Preparation and Characterization of ISH2"
+  },
+  {
+   "label": "ISH2",
+   "state": "excess water, 48 h",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS and CPLM",
+   "src": "Methods: SAXS Measurements; Results: Preparation and Characterization of ISH2; Fig 6b, 7"
+  },
+  {
+   "label": "ISH2_blank",
+   "state": "excess water, 48 h",
+   "temp_raw": "37°C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Methods: SAXS Measurements; Results: Preparation and Characterization of ISH2; Fig 7"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Pseudo-ternary phase diagram of drug-free PT-ET-water at 25.0±0.5°C showing isotropic, milky, lamellar, lamellar+cubic, and cubic regions",
+   "src": "Fig 1; Results: Phase Diagram"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25 G needle, manual at room temperature",
+   "src": "Table II; Methods: Evaluation of Syringeability"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25 G needle, manual at room temperature",
+   "src": "Table II; Methods: Evaluation of Syringeability"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25 G needle, manual at room temperature",
+   "src": "Table II; Methods: Evaluation of Syringeability"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25 G needle, manual at room temperature",
+   "src": "Table II; Methods: Evaluation of Syringeability"
+  },
+  {
+   "label": "F5",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "Injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25 G needle, manual at room temperature",
+   "src": "Table II; Methods: Evaluation of Syringeability"
+  },
+  {
+   "label": "ISH2",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable",
+   "sd": null,
+   "unit": "",
+   "cond": "1-mL plastic syringe with 25 G needle, manual at room temperature",
+   "src": "Results: Preparation and Characterization of ISH2"
+  },
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 4.21,
+   "sd": 0.4,
+   "unit": "s",
+   "cond": "0.1 g sample + 0.3 mL water, magnetic stirring 30 rpm at 37.0±0.5°C",
+   "src": "Table II; Methods: Determination of Gelation Time (Tg)"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 33.84,
+   "sd": 3.12,
+   "unit": "s",
+   "cond": "0.1 g sample + 0.3 mL water, magnetic stirring 30 rpm at 37.0±0.5°C",
+   "src": "Table II; Methods: Determination of Gelation Time (Tg)"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 90.77,
+   "sd": 7.96,
+   "unit": "s",
+   "cond": "0.1 g sample + 0.3 mL water, magnetic stirring 30 rpm at 37.0±0.5°C",
+   "src": "Table II; Methods: Determination of Gelation Time (Tg)"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 7.31,
+   "sd": 0.27,
+   "unit": "s",
+   "cond": "0.1 g sample + 0.3 mL water, magnetic stirring 30 rpm at 37.0±0.5°C",
+   "src": "Table II; Methods: Determination of Gelation Time (Tg)"
+  },
+  {
+   "label": "F5",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 9.2,
+   "sd": 0.33,
+   "unit": "s",
+   "cond": "0.1 g sample + 0.3 mL water, magnetic stirring 30 rpm at 37.0±0.5°C",
+   "src": "Table II; Methods: Determination of Gelation Time (Tg)"
+  },
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "other",
+   "value": 63.33,
+   "sd": 5.77,
+   "unit": "μL",
+   "cond": "Vmin (minimum water volume for gelation): 0.1 g sample, 10 μL/min water, 30 rpm at 37.0±0.5°C",
+   "src": "Table II; Methods: Determination of Vmin"
+  },
+  {
+   "label": "F2",
+   "sample": "precursor",
+   "test": "other",
+   "value": 143.33,
+   "sd": 5.77,
+   "unit": "μL",
+   "cond": "Vmin (minimum water volume for gelation): 0.1 g sample, 10 μL/min water, 30 rpm at 37.0±0.5°C",
+   "src": "Table II; Methods: Determination of Vmin"
+  },
+  {
+   "label": "F3",
+   "sample": "precursor",
+   "test": "other",
+   "value": 206.67,
+   "sd": 11.55,
+   "unit": "μL",
+   "cond": "Vmin (minimum water volume for gelation): 0.1 g sample, 10 μL/min water, 30 rpm at 37.0±0.5°C",
+   "src": "Table II; Methods: Determination of Vmin"
+  },
+  {
+   "label": "F4",
+   "sample": "precursor",
+   "test": "other",
+   "value": 66.67,
+   "sd": 11.55,
+   "unit": "μL",
+   "cond": "Vmin (minimum water volume for gelation): 0.1 g sample, 10 μL/min water, 30 rpm at 37.0±0.5°C",
+   "src": "Table II; Methods: Determination of Vmin"
+  },
+  {
+   "label": "F5",
+   "sample": "precursor",
+   "test": "other",
+   "value": 80.0,
+   "sd": 5.77,
+   "unit": "μL",
+   "cond": "Vmin (minimum water volume for gelation): 0.1 g sample, 10 μL/min water, 30 rpm at 37.0±0.5°C",
+   "src": "Table II; Methods: Determination of Vmin"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1_PT_ET_ratio",
+   "labels": [
+    "F1",
+    "F2",
+    "F3"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 14,
+   "sample": "0.5 g formulation in 6-cm dialysis bag",
+   "medium": "PBS with 0.02% (w/v) sodium azide",
+   "medium_ph": 7.4,
+   "volume_ml": 6,
+   "temp_c": 37.0,
+   "agitation": "horizontal shaker, 60 rpm",
+   "replacement": "all release medium withdrawn and replaced with fresh medium",
+   "duration_raw": "144 h",
+   "sampling_raw": "0.5, 1, 2, 4, 6, 12, 24, 48, 72, 96, 120, 144, 168, 192, 216, and 240 h",
+   "figure": "Fig 3",
+   "points": [],
+   "kinetics": []
+  },
+  {
+   "test": "R2_water_content",
+   "labels": [
+    "F1",
+    "F4",
+    "F5"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 14,
+   "sample": "0.5 g formulation in 6-cm dialysis bag",
+   "medium": "PBS with 0.02% (w/v) sodium azide",
+   "medium_ph": 7.4,
+   "volume_ml": 6,
+   "temp_c": 37.0,
+   "agitation": "horizontal shaker, 60 rpm",
+   "replacement": "all release medium withdrawn and replaced with fresh medium",
+   "duration_raw": "144 h",
+   "sampling_raw": "0.5, 1, 2, 4, 6, 12, 24, 48, 72, 96, 120, 144, 168, 192, 216, and 240 h",
+   "figure": "Fig 4",
+   "points": [],
+   "kinetics": []
+  },
+  {
+   "test": "R3_drug_loading",
+   "labels": [
+    "F1",
+    "ISV2_8mg",
+    "ISV2_12mg"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 14,
+   "sample": "0.5 g formulation in 6-cm dialysis bag",
+   "medium": "PBS with 0.02% (w/v) sodium azide",
+   "medium_ph": 7.4,
+   "volume_ml": 6,
+   "temp_c": 37.0,
+   "agitation": "horizontal shaker, 60 rpm",
+   "replacement": "all release medium withdrawn and replaced with fresh medium",
+   "duration_raw": "144 h",
+   "sampling_raw": "0.5, 1, 2, 4, 6, 12, 24, 48, 72, 96, 120, 144, 168, 192, 216, and 240 h",
+   "figure": "Fig 5",
+   "points": [],
+   "kinetics": []
+  },
+  {
+   "test": "R4_ISV2_vs_ISH2",
+   "labels": [
+    "F1",
+    "ISH2"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 14,
+   "sample": "0.5 g formulation in 6-cm dialysis bag",
+   "medium": "PBS with 0.02% (w/v) sodium azide",
+   "medium_ph": 7.4,
+   "volume_ml": 6,
+   "temp_c": 37.0,
+   "agitation": "horizontal shaker, 60 rpm",
+   "replacement": "all release medium withdrawn and replaced with fresh medium",
+   "duration_raw": "240 h",
+   "sampling_raw": "0.5, 1, 2, 4, 6, 12, 24, 48, 72, 96, 120, 144, 168, 192, 216, and 240 h",
+   "figure": "Fig 8",
+   "points": [],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3: release curves of 3 ISV2 formulations (F1, F2, F3) over 144 h (axis to 160 h)",
+  "Fig 4: release curves of 3 ISV2 formulations (F1, F4, F5) over 144 h (axis to 160 h)",
+  "Fig 5: release curves of 3 SMH loadings in ISV2 (6, 8, 12 mg/g) over 144 h (axis to 160 h)",
+  "Fig 8: release curves of 2 formulations (ISV2/F1 and ISH2, 6 mg/g SMH) over 240 h, plus 0-12 h inset"
+ ],
+ "flags": [
+  "Table I reports PT, ET, and water in wt% summing to 100%, while SMH loading is reported separately in mg/g (stored in extra).",
+  "Label mapping: optimal ISV2 (PT/ET/water 64:16:20 with 6 mg/g SMH) equals F1; F1_blank, ISV2_8mg, ISV2_12mg, and ISH2_blank labels were assigned for distinct compositions.",
+  "F2-F5 hydrated gels were called cubic based only on dark CPLM without SAXS confirmation; recorded as isotropic (PLM) per extraction rules.",
+  "SAXS profiles (Fig 2, Fig 7) give peak ratios (Pn3m and H2) without numerical d-spacing or lattice parameter values in text.",
+  "No numeric cumulative release percentages are reported in text or tables; lower drug-loaded ISV2 formulations were noted as incompletely released after 144 h.",
+  "Dialysis membrane MWCO was reported as 14,000 Da (entered as 14 in mwco_kda); release medium contained 0.02% (w/v) sodium azide.",
+  "Text does not explicitly state whether ISH2 pH (5.51), syringeability, and precursor CPLM (Fig 6b) included 6 mg/g SMH; assumed drug-loaded per Methods.",
+  "Abstract and Conclusion state ISH2 sustained release for >10 days, whereas Methods lists sampling times only up to 240 h (10 days)."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

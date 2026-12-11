@@ -1,0 +1,523 @@
+{
+ "pmid": "29232147",
+ "pmcid": null,
+ "doi": "10.1021/acs.molpharmaceut.7b01022",
+ "year": 2018,
+ "journal": "Molecular Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "dispersion",
+  "reason": "Concentrated lamellar lipoplex dispersions (100 mg/mL lipid in 10% trehalose) studied as lyotropic lipid phases for parenteral mRNA delivery; no release profile measured."
+ },
+ "system": "EPC (EPC 80) or DOPC with cationic lipid DOTAP in 10% trehalose aqueous solution",
+ "route": {
+  "intended": "parenteral / local injection (intradermal, intramuscular, intratumoral, intranodal)",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "mRNA",
+   "salt_form": null,
+   "loading_raw": "up to 20 mol % (nucleotide basis, 330 g/mol; e.g., 2.5, 5, 10, 20 mol %) at 100 mg/mL lipid",
+   "src": "Results text; Methods: Lipoplex Preparation with Film Method"
+  }
+ ],
+ "comp_unit": "mol % (DOTAP in lipid matrix; mRNA nucleotide mol % relative to total lipid)",
+ "formulations": [
+  {
+   "label": "EPC",
+   "comp": {},
+   "extra": {
+    "EPC": "pure matrix lipid, 100 mg/mL",
+    "10% trehalose solution": "aqueous solvent"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Fig 1 caption; Results text"
+  },
+  {
+   "label": "EPC_mRNA5",
+   "comp": {
+    "mRNA": 5
+   },
+   "extra": {
+    "EPC": "matrix lipid, 100 mg/mL",
+    "10% trehalose solution": "aqueous solvent"
+   },
+   "drug_loaded": true,
+   "note": "Fig 1 caption states '5% mRNA' (5 mol % nucleotide basis per Results text)",
+   "src": "Fig 1 caption; Results text"
+  },
+  {
+   "label": "EPC_DOTAP5",
+   "comp": {
+    "DOTAP": 5
+   },
+   "extra": {
+    "EPC": "matrix lipid (total lipid 100 mg/mL)",
+    "10% trehalose solution": "aqueous solvent"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Fig 1 caption; Results text"
+  },
+  {
+   "label": "EPC_DOTAP5_mRNA5",
+   "comp": {
+    "DOTAP": 5,
+    "mRNA": 5
+   },
+   "extra": {
+    "EPC": "matrix lipid (total lipid 100 mg/mL)",
+    "10% trehalose solution": "aqueous solvent",
+    "charge_ratio_plus_minus": "1/1"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 1 caption; Results text"
+  },
+  {
+   "label": "EPC_DOTAP5_mRNA10",
+   "comp": {
+    "DOTAP": 5,
+    "mRNA": 10
+   },
+   "extra": {
+    "EPC": "matrix lipid (total lipid 100 mg/mL)",
+    "10% trehalose solution": "aqueous solvent",
+    "charge_ratio_plus_minus": "1/2"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 1 caption; Results text"
+  },
+  {
+   "label": "DOPC",
+   "comp": {},
+   "extra": {
+    "DOPC": "pure matrix lipid, 100 mg/mL",
+    "10% trehalose solution": "aqueous solvent"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Fig 2 caption; Results text"
+  },
+  {
+   "label": "DOPC_mRNA",
+   "comp": {},
+   "extra": {
+    "DOPC": "matrix lipid, 100 mg/mL",
+    "mRNA": "present in aqueous phase (exact mol % not stated in text)",
+    "10% trehalose solution": "aqueous solvent"
+   },
+   "drug_loaded": true,
+   "note": "Exact mRNA mol % not stated in text (Table 2 missing from PDF text)",
+   "src": "Results text (p. 646-647); Fig 4"
+  },
+  {
+   "label": "DOPC_DOTAP2.5",
+   "comp": {
+    "DOTAP": 2.5
+   },
+   "extra": {
+    "DOPC": "matrix lipid (total lipid 100 mg/mL)",
+    "10% trehalose solution": "aqueous solvent"
+   },
+   "drug_loaded": false,
+   "note": "2.5 mol % DOTAP series mentioned in Results; full list in missing Table 2 / SI",
+   "src": "Results text (p. 646)"
+  },
+  {
+   "label": "DOPC_DOTAP2.5_mRNA5",
+   "comp": {
+    "DOTAP": 2.5,
+    "mRNA": 5
+   },
+   "extra": {
+    "DOPC": "matrix lipid (total lipid 100 mg/mL)",
+    "10% trehalose solution": "aqueous solvent",
+    "charge_ratio_plus_minus": "1/2"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Results text (p. 646)"
+  },
+  {
+   "label": "DOPC_DOTAP5",
+   "comp": {
+    "DOTAP": 5
+   },
+   "extra": {
+    "DOPC": "matrix lipid (total lipid 100 mg/mL)",
+    "10% trehalose solution": "aqueous solvent"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Fig 2 caption"
+  },
+  {
+   "label": "DOPC_DOTAP5_mRNA2.5",
+   "comp": {
+    "DOTAP": 5,
+    "mRNA": 2.5
+   },
+   "extra": {
+    "DOPC": "matrix lipid (total lipid 100 mg/mL)",
+    "10% trehalose solution": "aqueous solvent",
+    "charge_ratio_plus_minus": "2/1"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 2 caption"
+  },
+  {
+   "label": "DOPC_DOTAP5_mRNA5",
+   "comp": {
+    "DOTAP": 5,
+    "mRNA": 5
+   },
+   "extra": {
+    "DOPC": "matrix lipid (total lipid 100 mg/mL)",
+    "10% trehalose solution": "aqueous solvent",
+    "charge_ratio_plus_minus": "1/1"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 2 caption"
+  },
+  {
+   "label": "DOPC_DOTAP5_mRNA10",
+   "comp": {
+    "DOTAP": 5,
+    "mRNA": 10
+   },
+   "extra": {
+    "DOPC": "matrix lipid (total lipid 100 mg/mL)",
+    "10% trehalose solution": "aqueous solvent",
+    "charge_ratio_plus_minus": "1/2"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 2 caption; Results text"
+  },
+  {
+   "label": "DOPC_DOTAP5_mRNA20",
+   "comp": {
+    "DOTAP": 5,
+    "mRNA": 20
+   },
+   "extra": {
+    "DOPC": "matrix lipid (total lipid 100 mg/mL)",
+    "10% trehalose solution": "aqueous solvent",
+    "charge_ratio_plus_minus": "1/4"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 2 caption"
+  },
+  {
+   "label": "DOPC90_DOTAP10",
+   "comp": {
+    "DOPC": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "DOPC_mass": "91.01 mg per 100 mg lipid",
+    "DOTAP_mass": "8.99 mg per 100 mg lipid",
+    "10% trehalose solution": "aqueous solvent (to 100 mg/mL lipid)"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Methods: Lipoplex Preparation with Film Method; Results text (p. 646)"
+  },
+  {
+   "label": "DOPC90_DOTAP10_mRNA5",
+   "comp": {
+    "DOPC": 90,
+    "DOTAP": 10,
+    "mRNA": 5
+   },
+   "extra": {
+    "10% trehalose solution": "aqueous solvent (100 mg/mL lipid, also diluted down to 0.5 mg/mL)"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Results text (p. 647); Fig 5a caption"
+  },
+  {
+   "label": "DOPC90_DOTAP10_mRNA10",
+   "comp": {
+    "DOPC": 90,
+    "DOTAP": 10,
+    "mRNA": 10
+   },
+   "extra": {
+    "10% trehalose solution": "aqueous solvent (100 mg/mL lipid, also diluted down to 0.5 mg/mL)"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Results text (p. 647); Fig 5b caption"
+  },
+  {
+   "label": "DOPC90_DOTAP10_mRNA20",
+   "comp": {
+    "DOPC": 90,
+    "DOTAP": 10,
+    "mRNA": 20
+   },
+   "extra": {
+    "10% trehalose solution": "aqueous solvent (100 mg/mL lipid, also diluted down to 0.5 mg/mL)"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Results text (p. 647); Fig 5c caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "EPC",
+   "state": "100 mg/mL lipid in 10% trehalose solution",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 70,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Results text (p. 645); Fig 1"
+  },
+  {
+   "label": "EPC_mRNA5",
+   "state": "100 mg/mL lipid in 10% trehalose solution",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 645); Fig 1"
+  },
+  {
+   "label": "EPC_DOTAP5",
+   "state": "100 mg/mL lipid in 10% trehalose (electrostatic repulsion, loss of Bragg correlation)",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 230,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Results text (p. 645); Fig 1"
+  },
+  {
+   "label": "EPC_DOTAP5_mRNA5",
+   "state": "100 mg/mL lipid in 10% trehalose solution",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 646); Fig 1"
+  },
+  {
+   "label": "EPC_DOTAP5_mRNA10",
+   "state": "100 mg/mL lipid in 10% trehalose solution",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 646); Fig 1"
+  },
+  {
+   "label": "DOPC",
+   "state": "100 mg/mL lipid in 10% trehalose solution",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 646-647); Fig 2"
+  },
+  {
+   "label": "DOPC_mRNA",
+   "state": "100 mg/mL lipid in 10% trehalose solution",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 646)"
+  },
+  {
+   "label": "DOPC_DOTAP2.5",
+   "state": "100 mg/mL lipid in 10% trehalose (electrostatic repulsion, loss of Bragg correlation)",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 646)"
+  },
+  {
+   "label": "DOPC_DOTAP2.5_mRNA5",
+   "state": "100 mg/mL lipid in 10% trehalose solution",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 646); Fig 3a"
+  },
+  {
+   "label": "DOPC_DOTAP5",
+   "state": "100 mg/mL lipid in 10% trehalose (electrostatic repulsion, loss of Bragg correlation)",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 646); Fig 2"
+  },
+  {
+   "label": "DOPC_DOTAP5_mRNA2.5",
+   "state": "100 mg/mL lipid in 10% trehalose solution",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 646); Fig 2; Fig 3a"
+  },
+  {
+   "label": "DOPC_DOTAP5_mRNA5",
+   "state": "100 mg/mL lipid in 10% trehalose solution",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 646); Fig 2; Fig 3a"
+  },
+  {
+   "label": "DOPC_DOTAP5_mRNA10",
+   "state": "100 mg/mL lipid in 10% trehalose solution",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 646); Fig 2; Fig 3a"
+  },
+  {
+   "label": "DOPC_DOTAP5_mRNA20",
+   "state": "100 mg/mL lipid in 10% trehalose solution",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 646); Fig 2; Fig 3a"
+  },
+  {
+   "label": "DOPC90_DOTAP10",
+   "state": "100 mg/mL lipid in 10% trehalose (electrostatic repulsion, loss of Bragg correlation)",
+   "temp_raw": "20 ± 2 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 646)"
+  },
+  {
+   "label": "DOPC90_DOTAP10_mRNA5",
+   "state": "diluted from 100 mg/mL down to 0.5 mg/mL lipid in 10% trehalose",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 647); Fig 5a"
+  },
+  {
+   "label": "DOPC90_DOTAP10_mRNA10",
+   "state": "diluted from 100 mg/mL down to 0.5 mg/mL lipid in 10% trehalose",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 647); Fig 5b"
+  },
+  {
+   "label": "DOPC90_DOTAP10_mRNA20",
+   "state": "diluted from 100 mg/mL down to 0.5 mg/mL lipid in 10% trehalose",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results text (p. 647); Fig 5c"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "DSC gel-to-liquid-crystalline phase transition temperature (Tm) vs DOTAP amount in DOPC with and without mRNA",
+   "src": "Fig 4"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 1: SAXS curves of 5 EPC/DOTAP/mRNA formulations at 100 mg/mL",
+  "Fig 2: SAXS curves of 6 DOPC/DOTAP/mRNA formulations at 100 mg/mL",
+  "Fig 3a: SAXS d-spacing vs DOTAP/mRNA (+/−) charge ratio for DOPC/DOTAP/mRNA formulations",
+  "Fig 3b: zeta potential vs DOTAP/mRNA (+/−) charge ratio for DOPC/DOTAP with 20 mol % mRNA",
+  "Fig 3c: static free mRNA fraction (RiboGreen, 1:16000 dilution) vs (+/−) charge ratio (not release vs time)",
+  "Fig 4: DSC phase transition temperature (Tm) vs DOTAP amount in DOPC with and without mRNA",
+  "Fig 5: synchrotron SAXS curves of 3 DOPC90/DOTAP10/mRNA formulations diluted from 100 to 0.5 mg/mL",
+  "Fig 6: C2C12 transfection (RLU) and cell viability (%) for DOPC/DOTAP with 20 mol % mRNA"
+ ],
+ "flags": [
+  "Tables 1 and 2 were embedded as images in the publisher PDF and are missing from pdftotext output; formulations extracted from text and captions",
+  "Matrix lipid mol % recorded in comp only where explicitly stated (90 mol % DOPC); balance noted in extra without computing",
+  "mRNA mol % is defined per nucleotide (330 g/mol) added relative to 100 mol % total lipid, so component mol % sums exceed 100",
+  "No drug release kinetics measured; only static free mRNA fraction (RiboGreen, Fig 3c) and C2C12 cell transfection at 24 h (Fig 6)",
+  "Text reports approximate d-spacings: pure EPC 'slightly above 70 Å', EPC_DOTAP5 'about 230 Å' (weak peak), and all DOTAP+mRNA systems 'about 70-80 Å'",
+  "DOTAP molar mass is stated as 698.5 g/mol in Methods sample calculation but 670 g/gmol in Results charge-ratio explanation"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

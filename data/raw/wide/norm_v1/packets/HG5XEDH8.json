@@ -1,0 +1,348 @@
+{
+ "study_id": "HG5XEDH8",
+ "drug": {
+  "name": "propranolol; guaifenesin; chlorpheniramine",
+  "loading_raw": "5 or 10% w/w unless otherwise mentioned; 10% in Fig. 4 discussion; 0–6% in Fig. 6 series; 5 or 10% w/w unless otherwise mentioned; individual loading unspecified; 5 or 10% w/w unless otherwise mentioned; individual loading unspecified",
+  "salt_form": "hydrochloride; maleate"
+ },
+ "comp_unit": "% w/w oleic acid in matrix",
+ "FORMULATIONS": [
+  {
+   "label": "M92_blank",
+   "comp": {},
+   "extra": {
+    "Myverol 18–92": "distilled glycerol monolinoleate"
+   },
+   "drug_loaded": false,
+   "note": "Unmodified matrix used for swelling."
+  },
+  {
+   "label": "M92_PRO",
+   "comp": {},
+   "extra": {
+    "Myverol 18–92": "distilled glycerol monolinoleate",
+    "propranolol HCl": "loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Individual drug loadings were not identified for the pH and ionic-strength experiments."
+  },
+  {
+   "label": "M99_blank",
+   "comp": {},
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate"
+   },
+   "drug_loaded": false,
+   "note": "Unmodified matrix in swelling and emulsification studies."
+  },
+  {
+   "label": "M99_OA5_blank",
+   "comp": {
+    "oleic acid": 5
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "propranolol HCl": "0%"
+   },
+   "drug_loaded": false,
+   "note": null
+  },
+  {
+   "label": "M99_OA10_blank",
+   "comp": {
+    "oleic acid": 10
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate"
+   },
+   "drug_loaded": false,
+   "note": "Swelling measured in phosphate buffer."
+  },
+  {
+   "label": "M99_OA0_PRO10",
+   "comp": {
+    "oleic acid": 0
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "propranolol HCl": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Lower endpoint of the 0–5% oleic acid range that fragmented in HCl."
+  },
+  {
+   "label": "M99_OA5_PRO10",
+   "comp": {
+    "oleic acid": 5
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "propranolol HCl": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Upper endpoint of the 0–5% oleic acid range that fragmented in HCl."
+  },
+  {
+   "label": "M99_OA10_PRO10",
+   "comp": {
+    "oleic acid": 10
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "propranolol HCl": "10%"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "M99_OA15_PRO10",
+   "comp": {
+    "oleic acid": 15
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "propranolol HCl": "10%"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "M99_OA5_PRO_intermediate",
+   "comp": {
+    "oleic acid": 5
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "propranolol HCl": "intermediate drug loading within 0–6%; exact levels unavailable"
+   },
+   "drug_loaded": true,
+   "note": "Series placeholder for unresolved intermediate compositions."
+  },
+  {
+   "label": "M99_OA5_PRO6",
+   "comp": {
+    "oleic acid": 5
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "propranolol HCl": "6%"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "M99_GUA_OA_series",
+   "comp": {},
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "guaifenesin": "loading unspecified",
+    "oleic acid": "varied; individual concentrations unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Series placeholder; individual compositions cannot be distinguished from the caption or text."
+  },
+  {
+   "label": "M99_CPM",
+   "comp": {},
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "chlorpheniramine maleate": "loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Bile salts were added to the medium."
+  },
+  {
+   "label": "M1892_blank",
+   "comp": {},
+   "extra": {
+    "Myverol 18-92": "neat monoglyceride matrix (blank)"
+   },
+   "drug_loaded": false,
+   "note": "Contains free fatty acids (>95% non-ionic monoglycerides)"
+  },
+  {
+   "label": "M1892_PrHCl",
+   "comp": {},
+   "extra": {
+    "Myverol 18-92": "matrix base",
+    "propranolol hydrochloride": "5 or 10% w/w (not specified)"
+   },
+   "drug_loaded": true,
+   "note": "Exact propranolol HCl loading (5 or 10% w/w) not specified for Fig 2 and Fig 9"
+  },
+  {
+   "label": "M1899_blank",
+   "comp": {},
+   "extra": {
+    "Myverol 18-99": "neat monoglyceride matrix (blank)"
+   },
+   "drug_loaded": false,
+   "note": "Supplier spec: acid value <3 (~1.7% free fatty acids)"
+  },
+  {
+   "label": "M1899_OA_Gua",
+   "comp": {},
+   "extra": {
+    "Myverol 18-99": "matrix base",
+    "oleic acid": "various concentrations (only in Fig 5 legend)",
+    "guaifenesin": "5 or 10% w/w (not specified)"
+   },
+   "drug_loaded": true,
+   "note": "Exact oleic acid levels and guaifenesin loading not stated in text"
+  },
+  {
+   "label": "M1899_CPM",
+   "comp": {},
+   "extra": {
+    "Myverol 18-99": "matrix base",
+    "chlorpheniramine maleate": "5 or 10% w/w (not specified)"
+   },
+   "drug_loaded": true,
+   "note": "Exact chlorpheniramine maleate loading (5 or 10% w/w) not specified"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "pH comparison and medium switch",
+   "labels": [
+    "M92_PRO"
+   ],
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 N HCl or 0.1 M pH 7.4 phosphate buffer; additional buffer-to-HCl switch after 24 h",
+   "volume_ml": 300,
+   "apparatus": "membraneless",
+   "figure": "Fig. 2"
+  },
+  {
+   "test": "oleic acid concentration in HCl",
+   "labels": [
+    "M99_OA10_PRO10",
+    "M99_OA15_PRO10"
+   ],
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 N HCl",
+   "volume_ml": 300,
+   "apparatus": "membraneless",
+   "figure": "Fig. 4A"
+  },
+  {
+   "test": "oleic acid concentration in phosphate buffer",
+   "labels": [
+    "M99_OA0_PRO10",
+    "M99_OA5_PRO10",
+    "M99_OA10_PRO10",
+    "M99_OA15_PRO10"
+   ],
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 M pH 7.4 phosphate buffer",
+   "volume_ml": 300,
+   "apparatus": "membraneless",
+   "figure": "Fig. 4B"
+  },
+  {
+   "test": "guaifenesin release at different oleic acid concentrations",
+   "labels": [
+    "M99_GUA_OA_series"
+   ],
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 N HCl or 0.1 M pH 7.4 phosphate buffer",
+   "volume_ml": 300,
+   "apparatus": "membraneless",
+   "figure": "Fig. 5A,B"
+  },
+  {
+   "test": "propranolol HCl loading in HCl",
+   "labels": [
+    "M99_OA5_PRO_intermediate",
+    "M99_OA5_PRO6"
+   ],
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 N HCl",
+   "volume_ml": 300,
+   "apparatus": "membraneless",
+   "figure": "Fig. 7A"
+  },
+  {
+   "test": "propranolol HCl loading in phosphate buffer",
+   "labels": [
+    "M99_OA5_PRO_intermediate",
+    "M99_OA5_PRO6"
+   ],
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 M pH 7.4 phosphate buffer",
+   "volume_ml": 300,
+   "apparatus": "membraneless",
+   "figure": "Fig. 7B"
+  },
+  {
+   "test": "ionic strength",
+   "labels": [
+    "M92_PRO"
+   ],
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 M pH 7.4 phosphate buffer adjusted with sodium chloride",
+   "volume_ml": 300,
+   "apparatus": "membraneless",
+   "figure": "Fig. 9"
+  },
+  {
+   "test": "chlorpheniramine maleate release without dialysis tubing",
+   "labels": [
+    "M99_CPM"
+   ],
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 M pH 7.4 phosphate buffer with 5 mM sodium cholate or deoxycholic acid",
+   "volume_ml": 300,
+   "apparatus": "membraneless",
+   "figure": "Fig. 11"
+  },
+  {
+   "test": "free chlorpheniramine maleate release through dialysis tubing",
+   "labels": [
+    "M99_CPM"
+   ],
+   "sample": "drug-containing matrix within dialysis membrane tubing",
+   "medium": "0.1 M pH 7.4 phosphate buffer with 5 mM bile salts; salt for reported point unspecified",
+   "volume_ml": 300,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig. 11"
+  },
+  {
+   "test": "R8 [agy] Fig 7A",
+   "labels": [
+    "M99_OA5_PRO6",
+    "M99_OA5_PRO_intermediate"
+   ],
+   "sample": "1–3 g matrix in 5 cm diameter Petri dish",
+   "medium": "0.1 N HCl",
+   "volume_ml": 300,
+   "apparatus": "membraneless",
+   "figure": "Fig 7A"
+  },
+  {
+   "test": "R9 [agy] Fig 7B",
+   "labels": [
+    "M99_OA5_PRO6",
+    "M99_OA5_PRO_intermediate"
+   ],
+   "sample": "1–3 g matrix in 5 cm diameter Petri dish",
+   "medium": "0.1 M pH 7.4 phosphate buffer",
+   "volume_ml": 300,
+   "apparatus": "membraneless",
+   "figure": "Fig 7B"
+  },
+  {
+   "test": "R12 [agy] Fig 11",
+   "labels": [
+    "M1899_CPM"
+   ],
+   "sample": "1–3 g matrix in Spectra/Por dialysis tubing (MWCO=6000–8000)",
+   "medium": "0.1 M pH 7.4 phosphate buffer with 5 mM bile salts (sodium cholate or deoxycholic acid)",
+   "volume_ml": 300,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 11"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

@@ -1,0 +1,570 @@
+{
+ "pmid": "35214184",
+ "pmcid": "PMC8879243",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "In situ forming GMO/PBS lamellar precursor transitioning into bulk gel upon hydration for local cardiac application"
+ },
+ "system": "Glycerol monooleate (GMO) and 10 mM PBS",
+ "route": {
+  "intended": "local cardiac (epicardial / myocardial)",
+  "in_vivo": "epicardial injection on ventral cardiac plane (mouse, left ventricle antero-apical region, 27½ G)"
+ },
+ "drugs": [
+  {
+   "name": "fluorescein",
+   "salt_form": "disodium salt",
+   "loading_raw": "0.5 mg/g",
+   "src": "Section 2.2 text; Table 2"
+  },
+  {
+   "name": "methylene blue",
+   "salt_form": null,
+   "loading_raw": "0.5 mg/g",
+   "src": "Section 2.2 text; Table 2"
+  },
+  {
+   "name": "nile red",
+   "salt_form": null,
+   "loading_raw": "0.5 mg/g",
+   "src": "Section 2.2 text; Table 2"
+  }
+ ],
+ "comp_unit": "% w/w of lamellar phase (drug added at 0.5 mg/g)",
+ "formulations": [
+  {
+   "label": "Empty",
+   "comp": {
+    "GMO": 80,
+    "PBS": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "10 mM PBS; forms gel in excess PBS pH 7.4; called LLC in in vivo study",
+   "src": "Section 2.2 text; Table 3"
+  },
+  {
+   "label": "Fluorescein Disodium Salt",
+   "comp": {
+    "GMO": 80,
+    "PBS": 20
+   },
+   "extra": {
+    "fluorescein disodium salt": "0.5 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "10 mM PBS; drug dissolved in aqueous medium",
+   "src": "Section 2.2 text; Table 3"
+  },
+  {
+   "label": "Methylene Blue",
+   "comp": {
+    "GMO": 80,
+    "PBS": 20
+   },
+   "extra": {
+    "methylene blue": "0.5 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "10 mM PBS; drug dissolved in aqueous medium",
+   "src": "Section 2.2 text; Table 3"
+  },
+  {
+   "label": "Nile Red",
+   "comp": {
+    "GMO": 80,
+    "PBS": 20
+   },
+   "extra": {
+    "nile red": "0.5 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "10 mM PBS; drug solubilized in pre-heated GMO",
+   "src": "Section 2.2 text; Table 3"
+  }
+ ],
+ "phase": [
+  {
+   "label": "Empty",
+   "state": "precursor before hydration (80:20% w/w GMO:PBS)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.1 text; Fig 1A"
+  },
+  {
+   "label": "Empty",
+   "state": "excess PBS pH 7.4",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.1 text; Fig 1B"
+  },
+  {
+   "label": "Fluorescein Disodium Salt",
+   "state": "precursor before hydration (80:20% w/w GMO:PBS)",
+   "temp_raw": "37 ± 1 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "oscillatory rheology",
+   "src": "Section 3.2 text; Fig 7"
+  },
+  {
+   "label": "Fluorescein Disodium Salt",
+   "state": "excess PBS pH 7.4",
+   "temp_raw": "37 ± 1 °C",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "oscillatory rheology",
+   "src": "Section 3.2 text; Fig 7"
+  },
+  {
+   "label": "Methylene Blue",
+   "state": "precursor before hydration (80:20% w/w GMO:PBS)",
+   "temp_raw": "37 ± 1 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "oscillatory rheology",
+   "src": "Section 3.2 text; Fig 7"
+  },
+  {
+   "label": "Methylene Blue",
+   "state": "excess PBS pH 7.4",
+   "temp_raw": "37 ± 1 °C",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "oscillatory rheology",
+   "src": "Section 3.2 text; Fig 7"
+  },
+  {
+   "label": "Nile Red",
+   "state": "precursor before hydration (80:20% w/w GMO:PBS)",
+   "temp_raw": "37 ± 1 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "oscillatory rheology",
+   "src": "Section 3.2 text; Fig 7"
+  },
+  {
+   "label": "Nile Red",
+   "state": "excess PBS pH 7.4",
+   "temp_raw": "37 ± 1 °C",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "oscillatory rheology",
+   "src": "Section 3.2 text; Fig 7"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "Empty",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 68.3,
+   "sd": 1.54,
+   "unit": "kPa",
+   "cond": "37 ± 1 °C, 1 Hz, strain 0.5%, cycle 1 (0–200 s)",
+   "src": "Table 1"
+  },
+  {
+   "label": "Empty",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 1.81,
+   "sd": 0.04,
+   "unit": "kPa",
+   "cond": "37 ± 1 °C, 1 Hz, strain 100%, cycle 1 (0–200 s)",
+   "src": "Table 1"
+  },
+  {
+   "label": "Empty",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 87.26,
+   "sd": 1.24,
+   "unit": "kPa",
+   "cond": "37 ± 1 °C, 1 Hz, strain 0.5%, cycle 2 (200–400 s)",
+   "src": "Table 1"
+  },
+  {
+   "label": "Empty",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 2.14,
+   "sd": 0.08,
+   "unit": "kPa",
+   "cond": "37 ± 1 °C, 1 Hz, strain 100%, cycle 2 (200–400 s)",
+   "src": "Table 1"
+  },
+  {
+   "label": "Empty",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 114.11,
+   "sd": 2.36,
+   "unit": "kPa",
+   "cond": "37 ± 1 °C, 1 Hz, strain 0.5%, cycle 3 (400–600 s)",
+   "src": "Table 1"
+  },
+  {
+   "label": "Empty",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 1.99,
+   "sd": 0.01,
+   "unit": "kPa",
+   "cond": "37 ± 1 °C, 1 Hz, strain 100%, cycle 3 (400–600 s)",
+   "src": "Table 1"
+  },
+  {
+   "label": "Empty",
+   "sample": "precursor",
+   "test": "complex_viscosity",
+   "value": 0.1,
+   "sd": null,
+   "unit": "Pa·s",
+   "cond": "37 ± 1 °C, 0.1–10 Hz, shear stress 1 Pa (approx. value)",
+   "src": "Section 3.2 text; Fig 7"
+  },
+  {
+   "label": "Fluorescein Disodium Salt",
+   "sample": "precursor",
+   "test": "complex_viscosity",
+   "value": 0.1,
+   "sd": null,
+   "unit": "Pa·s",
+   "cond": "37 ± 1 °C, 0.1–10 Hz, shear stress 1 Pa (approx. value)",
+   "src": "Section 3.2 text; Fig 7"
+  },
+  {
+   "label": "Methylene Blue",
+   "sample": "precursor",
+   "test": "complex_viscosity",
+   "value": 0.1,
+   "sd": null,
+   "unit": "Pa·s",
+   "cond": "37 ± 1 °C, 0.1–10 Hz, shear stress 1 Pa (approx. value)",
+   "src": "Section 3.2 text; Fig 7"
+  },
+  {
+   "label": "Nile Red",
+   "sample": "precursor",
+   "test": "complex_viscosity",
+   "value": 0.1,
+   "sd": null,
+   "unit": "Pa·s",
+   "cond": "37 ± 1 °C, 0.1–10 Hz, shear stress 1 Pa (approx. value)",
+   "src": "Section 3.2 text; Fig 7"
+  },
+  {
+   "label": "Empty",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable through 27½ G needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "maintained at ~37 °C for ~3 min prior to injection (10 μL)",
+   "src": "Section 2.9.2 text; Section 3.3.1 text"
+  },
+  {
+   "label": "Empty",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "instantaneous",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "addition of excess PBS pH 7.4 at 37 ± 0.5 °C",
+   "src": "Section 2.4 text; Section 3.2 text"
+  },
+  {
+   "label": "Fluorescein Disodium Salt",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "instantaneous",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "addition of excess PBS pH 7.4 at 37 ± 0.5 °C",
+   "src": "Section 2.4 text; Section 3.2 text; Fig 2C"
+  },
+  {
+   "label": "Methylene Blue",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "instantaneous",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "addition of excess PBS pH 7.4 at 37 ± 0.5 °C",
+   "src": "Section 2.4 text; Section 3.2 text"
+  },
+  {
+   "label": "Nile Red",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "instantaneous",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "addition of excess PBS pH 7.4 at 37 ± 0.5 °C",
+   "src": "Section 2.4 text; Section 3.2 text"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "Fluorescein Disodium Salt",
+    "Methylene Blue"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 50,
+   "sample": "1 mL lamellar phase",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 100,
+   "temp_c": 37,
+   "agitation": "continuous stirring",
+   "replacement": "1 mL withdrawn and replaced with equal volume of fresh medium",
+   "duration_raw": "7 days",
+   "sampling_raw": null,
+   "figure": "Fig 8",
+   "points": [
+    {
+     "label": "Fluorescein Disodium Salt",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 72.13,
+     "pct_hi": null,
+     "sd": 1.18,
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "Fluorescein Disodium Salt",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 92.15,
+     "pct_hi": null,
+     "sd": 1.25,
+     "src": "Section 3.2 text"
+    }
+   ],
+   "kinetics": []
+  },
+  {
+   "test": "R2",
+   "labels": [
+    "Nile Red"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 50,
+   "sample": "1 mL lamellar phase",
+   "medium": "hydroalcoholic mixture (80:20 H2O:EtOH) with 1% Tween80",
+   "medium_ph": null,
+   "volume_ml": 100,
+   "temp_c": 37,
+   "agitation": "continuous stirring",
+   "replacement": "1 mL withdrawn and replaced with equal volume of fresh medium",
+   "duration_raw": "7 days",
+   "sampling_raw": null,
+   "figure": "Fig 8",
+   "points": [
+    {
+     "label": "Nile Red",
+     "t_raw": 2,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2 text"
+    },
+    {
+     "label": "Nile Red",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 8.03,
+     "pct_hi": null,
+     "sd": 1.09,
+     "src": "Section 3.2 text"
+    }
+   ],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "Empty",
+   "is_control": false,
+   "species": "mouse (C57BL/6J, male, 2-month-old, 20–22 g)",
+   "route": "epicardial injection (ventral cardiac plane, left ventricle antero-apical region, 27½ G)",
+   "dose_raw": "10 μL",
+   "sampling_raw": "histology: 1, 3, 7, 14, 28 days; ECHO: baseline, 1, 2/3, 7, 14, 28 days",
+   "metrics": [
+    {
+     "name": "EF_baseline",
+     "value": 59.9,
+     "sd": 4.95,
+     "unit": "%"
+    },
+    {
+     "name": "EF_7d",
+     "value": 59.1,
+     "sd": 4.86,
+     "unit": "%"
+    },
+    {
+     "name": "EF_28d",
+     "value": 57.88,
+     "sd": 3.97,
+     "unit": "%"
+    },
+    {
+     "name": "FS_baseline",
+     "value": 31.6,
+     "sd": 3.36,
+     "unit": "%"
+    },
+    {
+     "name": "FS_7d",
+     "value": 31.03,
+     "sd": 3.85,
+     "unit": "%"
+    },
+    {
+     "name": "FS_28d",
+     "value": 30.43,
+     "sd": 2.16,
+     "unit": "%"
+    },
+    {
+     "name": "LVEDD_baseline_vs_7d",
+     "value": 4.07,
+     "sd": 0.2,
+     "unit": "% (as printed)"
+    },
+    {
+     "name": "LVEDD_7d",
+     "value": 3.75,
+     "sd": 0.31,
+     "unit": "% (as printed)"
+    },
+    {
+     "name": "LVEDD_baseline_vs_28d",
+     "value": 4.07,
+     "sd": 0.19,
+     "unit": "% (as printed)"
+    },
+    {
+     "name": "LVEDD_28d",
+     "value": 4.28,
+     "sd": 0.26,
+     "unit": "% (as printed)"
+    },
+    {
+     "name": "LVESD_baseline",
+     "value": 2.79,
+     "sd": 0.24,
+     "unit": "% (as printed)"
+    },
+    {
+     "name": "LVESD_7d",
+     "value": 2.5,
+     "sd": 0.3,
+     "unit": "% (as printed)"
+    },
+    {
+     "name": "LVESD_28d",
+     "value": 2.99,
+     "sd": 0.24,
+     "unit": "% (as printed)"
+    },
+    {
+     "name": "GLS_baseline",
+     "value": -24.53,
+     "sd": 2.3,
+     "unit": "%"
+    },
+    {
+     "name": "GLS_28d",
+     "value": -22.51,
+     "sd": 2.73,
+     "unit": "%"
+    },
+    {
+     "name": "GCS_baseline",
+     "value": -25.34,
+     "sd": 2.1,
+     "unit": "%"
+    },
+    {
+     "name": "GCS_28d",
+     "value": -23.32,
+     "sd": 4.36,
+     "unit": "%"
+    }
+   ],
+   "note": "Called LLC; visible at 1–3 d, biodegraded by 7 d; no inflammation, necrosis, apoptosis, or hypertrophy; ~5% overall 24 h mortality",
+   "src": "Section 2.9.2 text; Section 3.3 text"
+  },
+  {
+   "label": "saline",
+   "is_control": true,
+   "species": "mouse (C57BL/6J, male, 2-month-old, 20–22 g)",
+   "route": "epicardial injection (ventral cardiac plane, left ventricle antero-apical region, 27½ G)",
+   "dose_raw": "10 μL",
+   "sampling_raw": "histology: 1, 3, 7, 14, 28 days; ECHO: baseline, 1, 2/3, 7, 14, 28 days",
+   "metrics": [],
+   "note": "Sham control; no inflammation, necrosis, apoptosis, hypertrophy, or ECHO parameter changes over 28 days (ECHO data not shown)",
+   "src": "Section 2.9.2 text; Section 3.3 text"
+  }
+ ],
+ "digitize": [
+  "Fig 8: release curves of 3 model drug-loaded formulations over 7 days",
+  "Fig 3: G', G'', and complex viscosity vs frequency (0.1–10 Hz) of Empty lamellar and cubic phases at 25 and 37 °C",
+  "Fig 5: complex viscosity vs frequency (0.1–10 Hz) of Empty lamellar phase before and after autoclaving at 37 °C",
+  "Fig 7: complex viscosity vs frequency (0.1–10 Hz) of Empty and 3 drug-loaded lamellar and cubic phases at 37 °C (8 curves)",
+  "Fig 9: in vitro weight loss degradation curves of Empty and 3 drug-loaded cubic phases over 8 h and 1 week"
+ ],
+ "flags": [
+  "Cubic phase was not confirmed by SAXS/XRD; inferred only from PLM isotropy (Empty) and oscillatory rheology.",
+  "Nile Red release used 80:20 H2O:EtOH with 1% Tween 80 (Section 2.6), though Fig 8 caption states pH 7.4 buffer for all.",
+  "Only model dyes were tested in vitro; in vivo cardiac study tested only drug-free formulation (called LLC, mapped to Empty).",
+  "Table 3 water uptake (80.20–89.26%) via (Mcp-Mlp)/Mcp*100 implies ~84–91 wt% total water, exceeding typical bulk GMO cubic hydration (~40 wt%).",
+  "Section 3.3.2 prints LVEDD and LVESD units as % instead of mm, and baseline LVEDD SD as both 0.2 and 0.19.",
+  "Text has figure numbering typos: Section 3.2 cites Fig 7 once for release (Fig 8); Section 3.3.2 cites Fig 10A/E/F for Fig 11A/E/F."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

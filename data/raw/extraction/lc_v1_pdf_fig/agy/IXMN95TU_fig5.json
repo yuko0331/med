@@ -1,0 +1,346 @@
+{
+ "task_id": "IXMN95TU_fig5",
+ "image_size": [
+  811,
+  767
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "release",
+   "plot_bbox_px": [
+    121,
+    108,
+    655,
+    656
+   ],
+   "x_axis": {
+    "title": "time, h",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 121
+     },
+     {
+      "value": 12,
+      "px": 255.5
+     },
+     {
+      "value": 24,
+      "px": 388
+     },
+     {
+      "value": 36,
+      "px": 523
+     },
+     {
+      "value": 48,
+      "px": 655
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "drug released, %",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 656
+     },
+     {
+      "value": 25,
+      "px": 519
+     },
+     {
+      "value": 50,
+      "px": 383
+     },
+     {
+      "value": 75,
+      "px": 245
+     },
+     {
+      "value": 100,
+      "px": 108
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "autoclaving",
+     "label": "GMOrphic80_PEG300_35_15_45",
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        121,
+        656
+       ]
+      },
+      {
+       "x": 1,
+       "y": 15.05,
+       "y_err": 4.2,
+       "px": [
+        132.5,
+        573.5
+       ]
+      },
+      {
+       "x": 3,
+       "y": 35.86,
+       "y_err": 9.67,
+       "px": [
+        154.5,
+        459.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 58.21,
+       "y_err": 6.93,
+       "px": [
+        209.5,
+        337.0
+       ]
+      },
+      {
+       "x": 24,
+       "y": 82.76,
+       "y_err": 6.02,
+       "px": [
+        388.5,
+        202.5
+       ]
+      },
+      {
+       "x": 48,
+       "y": 96.62,
+       "y_err": 4.01,
+       "px": [
+        655.5,
+        126.5
+       ]
+      }
+     ],
+     "note": "Markers at t=0, 1, 3, 8, and 24 h are partially occluded by other series plotted on top; positions were verified from visible square borders, symmetric error bar midpoints, and connecting line segments. Error bar pairing with irradiation at t=1 h is slightly uncertain due to coincident marker centres."
+    },
+    {
+     "legend": "irradiation",
+     "label": "GMOrphic80_PEG300_35_15_45",
+     "style": "open squares (white fill, black border), solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        121,
+        656
+       ]
+      },
+      {
+       "x": 1,
+       "y": 15.05,
+       "y_err": 9.08,
+       "px": [
+        132.5,
+        573.5
+       ]
+      },
+      {
+       "x": 3,
+       "y": 37.32,
+       "y_err": 15.15,
+       "px": [
+        154.5,
+        451.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 57.61,
+       "y_err": 12.5,
+       "px": [
+        209.5,
+        340.3
+       ]
+      },
+      {
+       "x": 24,
+       "y": 81.02,
+       "y_err": 3.74,
+       "px": [
+        388.5,
+        212.0
+       ]
+      },
+      {
+       "x": 48,
+       "y": 95.53,
+       "y_err": 2.19,
+       "px": [
+        655.5,
+        132.5
+       ]
+      }
+     ],
+     "note": "Markers partially overlap other series at all time points; at t=24 h and t=48 h the upper error bar cap is partially occluded by overlapping markers and was determined from the lower cap and symmetric midpoint. Error bar pairing with autoclaving at t=1 h is slightly uncertain due to coincident marker centres."
+    },
+    {
+     "legend": "aseptic filtration",
+     "label": "GMOrphic80_PEG300_35_15_45",
+     "style": "open diamonds (white fill, black border), solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        121,
+        656
+       ]
+      },
+      {
+       "x": 1,
+       "y": 15.24,
+       "y_err": 3.47,
+       "px": [
+        132.5,
+        572.5
+       ]
+      },
+      {
+       "x": 3,
+       "y": 36.59,
+       "y_err": 7.94,
+       "px": [
+        154.5,
+        455.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 59.62,
+       "y_err": 6.75,
+       "px": [
+        209.5,
+        329.3
+       ]
+      },
+      {
+       "x": 24,
+       "y": 84.49,
+       "y_err": 6.66,
+       "px": [
+        388.5,
+        193.0
+       ]
+      },
+      {
+       "x": 48,
+       "y": 95.4,
+       "y_err": 5.29,
+       "px": [
+        655.5,
+        133.2
+       ]
+      }
+     ],
+     "note": "Markers at t=0, 1, and 48 h heavily overlap other series; positions were verified from diamond vertices and connecting line trajectories. Error bar pairing at t=48 h has minor uncertainty due to tight clustering of three markers."
+    },
+    {
+     "legend": "control",
+     "label": "GMOrphic80_PEG300_35_15_45",
+     "style": "filled black diamonds, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        121,
+        656
+       ]
+      },
+      {
+       "x": 1,
+       "y": 14.32,
+       "y_err": 3.38,
+       "px": [
+        132.5,
+        577.5
+       ]
+      },
+      {
+       "x": 3,
+       "y": 34.58,
+       "y_err": 12.82,
+       "px": [
+        154.5,
+        466.5
+       ]
+      },
+      {
+       "x": 8,
+       "y": 55.58,
+       "y_err": 12.77,
+       "px": [
+        209.5,
+        351.4
+       ]
+      },
+      {
+       "x": 24,
+       "y": 80.44,
+       "y_err": 5.61,
+       "px": [
+        388.5,
+        215.2
+       ]
+      },
+      {
+       "x": 48,
+       "y": 95.13,
+       "y_err": 4.61,
+       "px": [
+        655.5,
+        134.7
+       ]
+      }
+     ],
+     "note": "Drawn as the frontmost marker layer; overlaps other markers at t=0, 1, 3, 24, and 48 h. Error bar pairing at t=48 h has minor uncertainty due to tight clustering of markers."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Single-panel release plot comparing three sterilization methods (autoclaving, irradiation, aseptic filtration) and unsterilized control on formulation GMOrphic80_PEG300_35_15_45. All four curves are very close, causing marker and error-bar overlap at every sampling time (0, 1, 3, 8, 24, 48 h); marker centres were resolved via marker borders, z-order, and linear interpolation of connecting segments, while a few overlapping error-bar cap assignments at t=1 h and t=48 h carry minor uncertainty."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "IXMN95TU_fig5.png",
+  "size": [
+   811,
+   767
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

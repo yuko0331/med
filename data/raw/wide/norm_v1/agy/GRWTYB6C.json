@@ -1,0 +1,416 @@
+{
+ "study_id": "GRWTYB6C",
+ "formulations": [
+  {
+   "label": "F1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 29.81,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "phosphatidylcholine",
+     "canonical": "EPC",
+     "class": "phospholipid",
+     "wt_pct": 39.75,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 19.88,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.93,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ammonium chloride",
+     "canonical": "other:ammonium_chloride",
+     "class": "salt",
+     "wt_pct": 0.01,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "doxorubicin hydrochloride",
+     "wt_pct": 0.62,
+     "raw": "6 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Injectable lamellar precursor before hydration. Vehicle: monoolein 30%, phosphatidylcholine (specified as egg lecithin in Materials, mapped to EPC) 40%, TA (tocopherol acetate) 20%, TPGS 0% (absent, omitted), and 10% w/w NH4Cl-spiked ethanol (1 mg NH4Cl per mL ethanol; using ethanol density 0.789 g/mL gives 9.987% ethanol + 0.013% NH4Cl in vehicle). Vehicle density calculated from canonical densities = 0.9593 g/mL (104.24 mL per 100 g vehicle); adding DOX at 6 mg/mL adds 0.6254 g DOX per 100 g vehicle (scale factor 0.99378)."
+  },
+  {
+   "label": "F2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 29.81,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "phosphatidylcholine",
+     "canonical": "EPC",
+     "class": "phospholipid",
+     "wt_pct": 39.75,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 17.39,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "TPGS",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 2.48,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.93,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ammonium chloride",
+     "canonical": "other:ammonium_chloride",
+     "class": "salt",
+     "wt_pct": 0.01,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "doxorubicin hydrochloride",
+     "wt_pct": 0.62,
+     "raw": "6 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "Injectable lamellar precursor before hydration. Vehicle: monoolein 30%, phosphatidylcholine (egg lecithin, EPC) 40%, TA (tocopherol acetate) 17.5%, TPGS 2.5%, and 10% w/w NH4Cl-spiked ethanol (1 mg/mL ethanol; density 0.789 g/mL gives 9.987% ethanol + 0.013% NH4Cl in vehicle). Vehicle density from canonical densities = 0.9603 g/mL (104.14 mL per 100 g vehicle); adding DOX at 6 mg/mL adds 0.6248 g DOX per 100 g vehicle (scale factor 0.99379)."
+  },
+  {
+   "label": "F3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 29.81,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "phosphatidylcholine",
+     "canonical": "EPC",
+     "class": "phospholipid",
+     "wt_pct": 39.75,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 14.91,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "TPGS",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 4.97,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.93,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ammonium chloride",
+     "canonical": "other:ammonium_chloride",
+     "class": "salt",
+     "wt_pct": 0.01,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "doxorubicin hydrochloride",
+     "wt_pct": 0.62,
+     "raw": "6 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Injectable lamellar precursor before hydration. Vehicle: monoolein 30%, phosphatidylcholine (egg lecithin, EPC) 40%, TA (tocopherol acetate) 15%, TPGS 5%, and 10% w/w NH4Cl-spiked ethanol (1 mg/mL ethanol; density 0.789 g/mL gives 9.987% ethanol + 0.013% NH4Cl in vehicle). Vehicle density from canonical densities = 0.9612 g/mL (104.03 mL per 100 g vehicle); adding DOX at 6 mg/mL adds 0.6242 g DOX per 100 g vehicle (scale factor 0.99380)."
+  },
+  {
+   "label": "F4",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 29.81,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "phosphatidylcholine",
+     "canonical": "EPC",
+     "class": "phospholipid",
+     "wt_pct": 39.75,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 9.94,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "TPGS",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 9.94,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.93,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ammonium chloride",
+     "canonical": "other:ammonium_chloride",
+     "class": "salt",
+     "wt_pct": 0.01,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "doxorubicin hydrochloride",
+     "wt_pct": 0.62,
+     "raw": "6 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Injectable lamellar precursor before hydration. Vehicle: monoolein 30%, phosphatidylcholine (egg lecithin, EPC) 40%, TA (tocopherol acetate) 10%, TPGS 10%, and 10% w/w NH4Cl-spiked ethanol (1 mg/mL ethanol; density 0.789 g/mL gives 9.987% ethanol + 0.013% NH4Cl in vehicle). Vehicle density from canonical densities = 0.9632 g/mL (103.82 mL per 100 g vehicle); adding DOX at 6 mg/mL adds 0.6229 g DOX per 100 g vehicle (scale factor 0.99381)."
+  },
+  {
+   "label": "L3C-ICG",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "phosphatidylcholine",
+     "canonical": "EPC",
+     "class": "phospholipid",
+     "wt_pct": 40.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TPGS",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.99,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ammonium chloride",
+     "canonical": "other:ammonium_chloride",
+     "class": "salt",
+     "wt_pct": 0.01,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "ICG-loaded F4 precursor for intratumoral fluorescence imaging. Missing: indocyanine green (ICG) loading is not reported in mg/mL or wt% (article only states it was formulated similarly and 0.05 mL corresponding to 5 mg/kg equivalent was injected intratumorally in BALB/c mice without reporting mouse weight). Components shown are the unscaled F4 vehicle wt% before ICG addition."
+  },
+  {
+   "label": "L3C (batch unspecified)",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "phosphatidylcholine",
+     "canonical": "EPC",
+     "class": "phospholipid",
+     "wt_pct": 40.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.99,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ammonium chloride",
+     "canonical": "other:ammonium_chloride",
+     "class": "salt",
+     "wt_pct": 0.01,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 80.0,
+   "notes": "Unassigned L3C precursor used in rheology, POM/SAXS, depot formation, and in vitro biocompatibility studies. Missing: individual wt% of TA (tocopherol acetate, 10-20% w/w across F1-F4) and TPGS (0-10% w/w across F1-F4), which together constitute the remaining 20% w/w of the vehicle, and whether DOX (6 mg/mL) was included."
+  },
+  {
+   "label": "F1_blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "monoolein",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "phosphatidylcholine",
+     "canonical": "EPC",
+     "class": "phospholipid",
+     "wt_pct": 40.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TA",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.99,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ammonium chloride",
+     "canonical": "other:ammonium_chloride",
+     "class": "salt",
+     "wt_pct": 0.01,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Drug-free F1 lamellar precursor vehicle: monoolein 30% w/w, phosphatidylcholine (egg lecithin, EPC) 40% w/w, TA (tocopherol acetate) 20% w/w, TPGS 0% w/w (absent, omitted), and 10% w/w NH4Cl-spiked ethanol (1 mg NH4Cl per mL ethanol; using ethanol density 0.789 g/mL gives 9.99% ethanol and 0.01% ammonium chloride)."
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro DOX release",
+   "label": "F1",
+   "dose_mg": 3.0,
+   "sample_amount": "0.5 mL of the L3C-DOX sample",
+   "area_cm2": null,
+   "how": "0.5 mL x 6 mg/mL",
+   "evidence": "The DOX-loaded L3C formulation (L3C-DOX) was formulated by adding and mixing DOX (6 mg/mL) with the L3C vehicle system... Briefly, 0.5 mL of the L3C-DOX sample was placed at the bottom of a tube."
+  },
+  {
+   "test": "In vitro DOX release",
+   "label": "F2",
+   "dose_mg": 3.0,
+   "sample_amount": "0.5 mL of the L3C-DOX sample",
+   "area_cm2": null,
+   "how": "0.5 mL x 6 mg/mL",
+   "evidence": "The DOX-loaded L3C formulation (L3C-DOX) was formulated by adding and mixing DOX (6 mg/mL) with the L3C vehicle system... Briefly, 0.5 mL of the L3C-DOX sample was placed at the bottom of a tube."
+  },
+  {
+   "test": "In vitro DOX release",
+   "label": "F3",
+   "dose_mg": 3.0,
+   "sample_amount": "0.5 mL of the L3C-DOX sample",
+   "area_cm2": null,
+   "how": "0.5 mL x 6 mg/mL",
+   "evidence": "The DOX-loaded L3C formulation (L3C-DOX) was formulated by adding and mixing DOX (6 mg/mL) with the L3C vehicle system... Briefly, 0.5 mL of the L3C-DOX sample was placed at the bottom of a tube."
+  },
+  {
+   "test": "In vitro DOX release",
+   "label": "F4",
+   "dose_mg": 3.0,
+   "sample_amount": "0.5 mL of the L3C-DOX sample",
+   "area_cm2": null,
+   "how": "0.5 mL x 6 mg/mL",
+   "evidence": "The DOX-loaded L3C formulation (L3C-DOX) was formulated by adding and mixing DOX (6 mg/mL) with the L3C vehicle system... Briefly, 0.5 mL of the L3C-DOX sample was placed at the bottom of a tube."
+  }
+ ],
+ "flags": [
+  "Table 1 footnote states TA and TPGS % w/w are of the total formulation, whereas the Experimental Section states the L3C vehicle (monoolein 30%, phosphatidylcholine 40%, TA+TPGS 20%, ethanol 10% = 100% w/w) was prepared first and DOX (6 mg/mL) was mixed with the vehicle; vehicle percentages were therefore scaled for DOX addition in F1-F4.",
+  "DOX loading is given per volume (6 mg/mL) without a measured precursor density; converting via ideal mixture densities from the canonical component table (0.959-0.963 g/mL across F1-F4) yields 0.62 wt% doxorubicin hydrochloride regardless of whether 6 mg/mL refers to per mL of vehicle or per mL of final precursor.",
+  "Ethanol (10% w/w of vehicle) was spiked with ammonium chloride (1 mg/mL ethanol; mapped to other:ammonium_chloride, class salt), giving 9.99 wt% ethanol and 0.01 wt% ammonium chloride in the vehicle using ethanol density 0.789 g/mL.",
+  "Phosphatidylcholine is specified as Phosphatidylcholine (egg lecithin) in Materials and mapped to EPC (density 1.03 g/mL, identical to PC and lecithin).",
+  "L3C-ICG loading is not directly reported in mg/mL or wt% (only 0.05 mL = 5 mg/kg equivalent intratumorally in BALB/c mice without body weight, which would correspond to ~2.5 mg/mL if 25 g mouse weight is inferred from 50 uL L3C-DOX = 12 mg/kg); marked complete: false.",
+  "Rat s.c. biodegradation study of F1 reports 0.5 mL in Experimental Section (p. C) vs 0.1 mL in Results and Discussion (p. G)."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

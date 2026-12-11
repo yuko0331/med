@@ -1,0 +1,789 @@
+{
+ "task_id": "EVZZNWBL_fig1",
+ "image_size": [
+  910,
+  662
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    126,
+    102,
+    874,
+    571
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 126
+     },
+     {
+      "value": 24,
+      "px": 198
+     },
+     {
+      "value": 48,
+      "px": 269
+     },
+     {
+      "value": 72,
+      "px": 341
+     },
+     {
+      "value": 96,
+      "px": 413
+     },
+     {
+      "value": 120,
+      "px": 485
+     },
+     {
+      "value": 144,
+      "px": 556
+     },
+     {
+      "value": 168,
+      "px": 628
+     },
+     {
+      "value": 192,
+      "px": 700
+     },
+     {
+      "value": 216,
+      "px": 773
+     },
+     {
+      "value": 240,
+      "px": 844
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Clonidine release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 571
+     },
+     {
+      "value": 20,
+      "px": 477
+     },
+     {
+      "value": 40,
+      "px": 383
+     },
+     {
+      "value": 60,
+      "px": 290
+     },
+     {
+      "value": 80,
+      "px": 196
+     },
+     {
+      "value": 100,
+      "px": 102
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "CUBIC REF",
+     "label": "CUBIC REF",
+     "style": "Filled black circles with capped vertical error bars.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        126,
+        571
+       ]
+      },
+      {
+       "x": 6,
+       "y": 24.9,
+       "y_err": null,
+       "px": [
+        144,
+        454
+       ]
+      },
+      {
+       "x": 12,
+       "y": 33.0,
+       "y_err": 1.5,
+       "px": [
+        162,
+        416
+       ]
+      },
+      {
+       "x": 24,
+       "y": 44.6,
+       "y_err": 1.6,
+       "px": [
+        198,
+        362
+       ]
+      },
+      {
+       "x": 48,
+       "y": 59.5,
+       "y_err": 2.2,
+       "px": [
+        269,
+        292
+       ]
+      },
+      {
+       "x": 72,
+       "y": 71.0,
+       "y_err": 1.8,
+       "px": [
+        341,
+        238
+       ]
+      },
+      {
+       "x": 96,
+       "y": 76.1,
+       "y_err": 1.8,
+       "px": [
+        413,
+        214
+       ]
+      },
+      {
+       "x": 144,
+       "y": 84.9,
+       "y_err": 2.5,
+       "px": [
+        556,
+        173
+       ]
+      },
+      {
+       "x": 240,
+       "y": 87.6,
+       "y_err": 2.6,
+       "px": [
+        844,
+        160
+       ]
+      }
+     ],
+     "note": "The circle is the upper marker at 12 and 24 h and the lower marker from 72 h onward. At 6 and 48 h its outline overlaps other symbols. The 6 h error-bar caps cannot be assigned separately."
+    },
+    {
+     "legend": "F2",
+     "label": "F2",
+     "style": "Filled black squares with capped vertical error bars.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        126,
+        571
+       ]
+      },
+      {
+       "x": 6,
+       "y": 23.2,
+       "y_err": null,
+       "px": [
+        144,
+        462
+       ]
+      },
+      {
+       "x": 12,
+       "y": 29.4,
+       "y_err": null,
+       "px": [
+        162,
+        433
+       ]
+      },
+      {
+       "x": 24,
+       "y": 39.4,
+       "y_err": null,
+       "px": [
+        198,
+        386
+       ]
+      },
+      {
+       "x": 48,
+       "y": 60.6,
+       "y_err": 2.2,
+       "px": [
+        269,
+        287
+       ]
+      },
+      {
+       "x": 72,
+       "y": 74.4,
+       "y_err": 2.2,
+       "px": [
+        341,
+        222
+       ]
+      },
+      {
+       "x": 96,
+       "y": 82.7,
+       "y_err": 2.2,
+       "px": [
+        413,
+        183
+       ]
+      },
+      {
+       "x": 144,
+       "y": 89.8,
+       "y_err": 3.9,
+       "px": [
+        556,
+        150
+       ]
+      },
+      {
+       "x": 240,
+       "y": 92.5,
+       "y_err": 2.3,
+       "px": [
+        844,
+        137
+       ]
+      }
+     ],
+     "note": "The square partly overlaps the triangle at 6, 12, 24 and 48 h. Separate square error-bar lengths are unreadable at 6–24 h. Cap assignments at 48, 144 and 240 h are approximate."
+    },
+    {
+     "legend": "F6",
+     "label": "F6",
+     "style": "Filled black upward-pointing triangles with capped vertical error bars.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        126,
+        571
+       ]
+      },
+      {
+       "x": 6,
+       "y": 23.9,
+       "y_err": null,
+       "px": [
+        144,
+        459
+       ]
+      },
+      {
+       "x": 12,
+       "y": 30.5,
+       "y_err": null,
+       "px": [
+        162,
+        428
+       ]
+      },
+      {
+       "x": 24,
+       "y": 41.2,
+       "y_err": null,
+       "px": [
+        198,
+        378
+       ]
+      },
+      {
+       "x": 48,
+       "y": 60.8,
+       "y_err": 5.8,
+       "px": [
+        269,
+        286
+       ]
+      },
+      {
+       "x": 72,
+       "y": 72.1,
+       "y_err": 7.3,
+       "px": [
+        341,
+        233
+       ]
+      },
+      {
+       "x": 96,
+       "y": 79.1,
+       "y_err": null,
+       "px": [
+        413,
+        200
+       ]
+      },
+      {
+       "x": 144,
+       "y": 87.4,
+       "y_err": 4.3,
+       "px": [
+        556,
+        161
+       ]
+      },
+      {
+       "x": 240,
+       "y": 91.5,
+       "y_err": 4.2,
+       "px": [
+        844,
+        142
+       ]
+      }
+     ],
+     "note": "Triangle centers at 6–48 h are approximate because the symbols overlap. At 144 h the theory lines obscure the triangle, so its center is estimated from the apparent cap pair. The long bars at 48 and 72 h are assigned to F6 from their midpoints. Cap assignments at 144 and 240 h are uncertain."
+    },
+    {
+     "legend": "Theory",
+     "label": null,
+     "style": "Solid black line without markers, uppermost of the three traces at the right edge.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        126,
+        571
+       ]
+      },
+      {
+       "x": 2.0,
+       "y": 10.7,
+       "y_err": null,
+       "px": [
+        132,
+        521
+       ]
+      },
+      {
+       "x": 4.7,
+       "y": 18.6,
+       "y_err": null,
+       "px": [
+        140,
+        484
+       ]
+      },
+      {
+       "x": 9.7,
+       "y": 27.7,
+       "y_err": null,
+       "px": [
+        155,
+        441
+       ]
+      },
+      {
+       "x": 14.0,
+       "y": 33.7,
+       "y_err": null,
+       "px": [
+        168,
+        413
+       ]
+      },
+      {
+       "x": 16.4,
+       "y": 34.1,
+       "y_err": null,
+       "px": [
+        175,
+        411
+       ]
+      },
+      {
+       "x": 21.7,
+       "y": 40.1,
+       "y_err": null,
+       "px": [
+        191,
+        383
+       ]
+      },
+      {
+       "x": 32.1,
+       "y": 49.5,
+       "y_err": null,
+       "px": [
+        222,
+        339
+       ]
+      },
+      {
+       "x": 50.5,
+       "y": 62.3,
+       "y_err": null,
+       "px": [
+        277,
+        279
+       ]
+      },
+      {
+       "x": 68.2,
+       "y": 70.8,
+       "y_err": null,
+       "px": [
+        330,
+        239
+       ]
+      },
+      {
+       "x": 93.3,
+       "y": 78.9,
+       "y_err": null,
+       "px": [
+        405,
+        201
+       ]
+      },
+      {
+       "x": 110.3,
+       "y": 82.9,
+       "y_err": null,
+       "px": [
+        456,
+        182
+       ]
+      },
+      {
+       "x": 138.4,
+       "y": 86.6,
+       "y_err": null,
+       "px": [
+        540,
+        165
+       ]
+      },
+      {
+       "x": 158.4,
+       "y": 88.5,
+       "y_err": null,
+       "px": [
+        600,
+        156
+       ]
+      },
+      {
+       "x": 167.8,
+       "y": 89.3,
+       "y_err": null,
+       "px": [
+        628,
+        152
+       ]
+      },
+      {
+       "x": 191.9,
+       "y": 90.4,
+       "y_err": null,
+       "px": [
+        700,
+        147
+       ]
+      },
+      {
+       "x": 216.3,
+       "y": 91.5,
+       "y_err": null,
+       "px": [
+        773,
+        142
+       ]
+      },
+      {
+       "x": 250.0,
+       "y": 91.9,
+       "y_err": null,
+       "px": [
+        874,
+        140
+       ]
+      }
+     ],
+     "note": "Coordinates follow the printed line. The two upper traces share an unresolved stroke over much of the rising portion."
+    },
+    {
+     "legend": "Theory",
+     "label": null,
+     "style": "Solid black line without markers, middle of the three traces at the right edge.",
+     "points": [
+      {
+       "x": 110.3,
+       "y": 82.3,
+       "y_err": null,
+       "px": [
+        456,
+        185
+       ]
+      },
+      {
+       "x": 138.4,
+       "y": 85.7,
+       "y_err": null,
+       "px": [
+        540,
+        169
+       ]
+      },
+      {
+       "x": 158.4,
+       "y": 87.6,
+       "y_err": null,
+       "px": [
+        600,
+        160
+       ]
+      },
+      {
+       "x": 167.8,
+       "y": 88.5,
+       "y_err": null,
+       "px": [
+        628,
+        156
+       ]
+      },
+      {
+       "x": 191.9,
+       "y": 89.6,
+       "y_err": null,
+       "px": [
+        700,
+        151
+       ]
+      },
+      {
+       "x": 216.3,
+       "y": 90.4,
+       "y_err": null,
+       "px": [
+        773,
+        147
+       ]
+      },
+      {
+       "x": 250.0,
+       "y": 90.8,
+       "y_err": null,
+       "px": [
+        874,
+        145
+       ]
+      }
+     ],
+     "note": "The earlier portion merges with the upper trace. The first listed position is approximate because the two strokes still touch."
+    },
+    {
+     "legend": "Theory",
+     "label": null,
+     "style": "Solid black line without markers, lowest of the three traces at the right edge.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        126,
+        571
+       ]
+      },
+      {
+       "x": 9.7,
+       "y": 26.9,
+       "y_err": null,
+       "px": [
+        155,
+        445
+       ]
+      },
+      {
+       "x": 14.0,
+       "y": 32.4,
+       "y_err": null,
+       "px": [
+        168,
+        419
+       ]
+      },
+      {
+       "x": 16.4,
+       "y": 33.0,
+       "y_err": null,
+       "px": [
+        175,
+        416
+       ]
+      },
+      {
+       "x": 21.7,
+       "y": 38.6,
+       "y_err": null,
+       "px": [
+        191,
+        390
+       ]
+      },
+      {
+       "x": 32.1,
+       "y": 47.8,
+       "y_err": null,
+       "px": [
+        222,
+        347
+       ]
+      },
+      {
+       "x": 50.5,
+       "y": 59.9,
+       "y_err": null,
+       "px": [
+        277,
+        290
+       ]
+      },
+      {
+       "x": 68.2,
+       "y": 68.4,
+       "y_err": null,
+       "px": [
+        330,
+        250
+       ]
+      },
+      {
+       "x": 93.3,
+       "y": 75.9,
+       "y_err": null,
+       "px": [
+        405,
+        215
+       ]
+      },
+      {
+       "x": 110.3,
+       "y": 79.3,
+       "y_err": null,
+       "px": [
+        456,
+        199
+       ]
+      },
+      {
+       "x": 138.4,
+       "y": 82.5,
+       "y_err": null,
+       "px": [
+        540,
+        184
+       ]
+      },
+      {
+       "x": 158.4,
+       "y": 84.2,
+       "y_err": null,
+       "px": [
+        600,
+        176
+       ]
+      },
+      {
+       "x": 167.8,
+       "y": 85.1,
+       "y_err": null,
+       "px": [
+        628,
+        172
+       ]
+      },
+      {
+       "x": 191.9,
+       "y": 86.1,
+       "y_err": null,
+       "px": [
+        700,
+        167
+       ]
+      },
+      {
+       "x": 216.3,
+       "y": 86.8,
+       "y_err": null,
+       "px": [
+        773,
+        164
+       ]
+      },
+      {
+       "x": 250.0,
+       "y": 87.2,
+       "y_err": null,
+       "px": [
+        874,
+        162
+       ]
+      }
+     ],
+     "note": "The initial rise overlaps the other traces. The lower line becomes distinguishable near 10 h."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "The three experimental series share an unresolved marker at the origin. Several vertical error bars occupy the same pixel column. A null error at a nonzero time indicates that a separate cap pair could not be read. The legend gives all three theoretical curves the same line style and no individual formulation labels."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "Overlapping experimental markers and error bars",
+  "Partially coincident theory curves"
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "EVZZNWBL_fig1.png",
+  "size": [
+   910,
+   662
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

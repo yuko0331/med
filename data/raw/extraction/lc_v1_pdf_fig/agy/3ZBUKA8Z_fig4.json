@@ -1,0 +1,886 @@
+{
+ "task_id": "3ZBUKA8Z_fig4",
+ "image_size": [
+  784,
+  1910
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    286,
+    230,
+    730,
+    620
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 286
+     },
+     {
+      "value": 20,
+      "px": 397
+     },
+     {
+      "value": 40,
+      "px": 508
+     },
+     {
+      "value": 60,
+      "px": 619
+     },
+     {
+      "value": 80,
+      "px": 730
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 620
+     },
+     {
+      "value": 20,
+      "px": 542
+     },
+     {
+      "value": 40,
+      "px": 464
+     },
+     {
+      "value": 60,
+      "px": 386
+     },
+     {
+      "value": 80,
+      "px": 308
+     },
+     {
+      "value": 100,
+      "px": 230
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "Control",
+     "label": null,
+     "style": "open black circles with white fill, solid black line",
+     "points": [
+      {
+       "x": 2,
+       "y": 13.6,
+       "y_err": 4.0,
+       "px": [
+        297,
+        567
+       ]
+      },
+      {
+       "x": 4,
+       "y": 21.9,
+       "y_err": 1.9,
+       "px": [
+        308,
+        535
+       ]
+      },
+      {
+       "x": 6,
+       "y": 31.3,
+       "y_err": null,
+       "px": [
+        319,
+        498
+       ]
+      },
+      {
+       "x": 8,
+       "y": 47.6,
+       "y_err": 5.6,
+       "px": [
+        330,
+        435
+       ]
+      },
+      {
+       "x": 16,
+       "y": 77.9,
+       "y_err": 4.7,
+       "px": [
+        375,
+        316
+       ]
+      },
+      {
+       "x": 24,
+       "y": 89.2,
+       "y_err": 7.9,
+       "px": [
+        419,
+        272
+       ]
+      },
+      {
+       "x": 48,
+       "y": 91.5,
+       "y_err": 5.6,
+       "px": [
+        552,
+        263
+       ]
+      },
+      {
+       "x": 72,
+       "y": 92.1,
+       "y_err": 5.5,
+       "px": [
+        686,
+        261
+       ]
+      }
+     ],
+     "note": "At 2 h, lower error bar is occluded by filled markers below; y_err read from upper bar. At 4 h, small error bars lie inside the open circle. At 6 h, no error bar is visible."
+    },
+    {
+     "legend": "BRIJ-95",
+     "label": "BRIJ-95_NTX1",
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 2,
+       "y": 5.1,
+       "y_err": null,
+       "px": [
+        297,
+        600
+       ]
+      },
+      {
+       "x": 4,
+       "y": 13.6,
+       "y_err": 5.6,
+       "px": [
+        308,
+        567
+       ]
+      },
+      {
+       "x": 6,
+       "y": 15.6,
+       "y_err": null,
+       "px": [
+        319,
+        559
+       ]
+      },
+      {
+       "x": 8,
+       "y": 20.8,
+       "y_err": null,
+       "px": [
+        330,
+        539
+       ]
+      },
+      {
+       "x": 16,
+       "y": 29.5,
+       "y_err": 5.3,
+       "px": [
+        375,
+        505
+       ]
+      },
+      {
+       "x": 24,
+       "y": 34.4,
+       "y_err": 5.1,
+       "px": [
+        419,
+        486
+       ]
+      },
+      {
+       "x": 48,
+       "y": 47.4,
+       "y_err": 4.9,
+       "px": [
+        552,
+        435
+       ]
+      },
+      {
+       "x": 72,
+       "y": 58.5,
+       "y_err": 3.5,
+       "px": [
+        686,
+        392
+       ]
+      }
+     ],
+     "note": "One-sided (-SD) lower error bars are drawn for this series; at 2, 6 and 8 h no error bar extends outside the filled square."
+    },
+    {
+     "legend": "BRIJ-80",
+     "label": "BRIJ-80_NTX1",
+     "style": "filled black upward triangles, solid black line",
+     "points": [
+      {
+       "x": 2,
+       "y": 8.7,
+       "y_err": 2.9,
+       "px": [
+        297,
+        586
+       ]
+      },
+      {
+       "x": 4,
+       "y": 16.3,
+       "y_err": 4.6,
+       "px": [
+        308,
+        557
+       ]
+      },
+      {
+       "x": 6,
+       "y": 22.6,
+       "y_err": 4.6,
+       "px": [
+        319,
+        532
+       ]
+      },
+      {
+       "x": 8,
+       "y": 25.4,
+       "y_err": null,
+       "px": [
+        330,
+        521
+       ]
+      },
+      {
+       "x": 16,
+       "y": 34.4,
+       "y_err": null,
+       "px": [
+        375,
+        486
+       ]
+      },
+      {
+       "x": 24,
+       "y": 40.3,
+       "y_err": 3.8,
+       "px": [
+        419,
+        463
+       ]
+      },
+      {
+       "x": 48,
+       "y": 55.8,
+       "y_err": 3.9,
+       "px": [
+        552,
+        402
+       ]
+      },
+      {
+       "x": 72,
+       "y": 66.9,
+       "y_err": 7.3,
+       "px": [
+        686,
+        359
+       ]
+      }
+     ],
+     "note": "One-sided (+SD) upper error bars are drawn for this series. Markers at 2 and 4 h partially overlap with Control and BRIJ-95 markers, with their upper error bar caps visible inside the Control open circles; at 8 and 16 h no error bar extends above the triangle apex."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Early timepoints (2 and 4 h) have partially overlapping markers, but positions are clear from marker outlines and cross-checked with Panel C."
+  },
+  {
+   "panel": "B",
+   "kind": "release",
+   "plot_bbox_px": [
+    294,
+    804,
+    738,
+    1199
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 294
+     },
+     {
+      "value": 20,
+      "px": 405
+     },
+     {
+      "value": 40,
+      "px": 516
+     },
+     {
+      "value": 60,
+      "px": 627
+     },
+     {
+      "value": 80,
+      "px": 738
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1199
+     },
+     {
+      "value": 20,
+      "px": 1120
+     },
+     {
+      "value": 40,
+      "px": 1041
+     },
+     {
+      "value": 60,
+      "px": 962
+     },
+     {
+      "value": 80,
+      "px": 883
+     },
+     {
+      "value": 100,
+      "px": 804
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "Control",
+     "label": null,
+     "style": "open black circles with white fill, solid black line",
+     "points": [
+      {
+       "x": 2,
+       "y": 8.5,
+       "y_err": 1.5,
+       "px": [
+        305,
+        1166
+       ]
+      },
+      {
+       "x": 4,
+       "y": 18.2,
+       "y_err": 2.0,
+       "px": [
+        316,
+        1127
+       ]
+      },
+      {
+       "x": 8,
+       "y": 38.0,
+       "y_err": 4.6,
+       "px": [
+        338,
+        1049
+       ]
+      },
+      {
+       "x": 16,
+       "y": 51.1,
+       "y_err": 0.5,
+       "px": [
+        383,
+        997
+       ]
+      },
+      {
+       "x": 24,
+       "y": 73.9,
+       "y_err": 7.3,
+       "px": [
+        427,
+        907
+       ]
+      },
+      {
+       "x": 48,
+       "y": 82.0,
+       "y_err": 3.8,
+       "px": [
+        560,
+        875
+       ]
+      },
+      {
+       "x": 72,
+       "y": 84.9,
+       "y_err": 4.2,
+       "px": [
+        694,
+        864
+       ]
+      }
+     ],
+     "note": "No 6 h point is drawn in Panel B (straight line connects 4 h directly to 8 h). At 2, 4 and 16 h, small error bar caps are drawn inside the open circle."
+    },
+    {
+     "legend": "BRIJ-80 5% drug",
+     "label": "BRIJ-80_NTX5",
+     "style": "open black upward triangles with white fill, solid black line",
+     "points": [
+      {
+       "x": 2,
+       "y": 13.2,
+       "y_err": 3.7,
+       "px": [
+        305,
+        1147
+       ]
+      },
+      {
+       "x": 4,
+       "y": 16.3,
+       "y_err": 10.9,
+       "px": [
+        316,
+        1135
+       ]
+      },
+      {
+       "x": 8,
+       "y": 25.9,
+       "y_err": 6.4,
+       "px": [
+        338,
+        1097
+       ]
+      },
+      {
+       "x": 16,
+       "y": 30.6,
+       "y_err": 4.6,
+       "px": [
+        383,
+        1078
+       ]
+      },
+      {
+       "x": 24,
+       "y": 35.4,
+       "y_err": 6.7,
+       "px": [
+        427,
+        1059
+       ]
+      },
+      {
+       "x": 48,
+       "y": 44.6,
+       "y_err": 7.4,
+       "px": [
+        560,
+        1023
+       ]
+      },
+      {
+       "x": 72,
+       "y": 51.8,
+       "y_err": 14.2,
+       "px": [
+        694,
+        994
+       ]
+      }
+     ],
+     "note": "No 6 h point is drawn in Panel B. At 4 h, the open triangle overlaps with the Control open circle; the large symmetric error bar (caps at y=1092 and y=1178 px) is centered on this triangle."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Only 7 timepoints (2, 4, 8, 16, 24, 48, 72 h) are plotted in Panel B; 6 h is not drawn."
+  },
+  {
+   "panel": "C",
+   "kind": "release",
+   "plot_bbox_px": [
+    291,
+    1386,
+    736,
+    1781
+   ],
+   "x_axis": {
+    "title": "Time (h^1/2)",
+    "unit": "sqrt_h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 291
+     },
+     {
+      "value": 2,
+      "px": 380
+     },
+     {
+      "value": 4,
+      "px": 469
+     },
+     {
+      "value": 6,
+      "px": 558
+     },
+     {
+      "value": 8,
+      "px": 647
+     },
+     {
+      "value": 10,
+      "px": 736
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cummulative release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 1781
+     },
+     {
+      "value": 10,
+      "px": 1728
+     },
+     {
+      "value": 20,
+      "px": 1676
+     },
+     {
+      "value": 30,
+      "px": 1623
+     },
+     {
+      "value": 40,
+      "px": 1571
+     },
+     {
+      "value": 50,
+      "px": 1518
+     },
+     {
+      "value": 60,
+      "px": 1466
+     },
+     {
+      "value": 70,
+      "px": 1413
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "BRIJ-95",
+     "label": "BRIJ-95_NTX1",
+     "style": "filled black squares, solid black linear fit line",
+     "points": [
+      {
+       "x": 1.41,
+       "y": 5.2,
+       "y_err": null,
+       "px": [
+        354,
+        1753
+       ]
+      },
+      {
+       "x": 2.0,
+       "y": 13.4,
+       "y_err": null,
+       "px": [
+        380,
+        1710
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 15.7,
+       "y_err": null,
+       "px": [
+        400,
+        1698
+       ]
+      },
+      {
+       "x": 2.83,
+       "y": 20.7,
+       "y_err": null,
+       "px": [
+        417,
+        1672
+       ]
+      },
+      {
+       "x": 4.0,
+       "y": 29.4,
+       "y_err": null,
+       "px": [
+        469,
+        1626
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 34.4,
+       "y_err": null,
+       "px": [
+        509,
+        1600
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 47.5,
+       "y_err": null,
+       "px": [
+        599,
+        1531
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 58.4,
+       "y_err": null,
+       "px": [
+        669,
+        1474
+       ]
+      }
+     ],
+     "note": "At x = 4.0, 4.9 and 6.93 h^1/2, the filled squares partially overlap behind the white-filled open triangles of BRIJ-80 5% drug, with top or bottom edges clearly visible."
+    },
+    {
+     "legend": "BRIJ-80 1% drug",
+     "label": "BRIJ-80_NTX1",
+     "style": "filled black upward triangles, solid black linear fit line",
+     "points": [
+      {
+       "x": 1.41,
+       "y": 8.7,
+       "y_err": null,
+       "px": [
+        354,
+        1735
+       ]
+      },
+      {
+       "x": 2.0,
+       "y": 16.3,
+       "y_err": null,
+       "px": [
+        380,
+        1695
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 22.6,
+       "y_err": null,
+       "px": [
+        400,
+        1662
+       ]
+      },
+      {
+       "x": 2.83,
+       "y": 25.4,
+       "y_err": null,
+       "px": [
+        417,
+        1647
+       ]
+      },
+      {
+       "x": 4.0,
+       "y": 34.4,
+       "y_err": null,
+       "px": [
+        469,
+        1600
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 40.3,
+       "y_err": null,
+       "px": [
+        509,
+        1569
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 55.9,
+       "y_err": null,
+       "px": [
+        599,
+        1487
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 67.0,
+       "y_err": null,
+       "px": [
+        669,
+        1429
+       ]
+      }
+     ],
+     "note": "At x = 2.0, 2.45 and 2.83 h^1/2, the filled triangles are largely hidden behind the white-filled open triangles of BRIJ-80 5% drug (with edges/bases peeking out) and confirmed against the same series in Panel A."
+    },
+    {
+     "legend": "BRIJ-80 5% drug",
+     "label": "BRIJ-80_NTX5",
+     "style": "open black upward triangles with white fill, solid black linear fit line",
+     "points": [
+      {
+       "x": 1.41,
+       "y": 13.0,
+       "y_err": null,
+       "px": [
+        354,
+        1712
+       ]
+      },
+      {
+       "x": 2.0,
+       "y": 16.3,
+       "y_err": null,
+       "px": [
+        380,
+        1695
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 22.6,
+       "y_err": null,
+       "px": [
+        400,
+        1662
+       ]
+      },
+      {
+       "x": 2.83,
+       "y": 25.8,
+       "y_err": null,
+       "px": [
+        417,
+        1645
+       ]
+      },
+      {
+       "x": 4.0,
+       "y": 30.6,
+       "y_err": null,
+       "px": [
+        469,
+        1620
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 35.4,
+       "y_err": null,
+       "px": [
+        509,
+        1594
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 44.6,
+       "y_err": null,
+       "px": [
+        599,
+        1547
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 51.8,
+       "y_err": null,
+       "px": [
+        669,
+        1509
+       ]
+      }
+     ],
+     "note": "Includes the 6 h (2.45 h^1/2) point, which was omitted in Panel B."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Y-axis title is spelled 'Cummulative release (%)' on the figure. Straight lines are linear regression fits; no error bars are drawn. Several markers overlap behind the white-filled open triangles at intermediate times."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "3ZBUKA8Z_fig4.png",
+  "size": [
+   784,
+   1910
+  ],
+  "scale": 1,
+  "step": 200,
+  "minor": 40,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

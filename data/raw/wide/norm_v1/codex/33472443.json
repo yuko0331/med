@@ -1,0 +1,90 @@
+{
+ "study_id": "33472443",
+ "formulations": [
+  {
+   "label": "ROLG",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 62.23,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 6.22,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.11,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "resveratrol",
+     "wt_pct": 0.44,
+     "raw": "42 mg per batch (4.4 mg/g in gel)",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按预制凝胶的投料总质量 9.642 g 计算，其中 GMO 6 g、乙醇 0.6 g、水 3 g、白藜芦醇 0.042 g。"
+  },
+  {
+   "label": "blank LCG",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 62.5,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 6.25,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.25,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "按空白凝胶中 GMO、乙醇和纯化水的质量比 6∶0.6∶3 归一化。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "R1",
+   "label": "ROLG",
+   "dose_mg": 4.0,
+   "sample_amount": "1 g ROLG",
+   "area_cm2": null,
+   "how": "直接采用释放试验方法中报告的每份 1 g 凝胶所含白藜芦醇剂量。",
+   "evidence": "The administered dose was 1 g and contained 0.6 g ethanol and 4 mg resveratrol."
+  }
+ ],
+ "flags": [
+  "按批配方计算，每克 ROLG 含白藜芦醇 4.36 mg，与文中报告的载药量 4.4 mg/g 按一位小数取整后相符。R1 单独报告每份剂量为 4 mg。",
+  "R1 方法写明每份 1 g 凝胶含乙醇 0.6 g，与批配方不符。制备段记载的 0.6 g 是整批乙醇投料量，折合每克凝胶约 62.23 mg 乙醇。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

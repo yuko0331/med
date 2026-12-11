@@ -1,0 +1,194 @@
+{
+ "study_id": "WFP8INZ5",
+ "drug": {
+  "name": "progesterone; 99mTc-pertechnetate",
+  "loading_raw": "1% (w/w); 20 MBq/ml",
+  "salt_form": "sodium pertechnetate"
+ },
+ "comp_unit": "%, w/w of vehicle",
+ "FORMULATIONS": [
+  {
+   "label": "CE-forming ME",
+   "comp": {
+    "water": 8,
+    "Miglyol 812N": 41,
+    "Solutol HS 15": 34,
+    "Span 80": 11.3,
+    "ethanol": 5.7
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Dilution line A. Forms a coarse emulsion on hydration."
+  },
+  {
+   "label": "LC-forming ME",
+   "comp": {
+    "water": 20,
+    "Miglyol 812N": 15,
+    "Solutol HS 15": 43.3,
+    "Span 80": 14.5,
+    "ethanol": 7.2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Dilution line B. Forms an interfacial LC shell on hydration."
+  },
+  {
+   "label": "CE",
+   "comp": {
+    "water": 30
+   },
+   "extra": {
+    "oil:surfactant/cosurfactant": "45:55 (w/w)",
+    "Solutol HS 15:Span 80:ethanol": "3:1:0.5 by weight"
+   },
+   "drug_loaded": false,
+   "note": "Dilution line A."
+  },
+  {
+   "label": "LC (23% water)",
+   "comp": {
+    "water": 23
+   },
+   "extra": {
+    "oil:surfactant/cosurfactant": "20:80 (w/w)",
+    "Solutol HS 15:Span 80:ethanol": "3:1:0.5 by weight"
+   },
+   "drug_loaded": false,
+   "note": "Dilution line B."
+  },
+  {
+   "label": "LC (30% water)",
+   "comp": {
+    "water": 30
+   },
+   "extra": {
+    "oil:surfactant/cosurfactant": "20:80 (w/w)",
+    "Solutol HS 15:Span 80:ethanol": "3:1:0.5 by weight"
+   },
+   "drug_loaded": false,
+   "note": "Dilution line B."
+  },
+  {
+   "label": "CE-forming ME (progesterone)",
+   "comp": {
+    "water": 8,
+    "Miglyol 812N": 41,
+    "Solutol HS 15": 34,
+    "Span 80": 11.3,
+    "ethanol": 5.7
+   },
+   "extra": {
+    "progesterone": "1% (w/w) final concentration"
+   },
+   "drug_loaded": true,
+   "note": "Vehicle composition from Table 1."
+  },
+  {
+   "label": "LC-forming ME (progesterone)",
+   "comp": {
+    "water": 20,
+    "Miglyol 812N": 15,
+    "Solutol HS 15": 43.3,
+    "Span 80": 14.5,
+    "ethanol": 7.2
+   },
+   "extra": {
+    "progesterone": "1% (w/w) final concentration"
+   },
+   "drug_loaded": true,
+   "note": "Vehicle composition from Table 1."
+  },
+  {
+   "label": "CE-forming ME (99mTc)",
+   "comp": {
+    "water": 8,
+    "Miglyol 812N": 41,
+    "Solutol HS 15": 34,
+    "Span 80": 11.3,
+    "ethanol": 5.7
+   },
+   "extra": {
+    "sodium pertechnetate": "20 MBq/ml final concentration from 1000 MBq/ml aqueous stock"
+   },
+   "drug_loaded": true,
+   "note": "Vehicle composition before aqueous spiking."
+  },
+  {
+   "label": "LC-forming ME (99mTc)",
+   "comp": {
+    "water": 20,
+    "Miglyol 812N": 15,
+    "Solutol HS 15": 43.3,
+    "Span 80": 14.5,
+    "ethanol": 7.2
+   },
+   "extra": {
+    "sodium pertechnetate": "20 MBq/ml final concentration from 1000 MBq/ml aqueous stock"
+   },
+   "drug_loaded": true,
+   "note": "Vehicle composition before aqueous spiking."
+  },
+  {
+   "label": "CE-forming ME (Nile Red)",
+   "comp": {
+    "water": 8,
+    "Miglyol 812N": 41,
+    "Solutol HS 15": 34,
+    "Span 80": 11.3,
+    "ethanol": 5.7
+   },
+   "extra": {
+    "Nile Red": "50 μg/ml for interface microscopy"
+   },
+   "drug_loaded": false,
+   "note": "Visualization dye. Methylene blue was in the contacting water."
+  },
+  {
+   "label": "LC-forming ME (Nile Red)",
+   "comp": {
+    "water": 20,
+    "Miglyol 812N": 15,
+    "Solutol HS 15": 43.3,
+    "Span 80": 14.5,
+    "ethanol": 7.2
+   },
+   "extra": {
+    "Nile Red": "50 μg/ml for interface microscopy"
+   },
+   "drug_loaded": false,
+   "note": "Visualization dye. Methylene blue was in the contacting water."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "99mTc gamma-scintigraphy of activity remaining at the application site",
+   "labels": [
+    "CE-forming ME (99mTc)",
+    "LC-forming ME (99mTc)"
+   ],
+   "sample": "100 μl of radiolabeled ME pipetted into the center of a Petri dish",
+   "medium": "distilled water",
+   "volume_ml": 5,
+   "apparatus": "membraneless",
+   "figure": "Fig 6"
+  },
+  {
+   "test": "Progesterone release across a dialysis membrane",
+   "labels": [
+    "CE-forming ME (progesterone)",
+    "LC-forming ME (progesterone)",
+    "oil solution"
+   ],
+   "sample": "2 ml formulation, 1.1 cm thick slab, 1.77 cm2 diffusion area",
+   "medium": "40% PG in water, v/v",
+   "volume_ml": 12,
+   "apparatus": "franz_cell",
+   "figure": "Fig 7"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "oil solution"
+ ],
+ "NON_PERCENT_SERIES": []
+}

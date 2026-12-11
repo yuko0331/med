@@ -1,0 +1,215 @@
+{
+ "task_id": "36234833_fig8",
+ "image_size": [
+  779,
+  295
+ ],
+ "panels": [
+  {
+   "panel": "b",
+   "kind": "release",
+   "plot_bbox_px": [
+    437,
+    12,
+    773,
+    255
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 466
+     },
+     {
+      "value": 2,
+      "px": 496
+     },
+     {
+      "value": 4,
+      "px": 526
+     },
+     {
+      "value": 6,
+      "px": 556
+     },
+     {
+      "value": 8,
+      "px": 587
+     },
+     {
+      "value": 24,
+      "px": 621
+     },
+     {
+      "value": 48,
+      "px": 686
+     },
+     {
+      "value": 72,
+      "px": 751
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Drug Released (µg)",
+    "unit": "µg",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 240
+     },
+     {
+      "value": 20,
+      "px": 183
+     },
+     {
+      "value": 40,
+      "px": 126
+     },
+     {
+      "value": 60,
+      "px": 69
+     },
+     {
+      "value": 80,
+      "px": 12
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "Drug-loaded precursor solution",
+     "style": "filled orange circles with dark grey outline, solid dark grey line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        466,
+        240
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 5.3,
+       "y_err": 1.8,
+       "px": [
+        473,
+        225
+       ]
+      },
+      {
+       "x": 1,
+       "y": 6.3,
+       "y_err": 0.9,
+       "px": [
+        481,
+        223
+       ]
+      },
+      {
+       "x": 2,
+       "y": 12.4,
+       "y_err": null,
+       "px": [
+        496,
+        205
+       ]
+      },
+      {
+       "x": 4,
+       "y": 14.3,
+       "y_err": 4.7,
+       "px": [
+        526,
+        200
+       ]
+      },
+      {
+       "x": 6,
+       "y": 22.5,
+       "y_err": 5.4,
+       "px": [
+        556,
+        176
+       ]
+      },
+      {
+       "x": 8,
+       "y": 29.0,
+       "y_err": 7.0,
+       "px": [
+        587,
+        158
+       ]
+      },
+      {
+       "x": 24,
+       "y": 42.8,
+       "y_err": 1.3,
+       "px": [
+        621,
+        118
+       ]
+      },
+      {
+       "x": 48,
+       "y": 55.8,
+       "y_err": 2.5,
+       "px": [
+        686,
+        81
+       ]
+      },
+      {
+       "x": 72,
+       "y": 66.0,
+       "y_err": 3.0,
+       "px": [
+        751,
+        52
+       ]
+      }
+     ],
+     "note": "No legend box is drawn inside panel b; the orange circle symbol matches 'Drug Loaded Cubic Phase' in panel a's legend (formed in situ from 'Drug-loaded precursor solution'). Error bars at 0 h and 2 h are not visible beyond the marker outline; error bar caps at 1 h sit right at the top and bottom edges of the marker."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "X-axis has a scale break (//) between 8 h and 24 h: piecewise linear at ~15.15 px/h for 0-8 h and ~2.71 px/h for 24-72 h."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "a",
+   "why": "Matrix degradation study (Weight Loss % vs. Time), not drug release or phase data"
+  }
+ ],
+ "flags": [
+  "broken_x_axis"
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "molecules-27-06295-g008.jpg",
+  "size": [
+   779,
+   295
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

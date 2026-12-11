@@ -1,0 +1,101 @@
+{
+ "pmid": "24260038",
+ "pmcid": "PMC3832202",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "other",
+  "reason": "Drug-free lyotropic monoolein mesophases were studied as matrices for membrane-protein crystallization."
+ },
+ "system": "Monoolein mixed with aqueous β-octylglucoside (βOG) solution",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "v/v parts (monoolein:detergent solution)",
+ "formulations": [
+  {
+   "label": "Monoolein_5pct_βOG",
+   "comp": {
+    "monoolein": 55,
+    "detergent solution": 45
+   },
+   "extra": {
+    "βOG": "5% v/w in detergent solution",
+    "stock solution": "20% v/w βOG in 25 mM NaH2PO4, pH 5.5"
+   },
+   "drug_loaded": false,
+   "note": "Chip and capillary samples had identical nominal compositions.",
+   "src": "Section 2 text; Fig 1d caption"
+  },
+  {
+   "label": "Monoolein_10pct_βOG",
+   "comp": {
+    "monoolein": 55,
+    "detergent solution": 45
+   },
+   "extra": {
+    "βOG": "10% v/w in detergent solution",
+    "stock solution": "20% v/w βOG in 25 mM NaH2PO4, pH 5.5"
+   },
+   "drug_loaded": false,
+   "note": "No phase assignment was reported specifically for this composition.",
+   "src": "Section 2 text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "Monoolein_5pct_βOG",
+   "state": "Defrosted and equilibrated for at least 2 hours",
+   "temp_raw": "25 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 1d caption; Section 2 text"
+  },
+  {
+   "label": "Monoolein_5pct_βOG",
+   "state": "Defrosted and equilibrated for at least 2 hours",
+   "temp_raw": "25 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 1d caption; Section 2 text"
+  },
+  {
+   "label": "Monoolein_5pct_βOG",
+   "state": "Defrosted and equilibrated for at least 2 hours",
+   "temp_raw": "25 ± 0.5 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 1d caption; Section 2 text"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 1d: five SAXS curves covering two backgrounds, one on-chip sample and two capillary measurements. The caption attributes the mesophases to 5% βOG solution."
+ ],
+ "flags": [
+  "Fig 1d caption names three phases collectively. It does not assign each phase to a curve or establish coexistence within one sample.",
+  "Section 2 reports 20% v/w βOG as a dilution stock. The 5% and 10% v/w concentrations refer to solutions before mixing with monoolein.",
+  "Sections 3–4 report diffraction resolution limits. No numerical sample lattice parameter or Bragg d-spacing is reported."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1+prompt_v1_phase_addendum.md"
+}

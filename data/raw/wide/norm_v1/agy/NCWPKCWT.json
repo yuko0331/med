@@ -1,0 +1,135 @@
+{
+ "study_id": "NCWPKCWT",
+ "formulations": [
+  {
+   "label": "F1",
+   "state": "precursor",
+   "complete": false,
+   "components": [],
+   "drugs": [],
+   "sum_wt_pct": 0.0,
+   "notes": "In situ forming precursor without OG (0% OG reported). Consists of GMO, N,N-dimethylacetamide (DMAC), and 0.02 M PBS (pH 7.4) loaded with recombinant human VEGF; the exact amounts of GMO, DMAC, PBS, and VEGF for the in vitro release test are given only in Supplementary Table S1 and are not stated in the article text."
+  },
+  {
+   "label": "F2",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:octyl_glucoside",
+     "class": "surfactant",
+     "wt_pct": 3.15,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 3.15,
+   "notes": "OG reported as 3.15% (percentage basis not explicitly specified in main text; treated as wt% of precursor). Remaining precursor components—GMO, N,N-dimethylacetamide (DMAC), and 0.02 M PBS (pH 7.4)—and the recombinant human VEGF loading for the in vitro release test are given only in Supplementary Table S1 and are missing from the article text."
+  },
+  {
+   "label": "F3",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:octyl_glucoside",
+     "class": "surfactant",
+     "wt_pct": 6.3,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 6.3,
+   "notes": "OG reported as 6.30% (percentage basis not explicitly specified in main text; treated as wt% of precursor). Remaining precursor components—GMO, N,N-dimethylacetamide (DMAC), and 0.02 M PBS (pH 7.4)—and the recombinant human VEGF loading for the in vitro release test are given only in Supplementary Table S1 and are missing from the article text."
+  },
+  {
+   "label": "F4",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:octyl_glucoside",
+     "class": "surfactant",
+     "wt_pct": 9.45,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "recombinant human vascular endothelial growth factor (VEGF)",
+     "wt_pct": 0.001,
+     "raw": "1 µg in 0.1 mL precursor",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 9.45,
+   "notes": "OG reported as 9.45% in the precursor (Fig. 3A; basis treated as wt% of precursor). VEGF loading of 1 µg in 0.1 mL precursor is stated for the in vivo animal experiment (Section 2.11), giving ~0.001 wt% assuming precursor density of 1.00 g/mL (kept at 3 decimals to preserve non-zero trace protein loading; loading in the in vitro release test was unspecified). Amounts of GMO, N,N-dimethylacetamide (DMAC; Section 3.6 notes ~108 mg/kg DMAC in a 250 g rat from 0.1 mL precursor, i.e., ~27 mg per 0.1 mL, not converted due to approximate basis and unstated precursor density), and 0.02 M PBS (pH 7.4) are missing because Supplementary Table S1 is unavailable."
+  },
+  {
+   "label": "blank LLC",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OG",
+     "canonical": "other:octyl_glucoside",
+     "class": "surfactant",
+     "wt_pct": 9.45,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 9.45,
+   "notes": "Drug-free F4 precursor comparator (9.45% OG) injected subcutaneously in vivo for biodegradation and angiogenesis studies. Amounts of GMO, N,N-dimethylacetamide (DMAC; ~27 mg per 0.1 mL implied by the approximate 108 mg/kg figure in a 250 g rat in Section 3.6), and 0.02 M PBS (pH 7.4) are given only in Supplementary Table S1 and are missing from the article text."
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro cumulative VEGF release measured by ELISA",
+   "label": "F1",
+   "dose_mg": null,
+   "sample_amount": "100 µL VEGF-LLC precursor",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "For the VEGF release test, VEGF-LLC precursor (100 µL) was injected into a culture insert (PET, pore diameter 0.4 mm, Millipore), which was subsequently immersed in 24-well plates containing 1 mL release medium."
+  },
+  {
+   "test": "In vitro cumulative VEGF release measured by ELISA",
+   "label": "F2",
+   "dose_mg": null,
+   "sample_amount": "100 µL VEGF-LLC precursor",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "For the VEGF release test, VEGF-LLC precursor (100 µL) was injected into a culture insert (PET, pore diameter 0.4 mm, Millipore), which was subsequently immersed in 24-well plates containing 1 mL release medium."
+  },
+  {
+   "test": "In vitro cumulative VEGF release measured by ELISA",
+   "label": "F3",
+   "dose_mg": null,
+   "sample_amount": "100 µL VEGF-LLC precursor",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "For the VEGF release test, VEGF-LLC precursor (100 µL) was injected into a culture insert (PET, pore diameter 0.4 mm, Millipore), which was subsequently immersed in 24-well plates containing 1 mL release medium."
+  },
+  {
+   "test": "In vitro cumulative VEGF release measured by ELISA",
+   "label": "F4",
+   "dose_mg": null,
+   "sample_amount": "100 µL VEGF-LLC precursor",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "For the VEGF release test, VEGF-LLC precursor (100 µL) was injected into a culture insert (PET, pore diameter 0.4 mm, Millipore), which was subsequently immersed in 24-well plates containing 1 mL release medium."
+  }
+ ],
+ "flags": [
+  "Full precursor compositions (GMO, DMAC, and 0.02 M PBS pH 7.4 proportions) are in Supplementary Table S1 and absent from the main article text; all formulations are therefore marked complete: false.",
+  "OG percentages (0%, 3.15%, 6.30%, 9.45%) have no explicit basis stated in the main text and were taken as reported wt% of the precursor (per Fig. 3A caption 'LLC precursor with 9.45% OG').",
+  "Section 3.6 states that 0.1 mL of F4 precursor injected subcutaneously into a 250 g rat corresponds to approximately 108 mg/kg DMAC (~27 mg DMAC per 0.1 mL precursor); check Supplementary Table S1 to verify exact DMAC, GMO, and PBS wt% across F1–F4.",
+  "VEGF loading of 1 µg per 0.1 mL precursor (~0.001 wt% assuming precursor density of 1.00 g/mL; kept at 3 decimals rather than rounding to 0.00 wt%) is stated only for the animal experiment (F4, Section 2.11); VEGF loading for the in vitro release test (100 µL precursor, Section 2.7) is unspecified, so dose_mg was left null rather than assuming 0.001 mg.",
+  "The 33.34% and 54.46% water values in Section 3.2 / Fig. 2D refer to equilibrium water uptake of fully swollen Pn3m gels in excess PBS, not the initial PBS content of the precursors."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

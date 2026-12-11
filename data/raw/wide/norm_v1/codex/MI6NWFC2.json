@@ -1,0 +1,941 @@
+{
+ "study_id": "MI6NWFC2",
+ "formulations": [
+  {
+   "label": "reference sample",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 65.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 35.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 1 给出无药参比立方相的完整组成。全文的 GMO 均指实际投料的商品原料 GMO-90。"
+  },
+  {
+   "label": "1%, micronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 64.35,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.65,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 1.0,
+     "raw": "1% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "65:35 的 GMO/水基质占成品质量的 99%。"
+  },
+  {
+   "label": "1%, nonmicronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 64.35,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.65,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 1.0,
+     "raw": "1% w/w, nonmicronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "65:35 的 GMO/水基质占成品质量的 99%。"
+  },
+  {
+   "label": "2%, micronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.3,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 2.0,
+     "raw": "2% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "65:35 的 GMO/水基质占成品质量的 98%。"
+  },
+  {
+   "label": "2.5%, micronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.13,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 2.5,
+     "raw": "2.5% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "X 射线衍射样品。基质占 97.5%，各组分分别四舍五入后合计 100.01%。"
+  },
+  {
+   "label": "2.5%, nonmicronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.13,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 2.5,
+     "raw": "2.5% w/w, nonmicronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "X 射线衍射样品。基质占 97.5%，各组分分别四舍五入后合计 100.01%。"
+  },
+  {
+   "label": "3%, micronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.05,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.95,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 3.0,
+     "raw": "3% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "65:35 的 GMO/水基质占成品质量的 97%。"
+  },
+  {
+   "label": "4%, micronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 62.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.6,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 4.0,
+     "raw": "4% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "65:35 的 GMO/水基质占成品质量的 96%。"
+  },
+  {
+   "label": "5%, micronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 61.8,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.3,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 5.0,
+     "raw": "5.0% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.1,
+   "notes": "表 1 脚注 a 对应微粉化样品。保留原表按一位小数报告的数值。"
+  },
+  {
+   "label": "5%, nonmicronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 61.8,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.3,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 5.0,
+     "raw": "5.0% w/w, nonmicronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.1,
+   "notes": "表 1 脚注 b 对应非微粉化样品。保留原表按一位小数报告的数值。"
+  },
+  {
+   "label": "10.0%, micronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 58.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.5,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 10.0,
+     "raw": "10.0% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "X 射线衍射样品。65:35 的 GMO/水基质占成品质量的 90%。"
+  },
+  {
+   "label": "10.0%, nonmicronized",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 58.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.5,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 10.0,
+     "raw": "10.0% w/w, nonmicronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "X 射线衍射样品。65:35 的 GMO/水基质占成品质量的 90%。"
+  },
+  {
+   "label": "40%",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 39.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 21.0,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 40.0,
+     "raw": "40% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "偏光显微镜筛查的最高载药量。原文合并描述两种粒度，该标签未指定粒度。"
+  },
+  {
+   "label": "ACV1_mic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 64.35,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.65,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 1.0,
+     "raw": "1% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "对应标签 1%, micronized。"
+  },
+  {
+   "label": "ACV1_nonmic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 64.35,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.65,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 1.0,
+     "raw": "1% w/w, nonmicronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "对应标签 1%, nonmicronized。"
+  },
+  {
+   "label": "ACV2_mic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.3,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 2.0,
+     "raw": "2% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "对应标签 2%, micronized。"
+  },
+  {
+   "label": "ACV2.5_mic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.13,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 2.5,
+     "raw": "2.5% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "对应标签 2.5%, micronized。合计值包含各组分分别四舍五入产生的差值。"
+  },
+  {
+   "label": "ACV2.5_nonmic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.13,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 2.5,
+     "raw": "2.5% w/w, nonmicronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "对应标签 2.5%, nonmicronized。合计值包含各组分分别四舍五入产生的差值。"
+  },
+  {
+   "label": "ACV3_mic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 63.05,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.95,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 3.0,
+     "raw": "3% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "对应标签 3%, micronized。"
+  },
+  {
+   "label": "ACV4_mic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 62.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.6,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 4.0,
+     "raw": "4% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "对应标签 4%, micronized。"
+  },
+  {
+   "label": "ACV10_mic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 58.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.5,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 10.0,
+     "raw": "10.0% w/w, micronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "对应标签 10.0%, micronized。"
+  },
+  {
+   "label": "ACV10_nonmic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 58.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.5,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 10.0,
+     "raw": "10.0% w/w, nonmicronized",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "对应标签 10.0%, nonmicronized。"
+  },
+  {
+   "label": "ACV40_mic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 39.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 21.0,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 40.0,
+     "raw": "40% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "输入标签指定微粉化药物。原文合并描述两种粒度的偏光显微镜筛查结果。"
+  },
+  {
+   "label": "ACV40_nonmic",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 39.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 21.0,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 40.0,
+     "raw": "40% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "输入标签指定非微粉化药物。原文合并描述两种粒度的偏光显微镜筛查结果。"
+  },
+  {
+   "label": "Zovir cream, 5%",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "cetyl alcohol",
+     "canonical": "other:cetyl alcohol",
+     "class": "fatty alcohol",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "stearyl alcohol",
+     "canonical": "other:stearyl alcohol",
+     "class": "fatty alcohol",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "sodium lauryl sulfate",
+     "canonical": "other:sodium lauryl sulfate",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "paraffin liquid",
+     "canonical": "other:liquid paraffin",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "poloxamer 407",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "petrolatum",
+     "canonical": "other:petrolatum",
+     "class": "semisolid hydrocarbon",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "acyclovir",
+     "wt_pct": 5.0,
+     "raw": "5% micronized acyclovir",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 5.0,
+   "notes": "原文将该乳膏描述为水包油乳剂。已定量组分合计 5%；所列八种辅料合计占 95%，各自的质量分数未报告。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "1%, micronized",
+   "dose_mg": null,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "300–350 mg × 1% ≈ 3.00–3.50 mg/池",
+   "evidence": "about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "1%, nonmicronized",
+   "dose_mg": null,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "300–350 mg × 1% ≈ 3.00–3.50 mg/池",
+   "evidence": "about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "2%, micronized",
+   "dose_mg": null,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "300–350 mg × 2% ≈ 6.00–7.00 mg/池",
+   "evidence": "about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "3%, micronized",
+   "dose_mg": null,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "300–350 mg × 3% ≈ 9.00–10.50 mg/池",
+   "evidence": "about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "4%, micronized",
+   "dose_mg": null,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "300–350 mg × 4% ≈ 12.00–14.00 mg/池",
+   "evidence": "about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "5%, micronized",
+   "dose_mg": null,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "300–350 mg × 5% ≈ 15.00–17.50 mg/池",
+   "evidence": "about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "5%, nonmicronized",
+   "dose_mg": null,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "300–350 mg × 5% ≈ 15.00–17.50 mg/池",
+   "evidence": "about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "ACV1_mic",
+   "dose_mg": null,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "300–350 mg × 1% ≈ 3.00–3.50 mg/池",
+   "evidence": "about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "ACV1_nonmic",
+   "dose_mg": null,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "300–350 mg × 1% ≈ 3.00–3.50 mg/池",
+   "evidence": "about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "ACV2_mic",
+   "dose_mg": null,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "300–350 mg × 2% ≈ 6.00–7.00 mg/池",
+   "evidence": "about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "ACV3_mic",
+   "dose_mg": null,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "300–350 mg × 3% ≈ 9.00–10.50 mg/池",
+   "evidence": "about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "label": "ACV4_mic",
+   "dose_mg": null,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "300–350 mg × 4% ≈ 12.00–14.00 mg/池",
+   "evidence": "about 300–350 mg of the composition to be tested was applied"
+  },
+  {
+   "test": "Acyclovir release from commercial comparator",
+   "label": "Zovir cream, 5%",
+   "dose_mg": null,
+   "sample_amount": "about 300–350 mg",
+   "area_cm2": 1.8,
+   "how": "300–350 mg × 5% ≈ 15.00–17.50 mg/池",
+   "evidence": "about 300–350 mg of the composition to be tested was applied"
+  }
+ ],
+ "flags": [
+  "8 条以 µg 表示的曲线均报告每池累计释放质量。原文仅给出约 300–350 mg 的上样范围，因此只能按标示载药量估算剂量范围。若累计释放量为 Q µg，每池剂量范围为 L–U mg，则释放百分比约为 Q/(10×U)% 至 Q/(10×L)%。",
+  "立方相制剂按涂膜时已配制并平衡的含水凝胶计量，阿昔洛韦晶体悬浮其中。文中约 40% 的含水量描述的是释放过程中充分溶胀后的状态。",
+  "表 1 的 5% 配方支持将文中载药百分比解释为成品质量分数。其余载药配方按剩余基质的 GMO/水质量比 65:35 换算。",
+  "ACV 标签与相同载药量、相同粒度的百分比标签对应同一配方条件，汇总释放数据时应避免将这些标签作为独立重复。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

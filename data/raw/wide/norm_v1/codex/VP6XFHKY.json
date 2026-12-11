@@ -1,0 +1,273 @@
+{
+ "study_id": "VP6XFHKY",
+ "formulations": [
+  {
+   "label": "LLC-SMO",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PC",
+     "canonical": "PC",
+     "class": "phospholipid",
+     "wt_pct": 33.3,
+     "how": "reported"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 33.3,
+     "how": "reported"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 13.3,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "aripiprazole",
+     "wt_pct": 20.0,
+     "raw": "20%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 99.9,
+   "notes": "第 2.2 节给出双注射器混合后的完整处方。阿立哌唑粉末悬浮在载体中，接触水后形成凝胶。SMO 指山梨坦单油酸酯。"
+  },
+  {
+   "label": "LLC-GMO",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PC",
+     "canonical": "PC",
+     "class": "phospholipid",
+     "wt_pct": 33.3,
+     "how": "reported"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 33.3,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 13.3,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "aripiprazole",
+     "wt_pct": 20.0,
+     "raw": "20%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 99.9,
+   "notes": "第 2.2 节说明按相同比例用甘油单油酸酯替换 SMO，据此取 GMO 为 33.30%。"
+  },
+  {
+   "label": "LLC-GDO",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PC",
+     "canonical": "PC",
+     "class": "phospholipid",
+     "wt_pct": 33.3,
+     "how": "reported"
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": 33.3,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 13.3,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "aripiprazole",
+     "wt_pct": 20.0,
+     "raw": "20%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 99.9,
+   "notes": "第 2.2 节说明按相同比例用甘油二油酸酯替换 SMO，据此取 GDO 为 33.30%。"
+  },
+  {
+   "label": "LLC-GTO",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PC",
+     "canonical": "PC",
+     "class": "phospholipid",
+     "wt_pct": 33.3,
+     "how": "reported"
+    },
+    {
+     "raw": "GTO",
+     "canonical": "triolein",
+     "class": "oil",
+     "wt_pct": 33.3,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 13.3,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "aripiprazole",
+     "wt_pct": 20.0,
+     "raw": "20%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 99.9,
+   "notes": "第 2.2 节说明按相同比例用甘油三油酸酯替换 SMO，据此取 GTO 为 33.30%。"
+  },
+  {
+   "label": "LLC-GDO without drug",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PC",
+     "canonical": "PC",
+     "class": "phospholipid",
+     "wt_pct": 41.68,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": 41.68,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.65,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.01,
+   "notes": "将图 4 的无药对照按第 2.2 节加药前的 GDO 载体处理。以载体总份数 79.9 为分母，将 PC、GDO、NMP 的 33.3∶33.3∶13.3 归一化。数值对应显微观察加水前的前体。"
+  },
+  {
+   "label": "LLC-SMO without drug",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PC",
+     "canonical": "PC",
+     "class": "phospholipid",
+     "wt_pct": 41.68,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 41.68,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 16.65,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.01,
+   "notes": "将图 4 的无药对照按第 2.2 节加药前的 SMO 载体处理。以载体总份数 79.9 为分母，将 PC、SMO、NMP 的 33.3∶33.3∶13.3 归一化。数值对应显微观察加水前的前体。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Aripiprazole release screening",
+   "label": "LLC-SMO",
+   "dose_mg": 300.0,
+   "sample_amount": "含 300 mg 阿立哌唑的制剂",
+   "area_cm2": null,
+   "how": "第 2.7 节直接给出每个透析袋的投药量。",
+   "evidence": "LLC formulations containing 300 mg of aripiprazole were placed into dialysis bags"
+  },
+  {
+   "test": "Aripiprazole release screening",
+   "label": "LLC-GMO",
+   "dose_mg": 300.0,
+   "sample_amount": "含 300 mg 阿立哌唑的制剂",
+   "area_cm2": null,
+   "how": "第 2.7 节直接给出每个透析袋的投药量。",
+   "evidence": "LLC formulations containing 300 mg of aripiprazole were placed into dialysis bags"
+  },
+  {
+   "test": "Aripiprazole release screening",
+   "label": "LLC-GDO",
+   "dose_mg": 300.0,
+   "sample_amount": "含 300 mg 阿立哌唑的制剂",
+   "area_cm2": null,
+   "how": "第 2.7 节直接给出每个透析袋的投药量。",
+   "evidence": "LLC formulations containing 300 mg of aripiprazole were placed into dialysis bags"
+  },
+  {
+   "test": "Aripiprazole release screening",
+   "label": "LLC-GTO",
+   "dose_mg": 300.0,
+   "sample_amount": "含 300 mg 阿立哌唑的制剂",
+   "area_cm2": null,
+   "how": "第 2.7 节直接给出每个透析袋的投药量。",
+   "evidence": "LLC formulations containing 300 mg of aripiprazole were placed into dialysis bags"
+  },
+  {
+   "test": "Aripiprazole release after 0, 3 and 6 months of accelerated storage",
+   "label": "LLC-SMO",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": null,
+   "how": null,
+   "evidence": "the in vitro sustained-release of the LLC-Aripiprazole formulation was quantified using a coupling syringe at specific time points."
+  }
+ ],
+ "flags": [
+  "第 2.2 节未明确百分比基准。药粉经称量，四项处方百分比合计为 99.90%，因此按最终载药前体的质量百分比解释，保留原文舍入差。",
+  "原文仅给出 PC 的供应商 Lipoid，未给出生物来源或产品型号，因此映射为 PC。",
+  "两种无药对照的百分比由对应载体配比推算。显微观察使用的 10 mL 去离子水为外部水浴，实际吸入各对照凝胶的水量未单独报告。",
+  "第 2.12 节和图 8 未单独说明加速储存后各释放试验的取样量，也未明确沿用筛选试验的 300 mg 投药量。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

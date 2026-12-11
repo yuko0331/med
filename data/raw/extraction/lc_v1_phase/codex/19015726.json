@@ -1,0 +1,345 @@
+{
+ "pmid": "19015726",
+ "pmcid": "PMC2581612",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "mixed",
+  "reason": "Drug-free monoelaidin dispersions and a fully hydrated bulk comparator exhibit temperature-dependent lamellar and cubic phases. Drug release was not studied."
+ },
+ "system": "Monoelaidin (ME) in PBS, with Pluronic F127 in the dispersions",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "wt% of total sample",
+ "formulations": [
+  {
+   "label": "ME30_bulk",
+   "comp": {
+    "ME": 30
+   },
+   "extra": {
+    "PBS buffer": "Excess aqueous phase; 20 mM NaPi and 130 mM NaCl, pH 7.4"
+   },
+   "drug_loaded": false,
+   "note": "Fully hydrated bulk sample incubated at room temperature for two to three weeks before SAXS.",
+   "src": "Materials; Preparation of ME/Water Bulk Non-Dispersed Samples"
+  },
+  {
+   "label": "ME_F127_0.25",
+   "comp": {
+    "F127": 0.25,
+    "PBS buffer": 95
+   },
+   "extra": {
+    "ME/F127 mixture": "5 wt% combined, including the reported F127"
+   },
+   "drug_loaded": false,
+   "note": "ME was present; its individual amount was not stated.",
+   "src": "Formulation of Two ME-Based Aqueous Dispersions; Results and Discussion 1, Fig 2"
+  },
+  {
+   "label": "ME4.5_F127_0.50",
+   "comp": {
+    "ME": 4.5,
+    "F127": 0.5,
+    "PBS buffer": 95
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Dispersion used for the SAXS heating scan.",
+   "src": "Results and Discussion 1, Fig 3A text"
+  },
+  {
+   "label": "ME1.5_F127_0.035",
+   "comp": {
+    "ME": 1.5,
+    "F127": 0.035
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Cryo-TEM dispersion. The 65°C specimen was ultrasonicated and extruded through 200 nm filters.",
+   "src": "Figs 7 and 8 captions"
+  }
+ ],
+ "phase": [
+  {
+   "label": "ME30_bulk",
+   "state": "fully hydrated bulk in excess aqueous phase",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 50.4,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 2 text"
+  },
+  {
+   "label": "ME_F127_0.25",
+   "state": "aqueous dispersion",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 50.4,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 2 text"
+  },
+  {
+   "label": "ME4.5_F127_0.50",
+   "state": "aqueous dispersion",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 50.4,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 2 text"
+  },
+  {
+   "label": "ME30_bulk",
+   "state": "fully hydrated bulk during heating",
+   "temp_raw": "35°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 4B text and caption"
+  },
+  {
+   "label": "ME4.5_F127_0.50",
+   "state": "dispersion during heating",
+   "temp_raw": "35°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 4B text and caption"
+  },
+  {
+   "label": "ME30_bulk",
+   "state": "lamellar phase disappearance during heating at 0.5°C/min",
+   "temp_raw": "approximately 38°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 3B text and caption"
+  },
+  {
+   "label": "ME4.5_F127_0.50",
+   "state": "lamellar phase disappearance during heating at 1°C/min",
+   "temp_raw": "approximately 38°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 3A text and caption"
+  },
+  {
+   "label": "ME30_bulk",
+   "state": "metastable intermediate during lamellar-to-cubic transition at higher scan rates",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion 1, intermediate-phase text; data not shown"
+  },
+  {
+   "label": "ME30_bulk",
+   "state": "Im3m lattice contraction during heating; cubic phases coexist over part of this interval",
+   "temp_raw": "37–42°C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 5 text"
+  },
+  {
+   "label": "ME30_bulk",
+   "state": "coexisting cubic phases; unit-cell parameter ratio 1.50 at 37.5°C and approximately 1.36 at 42.2°C",
+   "temp_raw": "37.5–42.2°C",
+   "with_drug": false,
+   "phase": "Im3m+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 6 text"
+  },
+  {
+   "label": "ME30_bulk",
+   "state": "fully hydrated bulk within cubic coexistence interval; lattice parameter reported without explicit symmetry assignment",
+   "temp_raw": "40°C",
+   "with_drug": false,
+   "phase": "Im3m+Pn3m",
+   "spacing_value": 134,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 4 lattice-parameter text and Fig 6 coexistence text"
+  },
+  {
+   "label": "ME4.5_F127_0.50",
+   "state": "swollen cubic phase in heated dispersion",
+   "temp_raw": "40°C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 205,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 4C text and caption"
+  },
+  {
+   "label": "ME30_bulk",
+   "state": "heated bulk above reported cubic coexistence interval",
+   "temp_raw": "45°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Fig 4D caption; Results and Discussion 1, Figs 3B and 6 text"
+  },
+  {
+   "label": "ME4.5_F127_0.50",
+   "state": "heated aqueous dispersion",
+   "temp_raw": "45°C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 4D text and caption"
+  },
+  {
+   "label": "ME4.5_F127_0.50",
+   "state": "Im3m lattice contraction during heating",
+   "temp_raw": "45–68°C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 5 text"
+  },
+  {
+   "label": "ME4.5_F127_0.50",
+   "state": "coexisting cubic phases; Im3m/Pn3m unit-cell parameter ratio 1.31–1.32",
+   "temp_raw": "70.7–78.4°C",
+   "with_drug": false,
+   "phase": "Im3m+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 6 text"
+  },
+  {
+   "label": "ME4.5_F127_0.50",
+   "state": "final cubic phase of heating scan at 1°C/min",
+   "temp_raw": "80°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 3A text and caption"
+  },
+  {
+   "label": "ME30_bulk",
+   "state": "final cubic phase of heating scan at 0.5°C/min",
+   "temp_raw": "46.5°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion 1, Fig 3B text and caption"
+  },
+  {
+   "label": "ME1.5_F127_0.035",
+   "state": "vitrified dispersion; closely packed multilamellar onion-like vesicles",
+   "temp_raw": "25°C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Cryo-TEM",
+   "src": "Results and Discussion 2, Fig 7 text and caption"
+  },
+  {
+   "label": "ME1.5_F127_0.035",
+   "state": "vitrified dispersion; flattened cubosomes with ordered interiors; open vesicles also observed",
+   "temp_raw": "65°C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Cryo-TEM; symmetry tentative by SAXS comparison",
+   "src": "Results and Discussion 2, Fig 8 text and caption"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "SAXS intensity versus q and temperature, 25–80°C; fixed 4.5 wt% ME, 0.50 wt% F127, 95 wt% PBS; Lalpha, Im3m, Pn3m.",
+   "src": "Results and Discussion 1, Fig 3A text and caption"
+  },
+  {
+   "what": "SAXS intensity versus q and temperature, 25.0–46.5°C; fixed 30 wt% ME in excess PBS; Lalpha, Im3m, Pn3m.",
+   "src": "Results and Discussion 1, Fig 3B text and caption; Preparation of ME/Water Bulk Non-Dispersed Samples"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 2: Three SAXS profiles at 25°C for bulk ME and dispersions containing 0.25 or 0.5 wt% stabilizer.",
+  "Fig 3A: Dispersion SAXS contour map versus q and temperature, 25–80°C, showing Lalpha, Im3m and Pn3m.",
+  "Fig 3B: Bulk SAXS contour map versus q and temperature, 25.0–46.5°C, showing Lalpha, Im3m and Pn3m.",
+  "Fig 4A–D: Two SAXS profiles per panel, comparing dispersion and bulk at 25, 35, 40 and 45°C.",
+  "Fig 5A–B: Phase-specific lattice parameters versus temperature, derived from the dispersion and bulk scans in Fig 3.",
+  "Fig 6: Im3m/Pn3m lattice-parameter ratios for dispersion at 70.7–78.4°C and bulk at 37.5–42.2°C."
+ ],
+ "flags": [
+  "Fig 2 caption prints F125. Materials, preparation methods and Results identify the stabilizer as F127.",
+  "Bulk preparation used PBS although Results describe the sample as ME/water. The bulk PBS percentage was not stated.",
+  "Results and Discussion 1 reports reduced stability above 0.5 wt% F127. Individual screened compositions and their phases are unspecified.",
+  "Fig 3 text places Im3m-to-Pn3m transitions at approximately 40°C in bulk and approximately 75°C in dispersion. Fig 6 reports coexistence intervals.",
+  "Fig 4 text reports 134 Å for bulk at 40°C. Fig 6 places this temperature within Im3m/Pn3m coexistence; the corresponding lattice is unspecified.",
+  "Bulk Pn3m at 45°C follows from the reported heating sequence and coexistence interval in Results and Discussion 1.",
+  "Fig 5 text reports Im3m lattice slopes of approximately −5.1 Å/°C for dispersion at 45–68°C and approximately −3.6 Å/°C for bulk at 37–42°C.",
+  "Fig 8 establishes cubic order by Cryo-TEM. The authors infer probable Im3m symmetry from SAXS on a differently composed dispersion.",
+  "Results and Discussion 1 mentions a possible intermediate Pn3m in dispersion. Its temperature and scan conditions are unspecified."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1+prompt_v1_phase_addendum.md"
+}

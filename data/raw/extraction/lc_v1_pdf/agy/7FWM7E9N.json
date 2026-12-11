@@ -1,0 +1,676 @@
+{
+ "pmid": "unknown",
+ "pmcid": "unknown",
+ "doi": "10.1016/j.jddst.2022.103257",
+ "year": 2022,
+ "journal": "Journal of Drug Delivery Science and Technology",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "In-situ forming LLC precursor (PC and GMO/GDO/GTO in NMP) with suspended risperidone that gels upon aqueous contact"
+ },
+ "system": "Phosphatidylcholine (PC, Lipoid S100) with GMO, GDO, or GTO in N-methyl-2-pyrrolidone (NMP)",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": "subcutaneous (rabbit, back of neck); intramuscular for Risperdal CONSTA control"
+ },
+ "drugs": [
+  {
+   "name": "risperidone",
+   "salt_form": null,
+   "loading_raw": "5 mg in 100 mg drug-loaded vehicle (in vitro); 25 mg in 500 mg formulation (in vivo)",
+   "src": "Section 2.5; Section 2.6"
+  }
+ ],
+ "comp_unit": "ratio parts (PC:oil ratio; NMP w/w % in extra)",
+ "formulations": [
+  {
+   "label": "Run1",
+   "comp": {
+    "PC": 1,
+    "GMO": 1
+   },
+   "extra": {
+    "NMP": "40 w/w %",
+    "risperidone": "5 mg in 100 mg drug-loaded vehicle"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Table 2 (Run 1); Section 2.5"
+  },
+  {
+   "label": "Run2_3_15",
+   "comp": {
+    "PC": 2,
+    "GDO": 1
+   },
+   "extra": {
+    "NMP": "40 w/w %",
+    "risperidone": "5 mg in 100 mg drug-loaded vehicle"
+   },
+   "drug_loaded": true,
+   "note": "Box-Behnken center-point composition tested in triplicate as Run 2, Run 3, and Run 15",
+   "src": "Table 1; Table 2 (Runs 2, 3, 15); Section 2.5"
+  },
+  {
+   "label": "Run4",
+   "comp": {
+    "PC": 3,
+    "GTO": 1
+   },
+   "extra": {
+    "NMP": "40 w/w %",
+    "risperidone": "5 mg in 100 mg drug-loaded vehicle"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Table 2 (Run 4); Section 2.5"
+  },
+  {
+   "label": "Run5",
+   "comp": {
+    "PC": 1,
+    "GTO": 1
+   },
+   "extra": {
+    "NMP": "40 w/w %",
+    "risperidone": "5 mg in 100 mg drug-loaded vehicle"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Table 2 (Run 5); Section 2.5"
+  },
+  {
+   "label": "Run6",
+   "comp": {
+    "PC": 2,
+    "GMO": 1
+   },
+   "extra": {
+    "NMP": "30 w/w %",
+    "risperidone": "5 mg in 100 mg drug-loaded vehicle"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Table 2 (Run 6); Section 2.5"
+  },
+  {
+   "label": "Run7",
+   "comp": {
+    "PC": 3,
+    "GDO": 1
+   },
+   "extra": {
+    "NMP": "30 w/w %",
+    "risperidone": "5 mg in 100 mg drug-loaded vehicle"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Table 2 (Run 7); Section 2.5"
+  },
+  {
+   "label": "Run8",
+   "comp": {
+    "PC": 2,
+    "GTO": 1
+   },
+   "extra": {
+    "NMP": "30 w/w %",
+    "risperidone": "5 mg in 100 mg drug-loaded vehicle"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Table 2 (Run 8); Section 2.5"
+  },
+  {
+   "label": "Run9",
+   "comp": {
+    "PC": 1,
+    "GDO": 1
+   },
+   "extra": {
+    "NMP": "30 w/w %",
+    "risperidone": "5 mg in 100 mg drug-loaded vehicle"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Table 2 (Run 9); Section 2.5"
+  },
+  {
+   "label": "Run10",
+   "comp": {
+    "PC": 3,
+    "GMO": 1
+   },
+   "extra": {
+    "NMP": "40 w/w %",
+    "risperidone": "5 mg in 100 mg drug-loaded vehicle"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Table 2 (Run 10); Section 2.5"
+  },
+  {
+   "label": "Run11",
+   "comp": {
+    "PC": 2,
+    "GTO": 1
+   },
+   "extra": {
+    "NMP": "50 w/w %",
+    "risperidone": "5 mg in 100 mg drug-loaded vehicle"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Table 2 (Run 11); Section 2.5"
+  },
+  {
+   "label": "Run12",
+   "comp": {
+    "PC": 2,
+    "GMO": 1
+   },
+   "extra": {
+    "NMP": "50 w/w %",
+    "risperidone": "5 mg in 100 mg drug-loaded vehicle"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Table 2 (Run 12); Section 2.5"
+  },
+  {
+   "label": "Run13",
+   "comp": {
+    "PC": 3,
+    "GDO": 1
+   },
+   "extra": {
+    "NMP": "50 w/w %",
+    "risperidone": "5 mg in 100 mg drug-loaded vehicle"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Table 2 (Run 13); Section 2.5"
+  },
+  {
+   "label": "Run14",
+   "comp": {
+    "PC": 1,
+    "GDO": 1
+   },
+   "extra": {
+    "NMP": "50 w/w %",
+    "risperidone": "5 mg in 100 mg drug-loaded vehicle"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Table 2 (Run 14); Section 2.5"
+  },
+  {
+   "label": "LLC_GMO",
+   "comp": {
+    "PC": 2.2,
+    "GMO": 1
+   },
+   "extra": {
+    "NMP": "30 w/w %",
+    "risperidone": "5 mg in 100 mg drug-loaded vehicle"
+   },
+   "drug_loaded": true,
+   "note": "Comparative formulation at optimal ratio; PC:oil printed as 2.2:1 in Section 3.1 and 2.1:1 in Fig 3 caption",
+   "src": "Section 3.1 text; Section 2.5; Fig 3 caption"
+  },
+  {
+   "label": "LLC_GDO",
+   "comp": {
+    "PC": 2.2,
+    "GDO": 1
+   },
+   "extra": {
+    "NMP": "30 w/w %",
+    "risperidone": "5 mg in 100 mg vehicle (in vitro); 25 mg in 500 mg (in vivo)"
+   },
+   "drug_loaded": true,
+   "note": "Optimal formulation; printed as PC:oil 2.2:1 (Section 3.1), PC:oil 2.1:1 (Fig 3), and GDO/PC 2.2:1 (Abstract)",
+   "src": "Section 3.1 text; Section 2.5; Section 2.6; Fig 3 caption"
+  },
+  {
+   "label": "LLC_GTO",
+   "comp": {
+    "PC": 2.2,
+    "GTO": 1
+   },
+   "extra": {
+    "NMP": "30 w/w %",
+    "risperidone": "5 mg in 100 mg drug-loaded vehicle"
+   },
+   "drug_loaded": true,
+   "note": "Comparative formulation at optimal ratio; PC:oil printed as 2.2:1 in Section 3.1 and 2.1:1 in Fig 3 caption",
+   "src": "Section 3.1 text; Section 2.5; Fig 3 caption"
+  },
+  {
+   "label": "LLC_GDO_blank",
+   "comp": {
+    "PC": 2.2,
+    "GDO": 1
+   },
+   "extra": {
+    "NMP": "30 w/w %"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free optimal LLC vehicle injected SC in Group III rabbits",
+   "src": "Section 2.6; Section 3.1; Fig 5B"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LLC_GMO",
+   "state": "15 µL hydrated in 10 mL double-distilled water on sealed slide",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Section 2.4; Section 3.2; Fig 2B"
+  },
+  {
+   "label": "LLC_GDO",
+   "state": "15 µL hydrated in 10 mL double-distilled water on sealed slide",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Section 2.4; Section 3.2; Fig 2B"
+  },
+  {
+   "label": "LLC_GTO",
+   "state": "15 µL hydrated in 10 mL double-distilled water on sealed slide",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2+isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Section 2.4; Section 3.2; Fig 2B"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "R1_BBD_IBR",
+   "labels": [
+    "Run1",
+    "Run2_3_15",
+    "Run4",
+    "Run5",
+    "Run6",
+    "Run7",
+    "Run8",
+    "Run9",
+    "Run10",
+    "Run11",
+    "Run12",
+    "Run13",
+    "Run14"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "100 mg drug-loaded vehicle (5 mg risperidone) injected via 20-gauge needle",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 75,
+   "temp_c": 37,
+   "agitation": "orbital water bath shaker",
+   "replacement": "2 mL replaced with fresh medium",
+   "duration_raw": "24 h",
+   "sampling_raw": "2, 4, 6, 8, 12, 18, 24 h",
+   "figure": "Fig 1",
+   "points": [
+    {
+     "label": "Run1",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 38.6,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 2 (Run 1)"
+    },
+    {
+     "label": "Run2_3_15",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 19.2,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 2 (Run 2)"
+    },
+    {
+     "label": "Run2_3_15",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 17.2,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 2 (Run 3)"
+    },
+    {
+     "label": "Run4",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 24.1,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 2 (Run 4)"
+    },
+    {
+     "label": "Run5",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 33.5,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 2 (Run 5)"
+    },
+    {
+     "label": "Run6",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 20.1,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 2 (Run 6)"
+    },
+    {
+     "label": "Run7",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 4.8,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 2 (Run 7)"
+    },
+    {
+     "label": "Run8",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 12.2,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 2 (Run 8)"
+    },
+    {
+     "label": "Run9",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 15.5,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 2 (Run 9)"
+    },
+    {
+     "label": "Run10",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 34.0,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 2 (Run 10)"
+    },
+    {
+     "label": "Run11",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 25.3,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 2 (Run 11)"
+    },
+    {
+     "label": "Run12",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 39.8,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 2 (Run 12)"
+    },
+    {
+     "label": "Run13",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 19.7,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 2 (Run 13)"
+    },
+    {
+     "label": "Run14",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 32.4,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 2 (Run 14)"
+    },
+    {
+     "label": "Run2_3_15",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 19.8,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Table 2 (Run 15)"
+    }
+   ],
+   "kinetics": []
+  },
+  {
+   "test": "R2_60d_release",
+   "labels": [
+    "LLC_GMO",
+    "LLC_GDO",
+    "LLC_GTO"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "100 mg drug-loaded vehicle (5 mg risperidone) injected via 20-gauge needle",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 75,
+   "temp_c": 37,
+   "agitation": "orbital water bath shaker",
+   "replacement": "2 mL replaced with fresh medium",
+   "duration_raw": "60 days",
+   "sampling_raw": "2–36 h (9 points) and 2–60 days (22 points), up to 60 days",
+   "figure": "Fig 3A-B",
+   "points": [
+    {
+     "label": "LLC_GMO",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 7.37,
+     "pct_hi": null,
+     "sd": 0.78,
+     "src": "Section 3.1 text"
+    },
+    {
+     "label": "LLC_GDO",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 5.11,
+     "pct_hi": null,
+     "sd": 0.24,
+     "src": "Section 3.1 text"
+    },
+    {
+     "label": "LLC_GTO",
+     "t_raw": 24,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 10.96,
+     "pct_hi": null,
+     "sd": 0.97,
+     "src": "Section 3.1 text"
+    },
+    {
+     "label": "LLC_GTO",
+     "t_raw": 38,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3 text"
+    },
+    {
+     "label": "LLC_GMO",
+     "t_raw": 52,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3 text"
+    },
+    {
+     "label": "LLC_GDO",
+     "t_raw": 60,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.3 text"
+    }
+   ],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "LLC_GDO",
+   "is_control": false,
+   "species": "rabbit (New Zealand, male, 2 ± 0.1 kg)",
+   "route": "subcutaneous (back of neck)",
+   "dose_raw": "25 mg risperidone in 500 mg formulation",
+   "sampling_raw": "4–36 h (8 points) and 2–70 days (21 points), up to 70 days",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 47.31,
+     "sd": 3.12,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "Tmax",
+     "value": 366,
+     "sd": 4.18,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 850.51,
+     "sd": 10.48,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 389.22,
+     "sd": 7.22,
+     "unit": "h"
+    },
+    {
+     "name": "AUC 0-t",
+     "value": 57523.9,
+     "sd": 49.76,
+     "unit": "ng.h/mL"
+    }
+   ],
+   "note": "~70% SC gel degraded at 60 days; SC adipose necrosis with leukocytes at day 70",
+   "src": "Section 2.6; Section 3.4; Table 3; Section 3.5"
+  },
+  {
+   "label": "Risperdal CONSTA®",
+   "is_control": true,
+   "species": "rabbit (New Zealand, male, 2 ± 0.1 kg)",
+   "route": "intramuscular (right gluteus maximus)",
+   "dose_raw": "25 mg risperidone in 1.0 ml",
+   "sampling_raw": "4–36 h (8 points) and 2–70 days (21 points), up to 70 days",
+   "metrics": [
+    {
+     "name": "Cmax",
+     "value": 57.72,
+     "sd": 4.24,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "Tmax",
+     "value": 720,
+     "sd": 6.48,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 851.12,
+     "sd": 7.34,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 246.39,
+     "sd": 4.26,
+     "unit": "h"
+    },
+    {
+     "name": "AUC 0-t",
+     "value": 46948.12,
+     "sd": 48.54,
+     "unit": "ng.h/mL"
+    }
+   ],
+   "note": "Marketed PLGA microsphere comparator",
+   "src": "Section 2.6; Table 3"
+  }
+ ],
+ "digitize": [
+  "Fig 3A: cumulative in-vitro risperidone release curves of 4 formulations (GMO, GDO, GTO LLCs, Risperdal CONSTA) over 60 days",
+  "Fig 3B: cumulative in-vitro risperidone burst release curves of 4 formulations over 24 h",
+  "Fig 3C-D: cumulative NMP release (3 LLCs) and gel mass degradation (3 LLCs, Risperdal CONSTA) over 60 days",
+  "Fig 4A-C: rabbit serum risperidone concentration-time profiles of 2 groups (GDO LLC, Risperdal CONSTA) over 70 days"
+ ],
+ "flags": [
+  "Optimal/comparative ratio printed inconsistently as PC:oil 2.2:1 (Section 3.1), PC:oil 2.1:1 (Section 3.1, Fig 3 caption), and GDO/PC 2.2:1 (Abstract).",
+  "Section 3.1 conflates Run 7 IBR (4.8 ± 0.28% at 3:1) with RSM optimum (2.2:1, 30% NMP; IBR 5.11 ± 0.24%).",
+  "Compositions reported as PC:oil ratio plus NMP w/w %; basis of ratio (w/w vs molar) and whether NMP % excludes drug are unstated.",
+  "Risperidone powder was dispersed into LLC vehicle via double-sided syringe as a suspension (5 mg per 100 mg drug-loaded vehicle).",
+  "Authors assigned cubic Q2 (GMO) and HII+Q2 (GTO) from POM alone without SAXS; recorded here as isotropic (PLM) per schema rules.",
+  "Non-LC control Risperdal CONSTA (PLGA microspheres) showed 24 h in-vitro IBR of 3.05 ± 0.45% and 60-day degradation of 85.13 ± 2.55%.",
+  "Table 1 caption says four independent variables but lists three; Table 2 Runs 2, 3, and 15 are identical center-point replicates."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

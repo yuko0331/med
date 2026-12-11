@@ -1,0 +1,573 @@
+{
+ "pmid": "42893475",
+ "pmcid": "PMC13676987",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable in situ-forming SMO/SPC/OA lyotropic liquid-crystalline precursor depot for local postoperative cancer immunotherapy"
+ },
+ "system": "Sorbitan monooleate (SMO) and soybean phosphatidylcholine (SPC) with oleic acid (OA), ethanol, and DMSO",
+ "route": {
+  "intended": "local injection into postsurgical tumor resection bed",
+  "in_vivo": "subcutaneous flank injection (ICR mouse) and local administration into surgical bed (BALB/c mouse)"
+ },
+ "drugs": [
+  {
+   "name": "VDAP",
+   "salt_form": null,
+   "loading_raw": "10 mg g−1",
+   "src": "Experimental Section: Preparation and Macroscopic Validation of Structurally Dynamic Depots"
+  },
+  {
+   "name": "semaglutide",
+   "salt_form": null,
+   "loading_raw": "10 mg g−1",
+   "src": "Experimental Section: Preparation and Macroscopic Validation of Structurally Dynamic Depots"
+  }
+ ],
+ "comp_unit": "relative mass ratio in basal precursor (OA wt.% and peptide loading in extra)",
+ "formulations": [
+  {
+   "label": "F0",
+   "comp": {
+    "SPC": 35,
+    "SMO": 35,
+    "ethanol": 10,
+    "DMSO": 10
+   },
+   "extra": {
+    "OA": "0 wt.% (W_OA / (W_basal + W_OA) × 100%)"
+   },
+   "drug_loaded": false,
+   "note": "Screened out; rapidly lost macroscopic integrity in PBS (pH 7.4) at 37°C",
+   "src": "Experimental Section: Preparation and Macroscopic Validation of Structurally Dynamic Depots"
+  },
+  {
+   "label": "F1",
+   "comp": {
+    "SPC": 35,
+    "SMO": 35,
+    "ethanol": 10,
+    "DMSO": 10
+   },
+   "extra": {
+    "OA": "2 wt.% (W_OA / (W_basal + W_OA) × 100%)"
+   },
+   "drug_loaded": false,
+   "note": "Screened out; insufficient OA for depot integrity in PBS (pH 7.4) at 37°C",
+   "src": "Experimental Section: Preparation and Macroscopic Validation of Structurally Dynamic Depots"
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "SPC": 35,
+    "SMO": 35,
+    "ethanol": 10,
+    "DMSO": 10
+   },
+   "extra": {
+    "OA": "5 wt.% (W_OA / (W_basal + W_OA) × 100%)"
+   },
+   "drug_loaded": false,
+   "note": "Optimal blank matrix; also denoted as Blank LLC or Blank-LLC",
+   "src": "Experimental Section: Preparation and Macroscopic Validation of Structurally Dynamic Depots"
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "SPC": 35,
+    "SMO": 35,
+    "ethanol": 10,
+    "DMSO": 10
+   },
+   "extra": {
+    "OA": "10 wt.% (W_OA / (W_basal + W_OA) × 100%)"
+   },
+   "drug_loaded": false,
+   "note": "Screened; coherent depot in PBS but no mechanical advantage over F2",
+   "src": "Experimental Section: Preparation and Macroscopic Validation of Structurally Dynamic Depots"
+  },
+  {
+   "label": "VDAP-LLC",
+   "comp": {
+    "SPC": 35,
+    "SMO": 35,
+    "ethanol": 10,
+    "DMSO": 10
+   },
+   "extra": {
+    "OA": "5 wt.% (W_OA / (W_basal + W_OA) × 100%)",
+    "VDAP": "10 mg g−1 in precursor (dispersed in DMSO)"
+   },
+   "drug_loaded": true,
+   "note": "Optimized F2 precursor blended with VDAP dispersed in DMSO",
+   "src": "Experimental Section: Preparation and Macroscopic Validation of Structurally Dynamic Depots"
+  },
+  {
+   "label": "semaglutide-loaded LLC",
+   "comp": {
+    "SPC": 35,
+    "SMO": 35,
+    "ethanol": 10,
+    "DMSO": 10
+   },
+   "extra": {
+    "OA": "5 wt.% (W_OA / (W_basal + W_OA) × 100%)",
+    "semaglutide": "10 mg g−1 in precursor"
+   },
+   "drug_loaded": true,
+   "note": "Non-cationic peptide comparator incorporated into F2 matrix",
+   "src": "Experimental Section: Preparation and Macroscopic Validation of Structurally Dynamic Depots"
+  },
+  {
+   "label": "Cy5.5-labeled VDAP-LLC",
+   "comp": {
+    "SPC": 35,
+    "SMO": 35,
+    "ethanol": 10,
+    "DMSO": 10
+   },
+   "extra": {
+    "OA": "5 wt.% (W_OA / (W_basal + W_OA) × 100%)",
+    "Cy5.5-VDAP": "loading not restated (Cy5.5-SE:VDAP 1:1 molar feed)"
+   },
+   "drug_loaded": true,
+   "note": "Fluorescently labeled VDAP-LLC for in vivo subcutaneous retention tracking",
+   "src": "Experimental Section: In Vivo Fluorescence Retention Tracking"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F2",
+   "state": "gel equilibrated at pH 7.4",
+   "temp_raw": "37°C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 55.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS, PLM",
+   "src": "Fig 3D,H caption; Results: Electrostatic Reprogramming; Experimental Section"
+  },
+  {
+   "label": "VDAP-LLC",
+   "state": "gel equilibrated at pH 7.4",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 50.0,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS, PLM",
+   "src": "Fig 3D,E,I caption; Results: Electrostatic Reprogramming; Experimental Section"
+  },
+  {
+   "label": "VDAP-LLC",
+   "state": "gel equilibrated at pH 6.5",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "H2+Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS, PLM",
+   "src": "Fig 3F,J caption; Results: Electrostatic Reprogramming; Experimental Section"
+  },
+  {
+   "label": "VDAP-LLC",
+   "state": "gel equilibrated at pH 5.0",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": 141.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS, PLM",
+   "src": "Fig 3G,K caption; Results: Electrostatic Reprogramming; Experimental Section"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 19.1,
+   "sd": null,
+   "unit": "kPa",
+   "cond": "equilibrated in pH 7.4 buffer 24 h at 37°C; LVE plateau, strain 0.01–100%, 1 Hz",
+   "src": "Results: Establishing an Injectable and Mechanically Adaptive LLC Depot; Experimental Section"
+  },
+  {
+   "label": "VDAP-LLC",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 15.5,
+   "sd": null,
+   "unit": "kPa",
+   "cond": "equilibrated in pH 7.4 buffer 24 h at 37°C; LVE plateau, strain 0.01–100%, 1 Hz",
+   "src": "Results: Establishing an Injectable and Mechanically Adaptive LLC Depot; Experimental Section"
+  },
+  {
+   "label": "VDAP-LLC",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": "> 10",
+   "sd": null,
+   "unit": "kPa",
+   "cond": "equilibrated in pH 5.0 buffer 24 h at 37°C; LVE plateau, strain 0.01–100%, 1 Hz",
+   "src": "Results: Establishing an Injectable and Mechanically Adaptive LLC Depot; Experimental Section"
+  },
+  {
+   "label": "VDAP-LLC",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "smooth extrusion through 26G needle",
+   "sd": null,
+   "unit": "26G needle",
+   "cond": "100 µL precursor extruded into 5 mL PBS (pH 7.4, 37°C)",
+   "src": "Fig 2C caption; Results and Experimental Section"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1_pH7.4",
+   "labels": [
+    "VDAP-LLC",
+    "semaglutide-loaded LLC"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "0.1 mL precursor",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 10,
+   "temp_c": 37,
+   "agitation": "orbital agitation 100 rpm",
+   "replacement": "5 mL withdrawn and replenished with equal volume of fresh buffer",
+   "duration_raw": "7 days",
+   "sampling_raw": null,
+   "figure": "Fig 4A; Fig S5",
+   "points": [
+    {
+     "label": "VDAP-LLC",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "<",
+     "pct": 10,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: pH-Gated VDAP Release Through Coupled Electrostatic Unlocking"
+    }
+   ],
+   "kinetics": []
+  },
+  {
+   "test": "R2_pH6.5",
+   "labels": [
+    "VDAP-LLC",
+    "semaglutide-loaded LLC"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "0.1 mL precursor",
+   "medium": "MES buffer",
+   "medium_ph": 6.5,
+   "volume_ml": 10,
+   "temp_c": 37,
+   "agitation": "orbital agitation 100 rpm",
+   "replacement": "5 mL withdrawn and replenished with equal volume of fresh buffer",
+   "duration_raw": "7 days",
+   "sampling_raw": null,
+   "figure": "Fig 4A; Fig S5",
+   "points": [],
+   "kinetics": []
+  },
+  {
+   "test": "R3_pH5.0",
+   "labels": [
+    "VDAP-LLC",
+    "semaglutide-loaded LLC"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "0.1 mL precursor",
+   "medium": "acetate buffer",
+   "medium_ph": 5.0,
+   "volume_ml": 10,
+   "temp_c": 37,
+   "agitation": "orbital agitation 100 rpm",
+   "replacement": "5 mL withdrawn and replenished with equal volume of fresh buffer",
+   "duration_raw": "7 days",
+   "sampling_raw": null,
+   "figure": "Fig 4A; Fig S5",
+   "points": [
+    {
+     "label": "VDAP-LLC",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": ">",
+     "pct": 70,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: pH-Gated VDAP Release (7-day duration from Fig 4A assay)"
+    }
+   ],
+   "kinetics": []
+  },
+  {
+   "test": "R4_pH_switch",
+   "labels": [
+    "VDAP-LLC"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "0.1 mL precursor",
+   "medium": "PBS (pH 7.4) for 24 h, then complete replacement with acetate buffer (pH 5.0)",
+   "medium_ph": null,
+   "volume_ml": 10,
+   "temp_c": 37,
+   "agitation": "orbital agitation 100 rpm",
+   "replacement": "complete medium replacement at 24 h; 5 mL aliquots replenished with fresh buffer",
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": "Fig 4B",
+   "points": [],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "Cy5.5-labeled VDAP-LLC",
+   "is_control": false,
+   "species": "mouse (ICR, male, 6–8 weeks)",
+   "route": "subcutaneous (flank)",
+   "dose_raw": "100 µL",
+   "sampling_raw": "14 days",
+   "metrics": [
+    {
+     "name": "local fluorescence persistence",
+     "value": "> 14",
+     "sd": null,
+     "unit": "day"
+    },
+    {
+     "name": "endpoint fluorescence intensity vs free Cy5.5-VDAP",
+     "value": 4.7,
+     "sd": null,
+     "unit": "fold"
+    }
+   ],
+   "note": "Radiant efficiency tracks Cy5.5-bearing species, not intact peptide concentration (n = 5)",
+   "src": "Results: pH-Gated VDAP Release; Experimental Section: In Vivo Fluorescence Retention Tracking"
+  },
+  {
+   "label": "free Cy5.5-labeled VDAP",
+   "is_control": true,
+   "species": "mouse (ICR, male, 6–8 weeks)",
+   "route": "subcutaneous (flank)",
+   "dose_raw": "100 µL",
+   "sampling_raw": "14 days",
+   "metrics": [
+    {
+     "name": "local fluorescence signal reduction at 24 h",
+     "value": "≈ 73",
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Free Cy5.5-labeled VDAP solution control (n = 5)",
+   "src": "Results: pH-Gated VDAP Release; Experimental Section: In Vivo Fluorescence Retention Tracking"
+  },
+  {
+   "label": "VDAP-LLC",
+   "is_control": false,
+   "species": "mouse (BALB/c, female, 6–8 weeks, 18–20 g, orthotopic 4T1-Luc incomplete resection)",
+   "route": "local administration into surgical bed",
+   "dose_raw": "15 mg kg−1 VDAP equivalent on Day 0 and Day 7",
+   "sampling_raw": "tumor volume every 3 days to Day 28; terminal analysis Day 28; survival to Day 61",
+   "metrics": [
+    {
+     "name": "excised recurrent tumor mass (Day 28)",
+     "value": 0.36,
+     "sd": null,
+     "unit": "g"
+    },
+    {
+     "name": "tumor inhibition rate (Day 28)",
+     "value": 79,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "median survival",
+     "value": "≈ 53",
+     "sd": null,
+     "unit": "days"
+    },
+    {
+     "name": "lung metastatic area fraction (Day 28)",
+     "value": 4,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "tumor p-MLKL tissue positivity (Day 28)",
+     "value": 81,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "tumor TUNEL-positive area fraction (Day 28)",
+     "value": 46,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "tumor CRT positive area fraction (Day 28)",
+     "value": 59,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "tumor HMGB1 positive area fraction (Day 28)",
+     "value": 66,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "tumor HSP70 positive area fraction (Day 28)",
+     "value": 72,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "CD80+ APC / CD8+ T cell colocalization (Day 28)",
+     "value": 18,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "splenic mature DCs CD80+CD86+ (Day 28)",
+     "value": 5.2,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "intratumoral CD8+IFN-γ+ T cells (Day 28)",
+     "value": 32.4,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Postsurgical local therapy after ~90% primary 4T1-Luc tumor resection",
+   "src": "Results: Postoperative Recurrence and Immune Microenvironment sections; Fig 6–8"
+  },
+  {
+   "label": "F2",
+   "is_control": false,
+   "species": "mouse (BALB/c, female, 6–8 weeks, 18–20 g, orthotopic 4T1-Luc incomplete resection)",
+   "route": "local administration into surgical bed",
+   "dose_raw": "locally administered on Day 0 and Day 7",
+   "sampling_raw": "tumor volume every 3 days to Day 28; terminal analysis Day 28; survival to Day 61",
+   "metrics": [
+    {
+     "name": "intratumoral CD8+IFN-γ+ T cells (Day 28)",
+     "value": 2.8,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Reported as Blank LLC / Blank-LLC; showed rapid local tumor relapse",
+   "src": "Results: Postoperative Recurrence and Immune Microenvironment sections; Fig 6, Fig 8G"
+  },
+  {
+   "label": "Free DOX",
+   "is_control": true,
+   "species": "mouse (BALB/c, female, 6–8 weeks, 18–20 g, orthotopic 4T1-Luc incomplete resection)",
+   "route": "local administration into surgical bed",
+   "dose_raw": "5 mg kg−1 on Day 0 and Day 7",
+   "sampling_raw": "tumor volume every 3 days to Day 28; terminal analysis Day 28; survival to Day 61",
+   "metrics": [
+    {
+     "name": "tumor p-MLKL tissue positivity (Day 28)",
+     "value": 71,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "tumor TUNEL-positive area fraction (Day 28)",
+     "value": 29,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "splenic mature DCs CD80+CD86+ (Day 28)",
+     "value": 1.9,
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "intratumoral CD8+IFN-γ+ T cells (Day 28)",
+     "value": 15.2,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Local chemotherapy benchmark; caused decreased RBC counts (myelosuppression)",
+   "src": "Results: Postoperative Recurrence, Immune Microenvironment, and Biosafety sections; Fig 6, 8, 9"
+  },
+  {
+   "label": "Free VDAP",
+   "is_control": true,
+   "species": "mouse (BALB/c, female, 6–8 weeks, 18–20 g, orthotopic 4T1-Luc incomplete resection)",
+   "route": "local administration into surgical bed",
+   "dose_raw": "15 mg kg−1 on Day 0 and Day 7",
+   "sampling_raw": "tumor volume every 3 days to Day 28; terminal analysis Day 28; survival to Day 61",
+   "metrics": [],
+   "note": "Free peptide control; produced only transient tumor suppression",
+   "src": "Results: Topology-Switching VDAP-LLC Suppresses Postoperative Recurrence; Fig 6"
+  },
+  {
+   "label": "PBS",
+   "is_control": true,
+   "species": "mouse (BALB/c, female, 6–8 weeks, 18–20 g, orthotopic 4T1-Luc incomplete resection)",
+   "route": "local administration into surgical bed",
+   "dose_raw": "locally administered on Day 0 and Day 7",
+   "sampling_raw": "tumor volume every 3 days to Day 28; terminal analysis Day 28; survival to Day 61",
+   "metrics": [
+    {
+     "name": "lung metastatic area fraction (Day 28)",
+     "value": 39,
+     "sd": null,
+     "unit": "%"
+    }
+   ],
+   "note": "Vehicle control; 39% lung metastasis reported for 'Control mice'",
+   "src": "Results: Topology-Switching VDAP-LLC Suppresses Postoperative Recurrence; Fig 6, Fig 7D"
+  }
+ ],
+ "digitize": [
+  "Fig 4A: cumulative release curves of VDAP-LLC at 3 pH conditions (pH 7.4, 6.5, 5.0) over 7 days",
+  "Fig 4B: cumulative release curve of VDAP-LLC under stepwise pH switch from pH 7.4 (24 h) to pH 5.0",
+  "Fig S5: cumulative release curves of semaglutide-loaded LLC at 3 pH conditions (pH 7.4, 6.5, 5.0) in supplement",
+  "Fig 4D: subcutaneous fluorescence retention profiles of 2 groups (free Cy5.5-VDAP, Cy5.5-VDAP-LLC) over 14 days",
+  "Fig 2B,D: plateau storage modulus G' bar plots for F0–F3 at pH 7.4 and F2 vs VDAP-LLC at pH 7.4 and 5.0",
+  "Fig 6B,E: postoperative recurrent tumor volume curves (5 groups, 28 days) and survival curves (5 groups, 61 days)"
+ ],
+ "flags": [
+  "Journal, publication year, and DOI are not reported in the provided article text.",
+  "Basal precursor mass ratio SPC:SMO:ethanol:DMSO is reported as 35:35:10:10 (sums to 90); full Table S1 is in Supporting Information.",
+  "F2, Blank LLC, and Blank-LLC denote the same peptide-free 5 wt.% OA formulation and are unified under label F2.",
+  "VDAP (10 mg/g) was dispersed in DMSO before blending into F2 precursor; added dispersing DMSO mass is not specified.",
+  "Release media at pH 6.5 (MES buffer) and pH 5.0 (acetate buffer, strongly acidic boundary condition) are non-physiological buffers.",
+  "The 7-day time point for >70% VDAP release at pH 5.0 is inferred from the shared Fig 4A 7-day schedule.",
+  "SAXS data for semaglutide-loaded LLC (Fig S4) and precursor shear-viscosity curves (Fig S2) lack numeric values in main text.",
+  "Zeta potentials (-31.1, -13.0, +1.9, +6.6 mV) were measured on probe-sonicated cubosome/hexosome dispersions in 10 mM buffers."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

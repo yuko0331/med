@@ -1,0 +1,228 @@
+{
+ "study_id": "42668512",
+ "formulations": [
+  {
+   "label": "PG",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PC-98",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 36.95,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": 46.19,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "anhydrous ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 7.29,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 9.57,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "按接触水前的投料质量计算。无水乙醇与丙二醇各 1 mL，按密度 0.789 和 1.036 g/mL 换算，载体总质量为 10.825 g。PC-98 按所称取的 4 g 商品原料计，标示纯度为 98%。"
+  },
+  {
+   "label": "BUD-PG",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PC-98",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 35.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": 44.63,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "anhydrous ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 7.04,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 9.25,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "budesonide",
+     "wt_pct": 3.38,
+     "raw": "35 mg dissolved in 1 g PG oil",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "释放试验称取的是水化前的载药油。每 1.000 g 空白载体加入 0.035 g 布地奈德粉末，终质量为 1.035 g，各载体组分按 1.000/1.035 缩放。载药量和释放剂量均按原文称量的名义药量计算，未按粉末标示纯度 98% 折算。"
+  },
+  {
+   "label": "DIO-labeled PG oil",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PC-98",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "anhydrous ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "DIO",
+     "canonical": "other:DIO",
+     "class": "fluorescent dye",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "标记前载体的组成见 PG。原文未报告荧光染料 DIO 的加入量，因此无法计算标记后各组分的 wt%。500 μL 为铺在蒸馏水表面的标记油体积。"
+  },
+  {
+   "label": "BUD/PG gel physical mixture",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PC-98",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "anhydrous ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "budesonide",
+     "wt_pct": null,
+     "raw": "BUD/PG gel physical mixture",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "图 2I 将该样品列为布地奈德与已水化 PG 凝胶的物理混合物。原文仅给出起始油载体的配方，未报告此样品的含水量或混入的药量。"
+  },
+  {
+   "label": "BUD",
+   "state": "suspension",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "budesonide",
+     "wt_pct": null,
+     "raw": "BUD suspension (BUD)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "图 2J 确认释放对照为布地奈德混悬液，但未说明其载体或药物浓度。动物给药对照使用 0.5% 羧甲基纤维素钠（CMC—Na）水溶液分散药粉；原文未说明释放对照是否沿用该配方。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro BUD release from hydrated PG gel",
+   "label": "BUD-PG",
+   "dose_mg": 10.14,
+   "sample_amount": "0.3 g of BUD-PG oil",
+   "area_cm2": null,
+   "how": "每个释放容器的名义药量为 0.300 g 载药油 ×（35 mg 药粉 / 1.035 g 载药油）= 10.14 mg。",
+   "evidence": "budesonide powder (35 mg) was directly dissolved in PG oil (1 g) … 0.3 g of BUD-PG oil was loaded to allow gel formation."
+  },
+  {
+   "test": "BUD suspension comparator in the same release experiment",
+   "label": "BUD",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": null,
+   "how": null,
+   "evidence": "in vitro release of BUD from BUD suspension (BUD) or BUD-PG gel"
+  }
+ ],
+ "flags": [
+  "结论称 GDO 为 50% w/w，按制备段完整投料计算，空白 PG 油中 GDO 为 46.19 wt%。",
+  "结果段另报 BUD-PG 为 35 mg/mL，但未给出载药油密度。体外剂量采用与 0.3 g 称样量相匹配的质量配方计算。",
+  "动物给药段的 0.3 mg/kg 和约 0.2 mL/只，对体重 20–22 g 的小鼠相当于约 0.030–0.033 mg/mL。原文未交代该给药浓度与 35 mg/mL 载药油之间的配制步骤。",
+  "释放试验只给出承载样品的圆形滤纸直径 2 cm。其单面几何面积为 3.14 cm²，实际凝胶暴露面积未报告。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

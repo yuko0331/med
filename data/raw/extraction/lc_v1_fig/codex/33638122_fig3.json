@@ -1,0 +1,994 @@
+{
+ "task_id": "33638122_fig3",
+ "image_size": [
+  653,
+  643
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    80,
+    8,
+    652,
+    571
+   ],
+   "x_axis": {
+    "title": "Square root of time (√h)",
+    "unit": "sqrt_h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 80.3
+     },
+     {
+      "value": 2,
+      "px": 165
+     },
+     {
+      "value": 4,
+      "px": 249.7
+     },
+     {
+      "value": 6,
+      "px": 334.4
+     },
+     {
+      "value": 8,
+      "px": 419.1
+     },
+     {
+      "value": 10,
+      "px": 503.8
+     },
+     {
+      "value": 12,
+      "px": 588.5
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Release rate (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 571
+     },
+     {
+      "value": 20,
+      "px": 458.5
+     },
+     {
+      "value": 40,
+      "px": 346
+     },
+     {
+      "value": 60,
+      "px": 233.5
+     },
+     {
+      "value": 80,
+      "px": 120.5
+     },
+     {
+      "value": 100,
+      "px": 8
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "M",
+     "label": "M",
+     "style": "Black diagonal crosses (×), no connecting line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        80.3,
+        571
+       ]
+      },
+      {
+       "x": 1,
+       "y": 0.4,
+       "y_err": null,
+       "px": [
+        122.7,
+        569
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 1.6,
+       "y_err": null,
+       "px": [
+        153.5,
+        562
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 3.1,
+       "y_err": null,
+       "px": [
+        184,
+        553.5
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 6.6,
+       "y_err": null,
+       "px": [
+        227,
+        534
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 10.7,
+       "y_err": 1.1,
+       "px": [
+        287.8,
+        511
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 16.7,
+       "y_err": 1.5,
+       "px": [
+        373.7,
+        477
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 20.7,
+       "y_err": 1.9,
+       "px": [
+        439.7,
+        454.5
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 26.3,
+       "y_err": 1.8,
+       "px": [
+        544.2,
+        423
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 30.0,
+       "y_err": 1.8,
+       "px": [
+        629,
+        402
+       ]
+      }
+     ],
+     "note": "The early crosses are mostly hidden by diamonds and squares. Their centers through x = 2.45 are approximate."
+    },
+    {
+     "legend": "M DSPC12",
+     "label": "MDSPC12",
+     "style": "Open black circles (○), no connecting line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        80.3,
+        571
+       ]
+      },
+      {
+       "x": 1,
+       "y": 1.3,
+       "y_err": null,
+       "px": [
+        122.7,
+        563.5
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 4.5,
+       "y_err": null,
+       "px": [
+        153.5,
+        545.5
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 8.7,
+       "y_err": null,
+       "px": [
+        184,
+        522
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 14.3,
+       "y_err": 2.0,
+       "px": [
+        227,
+        490.5
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 23.4,
+       "y_err": 3.4,
+       "px": [
+        287.8,
+        439.5
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 31.3,
+       "y_err": 4.8,
+       "px": [
+        373.7,
+        395
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 35.0,
+       "y_err": 5.8,
+       "px": [
+        439.7,
+        374
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 42.8,
+       "y_err": 7.1,
+       "px": [
+        544.2,
+        330
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 47.5,
+       "y_err": 7.6,
+       "px": [
+        629,
+        303.5
+       ]
+      }
+     ],
+     "note": "Visible arcs locate the centers where filled triangles cover the circles. At x = 6.93, the error estimate uses the upper cap because symbols cover the lower endpoint."
+    },
+    {
+     "legend": "M DSPC24",
+     "label": "MDSPC24",
+     "style": "Filled black circles (●), no connecting line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        80.3,
+        571
+       ]
+      },
+      {
+       "x": 1,
+       "y": 0.7,
+       "y_err": null,
+       "px": [
+        122.7,
+        567
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 3.2,
+       "y_err": null,
+       "px": [
+        153.5,
+        553
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 6.2,
+       "y_err": null,
+       "px": [
+        184,
+        536
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 10.5,
+       "y_err": null,
+       "px": [
+        227,
+        512
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 18.1,
+       "y_err": 3.4,
+       "px": [
+        287.8,
+        469
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 28.7,
+       "y_err": 3.8,
+       "px": [
+        373.7,
+        409.5
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 35.9,
+       "y_err": 3.9,
+       "px": [
+        439.7,
+        369
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 47.3,
+       "y_err": 5.1,
+       "px": [
+        544.2,
+        304.5
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 52.0,
+       "y_err": 5.8,
+       "px": [
+        629,
+        278.5
+       ]
+      }
+     ],
+     "note": "Open triangles obscure parts of the filled circles, especially at early times. The error bars share stems with other series. Cap assignments are approximate, especially at x = 4.90 and 12.96."
+    },
+    {
+     "legend": "M DOPC12",
+     "label": "MDOPC12",
+     "style": "Open black diamonds (◊), no connecting line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        80.3,
+        571
+       ]
+      },
+      {
+       "x": 1,
+       "y": 0.4,
+       "y_err": null,
+       "px": [
+        122.7,
+        568.5
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 2.3,
+       "y_err": null,
+       "px": [
+        153.5,
+        558
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 4.4,
+       "y_err": null,
+       "px": [
+        184,
+        546
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 7.8,
+       "y_err": null,
+       "px": [
+        227,
+        527
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 13.1,
+       "y_err": null,
+       "px": [
+        287.8,
+        497.5
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 20.4,
+       "y_err": null,
+       "px": [
+        373.7,
+        456
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 25.1,
+       "y_err": null,
+       "px": [
+        439.7,
+        429.5
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 30.9,
+       "y_err": null,
+       "px": [
+        544.2,
+        397
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 34.5,
+       "y_err": null,
+       "px": [
+        629,
+        377
+       ]
+      }
+     ],
+     "note": "The first two nonzero-time diamonds overlap adjacent markers. No error-bar endpoints can be distinguished for this series."
+    },
+    {
+     "legend": "M DOPC24",
+     "label": "MDOPC24",
+     "style": "Filled black diamonds (♦), no connecting line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        80.3,
+        571
+       ]
+      },
+      {
+       "x": 1,
+       "y": 0.2,
+       "y_err": null,
+       "px": [
+        122.7,
+        570
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 1.1,
+       "y_err": null,
+       "px": [
+        153.5,
+        565
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 2.5,
+       "y_err": null,
+       "px": [
+        184,
+        557
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 4.1,
+       "y_err": null,
+       "px": [
+        227,
+        548
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 7.5,
+       "y_err": null,
+       "px": [
+        287.8,
+        529
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 12.2,
+       "y_err": null,
+       "px": [
+        373.7,
+        502.5
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 15.8,
+       "y_err": null,
+       "px": [
+        439.7,
+        482
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 21.4,
+       "y_err": null,
+       "px": [
+        544.2,
+        450.5
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 25.7,
+       "y_err": null,
+       "px": [
+        629,
+        426.5
+       ]
+      }
+     ],
+     "note": "The early diamonds merge with the square markers. At the final position the diamond overlaps the top of the open square. Error caps cannot be assigned independently."
+    },
+    {
+     "legend": "M DOPE12",
+     "label": "MDOPE12",
+     "style": "Open black upward triangles (Δ), no connecting line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        80.3,
+        571
+       ]
+      },
+      {
+       "x": 1,
+       "y": 0.9,
+       "y_err": null,
+       "px": [
+        122.7,
+        566
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 3.2,
+       "y_err": null,
+       "px": [
+        153.5,
+        553
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 6.5,
+       "y_err": null,
+       "px": [
+        184,
+        534.5
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 11.3,
+       "y_err": null,
+       "px": [
+        227,
+        507.5
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 17.9,
+       "y_err": null,
+       "px": [
+        287.8,
+        470
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 27.4,
+       "y_err": null,
+       "px": [
+        373.7,
+        417
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 33.8,
+       "y_err": null,
+       "px": [
+        439.7,
+        380.5
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 45.3,
+       "y_err": 4.7,
+       "px": [
+        544.2,
+        316
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 51.9,
+       "y_err": 2.8,
+       "px": [
+        629,
+        279
+       ]
+      }
+     ],
+     "note": "The triangle bases and white interiors are the clearest features. The last two error estimates use approximately symmetric caps on shared stems. Their series assignments are uncertain."
+    },
+    {
+     "legend": "M DOPE24",
+     "label": "MDOPE24",
+     "style": "Filled black upward triangles (▲), no connecting line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        80.3,
+        571
+       ]
+      },
+      {
+       "x": 1,
+       "y": 1.9,
+       "y_err": null,
+       "px": [
+        122.7,
+        560.5
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 5.1,
+       "y_err": null,
+       "px": [
+        153.5,
+        542.5
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 9.1,
+       "y_err": null,
+       "px": [
+        184,
+        520
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 15.0,
+       "y_err": null,
+       "px": [
+        227,
+        486.5
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 22.7,
+       "y_err": 2.0,
+       "px": [
+        287.8,
+        443
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 30.7,
+       "y_err": null,
+       "px": [
+        373.7,
+        398
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 34.4,
+       "y_err": null,
+       "px": [
+        439.7,
+        377.5
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 42.8,
+       "y_err": null,
+       "px": [
+        544.2,
+        330
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 46.4,
+       "y_err": 1.8,
+       "px": [
+        629,
+        310
+       ]
+      }
+     ],
+     "note": "These triangles overlap the open circles. The error estimates use the lower caps near pixel rows 454 and 320. Other markers obscure the corresponding upper endpoints."
+    },
+    {
+     "legend": "M DOPG12",
+     "label": "MDOPG12",
+     "style": "Open black squares (□), no connecting line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        80.3,
+        571
+       ]
+      },
+      {
+       "x": 1,
+       "y": 0.3,
+       "y_err": null,
+       "px": [
+        122.7,
+        569.5
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 0.6,
+       "y_err": null,
+       "px": [
+        153.5,
+        567.5
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 1.4,
+       "y_err": null,
+       "px": [
+        184,
+        563
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 2.8,
+       "y_err": null,
+       "px": [
+        227,
+        555.5
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 5.1,
+       "y_err": null,
+       "px": [
+        287.8,
+        542.5
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 9.1,
+       "y_err": null,
+       "px": [
+        373.7,
+        519.5
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 12.3,
+       "y_err": null,
+       "px": [
+        439.7,
+        501.5
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 18.8,
+       "y_err": 6.1,
+       "px": [
+        544.2,
+        465
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 23.8,
+       "y_err": 7.4,
+       "px": [
+        629,
+        437
+       ]
+      }
+     ],
+     "note": "Filled squares cover much of the early open squares. The final two SD estimates use approximately symmetric cap pairs. Neighboring bars share the same stem, making these assignments uncertain."
+    },
+    {
+     "legend": "M DOPG24",
+     "label": "MDOPG24",
+     "style": "Filled black squares (■), no connecting line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        80.3,
+        571
+       ]
+      },
+      {
+       "x": 1,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        122.7,
+        571
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 0.3,
+       "y_err": null,
+       "px": [
+        153.5,
+        569.5
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 0.7,
+       "y_err": null,
+       "px": [
+        184,
+        567
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 2.0,
+       "y_err": null,
+       "px": [
+        227,
+        560
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 3.8,
+       "y_err": null,
+       "px": [
+        287.8,
+        549.5
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 6.9,
+       "y_err": null,
+       "px": [
+        373.7,
+        532
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 9.8,
+       "y_err": 1.5,
+       "px": [
+        439.7,
+        516
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 15.5,
+       "y_err": 2.3,
+       "px": [
+        544.2,
+        483.5
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 20.7,
+       "y_err": 3.4,
+       "px": [
+        629,
+        454.5
+       ]
+      }
+     ],
+     "note": "The bottom edges locate the centers where the squares overlap. At x = 1 the center is indistinguishable from the baseline. The last three error estimates use visible lower caps with uncertain assignments."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "All nine series share the same ten horizontal positions. Their origin markers coincide, and several early centers are estimates within merged symbols. The caption defines the bars as mean ± SD. A null y_err indicates that no endpoint could be read and assigned to that series. Error magnitudes are in percentage points."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "The penultimate column is at approximately 10.95 sqrt_h, corresponding to about 120 h. The supplied sampling text lists 128 h. The reported x follows the plotted position."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "11095_2021_3014_Fig3_HTML.jpg",
+  "size": [
+   653,
+   643
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

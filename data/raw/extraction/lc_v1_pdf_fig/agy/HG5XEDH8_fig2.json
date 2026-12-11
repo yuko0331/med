@@ -1,0 +1,561 @@
+{
+ "task_id": "HG5XEDH8_fig2",
+ "image_size": [
+  745,
+  594
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "release",
+   "plot_bbox_px": [
+    124,
+    46,
+    696,
+    481
+   ],
+   "x_axis": {
+    "title": "time, h",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 124
+     },
+     {
+      "value": 10,
+      "px": 239
+     },
+     {
+      "value": 20,
+      "px": 353
+     },
+     {
+      "value": 30,
+      "px": 466
+     },
+     {
+      "value": 40,
+      "px": 580
+     },
+     {
+      "value": 50,
+      "px": 696
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "drug released, %",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 481
+     },
+     {
+      "value": 20,
+      "px": 394
+     },
+     {
+      "value": 40,
+      "px": 307
+     },
+     {
+      "value": 60,
+      "px": 220
+     },
+     {
+      "value": 80,
+      "px": 133
+     },
+     {
+      "value": 100,
+      "px": 46
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "pH 7.4",
+     "label": null,
+     "style": "filled black squares, solid line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        124,
+        481
+       ]
+      },
+      {
+       "x": 1,
+       "y": 16.3,
+       "y_err": null,
+       "px": [
+        135,
+        410
+       ]
+      },
+      {
+       "x": 3,
+       "y": 26.4,
+       "y_err": 3.3,
+       "px": [
+        159,
+        366
+       ]
+      },
+      {
+       "x": 6,
+       "y": 40.9,
+       "y_err": 5.7,
+       "px": [
+        193,
+        303
+       ]
+      },
+      {
+       "x": 9,
+       "y": 51.5,
+       "y_err": 3.7,
+       "px": [
+        227,
+        257
+       ]
+      },
+      {
+       "x": 12,
+       "y": 57.0,
+       "y_err": 2.0,
+       "px": [
+        262,
+        233
+       ]
+      },
+      {
+       "x": 24,
+       "y": 63.7,
+       "y_err": 2.6,
+       "px": [
+        398,
+        204
+       ]
+      },
+      {
+       "x": 25,
+       "y": 63.4,
+       "y_err": null,
+       "px": [
+        410,
+        205
+       ]
+      },
+      {
+       "x": 27,
+       "y": 63.9,
+       "y_err": 2.2,
+       "px": [
+        432,
+        203
+       ]
+      },
+      {
+       "x": 30,
+       "y": 63.2,
+       "y_err": null,
+       "px": [
+        467,
+        206
+       ]
+      },
+      {
+       "x": 36,
+       "y": 63.2,
+       "y_err": null,
+       "px": [
+        535,
+        206
+       ]
+      },
+      {
+       "x": 48,
+       "y": 62.8,
+       "y_err": null,
+       "px": [
+        673,
+        208
+       ]
+      }
+     ],
+     "note": "Overlaps all other series at t = 0 h and partially overlaps pH 7.4 -> pH 1.2 at t = 1 h; upper error-bar caps at t = 3, 6, 9, 12, 24 h are occluded by the open square above."
+    },
+    {
+     "legend": "pH 7.4 -> pH 1.2",
+     "label": null,
+     "style": "open white squares, solid line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        124,
+        481
+       ]
+      },
+      {
+       "x": 1,
+       "y": 16.8,
+       "y_err": null,
+       "px": [
+        135,
+        408
+       ]
+      },
+      {
+       "x": 3,
+       "y": 28.5,
+       "y_err": 2.1,
+       "px": [
+        159,
+        357
+       ]
+      },
+      {
+       "x": 6,
+       "y": 46.9,
+       "y_err": 7.6,
+       "px": [
+        193,
+        277
+       ]
+      },
+      {
+       "x": 9,
+       "y": 54.5,
+       "y_err": null,
+       "px": [
+        227,
+        244
+       ]
+      },
+      {
+       "x": 12,
+       "y": 59.5,
+       "y_err": null,
+       "px": [
+        262,
+        222
+       ]
+      },
+      {
+       "x": 24,
+       "y": 67.6,
+       "y_err": null,
+       "px": [
+        398,
+        187
+       ]
+      },
+      {
+       "x": 25,
+       "y": 74.0,
+       "y_err": 2.3,
+       "px": [
+        410,
+        159
+       ]
+      },
+      {
+       "x": 27,
+       "y": 78.2,
+       "y_err": 2.5,
+       "px": [
+        432,
+        141
+       ]
+      },
+      {
+       "x": 30,
+       "y": 83.7,
+       "y_err": null,
+       "px": [
+        467,
+        117
+       ]
+      },
+      {
+       "x": 36,
+       "y": 87.8,
+       "y_err": null,
+       "px": [
+        535,
+        99
+       ]
+      },
+      {
+       "x": 48,
+       "y": 90.1,
+       "y_err": null,
+       "px": [
+        673,
+        89
+       ]
+      }
+     ],
+     "note": "Hidden behind the filled square at t = 0 h and mostly behind the filled square at t = 1 h; partially overlaps the filled square at t = 3 h; overlaps pH 1.2 -> pH 7.4 at t = 36 h and partially at t = 48 h."
+    },
+    {
+     "legend": "pH 1.2",
+     "label": null,
+     "style": "filled black upward triangles, solid line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        124,
+        481
+       ]
+      },
+      {
+       "x": 1,
+       "y": 19.8,
+       "y_err": null,
+       "px": [
+        135,
+        395
+       ]
+      },
+      {
+       "x": 3,
+       "y": 42.1,
+       "y_err": 0.9,
+       "px": [
+        159,
+        298
+       ]
+      },
+      {
+       "x": 6,
+       "y": 61.4,
+       "y_err": 1.7,
+       "px": [
+        193,
+        214
+       ]
+      },
+      {
+       "x": 9,
+       "y": 71.7,
+       "y_err": 1.4,
+       "px": [
+        227,
+        169
+       ]
+      },
+      {
+       "x": 12,
+       "y": 76.8,
+       "y_err": 1.0,
+       "px": [
+        262,
+        147
+       ]
+      },
+      {
+       "x": 24,
+       "y": 83.0,
+       "y_err": null,
+       "px": [
+        398,
+        120
+       ]
+      },
+      {
+       "x": 27,
+       "y": 80.5,
+       "y_err": 1.3,
+       "px": [
+        432,
+        131
+       ]
+      },
+      {
+       "x": 30,
+       "y": 81.4,
+       "y_err": null,
+       "px": [
+        467,
+        127
+       ]
+      },
+      {
+       "x": 36,
+       "y": 82.1,
+       "y_err": 1.5,
+       "px": [
+        535,
+        124
+       ]
+      },
+      {
+       "x": 48,
+       "y": 83.9,
+       "y_err": 1.3,
+       "px": [
+        673,
+        116
+       ]
+      }
+     ],
+     "note": "No marker is drawn at t = 25 h for this series. Overlaps at t = 0, 1, 6, 24 h; at t = 27 h the lower half of the filled triangle is behind the open square of pH 7.4 -> pH 1.2."
+    },
+    {
+     "legend": "pH 1.2 -> pH 7.4",
+     "label": null,
+     "style": "open white upward triangles, solid line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        124,
+        481
+       ]
+      },
+      {
+       "x": 1,
+       "y": 19.8,
+       "y_err": null,
+       "px": [
+        135,
+        395
+       ]
+      },
+      {
+       "x": 3,
+       "y": 40.7,
+       "y_err": null,
+       "px": [
+        159,
+        304
+       ]
+      },
+      {
+       "x": 6,
+       "y": 61.4,
+       "y_err": 2.9,
+       "px": [
+        193,
+        214
+       ]
+      },
+      {
+       "x": 9,
+       "y": 70.1,
+       "y_err": 1.6,
+       "px": [
+        227,
+        176
+       ]
+      },
+      {
+       "x": 12,
+       "y": 73.3,
+       "y_err": 1.7,
+       "px": [
+        262,
+        162
+       ]
+      },
+      {
+       "x": 24,
+       "y": 83.9,
+       "y_err": 1.6,
+       "px": [
+        398,
+        116
+       ]
+      },
+      {
+       "x": 25,
+       "y": 86.4,
+       "y_err": 2.2,
+       "px": [
+        410,
+        105
+       ]
+      },
+      {
+       "x": 27,
+       "y": 86.9,
+       "y_err": 2.6,
+       "px": [
+        432,
+        103
+       ]
+      },
+      {
+       "x": 30,
+       "y": 87.8,
+       "y_err": 2.8,
+       "px": [
+        467,
+        99
+       ]
+      },
+      {
+       "x": 36,
+       "y": 88.3,
+       "y_err": 2.4,
+       "px": [
+        535,
+        97
+       ]
+      },
+      {
+       "x": 48,
+       "y": 88.7,
+       "y_err": 2.4,
+       "px": [
+        673,
+        95
+       ]
+      }
+     ],
+     "note": "Overlaps pH 1.2 at t = 0, 1, 6 h and partially at t = 3, 9, 24 h; at t = 36 h the open triangle is hidden behind the open square of pH 7.4 -> pH 1.2 (read from entering/exiting line and error bar); at t = 48 h its upper portion is behind the open square while its base and lower error bar protrude below."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Single-panel figure with a vertical line at t = 24 h (x = 399 px) labelled 'pH change'. All four series compare dissolution media conditions for one formulation, and neither the figure nor the provided caption identifies which of the four context formulation labels is shown, so series labels are set to null."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "HG5XEDH8_fig2.png",
+  "size": [
+   745,
+   594
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

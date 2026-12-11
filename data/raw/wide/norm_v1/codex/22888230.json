@@ -1,0 +1,374 @@
+{
+ "study_id": "22888230",
+ "formulations": [
+  {
+   "label": "blank liquid crystalline matrix",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "soy phosphatidylcholine (Lipoid S100)",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "glycerol dioleate",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HEPES solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "表征对象为加入缓冲液后形成的块状液晶。乙醇按「total additives」的 10% w/w 投料，原文未明确该分母是否包括随后加入的缓冲液。每 100 g 脂质加入 20 g HEPES 缓冲液（20 mM，pH 7.4）。脂质占凝胶的质量分数、两种脂质各自的用量及聚山梨酯 80 的用量均未给出。"
+  },
+  {
+   "label": "paclitaxel-loaded liquid crystalline matrix",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "soy phosphatidylcholine (Lipoid S100)",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "glycerol dioleate",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HEPES solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": null,
+     "raw": "0.5% in the total additives",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "图 1 表征的是水化后的载药块状液晶。乙醇 10% 和紫杉醇 0.5% 均以「total additives」为基准，原文未明确该分母是否包含按脂质质量 20% 加入的 HEPES 缓冲液。缺少脂质及聚山梨酯 80 的用量，无法唯一换算为水化凝胶的 wt%。"
+  },
+  {
+   "label": "blank LCNPs",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "soy phosphatidylcholine (Lipoid S100)",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "glycerol dioleate",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HEPES solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "水相包括块状基质中的缓冲液及均质前另加的 HEPES 分散介质。后者用量和所得分散液总质量均未报告。"
+  },
+  {
+   "label": "PTX-loaded LCNPs",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "soy phosphatidylcholine (Lipoid S100)",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "glycerol dioleate",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HEPES solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.0,
+     "raw": "The initial paclitaxel concentration was 30 mg/L.",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "以图 4 释放试验的起始供体分散液为准。按水性分散液密度 1.00 g/mL，30 mg/L 对应总紫杉醇 0.003 wt%，保留两位小数为 0.00。文中 0.45% 表示包封药物占纳米颗粒质量的比例，75% 表示包封药物占分散液中全部药物的比例。各辅料在供体分散液中的质量分数未知。"
+  },
+  {
+   "label": "Nile red-labeled LCNPs",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "soy phosphatidylcholine (Lipoid S100)",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "glycerol dioleate",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HEPES solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Nile red",
+     "canonical": "other:Nile red",
+     "class": "fluorescent_probe",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "原文未给单标颗粒的尼罗红载量或制备时外加缓冲液的用量。细胞实验报告的 4–128 mg/L 是培养基中的 LCNPs 浓度，无法据此计算尼罗红质量分数。"
+  },
+  {
+   "label": "dual-labeled LCNPs",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "soy phosphatidylcholine (Lipoid S100)",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "glycerol dioleate",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "polysorbate 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "HEPES solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Nile red",
+     "canonical": "other:Nile red",
+     "class": "fluorescent_probe",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "NBD-PE",
+     "canonical": "other:NBD-PE",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "共聚焦实验报告尼罗红 0.1%、荧光标记磷脂 NBD-PE 1%，但未说明两者的百分比基准，也未给出分散介质用量。"
+  },
+  {
+   "label": "Taxol",
+   "state": "solution",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Cremophor EL",
+     "canonical": "Cremophor_EL",
+     "class": "surfactant",
+     "wt_pct": 0.26,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 0.2,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "未注明的供体稀释液",
+     "canonical": "other:unspecified diluent",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "paclitaxel",
+     "wt_pct": 0.0,
+     "raw": "6 mg/mL in Taxol concentrate; 30 mg/L initially in Fig 4",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "以图 4 供体样品为准。每 1 mL 供体含 0.03 mg 药物，相当于 0.005 mL 市售原液。按供体密度 1.00 g/mL、忽略药物溶解引起的体积变化，原液中 1:1 v/v 的 Cremophor EL 和乙醇各贡献约 0.0025 mL。分别按 1.05 和 0.789 g/mL 换算，得到所列辅料 wt%。紫杉醇为 0.003 wt%，保留两位小数为 0.00。原文未说明袋内稀释液组成，辅料数值仅计入市售原液的贡献。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro paclitaxel release by equilibrium dialysis",
+   "label": "PTX-loaded LCNPs",
+   "dose_mg": 0.03,
+   "sample_amount": "0.03 mg paclitaxel per sample",
+   "area_cm2": null,
+   "how": "直接采用方法段报告的每袋紫杉醇总量。按图 4 的 30 mg/L 折算，对应供体体积 1 mL。",
+   "evidence": "Paclitaxel-loaded LCNPs and Taxol (containing 0.03 mg paclitaxel) were added into a sealed dialysis bag"
+  },
+  {
+   "test": "In vitro paclitaxel release by equilibrium dialysis",
+   "label": "Taxol",
+   "dose_mg": 0.03,
+   "sample_amount": "0.03 mg paclitaxel per sample",
+   "area_cm2": null,
+   "how": "直接采用方法段报告的每袋紫杉醇总量。按市售原液 6 mg/mL 折算，每袋相当于 5 µL 原液。",
+   "evidence": "Paclitaxel-loaded LCNPs and Taxol (containing 0.03 mg paclitaxel) were added into a sealed dialysis bag"
+  }
+ ],
+ "flags": [
+  "背景段中的 SPC 与 GDO 等比例配方来自既往研究；本文未给出本批次的脂质配比。",
+  "两组供体的紫杉醇均为 0.003 wt%（按密度 1.00 g/mL 换算）。读取两位小数的 wt_pct 时须保留其含药状态。",
+  "30 mL 和 0.1% v/v 聚山梨酯 80 均描述袋外释放介质。方法段报告该介质 pH 6.8，图 4 图注报告 pH 7.4。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

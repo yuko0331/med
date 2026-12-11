@@ -1,0 +1,177 @@
+{
+ "study_id": "QPI7AV85",
+ "drug": {
+  "name": "bupivacaine",
+  "loading_raw": "1%, 2%, 5% and 10% w/w",
+  "salt_form": "hydrochloride"
+ },
+ "comp_unit": "GMO:ethanol mass ratio (w/w), expressed as reported parts",
+ "FORMULATIONS": [
+  {
+   "label": "GMO6_EtOH4_BUP2",
+   "comp": {
+    "GMO": 6,
+    "ethanol": 4
+   },
+   "extra": {
+    "BUP": "2% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Ratio-screen formulation."
+  },
+  {
+   "label": "GMO7_EtOH3_BUP2",
+   "comp": {
+    "GMO": 7,
+    "ethanol": 3
+   },
+   "extra": {
+    "BUP": "2% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Ratio-screen formulation."
+  },
+  {
+   "label": "GMO8_EtOH2_BUP2",
+   "comp": {
+    "GMO": 8,
+    "ethanol": 2
+   },
+   "extra": {
+    "BUP": "2% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Default formulation for Fig 2."
+  },
+  {
+   "label": "GMO8_EtOH2_BUP1",
+   "comp": {
+    "GMO": 8,
+    "ethanol": 2
+   },
+   "extra": {
+    "BUP": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Ratio inferred from the Fig 2 default for the loading comparison."
+  },
+  {
+   "label": "BUP-ISFG",
+   "comp": {
+    "GMO": 8,
+    "ethanol": 2
+   },
+   "extra": {
+    "BUP": "5% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Optimized ratio and study-wide loading unless otherwise specified."
+  },
+  {
+   "label": "ISFG",
+   "comp": {
+    "GMO": 8,
+    "ethanol": 2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank precursor and corresponding hydrated gel."
+  },
+  {
+   "label": "BUP10_screen",
+   "comp": {},
+   "extra": {
+    "BUP": "10% w/w",
+    "matrix": "GMO and ethanol"
+   },
+   "drug_loaded": true,
+   "note": "Turbid, suspension-like precursor. The text does not identify the ratio for this screening observation."
+  },
+  {
+   "label": "BUP-ISFG_8_2_BUP10",
+   "comp": {
+    "GMO": 8,
+    "ethanol": 2
+   },
+   "extra": {
+    "BUP": "10% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Screened out: turbid suspension exceeding drug solubilization capacity"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "GMO/ethanol ratio comparison",
+   "labels": [
+    "GMO6_EtOH4_BUP2",
+    "GMO7_EtOH3_BUP2",
+    "GMO8_EtOH2_BUP2"
+   ],
+   "sample": "precursor solution injected into dialysis bags, n = 3",
+   "medium": "PBS, 0.020 M ionic concentration",
+   "volume_ml": 10,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 2A,B"
+  },
+  {
+   "test": "Method comparison, dialysis arm",
+   "labels": [
+    "GMO8_EtOH2_BUP2"
+   ],
+   "sample": "precursor solution injected into dialysis bags, n = 3",
+   "medium": "PBS, 0.020 M ionic concentration",
+   "volume_ml": 10,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 2E"
+  },
+  {
+   "test": "Method comparison, membraneless arm",
+   "labels": [
+    "GMO8_EtOH2_BUP2"
+   ],
+   "sample": "precursor injected directly into PBS, forming gel, n = 3",
+   "medium": "PBS, 0.020 M ionic concentration",
+   "volume_ml": 10,
+   "apparatus": "membraneless",
+   "figure": "Fig 2E"
+  },
+  {
+   "test": "Medium pH comparison",
+   "labels": [
+    "GMO8_EtOH2_BUP2"
+   ],
+   "sample": "precursor solution, n = 3",
+   "medium": "PBS at different pH values, 0.020 M ionic concentration",
+   "volume_ml": 10,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 2F"
+  },
+  {
+   "test": "Medium ionic strength comparison",
+   "labels": [
+    "GMO8_EtOH2_BUP2"
+   ],
+   "sample": "precursor solution, n = 3",
+   "medium": "PBS at different ionic strengths",
+   "volume_ml": 10,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 2G"
+  },
+  {
+   "test": "BUP loading comparison",
+   "labels": [
+    "GMO8_EtOH2_BUP1",
+    "GMO8_EtOH2_BUP2",
+    "BUP-ISFG"
+   ],
+   "sample": "precursor solution, n = 3",
+   "medium": "PBS, 0.020 M ionic concentration",
+   "volume_ml": 10,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 2H"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

@@ -1,0 +1,1370 @@
+{
+ "task_id": "28814112_fig4",
+ "image_size": [
+  800,
+  616
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    56,
+    5,
+    383,
+    246
+   ],
+   "x_axis": {
+    "title": "Time (day)",
+    "unit": "d",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 56
+     },
+     {
+      "value": 1,
+      "px": 97
+     },
+     {
+      "value": 2,
+      "px": 137
+     },
+     {
+      "value": 3,
+      "px": 178
+     },
+     {
+      "value": 4,
+      "px": 219
+     },
+     {
+      "value": 5,
+      "px": 260
+     },
+     {
+      "value": 6,
+      "px": 301
+     },
+     {
+      "value": 7,
+      "px": 342
+     },
+     {
+      "value": 8,
+      "px": 383
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative MTZ release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 246
+     },
+     {
+      "value": 20,
+      "px": 202
+     },
+     {
+      "value": 40,
+      "px": 158
+     },
+     {
+      "value": 60,
+      "px": 114
+     },
+     {
+      "value": 80,
+      "px": 71
+     },
+     {
+      "value": 100,
+      "px": 27
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "0% MCT",
+     "label": "BP-8",
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        56,
+        246
+       ]
+      },
+      {
+       "x": 0.0417,
+       "y": 21.5,
+       "y_err": 1.8,
+       "px": [
+        57,
+        199
+       ]
+      },
+      {
+       "x": 0.0833,
+       "y": 34.2,
+       "y_err": 1.8,
+       "px": [
+        59,
+        171
+       ]
+      },
+      {
+       "x": 0.1667,
+       "y": 47.5,
+       "y_err": 1.4,
+       "px": [
+        62,
+        142
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 56.6,
+       "y_err": 1.6,
+       "px": [
+        66,
+        122
+       ]
+      },
+      {
+       "x": 0.3333,
+       "y": 63.5,
+       "y_err": 2.1,
+       "px": [
+        69,
+        107
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 73.5,
+       "y_err": 3.2,
+       "px": [
+        76,
+        85
+       ]
+      },
+      {
+       "x": 1,
+       "y": 88.1,
+       "y_err": 3.2,
+       "px": [
+        97,
+        53
+       ]
+      },
+      {
+       "x": 2,
+       "y": 94.5,
+       "y_err": 2.5,
+       "px": [
+        137,
+        39
+       ]
+      },
+      {
+       "x": 3,
+       "y": 96.8,
+       "y_err": 3.4,
+       "px": [
+        178,
+        34
+       ]
+      }
+     ],
+     "note": "Origin (0, 0) marker is occluded by overlying series; 1 h (0.0417 d) marker is partially occluded behind 4% MCT."
+    },
+    {
+     "legend": "4% MCT",
+     "label": "MCT4_MTZ25",
+     "style": "filled red circles, solid red line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        56,
+        246
+       ]
+      },
+      {
+       "x": 0.0417,
+       "y": 16.0,
+       "y_err": 1.8,
+       "px": [
+        57,
+        211
+       ]
+      },
+      {
+       "x": 0.0833,
+       "y": 22.4,
+       "y_err": 1.8,
+       "px": [
+        59,
+        197
+       ]
+      },
+      {
+       "x": 0.1667,
+       "y": 29.7,
+       "y_err": null,
+       "px": [
+        62,
+        181
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 33.3,
+       "y_err": 2.1,
+       "px": [
+        66,
+        173
+       ]
+      },
+      {
+       "x": 0.3333,
+       "y": 37.0,
+       "y_err": 1.4,
+       "px": [
+        69,
+        165
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 41.6,
+       "y_err": 2.5,
+       "px": [
+        76,
+        155
+       ]
+      },
+      {
+       "x": 1,
+       "y": 54.3,
+       "y_err": 1.8,
+       "px": [
+        97,
+        127
+       ]
+      },
+      {
+       "x": 2,
+       "y": 65.3,
+       "y_err": null,
+       "px": [
+        137,
+        103
+       ]
+      },
+      {
+       "x": 3,
+       "y": 74.9,
+       "y_err": 1.8,
+       "px": [
+        178,
+        82
+       ]
+      },
+      {
+       "x": 4,
+       "y": 81.7,
+       "y_err": 2.5,
+       "px": [
+        219,
+        67
+       ]
+      },
+      {
+       "x": 5,
+       "y": 85.4,
+       "y_err": 2.1,
+       "px": [
+        260,
+        59
+       ]
+      },
+      {
+       "x": 6,
+       "y": 88.1,
+       "y_err": 2.1,
+       "px": [
+        301,
+        53
+       ]
+      },
+      {
+       "x": 7,
+       "y": 91.3,
+       "y_err": 3.2,
+       "px": [
+        342,
+        46
+       ]
+      }
+     ],
+     "note": "Origin (0, 0) marker is occluded; markers at 1 h (0.0417 d), 6 h (0.25 d), 12 h (0.5 d), and 1 d partially overlap with 10% MCT or 8% MCT."
+    },
+    {
+     "legend": "6% MCT",
+     "label": "MCT6_MTZ25",
+     "style": "filled dark blue upward triangles, solid dark blue line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        56,
+        246
+       ]
+      },
+      {
+       "x": 0.0417,
+       "y": 6.8,
+       "y_err": null,
+       "px": [
+        57,
+        231
+       ]
+      },
+      {
+       "x": 0.0833,
+       "y": 11.4,
+       "y_err": null,
+       "px": [
+        59,
+        221
+       ]
+      },
+      {
+       "x": 0.1667,
+       "y": 14.2,
+       "y_err": null,
+       "px": [
+        62,
+        215
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 18.3,
+       "y_err": 1.6,
+       "px": [
+        66,
+        206
+       ]
+      },
+      {
+       "x": 0.3333,
+       "y": 21.5,
+       "y_err": 1.6,
+       "px": [
+        69,
+        199
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 26.5,
+       "y_err": 1.8,
+       "px": [
+        76,
+        188
+       ]
+      },
+      {
+       "x": 1,
+       "y": 38.4,
+       "y_err": 1.6,
+       "px": [
+        97,
+        162
+       ]
+      },
+      {
+       "x": 2,
+       "y": 50.2,
+       "y_err": 2.3,
+       "px": [
+        137,
+        136
+       ]
+      },
+      {
+       "x": 3,
+       "y": 61.6,
+       "y_err": 1.4,
+       "px": [
+        178,
+        111
+       ]
+      },
+      {
+       "x": 4,
+       "y": 68.5,
+       "y_err": 2.7,
+       "px": [
+        219,
+        96
+       ]
+      },
+      {
+       "x": 5,
+       "y": 75.8,
+       "y_err": 2.1,
+       "px": [
+        260,
+        80
+       ]
+      },
+      {
+       "x": 6,
+       "y": 81.7,
+       "y_err": 2.5,
+       "px": [
+        301,
+        67
+       ]
+      },
+      {
+       "x": 7,
+       "y": 84.9,
+       "y_err": 2.1,
+       "px": [
+        342,
+        60
+       ]
+      }
+     ],
+     "note": "Origin (0, 0) marker is occluded by 10% MCT."
+    },
+    {
+     "legend": "8% MCT",
+     "label": "MCT8_MTZ25",
+     "style": "filled pink downward triangles, solid pink line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        56,
+        246
+       ]
+      },
+      {
+       "x": 0.0417,
+       "y": 13.7,
+       "y_err": null,
+       "px": [
+        57,
+        216
+       ]
+      },
+      {
+       "x": 0.0833,
+       "y": 18.3,
+       "y_err": null,
+       "px": [
+        59,
+        206
+       ]
+      },
+      {
+       "x": 0.1667,
+       "y": 24.2,
+       "y_err": 1.8,
+       "px": [
+        62,
+        193
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 29.2,
+       "y_err": 1.8,
+       "px": [
+        66,
+        182
+       ]
+      },
+      {
+       "x": 0.3333,
+       "y": 33.8,
+       "y_err": 1.6,
+       "px": [
+        69,
+        172
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 41.1,
+       "y_err": 2.5,
+       "px": [
+        76,
+        156
+       ]
+      },
+      {
+       "x": 1,
+       "y": 55.3,
+       "y_err": 1.8,
+       "px": [
+        97,
+        125
+       ]
+      },
+      {
+       "x": 2,
+       "y": 71.2,
+       "y_err": 2.3,
+       "px": [
+        137,
+        90
+       ]
+      },
+      {
+       "x": 3,
+       "y": 81.7,
+       "y_err": 3.4,
+       "px": [
+        178,
+        67
+       ]
+      },
+      {
+       "x": 4,
+       "y": 89.5,
+       "y_err": 2.5,
+       "px": [
+        219,
+        50
+       ]
+      },
+      {
+       "x": 5,
+       "y": 94.1,
+       "y_err": 2.3,
+       "px": [
+        260,
+        40
+       ]
+      },
+      {
+       "x": 6,
+       "y": 95.4,
+       "y_err": 3.2,
+       "px": [
+        301,
+        37
+       ]
+      },
+      {
+       "x": 7,
+       "y": 97.7,
+       "y_err": 3.2,
+       "px": [
+        342,
+        32
+       ]
+      }
+     ],
+     "note": "Origin (0, 0) marker is occluded by 10% MCT; points at 12 h (0.5 d) and 1 d overlap closely with 4% MCT."
+    },
+    {
+     "legend": "10% MCT",
+     "label": "MCT10_MTZ25",
+     "style": "filled olive diamonds, solid olive line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        56,
+        246
+       ]
+      },
+      {
+       "x": 0.0417,
+       "y": 10.0,
+       "y_err": 1.8,
+       "px": [
+        57,
+        224
+       ]
+      },
+      {
+       "x": 0.0833,
+       "y": 17.4,
+       "y_err": 1.8,
+       "px": [
+        59,
+        208
+       ]
+      },
+      {
+       "x": 0.1667,
+       "y": 27.4,
+       "y_err": 2.7,
+       "px": [
+        62,
+        186
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 33.3,
+       "y_err": 2.7,
+       "px": [
+        66,
+        173
+       ]
+      },
+      {
+       "x": 0.3333,
+       "y": 40.6,
+       "y_err": 1.8,
+       "px": [
+        69,
+        157
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 49.3,
+       "y_err": 3.4,
+       "px": [
+        76,
+        138
+       ]
+      },
+      {
+       "x": 1,
+       "y": 71.2,
+       "y_err": 1.8,
+       "px": [
+        97,
+        90
+       ]
+      },
+      {
+       "x": 2,
+       "y": 86.3,
+       "y_err": 1.8,
+       "px": [
+        137,
+        57
+       ]
+      },
+      {
+       "x": 3,
+       "y": 93.2,
+       "y_err": 1.4,
+       "px": [
+        178,
+        42
+       ]
+      },
+      {
+       "x": 4,
+       "y": 96.8,
+       "y_err": 2.1,
+       "px": [
+        219,
+        34
+       ]
+      },
+      {
+       "x": 5,
+       "y": 98.2,
+       "y_err": 2.3,
+       "px": [
+        260,
+        31
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Sub-day sampling points (1, 2, 4, 6, 8, 12 h) are crowded near x = 0..0.5 d with minor marker overlap; days 1..7 are clearly separated."
+  },
+  {
+   "panel": "B",
+   "kind": "release",
+   "plot_bbox_px": [
+    468,
+    3,
+    795,
+    244
+   ],
+   "x_axis": {
+    "title": "Time (day)",
+    "unit": "d",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 467
+     },
+     {
+      "value": 1,
+      "px": 508
+     },
+     {
+      "value": 2,
+      "px": 549
+     },
+     {
+      "value": 3,
+      "px": 590
+     },
+     {
+      "value": 4,
+      "px": 631
+     },
+     {
+      "value": 5,
+      "px": 672
+     },
+     {
+      "value": 6,
+      "px": 713
+     },
+     {
+      "value": 7,
+      "px": 754
+     },
+     {
+      "value": 8,
+      "px": 794
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative MTZ release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 244
+     },
+     {
+      "value": 20,
+      "px": 200
+     },
+     {
+      "value": 40,
+      "px": 156
+     },
+     {
+      "value": 60,
+      "px": 112
+     },
+     {
+      "value": 80,
+      "px": 69
+     },
+     {
+      "value": 100,
+      "px": 25
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "10% MTZ",
+     "label": "MTZ10_loading_study",
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        467,
+        244
+       ]
+      },
+      {
+       "x": 0.0417,
+       "y": 14.2,
+       "y_err": null,
+       "px": [
+        469,
+        213
+       ]
+      },
+      {
+       "x": 0.0833,
+       "y": 20.1,
+       "y_err": 3.2,
+       "px": [
+        471,
+        200
+       ]
+      },
+      {
+       "x": 0.1667,
+       "y": 29.2,
+       "y_err": 4.6,
+       "px": [
+        474,
+        180
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 34.2,
+       "y_err": 5.0,
+       "px": [
+        478,
+        169
+       ]
+      },
+      {
+       "x": 0.3333,
+       "y": 38.8,
+       "y_err": 5.0,
+       "px": [
+        481,
+        159
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 48.4,
+       "y_err": 5.0,
+       "px": [
+        488,
+        138
+       ]
+      },
+      {
+       "x": 1,
+       "y": 64.4,
+       "y_err": 6.2,
+       "px": [
+        508,
+        103
+       ]
+      },
+      {
+       "x": 2,
+       "y": 81.3,
+       "y_err": 6.4,
+       "px": [
+        549,
+        66
+       ]
+      },
+      {
+       "x": 3,
+       "y": 90.9,
+       "y_err": 3.4,
+       "px": [
+        590,
+        45
+       ]
+      },
+      {
+       "x": 4,
+       "y": 92.7,
+       "y_err": 3.2,
+       "px": [
+        631,
+        41
+       ]
+      },
+      {
+       "x": 5,
+       "y": 93.6,
+       "y_err": 1.8,
+       "px": [
+        672,
+        39
+       ]
+      },
+      {
+       "x": 6,
+       "y": 99.5,
+       "y_err": null,
+       "px": [
+        713,
+        26
+       ]
+      },
+      {
+       "x": 7,
+       "y": 98.6,
+       "y_err": null,
+       "px": [
+        754,
+        28
+       ]
+      }
+     ],
+     "note": "Origin (0, 0) and 1 h (0.0417 d) markers are occluded by 20% MTZ and 30% MTZ; 7 d marker is partially behind 20% MTZ."
+    },
+    {
+     "legend": "20% MTZ",
+     "label": null,
+     "style": "filled red circles, solid red line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        467,
+        244
+       ]
+      },
+      {
+       "x": 0.0417,
+       "y": 10.5,
+       "y_err": null,
+       "px": [
+        469,
+        221
+       ]
+      },
+      {
+       "x": 0.0833,
+       "y": 13.2,
+       "y_err": 3.9,
+       "px": [
+        471,
+        215
+       ]
+      },
+      {
+       "x": 0.1667,
+       "y": 22.8,
+       "y_err": 2.1,
+       "px": [
+        474,
+        194
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 28.3,
+       "y_err": 2.7,
+       "px": [
+        478,
+        182
+       ]
+      },
+      {
+       "x": 0.3333,
+       "y": 32.4,
+       "y_err": 3.2,
+       "px": [
+        481,
+        173
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 39.7,
+       "y_err": 3.7,
+       "px": [
+        488,
+        157
+       ]
+      },
+      {
+       "x": 1,
+       "y": 51.6,
+       "y_err": 3.2,
+       "px": [
+        508,
+        131
+       ]
+      },
+      {
+       "x": 2,
+       "y": 66.7,
+       "y_err": 3.9,
+       "px": [
+        549,
+        98
+       ]
+      },
+      {
+       "x": 3,
+       "y": 76.7,
+       "y_err": 4.1,
+       "px": [
+        590,
+        76
+       ]
+      },
+      {
+       "x": 4,
+       "y": 84.9,
+       "y_err": 3.2,
+       "px": [
+        631,
+        58
+       ]
+      },
+      {
+       "x": 5,
+       "y": 91.3,
+       "y_err": 1.8,
+       "px": [
+        672,
+        44
+       ]
+      },
+      {
+       "x": 6,
+       "y": 96.3,
+       "y_err": null,
+       "px": [
+        713,
+        33
+       ]
+      },
+      {
+       "x": 7,
+       "y": 97.7,
+       "y_err": null,
+       "px": [
+        754,
+        30
+       ]
+      }
+     ],
+     "note": "Origin (0, 0) and 1 h (0.0417 d) markers are partially occluded by 30% MTZ."
+    },
+    {
+     "legend": "25% MTZ",
+     "label": null,
+     "style": "filled dark blue upward triangles, solid dark blue line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        467,
+        244
+       ]
+      },
+      {
+       "x": 0.0417,
+       "y": 8.7,
+       "y_err": null,
+       "px": [
+        469,
+        225
+       ]
+      },
+      {
+       "x": 0.0833,
+       "y": 12.3,
+       "y_err": 5.9,
+       "px": [
+        471,
+        217
+       ]
+      },
+      {
+       "x": 0.1667,
+       "y": 16.4,
+       "y_err": null,
+       "px": [
+        474,
+        208
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 20.5,
+       "y_err": 4.1,
+       "px": [
+        478,
+        199
+       ]
+      },
+      {
+       "x": 0.3333,
+       "y": 26.0,
+       "y_err": 2.7,
+       "px": [
+        481,
+        187
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 30.1,
+       "y_err": null,
+       "px": [
+        488,
+        178
+       ]
+      },
+      {
+       "x": 1,
+       "y": 44.3,
+       "y_err": 1.8,
+       "px": [
+        508,
+        147
+       ]
+      },
+      {
+       "x": 2,
+       "y": 57.5,
+       "y_err": 4.1,
+       "px": [
+        549,
+        118
+       ]
+      },
+      {
+       "x": 3,
+       "y": 69.9,
+       "y_err": 1.8,
+       "px": [
+        590,
+        91
+       ]
+      },
+      {
+       "x": 4,
+       "y": 79.5,
+       "y_err": 2.1,
+       "px": [
+        631,
+        70
+       ]
+      },
+      {
+       "x": 5,
+       "y": 87.7,
+       "y_err": 1.8,
+       "px": [
+        672,
+        52
+       ]
+      },
+      {
+       "x": 6,
+       "y": 90.0,
+       "y_err": null,
+       "px": [
+        713,
+        47
+       ]
+      },
+      {
+       "x": 7,
+       "y": 92.2,
+       "y_err": 1.4,
+       "px": [
+        754,
+        42
+       ]
+      }
+     ],
+     "note": "Origin (0, 0), 1 h (0.0417 d), and 2 h (0.0833 d) markers are largely occluded behind 30% MTZ."
+    },
+    {
+     "legend": "30% MTZ",
+     "label": "MTZ30_loading_study",
+     "style": "filled pink downward triangles, solid pink line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        467,
+        244
+       ]
+      },
+      {
+       "x": 0.0417,
+       "y": 8.2,
+       "y_err": 2.5,
+       "px": [
+        469,
+        226
+       ]
+      },
+      {
+       "x": 0.0833,
+       "y": 11.9,
+       "y_err": 2.1,
+       "px": [
+        471,
+        218
+       ]
+      },
+      {
+       "x": 0.1667,
+       "y": 15.1,
+       "y_err": 2.3,
+       "px": [
+        474,
+        211
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 18.7,
+       "y_err": 3.7,
+       "px": [
+        478,
+        203
+       ]
+      },
+      {
+       "x": 0.3333,
+       "y": 23.7,
+       "y_err": 3.9,
+       "px": [
+        481,
+        192
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 27.4,
+       "y_err": 5.3,
+       "px": [
+        488,
+        184
+       ]
+      },
+      {
+       "x": 1,
+       "y": 40.6,
+       "y_err": 7.3,
+       "px": [
+        508,
+        155
+       ]
+      },
+      {
+       "x": 2,
+       "y": 54.3,
+       "y_err": 6.4,
+       "px": [
+        549,
+        125
+       ]
+      },
+      {
+       "x": 3,
+       "y": 68.5,
+       "y_err": 4.6,
+       "px": [
+        590,
+        94
+       ]
+      },
+      {
+       "x": 4,
+       "y": 78.1,
+       "y_err": 3.7,
+       "px": [
+        631,
+        73
+       ]
+      },
+      {
+       "x": 5,
+       "y": 84.5,
+       "y_err": 2.3,
+       "px": [
+        672,
+        59
+       ]
+      },
+      {
+       "x": 6,
+       "y": 87.2,
+       "y_err": 1.8,
+       "px": [
+        713,
+        53
+       ]
+      },
+      {
+       "x": 7,
+       "y": 90.4,
+       "y_err": 3.0,
+       "px": [
+        754,
+        46
+       ]
+      }
+     ],
+     "note": ""
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Sub-day sampling points (1, 2, 4, 6, 8, 12 h) are crowded near x = 0..0.5 d with several 1 h and 2 h markers occluded behind overlying series; days 1..7 are clear."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "C",
+   "why": "In vivo GCF drug concentration (pharmacokinetics) versus time"
+  },
+  {
+   "panel": "D",
+   "why": "In vivo plasmatic drug concentration (pharmacokinetics) versus time"
+  }
+ ],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "IDRD_A_1359703_F0004_C.jpg",
+  "size": [
+   800,
+   616
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

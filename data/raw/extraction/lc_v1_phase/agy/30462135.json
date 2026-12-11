@@ -1,0 +1,448 @@
+{
+ "pmid": "30462135",
+ "pmcid": "PMC6876301",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Blank bulk lyotropic LC phases equilibrated in excess water (with diluted Cryo-EM samples) studied as cargo/siRNA delivery matrices; no drug loaded"
+ },
+ "system": "GMO, DOTAP, and DOPE-PEG (mPEG 2000) ternary lipid mixtures in excess water",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "mol% of total lipid",
+ "formulations": [
+  {
+   "label": "20:79:1",
+   "comp": {
+    "GMO": 20,
+    "DOTAP": 79,
+    "DOPE-PEG": 1
+   },
+   "extra": {
+    "water": "degassed deionized water (250 mM total lipid)"
+   },
+   "drug_loaded": false,
+   "note": "Equilibrated in excess water via >=5 freeze-thaw-vortex cycles",
+   "src": "Results: SAXS section; Methods: Sample preparation; Fig 3A"
+  },
+  {
+   "label": "30:70:1",
+   "comp": {
+    "GMO": 30,
+    "DOTAP": 70,
+    "DOPE-PEG": 1
+   },
+   "extra": {
+    "water": "degassed deionized water (250 mM total lipid for SAXS; diluted to ca. 20 mM for Cryo-EM)"
+   },
+   "drug_loaded": false,
+   "note": "Composition sums to 101 as printed in text",
+   "src": "Results: Cryo-EM section; Methods: Sample preparation"
+  },
+  {
+   "label": "50:49:1",
+   "comp": {
+    "GMO": 50,
+    "DOTAP": 49,
+    "DOPE-PEG": 1
+   },
+   "extra": {
+    "water": "degassed deionized water (250 mM total lipid)"
+   },
+   "drug_loaded": false,
+   "note": "Equilibrated in excess water; also referred to as XGMO = 50",
+   "src": "Results: SAXS section; Methods: Sample preparation; Fig 3A"
+  },
+  {
+   "label": "59:40:1",
+   "comp": {
+    "GMO": 59,
+    "DOTAP": 40,
+    "DOPE-PEG": 1
+   },
+   "extra": {
+    "water": "degassed deionized water (250 mM total lipid for SAXS; diluted to ca. 20 mM for Cryo-EM)"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: Cryo-EM section; Fig 4"
+  },
+  {
+   "label": "91:8:1",
+   "comp": {
+    "GMO": 91,
+    "DOTAP": 8,
+    "DOPE-PEG": 1
+   },
+   "extra": {
+    "water": "degassed deionized water (250 mM total lipid)"
+   },
+   "drug_loaded": false,
+   "note": "Equilibrated in excess water",
+   "src": "Results: SAXS section; Methods: Sample preparation; Fig 3A"
+  },
+  {
+   "label": "95:4:1",
+   "comp": {
+    "GMO": 95,
+    "DOTAP": 4,
+    "DOPE-PEG": 1
+   },
+   "extra": {
+    "water": "degassed deionized water (250 mM total lipid)"
+   },
+   "drug_loaded": false,
+   "note": "Estimated water channel diameter dW = 276 Å",
+   "src": "The larger unit cells section; Fig 6A"
+  },
+  {
+   "label": "91:6:3",
+   "comp": {
+    "GMO": 91,
+    "DOTAP": 6,
+    "DOPE-PEG": 3
+   },
+   "extra": {
+    "water": "degassed deionized water (125 mM total lipid for SAXS; diluted to ca. 20 mM for Cryo-EM)"
+   },
+   "drug_loaded": false,
+   "note": "Cryo-EM sample underwent 5 extra freeze-thaw-vortex cycles instead of sonication",
+   "src": "Results: Cryo-EM section; Methods: Cryo-EM; Fig 4"
+  },
+  {
+   "label": "76:19:5",
+   "comp": {
+    "GMO": 76,
+    "DOTAP": 19,
+    "DOPE-PEG": 5
+   },
+   "extra": {
+    "water": "degassed deionized water (125 mM total lipid for SAXS; diluted to ca. 20 mM for Cryo-EM)"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Results: Cryo-EM section; Fig 4"
+  },
+  {
+   "label": "86:9:5",
+   "comp": {
+    "GMO": 86,
+    "DOTAP": 9,
+    "DOPE-PEG": 5
+   },
+   "extra": {
+    "water": "degassed deionized water (125 mM total lipid)"
+   },
+   "drug_loaded": false,
+   "note": "Equilibrated in excess water",
+   "src": "Results: SAXS section; Methods: Sample preparation; Fig 3B"
+  },
+  {
+   "label": "92:8_DOPEPEG1",
+   "comp": {
+    "DOPE-PEG": 1
+   },
+   "extra": {
+    "GMO:DOTAP": "92:8 molar percentage",
+    "water": "degassed deionized water (250 mM total lipid)"
+   },
+   "drug_loaded": false,
+   "note": "Likely same composition as 91:8:1; lattice parameter 290–472 Å across 1–3 mol% DOPE-PEG",
+   "src": "Results: SAXS section; Fig 3C"
+  },
+  {
+   "label": "92:8_DOPEPEG2",
+   "comp": {
+    "DOPE-PEG": 2
+   },
+   "extra": {
+    "GMO:DOTAP": "92:8 molar percentage",
+    "water": "degassed deionized water (250 mM total lipid)"
+   },
+   "drug_loaded": false,
+   "note": "Lattice parameter 290–472 Å across 1–3 mol% DOPE-PEG",
+   "src": "Results: SAXS section; Fig 3C"
+  },
+  {
+   "label": "92:8_DOPEPEG3",
+   "comp": {
+    "DOPE-PEG": 3
+   },
+   "extra": {
+    "GMO:DOTAP": "92:8 molar percentage",
+    "water": "degassed deionized water (125 mM total lipid)"
+   },
+   "drug_loaded": false,
+   "note": "Lattice parameter 290–472 Å across 1–3 mol% DOPE-PEG",
+   "src": "Results: SAXS section; Fig 3C"
+  },
+  {
+   "label": "92:8_DOPEPEG5",
+   "comp": {
+    "DOPE-PEG": 5
+   },
+   "extra": {
+    "GMO:DOTAP": "92:8 molar percentage",
+    "water": "degassed deionized water (125 mM total lipid)"
+   },
+   "drug_loaded": false,
+   "note": "May correspond to or neighbor 86:9:5",
+   "src": "Results: SAXS section; Fig 3C"
+  }
+ ],
+ "phase": [
+  {
+   "label": "20:79:1",
+   "state": "equilibrated in excess water (250 mM total lipid)",
+   "temp_raw": "22 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 279,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Results: SAXS section; Fig 3A"
+  },
+  {
+   "label": "30:70:1",
+   "state": "equilibrated in excess water (250 mM total lipid)",
+   "temp_raw": "22 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Cryo-EM section"
+  },
+  {
+   "label": "30:70:1",
+   "state": "diluted in deionized water to ca. 20 mM total lipid and sonicated (multilamellar vesicles; d ca. 20 nm)",
+   "temp_raw": "22 °C or 4 °C (blotting)",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 20,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "Cryo-EM",
+   "src": "Results: Cryo-EM section"
+  },
+  {
+   "label": "50:49:1",
+   "state": "equilibrated in excess water (250 mM total lipid); lamellar component of coexistence",
+   "temp_raw": "22 °C",
+   "with_drug": false,
+   "phase": "Lalpha+Pn3m",
+   "spacing_value": 330,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Results: SAXS section; Fig 3A"
+  },
+  {
+   "label": "50:49:1",
+   "state": "equilibrated in excess water (250 mM total lipid); diamond cubic component of coexistence",
+   "temp_raw": "22 °C",
+   "with_drug": false,
+   "phase": "Lalpha+Pn3m",
+   "spacing_value": 522,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results: SAXS section; Fig 3A"
+  },
+  {
+   "label": "59:40:1",
+   "state": "equilibrated in excess water (250 mM total lipid)",
+   "temp_raw": "22 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Cryo-EM section; Fig 4"
+  },
+  {
+   "label": "59:40:1",
+   "state": "diluted in deionized water to ca. 20 mM total lipid, sonicated, partially dehydrated in vacuum",
+   "temp_raw": "22 °C or 4 °C (blotting)",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 330,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Cryo-EM (FFT)",
+   "src": "Results: Cryo-EM section; Fig 4"
+  },
+  {
+   "label": "91:8:1",
+   "state": "equilibrated in excess water (250 mM total lipid)",
+   "temp_raw": "22 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 444,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results: SAXS section; Fig 3A"
+  },
+  {
+   "label": "95:4:1",
+   "state": "equilibrated in excess water (250 mM total lipid)",
+   "temp_raw": "22 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 484,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "The larger unit cells section; Fig 6A"
+  },
+  {
+   "label": "91:6:3",
+   "state": "equilibrated in excess water (125 mM total lipid)",
+   "temp_raw": "22 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Cryo-EM section; Fig 4"
+  },
+  {
+   "label": "91:6:3",
+   "state": "diluted to ca. 20 mM in deionized water, 5 freeze-thaw-vortex cycles (no sonication), partially dehydrated",
+   "temp_raw": "22 °C or 4 °C (blotting)",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 180,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "Cryo-EM (FFT)",
+   "src": "Results: Cryo-EM section; Fig 4"
+  },
+  {
+   "label": "76:19:5",
+   "state": "equilibrated in excess water (125 mM total lipid)",
+   "temp_raw": "22 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Cryo-EM section; Fig 4"
+  },
+  {
+   "label": "76:19:5",
+   "state": "diluted in deionized water to ca. 20 mM total lipid and sonicated",
+   "temp_raw": "22 °C or 4 °C (blotting)",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Cryo-EM (FFT)",
+   "src": "Results: Cryo-EM section; Fig 4"
+  },
+  {
+   "label": "86:9:5",
+   "state": "equilibrated in excess water (125 mM total lipid)",
+   "temp_raw": "22 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 293,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results: SAXS section; Fig 3B"
+  },
+  {
+   "label": "92:8_DOPEPEG1",
+   "state": "equilibrated in excess water (250 mM total lipid)",
+   "temp_raw": "22 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS section; Fig 3C"
+  },
+  {
+   "label": "92:8_DOPEPEG2",
+   "state": "equilibrated in excess water (250 mM total lipid)",
+   "temp_raw": "22 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS section; Fig 3C"
+  },
+  {
+   "label": "92:8_DOPEPEG3",
+   "state": "equilibrated in excess water (125 mM total lipid)",
+   "temp_raw": "22 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS section; Fig 3C"
+  },
+  {
+   "label": "92:8_DOPEPEG5",
+   "state": "equilibrated in excess water (125 mM total lipid)",
+   "temp_raw": "22 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: SAXS section; Fig 3C"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Partial pseudo-ternary diagram of GMO/DOTAP/DOPE-PEG (1–5 mol% DOPE-PEG, 0–100 mol% GMO/DOTAP) in excess water at 22 °C: Lalpha, Im3m, Pn3m, Ia3d",
+   "src": "Fig 4"
+  },
+  {
+   "what": "Partial pseudo-ternary diagram of GMO/DOTAP/GMO-PEG in excess water (from refs 5, 6) compared with GMO/DOTAP/DOPE-PEG: Lalpha, Im3m, Pn3m, Ia3d",
+   "src": "Fig 5"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3: SAXS diffractograms of GMO/DOTAP/DOPE-PEG at 1 mol% DOPE-PEG (3 curves), 5 mol% DOPE-PEG (1 curve), and 92:8 GMO/DOTAP with 1–5 mol% DOPE-PEG",
+  "Fig 4: partial pseudo-ternary phase diagram of GMO/DOTAP/DOPE-PEG (1–5 mol% DOPE-PEG) in excess water at 22 °C showing Lalpha, Im3m, Pn3m, Ia3d",
+  "Fig 5: comparison of partial pseudo-ternary phase diagrams of GMO/DOTAP/DOPE-PEG and GMO/DOTAP/GMO-PEG (refs 5, 6) in excess water",
+  "Fig 6B: lattice spacing aQ vs cationic lipid (DOTAP) content for GMO/DOTAP/DOPE-PEG primitive (Im3m, up to 650 Å) and diamond (Pn3m) cubic phases"
+ ],
+ "flags": [
+  "No drug or cargo was loaded; study characterizes blank GMO/DOTAP/DOPE-PEG phase behavior in excess water.",
+  "Full SAXS composition and lattice parameter dataset in ESI Table S1 (and 36 °C SAXS in Fig S1) is unavailable in article text.",
+  "Total lipid concentration differed by DOPE-PEG content: 250 mM for 1–2 mol% DOPE-PEG vs 125 mM for 3 and 5 mol% DOPE-PEG.",
+  "Abstract mentions equilibrium primitive cubic swelling up to 650 Å, but the corresponding composition is only plotted in Fig 6B / Table S1.",
+  "For 92:8 GMO/DOTAP + 1–3 mol% DOPE-PEG (Fig 3C), only lattice range 290–472 Å is given; 92:8_DOPEPEG1 likely equals 91:8:1.",
+  "Author notation typos: 86:9:5 diamond cubic written a(QIIG)=293 Å; 59:40:1 and 91:6:3 primitive cubic Cryo-EM written a(QIID)=330 Å and 180 Å.",
+  "30:70:1 GMO/DOTAP/DOPE-PEG sums to 101 as printed; Abstract and Intro misprint DOPE-PEG PEG MW as 2000 kDa instead of 2000 Da.",
+  "Prior-study comparison data cited from refs 5, 6 (GMO/DOTAP/GMO-PEG in Fig 5, Fig 6A) and refs 24, 58–61 were excluded from formulations."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1+prompt_v1_phase_addendum.md"
+}

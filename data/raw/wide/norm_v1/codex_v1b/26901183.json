@@ -1,0 +1,392 @@
+{
+ "study_id": "26901183",
+ "formulations": [
+  {
+   "label": "F1",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SFGC",
+     "canonical": "other:silicone glycol copolymer fluid",
+     "class": "oil",
+     "wt_pct": 40.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PFS",
+     "canonical": "other:polyether functional siloxane",
+     "class": "surfactant",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "C971",
+     "canonical": "other:carbomer 971P",
+     "class": "polymer",
+     "wt_pct": 1.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "triethanolamine",
+     "canonical": "other:triethanolamine",
+     "class": "pH adjuster",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "微乳。按表5表题，水相占30.00%，其中C971占5.00%，折合制剂的1.50%。水与三乙醇胺合计28.50%，各自用量未报告。C971浓度在原文中有冲突，见flags。"
+  },
+  {
+   "label": "F2",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SFGC",
+     "canonical": "other:silicone glycol copolymer fluid",
+     "class": "oil",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PFS",
+     "canonical": "other:polyether functional siloxane",
+     "class": "surfactant",
+     "wt_pct": 40.0,
+     "how": "reported"
+    },
+    {
+     "raw": "C971",
+     "canonical": "other:carbomer 971P",
+     "class": "polymer",
+     "wt_pct": 1.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "triethanolamine",
+     "canonical": "other:triethanolamine",
+     "class": "pH adjuster",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "预形成的层状液晶。按表5的水相定义，C971占制剂的1.50%，水与三乙醇胺合计28.50%，各自用量未报告。"
+  },
+  {
+   "label": "F3",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SFGC",
+     "canonical": "other:silicone glycol copolymer fluid",
+     "class": "oil",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PFS",
+     "canonical": "other:polyether functional siloxane",
+     "class": "surfactant",
+     "wt_pct": 60.0,
+     "how": "reported"
+    },
+    {
+     "raw": "C971",
+     "canonical": "other:carbomer 971P",
+     "class": "polymer",
+     "wt_pct": 1.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "triethanolamine",
+     "canonical": "other:triethanolamine",
+     "class": "pH adjuster",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "预形成的六方液晶。按表5的水相定义，C971占制剂的1.50%，水与三乙醇胺合计28.50%，各自用量未报告。"
+  },
+  {
+   "label": "F1M",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SFGC",
+     "canonical": "other:silicone glycol copolymer fluid",
+     "class": "oil",
+     "wt_pct": 39.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PFS",
+     "canonical": "other:polyether functional siloxane",
+     "class": "surfactant",
+     "wt_pct": 29.63,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "C971",
+     "canonical": "other:carbomer 971P",
+     "class": "polymer",
+     "wt_pct": 1.48,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "triethanolamine",
+     "canonical": "other:triethanolamine",
+     "class": "pH adjuster",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methotrexate",
+     "wt_pct": 1.25,
+     "raw": "1.25% wt/wt",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "载药微乳。按释放实验所述成品含MTX 1.25%计算，表5的载体组分均乘以0.9875。按表5的水相定义，水与三乙醇胺合计28.14%，各自用量未报告。"
+  },
+  {
+   "label": "F2M",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SFGC",
+     "canonical": "other:silicone glycol copolymer fluid",
+     "class": "oil",
+     "wt_pct": 29.63,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PFS",
+     "canonical": "other:polyether functional siloxane",
+     "class": "surfactant",
+     "wt_pct": 39.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "C971",
+     "canonical": "other:carbomer 971P",
+     "class": "polymer",
+     "wt_pct": 1.48,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "triethanolamine",
+     "canonical": "other:triethanolamine",
+     "class": "pH adjuster",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methotrexate",
+     "wt_pct": 1.25,
+     "raw": "1.25% wt/wt",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "载药层状液晶。按成品含MTX 1.25%计算，载体占98.75%。按表5的水相定义，水与三乙醇胺合计28.14%，各自用量未报告。"
+  },
+  {
+   "label": "F3M",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SFGC",
+     "canonical": "other:silicone glycol copolymer fluid",
+     "class": "oil",
+     "wt_pct": 9.88,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "PFS",
+     "canonical": "other:polyether functional siloxane",
+     "class": "surfactant",
+     "wt_pct": 59.25,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "C971",
+     "canonical": "other:carbomer 971P",
+     "class": "polymer",
+     "wt_pct": 1.48,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "triethanolamine",
+     "canonical": "other:triethanolamine",
+     "class": "pH adjuster",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methotrexate",
+     "wt_pct": 1.25,
+     "raw": "1.25% wt/wt",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "载药六方液晶。按成品含MTX 1.25%计算，载体占98.75%。按表5的水相定义，水与三乙醇胺合计28.14%，各自用量未报告。"
+  },
+  {
+   "label": "EM",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SFGC",
+     "canonical": "other:silicone glycol copolymer fluid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "PFS",
+     "canonical": "other:polyether functional siloxane",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "C971",
+     "canonical": "other:carbomer 971P",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "triethanolamine",
+     "canonical": "other:triethanolamine",
+     "class": "pH adjuster",
+     "wt_pct": null,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methotrexate",
+     "wt_pct": null,
+     "raw": "MTX",
+     "how": "inferred_from_text"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "释放对照乳剂。第3.3.6节给出载体三相质量比：SFGC 10、PFS 30、水相60。按EM记录中水相含0.50% C971计算，每100 g载体含0.30 g C971，水与三乙醇胺合计59.70 g。原文未给出EM载药量，无法将载体比例换算为载药成品wt%。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro MTX release",
+   "label": "F1M",
+   "dose_mg": 3.75,
+   "sample_amount": "about 300 mg",
+   "area_cm2": 1.77,
+   "how": "每个扩散池约300 mg制剂 × 1.25% MTX ≈ 3.75 mg MTX。",
+   "evidence": "“F1M, F2M and F3M containing 1.25% of MTX” / “Samples with about 300 mg of F1M, F2M, F3M and an emulsion system (EM)”"
+  },
+  {
+   "test": "In vitro MTX release",
+   "label": "F2M",
+   "dose_mg": 3.75,
+   "sample_amount": "about 300 mg",
+   "area_cm2": 1.77,
+   "how": "每个扩散池约300 mg制剂 × 1.25% MTX ≈ 3.75 mg MTX。",
+   "evidence": "“F1M, F2M and F3M containing 1.25% of MTX” / “Samples with about 300 mg of F1M, F2M, F3M and an emulsion system (EM)”"
+  },
+  {
+   "test": "In vitro MTX release",
+   "label": "F3M",
+   "dose_mg": 3.75,
+   "sample_amount": "about 300 mg",
+   "area_cm2": 1.77,
+   "how": "每个扩散池约300 mg制剂 × 1.25% MTX ≈ 3.75 mg MTX。",
+   "evidence": "“F1M, F2M and F3M containing 1.25% of MTX” / “Samples with about 300 mg of F1M, F2M, F3M and an emulsion system (EM)”"
+  },
+  {
+   "test": "In vitro MTX release",
+   "label": "EM",
+   "dose_mg": null,
+   "sample_amount": "about 300 mg",
+   "area_cm2": 1.77,
+   "how": null,
+   "evidence": "“Samples with about 300 mg of F1M, F2M, F3M and an emulsion system (EM), used as a control”"
+  }
+ ],
+ "flags": [
+  "C971的分母与浓度存在冲突。以未载药制剂为例，表5表题称30%水相中含5% C971，对应整剂1.50%；摘要、图2及结论称水相中含0.50% C971，对应整剂0.15%；第3.2节另称用5%原液使最终浓度达到0.50%。F1至F3及其载药版本采用表5口径，EM按其记录中的0.50%水相口径列出载体信息。",
+  "表5三个载药配方的各列均合计101.25%。本次依据第2.2.5节将1.25%解释为成品MTX质量分数，油相为加药位置。若实际操作是每100 g载体外加1.25 g MTX，则成品含药量为1.23%，每池约3.70 mg。",
+  "三乙醇胺用于将C971分散液调至pH 6.0，加入质量未报告，因此纯水与三乙醇胺的单独质量分数均无法确定。EM还缺少独立报告的MTX浓度。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1+prompt_norm_v1b_addendum.md"
+}

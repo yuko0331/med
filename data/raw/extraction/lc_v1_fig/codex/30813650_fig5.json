@@ -1,0 +1,615 @@
+{
+ "task_id": "30813650_fig5",
+ "image_size": [
+  756,
+  827
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    75.5,
+    30,
+    355.5,
+    216
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 75.5
+     },
+     {
+      "value": 2,
+      "px": 169
+     },
+     {
+      "value": 4,
+      "px": 262.5
+     },
+     {
+      "value": 6,
+      "px": 355.5
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 216
+     },
+     {
+      "value": 100,
+      "px": 61
+     },
+     {
+      "value": 120,
+      "px": 30
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "formulation 4",
+     "style": "Black points joined by a solid black line, with short capped vertical error bars.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        75.5,
+        216
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 14.2,
+       "y_err": 2.1,
+       "px": [
+        99,
+        194
+       ]
+      },
+      {
+       "x": 1,
+       "y": 42.9,
+       "y_err": 2.1,
+       "px": [
+        122.5,
+        149.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 71.6,
+       "y_err": 2.3,
+       "px": [
+        169,
+        105
+       ]
+      },
+      {
+       "x": 3,
+       "y": 85.8,
+       "y_err": 2.3,
+       "px": [
+        215.5,
+        83
+       ]
+      },
+      {
+       "x": 4,
+       "y": 100,
+       "y_err": 2.1,
+       "px": [
+        262.5,
+        61
+       ]
+      },
+      {
+       "x": 5,
+       "y": 100,
+       "y_err": 2.1,
+       "px": [
+        309,
+        61
+       ]
+      },
+      {
+       "x": 6,
+       "y": 100,
+       "y_err": 2.1,
+       "px": [
+        355.5,
+        61
+       ]
+      }
+     ],
+     "note": "The first line vertex coincides with the axes. Error-bar half-lengths are approximate because the caps span only a few pixels."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "The 6 h point is visible at the right edge."
+  },
+  {
+   "panel": "B",
+   "kind": "release",
+   "plot_bbox_px": [
+    473.5,
+    39,
+    740,
+    216.5
+   ],
+   "x_axis": {
+    "title": "sqrt (t)",
+    "unit": "sqrt_min",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 473.5
+     },
+     {
+      "value": 5,
+      "px": 562
+     },
+     {
+      "value": 10,
+      "px": 651
+     },
+     {
+      "value": 15,
+      "px": 740
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": -20,
+      "px": 216.5
+     },
+     {
+      "value": 0,
+      "px": 191
+     },
+     {
+      "value": 120,
+      "px": 39
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "formulation 4",
+     "style": "Small black points with short vertical error bars and a solid black fitted line.",
+     "points": [
+      {
+       "x": 5.49,
+       "y": 24.6,
+       "y_err": 2.0,
+       "px": [
+        571,
+        159.8
+       ]
+      },
+      {
+       "x": 7.71,
+       "y": 49.7,
+       "y_err": 2.0,
+       "px": [
+        610.5,
+        128
+       ]
+      },
+      {
+       "x": 10.98,
+       "y": 75.0,
+       "y_err": 2.4,
+       "px": [
+        668.5,
+        96
+       ]
+      },
+      {
+       "x": 13.39,
+       "y": 87.4,
+       "y_err": 2.0,
+       "px": [
+        711.5,
+        80.3
+       ]
+      }
+     ],
+     "note": "Four markers are distinguishable. The fitted line meets the vertical axis below zero. Error-bar half-lengths are approximate."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "The square-root time unit is inferred from marker positions corresponding to approximately 30, 60, 120 and 180 minutes."
+  },
+  {
+   "panel": "C",
+   "kind": "release",
+   "plot_bbox_px": [
+    73,
+    321.5,
+    346,
+    504
+   ],
+   "x_axis": {
+    "title": "ln (t)",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 3,
+      "px": 73
+     },
+     {
+      "value": 5,
+      "px": 209.5
+     },
+     {
+      "value": 7,
+      "px": 346
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "ln (R)",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 3,
+      "px": 504
+     },
+     {
+      "value": 4,
+      "px": 413
+     },
+     {
+      "value": 5,
+      "px": 321.5
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "formulation 4",
+     "style": "Filled black circles with a solid black fitted line.",
+     "points": [
+      {
+       "x": 3.4,
+       "y": 3.2,
+       "y_err": null,
+       "px": [
+        100,
+        485.5
+       ]
+      },
+      {
+       "x": 4.1,
+       "y": 3.9,
+       "y_err": null,
+       "px": [
+        148,
+        422
+       ]
+      },
+      {
+       "x": 4.8,
+       "y": 4.3,
+       "y_err": null,
+       "px": [
+        195.8,
+        385.5
+       ]
+      },
+      {
+       "x": 5.21,
+       "y": 4.5,
+       "y_err": null,
+       "px": [
+        223.8,
+        367.5
+       ]
+      },
+      {
+       "x": 5.5,
+       "y": 4.5,
+       "y_err": null,
+       "px": [
+        243.8,
+        367.5
+       ]
+      },
+      {
+       "x": 5.9,
+       "y": 4.6,
+       "y_err": null,
+       "px": [
+        271.3,
+        358.3
+       ]
+      }
+     ],
+     "note": null
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Both axes show natural-log-transformed values on evenly spaced scales."
+  },
+  {
+   "panel": "D",
+   "kind": "release",
+   "plot_bbox_px": [
+    439.5,
+    336,
+    738,
+    535.5
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 1,
+      "px": 499.5
+     },
+     {
+      "value": 3,
+      "px": 618.5
+     },
+     {
+      "value": 5,
+      "px": 738
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "ln(1-R/100)",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": -0.5,
+      "px": 535.5
+     },
+     {
+      "value": 0,
+      "px": 502
+     },
+     {
+      "value": 2.5,
+      "px": 336
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "formulation 4",
+     "style": "Filled black circles with a solid black fitted line extending from 0 to 3 h.",
+     "points": [
+      {
+       "x": 0,
+       "y": 0,
+       "y_err": null,
+       "px": [
+        439.5,
+        502
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 0.29,
+       "y_err": null,
+       "px": [
+        469.5,
+        483
+       ]
+      },
+      {
+       "x": 1,
+       "y": 0.69,
+       "y_err": null,
+       "px": [
+        499.5,
+        456.5
+       ]
+      },
+      {
+       "x": 2,
+       "y": 1.39,
+       "y_err": null,
+       "px": [
+        559,
+        409.8
+       ]
+      },
+      {
+       "x": 3,
+       "y": 2.08,
+       "y_err": null,
+       "px": [
+        618.5,
+        364
+       ]
+      },
+      {
+       "x": 4,
+       "y": 2.08,
+       "y_err": null,
+       "px": [
+        678,
+        364
+       ]
+      }
+     ],
+     "note": "The first marker overlaps the axes at the origin."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "The printed y-axis title has no leading minus sign. The plotted values are positive after time zero."
+  },
+  {
+   "panel": "E",
+   "kind": "release",
+   "plot_bbox_px": [
+    293.5,
+    575,
+    537,
+    737.5
+   ],
+   "x_axis": {
+    "title": "ln (t)",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 3,
+      "px": 293.5
+     },
+     {
+      "value": 4,
+      "px": 374.5
+     },
+     {
+      "value": 5,
+      "px": 456
+     },
+     {
+      "value": 6,
+      "px": 537
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "ln(-ln(1-R/100))",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": -1.5,
+      "px": 737.5
+     },
+     {
+      "value": 0,
+      "px": 640
+     },
+     {
+      "value": 1,
+      "px": 575
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "formulation 4",
+     "style": "Filled black circles with a solid black fitted line and a dotted horizontal reference at zero.",
+     "points": [
+      {
+       "x": 3.4,
+       "y": -1.25,
+       "y_err": null,
+       "px": [
+        325.8,
+        721.3
+       ]
+      },
+      {
+       "x": 4.1,
+       "y": -0.37,
+       "y_err": null,
+       "px": [
+        383,
+        664
+       ]
+      },
+      {
+       "x": 4.8,
+       "y": 0.33,
+       "y_err": null,
+       "px": [
+        439.8,
+        618.5
+       ]
+      },
+      {
+       "x": 5.2,
+       "y": 0.73,
+       "y_err": null,
+       "px": [
+        472.3,
+        592.5
+       ]
+      },
+      {
+       "x": 5.5,
+       "y": 0.73,
+       "y_err": null,
+       "px": [
+        496.8,
+        592.5
+       ]
+      }
+     ],
+     "note": null
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Coordinates are reported in the transformed units printed on the axes."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "materials-12-00693-g005.jpg",
+  "size": [
+   756,
+   827
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

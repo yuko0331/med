@@ -1,0 +1,419 @@
+{
+ "pmid": "19041716",
+ "pmcid": null,
+ "doi": "10.1016/j.ejps.2008.11.001",
+ "year": 2009,
+ "journal": "European Journal of Pharmaceutical Sciences",
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "dispersion",
+  "reason": "Only aqueous LCNP nanoparticle dispersions (89–127 nm) for i.v. injection and supported DOPC bilayers; no bulk LC phase or depot"
+ },
+ "system": "SPC, GDO, polysorbate 80 (P80), and ethanol dispersed as LCNPs in acetate buffer with glucose; plus supported DOPC bilayers",
+ "route": {
+  "intended": "intravenous",
+  "in_vivo": "intravenous (rat, tail vein)"
+ },
+ "drugs": [
+  {
+   "name": "somatostatin (1-14)",
+   "salt_form": null,
+   "loading_raw": "1.8 mg/ml (1.1 mM) for in vivo; 0–4.2 mg/ml (0–2.6 mM) for in vitro",
+   "src": "Sections 2.1, 2.3, 2.8"
+  }
+ ],
+ "comp_unit": "wt% of non-aqueous lipid pre-formulation",
+ "formulations": [
+  {
+   "label": "Preformulation_blank",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "ethanol": 10
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Non-aqueous liquid lipid pre-formulation: SPC/GDO 50/50 w/w, (SPC/GDO)/P80/ethanol 72/18/10 w/w/w",
+   "src": "Section 2.2, Fig 1 caption"
+  },
+  {
+   "label": "Preformulation_SST",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "ethanol": 10
+   },
+   "extra": {
+    "SST_solution": "110 mg SST/ml in acetate buffer, mixed 20/80 w/w with lipid pre-formulation"
+   },
+   "drug_loaded": true,
+   "note": "Homogenous transparent pre-formulation intermediate dispersed to form LCNP/SST (encapsulated)",
+   "src": "Section 2.3"
+  },
+  {
+   "label": "LCNP_1wt%_blank",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "ethanol": 10
+   },
+   "extra": {
+    "lipid_content": "1 wt% (10 mg/ml) in dispersion",
+    "acetate_buffer": "2 mM, pH 5.0",
+    "glucose": "5 wt%"
+   },
+   "drug_loaded": false,
+   "note": "Blank in vitro LCNP dispersion; mean diameter 127 nm (PdI 0.17), ZP0 between -5 and 0 mV",
+   "src": "Sections 2.2, 2.4, 3.1, Fig 1"
+  },
+  {
+   "label": "LCNP_1wt%_SST_10min",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "ethanol": 10
+   },
+   "extra": {
+    "lipid_content": "1 wt% (10 mg/ml) in dispersion",
+    "acetate_buffer": "2 mM, pH 5.0",
+    "glucose": "5 wt%",
+    "SST": "0–2.3 mg/ml (0–1.4 mM) from 30 mg/ml acetate buffer stock"
+   },
+   "drug_loaded": true,
+   "note": "In vitro LCNP dispersion equilibrated with SST for 10 min",
+   "src": "Sections 2.3, 3.1, Fig 2"
+  },
+  {
+   "label": "LCNP_1wt%_SST_18h",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "ethanol": 10
+   },
+   "extra": {
+    "lipid_content": "1 wt% (10 mg/ml) in dispersion",
+    "acetate_buffer": "2 mM, pH 5.0",
+    "glucose": "5 wt%",
+    "SST": "0–4.2 mg/ml (0–2.6 mM) from 30 mg/ml acetate buffer stock"
+   },
+   "drug_loaded": true,
+   "note": "In vitro LCNP equilibrated 18 h with SST; 10–20% SST bound (0.25 mg/ml bound at 2.0 mg/ml SST)",
+   "src": "Sections 2.3, 3.1, 3.2, Fig 2"
+  },
+  {
+   "label": "LCNP_8wt%_blank",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "ethanol": 10
+   },
+   "extra": {
+    "lipid_content": "8 wt% (80 mg/ml) in dispersion",
+    "acetate_buffer": "10 mM, pH 5.0",
+    "glucose": "5 wt%"
+   },
+   "drug_loaded": false,
+   "note": "Blank 8 wt% LCNP dispersion; mean diameter 89 nm (PdI 0.20)",
+   "src": "Sections 2.2, 3.1, Fig 1"
+  },
+  {
+   "label": "LCNP/SST adsorbed (10 min)",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "ethanol": 10
+   },
+   "extra": {
+    "lipid_content": "8 wt% (80 mg/ml) in dispersion",
+    "acetate_buffer": "10 mM, pH 5.0",
+    "glucose": "5 wt%",
+    "SST": "1.8 mg/ml (1.1 mM), added as powder"
+   },
+   "drug_loaded": true,
+   "note": "SST powder added to 8 wt% LCNP dispersion and equilibrated ~10 min; diameter 89 nm (PdI 0.20)",
+   "src": "Sections 2.3, 2.8, 3.1, Table 1"
+  },
+  {
+   "label": "LCNP/SST adsorbed (18 h)",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "ethanol": 10
+   },
+   "extra": {
+    "lipid_content": "8 wt% (80 mg/ml) in dispersion",
+    "acetate_buffer": "10 mM, pH 5.0",
+    "glucose": "5 wt%",
+    "SST": "1.8 mg/ml (1.1 mM), added as powder"
+   },
+   "drug_loaded": true,
+   "note": "SST powder added to 8 wt% LCNP dispersion and equilibrated ~18 h",
+   "src": "Sections 2.3, 2.8, Table 1"
+  },
+  {
+   "label": "LCNP/SST (encapsulated)",
+   "comp": {
+    "SPC": 36,
+    "GDO": 36,
+    "P80": 18,
+    "ethanol": 10
+   },
+   "extra": {
+    "SST_preformulation_loading": "110 mg SST/ml in acetate buffer mixed 20/80 w/w with lipid pre-formulation",
+    "lipid_content": "8% lipid (80 mg/ml) in dispersion",
+    "acetate_buffer": "10 mM, pH 5.0",
+    "glucose": "5 wt%",
+    "SST": "1.8 mg/ml (1.1 mM) final"
+   },
+   "drug_loaded": true,
+   "note": "SST pre-formulation dispersed in excess acetate buffer; mean diameter 97 nm (PdI 0.24)",
+   "src": "Sections 2.3, 2.8, 3.1, Table 1"
+  }
+ ],
+ "phase": [],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "SST in buffer",
+   "is_control": true,
+   "species": "rat (Sprague–Dawley NTAC:SD, male, 306 ± 14 g)",
+   "route": "intravenous (tail vein)",
+   "dose_raw": "1.8 mg/kg (1.0 ml/kg of 1.8 mg/ml)",
+   "sampling_raw": "pre-dose, 1 min, 5 min, 10 min, 30 min, 1 h, 3 h, 6 h",
+   "metrics": [
+    {
+     "name": "C1min",
+     "value": 3144,
+     "sd": 650,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "C6h",
+     "value": "0.00 [0.00–0.00]",
+     "sd": null,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "AUC0–6h",
+     "value": "141 [116–153]",
+     "sd": null,
+     "unit": "ng/ml* h"
+    },
+    {
+     "name": "AUC10min–6h",
+     "value": "2.7 [1.9–2.9]",
+     "sd": null,
+     "unit": "ng/ml* h"
+    },
+    {
+     "name": "MRT0–6h",
+     "value": "0.02 [0.02–0.02]",
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "MRT10min–6h",
+     "value": "0.19 [0.17–0.20]",
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 0.13,
+     "sd": 0.05,
+     "unit": "h"
+    }
+   ],
+   "note": "Aqueous reference; endogenous SST (0.4 ± 0.8 ng/ml) subtracted; C6h, AUC, MRT are median [IQR]",
+   "src": "Section 2.8, Section 3.4, Table 1"
+  },
+  {
+   "label": "LCNP/SST adsorbed (10 min)",
+   "is_control": false,
+   "species": "rat (Sprague–Dawley NTAC:SD, male, 306 ± 14 g)",
+   "route": "intravenous (tail vein)",
+   "dose_raw": "1.8 mg/kg (1.0 ml/kg of 1.8 mg/ml)",
+   "sampling_raw": "pre-dose, 1 min, 5 min, 10 min, 30 min, 1 h, 3 h, 6 h",
+   "metrics": [
+    {
+     "name": "C1min",
+     "value": 5518,
+     "sd": 2153,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "C6h",
+     "value": "0.6 [0.4–1.3]",
+     "sd": null,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "AUC0–6h",
+     "value": "498 [464–668]",
+     "sd": null,
+     "unit": "ng/ml* h"
+    },
+    {
+     "name": "AUC10min–6h",
+     "value": "291 [280–435]",
+     "sd": null,
+     "unit": "ng/ml* h"
+    },
+    {
+     "name": "MRT0–6h",
+     "value": "0.40 [0.32–0.42]",
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "MRT10min–6h",
+     "value": "0.60 [0.53–0.62]",
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 0.73,
+     "sd": 0.03,
+     "unit": "h"
+    },
+    {
+     "name": "relative_bioavailability",
+     "value": 4,
+     "sd": null,
+     "unit": "fold vs SST in buffer"
+    }
+   ],
+   "note": "n=5 (1 rat excluded); endogenous SST subtracted; C6h, AUC, MRT are median [IQR]",
+   "src": "Section 2.8, Table 1, Section 4"
+  },
+  {
+   "label": "LCNP/SST adsorbed (18 h)",
+   "is_control": false,
+   "species": "rat (Sprague–Dawley NTAC:SD, male, 306 ± 14 g)",
+   "route": "intravenous (tail vein)",
+   "dose_raw": "1.8 mg/kg (1.0 ml/kg of 1.8 mg/ml)",
+   "sampling_raw": "pre-dose, 1 min, 5 min, 10 min, 30 min, 1 h, 3 h, 6 h",
+   "metrics": [
+    {
+     "name": "C1min",
+     "value": 7181,
+     "sd": 1363,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "C6h",
+     "value": "1.5 [0.9–3.3]",
+     "sd": null,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "AUC0–6h",
+     "value": "952 [816–1259]",
+     "sd": null,
+     "unit": "ng/ml* h"
+    },
+    {
+     "name": "AUC10min–6h",
+     "value": "692 [586–905]",
+     "sd": null,
+     "unit": "ng/ml* h"
+    },
+    {
+     "name": "MRT0–6h",
+     "value": "0.49 [0.45–0.57]",
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "MRT10min–6h",
+     "value": "0.66 [0.61–0.71]",
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 0.79,
+     "sd": 0.17,
+     "unit": "h"
+    },
+    {
+     "name": "relative_bioavailability",
+     "value": 7,
+     "sd": null,
+     "unit": "fold vs SST in buffer"
+    }
+   ],
+   "note": "n=6; endogenous SST subtracted; C6h, AUC, MRT are median [IQR]",
+   "src": "Section 2.8, Table 1, Section 4"
+  },
+  {
+   "label": "LCNP/SST (encapsulated)",
+   "is_control": false,
+   "species": "rat (Sprague–Dawley NTAC:SD, male, 306 ± 14 g)",
+   "route": "intravenous (tail vein)",
+   "dose_raw": "1.8 mg/kg (1.0 ml/kg of 1.8 mg/ml)",
+   "sampling_raw": "pre-dose, 10 min, 30 min, 1 h, 3 h, 6 h, 24 h",
+   "metrics": [
+    {
+     "name": "C6h",
+     "value": "39 [34–73]",
+     "sd": null,
+     "unit": "ng/ml"
+    },
+    {
+     "name": "AUC10min–6h",
+     "value": "3458 [2948–3765]",
+     "sd": null,
+     "unit": "ng/ml* h"
+    },
+    {
+     "name": "MRT10min–6h",
+     "value": "0.97 [0.94–0.97]",
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 1.23,
+     "sd": 0.16,
+     "unit": "h"
+    },
+    {
+     "name": "relative_bioavailability",
+     "value": 25,
+     "sd": null,
+     "unit": "fold vs SST in buffer"
+    }
+   ],
+   "note": "Dosed on separate occasion; no 1 or 5 min samples; C6h, AUC, MRT are median [IQR]",
+   "src": "Section 2.8, Section 3.4, Table 1, Section 4"
+  }
+ ],
+ "digitize": [
+  "Fig 2: zeta potential shift vs SST concentration (0–1.4 mM) of 1 wt% LCNP (2 curves: 10 min, 18 h)",
+  "Fig 3: ellipsometry SST adsorption on supported DOPC bilayer vs time (a) and concentration (b)",
+  "Fig 4: SST desorption curve (adsorbed amount vs time) from supported DOPC bilayer during buffer rinsing over >1 h",
+  "Fig 5: rat plasma SST concentration-time profiles of 4 groups over 24 h"
+ ],
+ "flags": [
+  "No experimental phase, rheology, or LCNP drug release measurements; internal reversed micellar cubic/multiphase structure inferred from prior work (Oradd 1995; Johnsson 2006)",
+  "In vitro SST interaction studied via 50 kDa ultrafiltration binding (10–20% bound after 18 h) and rinsing desorption from planar DOPC bilayers",
+  "Unclear if '1 wt%' and '8 wt% lipid' include the 10 wt% ethanol of the 36/36/18/10 wt% SPC/GDO/P80/EtOH pre-formulation",
+  "Section 2.3(3): 20/80 w/w of 110 mg/ml SST solution with lipid pre-formulation dispersed at 8 wt% lipid nominally exceeds reported 1.8 mg/ml SST",
+  "SST salt form not reported (MW 1638.1 g/mol matches free base); MRT10min-6h unit (h) omitted in Table 1 label",
+  "Section 4 relative bioavailability (25-fold) for LCNP/SST (encapsulated) compares its AUC10min-6h (3458) against buffer AUC0-6h (141)"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

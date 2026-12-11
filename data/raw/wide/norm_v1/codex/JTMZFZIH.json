@@ -1,0 +1,365 @@
+{
+ "study_id": "JTMZFZIH",
+ "formulations": [
+  {
+   "label": "W/GMO",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表1所列空白载体，20 °C 时为立方相。表2列出了相态变化，图3未给出该载体的释放曲线。"
+  },
+  {
+   "label": "W/GMO/PG",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 35.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 50.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PG",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 15.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表1与图4a给出的空白载体组成一致，20 °C 时为立方相。"
+  },
+  {
+   "label": "W/GME/PG",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GME",
+     "canonical": "selachyl_alcohol",
+     "class": "lipid",
+     "wt_pct": 61.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PG",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 15.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表1所列空白载体，20 °C 时为立方相。文中 GME 指 glyceryl monooleyl ether，即 selachyl alcohol。"
+  },
+  {
+   "label": "W/GMO/GME",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 64.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GME",
+     "canonical": "selachyl_alcohol",
+     "class": "lipid",
+     "wt_pct": 16.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 104.0,
+   "notes": "保留表1印刷值，三项合计104%。图5确认温度扫描样品含水20%，但无法据此确定表1样品的实际含水量。"
+  },
+  {
+   "label": "W/GME",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GME",
+     "canonical": "selachyl_alcohol",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表1与图4b给出的空白载体组成一致，20 °C 时为反六方相。"
+  },
+  {
+   "label": "GMO/GME/W_64_16_20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 64.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "GME",
+     "canonical": "selachyl_alcohol",
+     "class": "lipid",
+     "wt_pct": 16.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "图5图注明确给出该频率扫描样品的三项质量百分比。样品在20 °C 时为立方相，在40 °C 时为反六方相。"
+  },
+  {
+   "label": "W/GMO/PG (MB)",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "PG",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methylene blue",
+     "wt_pct": null,
+     "raw": "methylene blue",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "表1载体的 W/GMO/PG 为35/50/15 wt%。图3确认该体系用于亚甲蓝释放试验，但文中未给出载药量，无法换算含药凝胶各组分的最终质量百分比。"
+  },
+  {
+   "label": "W/GMO/GME (MB)",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "GME",
+     "canonical": "selachyl_alcohol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methylene blue",
+     "wt_pct": null,
+     "raw": "methylene blue",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "表1载体的 W/GMO/GME 印为24/64/16 wt%，合计104%。图3仅列出释放样品的组分，无法确认其含水量是否与图5流变样品的20%相同。亚甲蓝载药量也未报告。"
+  },
+  {
+   "label": "W/GME/PG (MB)",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "GME",
+     "canonical": "selachyl_alcohol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "PG",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methylene blue",
+     "wt_pct": null,
+     "raw": "methylene blue",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "表1载体的 W/GME/PG 为24/61/15 wt%。文中未给出亚甲蓝载药量，无法换算含药凝胶各组分的最终质量百分比。"
+  },
+  {
+   "label": "W/GME (MB)",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "GME",
+     "canonical": "selachyl_alcohol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methylene blue",
+     "wt_pct": null,
+     "raw": "methylene blue",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "表1载体的 W/GME 为20/80 wt%。文中未给出亚甲蓝载药量，无法换算含药凝胶各组分的最终质量百分比。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Methylene blue release from bulk LC disks",
+   "label": "W/GMO/PG (MB)",
+   "dose_mg": null,
+   "sample_amount": "制剂置于容积为0.5 cm³的圆盘凹槽中，实际装样量未报告",
+   "area_cm2": 2.5,
+   "how": null,
+   "evidence": "Each formulation was applied in a disk with a 0.5 cm3 recess (2.5 cm2 area exposed to the water)"
+  },
+  {
+   "test": "Methylene blue release from bulk LC disks",
+   "label": "W/GMO/GME (MB)",
+   "dose_mg": null,
+   "sample_amount": "制剂置于容积为0.5 cm³的圆盘凹槽中，实际装样量未报告",
+   "area_cm2": 2.5,
+   "how": null,
+   "evidence": "Each formulation was applied in a disk with a 0.5 cm3 recess (2.5 cm2 area exposed to the water)"
+  },
+  {
+   "test": "Methylene blue release from bulk LC disks",
+   "label": "W/GME/PG (MB)",
+   "dose_mg": null,
+   "sample_amount": "制剂置于容积为0.5 cm³的圆盘凹槽中，实际装样量未报告",
+   "area_cm2": 2.5,
+   "how": null,
+   "evidence": "Each formulation was applied in a disk with a 0.5 cm3 recess (2.5 cm2 area exposed to the water)"
+  },
+  {
+   "test": "Methylene blue release from bulk LC disks",
+   "label": "W/GME (MB)",
+   "dose_mg": null,
+   "sample_amount": "制剂置于容积为0.5 cm³的圆盘凹槽中，实际装样量未报告",
+   "area_cm2": 2.5,
+   "how": null,
+   "evidence": "Each formulation was applied in a disk with a 0.5 cm3 recess (2.5 cm2 area exposed to the water)"
+  }
+ ],
+ "flags": [
+  "表1的 W/GMO/GME 行合计104%。图5的20 wt%水有明确的流变样品归属，图3未给出释放样品的水含量。",
+  "四个释放样品均缺少亚甲蓝载药量和单盘装样质量。5 g 是制样批量，0.5 cm³ 是凹槽容积，250 mL 是外部释放介质体积，无法据此计算单杯亚甲蓝剂量。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

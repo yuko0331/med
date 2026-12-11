@@ -1,0 +1,159 @@
+{
+ "study_id": "JTMZFZIH",
+ "drug": {
+  "name": "methylene blue",
+  "loading_raw": "",
+  "salt_form": ""
+ },
+ "comp_unit": "wt% of listed formulation components",
+ "FORMULATIONS": [
+  {
+   "label": "W/GMO",
+   "comp": {
+    "W": 20,
+    "GMO": 80
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Vehicle composition. Table 2 lists phase endpoints, but Fig. 3 contains no release curve for this vehicle.",
+   "comp_alias": {
+    "water": 20,
+    "GMO": 80
+   }
+  },
+  {
+   "label": "W/GMO/PG",
+   "comp": {
+    "W": 35,
+    "GMO": 50,
+    "PG": 15
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Vehicle composition used for rheological characterization.",
+   "comp_alias": {
+    "water": 35,
+    "GMO": 50,
+    "PG": 15
+   }
+  },
+  {
+   "label": "W/GME/PG",
+   "comp": {
+    "W": 24,
+    "GME": 61,
+    "PG": 15
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Vehicle composition used for rheological characterization.",
+   "comp_alias": {
+    "water": 24,
+    "GME": 61,
+    "PG": 15
+   }
+  },
+  {
+   "label": "W/GMO/GME",
+   "comp": {
+    "W": 24,
+    "GMO": 64,
+    "GME": 16
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Table 1 composition retained as printed. Fig. 5 specifies a different water content.",
+   "comp_alias": {
+    "water": 24,
+    "GMO": 64,
+    "GME": 16
+   }
+  },
+  {
+   "label": "W/GME",
+   "comp": {
+    "W": 20,
+    "GME": 80
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Vehicle composition used for rheological characterization.",
+   "comp_alias": {
+    "water": 20,
+    "GME": 80
+   }
+  },
+  {
+   "label": "GMO/GME/W_64_16_20",
+   "comp": {
+    "GMO": 64,
+    "GME": 16,
+    "W": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Composition explicitly identified in the temperature-dependent frequency sweeps."
+  },
+  {
+   "label": "W/GMO/PG (MB)",
+   "comp": {
+    "W": 35,
+    "GMO": 50,
+    "PG": 15
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Methylene blue release sample."
+  },
+  {
+   "label": "W/GMO/GME (MB)",
+   "comp": {
+    "W": 24,
+    "GMO": 64,
+    "GME": 16
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Release sample linked by component names to Table 1. Its water content is uncertain."
+  },
+  {
+   "label": "W/GME/PG (MB)",
+   "comp": {
+    "W": 24,
+    "GME": 61,
+    "PG": 15
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Methylene blue release sample."
+  },
+  {
+   "label": "W/GME (MB)",
+   "comp": {
+    "W": 20,
+    "GME": 80
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Methylene blue release sample."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Methylene blue release from bulk LC disks",
+   "labels": [
+    "W/GMO/PG (MB)",
+    "W/GMO/GME (MB)",
+    "W/GME/PG (MB)",
+    "W/GME (MB)"
+   ],
+   "sample": "Formulation in a disk with a 0.5 cm³ recess and 2.5 cm² exposed area",
+   "medium": "Milli-Q water",
+   "volume_ml": 250,
+   "apparatus": "USP_paddle",
+   "figure": "Fig. 3a,b"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

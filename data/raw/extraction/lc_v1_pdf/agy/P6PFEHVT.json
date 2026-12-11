@@ -1,0 +1,1635 @@
+{
+ "pmid": "18790030",
+ "pmcid": null,
+ "doi": "10.1016/j.ijpharm.2008.08.022",
+ "year": 2009,
+ "journal": "International Journal of Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "mixed",
+  "reason": "Preformed bulk QII and HII gels for in vitro release and low-viscosity L2 precursors for in vivo oral gavage"
+ },
+ "system": "Phytantriol, phytantriol with vitamin E acetate, or GMO (Myverol 18-99K) hydrated with aqueous drug solution",
+ "route": {
+  "intended": "oral",
+  "in_vivo": "oral gavage (rat)"
+ },
+ "drugs": [
+  {
+   "name": "glucose",
+   "salt_form": null,
+   "loading_raw": "15.0 mg/mL in 25% PBS (in vitro); 167 mg/mL in 10% aqueous phase with 14C-glucose (in vivo)",
+   "src": "Section 2.1, Section 2.2, Section 2.5.1"
+  },
+  {
+   "name": "Allura Red AC",
+   "salt_form": "disodium salt",
+   "loading_raw": "15.0 mg/mL in PBS (25% w/w aqueous phase in matrix)",
+   "src": "Section 2.1, Section 2.2"
+  },
+  {
+   "name": "FITC-dextran 4 (FD-4)",
+   "salt_form": null,
+   "loading_raw": "15.0 mg/mL in PBS (25% w/w aqueous phase in matrix)",
+   "src": "Section 2.1, Section 2.2, Table 2"
+  },
+  {
+   "name": "FITC-dextran 20 (FD-20)",
+   "salt_form": null,
+   "loading_raw": "15.0 mg/mL in PBS (25% w/w aqueous phase in matrix)",
+   "src": "Section 2.1, Section 2.2, Table 2"
+  },
+  {
+   "name": "FITC-dextran 70 (FD-70)",
+   "salt_form": null,
+   "loading_raw": "15.0 mg/mL in PBS (25% w/w aqueous phase in matrix)",
+   "src": "Section 2.1, Section 2.2"
+  }
+ ],
+ "comp_unit": "% (w/w)",
+ "formulations": [
+  {
+   "label": "PHYT",
+   "comp": {
+    "phytantriol": 100
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Neat phytantriol prior to contact with excess media in PLM",
+   "src": "Section 2.3, Table 1"
+  },
+  {
+   "label": "GMO",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Neat Myverol 18-99K (GMO) prior to contact with excess media in PLM",
+   "src": "Section 2.1, Section 2.3, Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "comp": {
+    "vitamin E acetate": 10
+   },
+   "extra": {
+    "phytantriol": "base lipid (with 10% vitamin E acetate)"
+   },
+   "drug_loaded": false,
+   "note": "Labeled PHYT + VitEA in Table 1; 10% vitamin E acetate used for PLM flooding tests",
+   "src": "Section 2.3, Table 1"
+  },
+  {
+   "label": "QII_PHYT_Glc",
+   "comp": {
+    "phytantriol": 75,
+    "PBS": 25
+   },
+   "extra": {
+    "14C-glucose": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Bulk cubic gel for in vitro release and SAXS (labeled QII PHYT)",
+   "src": "Section 2.2, Table 2"
+  },
+  {
+   "label": "QII_GMO_Glc",
+   "comp": {
+    "GMO": 75,
+    "PBS": 25
+   },
+   "extra": {
+    "14C-glucose": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Bulk cubic gel from Myverol 18-99K for in vitro release and SAXS (labeled QII GMO)",
+   "src": "Section 2.1, Section 2.2, Table 2"
+  },
+  {
+   "label": "HII_PHYT+VitEA_Glc",
+   "comp": {
+    "lipid (phytantriol + vitamin E acetate)": 75,
+    "PBS": 25
+   },
+   "extra": {
+    "vitamin E acetate": "5% (w/w) in phytantriol",
+    "14C-glucose": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Bulk reversed hexagonal gel for in vitro release and SAXS (labeled HII PHYT+VitEA)",
+   "src": "Section 2.2, Table 2"
+  },
+  {
+   "label": "QII_PHYT_AR",
+   "comp": {
+    "phytantriol": 75,
+    "PBS": 25
+   },
+   "extra": {
+    "Allura Red AC": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Bulk cubic gel for in vitro release (labeled QII PHYT)",
+   "src": "Section 2.2, Table 2"
+  },
+  {
+   "label": "QII_GMO_AR",
+   "comp": {
+    "GMO": 75,
+    "PBS": 25
+   },
+   "extra": {
+    "Allura Red AC": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Bulk cubic gel from Myverol 18-99K for in vitro release (labeled QII GMO)",
+   "src": "Section 2.1, Section 2.2, Table 2"
+  },
+  {
+   "label": "HII_PHYT+VitEA_AR",
+   "comp": {
+    "lipid (phytantriol + vitamin E acetate)": 75,
+    "PBS": 25
+   },
+   "extra": {
+    "vitamin E acetate": "5% (w/w) in phytantriol",
+    "Allura Red AC": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Bulk reversed hexagonal gel for in vitro release (labeled HII PHYT+VitEA)",
+   "src": "Section 2.2, Table 2"
+  },
+  {
+   "label": "QII_PHYT_FD4",
+   "comp": {
+    "phytantriol": 75,
+    "PBS": 25
+   },
+   "extra": {
+    "FITC-dextran 4": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Bulk cubic gel for in vitro release (labeled QII PHYT)",
+   "src": "Section 2.2, Table 2"
+  },
+  {
+   "label": "QII_GMO_FD4",
+   "comp": {
+    "GMO": 75,
+    "PBS": 25
+   },
+   "extra": {
+    "FITC-dextran 4": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Bulk cubic gel from Myverol 18-99K for in vitro release (labeled QII GMO)",
+   "src": "Section 2.1, Section 2.2, Table 2"
+  },
+  {
+   "label": "HII_PHYT+VitEA_FD4",
+   "comp": {
+    "lipid (phytantriol + vitamin E acetate)": 75,
+    "PBS": 25
+   },
+   "extra": {
+    "vitamin E acetate": "5% (w/w) in phytantriol",
+    "FITC-dextran 4": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Bulk reversed hexagonal gel for in vitro release (labeled HII PHYT+VitEA)",
+   "src": "Section 2.2, Table 2"
+  },
+  {
+   "label": "QII_PHYT_FD20",
+   "comp": {
+    "phytantriol": 75,
+    "PBS": 25
+   },
+   "extra": {
+    "FITC-dextran 20": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Bulk cubic gel for in vitro release (labeled QII PHYT)",
+   "src": "Section 2.2, Table 2"
+  },
+  {
+   "label": "QII_GMO_FD20",
+   "comp": {
+    "GMO": 75,
+    "PBS": 25
+   },
+   "extra": {
+    "FITC-dextran 20": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Bulk cubic gel from Myverol 18-99K for in vitro release (labeled QII GMO)",
+   "src": "Section 2.1, Section 2.2, Table 2"
+  },
+  {
+   "label": "HII_PHYT+VitEA_FD20",
+   "comp": {
+    "lipid (phytantriol + vitamin E acetate)": 75,
+    "PBS": 25
+   },
+   "extra": {
+    "vitamin E acetate": "5% (w/w) in phytantriol",
+    "FITC-dextran 20": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Bulk reversed hexagonal gel for in vitro release (labeled HII PHYT+VitEA)",
+   "src": "Section 2.2, Table 2"
+  },
+  {
+   "label": "QII_PHYT_FD70",
+   "comp": {
+    "phytantriol": 75,
+    "PBS": 25
+   },
+   "extra": {
+    "FITC-dextran 70": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Bulk cubic gel for in vitro release (labeled QII PHYT)",
+   "src": "Section 2.2, Section 3.2.1"
+  },
+  {
+   "label": "QII_GMO_FD70",
+   "comp": {
+    "GMO": 75,
+    "PBS": 25
+   },
+   "extra": {
+    "FITC-dextran 70": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Bulk cubic gel from Myverol 18-99K for in vitro release (labeled QII GMO)",
+   "src": "Section 2.1, Section 2.2, Section 3.2.1"
+  },
+  {
+   "label": "HII_PHYT+VitEA_FD70",
+   "comp": {
+    "lipid (phytantriol + vitamin E acetate)": 75,
+    "PBS": 25
+   },
+   "extra": {
+    "vitamin E acetate": "5% (w/w) in phytantriol",
+    "FITC-dextran 70": "15.0 mg/mL in PBS"
+   },
+   "drug_loaded": true,
+   "note": "Bulk reversed hexagonal gel for in vitro release (labeled HII PHYT+VitEA)",
+   "src": "Section 2.2, Section 3.2.1"
+  },
+  {
+   "label": "QII_PHYT_precursor",
+   "comp": {
+    "phytantriol": 90,
+    "aqueous glucose solution": 10
+   },
+   "extra": {
+    "glucose": "167 mg/mL in aqueous solution (spiked with 1 Ci [1 μCi] 14C-glucose)"
+   },
+   "drug_loaded": true,
+   "note": "Low-viscosity L2 cubic phase precursor for oral gavage (labeled QII PHYT in Table 3)",
+   "src": "Section 2.5.1, Table 3"
+  },
+  {
+   "label": "QII_GMO_precursor",
+   "comp": {
+    "GMO": 90,
+    "aqueous glucose solution": 10
+   },
+   "extra": {
+    "glucose": "167 mg/mL in aqueous solution (spiked with 1 Ci [1 μCi] 14C-glucose)"
+   },
+   "drug_loaded": true,
+   "note": "Low-viscosity L2 cubic precursor from Myverol 18-99K for oral gavage (labeled QII GMO in Table 3)",
+   "src": "Section 2.5.1, Table 3"
+  },
+  {
+   "label": "HII_PHYT+VitEA_precursor",
+   "comp": {
+    "phytantriol": 85.5,
+    "vitamin E acetate": 4.5,
+    "aqueous glucose solution": 10
+   },
+   "extra": {
+    "glucose": "167 mg/mL in aqueous solution (spiked with 1 Ci [1 μCi] 14C-glucose)"
+   },
+   "drug_loaded": true,
+   "note": "Low-viscosity L2 HII precursor for oral gavage (labeled HII PHYT+VitEA in Table 3)",
+   "src": "Section 2.5.1, Table 3"
+  }
+ ],
+ "phase": [
+  {
+   "label": "QII_PHYT_Glc",
+   "state": "pre-release in excess aqueous solution",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 60.6,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 2.3, Fig 2 caption, Section 3.1"
+  },
+  {
+   "label": "QII_PHYT_Glc",
+   "state": "post-release in excess aqueous solution",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 61.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 2.3, Fig 2 caption, Section 3.1"
+  },
+  {
+   "label": "QII_GMO_Glc",
+   "state": "in excess aqueous solution",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.3, Section 3.1"
+  },
+  {
+   "label": "HII_PHYT+VitEA_Glc",
+   "state": "glucose-loaded bulk matrix (25% PBS)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 47.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS and PLM",
+   "src": "Section 2.3, Section 3.1"
+  },
+  {
+   "label": "QII_PHYT_AR",
+   "state": "before and after in vitro release (25% PBS)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3, Section 3.1"
+  },
+  {
+   "label": "QII_GMO_AR",
+   "state": "before and after in vitro release (25% PBS)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3, Section 3.1"
+  },
+  {
+   "label": "HII_PHYT+VitEA_AR",
+   "state": "before and after in vitro release (25% PBS)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3, Section 3.1"
+  },
+  {
+   "label": "QII_PHYT_FD4",
+   "state": "before and after in vitro release (25% PBS)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3, Section 3.1"
+  },
+  {
+   "label": "QII_GMO_FD4",
+   "state": "before and after in vitro release (25% PBS)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3, Section 3.1"
+  },
+  {
+   "label": "HII_PHYT+VitEA_FD4",
+   "state": "before and after in vitro release (25% PBS)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3, Section 3.1"
+  },
+  {
+   "label": "QII_PHYT_FD20",
+   "state": "before and after in vitro release (25% PBS)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3, Section 3.1"
+  },
+  {
+   "label": "QII_GMO_FD20",
+   "state": "before and after in vitro release (25% PBS)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3, Section 3.1"
+  },
+  {
+   "label": "HII_PHYT+VitEA_FD20",
+   "state": "before and after in vitro release (25% PBS)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3, Section 3.1"
+  },
+  {
+   "label": "QII_PHYT_FD70",
+   "state": "before and after in vitro release (25% PBS)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3, Section 3.1"
+  },
+  {
+   "label": "QII_GMO_FD70",
+   "state": "before and after in vitro release (25% PBS)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3, Section 3.1"
+  },
+  {
+   "label": "HII_PHYT+VitEA_FD70",
+   "state": "before and after in vitro release (25% PBS)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.3, Section 3.1"
+  },
+  {
+   "label": "QII_PHYT_precursor",
+   "state": "precursor before hydration (10% aqueous glucose solution)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation / phase diagram",
+   "src": "Section 2.5.1"
+  },
+  {
+   "label": "QII_GMO_precursor",
+   "state": "precursor before hydration (10% aqueous glucose solution)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation / phase diagram",
+   "src": "Section 2.5.1"
+  },
+  {
+   "label": "HII_PHYT+VitEA_precursor",
+   "state": "precursor before hydration (10% aqueous glucose solution)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation / phase diagram",
+   "src": "Section 2.5.1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess PBS pH 7.4",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess PBS pH 7.4",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess PBS pH 7.4",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess PBS pH 7.4",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess PBS pH 7.4",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess SGF (0.1N HCl)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess SGF (0.1N HCl)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess SGF (0.1N HCl)",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess SGF (0.1N HCl)",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)+L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess SGF (0.1N HCl)",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess SIF (PC)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess SIF (PC)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess SIF (PC)",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess SIF (PC)",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)+H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess SIF (PC)",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess SIF (LPC)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess SIF (LPC)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess SIF (LPC)",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess SIF (LPC)",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT",
+   "state": "contact with excess SIF (LPC)",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess PBS pH 7.4",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess PBS pH 7.4",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess PBS pH 7.4",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess PBS pH 7.4",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)+H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess PBS pH 7.4",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess SGF (0.1N HCl)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess SGF (0.1N HCl)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess SGF (0.1N HCl)",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)+H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess SGF (0.1N HCl)",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "H2+L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess SGF (0.1N HCl)",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess SIF (PC)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess SIF (PC)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess SIF (PC)",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess SIF (PC)",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess SIF (PC)",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess SIF (LPC)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess SIF (LPC)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess SIF (LPC)",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess SIF (LPC)",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "contact with excess SIF (LPC)",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess PBS pH 7.4",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess PBS pH 7.4",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess PBS pH 7.4",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "H2+L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess PBS pH 7.4",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess PBS pH 7.4",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess SGF (0.1N HCl)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess SGF (0.1N HCl)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess SGF (0.1N HCl)",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "H2+L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess SGF (0.1N HCl)",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "H2+L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess SGF (0.1N HCl)",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess SIF (PC)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess SIF (PC)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess SIF (PC)",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "H2+L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess SIF (PC)",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess SIF (PC)",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess SIF (LPC)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess SIF (LPC)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess SIF (LPC)",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "H2+L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess SIF (LPC)",
+   "temp_raw": "60 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT+VitEA_10",
+   "state": "contact with excess SIF (LPC)",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Table 1"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "PBS_pH7.4",
+   "labels": [
+    "QII_PHYT_Glc",
+    "QII_GMO_Glc",
+    "HII_PHYT+VitEA_Glc",
+    "QII_PHYT_AR",
+    "QII_GMO_AR",
+    "HII_PHYT+VitEA_AR",
+    "QII_PHYT_FD4",
+    "QII_GMO_FD4",
+    "HII_PHYT+VitEA_FD4",
+    "QII_PHYT_FD20",
+    "QII_GMO_FD20",
+    "HII_PHYT+VitEA_FD20",
+    "QII_PHYT_FD70",
+    "QII_GMO_FD70",
+    "HII_PHYT+VitEA_FD70"
+   ],
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "~400 L (~400 μL) matrix in glass micro-beaker with 50.2 mm2 single open face",
+   "medium": "PBS (3 mM NaN3)",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "equivalent volume of fresh receptor medium",
+   "duration_raw": "up to 14 days (2 days glucose, 2 weeks Allura Red, 12 days FD-20)",
+   "sampling_raw": "set time points in Fig 3 (printed as Fig 2 in Section 2.4); 1 mL sampled for glucose",
+   "figure": "Fig 3A-F",
+   "points": [
+    {
+     "label": "QII_GMO_Glc",
+     "t_raw": 2,
+     "t_unit": "day",
+     "op": ">",
+     "pct": 80,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2.1 text"
+    },
+    {
+     "label": "HII_PHYT+VitEA_Glc",
+     "t_raw": 2,
+     "t_unit": "day",
+     "op": "<",
+     "pct": 10,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2.1 text"
+    },
+    {
+     "label": "QII_GMO_AR",
+     "t_raw": 1,
+     "t_unit": "week",
+     "op": "≈",
+     "pct": 60,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2.1 text"
+    },
+    {
+     "label": "HII_PHYT+VitEA_AR",
+     "t_raw": 2,
+     "t_unit": "week",
+     "op": "<",
+     "pct": 2,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.2.1 text"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "HII_PHYT+VitEA_Glc",
+     "model": "Higuchi / Fickian slab diffusion (Q vs t^1/2)",
+     "params": "D = 6.6 ± 1.2 (×108 cm2 s−1, as printed)",
+     "src": "Section 2.4.2, Table 2"
+    },
+    {
+     "label": "QII_PHYT_Glc",
+     "model": "Higuchi / Fickian slab diffusion (Q vs t^1/2)",
+     "params": "D = 73.7 ± 2.8 (×108 cm2 s−1, as printed)",
+     "src": "Section 2.4.2, Table 2"
+    },
+    {
+     "label": "QII_GMO_Glc",
+     "model": "Higuchi / Fickian slab diffusion (Q vs t^1/2)",
+     "params": "D = 194.8 ± 0.2 (×108 cm2 s−1, as printed)",
+     "src": "Section 2.4.2, Table 2"
+    },
+    {
+     "label": "HII_PHYT+VitEA_AR",
+     "model": "Higuchi / Fickian slab diffusion (Q vs t^1/2)",
+     "params": "D = 0.0361 ± 0.0034 (×108 cm2 s−1, as printed)",
+     "src": "Section 2.4.2, Table 2"
+    },
+    {
+     "label": "QII_PHYT_AR",
+     "model": "Higuchi / Fickian slab diffusion (Q vs t^1/2)",
+     "params": "D = 2.41 ± 0.07 (×108 cm2 s−1, as printed)",
+     "src": "Section 2.4.2, Table 2"
+    },
+    {
+     "label": "QII_GMO_AR",
+     "model": "Higuchi / Fickian slab diffusion (Q vs t^1/2)",
+     "params": "D = 28.1 ± 1.4 (×108 cm2 s−1, as printed)",
+     "src": "Section 2.4.2, Table 2"
+    },
+    {
+     "label": "QII_PHYT_FD4",
+     "model": "Higuchi / Fickian slab diffusion (Q vs t^1/2)",
+     "params": "D = 0.474 ± 0.033 (×108 cm2 s−1, as printed)",
+     "src": "Section 2.4.2, Table 2"
+    },
+    {
+     "label": "QII_GMO_FD4",
+     "model": "Higuchi / Fickian slab diffusion (Q vs t^1/2)",
+     "params": "D = 6.83 ± 0.96 (×108 cm2 s−1, as printed)",
+     "src": "Section 2.4.2, Table 2"
+    },
+    {
+     "label": "QII_GMO_FD20",
+     "model": "Higuchi / Fickian slab diffusion (Q vs t^1/2)",
+     "params": "D = 0.906 ± 0.080 (×108 cm2 s−1, as printed)",
+     "src": "Section 2.4.2, Table 2"
+    }
+   ]
+  },
+  {
+   "test": "HCl_pH2",
+   "labels": [
+    "QII_PHYT_Glc",
+    "QII_GMO_Glc",
+    "HII_PHYT+VitEA_Glc"
+   ],
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "~400 L (~400 μL) matrix in glass micro-beaker with 50.2 mm2 single open face",
+   "medium": "0.1 M HCl",
+   "medium_ph": 2,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "equivalent volume of fresh receptor medium",
+   "duration_raw": "2 days",
+   "sampling_raw": "1 mL sampled at set time points in Fig 3F",
+   "figure": "Fig 3F",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "QII_PHYT_Glc",
+     "model": "Higuchi / Fickian slab diffusion (Q vs t^1/2)",
+     "params": "not reported (no significant slope difference vs PBS, p > 0.08)",
+     "src": "Section 3.2.2"
+    },
+    {
+     "label": "QII_GMO_Glc",
+     "model": "Higuchi / Fickian slab diffusion (Q vs t^1/2)",
+     "params": "not reported (no significant slope difference vs PBS, p > 0.08)",
+     "src": "Section 3.2.2"
+    },
+    {
+     "label": "HII_PHYT+VitEA_Glc",
+     "model": "Higuchi / Fickian slab diffusion (Q vs t^1/2)",
+     "params": "not reported (no significant slope difference vs PBS, p > 0.08)",
+     "src": "Section 3.2.2"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "HII_PHYT+VitEA_precursor",
+   "is_control": false,
+   "species": "rat (Sprague Dawley, male, 250-300 g)",
+   "route": "oral gavage",
+   "dose_raw": "20 mg/kg 14C-glucose (~300 mg precursor)",
+   "sampling_raw": "0, 10, 30, 60, 90, 120, 180, 240, 360, 480 min, 24, 30, 48, 54 h",
+   "metrics": [
+    {
+     "name": "AUC",
+     "value": 226,
+     "sd": 7.1,
+     "unit": "g/mL h (as printed)"
+    },
+    {
+     "name": "Cmax",
+     "value": 13.4,
+     "sd": 1.4,
+     "unit": "g/mL (as printed)"
+    },
+    {
+     "name": "tmax",
+     "value": 3.25,
+     "sd": 0.48,
+     "unit": "h"
+    },
+    {
+     "name": "F",
+     "value": 90.5,
+     "sd": 4.5,
+     "unit": "%"
+    }
+   ],
+   "note": "Mean ± S.E.M. (n=4); AUC truncated to 54 h; dose-normalised to 20 mg/kg",
+   "src": "Section 2.5.2, Table 3"
+  },
+  {
+   "label": "QII_PHYT_precursor",
+   "is_control": false,
+   "species": "rat (Sprague Dawley, male, 250-300 g)",
+   "route": "oral gavage",
+   "dose_raw": "20 mg/kg 14C-glucose (~300 mg precursor)",
+   "sampling_raw": "0, 10, 30, 60, 90, 120, 180, 240, 360, 480 min, 24, 30, 48, 54 h",
+   "metrics": [
+    {
+     "name": "AUC",
+     "value": 244,
+     "sd": 20,
+     "unit": "g/mL h (as printed)"
+    },
+    {
+     "name": "Cmax",
+     "value": 15.2,
+     "sd": 1.1,
+     "unit": "g/mL (as printed)"
+    },
+    {
+     "name": "tmax",
+     "value": 1.88,
+     "sd": 0.38,
+     "unit": "h"
+    },
+    {
+     "name": "F",
+     "value": 91.8,
+     "sd": 7.4,
+     "unit": "%"
+    }
+   ],
+   "note": "Mean ± S.E.M. (n=4); AUC truncated to 54 h; dose-normalised to 20 mg/kg",
+   "src": "Section 2.5.2, Table 3"
+  },
+  {
+   "label": "QII_GMO_precursor",
+   "is_control": false,
+   "species": "rat (Sprague Dawley, male, 250-300 g)",
+   "route": "oral gavage",
+   "dose_raw": "20 mg/kg 14C-glucose (~300 mg precursor)",
+   "sampling_raw": "0, 10, 30, 60, 90, 120, 180, 240, 360, 480 min, 24, 30, 48, 54 h",
+   "metrics": [
+    {
+     "name": "AUC",
+     "value": 259,
+     "sd": 30,
+     "unit": "g/mL h (as printed)"
+    },
+    {
+     "name": "Cmax",
+     "value": 17.8,
+     "sd": 1.2,
+     "unit": "g/mL (as printed)"
+    },
+    {
+     "name": "tmax",
+     "value": 1.13,
+     "sd": 0.13,
+     "unit": "h"
+    },
+    {
+     "name": "F",
+     "value": 108,
+     "sd": 22,
+     "unit": "%"
+    }
+   ],
+   "note": "Mean ± S.E.M. (n=4); AUC truncated to 54 h; dose-normalised to 20 mg/kg",
+   "src": "Section 2.5.2, Table 3"
+  },
+  {
+   "label": "Solution",
+   "is_control": true,
+   "species": "rat (Sprague Dawley, male, 250-300 g)",
+   "route": "oral gavage",
+   "dose_raw": "20 mg/kg 14C-glucose",
+   "sampling_raw": "0, 10, 20, 30, 45, 60, 90, 120, 180, 240, 360, 480 min, 24, 30, 48, 54 h",
+   "metrics": [
+    {
+     "name": "AUC",
+     "value": 224,
+     "sd": 14,
+     "unit": "g/mL h (as printed)"
+    },
+    {
+     "name": "Cmax",
+     "value": 25.1,
+     "sd": 5.3,
+     "unit": "g/mL (as printed)"
+    },
+    {
+     "name": "tmax",
+     "value": 1.0,
+     "sd": 0.34,
+     "unit": "h"
+    },
+    {
+     "name": "F",
+     "value": 82.0,
+     "sd": 7.2,
+     "unit": "%"
+    }
+   ],
+   "note": "Oral PBS glucose solution control; mean ± S.E.M. (n=4); AUC truncated to 54 h",
+   "src": "Section 2.5.1, Section 2.5.2, Table 3"
+  },
+  {
+   "label": "IV",
+   "is_control": true,
+   "species": "rat (Sprague Dawley, male, 250-300 g)",
+   "route": "intravenous infusion (jugular vein, 2 min)",
+   "dose_raw": "20 mg/kg 14C-glucose in 200 L (200 μL) saline",
+   "sampling_raw": "pre-dose, 0, 5, 10, 20, 40, 60, 90, 120, 180, 240, 360, 480 min, 24 h",
+   "metrics": [
+    {
+     "name": "AUC",
+     "value": 185,
+     "sd": 13,
+     "unit": "g/mL h (as printed)"
+    }
+   ],
+   "note": "IV reference control for absolute bioavailability; mean ± S.E.M. (n=3)",
+   "src": "Section 2.5.1, Section 2.5.2, Table 3"
+  }
+ ],
+ "digitize": [
+  "Fig 3A: 14C-glucose release curves in PBS pH 7.4 for 3 matrices vs t^1/2 (~2 days)",
+  "Fig 3B: Allura Red release curves in PBS pH 7.4 for 3 matrices vs t^1/2 (~14 days)",
+  "Fig 3C: FD-4 release curves in PBS pH 7.4 for 3 matrices vs t^1/2 (~14 days)",
+  "Fig 3D: FD-20 release curves in PBS pH 7.4 for 2 cubic matrices vs t^1/2 (12 days)",
+  "Fig 3E: FD-70 individual release data in PBS pH 7.4 for QII_GMO vs t^1/2 (~14 days)",
+  "Fig 3F: glucose release curves for 3 matrices in 0.1 M HCl pH 2 vs PBS pH 7.4 (6 curves, ~2 days)",
+  "Fig 4A: semi-log plasma 14C-glucose concentration-time profiles for 5 groups over 54 h",
+  "Fig 4B: oral plasma 14C-glucose concentration-time profiles for 4 groups over 8 h"
+ ],
+ "flags": [
+  "Article reuses QII PHYT, QII GMO, and HII PHYT+VitEA across 75:25 in vitro gels (5 drugs) and 90:10 in vivo precursors; distinct labels inferred.",
+  "Table 1 PHYT + VitEA contained 10% vitamin E acetate (Section 2.3), whereas release and in vivo HII formulations used 5% of lipid.",
+  "PDF text dropped μ and minus signs: L=μL, Ci=μCi, g/mL=μg/mL (Table 3), and ×108 cm2 s-1 means ×10^-8 cm2 s-1 (Table 2).",
+  "Myverol 18-99K was used as GMO; Section 2.5.1 writes vitamin E (4.5%, w/w) as shorthand for vitamin E acetate (confirmed in Table 3).",
+  "Table 3 ± values are S.E.M. (n=4 oral, n=3 IV), not S.D.; plasma 14C radioactivity may include glucose metabolites, especially after 8 h.",
+  "IV vehicle is saline in text vs PBS in Table 3; FD-4/FD-20 MWs are 4000/20000 Da in text vs 4300/21200 Da in Table 2.",
+  "Table 1 identifies QII from PLM isotropy and high viscosity; mapped to isotropic (PLM) except where Pn3m cubic phase was confirmed by SAXS.",
+  "QII_GMO with FD-4 and FD-20 showed biphasic release (first 10 h vs next 10 days); Section 4 misprints Å lattice parameters as nm."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

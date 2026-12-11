@@ -1,0 +1,154 @@
+{
+ "pmid": "30607333",
+ "pmcid": "PMC6311634",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "dispersion",
+  "reason": "Only nanoparticle dispersion (<100 nm lamellar pharmacosomal nanoparticles via homogenization and sonication); no bulk gel or in situ depot"
+ },
+ "system": "Soy phosphatidylcholine (SPC) pharmacosomal complex with peptide IPP, hydrated in water at neutral pH",
+ "route": {
+  "intended": "oral",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "Isoleucine-Proline-Proline (IPP)",
+   "salt_form": null,
+   "loading_raw": "equimolar concentration with SPC; incorporation efficiency 93.72%",
+   "src": "Materials and Methods: Preparation of liquid crystalline structures; Abstract"
+  }
+ ],
+ "comp_unit": "not reported",
+ "formulations": [
+  {
+   "label": "LLCPNPs",
+   "comp": {},
+   "extra": {
+    "SPC": "equimolar concentration with IPP",
+    "IPP": "equimolar concentration with SPC",
+    "ethanol": "ethanolic reaction medium, evaporated by rotovap",
+    "water": "hydrated at neutral pH (predetermined amount, unspecified); lyophilized, 3 mg/ml dispersion for release"
+   },
+   "drug_loaded": true,
+   "note": "Lyotropic liquid crystalline pharmacosomal nanoparticles; hydrodynamic diameter 91.6±1.98 nm, PDI 0.157±0.01, zeta potential -24.1±0.63 mV",
+   "src": "Materials and Methods: Preparation of liquid crystalline structures; Results: Particle size distribution"
+  },
+  {
+   "label": "ENPs",
+   "comp": {},
+   "extra": {
+    "SPC": "amount not reported (prepared without IPP)",
+    "ethanol": "ethanolic medium, evaporated by rotovap",
+    "water": "hydrated at neutral pH (amount not reported); lyophilized"
+   },
+   "drug_loaded": false,
+   "note": "Empty nanoparticles without IPP prepared in the same manner for comparison",
+   "src": "Materials and Methods: Preparation of liquid crystalline structures"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LLCPNPs",
+   "state": "fully hydrated LLCPNPs precursor",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Materials and Methods: PLM; Results and Discussion: PLM evaluation (Fig 4a)"
+  },
+  {
+   "label": "LLCPNPs",
+   "state": "LLCPNPs (hydration state in SAXS not specified)",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Materials and Methods: SAXS; Results and Discussion: SAXS assessments (Fig 4b)"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "LLCPNPs"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "2 ml, 3 mg/ml LLCPNPs dispersion",
+   "medium": "phosphate buffer solution",
+   "medium_ph": 7.4,
+   "volume_ml": 200,
+   "temp_c": 37,
+   "agitation": "continuously stirred at 100 rpm",
+   "replacement": "2 ml withdrawn and replaced with equal volume of fresh media",
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": "Fig 6",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "LLCPNPs",
+     "model": "Zero order",
+     "params": "Q=7.7445+1.3382t; R2=0.7983",
+     "src": "Table 1"
+    },
+    {
+     "label": "LLCPNPs",
+     "model": "First order",
+     "params": "ln100-Q=4.5257-0.0166t; R2=0.8382",
+     "src": "Table 1"
+    },
+    {
+     "label": "LLCPNPs",
+     "model": "Higuchi",
+     "params": "Q = - 0.0095+ 7.5148t1/2; R2=0.9666",
+     "src": "Table 1"
+    },
+    {
+     "label": "LLCPNPs",
+     "model": "Hixon-Crowell",
+     "params": "Q1/3=4.5127-0.0238t; R2=0.8252",
+     "src": "Table 1"
+    },
+    {
+     "label": "LLCPNPs",
+     "model": "Weibull",
+     "params": "log(-ln1-Q)=0.4891+0.0084logt; R2=0.9787",
+     "src": "Table 1"
+    },
+    {
+     "label": "LLCPNPs",
+     "model": "Rittger-Peppas",
+     "params": "lnQ = 0.7751+ 0.6109lnt; R2=0.9586; n=0.6109",
+     "src": "Table 1"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 6: in-vitro release curves of 2 samples (LLCPNPs and free IPP), time span not stated in text"
+ ],
+ "flags": [
+  "Nanoparticle dispersion only (91.6±1.98 nm lamellar pharmacosomal nanoparticles); no bulk gel or in situ forming depot studied",
+  "Exact component masses and water content not reported; only equimolar SPC:IPP reaction in ethanol (evaporated) and hydration of predetermined precursor amount",
+  "SAXS reports Bragg peak at q = 0.131 Å-1 (Methods gives d = 2π/q) but numeric d-spacing is not explicitly stated",
+  "Free IPP control release curve is plotted in Fig 6 alongside LLCPNPs; neither release duration nor numeric time-point values are stated in text",
+  "Table 1 kinetic equations omit units of Q and t and contain printed parenthesis typos (ln100-Q, log(-ln1-Q))",
+  "Dialysis bag MWCO is not reported; release sample '2 ml, 3 mg/ml' does not specify whether 3 mg/ml is total LLCPNPs or IPP"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

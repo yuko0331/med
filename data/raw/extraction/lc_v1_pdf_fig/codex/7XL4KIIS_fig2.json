@@ -1,0 +1,559 @@
+{
+ "task_id": "7XL4KIIS_fig2",
+ "image_size": [
+  853,
+  688
+ ],
+ "panels": [
+  {
+   "panel": "OG",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    200,
+    171,
+    801,
+    260
+   ],
+   "x_axis": {
+    "title": "% water added to surfactant",
+    "unit": "wt%",
+    "scale": "categorical",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 200
+     },
+     {
+      "value": 7,
+      "px": 302
+     },
+     {
+      "value": 29.9,
+      "px": 476
+     },
+     {
+      "value": 100,
+      "px": 801
+     }
+    ]
+   },
+   "y_axis": null,
+   "series": null,
+   "ternary": null,
+   "regions": [
+    {
+     "raw": null,
+     "phase": "other",
+     "polygon_px": [
+      [
+       200,
+       171
+      ],
+      [
+       213,
+       171
+      ],
+      [
+       213,
+       216
+      ],
+      [
+       213,
+       260
+      ],
+      [
+       200,
+       260
+      ],
+      [
+       200,
+       216
+      ]
+     ],
+     "note": "Unlabelled dark red strip at the pure-surfactant end. Its phase and upper composition limit are unspecified."
+    },
+    {
+     "raw": "L₂",
+     "phase": "L2",
+     "polygon_px": [
+      [
+       213,
+       171
+      ],
+      [
+       302,
+       171
+      ],
+      [
+       302,
+       216
+      ],
+      [
+       302,
+       260
+      ],
+      [
+       213,
+       260
+      ],
+      [
+       213,
+       216
+      ]
+     ],
+     "note": "The right boundary is labelled 7 ± 1."
+    },
+    {
+     "raw": "HⅡ",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       302,
+       171
+      ],
+      [
+       476,
+       171
+      ],
+      [
+       476,
+       216
+      ],
+      [
+       476,
+       260
+      ],
+      [
+       302,
+       260
+      ],
+      [
+       302,
+       216
+      ]
+     ],
+     "note": "The right boundary is labelled 29.9 ± 1.1."
+    },
+    {
+     "raw": "HⅡ + excess H₂O",
+     "phase": "H2+other",
+     "polygon_px": [
+      [
+       476,
+       171
+      ],
+      [
+       801,
+       171
+      ],
+      [
+       801,
+       216
+      ],
+      [
+       801,
+       260
+      ],
+      [
+       476,
+       260
+      ],
+      [
+       476,
+       216
+      ]
+     ],
+     "note": "The coexisting phase is excess water."
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "One-dimensional phase diagram at 37 °C. Tick positions follow the bar endpoints and labelled phase boundaries."
+  },
+  {
+   "panel": "PG",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    198,
+    336,
+    799,
+    424
+   ],
+   "x_axis": {
+    "title": "% water added to surfactant",
+    "unit": "wt%",
+    "scale": "categorical",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 198
+     },
+     {
+      "value": 7,
+      "px": 300
+     },
+     {
+      "value": 39.0,
+      "px": 530
+     },
+     {
+      "value": 100,
+      "px": 799
+     }
+    ]
+   },
+   "y_axis": null,
+   "series": null,
+   "ternary": null,
+   "regions": [
+    {
+     "raw": null,
+     "phase": "other",
+     "polygon_px": [
+      [
+       198,
+       336
+      ],
+      [
+       212,
+       336
+      ],
+      [
+       212,
+       380
+      ],
+      [
+       212,
+       424
+      ],
+      [
+       198,
+       424
+      ],
+      [
+       198,
+       380
+      ]
+     ],
+     "note": "Unlabelled dark red strip at the pure-surfactant end. Its phase and upper composition limit are unspecified."
+    },
+    {
+     "raw": "L₂",
+     "phase": "L2",
+     "polygon_px": [
+      [
+       212,
+       336
+      ],
+      [
+       300,
+       336
+      ],
+      [
+       300,
+       380
+      ],
+      [
+       300,
+       424
+      ],
+      [
+       212,
+       424
+      ],
+      [
+       212,
+       380
+      ]
+     ],
+     "note": "The right boundary is labelled 7 ± 1."
+    },
+    {
+     "raw": "HⅡ",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       300,
+       336
+      ],
+      [
+       530,
+       336
+      ],
+      [
+       530,
+       380
+      ],
+      [
+       530,
+       424
+      ],
+      [
+       300,
+       424
+      ],
+      [
+       300,
+       380
+      ]
+     ],
+     "note": "The right boundary is labelled 39.0 ± 2.7."
+    },
+    {
+     "raw": "HⅡ + excess H₂O",
+     "phase": "H2+other",
+     "polygon_px": [
+      [
+       530,
+       336
+      ],
+      [
+       799,
+       336
+      ],
+      [
+       799,
+       380
+      ],
+      [
+       799,
+       424
+      ],
+      [
+       530,
+       424
+      ],
+      [
+       530,
+       380
+      ]
+     ],
+     "note": "The coexisting phase is excess water."
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "One-dimensional phase diagram at 37 °C. Tick positions follow the bar endpoints and labelled phase boundaries."
+  },
+  {
+   "panel": "GMO",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    200,
+    491,
+    800,
+    579
+   ],
+   "x_axis": {
+    "title": "% water added to surfactant",
+    "unit": "wt%",
+    "scale": "categorical",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 200
+     },
+     {
+      "value": 5,
+      "px": 297
+     },
+     {
+      "value": 20,
+      "px": 406
+     },
+     {
+      "value": 35.0,
+      "px": 517
+     },
+     {
+      "value": 100,
+      "px": 800
+     }
+    ]
+   },
+   "y_axis": null,
+   "series": null,
+   "ternary": null,
+   "regions": [
+    {
+     "raw": null,
+     "phase": "other",
+     "polygon_px": [
+      [
+       200,
+       491
+      ],
+      [
+       212,
+       491
+      ],
+      [
+       212,
+       535
+      ],
+      [
+       212,
+       579
+      ],
+      [
+       200,
+       579
+      ],
+      [
+       200,
+       535
+      ]
+     ],
+     "note": "Unlabelled dark red strip at the pure-surfactant end. Its phase and upper composition limit are unspecified."
+    },
+    {
+     "raw": "L₂",
+     "phase": "L2",
+     "polygon_px": [
+      [
+       212,
+       491
+      ],
+      [
+       297,
+       491
+      ],
+      [
+       297,
+       535
+      ],
+      [
+       297,
+       579
+      ],
+      [
+       212,
+       579
+      ],
+      [
+       212,
+       535
+      ]
+     ],
+     "note": "The right boundary is labelled 5."
+    },
+    {
+     "raw": "Lα",
+     "phase": "Lalpha",
+     "polygon_px": [
+      [
+       297,
+       491
+      ],
+      [
+       406,
+       491
+      ],
+      [
+       406,
+       535
+      ],
+      [
+       406,
+       579
+      ],
+      [
+       297,
+       579
+      ],
+      [
+       297,
+       535
+      ]
+     ],
+     "note": "The right boundary is labelled 20."
+    },
+    {
+     "raw": "Q",
+     "phase": "cubic_unspecified",
+     "polygon_px": [
+      [
+       406,
+       491
+      ],
+      [
+       517,
+       491
+      ],
+      [
+       517,
+       535
+      ],
+      [
+       517,
+       579
+      ],
+      [
+       406,
+       579
+      ],
+      [
+       406,
+       535
+      ]
+     ],
+     "note": "The right boundary is labelled 35.0 ± 4.4. The cubic space group is unspecified."
+    },
+    {
+     "raw": "Q + excess H₂O",
+     "phase": "cubic_unspecified+other",
+     "polygon_px": [
+      [
+       517,
+       491
+      ],
+      [
+       800,
+       491
+      ],
+      [
+       800,
+       535
+      ],
+      [
+       800,
+       579
+      ],
+      [
+       517,
+       579
+      ],
+      [
+       517,
+       535
+      ]
+     ],
+     "note": "The coexisting phase is excess water."
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "One-dimensional phase diagram at 37 °C. The figure prints 35.0 ± 4.4 at the excess-water boundary. The supplied text extraction gives 34.9 ± 4.4."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "All three composition bars are schematic. The categorical scale records the printed compositions in order. Bar widths do not support interpolation of composition from pixel distance."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "7XL4KIIS_fig2.png",
+  "size": [
+   853,
+   688
+  ],
+  "scale": 2,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

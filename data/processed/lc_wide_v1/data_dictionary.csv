@@ -1,0 +1,87 @@
+﻿column,description
+curve_id,研究ID、来源实验序号、原文标签序号形成的唯一编号；同名实验仍可区分。
+study_id,文献 ID：PMC 批是 PMID，交接包批是交接包研究 ID
+test,释放实验名
+label,处方标签（原文叫法）
+record_scope,详细复核或仅保留文献端点。
+release_class,以累计释放80%为阈值：A 为24 h内；B 为24 h后且168 h内；C 为168 h时仍不足80%；其余待定。 酶促反应试验标为不适用。
+q24_est,24 h 累计释放 % 插值估计
+q168_est,7 d 累计释放 % 插值估计
+t50_h,释放 50% 的时间（h），插值
+comp_complete,组成是否完整（合计 100 ± 0.5）
+comp_conf,both 双侧容差内一致；incomplete 信息不足；adjudicated 已按原文裁定；adjudicated_partial / partial_consensus 仅能确认部分组分。；single:codex_source 或 single:codex_partial 表示 Gemini 缺记录，采用原文单侧复核。
+quality_note,百分比点缺失、读数不自洽或实验可能重复等行级限制。
+batch,pmc / handoff_pdf
+route_group,给药途径归类（studies.csv）
+dosage_state_study,文献层面的剂型状态
+year,发表年份
+q24_lb,24 h 释放量下界
+q24_ub,24 h 释放量上界
+q168_lb,7 d 释放量下界
+q168_ub,7 d 释放量上界
+n_text_pts,参与判档的正文数值点数
+n_fig_pts,参与判档的扒图点数（含单位换算点）
+comp_state,组成对应的状态：precursor 前体 / gel 凝胶 / dispersion 分散体 / solution / suspension / solid / other
+comp_sum,已量化组分与已量化药物的 wt% 小计；仅 comp_complete=true 时作总和解读。
+wt_water,组分 wt%（占整个制剂）：water（aqueous）
+wt_GMO,组分 wt%（占整个制剂）：GMO（lipid）
+wt_ethanol,组分 wt%（占整个制剂）：ethanol（solvent）
+wt_SPC,组分 wt%（占整个制剂）：SPC（phospholipid）
+wt_NMP,组分 wt%（占整个制剂）：NMP（solvent）
+wt_phytantriol,组分 wt%（占整个制剂）：phytantriol（lipid）
+wt_vitamin_E_acetate,组分 wt%（占整个制剂）：vitamin_E_acetate（oil）
+wt_Tween80,组分 wt%（占整个制剂）：Tween80（surfactant）
+wt_Span80,组分 wt%（占整个制剂）：Span80（surfactant）
+wt_GDO,组分 wt%（占整个制剂）：GDO（lipid）
+wt_PG,组分 wt%（占整个制剂）：PG（solvent）
+wt_F127,组分 wt%（占整个制剂）：F127（surfactant）
+wt_MLO,组分 wt%（占整个制剂）：MLO（lipid）
+wt_DMSO,组分 wt%（占整个制剂）：DMSO（solvent）
+wt_MCT,组分 wt%（占整个制剂）：MCT（oil）
+wt_DOPG,组分 wt%（占整个制剂）：DOPG（phospholipid）
+wt_other:mge,组分 wt%（占整个制剂）：other:mge
+wt_PC,组分 wt%（占整个制剂）：PC（phospholipid）
+wt_oleic_acid,组分 wt%（占整个制剂）：oleic_acid（oil）
+wt_Brij,组分 wt%（占整个制剂）：Brij（surfactant）
+wt_monopalmitolein,组分 wt%（占整个制剂）：monopalmitolein（lipid）
+wt_other:sucrose stearate,组分 wt%（占整个制剂）：other:sucrose stearate
+wt_isopropyl_myristate,组分 wt%（占整个制剂）：isopropyl_myristate（oil）
+wt_other:sorbitan trioleate,组分 wt%（占整个制剂）：other:sorbitan trioleate
+wt_triolein,组分 wt%（占整个制剂）：triolein（oil）
+wt_EPC,组分 wt%（占整个制剂）：EPC（phospholipid）
+wt_other:c17mge,组分 wt%（占整个制剂）：other:c17mge
+wt_2-pyrrolidone,组分 wt%（占整个制剂）：2-pyrrolidone（solvent）
+wt_other:sodium_hyaluronate,组分 wt%（占整个制剂）：other:sodium_hyaluronate
+wt_other:methanol,组分 wt%（占整个制剂）：other:methanol
+wt_class_lipid,类别合计 wt%：成液晶的两亲脂质（单甘酯、植烷三醇、二油酸甘油酯等）
+wt_class_phospholipid,类别合计 wt%：磷脂（含阳离子脂质、PEG 化磷脂）
+wt_class_oil,类别合计 wt%：油、甘油三酯、脂肪酸、维生素 E 类
+wt_class_solvent,类别合计 wt%：有机溶剂 / 共溶剂（乙醇、NMP、丙二醇、PEG 等）
+wt_class_aqueous,类别合计 wt%：水相（水、缓冲液、生理盐水，不含其中溶解的药物）
+wt_class_surfactant,类别合计 wt%：表面活性剂 / 稳定剂（吐温、司盘、泊洛沙姆、Brij 等）
+wt_class_polymer,类别合计 wt%：聚合物、无机物、其他辅料
+wt_drug_total,药物合计 wt%
+drug_names,药物名
+n_components,组分数（不含药物）
+control_guess,按样本名称、对照标记、完整处方有无脂质/磷脂/表面活性剂初筛，需结合具体研究确认。
+other_components,没单独出列的组分及其 wt%
+apparatus,释放方法：membraneless 直接浸没 / dialysis_bag 透析袋 / franz_cell / USP_basket / USP_paddle / other
+medium,释放介质
+medium_ph,介质 pH
+temp_c,温度 °C
+volume_ml,介质体积 mL
+mwco_kda,透析膜截留分子量 kDa
+agitation,搅拌方式（原文）
+sample,样品量（原文）
+duration_h,实验时长 h
+dose_mg,每个释放容器里的药量 mg
+dose_conf,both 双侧一致；adjudicated 按原文复核或估算；unreported 未报告；unresolved 无法唯一确定。；single:source_unreported 表示单侧核对原文仍缺剂量。
+phase_hydrated,水化后（过量水 / 介质中）的主要相态类别
+phase_as_made,制备时（前体 / 刚制备）的主要相态类别
+phases_all,该处方记录到的全部相态（原文名）
+source_figure,总库标明的原文图号或表号。
+area_cm2,释放实验有效或名义扩散面积（cm²），口径见 dose_basis。
+comp_basis,组成证据、折算假设或复核依据。
+dose_basis,该实验投药量或面积的原文依据及估算条件。
+source_id,优先 DOI，其次 PMCID 或研究编号。
+same_curve_as,相同原图/处方/条件的另一条主记录编号；别名保留供回溯，统计时按主编号归组。空白表示未确认别名。

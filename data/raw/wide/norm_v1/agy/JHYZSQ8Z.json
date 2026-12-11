@@ -1,0 +1,250 @@
+{
+ "study_id": "JHYZSQ8Z",
+ "formulations": [
+  {
+   "label": "Coa-ASC16",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ASC16",
+     "canonical": "other:ascorbyl_palmitate",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "5% dextrose solution (dextrose)",
+     "canonical": "other:dextrose",
+     "class": "sugar",
+     "wt_pct": 4.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "5% dextrose solution (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 93.1,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed hydrated lamellar coagel of 6-O-ascorbyl palmitate (ASC16) at 2% (w/v) in commercial sterile apyrogenic 5% dextrose solution. Assumed density 1.00 g/mL for both the final coagel and the 5% dextrose solution (treated as 5% w/w dextrose and 95% w/w water); vehicle accounts for 98.0 wt% of the final formulation (4.90 wt% dextrose, 93.10 wt% water)."
+  },
+  {
+   "label": "OVA/Coa-ASC16",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ASC16",
+     "canonical": "other:ascorbyl_palmitate",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "5% dextrose solution (dextrose)",
+     "canonical": "other:dextrose",
+     "class": "sugar",
+     "wt_pct": 4.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "5% dextrose solution (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 93.1,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "ovalbumin (OVA)",
+     "wt_pct": 0.0024,
+     "raw": "24 μg in 1 mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "In vitro release coagel containing 2% (w/v) ASC16 and 24 μg OVA in 1 mL in 5% dextrose solution. Assumed density 1.00 g/mL for coagel and 5% dextrose solution (5% w/w dextrose, 95% w/w water). OVA wt% (0.0024 wt%) is retained to 2 significant figures rather than rounding to 0.00 wt%; trace 0.9% NaCl introduced from the 10 mg/mL OVA stock solution (~2.4 μL/mL, ~0.002 wt% NaCl) is neglected."
+  },
+  {
+   "label": "dye-OVA/Coa-ASC16",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ASC16",
+     "canonical": "other:ascorbyl_palmitate",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "5% dextrose solution (dextrose)",
+     "canonical": "other:dextrose",
+     "class": "sugar",
+     "wt_pct": 4.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "5% dextrose solution (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 93.1,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "IRDye® 680RD-labeled OVA",
+     "wt_pct": 0.0024,
+     "raw": "1.2 μg/site/mouse in 50 μL/site",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Subcutaneous imaging coagel containing 2% (w/v) ASC16 and 1.2 μg IRDye® 680RD OVA per 50 μL (24 μg/mL) in 5% dextrose solution. Assumed density 1.00 g/mL for coagel and 5% dextrose solution (5% w/w dextrose, 95% w/w water). Antigen wt% (0.0024 wt%) is retained to 2 significant figures rather than rounding to 0.00 wt%; any buffer/saline carried over from the dye-OVA stock (concentration unstated) is neglected."
+  },
+  {
+   "label": "OVA/Coa-ASC16 (immunization)",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ASC16",
+     "canonical": "other:ascorbyl_palmitate",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "5% dextrose solution (dextrose)",
+     "canonical": "other:dextrose",
+     "class": "sugar",
+     "wt_pct": 4.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "5% dextrose solution (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 93.1,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "ovalbumin (OVA)",
+     "wt_pct": 0.00264,
+     "raw": "6.6 μg/mouse/dose in 250 μL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Subcutaneous immunization coagel containing 2% (w/v) ASC16 and 6.6 μg OVA per 250 μL dose (26.4 μg/mL) in 5% dextrose solution. Assumed density 1.00 g/mL for coagel and 5% dextrose solution (5% w/w dextrose, 95% w/w water). OVA wt% (0.00264 wt%) is retained unrounded past 2 decimal places so it does not round to 0.00 wt% and remains distinguishable from the release formulation; trace 0.9% NaCl from the 10 mg/mL OVA stock (~2.64 μL/mL) is neglected."
+  },
+  {
+   "label": "OVA/CpG-ODN/Coa-ASC16",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ASC16",
+     "canonical": "other:ascorbyl_palmitate",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "5% dextrose solution (dextrose)",
+     "canonical": "other:dextrose",
+     "class": "sugar",
+     "wt_pct": 4.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "5% dextrose solution (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 93.07,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "ovalbumin (OVA)",
+     "wt_pct": 0.00264,
+     "raw": "6.6 μg/mouse/dose in 250 μL",
+     "how": "volume_to_wt"
+    },
+    {
+     "name": "CpG-ODN",
+     "wt_pct": 0.03,
+     "raw": "75 μg/mouse/dose in 250 μL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Subcutaneous immunization coagel containing 2% (w/v) ASC16, 6.6 μg OVA (26.4 μg/mL), and 75 μg CpG-ODN (300 μg/mL = 0.03 wt%) per 250 μL dose in 5% dextrose solution. Assumed density 1.00 g/mL for coagel and 5% dextrose solution (5% w/w dextrose, 95% w/w water; vehicle is 97.97 wt% of total, giving 4.90 wt% dextrose and 93.07 wt% water). OVA wt% (0.00264 wt%) is kept unrounded past 2 decimals to avoid collapsing to 0.00 wt%; unstated volume of 0.9% NaCl saline from CpG-ODN stock is neglected."
+  },
+  {
+   "label": "OVA/Coa-ASC16 (E-SEM)",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "ASC16",
+     "canonical": "other:ascorbyl_palmitate",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "5% dextrose solution (dextrose)",
+     "canonical": "other:dextrose",
+     "class": "sugar",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "5% dextrose solution (water part)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "ovalbumin (OVA)",
+     "wt_pct": null,
+     "raw": "amount not reported",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 2.0,
+   "notes": "ASC16 is 2.0 wt% (2% w/v assuming 1.00 g/mL density, per Section 2.3 'In all cases, the ASC16 concentration was 2% (w/v)'), and the aqueous medium is 5% dextrose solution, but the OVA loading in the E-SEM sample is not reported in Section 2.4 or Section 3.1, so exact OVA, dextrose, and water wt% cannot be determined without assuming an OVA concentration."
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro OVA release",
+   "label": "OVA/Coa-ASC16",
+   "dose_mg": 0.024,
+   "sample_amount": "1 mL of Coa-ASC16 loaded with OVA (24 μg)",
+   "area_cm2": null,
+   "how": "24 μg = 0.024 mg directly stated in 1 mL donor sample",
+   "evidence": "1 mL of Coa-ASC16 loaded with OVA (24 μg) or an OVA dextrose solution containing OVA (24 μg) was placed in the donor compartment."
+  }
+ ],
+ "flags": [
+  "Microgram-level antigen loadings (0.0024 wt% for 24 μg/mL and 0.00264 wt% for 26.4 μg/mL) are below 0.01 wt%; exact figures are retained instead of rounding to 2 decimal places (which would give 0.00 wt%).",
+  "OVA (10 mg/mL) and CpG-ODN (concentration unstated) stock solutions were prepared in 0.9% NaCl saline (Section 2.2) before mixing into ASC16/5% dextrose (Section 2.3); because dye-OVA and CpG-ODN stock concentrations are not reported, minor dilution of the 5% dextrose vehicle by 0.9% NaCl saline could not be accounted for.",
+  "Section 2.5 and Fig. 1E also include an unformulated release control ('OVA dextrose solution containing OVA (24 μg)' in 1 mL, labeled 'OVA' in Fig. 1E, dose 0.024 mg) that was not listed in FORMULATIONS or RELEASE_ONLY_LABELS.",
+  "In Section 2.5, a plain sintered disc of 17 mm diameter and 5 mm thickness separated donor and receptor compartments (full disc cross-sectional area = 2.27 cm²), but the exposed orifice area of the modified Franz cell was not explicitly stated, so area_cm2 is left null."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

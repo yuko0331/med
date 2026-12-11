@@ -1,0 +1,252 @@
+{
+ "task_id": "21394252_fig2",
+ "image_size": [
+  525,
+  404
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    68,
+    23,
+    514,
+    332.5
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "categorical",
+    "ticks": [
+     {
+      "value": 2,
+      "px": 100.5
+     },
+     {
+      "value": 4,
+      "px": 164
+     },
+     {
+      "value": 6,
+      "px": 227.5
+     },
+     {
+      "value": 8,
+      "px": 291
+     },
+     {
+      "value": 10,
+      "px": 354
+     },
+     {
+      "value": 12,
+      "px": 418
+     },
+     {
+      "value": 24,
+      "px": 481.5
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative amount of drug released (mg)",
+    "unit": "mg",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 332.5
+     },
+     {
+      "value": 0.5,
+      "px": 270
+     },
+     {
+      "value": 1,
+      "px": 208.5
+     },
+     {
+      "value": 1.5,
+      "px": 146.5
+     },
+     {
+      "value": 2,
+      "px": 85
+     },
+     {
+      "value": 2.5,
+      "px": 23
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "LC",
+     "style": "Filled dark blue diamonds connected by a thin solid dark blue line",
+     "points": [
+      {
+       "x": 2,
+       "y": 0.35,
+       "y_err": null,
+       "px": [
+        100.5,
+        289.5
+       ]
+      },
+      {
+       "x": 4,
+       "y": 0.47,
+       "y_err": null,
+       "px": [
+        164,
+        274.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 0.58,
+       "y_err": null,
+       "px": [
+        228,
+        261
+       ]
+      },
+      {
+       "x": 8,
+       "y": 0.78,
+       "y_err": null,
+       "px": [
+        291,
+        236
+       ]
+      },
+      {
+       "x": 10,
+       "y": 0.95,
+       "y_err": null,
+       "px": [
+        354.5,
+        214.5
+       ]
+      },
+      {
+       "x": 12,
+       "y": 1.24,
+       "y_err": null,
+       "px": [
+        418.5,
+        178.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 2.15,
+       "y_err": null,
+       "px": [
+        482,
+        66
+       ]
+      }
+     ],
+     "note": null
+    },
+    {
+     "legend": null,
+     "label": "MMTS",
+     "style": "Filled magenta squares connected by a thin solid magenta line",
+     "points": [
+      {
+       "x": 2,
+       "y": 0.12,
+       "y_err": null,
+       "px": [
+        100,
+        318
+       ]
+      },
+      {
+       "x": 4,
+       "y": 0.15,
+       "y_err": null,
+       "px": [
+        163.5,
+        313.5
+       ]
+      },
+      {
+       "x": 6,
+       "y": 0.24,
+       "y_err": null,
+       "px": [
+        227,
+        303
+       ]
+      },
+      {
+       "x": 8,
+       "y": 0.38,
+       "y_err": null,
+       "px": [
+        290.5,
+        285.5
+       ]
+      },
+      {
+       "x": 10,
+       "y": 0.5,
+       "y_err": null,
+       "px": [
+        354,
+        271
+       ]
+      },
+      {
+       "x": 12,
+       "y": 0.57,
+       "y_err": null,
+       "px": [
+        417.5,
+        261.5
+       ]
+      },
+      {
+       "x": 24,
+       "y": 1.12,
+       "y_err": null,
+       "px": [
+        481,
+        194
+       ]
+      }
+     ],
+     "note": null
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "The caption identifies LC by diamonds and MMTS by squares. No legend is printed inside the plot. The x-axis calibration uses category centers because the tick marks fall between categories."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "IJPhS-70-578-g002.jpg",
+  "size": [
+   525,
+   404
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

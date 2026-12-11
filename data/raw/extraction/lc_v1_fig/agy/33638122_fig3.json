@@ -1,0 +1,994 @@
+{
+ "task_id": "33638122_fig3",
+ "image_size": [
+  653,
+  643
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "release",
+   "plot_bbox_px": [
+    80,
+    8,
+    651,
+    571
+   ],
+   "x_axis": {
+    "title": "Square root of time (√h)",
+    "unit": "sqrt_h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 80
+     },
+     {
+      "value": 2,
+      "px": 165
+     },
+     {
+      "value": 4,
+      "px": 250
+     },
+     {
+      "value": 6,
+      "px": 334
+     },
+     {
+      "value": 8,
+      "px": 419
+     },
+     {
+      "value": 10,
+      "px": 503
+     },
+     {
+      "value": 12,
+      "px": 588
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Release rate (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 571
+     },
+     {
+      "value": 20,
+      "px": 458
+     },
+     {
+      "value": 40,
+      "px": 346
+     },
+     {
+      "value": 60,
+      "px": 233
+     },
+     {
+      "value": 80,
+      "px": 120
+     },
+     {
+      "value": 100,
+      "px": 8
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "M",
+     "label": "M",
+     "style": "black cross (×), no line",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        80,
+        571
+       ]
+      },
+      {
+       "x": 1.0,
+       "y": 0.66,
+       "y_err": null,
+       "px": [
+        122,
+        567
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 1.81,
+       "y_err": null,
+       "px": [
+        153,
+        561
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 3.14,
+       "y_err": null,
+       "px": [
+        184,
+        553
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 6.43,
+       "y_err": null,
+       "px": [
+        227,
+        535
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 10.7,
+       "y_err": 1.2,
+       "px": [
+        287,
+        511
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 16.74,
+       "y_err": 1.5,
+       "px": [
+        373,
+        476
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 20.7,
+       "y_err": 1.9,
+       "px": [
+        439,
+        454
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 26.25,
+       "y_err": 1.8,
+       "px": [
+        544,
+        423
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 29.98,
+       "y_err": 1.7,
+       "px": [
+        629,
+        402
+       ]
+      }
+     ],
+     "note": "Heavily overlapped with other series at x = 0 to 2.45; error bars at x <= 3.46 are smaller than or hidden behind overlapping markers."
+    },
+    {
+     "legend": "M DSPC12",
+     "label": "MDSPC12",
+     "style": "open black circles (○), no line",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        80,
+        571
+       ]
+      },
+      {
+       "x": 1.0,
+       "y": 1.37,
+       "y_err": null,
+       "px": [
+        122,
+        563
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 4.66,
+       "y_err": null,
+       "px": [
+        153,
+        545
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 8.65,
+       "y_err": null,
+       "px": [
+        184,
+        522
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 14.34,
+       "y_err": 1.6,
+       "px": [
+        227,
+        490
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 23.4,
+       "y_err": 3.4,
+       "px": [
+        287,
+        439
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 31.22,
+       "y_err": 4.8,
+       "px": [
+        373,
+        395
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 34.95,
+       "y_err": 5.8,
+       "px": [
+        439,
+        374
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 42.77,
+       "y_err": 7.1,
+       "px": [
+        544,
+        330
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 47.57,
+       "y_err": 7.6,
+       "px": [
+        629,
+        303
+       ]
+      }
+     ],
+     "note": "Overlaps closely with M DOPE24 (▲) across most time points; error bars at x <= 2.45 are obscured by markers."
+    },
+    {
+     "legend": "M DSPC24",
+     "label": "MDSPC24",
+     "style": "filled black circles (●), no line",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        80,
+        571
+       ]
+      },
+      {
+       "x": 1.0,
+       "y": 1.37,
+       "y_err": null,
+       "px": [
+        122,
+        563
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 3.86,
+       "y_err": null,
+       "px": [
+        153,
+        549
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 6.08,
+       "y_err": null,
+       "px": [
+        184,
+        537
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 10.52,
+       "y_err": 1.8,
+       "px": [
+        227,
+        512
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 18.16,
+       "y_err": 3.5,
+       "px": [
+        287,
+        469
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 28.65,
+       "y_err": 3.7,
+       "px": [
+        373,
+        410
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 35.93,
+       "y_err": 3.8,
+       "px": [
+        439,
+        369
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 47.3,
+       "y_err": 5.2,
+       "px": [
+        544,
+        305
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 52.01,
+       "y_err": 5.8,
+       "px": [
+        629,
+        278
+       ]
+      }
+     ],
+     "note": "Overlaps with M DOPE12 (Δ) at several time points (notably x = 4.9 and 12.96); error bars at x <= 2.45 are obscured by markers."
+    },
+    {
+     "legend": "M DOPC12",
+     "label": "MDOPC12",
+     "style": "open black diamonds (◊), no line",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        80,
+        571
+       ]
+      },
+      {
+       "x": 1.0,
+       "y": 1.01,
+       "y_err": null,
+       "px": [
+        122,
+        565
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 2.52,
+       "y_err": null,
+       "px": [
+        153,
+        557
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 4.48,
+       "y_err": null,
+       "px": [
+        184,
+        546
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 7.77,
+       "y_err": null,
+       "px": [
+        227,
+        527
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 13.1,
+       "y_err": null,
+       "px": [
+        287,
+        497
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 20.47,
+       "y_err": null,
+       "px": [
+        373,
+        456
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 25.09,
+       "y_err": null,
+       "px": [
+        439,
+        430
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 30.96,
+       "y_err": null,
+       "px": [
+        544,
+        397
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 34.51,
+       "y_err": null,
+       "px": [
+        629,
+        377
+       ]
+      }
+     ],
+     "note": "Error bars do not extend beyond the open diamond marker at any time point; x = 0 to 1.73 partially overlap adjacent series."
+    },
+    {
+     "legend": "M DOPC24",
+     "label": "MDOPC24",
+     "style": "filled black diamonds (♦), no line",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        80,
+        571
+       ]
+      },
+      {
+       "x": 1.0,
+       "y": 0.48,
+       "y_err": null,
+       "px": [
+        122,
+        568
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 1.28,
+       "y_err": null,
+       "px": [
+        153,
+        564
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 2.17,
+       "y_err": null,
+       "px": [
+        184,
+        559
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 4.21,
+       "y_err": null,
+       "px": [
+        227,
+        547
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 7.5,
+       "y_err": null,
+       "px": [
+        287,
+        529
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 12.21,
+       "y_err": null,
+       "px": [
+        373,
+        502
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 15.85,
+       "y_err": null,
+       "px": [
+        439,
+        482
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 21.36,
+       "y_err": null,
+       "px": [
+        544,
+        451
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 25.62,
+       "y_err": 0.8,
+       "px": [
+        629,
+        427
+       ]
+      }
+     ],
+     "note": "Overlapped at x <= 2.45; error bars are smaller than the marker except at x = 12.96 where horizontal caps protrude slightly above and below the diamond."
+    },
+    {
+     "legend": "M DOPE12",
+     "label": "MDOPE12",
+     "style": "open black upward triangles (Δ), no line",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        80,
+        571
+       ]
+      },
+      {
+       "x": 1.0,
+       "y": 1.37,
+       "y_err": null,
+       "px": [
+        122,
+        563
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 3.86,
+       "y_err": null,
+       "px": [
+        153,
+        549
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 6.79,
+       "y_err": null,
+       "px": [
+        184,
+        533
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 11.41,
+       "y_err": null,
+       "px": [
+        227,
+        507
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 17.98,
+       "y_err": 1.5,
+       "px": [
+        287,
+        470
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 27.4,
+       "y_err": 1.6,
+       "px": [
+        373,
+        417
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 33.98,
+       "y_err": 2.1,
+       "px": [
+        439,
+        380
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 45.35,
+       "y_err": null,
+       "px": [
+        544,
+        316
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 51.83,
+       "y_err": 2.8,
+       "px": [
+        629,
+        279
+       ]
+      }
+     ],
+     "note": "Overlaps with M DSPC24 (●) and M DOPE24 (▲); at x = 10.95 both error-bar caps are hidden behind adjacent filled markers ● and ▲."
+    },
+    {
+     "legend": "M DOPE24",
+     "label": "MDOPE24",
+     "style": "filled black upward triangles (▲), no line",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        80,
+        571
+       ]
+      },
+      {
+       "x": 1.0,
+       "y": 1.72,
+       "y_err": null,
+       "px": [
+        122,
+        561
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 5.01,
+       "y_err": null,
+       "px": [
+        153,
+        543
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 9.01,
+       "y_err": null,
+       "px": [
+        184,
+        520
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 15.14,
+       "y_err": 1.1,
+       "px": [
+        227,
+        486
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 22.78,
+       "y_err": 2.0,
+       "px": [
+        287,
+        443
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 30.78,
+       "y_err": null,
+       "px": [
+        373,
+        398
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 34.33,
+       "y_err": 2.5,
+       "px": [
+        439,
+        378
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 42.86,
+       "y_err": 2.3,
+       "px": [
+        544,
+        330
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 46.59,
+       "y_err": 2.0,
+       "px": [
+        629,
+        309
+       ]
+      }
+     ],
+     "note": "Closely overlaps M DSPC12 (○) across most time points; at x = 6.93 error-bar caps are hidden inside overlapping markers ○ and ●."
+    },
+    {
+     "legend": "M DOPG12",
+     "label": "MDOPG12",
+     "style": "open black squares (□), no line",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        80,
+        571
+       ]
+      },
+      {
+       "x": 1.0,
+       "y": 0.12,
+       "y_err": null,
+       "px": [
+        122,
+        570
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 0.48,
+       "y_err": null,
+       "px": [
+        153,
+        568
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 1.28,
+       "y_err": null,
+       "px": [
+        184,
+        564
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 2.52,
+       "y_err": null,
+       "px": [
+        227,
+        557
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 5.01,
+       "y_err": 1.7,
+       "px": [
+        287,
+        543
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 9.1,
+       "y_err": null,
+       "px": [
+        373,
+        520
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 12.39,
+       "y_err": 4.2,
+       "px": [
+        439,
+        501
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 18.78,
+       "y_err": 6.1,
+       "px": [
+        544,
+        465
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 23.85,
+       "y_err": 7.5,
+       "px": [
+        629,
+        437
+       ]
+      }
+     ],
+     "note": "Overlaps with M DOPG24 (■) at x <= 6.93; at x = 6.93 an error-bar stem is visible above □ but both caps are hidden inside ♦ and ■."
+    },
+    {
+     "legend": "M DOPG24",
+     "label": "MDOPG24",
+     "style": "filled black squares (■), no line",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        80,
+        571
+       ]
+      },
+      {
+       "x": 1.0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        122,
+        571
+       ]
+      },
+      {
+       "x": 1.73,
+       "y": 0.39,
+       "y_err": null,
+       "px": [
+        153,
+        569
+       ]
+      },
+      {
+       "x": 2.45,
+       "y": 0.92,
+       "y_err": null,
+       "px": [
+        184,
+        566
+       ]
+      },
+      {
+       "x": 3.46,
+       "y": 1.99,
+       "y_err": null,
+       "px": [
+        227,
+        560
+       ]
+      },
+      {
+       "x": 4.9,
+       "y": 3.77,
+       "y_err": null,
+       "px": [
+        287,
+        550
+       ]
+      },
+      {
+       "x": 6.93,
+       "y": 6.97,
+       "y_err": null,
+       "px": [
+        373,
+        532
+       ]
+      },
+      {
+       "x": 8.49,
+       "y": 9.81,
+       "y_err": null,
+       "px": [
+        439,
+        516
+       ]
+      },
+      {
+       "x": 10.95,
+       "y": 15.5,
+       "y_err": 2.3,
+       "px": [
+        544,
+        484
+       ]
+      },
+      {
+       "x": 12.96,
+       "y": 20.65,
+       "y_err": 3.4,
+       "px": [
+        629,
+        455
+       ]
+      }
+     ],
+     "note": "Error bars do not protrude below ■ for x <= 8.49; at x = 10.95 and 12.96 the lower cap is visible below ■ while the upper cap is hidden inside □."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "No legend box is drawn inside the figure; legend entries are taken from the caption. Sampling times correspond to 0, 1, 3, 6, 12, 24, 48, 72, 120, and 168 h (sqrt(h) = 0, 1.00, 1.73, 2.45, 3.46, 4.90, 6.93, 8.49, 10.95, 12.96). Markers and error bars overlap heavily at early times (0–6 h) and within the upper four-series cluster."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "Penultimate time point is plotted at sqrt(t) = 10.95 (t = 120 h, 5 days), whereas text extraction reported 128 h (sqrt(128) = 11.31)."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "11095_2021_3014_Fig3_HTML.jpg",
+  "size": [
+   653,
+   643
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

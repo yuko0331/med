@@ -1,0 +1,1436 @@
+{
+ "pmid": "39723176",
+ "pmcid": "PMC11669336",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Water addition formed semisolid lamellar gels for dermal delivery. PLM and SAXS confirmed lamellar structure in unloaded and drug-loaded gels."
+ },
+ "system": "Lecithin with Tween 80 or Montanov 68, hempseed or flaxseed oil, and bidistilled water",
+ "route": {
+  "intended": "dermal",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "betamethasone dipropionate",
+   "salt_form": null,
+   "loading_raw": "0.64 mg/g",
+   "src": "Sample Preparation"
+  }
+ ],
+ "comp_unit": "% (m/m) of unloaded vehicle",
+ "formulations": [
+  {
+   "label": "(L/T)Ho30",
+   "comp": {
+    "lecithin": 21,
+    "Tween 80": 21,
+    "hempseed oil": 28,
+    "bidistilled water": 30
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "(L/T)Ho30+BD",
+   "comp": {
+    "lecithin": 21,
+    "Tween 80": 21,
+    "hempseed oil": 28,
+    "bidistilled water": 30
+   },
+   "extra": {
+    "BD": "0.64 mg/g"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1, Sample Preparation, Table 6"
+  },
+  {
+   "label": "(L/T)Fo30",
+   "comp": {
+    "lecithin": 21,
+    "Tween 80": 21,
+    "flaxseed oil": 28,
+    "bidistilled water": 30
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "(L/T)Fo30+BD",
+   "comp": {
+    "lecithin": 21,
+    "Tween 80": 21,
+    "flaxseed oil": 28,
+    "bidistilled water": 30
+   },
+   "extra": {
+    "BD": "0.64 mg/g"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1, Sample Preparation, Table 6"
+  },
+  {
+   "label": "(L/T)Ho50",
+   "comp": {
+    "lecithin": 15,
+    "Tween 80": 15,
+    "hempseed oil": 20,
+    "bidistilled water": 50
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "(L/T)Ho50+BD",
+   "comp": {
+    "lecithin": 15,
+    "Tween 80": 15,
+    "hempseed oil": 20,
+    "bidistilled water": 50
+   },
+   "extra": {
+    "BD": "0.64 mg/g"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1, Sample Preparation, Table 6"
+  },
+  {
+   "label": "(L/T)Fo50",
+   "comp": {
+    "lecithin": 15,
+    "Tween 80": 15,
+    "flaxseed oil": 20,
+    "bidistilled water": 50
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "(L/T)Fo50+BD",
+   "comp": {
+    "lecithin": 15,
+    "Tween 80": 15,
+    "flaxseed oil": 20,
+    "bidistilled water": 50
+   },
+   "extra": {
+    "BD": "0.64 mg/g"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1, Sample Preparation, Table 6"
+  },
+  {
+   "label": "(L/M)Ho60",
+   "comp": {
+    "lecithin": 12,
+    "Montanov 68": 12,
+    "hempseed oil": 16,
+    "bidistilled water": 60
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "(L/M)Ho60+BD",
+   "comp": {
+    "lecithin": 12,
+    "Montanov 68": 12,
+    "hempseed oil": 16,
+    "bidistilled water": 60
+   },
+   "extra": {
+    "BD": "0.64 mg/g"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1, Sample Preparation, Table 6"
+  },
+  {
+   "label": "(L/M)Fo60",
+   "comp": {
+    "lecithin": 12,
+    "Montanov 68": 12,
+    "flaxseed oil": 16,
+    "bidistilled water": 60
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "(L/M)Fo60+BD",
+   "comp": {
+    "lecithin": 12,
+    "Montanov 68": 12,
+    "flaxseed oil": 16,
+    "bidistilled water": 60
+   },
+   "extra": {
+    "BD": "0.64 mg/g"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1, Sample Preparation, Table 6"
+  },
+  {
+   "label": "(L/M)Ho80",
+   "comp": {
+    "lecithin": 6,
+    "Montanov 68": 6,
+    "hempseed oil": 8,
+    "bidistilled water": 80
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "(L/M)Ho80+BD",
+   "comp": {
+    "lecithin": 6,
+    "Montanov 68": 6,
+    "hempseed oil": 8,
+    "bidistilled water": 80
+   },
+   "extra": {
+    "BD": "0.64 mg/g"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1, Sample Preparation, Table 6"
+  },
+  {
+   "label": "(L/M)Fo80",
+   "comp": {
+    "lecithin": 6,
+    "Montanov 68": 6,
+    "flaxseed oil": 8,
+    "bidistilled water": 80
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "(L/M)Fo80+BD",
+   "comp": {
+    "lecithin": 6,
+    "Montanov 68": 6,
+    "flaxseed oil": 8,
+    "bidistilled water": 80
+   },
+   "extra": {
+    "BD": "0.64 mg/g"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1, Sample Preparation, Table 6"
+  }
+ ],
+ "phase": [
+  {
+   "label": "(L/T)Ho30",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 7.9,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d1 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/T)Ho30",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 4.0,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/T)Ho30",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 2.6,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d3 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/T)Ho30+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 7.9,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d1 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/T)Ho30+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 4.0,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/T)Ho30+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 2.6,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d3 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/T)Fo30",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 7.9,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d1 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/T)Fo30",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 4.0,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/T)Fo30",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 2.6,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d3 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/T)Fo30+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 7.9,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d1 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/T)Fo30+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 4.0,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/T)Fo30+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 2.6,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d3 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/T)Ho50",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 9.7,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d1 (SD 0.2 nm)"
+  },
+  {
+   "label": "(L/T)Ho50",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 4.8,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/T)Ho50+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 9.7,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d1 (SD 0.2 nm)"
+  },
+  {
+   "label": "(L/T)Ho50+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 4.8,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/T)Fo50",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 9.7,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d1 (SD 0.2 nm)"
+  },
+  {
+   "label": "(L/T)Fo50",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 4.8,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/T)Fo50+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 9.7,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d1 (SD 0.2 nm)"
+  },
+  {
+   "label": "(L/T)Fo50+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 4.8,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/M)Ho60",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 20.3,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.7 nm)"
+  },
+  {
+   "label": "(L/M)Ho60",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 10.1,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d3 (SD 0.2 nm)"
+  },
+  {
+   "label": "(L/M)Ho60",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 6.9,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d4 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/M)Ho60+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 22.4,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.8 nm)"
+  },
+  {
+   "label": "(L/M)Ho60+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 11.2,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d3 (SD 0.2 nm)"
+  },
+  {
+   "label": "(L/M)Ho60+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 6.9,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d4 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/M)Fo60",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 22.4,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.8 nm)"
+  },
+  {
+   "label": "(L/M)Fo60",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 11.2,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d3 (SD 0.2 nm)"
+  },
+  {
+   "label": "(L/M)Fo60",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 6.9,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d4 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/M)Fo60+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 22.4,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.8 nm)"
+  },
+  {
+   "label": "(L/M)Fo60+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 11.2,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d3 (SD 0.2 nm)"
+  },
+  {
+   "label": "(L/M)Fo60+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 6.9,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d4 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/M)Ho80",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 39.0,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d1 (SD 2.0 nm)"
+  },
+  {
+   "label": "(L/M)Ho80",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 19.0,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.6 nm)"
+  },
+  {
+   "label": "(L/M)Ho80",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 12.8,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d3 (SD 0.3 nm)"
+  },
+  {
+   "label": "(L/M)Ho80",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 7.4,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d4 (SD 0.4 nm)"
+  },
+  {
+   "label": "(L/M)Ho80+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 39.0,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d1 (SD 2.0 nm)"
+  },
+  {
+   "label": "(L/M)Ho80+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 19.0,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.6 nm)"
+  },
+  {
+   "label": "(L/M)Ho80+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 12.8,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d3 (SD 0.3 nm)"
+  },
+  {
+   "label": "(L/M)Ho80+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 7.4,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d4 (SD 0.4 nm)"
+  },
+  {
+   "label": "(L/M)Fo80",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 42.0,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d1 (SD 3.0 nm)"
+  },
+  {
+   "label": "(L/M)Fo80",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 20.9,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.6 nm)"
+  },
+  {
+   "label": "(L/M)Fo80",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 13.4,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d3 (SD 0.3 nm)"
+  },
+  {
+   "label": "(L/M)Fo80",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 7.4,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d4 (SD 0.1 nm)"
+  },
+  {
+   "label": "(L/M)Fo80+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 39.0,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d1 (SD 2.0 nm)"
+  },
+  {
+   "label": "(L/M)Fo80+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 20.9,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d2 (SD 0.6 nm)"
+  },
+  {
+   "label": "(L/M)Fo80+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 12.8,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d3 (SD 0.3 nm)"
+  },
+  {
+   "label": "(L/M)Fo80+BD",
+   "state": "as-prepared gel",
+   "temp_raw": "32 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 7.4,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 2, d4 (SD 0.4 nm)"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "LLC formation region: lecithin/Tween 80 (1/1 mass ratio) 24–81%, hempseed oil 4–48%, water 10–60%.",
+   "src": "Fig 1A, Pseudoternary Phase Diagram Construction, Screening Studies"
+  },
+  {
+   "what": "LLC formation region: lecithin/Tween 80 (1/1 mass ratio) 24–72%, flaxseed oil 4–48%, water 20–60%.",
+   "src": "Fig 1B, Pseudoternary Phase Diagram Construction, Screening Studies"
+  },
+  {
+   "what": "LLC formation region: lecithin/Montanov 68 (1/1 mass ratio) 12–81%, hempseed oil 2–36%, water 10–80%.",
+   "src": "Fig 1C, Pseudoternary Phase Diagram Construction, Screening Studies"
+  },
+  {
+   "what": "LLC formation region: lecithin/Montanov 68 (1/1 mass ratio) 12–81%, flaxseed oil 2–36%, water 10–80%.",
+   "src": "Fig 1D, Pseudoternary Phase Diagram Construction, Screening Studies"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "(L/T)Ho30",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 282.5,
+   "sd": 3.5,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Ho30+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 227.5,
+   "sd": 4.9,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Ho30",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 226.5,
+   "sd": 2.9,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Ho30+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 195.5,
+   "sd": 4.9,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Ho30",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 212.5,
+   "sd": 3.5,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Ho30+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 175.0,
+   "sd": 4.2,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Fo30",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 291.5,
+   "sd": 4.5,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Fo30+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 208.5,
+   "sd": 5.9,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Fo30",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 202.5,
+   "sd": 2.1,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Fo30+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 191.5,
+   "sd": 7.8,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Fo30",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 194.5,
+   "sd": 3.5,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Fo30+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 180.0,
+   "sd": 0.7,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Ho50",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 19.7,
+   "sd": 0.1,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Ho50+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 15.7,
+   "sd": 0.2,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Ho50",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 15.4,
+   "sd": 0.9,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Ho50+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 14.9,
+   "sd": 0.4,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Ho50",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 11.8,
+   "sd": 0.1,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Ho50+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 13.9,
+   "sd": 0.3,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Fo50",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 18.9,
+   "sd": 0.2,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Fo50+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 15.4,
+   "sd": 0.1,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Fo50",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 17.7,
+   "sd": 1.3,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Fo50+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 14.2,
+   "sd": 0.2,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Fo50",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 15.1,
+   "sd": 0.5,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/T)Fo50+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 13.3,
+   "sd": 0.5,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Ho60",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 40.2,
+   "sd": 1.1,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Ho60+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 39.7,
+   "sd": 0.6,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Ho60",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 34.2,
+   "sd": 0.1,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Ho60+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 27.7,
+   "sd": 0.1,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Ho60",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 24.2,
+   "sd": 0.8,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Ho60+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 19.8,
+   "sd": 0.9,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Fo60",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 41.3,
+   "sd": 1.3,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Fo60+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 40.3,
+   "sd": 1.9,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Fo60",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 30.5,
+   "sd": 0.4,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Fo60+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 26.1,
+   "sd": 0.4,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Fo60",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 26.7,
+   "sd": 0.9,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Fo60+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 23.9,
+   "sd": 1.1,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Ho80",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 13.6,
+   "sd": 0.8,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Ho80+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 13.9,
+   "sd": 0.1,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Ho80",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 8.9,
+   "sd": 0.2,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Ho80+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 7.9,
+   "sd": 0.3,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Ho80",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 6.9,
+   "sd": 0.1,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Ho80+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 7.7,
+   "sd": 0.3,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Fo80",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 15.6,
+   "sd": 0.2,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Fo80+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 14.4,
+   "sd": 0.4,
+   "unit": "Pa·s",
+   "cond": "25 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Fo80",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 11.4,
+   "sd": 0.1,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Fo80+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 9.1,
+   "sd": 0.1,
+   "unit": "Pa·s",
+   "cond": "32 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Fo80",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 10.1,
+   "sd": 0.1,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  },
+  {
+   "label": "(L/M)Fo80+BD",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 8.1,
+   "sd": 0.1,
+   "unit": "Pa·s",
+   "cond": "37 °C, 1 s−1",
+   "src": "Table 5"
+  }
+ ],
+ "release": [],
+ "permeation": [
+  {
+   "label": "(L/T)Ho30+BD",
+   "membrane": "Strat-M®",
+   "metric": "Cumulative permeated BD at 24 hours",
+   "value": 15.5,
+   "sd": null,
+   "unit": "mg/cm2",
+   "src": "In vitro Permeation Testing, Results"
+  },
+  {
+   "label": "(L/T)Fo30+BD",
+   "membrane": "Strat-M®",
+   "metric": "Cumulative permeated BD at 24 hours",
+   "value": 14.3,
+   "sd": null,
+   "unit": "mg/cm2",
+   "src": "In vitro Permeation Testing, Results"
+  },
+  {
+   "label": "(L/T)Ho50+BD",
+   "membrane": "Strat-M®",
+   "metric": "Cumulative permeated BD at 24 hours",
+   "value": 15.3,
+   "sd": null,
+   "unit": "mg/cm2",
+   "src": "In vitro Permeation Testing, Results"
+  },
+  {
+   "label": "(L/T)Fo50+BD",
+   "membrane": "Strat-M®",
+   "metric": "Cumulative permeated BD at 24 hours",
+   "value": 13.9,
+   "sd": null,
+   "unit": "mg/cm2",
+   "src": "In vitro Permeation Testing, Results"
+  },
+  {
+   "label": "(L/M)Ho60+BD",
+   "membrane": "Strat-M®",
+   "metric": "Cumulative permeated BD at 24 hours",
+   "value": 20.0,
+   "sd": null,
+   "unit": "mg/cm2",
+   "src": "In vitro Permeation Testing, Results"
+  },
+  {
+   "label": "(L/M)Fo60+BD",
+   "membrane": "Strat-M®",
+   "metric": "Cumulative permeated BD at 24 hours",
+   "value": 19.3,
+   "sd": null,
+   "unit": "mg/cm2",
+   "src": "In vitro Permeation Testing, Results"
+  },
+  {
+   "label": "(L/M)Ho80+BD",
+   "membrane": "Strat-M®",
+   "metric": "Cumulative permeated BD at 24 hours",
+   "value": 21.8,
+   "sd": null,
+   "unit": "mg/cm2",
+   "src": "In vitro Permeation Testing, Results"
+  },
+  {
+   "label": "(L/M)Fo80+BD",
+   "membrane": "Strat-M®",
+   "metric": "Cumulative permeated BD at 24 hours",
+   "value": 20.6,
+   "sd": null,
+   "unit": "mg/cm2",
+   "src": "In vitro Permeation Testing, Results"
+  },
+  {
+   "label": "(L/T)Ho30+BD",
+   "membrane": "Strat-M®",
+   "metric": "BD permeation enhancement over reference medicine",
+   "value": 3,
+   "sd": null,
+   "unit": "fold",
+   "src": "Abstract, Conclusions"
+  }
+ ],
+ "invivo": [],
+ "digitize": [
+  "Fig 7: Nine BD permeation profiles, eight loaded gels and one reference. Sampling at 4, 6, 8, 10, 12, and 24 hours.",
+  "Fig 5: Storage modulus, loss modulus, and complex viscosity for unloaded and loaded gels at 25 °C over 0.1–100 s−1.",
+  "Supplementary Fig S2: Oscillatory rheology for unloaded and loaded gels at 32 °C and 37 °C."
+ ],
+ "flags": [
+  "Table 1 gives unloaded vehicle percentages. Sample Preparation gives final BD loading separately. Table 6 identifies loaded counterparts with +BD.",
+  "Abstract calls 21% the lecithin/Tween 80 mixture content of (L/T)Ho30. Table 1 lists 21% for each component.",
+  "Screening Studies: At 60/40 surfactant/lipid and 25 °C, PLM identified lamellae at ≤50% water with Tween 80 and ≥60% with Montanov 68.",
+  "Polarized Light Microscopy and Small-Angle X-Ray Scattering: All selected gels retained lamellar structure at 25 °C, 32 °C, and 37 °C.",
+  "Fig 2 and Polarized Light Microscopy: Montanov 68 gels contained anisotropic onion droplets within the lamellar continuous phase.",
+  "Table 2 leaves d1 blank for both 60% water vehicles and their loaded counterparts. Reported d2–d4 column labels are preserved.",
+  "Table 2 reports unloaded (L/M)Fo80 d1 as 42.0 ± 3.0 nm. Small-Angle X-Ray Scattering text groups it with 39 ± 2 nm systems.",
+  "Rheological Analysis: All gels were shear-thinning. At 25 °C, G′ exceeded G″ and complex viscosity decreased with increasing frequency.",
+  "In vitro Permeation Testing: Reported mg/cm2 values appear inconsistent with approximately 400 mg sample, 0.64 mg/g loading, and 0.785 cm2 diffusion area.",
+  "In vitro Permeation Testing: Franz cells used 8 mL phosphate buffer, pH 7.4, containing 40% (v/v) ethanol at 32 ± 1 °C and 400 rpm.",
+  "In vitro Permeation Testing: Each 800 μL aliquot was replaced with an equal volume of fresh preheated receptor medium.",
+  "Materials and In vitro Permeation Testing: Beloderm® contained 0.64 mg/g BD and yielded 4.6 mg/cm2 cumulative permeation at 24 hours.",
+  "Fig 6 and Table 6 describe chemical degradation. Fig 7 measures synthetic-membrane permeation. No cumulative percentage release experiment was reported."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

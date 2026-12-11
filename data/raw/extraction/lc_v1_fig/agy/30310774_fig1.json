@@ -1,0 +1,142 @@
+{
+ "task_id": "30310774_fig1",
+ "image_size": [
+  778,
+  586
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    124,
+    80,
+    667,
+    540
+   ],
+   "x_axis": null,
+   "y_axis": null,
+   "series": null,
+   "ternary": {
+    "components": [
+     "Water",
+     "GMS",
+     "Stabilizer(pluronic F127,coloidal silica)"
+    ],
+    "calib": [
+     {
+      "px": [
+       124,
+       540
+      ],
+      "comp": {
+       "Water": 100,
+       "GMS": 0,
+       "Stabilizer(pluronic F127,coloidal silica)": 0
+      }
+     },
+     {
+      "px": [
+       667,
+       540
+      ],
+      "comp": {
+       "Water": 0,
+       "GMS": 100,
+       "Stabilizer(pluronic F127,coloidal silica)": 0
+      }
+     },
+     {
+      "px": [
+       395,
+       80
+      ],
+      "comp": {
+       "Water": 0,
+       "GMS": 0,
+       "Stabilizer(pluronic F127,coloidal silica)": 100
+      }
+     }
+    ]
+   },
+   "regions": [
+    {
+     "raw": null,
+     "phase": "LC_unspecified",
+     "polygon_px": [
+      [
+       130,
+       538
+      ],
+      [
+       156,
+       530
+      ],
+      [
+       192,
+       517
+      ],
+      [
+       227,
+       503
+      ],
+      [
+       257,
+       498
+      ],
+      [
+       286,
+       494
+      ],
+      [
+       305,
+       508
+      ],
+      [
+       297,
+       521
+      ],
+      [
+       262,
+       525
+      ],
+      [
+       234,
+       527
+      ],
+      [
+       204,
+       533
+      ],
+      [
+       175,
+       535
+      ]
+     ],
+     "note": "Region boundary is drawn as 12 filled black circle markers connected sequentially by straight solid black line segments; no closing segment is drawn between [175, 535] and [130, 538] near the bottom axis. No text label or legend is printed in the plot; phase is identified as liquid crystal (LC_unspecified) from the caption."
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "Single-panel ternary phase diagram with printed axis titles '% Water' (left axis, 0 at top to 100 at bottom-left [124, 540]), '% GMS' (bottom axis, 0 at bottom-left to 100 at bottom-right [667, 540]), and '% Stabilizer(pluronic F127,coloidal silica)' (right axis, 0 at bottom-right to 100 at top [395, 80]). The plotted LC boundary spans approximately 63.2–98.6% Water, 0.8–29.8% GMS, and 0.5–10.0% Stabilizer (whereas the text-extraction summary mentions 1–2 w/w% lipid)."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "ABR-7-126-g003.jpg",
+  "size": [
+   778,
+   586
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

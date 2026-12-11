@@ -1,0 +1,1050 @@
+{
+ "pmid": "42860573",
+ "pmcid": "PMC13655260",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "mixed",
+  "reason": "A preformed cubic lipid gel delivers infliximab rectally and serves as the core of printed tablets and enteric capsules."
+ },
+ "system": "Monolinolein (MLO) and sucrose stearate (SE) hydrated with PBS or infliximab solution. Printed tablets also contain an S80/vitamin E mesophase shell.",
+ "route": {
+  "intended": "rectal or oral, targeting the colon",
+  "in_vivo": "rectal administration or oral gavage in rats, with subcutaneous IFX as systemic reference"
+ },
+ "drugs": [
+  {
+   "name": "infliximab (IFX)",
+   "salt_form": null,
+   "loading_raw": "InflixiGel: 30 mg/mL hydration solution, 1.5 mg IFX per 100 mg of gel",
+   "src": "Results, Formulation Development and Physicochemical Characterization"
+  },
+  {
+   "name": "infliximab (IFX)",
+   "salt_form": null,
+   "loading_raw": "Human-sized oral formulations: 100 mg/mL hydration solution, 7 mg of IFX per tablet/capsule",
+   "src": "Results, Formulation Development and Physicochemical Characterization"
+  }
+ ],
+ "comp_unit": "% w/w of MLO/SE lipid mixture before hydration; for finished oral forms, comp describes the gel core only",
+ "formulations": [
+  {
+   "label": "MLO100SE0",
+   "comp": {
+    "MLO": 100,
+    "SE": 0
+   },
+   "extra": {
+    "MLO": "60% w/w of gel",
+    "PBS": "40% w/w of gel"
+   },
+   "drug_loaded": false,
+   "note": "Poor printability. Successful extrusion in only three of 36 runs.",
+   "src": "Methods, Preparation of LMPs; Results, Formulation Development and Physicochemical Characterization; Fig 1E,K"
+  },
+  {
+   "label": "MLO100SE0_IFX",
+   "comp": {
+    "MLO": 100,
+    "SE": 0
+   },
+   "extra": {
+    "MLO": "60% w/w of gel",
+    "IFX solution": "40% w/w of gel"
+   },
+   "drug_loaded": true,
+   "note": "SE-free release comparator. Hydrating IFX concentration was not specified for this comparator.",
+   "src": "Methods, Preparation of LMPs; Results, IFX Is Efficiently Encapsulated and Released; Fig 2F"
+  },
+  {
+   "label": "MLO70SE30",
+   "comp": {
+    "MLO": 70,
+    "SE": 30
+   },
+   "extra": {
+    "MLO/SE lipid mixture": "50% w/w of gel",
+    "PBS": "50% w/w of gel"
+   },
+   "drug_loaded": false,
+   "note": "Selected printable gel. Maximum printability score 5.",
+   "src": "Methods, Preparation of LMPs; Results, Formulation Development and Physicochemical Characterization; Fig 1F,G,K"
+  },
+  {
+   "label": "MLO65SE35",
+   "comp": {
+    "MLO": 65,
+    "SE": 35
+   },
+   "extra": {
+    "MLO/SE lipid mixture": "50% w/w of gel",
+    "PBS": "50% w/w of gel"
+   },
+   "drug_loaded": false,
+   "note": "Maximum printability score 5. MLO70SE30 required fewer factors to optimize.",
+   "src": "Methods, Preparation of LMPs; Results, Formulation Development and Physicochemical Characterization; Fig 1G"
+  },
+  {
+   "label": "SE40",
+   "comp": {
+    "SE": 40
+   },
+   "extra": {
+    "MLO/SE lipid mixture": "50% w/w of gel",
+    "PBS": "50% w/w of gel"
+   },
+   "drug_loaded": false,
+   "note": "Upper endpoint of the reported printing screen. Individual MLO amount was not transcribed.",
+   "src": "Fig 1G caption; Methods, Preparation of LMPs"
+  },
+  {
+   "label": "InflixiGel",
+   "comp": {
+    "MLO": 70,
+    "SE": 30
+   },
+   "extra": {
+    "MLO/SE lipid mixture": "50% w/w of gel",
+    "IFX solution": "50% w/w of gel, 30 mg/mL",
+    "IFX loading": "1.5 mg IFX per 100 mg of gel"
+   },
+   "drug_loaded": true,
+   "note": "Rectal gel. Also characterized by SAXS before administration.",
+   "src": "Methods, Preparation of LMPs; Results, Formulation Development and Physicochemical Characterization; Fig 1L"
+  },
+  {
+   "label": "MLO70SE30_IFX100",
+   "comp": {
+    "MLO": 70,
+    "SE": 30
+   },
+   "extra": {
+    "MLO/SE lipid mixture": "50% w/w of gel",
+    "IFX solution": "50% w/w of gel, 100 mg/mL"
+   },
+   "drug_loaded": true,
+   "note": "Characterized gel used in human-sized oral dosage forms.",
+   "src": "Methods, Preparation of LMPs; Results, Formulation Development and Physicochemical Characterization; Fig 1L"
+  },
+  {
+   "label": "S80/VitE_LMP",
+   "comp": {},
+   "extra": {
+    "S80 and vitamin E": "80% lipid content",
+    "water": "20% water"
+   },
+   "drug_loaded": false,
+   "note": "Gastro-resistant shell. Individual S80 and vitamin E amounts were not supplied.",
+   "src": "Results, Formulation Development and Physicochemical Characterization; Discussion; Fig 1A"
+  },
+  {
+   "label": "InflixiPrint",
+   "comp": {
+    "MLO": 70,
+    "SE": 30
+   },
+   "extra": {
+    "MLO/SE lipid mixture": "50% w/w of core",
+    "IFX solution": "50% w/w of core, 100 mg/mL",
+    "IFX loading": "7 mg per tablet",
+    "shell": "S80/VitE_LMP, 1 mm"
+   },
+   "drug_loaded": true,
+   "note": "Human-sized, semisolid-extruded core-shell tablet.",
+   "src": "Results, Formulation Development and Physicochemical Characterization; Methods, Preparation of LMPs; Discussion; Fig S6"
+  },
+  {
+   "label": "InflixiCaps",
+   "comp": {
+    "MLO": 70,
+    "SE": 30
+   },
+   "extra": {
+    "MLO/SE lipid mixture": "50% w/w of fill",
+    "IFX solution": "50% w/w of fill, 100 mg/mL",
+    "IFX loading": "7 mg per capsule",
+    "capsule": "size 4 gelatine",
+    "coating": "Eudragit FS30D, five cycles"
+   },
+   "drug_loaded": true,
+   "note": "Human-sized enteric capsule.",
+   "src": "Results, Formulation Development and Physicochemical Characterization; Methods, Preparation of LMPs and Production of Capsules"
+  },
+  {
+   "label": "InflixiPrint_rat",
+   "comp": {
+    "MLO": 70,
+    "SE": 30
+   },
+   "extra": {
+    "MLO/SE lipid mixture": "50% w/w of core",
+    "IFX solution": "50% w/w of core",
+    "shell": "S80/VitE_LMP, 0.2 mm"
+   },
+   "drug_loaded": true,
+   "note": "Miniaturized to rat capsule dimensions. Designed for 2 mg/kg. Excluded from in vivo efficacy testing because of adhesion during gavage.",
+   "src": "Results, IFX Is Efficiently Encapsulated and Released and Gastrointestinal Transit; Methods, Preparation of LMPs; Discussion; Fig S6"
+  },
+  {
+   "label": "InflixiCaps_rat",
+   "comp": {
+    "MLO": 70,
+    "SE": 30
+   },
+   "extra": {
+    "MLO/SE lipid mixture": "50% w/w of fill",
+    "IFX solution": "50% w/w of fill",
+    "capsule": "size 9 gelatine",
+    "coating": "Eudragit FS30D, five cycles"
+   },
+   "drug_loaded": true,
+   "note": "Contains the same gel used for the rat-sized printed core. Designed for 2 mg/kg.",
+   "src": "Results, IFX Is Efficiently Encapsulated and Released; Methods, Preparation of LMPs and Production of Capsules; Fig 2L,N"
+  },
+  {
+   "label": "InflixiCaps_rat_BaSO4",
+   "comp": {
+    "MLO": 70,
+    "SE": 30
+   },
+   "extra": {
+    "barium sulfate": "3 mg/capsule",
+    "capsule": "size 9 gelatine",
+    "coating": "Eudragit FS30D"
+   },
+   "drug_loaded": false,
+   "note": "CT transit variant. Barium sulfate was specified as payload; IFX co-loading was not reported.",
+   "src": "Methods, Production of Capsules and Progression of InflixiCaps and PowderCaps Through the GI Tract After Oral Gavage"
+  },
+  {
+   "label": "InflixiGel_DiD",
+   "comp": {
+    "MLO": 70,
+    "SE": 30
+   },
+   "extra": {
+    "DiD dye": "0.02 mg/100 mg of formulation",
+    "IFX loading": "1.5 mg IFX per 100 mg of gel"
+   },
+   "drug_loaded": true,
+   "note": "Fluorescently labelled InflixiGel for colonic adhesion measurements.",
+   "src": "Methods, Colonic Adhesion of InflixiGel After Rectal Administration; Results, Gastrointestinal Transit and Colonic Retention"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MLO100SE0",
+   "state": "gel hydrated with 40% w/w PBS",
+   "temp_raw": "37°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results, Formulation Development and Physicochemical Characterization; Fig 1K; Methods, SAXS"
+  },
+  {
+   "label": "MLO70SE30",
+   "state": "gel hydrated with 50% w/w PBS",
+   "temp_raw": "37°C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results, Formulation Development and Physicochemical Characterization; Fig 1K; Methods, SAXS"
+  },
+  {
+   "label": "InflixiGel",
+   "state": "gel hydrated with 50% w/w of 30 mg/mL IFX solution",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "Pn3m+Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results, Formulation Development and Physicochemical Characterization; Fig 1L; Methods, SAXS"
+  },
+  {
+   "label": "MLO70SE30_IFX100",
+   "state": "gel hydrated with 50% w/w of 100 mg/mL IFX solution; lattice parameter decreased versus 30 mg/mL",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results, Formulation Development and Physicochemical Characterization; Fig 1L, second spectrum; Methods, SAXS"
+  },
+  {
+   "label": "S80/VitE_LMP",
+   "state": "shell mesophase containing 20% water; coexisting hexagonal phase of unspecified orientation",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Previously characterized shell, cited reference 34",
+   "src": "Discussion, gastro-resistant S80/VitE_LMP shell"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "MLO100SE0",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 5.6,
+   "sd": null,
+   "unit": "fold",
+   "cond": "Viscosity at rest relative to MLO70SE30; viscosity–shear rate curves at 25°C.",
+   "src": "Results, Formulation Development and Physicochemical Characterization; Fig 1H; Methods, Rheology"
+  },
+  {
+   "label": "MLO100SE0",
+   "sample": "gel",
+   "test": "other",
+   "value": 3.9,
+   "sd": null,
+   "unit": "fold",
+   "cond": "Flow point relative to MLO70SE30; amplitude sweep at 10 Hz, strain between 0.01% and 100%.",
+   "src": "Results, Formulation Development and Physicochemical Characterization; Fig 1I; Methods, Rheology"
+  },
+  {
+   "label": "MLO100SE0",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 5.9,
+   "sd": null,
+   "unit": "fold",
+   "cond": "G′ in the linear viscoelastic region relative to MLO70SE30; amplitude sweep at 10 Hz.",
+   "src": "Results, Formulation Development and Physicochemical Characterization; Fig 1J; Methods, Rheology"
+  },
+  {
+   "label": "MLO100SE0",
+   "sample": "gel",
+   "test": "other",
+   "value": 4.4,
+   "sd": null,
+   "unit": "fold",
+   "cond": "Flow point relative to the average of the other screened formulations; amplitude sweep at 10 Hz.",
+   "src": "Results, Formulation Development and Physicochemical Characterization; Fig 1G; Methods, Rheology"
+  }
+ ],
+ "release": [
+  {
+   "test": "Human printlet, acid then PBS",
+   "labels": [
+    "InflixiPrint"
+   ],
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "one printlet, 7 mg IFX",
+   "medium": "HCl 0.1 m followed by PBS",
+   "medium_ph": null,
+   "volume_ml": 800,
+   "temp_c": 37,
+   "agitation": "150 rpm",
+   "replacement": null,
+   "duration_raw": "2 h in HCl followed by 6 h in PBS",
+   "sampling_raw": "end of each phase",
+   "figure": "Fig 2B",
+   "points": [],
+   "kinetics": [],
+   "src": "Methods, Dissolution Studies of the Oral Dosage Forms; Results, IFX Is Efficiently Encapsulated and Released"
+  },
+  {
+   "test": "Human printlet, acid then FaSSIF",
+   "labels": [
+    "InflixiPrint"
+   ],
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "one printlet, 7 mg IFX",
+   "medium": "HCl 0.1 m followed by FaSSIF",
+   "medium_ph": null,
+   "volume_ml": 800,
+   "temp_c": 37,
+   "agitation": "150 rpm",
+   "replacement": null,
+   "duration_raw": "2 h in HCl followed by 6 h in FaSSIF",
+   "sampling_raw": "end of each phase",
+   "figure": "Fig 2B",
+   "points": [
+    {
+     "label": "InflixiPrint",
+     "t_raw": 6,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 29,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, IFX Is Efficiently Encapsulated and Released; Fig 2B, FaSSIF phase"
+    }
+   ],
+   "kinetics": [],
+   "src": "Methods, Dissolution Studies of the Oral Dosage Forms; Fig 2B"
+  },
+  {
+   "test": "Human printlet, acid then FeSSIF",
+   "labels": [
+    "InflixiPrint"
+   ],
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "one printlet, 7 mg IFX",
+   "medium": "HCl 0.1 m followed by FeSSIF",
+   "medium_ph": null,
+   "volume_ml": 800,
+   "temp_c": 37,
+   "agitation": "150 rpm",
+   "replacement": null,
+   "duration_raw": "2 h in HCl followed by 6 h in FeSSIF",
+   "sampling_raw": "end of each phase",
+   "figure": "Fig 2B",
+   "points": [
+    {
+     "label": "InflixiPrint",
+     "t_raw": 6,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 67,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, IFX Is Efficiently Encapsulated and Released; Fig 2B, FeSSIF phase"
+    }
+   ],
+   "kinetics": [],
+   "src": "Methods, Dissolution Studies of the Oral Dosage Forms; Fig 2B"
+  },
+  {
+   "test": "Human printlet and capsule, sequential gastrointestinal dissolution",
+   "labels": [
+    "InflixiPrint",
+    "InflixiCaps"
+   ],
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "one printlet or capsule, 7 mg IFX",
+   "medium": "HCl 0.1 m, then FaSSIF, then FaSSCoF",
+   "medium_ph": null,
+   "volume_ml": 800,
+   "temp_c": 37,
+   "agitation": "150 rpm",
+   "replacement": null,
+   "duration_raw": "HCl (2 h), FaSSIF (6 h), and FaSSCoF (1 h)",
+   "sampling_raw": "FaSSIF endpoint after 6 h; FaSSCoF endpoint after 1 h in that medium",
+   "figure": "Fig 2D",
+   "points": [
+    {
+     "label": "InflixiPrint",
+     "t_raw": 6,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 9.5,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, IFX Is Efficiently Encapsulated and Released; Fig 2D, FaSSIF phase"
+    },
+    {
+     "label": "InflixiCaps",
+     "t_raw": 6,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 16,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, IFX Is Efficiently Encapsulated and Released; Fig 2D, FaSSIF phase"
+    }
+   ],
+   "kinetics": [],
+   "src": "Methods, Dissolution Studies of the Oral Dosage Forms; Results, IFX Is Efficiently Encapsulated and Released; Fig 2D"
+  },
+  {
+   "test": "Rectal gel in PBS",
+   "labels": [
+    "InflixiGel"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "100 mg gel, 1.5 mg IFX; metallic basket in Falcon tube",
+   "medium": "PBS",
+   "medium_ph": null,
+   "volume_ml": 5,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "fresh 5 mL of buffer",
+   "duration_raw": "8 h",
+   "sampling_raw": "1, 2, 4, and 6 h; 8 h endpoint",
+   "figure": "Fig 2E",
+   "points": [],
+   "kinetics": [],
+   "src": "Methods, Release Experiments of the Rectal Dosage Form; Results, IFX Is Efficiently Encapsulated and Released"
+  },
+  {
+   "test": "Rectal gel in FaSSCoF",
+   "labels": [
+    "InflixiGel"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "100 mg gel, 1.5 mg IFX; metallic basket in Falcon tube",
+   "medium": "FaSSCoF",
+   "medium_ph": null,
+   "volume_ml": 5,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "fresh 5 mL of buffer",
+   "duration_raw": "8 h",
+   "sampling_raw": "1, 2, 4, and 6 h; 8 h endpoint",
+   "figure": "Fig 2E",
+   "points": [
+    {
+     "label": "InflixiGel",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 2,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, IFX Is Efficiently Encapsulated and Released; Fig 2E, FaSSCoF"
+    }
+   ],
+   "kinetics": [],
+   "src": "Methods, Release Experiments of the Rectal Dosage Form; Fig 2E"
+  },
+  {
+   "test": "Rectal gel in FeSSCoF",
+   "labels": [
+    "InflixiGel"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "100 mg gel, 1.5 mg IFX; metallic basket in Falcon tube",
+   "medium": "FeSSCoF",
+   "medium_ph": null,
+   "volume_ml": 5,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "fresh 5 mL of buffer",
+   "duration_raw": "8 h",
+   "sampling_raw": "1, 2, 4, and 6 h; 8 h endpoint",
+   "figure": "Fig 2E",
+   "points": [
+    {
+     "label": "InflixiGel",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 13,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, IFX Is Efficiently Encapsulated and Released; Fig 2E, FeSSCoF"
+    }
+   ],
+   "kinetics": [],
+   "src": "Methods, Release Experiments of the Rectal Dosage Form; Fig 2E"
+  },
+  {
+   "test": "Rectal gel in PBS with lipase",
+   "labels": [
+    "InflixiGel"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "100 mg gel, 1.5 mg IFX; metallic basket in Falcon tube",
+   "medium": "PBS with lipase (5000 U/mL)",
+   "medium_ph": null,
+   "volume_ml": 5,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "fresh 5 mL of buffer",
+   "duration_raw": "8 h",
+   "sampling_raw": "1, 2, 4, and 6 h; 8 h endpoint",
+   "figure": "Fig 2E",
+   "points": [
+    {
+     "label": "InflixiGel",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 22,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, IFX Is Efficiently Encapsulated and Released; Fig 2E, PBS with lipase"
+    }
+   ],
+   "kinetics": [],
+   "src": "Methods, Release Experiments of the Rectal Dosage Form; Fig 2E"
+  },
+  {
+   "test": "Rectal gel in FaSSCoF with lipase",
+   "labels": [
+    "InflixiGel"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "100 mg gel, 1.5 mg IFX; metallic basket in Falcon tube",
+   "medium": "FaSSCoF with lipase (5000 U/mL)",
+   "medium_ph": null,
+   "volume_ml": 5,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "fresh 5 mL of buffer",
+   "duration_raw": "8 h",
+   "sampling_raw": "1, 2, 4, and 6 h; 8 h endpoint",
+   "figure": "Fig 2E",
+   "points": [
+    {
+     "label": "InflixiGel",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 94,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, IFX Is Efficiently Encapsulated and Released; Fig 2E, FaSSCoF with lipase"
+    }
+   ],
+   "kinetics": [],
+   "src": "Methods, Release Experiments of the Rectal Dosage Form; Fig 2E"
+  },
+  {
+   "test": "Rectal gel in FeSSCoF with lipase",
+   "labels": [
+    "InflixiGel"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "100 mg gel, 1.5 mg IFX; metallic basket in Falcon tube",
+   "medium": "FeSSCoF with lipase (5000 U/mL)",
+   "medium_ph": null,
+   "volume_ml": 5,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "fresh 5 mL of buffer",
+   "duration_raw": "8 h",
+   "sampling_raw": "1, 2, 4, and 6 h; 8 h endpoint",
+   "figure": "Fig 2E",
+   "points": [],
+   "kinetics": [],
+   "src": "Results, IFX Is Efficiently Encapsulated and Released; Fig 2E; Methods, Release Experiments of the Rectal Dosage Form"
+  },
+  {
+   "test": "Effect of SE on rectal gel release",
+   "labels": [
+    "InflixiGel",
+    "MLO100SE0_IFX"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "IFX-loaded gels; metallic basket in Falcon tube",
+   "medium": "FaSSCoF with lipase (5000 U/mL)",
+   "medium_ph": null,
+   "volume_ml": 5,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "fresh 5 mL of buffer",
+   "duration_raw": "8 h",
+   "sampling_raw": "8 h comparison",
+   "figure": "Fig 2F",
+   "points": [
+    {
+     "label": "InflixiGel",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, IFX Is Efficiently Encapsulated and Released; Fig 2F, nearly 100%"
+    },
+    {
+     "label": "MLO100SE0_IFX",
+     "t_raw": 8,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 14,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, IFX Is Efficiently Encapsulated and Released; Fig 2F, SE-free gel"
+    }
+   ],
+   "kinetics": [],
+   "src": "Fig 2F caption; Methods, Release Experiments of the Rectal Dosage Form"
+  },
+  {
+   "test": "Fresh versus stored rectal gel",
+   "labels": [
+    "InflixiGel"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "Fresh gel and gel stored at 4°C for four weeks",
+   "medium": "FaSSCoF with lipase (5000 U/mL)",
+   "medium_ph": null,
+   "volume_ml": 5,
+   "temp_c": 37,
+   "agitation": "100 rpm",
+   "replacement": "fresh 5 mL of buffer",
+   "duration_raw": "8 h",
+   "sampling_raw": "8 h comparison",
+   "figure": "Fig 2G",
+   "points": [],
+   "kinetics": [],
+   "src": "Fig 2G caption; Results, IFX Is Efficiently Encapsulated and Released; Methods, Release Experiments of the Rectal Dosage Form"
+  },
+  {
+   "test": "Rat-sized oral mesophase formulations, sequential gastrointestinal dissolution",
+   "labels": [
+    "InflixiPrint_rat",
+    "InflixiCaps_rat"
+   ],
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "rat-sized printlet or enteric gel-filled capsule",
+   "medium": "HCl, then FaSSIF, then FaSSCoF",
+   "medium_ph": null,
+   "volume_ml": 800,
+   "temp_c": 37,
+   "agitation": "150 rpm",
+   "replacement": null,
+   "duration_raw": "HCl (2 h), FaSSIF (6 h), and FaSSCoF (1 h)",
+   "sampling_raw": null,
+   "figure": "Fig 2N",
+   "points": [],
+   "kinetics": [],
+   "src": "Results, IFX Is Efficiently Encapsulated and Released; Fig 2N; Methods, Dissolution Studies of the Oral Dosage Forms"
+  },
+  {
+   "test": "Rat-sized oral powder control, sequential gastrointestinal dissolution",
+   "labels": [
+    "PowderCaps"
+   ],
+   "is_control": true,
+   "apparatus": "USP_basket",
+   "mwco_kda": null,
+   "sample": "enteric capsule containing mannitol and IFX solution (10 µL, 80 mg/mL); volume adjusted to rat weight",
+   "medium": "HCl, then FaSSIF, then FaSSCoF",
+   "medium_ph": null,
+   "volume_ml": 800,
+   "temp_c": 37,
+   "agitation": "150 rpm",
+   "replacement": null,
+   "duration_raw": "HCl (2 h), FaSSIF (6 h), and FaSSCoF (1 h)",
+   "sampling_raw": null,
+   "figure": "Fig 2N",
+   "points": [
+    {
+     "label": "PowderCaps",
+     "is_control": true,
+     "t_raw": 3,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 30,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results, IFX Is Efficiently Encapsulated and Released; Fig 2N, within 3 h in FaSSIF"
+    }
+   ],
+   "kinetics": [],
+   "src": "Fig 2N; Methods, Production of Capsules and Dissolution Studies of the Oral Dosage Forms"
+  }
+ ],
+ "permeation": [
+  {
+   "label": "InflixiCaps_rat",
+   "membrane": "5 cm excised colon from DSS-treated rats, both ends sealed",
+   "metric": "Ex vivo colonic tissue IFX retention after 6 h",
+   "value": "Lower than PowderCaps",
+   "sd": null,
+   "unit": null,
+   "src": "Results, IFX Systemic Absorption and Colonic Retention; Methods, Ex Vivo Experiments; Fig 4M,N"
+  },
+  {
+   "label": "InflixiGel",
+   "membrane": "5 cm excised colon from DSS-treated rats, both ends sealed",
+   "metric": "Ex vivo colonic tissue IFX retention after 6 h",
+   "value": "Lower than enema",
+   "sd": null,
+   "unit": null,
+   "src": "Results, IFX Systemic Absorption and Colonic Retention; Methods, Ex Vivo Experiments; Fig 4M,N"
+  }
+ ],
+ "invivo": [
+  {
+   "label": "InflixiCaps_rat_BaSO4",
+   "is_control": false,
+   "species": "healthy Sprague–Dawley rat",
+   "route": "oral gavage",
+   "dose_raw": "3 mg/capsule barium sulfate",
+   "sampling_raw": "t = 0, 4 and 6 h",
+   "metrics": [
+    {
+     "name": "Cecal localization by CT",
+     "value": 4,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "Colonic localization by CT",
+     "value": 6,
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Gastric immediately after administration; n = 3/group.",
+   "src": "Results, Gastrointestinal Transit of InflixiCaps and PowderCaps; Fig 3A,B; Methods, Progression of InflixiCaps and PowderCaps"
+  },
+  {
+   "label": "PowderCaps_BaSO4",
+   "is_control": true,
+   "species": "healthy Sprague–Dawley rat",
+   "route": "oral gavage",
+   "dose_raw": "3 mg/capsule barium sulfate in mannitol",
+   "sampling_raw": "t = 0, 4 and 6 h",
+   "metrics": [],
+   "note": "Remained in the stomach at all three time points; n = 3/group.",
+   "src": "Results, Gastrointestinal Transit of InflixiCaps and PowderCaps; Fig 3A,B; Methods, Progression of InflixiCaps and PowderCaps"
+  },
+  {
+   "label": "InflixiGel_DiD",
+   "is_control": false,
+   "species": "healthy Sprague–Dawley rat",
+   "route": "rectal",
+   "dose_raw": "150 mg of formulation, 0.02 mg DiD/100 mg of formulation",
+   "sampling_raw": "8 and 24 h",
+   "metrics": [
+    {
+     "name": "Decrease in colonic fluorescence at 24 h versus 8 h",
+     "value": "approximately twofold",
+     "sd": null,
+     "unit": "fold"
+    }
+   ],
+   "note": "Colonic fluorescence exceeded enema at 8 h and was comparable at 24 h.",
+   "src": "Results, Gastrointestinal Transit and Colonic Retention; Fig 3D,E; Methods, Colonic Adhesion of InflixiGel After Rectal Administration"
+  },
+  {
+   "label": "enema_DiD",
+   "is_control": true,
+   "species": "healthy Sprague–Dawley rat",
+   "route": "rectal",
+   "dose_raw": "150 mg of formulation, 0.02 mg DiD/100 mg of formulation",
+   "sampling_raw": "8 and 24 h",
+   "metrics": [],
+   "note": "Buffered aqueous IFX solution at the same drug concentration as InflixiGel.",
+   "src": "Results, Gastrointestinal Transit and Colonic Retention; Fig 3D,E; Methods, Colonic Adhesion of InflixiGel After Rectal Administration"
+  },
+  {
+   "label": "subcutaneous IFX",
+   "is_control": true,
+   "species": "DSS-treated Sprague–Dawley rat",
+   "route": "subcutaneous",
+   "dose_raw": "2 mg/kg",
+   "sampling_raw": "Serum: 0.5 h, 4 h, 8 h, 24 h, 2, 4, 7, 15 and 22 days; tissue: 7, 14 and 22 days",
+   "metrics": [
+    {
+     "name": "Serum Cmax",
+     "value": 23,
+     "sd": null,
+     "unit": "µg/mL"
+    },
+    {
+     "name": "Serum Tmax",
+     "value": 4,
+     "sd": null,
+     "unit": "days"
+    },
+    {
+     "name": "AUC over 22 days",
+     "value": 230,
+     "sd": null,
+     "unit": "µg/mL × days"
+    },
+    {
+     "name": "Colonic IFX on day 7",
+     "value": 0.16,
+     "sd": null,
+     "unit": "µg/g tissue"
+    },
+    {
+     "name": "Increase in colonic IFX by day 7",
+     "value": 3.8,
+     "sd": null,
+     "unit": "fold"
+    }
+   ],
+   "note": "Colonic IFX levels remained stable after day 7.",
+   "src": "Results, IFX Systemic Absorption and Colonic Retention; Fig 4A–D; Methods, Blood and Tissue Pharmacokinetics"
+  },
+  {
+   "label": "InflixiCaps_rat",
+   "is_control": false,
+   "species": "healthy and DSS-treated Sprague–Dawley rats",
+   "route": "oral gavage",
+   "dose_raw": "2 mg/kg",
+   "sampling_raw": "Serum: 0.5 h to 22 days in DSS rats; tissue: 24 h in DSS rats, 24 and 48 h in healthy rats",
+   "metrics": [
+    {
+     "name": "Serum IFX at all measured times in DSS rats",
+     "value": "<0.1",
+     "sd": null,
+     "unit": "µg/mL"
+    }
+   ],
+   "note": "At 24 h, colonic IFX was slightly higher in healthy rats; difference was nonsignificant.",
+   "src": "Results, IFX Systemic Absorption and Colonic Retention; Fig 4E,G,I; Methods, Blood and Tissue Pharmacokinetics"
+  },
+  {
+   "label": "PowderCaps",
+   "is_control": true,
+   "species": "healthy and DSS-treated Sprague–Dawley rats",
+   "route": "oral gavage",
+   "dose_raw": "2 mg/kg",
+   "sampling_raw": "Serum: 0.5 h to 22 days in DSS rats; tissue: 24 h in DSS rats, 24 and 48 h in healthy rats",
+   "metrics": [
+    {
+     "name": "Serum IFX at all measured times in DSS rats",
+     "value": "<0.1",
+     "sd": null,
+     "unit": "µg/mL"
+    }
+   ],
+   "note": "At 24 h, colonic IFX was slightly higher in healthy rats; difference was nonsignificant.",
+   "src": "Results, IFX Systemic Absorption and Colonic Retention; Fig 4E,G,I; Methods, Blood and Tissue Pharmacokinetics"
+  },
+  {
+   "label": "InflixiGel",
+   "is_control": false,
+   "species": "healthy and DSS-treated Sprague–Dawley rats",
+   "route": "rectal",
+   "dose_raw": "5 mg/kg",
+   "sampling_raw": "Serum: 0.5 h to 22 days in DSS rats; tissue and stools: 12 and 24 h",
+   "metrics": [
+    {
+     "name": "Serum IFX at all measured times in DSS rats",
+     "value": "<0.1",
+     "sd": null,
+     "unit": "µg/mL"
+    }
+   ],
+   "note": "At 24 h, healthy rats retained more IFX in colon contents with InflixiGel than with enema.",
+   "src": "Results, IFX Systemic Absorption and Colonic Retention; Fig 4F,H,J–L; Methods, Blood and Tissue Pharmacokinetics"
+  },
+  {
+   "label": "enema",
+   "is_control": true,
+   "species": "healthy and DSS-treated Sprague–Dawley rats",
+   "route": "rectal",
+   "dose_raw": "5 mg/kg",
+   "sampling_raw": "Serum: 0.5 h to 22 days in DSS rats; tissue and stools: 12 and 24 h",
+   "metrics": [
+    {
+     "name": "Serum IFX at all measured times in DSS rats",
+     "value": "<0.1",
+     "sd": null,
+     "unit": "µg/mL"
+    }
+   ],
+   "note": "Excreted stool IFX was higher after enema than after InflixiGel in healthy rats.",
+   "src": "Results, IFX Systemic Absorption and Colonic Retention; Fig 4F,H,J–L; Methods, Blood and Tissue Pharmacokinetics"
+  },
+  {
+   "label": "InflixiGel",
+   "is_control": false,
+   "species": "Sprague–Dawley rats with 4% or 6% DSS colitis",
+   "route": "rectal",
+   "dose_raw": "5 mg IFX/kg daily for seven consecutive days",
+   "sampling_raw": "Daily DAI; day seven fecal lactoferrin; day eight necropsy",
+   "metrics": [],
+   "note": "DAI fell from day five in both models. Severe colitis showed reduced tissue TNF-α and preserved male colon length.",
+   "src": "Results, Prophylactic Efficacy of InflixiCaps and InflixiGel; Fig 5; Methods, Therapeutic Efficacy Evaluation Following a Prophylactic Approach"
+  },
+  {
+   "label": "InflixiCaps_rat",
+   "is_control": false,
+   "species": "Sprague–Dawley rats with 4% or 6% DSS colitis",
+   "route": "oral",
+   "dose_raw": "2 mg IFX/kg daily for seven consecutive days",
+   "sampling_raw": "Daily DAI; day seven fecal lactoferrin; day eight necropsy",
+   "metrics": [],
+   "note": "DAI improved from day five in moderate colitis only. Severe colitis showed lower tissue TNF-α, preserved male colon length and improved epithelial lining.",
+   "src": "Results, Prophylactic Efficacy of InflixiCaps and InflixiGel; Fig 5; Methods, Therapeutic Efficacy Evaluation Following a Prophylactic Approach"
+  },
+  {
+   "label": "subcutaneous IFX",
+   "is_control": true,
+   "species": "Sprague–Dawley rats with DSS colitis",
+   "route": "subcutaneous",
+   "dose_raw": "single administration, 2 mg IFX/kg",
+   "sampling_raw": "Daily DAI; day eight necropsy",
+   "metrics": [],
+   "note": "In severe colitis, systemic reference did not reduce DAI, prevent colon shortening or restore epithelial integrity.",
+   "src": "Discussion; Figs S18,S19; Methods, Therapeutic Efficacy Evaluation Following a Prophylactic Approach"
+  },
+  {
+   "label": "PowderCaps",
+   "is_control": true,
+   "species": "Sprague–Dawley rats with DSS colitis",
+   "route": "oral",
+   "dose_raw": "2 mg IFX/kg daily for seven consecutive days",
+   "sampling_raw": "Daily DAI; day eight necropsy",
+   "metrics": [],
+   "note": "Non-LMP oral comparator included in the prophylactic protocol.",
+   "src": "Methods, Therapeutic Efficacy Evaluation Following a Prophylactic Approach"
+  },
+  {
+   "label": "enema",
+   "is_control": true,
+   "species": "Sprague–Dawley rats with DSS colitis",
+   "route": "rectal",
+   "dose_raw": "5 mg IFX/kg daily for seven consecutive days",
+   "sampling_raw": "Daily DAI; day eight necropsy",
+   "metrics": [],
+   "note": "The protocol allowed a second rectal dose if excretion occurred within 1 h, for both enema and InflixiGel.",
+   "src": "Methods, Therapeutic Efficacy Evaluation Following a Prophylactic Approach"
+  }
+ ],
+ "digitize": [
+  "Fig 2D: two human-sized IFX release curves across HCl (2 h), FaSSIF (6 h) and FaSSCoF (1 h). Check the cumulative percentage axis.",
+  "Fig 2E: InflixiGel release through 8 h. Six medium conditions described in Results, five explicitly listed in Methods. Verify plotted curve count.",
+  "Fig 2N: three rat-sized release curves, InflixiPrint, InflixiCaps and PowderCaps, across HCl (2 h), FaSSIF (6 h) and FaSSCoF (1 h).",
+  "Fig 2B,F,G: endpoint plots, including three human printlet media after 6 h and two gel comparisons after 8 h. Storage values require digitization.",
+  "Fig 1E,F: amplitude sweeps for two gels. Fig 1G–J: absolute flow points, resting viscosities and G′ values require digitization.",
+  "Fig 4B: one subcutaneous IFX serum concentration curve over 22 days. Fig 4N: four ex vivo tissue-retention groups after 6 h."
+ ],
+ "flags": [
+  "Article header: DOI, journal and publication year were not supplied.",
+  "Methods, Preparation of LMPs: Table S2 was referenced but not supplied. Additional screened compositions cannot be individually reconstructed.",
+  "Fig 1G: SE40 denotes the reported 40% SE screening endpoint. MLO content was not calculated by subtraction.",
+  "Fig S5, Results: SE percentages above 40% produced amorphous gels with unidentified crystalline domains. Individual compositions were not specified.",
+  "Fig 1L: the 100 mg/mL gel shrank. Its specific symmetry and numerical lattice parameter were not stated in the text.",
+  "Discussion: the shell contains lamellar and hexagonal phases. The hexagonal orientation was unspecified, so H2 was not assigned.",
+  "Fig S7: 180 mg/mL was reported for an IFX solution assessed by circular dichroism. Its assignment to a specific miniaturized formulation was unclear.",
+  "Fig 1G–J: rheology values are reported fold comparisons. The 25°C condition explicitly applies to viscosity measurements.",
+  "Fig 2B,D,N: oral release times are relative to entry into the indicated medium. No elapsed times across media were calculated.",
+  "Fig 2B,D: human printlet release after 6 h in FaSSIF was 29% and 9.5% in separate experiments.",
+  "Fig 2D: after the 1 h FaSSCoF stage, reported release was 29% for InflixiCaps and 14% for InflixiPrint. Cumulative versus stage-specific basis was unclear.",
+  "Fig 2N: rat InflixiCaps released approximately 30% within 1 h after FaSSCoF transfer. The text does not distinguish incremental from cumulative release.",
+  "Fig 2N: PowderCaps showed no further release in FaSSCoF. Discussion reports no detectable InflixiCaps release for up to 5 h in simulated gastrointestinal media.",
+  "Fig 2A,B,D,N: acidic incubation yielded no detectable IFX. Fig 2B reports no detectable IFX after 6 h in PBS. Neither establishes exact zero.",
+  "Fig 2E: InflixiGel release was undetectable over 8 h in PBS. No release or erosion was observed in lipase-enriched FeSSCoF.",
+  "Fig 2E: Results include lipase-enriched FeSSCoF, whereas Methods list FeSSCoF without specifying a lipase-enriched arm.",
+  "Fig 2E,F: 94% and nearly 100% describe InflixiGel release in lipase-enriched FaSSCoF in separate panel comparisons.",
+  "Fig 2G: fresh and four-week-stored gels released comparable amounts of biologically active IFX by ELISA. Numerical endpoints were not stated.",
+  "Methods, Dissolution and Release Experiments: 50 000 MWCO Amicon filters concentrated collected samples. They were not release membranes.",
+  "Fig 2N: basket settings and stage durations follow the oral dissolution method. Separate rat-sized apparatus settings were not provided.",
+  "Results, IFX Is Efficiently Encapsulated and Released: no release kinetics model was fitted.",
+  "Fig 3: barium sulfate tracked capsule transit and DiD tracked rectal formulation retention. Neither tracer directly measures released IFX.",
+  "Fig 4N: ex vivo tissue retention used sealed colons, one capsule or 200 mg InflixiGel, with lipase-enriched FaSSCoF. No transcolonic flux was reported."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

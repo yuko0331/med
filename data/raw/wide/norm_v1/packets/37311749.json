@@ -1,0 +1,213 @@
+{
+ "study_id": "37311749",
+ "drug": {
+  "name": "tofacitinib; tacrolimus",
+  "loading_raw": "5 mg/100 mg gel (5% w/w); 10% w/w also tested; 1 mg/100 mg gel (1% w/w); 10% w/w also tested",
+  "salt_form": "citrate"
+ },
+ "comp_unit": "% w/w of MLO–water vehicle",
+ "FORMULATIONS": [
+  {
+   "label": "MLO_W12",
+   "comp": {
+    "water": 12
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "MLO amount unreported. Remained lamellar at 38 °C."
+  },
+  {
+   "label": "MLO_W14",
+   "comp": {
+    "water": 14
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "MLO amount unreported. Lamellar and cubic phases coexisted at 38 °C."
+  },
+  {
+   "label": "TIF-Gel",
+   "comp": {
+    "MLO": 84,
+    "water": 16
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Selected vehicle and empty-gel control."
+  },
+  {
+   "label": "MLO_W18",
+   "comp": {
+    "water": 18
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "MLO amount unreported. Lamellar-to-cubic transition already occurred at 30 °C; cubic symmetry unspecified for this sample."
+  },
+  {
+   "label": "TIF-Gel-TOFA",
+   "comp": {
+    "MLO": 84,
+    "water": 16
+   },
+   "extra": {
+    "TOFA": "5 mg of TOFA in 100 mg of gel (5% w/w)"
+   },
+   "drug_loaded": true,
+   "note": "100% encapsulation efficacy."
+  },
+  {
+   "label": "TIF-Gel-TAC",
+   "comp": {
+    "MLO": 84,
+    "water": 16
+   },
+   "extra": {
+    "TAC": "1 mg of TAC in 100 mg of gel (1% w/w)"
+   },
+   "drug_loaded": true,
+   "note": "100% encapsulation efficacy."
+  },
+  {
+   "label": "TIF-Gel-TOFA_10",
+   "comp": {
+    "MLO": 84,
+    "water": 16
+   },
+   "extra": {
+    "TOFA": "10 mg (10% w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Higher loading tested for phase identity and transition temperature."
+  },
+  {
+   "label": "TIF-Gel-TAC_10",
+   "comp": {
+    "MLO": 84,
+    "water": 16
+   },
+   "extra": {
+    "TAC": "10 mg (10% w/w)"
+   },
+   "drug_loaded": true,
+   "note": "Higher loading tested for phase identity and transition temperature."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "TOFA in vitro",
+   "labels": [
+    "TIF-Gel-TOFA"
+   ],
+   "sample": "TOFA-loaded gel; 3000 nm polycarbonate membrane",
+   "medium": "HEPES buffer",
+   "volume_ml": 8,
+   "apparatus": "franz_cell",
+   "figure": "Fig. 2b"
+  },
+  {
+   "test": "TOFA in vitro with donor lipase",
+   "labels": [
+    "TIF-Gel-TOFA"
+   ],
+   "sample": "TOFA-loaded gel with 1000 U/mL porcine pancreatic lipase in donor; 3000 nm polycarbonate membrane",
+   "medium": "HEPES buffer",
+   "volume_ml": 8,
+   "apparatus": "franz_cell",
+   "figure": "Fig. 2b"
+  },
+  {
+   "test": "Free TOFA in vitro",
+   "labels": [
+    "TOFA"
+   ],
+   "sample": "Free-drug enema; 3000 nm polycarbonate membrane",
+   "medium": "HEPES buffer",
+   "volume_ml": 8,
+   "apparatus": "franz_cell",
+   "figure": "Fig. 2b"
+  },
+  {
+   "test": "TOFA ex vivo",
+   "labels": [
+    "TIF-Gel-TOFA"
+   ],
+   "sample": "TOFA-loaded gel; healthy rat colon tissue supported on polycarbonate membrane",
+   "medium": "HEPES buffer",
+   "volume_ml": 8,
+   "apparatus": "franz_cell",
+   "figure": "Fig. 2c"
+  },
+  {
+   "test": "Free TOFA ex vivo",
+   "labels": [
+    "TOFA"
+   ],
+   "sample": "Free-drug enema; healthy rat colon tissue supported on polycarbonate membrane",
+   "medium": "HEPES buffer",
+   "volume_ml": 8,
+   "apparatus": "franz_cell",
+   "figure": "Fig. 2c"
+  },
+  {
+   "test": "TAC in vitro",
+   "labels": [
+    "TIF-Gel-TAC"
+   ],
+   "sample": "TAC-loaded gel; 3000 nm polycarbonate membrane",
+   "medium": "HEPES buffer enriched with 10% (v/v) of EtOH",
+   "volume_ml": 8,
+   "apparatus": "franz_cell",
+   "figure": "Fig. 2e"
+  },
+  {
+   "test": "TAC in vitro with donor lipase",
+   "labels": [
+    "TIF-Gel-TAC"
+   ],
+   "sample": "TAC-loaded gel with 1000 U/mL porcine pancreatic lipase in donor; 3000 nm polycarbonate membrane",
+   "medium": "HEPES buffer enriched with 10% (v/v) of EtOH",
+   "volume_ml": 8,
+   "apparatus": "franz_cell",
+   "figure": "Fig. 2e"
+  },
+  {
+   "test": "Free TAC in vitro",
+   "labels": [
+    "TAC"
+   ],
+   "sample": "Free-drug enema; 3000 nm polycarbonate membrane",
+   "medium": "HEPES buffer enriched with 10% (v/v) of EtOH",
+   "volume_ml": 8,
+   "apparatus": "franz_cell",
+   "figure": "Fig. 2e"
+  },
+  {
+   "test": "TAC ex vivo",
+   "labels": [
+    "TIF-Gel-TAC"
+   ],
+   "sample": "TAC-loaded gel; healthy rat colon tissue supported on polycarbonate membrane",
+   "medium": "HEPES buffer enriched with 30% (v/v) EtOH in sampling description",
+   "volume_ml": 8,
+   "apparatus": "franz_cell",
+   "figure": "Fig. 2f"
+  },
+  {
+   "test": "Free TAC ex vivo",
+   "labels": [
+    "TAC"
+   ],
+   "sample": "Free-drug enema; healthy rat colon tissue supported on polycarbonate membrane",
+   "medium": "HEPES buffer enriched with 30% (v/v) EtOH in sampling description",
+   "volume_ml": 8,
+   "apparatus": "franz_cell",
+   "figure": "Fig. 2f"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "TOFA",
+  "TAC"
+ ],
+ "NON_PERCENT_SERIES": []
+}

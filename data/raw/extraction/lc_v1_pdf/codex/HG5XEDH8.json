@@ -1,0 +1,645 @@
+{
+ "pmid": "unknown",
+ "pmcid": null,
+ "doi": "10.1016/s0168-3659(96)01596-9",
+ "year": 1997,
+ "journal": "Journal of Controlled Release",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "matrix_or_solid",
+  "reason": "Melt-cast, congealed monoglyceride matrices formed lyotropic mesophases during hydration and were evaluated for oral sustained release."
+ },
+ "system": "Myverol 18–92 or Myverol 18–99 monoglyceride matrices, with or without added oleic acid",
+ "route": {
+  "intended": "oral",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "propranolol",
+   "salt_form": "hydrochloride",
+   "loading_raw": "5 or 10% w/w unless otherwise mentioned; 10% in Fig. 4 discussion; 0–6% in Fig. 6 series",
+   "src": "Section 2; Section 3, Figs. 4 and 6 discussion"
+  },
+  {
+   "name": "guaifenesin",
+   "salt_form": null,
+   "loading_raw": "5 or 10% w/w unless otherwise mentioned; individual loading unspecified",
+   "src": "Section 2; Fig. 5 caption"
+  },
+  {
+   "name": "chlorpheniramine",
+   "salt_form": "maleate",
+   "loading_raw": "5 or 10% w/w unless otherwise mentioned; individual loading unspecified",
+   "src": "Section 2; Fig. 11 caption"
+  }
+ ],
+ "comp_unit": "% w/w oleic acid in matrix",
+ "formulations": [
+  {
+   "label": "M92_blank",
+   "comp": {},
+   "extra": {
+    "Myverol 18–92": "distilled glycerol monolinoleate"
+   },
+   "drug_loaded": false,
+   "note": "Unmodified matrix used for swelling.",
+   "src": "Section 2; Figs. 1 and 8 captions"
+  },
+  {
+   "label": "M92_PRO",
+   "comp": {},
+   "extra": {
+    "Myverol 18–92": "distilled glycerol monolinoleate",
+    "propranolol HCl": "loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Individual drug loadings were not identified for the pH and ionic-strength experiments.",
+   "src": "Section 2; Figs. 2 and 9 captions"
+  },
+  {
+   "label": "M99_blank",
+   "comp": {},
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate"
+   },
+   "drug_loaded": false,
+   "note": "Unmodified matrix in swelling and emulsification studies.",
+   "src": "Section 2; Section 3, Fig. 3 discussion; Fig. 10 caption"
+  },
+  {
+   "label": "M99_OA5_blank",
+   "comp": {
+    "oleic acid": 5
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "propranolol HCl": "0%"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 3, Fig. 6 discussion and caption"
+  },
+  {
+   "label": "M99_OA10_blank",
+   "comp": {
+    "oleic acid": 10
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate"
+   },
+   "drug_loaded": false,
+   "note": "Swelling measured in phosphate buffer.",
+   "src": "Section 3, Fig. 3 discussion"
+  },
+  {
+   "label": "M99_OA0_PRO10",
+   "comp": {
+    "oleic acid": 0
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "propranolol HCl": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Lower endpoint of the 0–5% oleic acid range that fragmented in HCl.",
+   "src": "Section 3, Fig. 4 discussion"
+  },
+  {
+   "label": "M99_OA5_PRO10",
+   "comp": {
+    "oleic acid": 5
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "propranolol HCl": "10%"
+   },
+   "drug_loaded": true,
+   "note": "Upper endpoint of the 0–5% oleic acid range that fragmented in HCl.",
+   "src": "Section 3, Fig. 4 discussion"
+  },
+  {
+   "label": "M99_OA10_PRO10",
+   "comp": {
+    "oleic acid": 10
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "propranolol HCl": "10%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Section 3, Fig. 4 discussion"
+  },
+  {
+   "label": "M99_OA15_PRO10",
+   "comp": {
+    "oleic acid": 15
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "propranolol HCl": "10%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Section 3, Fig. 4 discussion"
+  },
+  {
+   "label": "M99_OA5_PRO_intermediate",
+   "comp": {
+    "oleic acid": 5
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "propranolol HCl": "intermediate drug loading within 0–6%; exact levels unavailable"
+   },
+   "drug_loaded": true,
+   "note": "Series placeholder for unresolved intermediate compositions.",
+   "src": "Section 3, Figs. 6 and 7 discussion and captions"
+  },
+  {
+   "label": "M99_OA5_PRO6",
+   "comp": {
+    "oleic acid": 5
+   },
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "propranolol HCl": "6%"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Section 3, Figs. 6 and 7 discussion and captions"
+  },
+  {
+   "label": "M99_GUA_OA_series",
+   "comp": {},
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "guaifenesin": "loading unspecified",
+    "oleic acid": "varied; individual concentrations unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Series placeholder; individual compositions cannot be distinguished from the caption or text.",
+   "src": "Section 3, Fig. 5 discussion and caption"
+  },
+  {
+   "label": "M99_CPM",
+   "comp": {},
+   "extra": {
+    "Myverol 18–99": "distilled glycerol monooleate",
+    "chlorpheniramine maleate": "loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Bile salts were added to the medium.",
+   "src": "Section 2; Fig. 11 caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "M92_blank",
+   "state": "swollen in 0.1 N HCl",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3, Fig. 1 discussion"
+  },
+  {
+   "label": "M92_blank",
+   "state": "swollen in pH 7.4 phosphate buffer",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3, Fig. 1 discussion"
+  },
+  {
+   "label": "M99_blank",
+   "state": "swollen in 0.1 N HCl before comparison with added oleic acid",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3, Fig. 3 discussion"
+  },
+  {
+   "label": "M99_OA0_PRO10",
+   "state": "immediately after immersion in 0.1 N HCl; fragmented",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Sections 2 and 3, Fig. 4 discussion, 0–5% oleic acid"
+  },
+  {
+   "label": "M99_OA5_PRO10",
+   "state": "immediately after immersion in 0.1 N HCl; fragmented",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Sections 2 and 3, Fig. 4 discussion, 0–5% oleic acid"
+  },
+  {
+   "label": "M99_OA10_PRO10",
+   "state": "swollen in 0.1 N HCl",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Sections 2 and 3, Fig. 4 discussion"
+  },
+  {
+   "label": "M99_OA15_PRO10",
+   "state": "swollen in 0.1 N HCl",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Sections 2 and 3, Fig. 4 discussion"
+  },
+  {
+   "label": "M99_OA5_blank",
+   "state": "swollen in 0.1 N HCl",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3, Fig. 6A discussion"
+  },
+  {
+   "label": "M99_OA5_PRO_intermediate",
+   "state": "swollen in 0.1 N HCl",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3, Fig. 6A discussion"
+  },
+  {
+   "label": "M99_OA5_PRO6",
+   "state": "swollen in 0.1 N HCl",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3, Fig. 6A discussion"
+  },
+  {
+   "label": "M99_OA5_blank",
+   "state": "swollen in 0.1 M pH 7.4 phosphate buffer",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3, Fig. 6B discussion"
+  },
+  {
+   "label": "M99_OA5_PRO_intermediate",
+   "state": "swollen in 0.1 M pH 7.4 phosphate buffer",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3, Fig. 6B discussion"
+  },
+  {
+   "label": "M99_OA5_PRO6",
+   "state": "swollen in 0.1 M pH 7.4 phosphate buffer",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3, Fig. 6B discussion"
+  },
+  {
+   "label": "M92_blank",
+   "state": "swollen in 0.1 M pH 7.4 phosphate buffer at ionic strengths below 0.75",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3, Figs. 8 and 9 discussion"
+  },
+  {
+   "label": "M92_blank",
+   "state": "swollen in 0.1 M pH 7.4 phosphate buffer at ionic strengths of 0.75 and 1",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Section 3, Figs. 8 and 9 discussion"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "pH comparison and medium switch",
+   "labels": [
+    "M92_PRO"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 N HCl or 0.1 M pH 7.4 phosphate buffer; additional buffer-to-HCl switch after 24 h",
+   "medium_ph": null,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rev. / min",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "predetermined time intervals",
+   "figure": "Fig. 2",
+   "points": [],
+   "kinetics": [],
+   "src": "Section 2; Section 3, Fig. 2 discussion and caption"
+  },
+  {
+   "test": "oleic acid concentration in HCl",
+   "labels": [
+    "M99_OA10_PRO10",
+    "M99_OA15_PRO10"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 N HCl",
+   "medium_ph": null,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rev. / min",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "predetermined time intervals",
+   "figure": "Fig. 4A",
+   "points": [],
+   "kinetics": [],
+   "src": "Section 2; Section 3, Fig. 4 discussion and caption"
+  },
+  {
+   "test": "oleic acid concentration in phosphate buffer",
+   "labels": [
+    "M99_OA0_PRO10",
+    "M99_OA5_PRO10",
+    "M99_OA10_PRO10",
+    "M99_OA15_PRO10"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 M pH 7.4 phosphate buffer",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rev. / min",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "predetermined time intervals",
+   "figure": "Fig. 4B",
+   "points": [],
+   "kinetics": [],
+   "src": "Section 2; Section 3, Fig. 4 discussion and caption"
+  },
+  {
+   "test": "guaifenesin release at different oleic acid concentrations",
+   "labels": [
+    "M99_GUA_OA_series"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 N HCl or 0.1 M pH 7.4 phosphate buffer",
+   "medium_ph": null,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rev. / min",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "predetermined time intervals",
+   "figure": "Fig. 5A,B",
+   "points": [],
+   "kinetics": [],
+   "src": "Section 2; Fig. 5 caption"
+  },
+  {
+   "test": "propranolol HCl loading in HCl",
+   "labels": [
+    "M99_OA5_PRO_intermediate",
+    "M99_OA5_PRO6"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 N HCl",
+   "medium_ph": 1.2,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rev. / min",
+   "replacement": null,
+   "duration_raw": "48 h reported",
+   "sampling_raw": "predetermined time intervals",
+   "figure": "Fig. 7A",
+   "points": [],
+   "kinetics": [],
+   "group_points": [
+    {
+     "labels": [
+      "M99_OA5_PRO_intermediate",
+      "M99_OA5_PRO6"
+     ],
+     "t_raw": 48,
+     "t_unit": "h",
+     "op": "between",
+     "pct": 60,
+     "pct_hi": 80,
+     "sd": null,
+     "note": "Approximate range across drug loadings.",
+     "src": "Section 3, Fig. 7A discussion"
+    }
+   ],
+   "src": "Section 2; Section 3, Fig. 7 discussion and caption"
+  },
+  {
+   "test": "propranolol HCl loading in phosphate buffer",
+   "labels": [
+    "M99_OA5_PRO_intermediate",
+    "M99_OA5_PRO6"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 M pH 7.4 phosphate buffer",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rev. / min",
+   "replacement": null,
+   "duration_raw": "48 h reported",
+   "sampling_raw": "predetermined time intervals",
+   "figure": "Fig. 7B",
+   "points": [],
+   "kinetics": [],
+   "group_points": [
+    {
+     "labels": [
+      "M99_OA5_PRO_intermediate",
+      "M99_OA5_PRO6"
+     ],
+     "t_raw": 48,
+     "t_unit": "h",
+     "op": "between",
+     "pct": 20,
+     "pct_hi": 40,
+     "sd": null,
+     "note": "Range across drug loadings.",
+     "src": "Section 3, Fig. 7B discussion"
+    }
+   ],
+   "src": "Section 2; Section 3, Fig. 7 discussion and caption"
+  },
+  {
+   "test": "ionic strength",
+   "labels": [
+    "M92_PRO"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 M pH 7.4 phosphate buffer adjusted with sodium chloride",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rev. / min",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "predetermined time intervals",
+   "figure": "Fig. 9",
+   "points": [],
+   "kinetics": [],
+   "src": "Section 2; Section 3, Fig. 9 discussion and caption"
+  },
+  {
+   "test": "chlorpheniramine maleate release without dialysis tubing",
+   "labels": [
+    "M99_CPM"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "1–3 g matrix cast in a 5 cm Petri dish",
+   "medium": "0.1 M pH 7.4 phosphate buffer with 5 mM sodium cholate or deoxycholic acid",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rev. / min",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "predetermined time intervals",
+   "figure": "Fig. 11",
+   "points": [],
+   "kinetics": [],
+   "src": "Section 2; Fig. 11 caption"
+  },
+  {
+   "test": "free chlorpheniramine maleate release through dialysis tubing",
+   "labels": [
+    "M99_CPM"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": null,
+   "sample": "drug-containing matrix within dialysis membrane tubing",
+   "medium": "0.1 M pH 7.4 phosphate buffer with 5 mM bile salts; salt for reported point unspecified",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 37,
+   "agitation": "horizontal shaker, 80 rev. / min",
+   "replacement": null,
+   "duration_raw": "12 h reported",
+   "sampling_raw": "predetermined time intervals",
+   "figure": "Fig. 11",
+   "points": [
+    {
+     "label": "M99_CPM",
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 40,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3, Fig. 11 discussion"
+    }
+   ],
+   "kinetics": [],
+   "src": "Section 2; Section 3, Fig. 11 discussion and caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig. 2: Three described propranolol HCl conditions, including a buffer-to-HCl switch after 24 h; full time span unspecified.",
+  "Fig. 4A,B: Propranolol HCl release by oleic acid concentration in HCl and phosphate buffer; curve counts and time spans unspecified.",
+  "Fig. 5A,B: Guaifenesin release by oleic acid concentration in HCl and phosphate buffer; curve counts and time spans unspecified.",
+  "Fig. 7A,B: Propranolol HCl release by drug loading in HCl and phosphate buffer; 48 h reported, curve counts and full spans unspecified.",
+  "Fig. 9: Propranolol HCl release by phosphate-buffer ionic strength; curve count and time span unspecified.",
+  "Fig. 11: Chlorpheniramine maleate release with bile salts, with and without dialysis tubing; 12 h reported, curve count and full span unspecified."
+ ],
+ "flags": [
+  "Section 2 and Section 3 identify both Myverol grades as commercial monoglyceride mixtures. The supplier specification corresponds to about 1.7% free fatty acids.",
+  "Section 2 gives 0.1 M HCl for release methods; results and figure captions give 0.1 N HCl.",
+  "Section 2 gives dialysis MWCO 6000–8000 without an explicit unit. No single kDa value was reported.",
+  "Section 2 identifies phases by polarized light microscopy. Author-assigned cubic phases are recorded as isotropic (PLM); cubic symmetry was unverified.",
+  "Section 3, Fig. 2: Approximately 20% difference after 6 h describes a comparison between media, not cumulative release in either medium.",
+  "Section 3, Fig. 3: Drug-free matrices containing more than 5% oleic acid fragmented in HCl, preventing swelling measurements.",
+  "Section 3, Fig. 4: H2 for 10% and 15% oleic acid uses the inverted-hexagonal assignment from the adjacent discussion.",
+  "Section 3, Fig. 4B: Individual buffer-series labels are inferred from the oleic acid concentrations discussed for Fig. 4; panel membership requires figure verification.",
+  "Section 3, Figs. 5–7: Series placeholders denote unresolved compositions. Fig. 7 ranges apply across loadings; individual release percentages were unreported.",
+  "Section 3, Figs. 8–9: Microscopy is linked to the Myverol swelling series; the text does not explicitly specify drug content for these observations.",
+  "Section 3, Fig. 11: Dialysis measured free drug. The 40% result was not attributed to a specific bile salt."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

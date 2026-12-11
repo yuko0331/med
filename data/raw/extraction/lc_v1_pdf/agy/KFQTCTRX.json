@@ -1,0 +1,247 @@
+{
+ "pmid": "unknown",
+ "pmcid": "unknown",
+ "doi": "10.1016/j.eurpolymj.2015.05.009",
+ "year": 2015,
+ "journal": "European Polymer Journal",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Water-in-oil organogel-based lyotropic liquid crystalline physical gels with lamellar internal droplets for topical controlled drug release"
+ },
+ "system": "Span 80–Tween 80 (1:2 w/w, Smix), 10% w/w aqueous polyvinyl alcohol solution, and sesame oil",
+ "route": {
+  "intended": "topical",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "metronidazole",
+   "salt_form": null,
+   "loading_raw": "1% w/w",
+   "src": "Section 2.2.1 text; Table 1"
+  }
+ ],
+ "comp_unit": "w/w (% w/w)",
+ "formulations": [
+  {
+   "label": "LC1",
+   "comp": {
+    "polyvinyl alcohol solution (10% w/w)": 55,
+    "sesame oil": 5,
+    "Smix (Span 80:Tween 80 1:2 w/w)": 40
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank w/o emulsion LLC gel; Tm = 44.3 ± 0.3 °C (drop-ball), 44.3 °C (DSC)",
+   "src": "Table 1; Section 2.2.1 text"
+  },
+  {
+   "label": "LC1M",
+   "comp": {
+    "polyvinyl alcohol solution (10% w/w)": 54,
+    "sesame oil": 5,
+    "Smix (Span 80:Tween 80 1:2 w/w)": 40,
+    "metronidazole": 1
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Metronidazole-loaded LC1 gel",
+   "src": "Table 1; Section 2.2.1 text"
+  },
+  {
+   "label": "LC2",
+   "comp": {
+    "polyvinyl alcohol solution (10% w/w)": 50,
+    "sesame oil": 5,
+    "Smix (Span 80:Tween 80 1:2 w/w)": 45
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank w/o emulsion LLC gel; Tm = 50.95 ± 0.2 °C (drop-ball), 50.9 °C (DSC)",
+   "src": "Table 1; Section 2.2.1 text"
+  },
+  {
+   "label": "LC2M",
+   "comp": {
+    "polyvinyl alcohol solution (10% w/w)": 49,
+    "sesame oil": 5,
+    "Smix (Span 80:Tween 80 1:2 w/w)": 45,
+    "metronidazole": 1
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Metronidazole-loaded LC2 gel",
+   "src": "Table 1; Section 2.2.1 text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LC1",
+   "state": "as-prepared w/o emulsion gel (dispersed aqueous droplets)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.3 text; Fig 2c"
+  },
+  {
+   "label": "LC2",
+   "state": "as-prepared w/o emulsion gel (dispersed aqueous droplets)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.3 text; Fig 2d"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Pseudoternary phase diagram of Smix, 10% w/w PVA solution, and sesame oil after cooling to 25 °C",
+   "src": "Fig 1; Section 3.1 text"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "LC1",
+   "sample": "gel",
+   "test": "other",
+   "value": 84.5,
+   "sd": null,
+   "unit": "%",
+   "cond": "percent stress relaxation, static mechanical tester",
+   "src": "Section 3.4 text"
+  },
+  {
+   "label": "LC2",
+   "sample": "gel",
+   "test": "other",
+   "value": 82,
+   "sd": null,
+   "unit": "%",
+   "cond": "percent stress relaxation, static mechanical tester",
+   "src": "Section 3.4 text"
+  },
+  {
+   "label": "LC1",
+   "sample": "gel",
+   "test": "other",
+   "value": 6,
+   "sd": null,
+   "unit": "%",
+   "cond": "creep percent recovery, static mechanical tester",
+   "src": "Section 3.4 text"
+  },
+  {
+   "label": "LC2",
+   "sample": "gel",
+   "test": "other",
+   "value": 4.7,
+   "sd": null,
+   "unit": "%",
+   "cond": "creep percent recovery, static mechanical tester",
+   "src": "Section 3.4 text"
+  },
+  {
+   "label": "LC1",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.177,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "Weichert model residual stress P0 from stress relaxation (R2=0.999)",
+   "src": "Table 2"
+  },
+  {
+   "label": "LC2",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.286,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "Weichert model residual stress P0 from stress relaxation (R2=0.999)",
+   "src": "Table 2"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "LC1M",
+    "LC2M"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": 60,
+   "sample": "1 g molten gel",
+   "medium": "phosphate buffer (receptor also described as 50 ml water)",
+   "medium_ph": 7.2,
+   "volume_ml": 50,
+   "temp_c": 37,
+   "agitation": "stirring at 100 rpm",
+   "replacement": "complete dissolution medium replaced with fresh media at each interval",
+   "duration_raw": null,
+   "sampling_raw": "predetermined time intervals",
+   "figure": "Fig 5a",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "LC1M",
+     "model": "Weibull",
+     "params": "a = 3.03, b = 0.94, r2 = 0.998",
+     "src": "Table 4"
+    },
+    {
+     "label": "LC2M",
+     "model": "Weibull",
+     "params": "a = 4.98, b = 1.05, r2 = 0.998",
+     "src": "Table 4"
+    },
+    {
+     "label": "LC1M",
+     "model": "Korsmeyer-Peppas",
+     "params": "K = 22.99, n = 0.78, r2 = 0.994",
+     "src": "Table 4"
+    },
+    {
+     "label": "LC2M",
+     "model": "Korsmeyer-Peppas",
+     "params": "K = 19.65, n = 0.77, r2 = 0.999",
+     "src": "Table 4"
+    },
+    {
+     "label": "LC1M",
+     "model": "Peppas-Sahlin",
+     "params": "k1 = 26.20, k2 = 0.00, s = 0.68, r2 = 0.99",
+     "src": "Table 4"
+    },
+    {
+     "label": "LC2M",
+     "model": "Peppas-Sahlin",
+     "params": "k1 = 19.52, k2 = 0.15, s = 0.75, r2 = 0.99",
+     "src": "Table 4"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 5a: release curves of 2 formulations (LC1M, LC2M); faster up to 6 h, total duration only on x-axis",
+  "Fig 3a: cone-and-plate viscosity vs shear rate (500–1000–500 s^-1) hysteresis curves of LC1 and LC2 at room temperature"
+ ],
+ "flags": [
+  "Final CPDR is 92.73 ± 0.35% (LC1M) and 87.98 ± 1.9% (LC2M) in Table 4, but end time is only in Fig 5a",
+  "Section 2.2.7 contradicts itself on release medium: states phosphate buffer (pH 7.2) first, then 50 ml of water in receptor",
+  "In Section 2.2.7, 1 g molten gels (Tm 44.3–50.95 °C) were poured into the Franz donor compartment",
+  "Lamellar (Lalpha) phase within dispersed w/o aqueous droplets was inferred from PLM only; no SAXS or XRD confirmation",
+  "Section 3.7 text writes LC1 and LC2 for Peppas-Sahlin results, referring to drug-loaded LC1M and LC2M in Table 4",
+  "Table 2 Weichert relaxation times (tau1, tau2, tau3) omit time units; test conditions are in Supplementary Table S1"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

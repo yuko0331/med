@@ -1,0 +1,89 @@
+{
+ "study_id": "35214184",
+ "drug": {
+  "name": "fluorescein; methylene blue; nile red",
+  "loading_raw": "0.5 mg/g; 0.5 mg/g; 0.5 mg/g",
+  "salt_form": "disodium salt"
+ },
+ "comp_unit": "% w/w GMO:PBS in lamellar precursor",
+ "FORMULATIONS": [
+  {
+   "label": "Empty",
+   "comp": {
+    "GMO": 80,
+    "PBS": 20
+   },
+   "extra": {
+    "PBS concentration": "10 mM"
+   },
+   "drug_loaded": false,
+   "note": null
+  },
+  {
+   "label": "Fluorescein Disodium Salt",
+   "comp": {
+    "GMO": 80,
+    "PBS": 20
+   },
+   "extra": {
+    "PBS concentration": "10 mM",
+    "fluorescein disodium salt": "0.5 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Dissolved in the aqueous medium."
+  },
+  {
+   "label": "Methylene Blue",
+   "comp": {
+    "GMO": 80,
+    "PBS": 20
+   },
+   "extra": {
+    "PBS concentration": "10 mM",
+    "methylene blue": "0.5 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Dissolved in the aqueous medium."
+  },
+  {
+   "label": "Nile Red",
+   "comp": {
+    "GMO": 80,
+    "PBS": 20
+   },
+   "extra": {
+    "PBS concentration": "10 mM",
+    "nile red": "0.5 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Dissolved in preheated GMO."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Dialysis into PBS",
+   "labels": [
+    "Fluorescein Disodium Salt",
+    "Methylene Blue"
+   ],
+   "sample": "1 mL lamellar precursor per cellulose acetate dialysis bag; phase transition occurred inside the bag",
+   "medium": "PBS pH 7.4",
+   "volume_ml": 100,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 8"
+  },
+  {
+   "test": "Dialysis into hydroalcoholic medium",
+   "labels": [
+    "Nile Red"
+   ],
+   "sample": "1 mL lamellar precursor in a cellulose acetate dialysis bag; phase transition occurred inside the bag",
+   "medium": "80:20 H2O:EtOH with 1% Tween80",
+   "volume_ml": 100,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 8"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

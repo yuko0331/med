@@ -1,0 +1,163 @@
+{
+ "study_id": "J786N5UN",
+ "drug": {
+  "name": "diclofenac",
+  "loading_raw": "18 mg/g; measured 18.9 mg/mL (R.S.D < 4 %) in both imaging preformulations",
+  "salt_form": "free acid"
+ },
+ "comp_unit": "% (w/w) of preformulation vehicle",
+ "FORMULATIONS": [
+  {
+   "label": "GMO:DOPG",
+   "comp": {
+    "GMO": 72,
+    "DOPG": 8,
+    "ethanol": 10,
+    "water": 10
+   },
+   "extra": {
+    "diclofenac": "18 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "DOPG was the sodium salt."
+  },
+  {
+   "label": "GMO:MCT",
+   "comp": {
+    "GMO": 68,
+    "MCT": 12,
+    "ethanol": 10,
+    "water": 10
+   },
+   "extra": {
+    "diclofenac": "18 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "MCT was Captex 300."
+  },
+  {
+   "label": "C1",
+   "comp": {
+    "GMO": 72,
+    "MCT": 8,
+    "ethanol": 10,
+    "water": 10
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Drug-loaded status inferred from the comparison with C3. Loading was not separately specified for C1."
+  },
+  {
+   "label": "C2",
+   "comp": {
+    "GMO": 76,
+    "MCT": 4,
+    "ethanol": 10,
+    "water": 10
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Drug-loaded status inferred from the comparison with C3. Loading was not separately specified for C2."
+  },
+  {
+   "label": "C3",
+   "comp": {
+    "GMO": 68,
+    "MCT": 12,
+    "ethanol": 10,
+    "water": 10
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank preformulation used for the PBS phase comparison."
+  },
+  {
+   "label": "GMO:DOPG_blank",
+   "comp": {
+    "GMO": 72,
+    "DOPG": 8,
+    "ethanol": 10,
+    "water": 10
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Vehicle prepared for solubility testing before excess diclofenac was added."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "PBS, apparent release within UV image area",
+   "labels": [
+    "GMO:DOPG",
+    "GMO:MCT"
+   ],
+   "sample": "300 µL preformulation containing 5.7 mg diclofenac, injected at 3 mL/min through an 18G blunt needle",
+   "medium": "67 mM phosphate buffer solution (PBS)",
+   "volume_ml": 4.3,
+   "apparatus": "membraneless",
+   "figure": "Fig. 5A and B"
+  },
+  {
+   "test": "HA, apparent release within UV image area",
+   "labels": [
+    "GMO:DOPG",
+    "GMO:MCT"
+   ],
+   "sample": "300 µL preformulation containing 5.7 mg diclofenac, injected at 3 mL/min through an 18G blunt needle",
+   "medium": "5 mg/mL HA in 67 mM phosphate buffer solution",
+   "volume_ml": 4.3,
+   "apparatus": "membraneless",
+   "figure": "Fig. 5A and B"
+  },
+  {
+   "test": "PBS, total release into collected medium",
+   "labels": [
+    "GMO:DOPG",
+    "GMO:MCT"
+   ],
+   "sample": "300 µL preformulation containing 5.7 mg diclofenac",
+   "medium": "67 mM phosphate buffer solution (PBS)",
+   "volume_ml": 4.3,
+   "apparatus": "membraneless",
+   "figure": null
+  },
+  {
+   "test": "HA, whole-medium endpoint concentrations",
+   "labels": [
+    "GMO:DOPG",
+    "GMO:MCT"
+   ],
+   "sample": "300 µL preformulation containing 5.7 mg diclofenac",
+   "medium": "5 mg/mL HA in 67 mM phosphate buffer solution",
+   "volume_ml": 4.3,
+   "apparatus": "membraneless",
+   "figure": null
+  },
+  {
+   "test": "PBS swelling vial, non-agitated endpoint concentrations",
+   "labels": [
+    "GMO:DOPG",
+    "GMO:MCT"
+   ],
+   "sample": "150 µL preformulation loaded with 18 mg/g diclofenac in a 4 mL vial",
+   "medium": "67 mM phosphate buffer solution (PBS)",
+   "volume_ml": 2.15,
+   "apparatus": "membraneless",
+   "figure": null
+  },
+  {
+   "test": "PBS swelling vial, agitated endpoint concentrations",
+   "labels": [
+    "GMO:DOPG",
+    "GMO:MCT"
+   ],
+   "sample": "150 µL preformulation loaded with 18 mg/g diclofenac in a 4 mL vial",
+   "medium": "67 mM phosphate buffer solution (PBS)",
+   "volume_ml": 2.15,
+   "apparatus": "membraneless",
+   "figure": null
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

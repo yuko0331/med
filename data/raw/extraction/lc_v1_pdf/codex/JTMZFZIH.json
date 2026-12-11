@@ -1,0 +1,914 @@
+{
+ "pmid": null,
+ "pmcid": null,
+ "doi": "10.1039/c7ra04249c",
+ "year": 2017,
+ "journal": "RSC Advances",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Preformed cubic and reversed hexagonal gels were tested as dermal sustained-release matrices for methylene blue."
+ },
+ "system": "Glycerol monooleate (GMO), glyceryl monooleyl ether (GME), propylene glycol (PG), and water (W)",
+ "route": {
+  "intended": "topical dermal",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "methylene blue",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Chemicals and materials; Drug release studies"
+  }
+ ],
+ "comp_unit": "wt% of listed formulation components",
+ "formulations": [
+  {
+   "label": "W/GMO",
+   "comp": {
+    "W": 20,
+    "GMO": 80
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Vehicle composition. Table 2 lists phase endpoints, but Fig. 3 contains no release curve for this vehicle.",
+   "src": "Tables 1–3; Fig. 3 caption"
+  },
+  {
+   "label": "W/GMO/PG",
+   "comp": {
+    "W": 35,
+    "GMO": 50,
+    "PG": 15
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Vehicle composition used for rheological characterization.",
+   "src": "Tables 1 and 3; Fig. 4a caption"
+  },
+  {
+   "label": "W/GME/PG",
+   "comp": {
+    "W": 24,
+    "GME": 61,
+    "PG": 15
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Vehicle composition used for rheological characterization.",
+   "src": "Tables 1 and 3"
+  },
+  {
+   "label": "W/GMO/GME",
+   "comp": {
+    "W": 24,
+    "GMO": 64,
+    "GME": 16
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Table 1 composition retained as printed. Fig. 5 specifies a different water content.",
+   "src": "Tables 1 and 3; Fig. 5 caption"
+  },
+  {
+   "label": "W/GME",
+   "comp": {
+    "W": 20,
+    "GME": 80
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Vehicle composition used for rheological characterization.",
+   "src": "Tables 1 and 3; Fig. 4b caption"
+  },
+  {
+   "label": "GMO/GME/W_64_16_20",
+   "comp": {
+    "GMO": 64,
+    "GME": 16,
+    "W": 20
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Composition explicitly identified in the temperature-dependent frequency sweeps.",
+   "src": "Fig. 5 caption"
+  },
+  {
+   "label": "W/GMO/PG (MB)",
+   "comp": {
+    "W": 35,
+    "GMO": 50,
+    "PG": 15
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Methylene blue release sample.",
+   "src": "Table 1; Fig. 3 caption; Drug release studies"
+  },
+  {
+   "label": "W/GMO/GME (MB)",
+   "comp": {
+    "W": 24,
+    "GMO": 64,
+    "GME": 16
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Release sample linked by component names to Table 1. Its water content is uncertain.",
+   "src": "Tables 1 and 2; Fig. 3 caption; Fig. 5 caption"
+  },
+  {
+   "label": "W/GME/PG (MB)",
+   "comp": {
+    "W": 24,
+    "GME": 61,
+    "PG": 15
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Methylene blue release sample.",
+   "src": "Table 1; Fig. 3 caption; Drug release studies"
+  },
+  {
+   "label": "W/GME (MB)",
+   "comp": {
+    "W": 20,
+    "GME": 80
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Methylene blue release sample.",
+   "src": "Table 1; Fig. 3 caption; Drug release studies"
+  }
+ ],
+ "phase": [
+  {
+   "label": "W/GMO",
+   "state": "Equilibrated vehicle, reported cubic",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Phase characterization and SAXD",
+   "src": "Tables 1 and 2; Phase behavior"
+  },
+  {
+   "label": "W/GMO/PG",
+   "state": "Equilibrated vehicle, reported cubic",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Phase characterization and rheology",
+   "src": "Tables 1 and 3; Fig. 4a caption"
+  },
+  {
+   "label": "W/GME/PG",
+   "state": "Equilibrated vehicle, reported cubic",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Phase characterization and rheology",
+   "src": "Tables 1 and 3"
+  },
+  {
+   "label": "W/GMO/GME",
+   "state": "Equilibrated vehicle, reported cubic",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Phase characterization and rheology",
+   "src": "Tables 1 and 3"
+  },
+  {
+   "label": "W/GME",
+   "state": "Equilibrated vehicle",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Phase characterization and rheology",
+   "src": "Tables 1 and 3; Fig. 4b caption"
+  },
+  {
+   "label": "W/GMO/PG (MB)",
+   "state": "Before release, reported cubic",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Tables 1 and 2; Drug release studies"
+  },
+  {
+   "label": "W/GMO/GME (MB)",
+   "state": "Before release, reported cubic",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Tables 1 and 2; Drug release studies"
+  },
+  {
+   "label": "W/GME/PG (MB)",
+   "state": "Before release, reported cubic",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Tables 1 and 2; Drug release studies"
+  },
+  {
+   "label": "W/GME (MB)",
+   "state": "Before release",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Tables 1 and 2; Drug release studies"
+  },
+  {
+   "label": "W/GMO",
+   "state": "After exposure to excess water at 34 °C, reported cubic",
+   "temp_raw": "20 °C",
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Table 2; Small-angle X-ray diffraction; Drug release studies"
+  },
+  {
+   "label": "W/GMO/PG (MB)",
+   "state": "After release in excess water at 34 °C, reported cubic",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Table 2; Small-angle X-ray diffraction; Drug release studies"
+  },
+  {
+   "label": "W/GMO/GME (MB)",
+   "state": "After release in excess water at 34 °C",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Table 2; Small-angle X-ray diffraction; Drug release studies"
+  },
+  {
+   "label": "W/GME/PG (MB)",
+   "state": "After release in excess water at 34 °C",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Table 2; Small-angle X-ray diffraction; Drug release studies"
+  },
+  {
+   "label": "W/GME (MB)",
+   "state": "After release in excess water at 34 °C",
+   "temp_raw": "20 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Table 2; Small-angle X-ray diffraction; Drug release studies"
+  },
+  {
+   "label": "W/GMO",
+   "state": "Time sweep, reported cubic",
+   "temp_raw": "34 °C",
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Rheology",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO",
+   "state": "Time sweep, reported cubic",
+   "temp_raw": "40 °C",
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Rheology",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/PG",
+   "state": "Time sweep, reported cubic",
+   "temp_raw": "34 °C",
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Rheology",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/PG",
+   "state": "Time sweep, reported cubic",
+   "temp_raw": "40 °C",
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Rheology",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME/PG",
+   "state": "Time sweep, reported cubic",
+   "temp_raw": "34 °C",
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Rheology",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME/PG",
+   "state": "Time sweep, reported cubic",
+   "temp_raw": "40 °C",
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_type": null,
+   "method": "Rheology",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/GME",
+   "state": "Time sweep, reported cubic",
+   "temp_raw": "34 °C",
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Rheology",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/GME",
+   "state": "Time sweep after heating",
+   "temp_raw": "40 °C",
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Rheology",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME",
+   "state": "Time sweep",
+   "temp_raw": "34 °C",
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Rheology",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME",
+   "state": "Time sweep",
+   "temp_raw": "40 °C",
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Rheology",
+   "src": "Table 3"
+  },
+  {
+   "label": "GMO/GME/W_64_16_20",
+   "state": "Frequency sweep, reported cubic",
+   "temp_raw": "20 °C",
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Rheology",
+   "src": "Fig. 5a caption; Rheological characterization"
+  },
+  {
+   "label": "GMO/GME/W_64_16_20",
+   "state": "Frequency sweep after heating",
+   "temp_raw": "40 °C",
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Rheology",
+   "src": "Fig. 5b caption; Rheological characterization"
+  },
+  {
+   "label": "GMO/GME/W_64_16_20",
+   "state": "Cooled from 40 °C to 20 °C, cubic phase recovered",
+   "temp_raw": "20 °C",
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Rheology, supported by SAXD",
+   "src": "Rheological characterization; ESI Figs. 1 and 3 as described in text"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "GMO/GME/PG/W tetrahedron with sample points. Plotted slices show 20% water at 20 °C and 43% water at 34 °C.",
+   "src": "Fig. 1 caption"
+  },
+  {
+   "what": "Text describes both water contents at both temperatures. Phases include lamellar, cubic, reversed hexagonal, and sponge. All 43% water samples had excess aqueous phase.",
+   "src": "Phase behavior"
+  },
+  {
+   "what": "At 43% water and 20 °C, all samples were cubic at 40% PG regardless of GMO/GME composition.",
+   "src": "Phase behavior"
+  },
+  {
+   "what": "Water-free GMO/GME/PG formed no LC. Solid lipid occurred below 40% PG at 20 °C. All samples were liquid at 34 °C.",
+   "src": "Phase behavior"
+  },
+  {
+   "what": "Adapted ternary boundary diagrams for GMO/PG/W, GME/PG/W, and GMO/GME/W at 20 °C.",
+   "src": "Fig. 2 caption; Results and discussion"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "W/GMO",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 630,
+   "sd": 60,
+   "unit": "kPa",
+   "cond": "20 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.19,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ, 20 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 480,
+   "sd": 50,
+   "unit": "kPa",
+   "cond": "34 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.53,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ, 34 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 370,
+   "sd": 36,
+   "unit": "kPa",
+   "cond": "40 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.71,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ, 40 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/PG",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 25,
+   "sd": 3,
+   "unit": "kPa",
+   "cond": "20 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/PG",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.06,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ, 20 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/PG",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 24,
+   "sd": 2,
+   "unit": "kPa",
+   "cond": "34 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/PG",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.06,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ, 34 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/PG",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 24,
+   "sd": 2,
+   "unit": "kPa",
+   "cond": "40 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/PG",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.06,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ, 40 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME/PG",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 50,
+   "sd": 5,
+   "unit": "kPa",
+   "cond": "20 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME/PG",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.31,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ, 20 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME/PG",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 43,
+   "sd": 4,
+   "unit": "kPa",
+   "cond": "34 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME/PG",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.33,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ, 34 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME/PG",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 25,
+   "sd": 2,
+   "unit": "kPa",
+   "cond": "40 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME/PG",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.33,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ, 40 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/GME",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 93,
+   "sd": 9,
+   "unit": "kPa",
+   "cond": "20 °C, cubic, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/GME",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.25,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ, 20 °C, cubic, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/GME",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 53,
+   "sd": 5,
+   "unit": "kPa",
+   "cond": "34 °C, cubic, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/GME",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.46,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ, 34 °C, cubic, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/GME",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 6,
+   "sd": 0.5,
+   "unit": "kPa",
+   "cond": "40 °C, H2, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO/GME",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.67,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ, 40 °C, H2, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 18,
+   "sd": 2,
+   "unit": "kPa",
+   "cond": "20 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.56,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ, 20 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 12,
+   "sd": 1,
+   "unit": "kPa",
+   "cond": "34 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.69,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ, 34 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": 10,
+   "sd": 1,
+   "unit": "kPa",
+   "cond": "40 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GME",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.8,
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ, 40 °C, 35 min, 0.628 rad s⁻¹, strain 0.01%",
+   "src": "Table 3"
+  },
+  {
+   "label": "W/GMO",
+   "sample": "gel",
+   "test": "other",
+   "value": "≈100",
+   "sd": null,
+   "unit": "s",
+   "cond": "Maximum relaxation time from modulus crossover, 20 °C, strain 0.01%",
+   "src": "Rheological characterization"
+  },
+  {
+   "label": "W/GMO/GME",
+   "sample": "gel",
+   "test": "other",
+   "value": "≈50",
+   "sd": null,
+   "unit": "s",
+   "cond": "Maximum relaxation time from modulus crossover, 20 °C, strain 0.01%",
+   "src": "Rheological characterization"
+  },
+  {
+   "label": "W/GME/PG",
+   "sample": "gel",
+   "test": "other",
+   "value": "≈33",
+   "sd": null,
+   "unit": "s",
+   "cond": "Maximum relaxation time from modulus crossover, 20 °C, strain 0.01%",
+   "src": "Rheological characterization"
+  },
+  {
+   "label": "W/GMO/PG",
+   "sample": "gel",
+   "test": "other",
+   "value": "Crossover below measured frequency range",
+   "sd": null,
+   "unit": null,
+   "cond": "Maximum relaxation time unresolved, 20 °C, strain 0.01%",
+   "src": "Rheological characterization"
+  },
+  {
+   "label": "W/GME",
+   "sample": "gel",
+   "test": "other",
+   "value": "between 0.5 and 0.4",
+   "sd": null,
+   "unit": "dimensionless",
+   "cond": "tan δ over intermediate frequencies, 20 °C, strain 0.01%",
+   "src": "Rheological characterization; Fig. 4b caption"
+  }
+ ],
+ "release": [
+  {
+   "test": "Methylene blue release from bulk LC disks",
+   "labels": [
+    "W/GMO/PG (MB)",
+    "W/GMO/GME (MB)",
+    "W/GME/PG (MB)",
+    "W/GME (MB)"
+   ],
+   "apparatus": "USP_paddle",
+   "mwco_kda": null,
+   "sample": "Formulation in a disk with a 0.5 cm³ recess and 2.5 cm² exposed area",
+   "medium": "Milli-Q water",
+   "medium_ph": null,
+   "volume_ml": 250,
+   "temp_c": 34,
+   "agitation": "50 rpm, paddle 2.5 cm above disk",
+   "replacement": "2 mL withdrawn and replaced with water",
+   "duration_raw": "one week",
+   "sampling_raw": "at increasing intervals",
+   "figure": "Fig. 3a,b",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "W/GMO/PG (MB)",
+     "model": "Linear release versus square root of time",
+     "params": "slope 1.7, r² = 0.96",
+     "src": "Drug release studies; Table 2; Fig. 3b caption"
+    },
+    {
+     "label": "W/GME (MB)",
+     "model": "Linear release versus square root of time",
+     "params": "slope 0.17, r² = 0.93",
+     "src": "Drug release studies; Table 2; Fig. 3b caption"
+    },
+    {
+     "label": "W/GMO/GME (MB)",
+     "model": "Linear release versus square root of time",
+     "params": "Individual fit unidentified. Transitioning pair: slope 0.40 (r² = 0.95) or 0.31 (r² = 0.92).",
+     "src": "Drug release studies; Table 2; Fig. 3b caption"
+    },
+    {
+     "label": "W/GME/PG (MB)",
+     "model": "Linear release versus square root of time",
+     "params": "Individual fit unidentified. Transitioning pair: slope 0.40 (r² = 0.95) or 0.31 (r² = 0.92).",
+     "src": "Drug release studies; Table 2; Fig. 3b caption"
+    }
+   ],
+   "src": "Experimental section, Drug release; Drug release studies; Fig. 3 caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig. 3a: four methylene blue release curves versus time over one week in excess water at 34 °C.",
+  "Fig. 3b: the same four one-week release curves versus square root of time, with linear fits."
+ ],
+ "flags": [
+  "Table 1 lists vehicle components. Drug-free status for vehicle records is inferred. Labels ending in (MB) identify Fig. 3 methylene blue release samples.",
+  "Table 1 gives 24% W for W/GMO/GME. Fig. 5 gives 64:16:20 wt% GMO/GME/W. Tables 2–3 omit amounts, so their exact composition remains uncertain.",
+  "Tables 1–3 identify cubic phases without space groups. Null phase entries explicitly marked cubic in state preserve this distinction.",
+  "Drug release studies identify 34 °C exposure. Small-angle X-ray diffraction methods specify 20 °C analysis.",
+  "Drug release studies give no methylene blue loading, salt form, numerical cumulative release percentages, or slope units.",
+  "Drug release studies give two fits for transitioning formulations without individual assignments. The repeated alternatives represent the same pair of fits.",
+  "Table 3 prints uncertainties with ± but does not identify the statistic. The sd fields preserve those reported uncertainties.",
+  "Rheological characterization gives W/GMO/GME tan δ as 0.27 to 0.7. Table 3 gives 0.25 and 0.67 at 20 and 40 °C.",
+  "Rheological characterization ranks GMO/PG/W at least as stiff as GME/PG/W. Table 3 gives 25 and 50 kPa, respectively, at 20 °C.",
+  "Fig. 1 marks additional screened compositions graphically. Individual component amounts are unavailable in the supplied text."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

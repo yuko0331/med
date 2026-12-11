@@ -1,0 +1,151 @@
+{
+ "study_id": "36234833",
+ "formulations": [
+  {
+   "label": "Empty precursor solution",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "第 2.1 节报告 GMO 与水的质量比为 80:20，两者构成完整的空白前体。"
+  },
+  {
+   "label": "Drug-loaded precursor solution",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 79.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 19.9,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sertaconazole nitrate",
+     "wt_pct": 0.5,
+     "raw": "0.5% w/w",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按第 3.2 节将 0.5% w/w 解读为硝酸舍他康唑占载药前体总质量的比例。其余 99.50 wt% 按文中固定的 GMO 与水质量比 8:2 分配。"
+  },
+  {
+   "label": "Nile red-dyed drug-loaded precursor solution",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Nile red",
+     "canonical": "other:Nile red",
+     "class": "dye",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sertaconazole nitrate",
+     "wt_pct": null,
+     "raw": "0.5% w/w",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "染色前的载药前体含 GMO 79.60 wt%、水 19.90 wt% 和硝酸舍他康唑 0.50 wt%。第 2.1 节确认使用尼罗红，但未报告加入量，无法换算各成分占染色后样品总质量的百分比。"
+  },
+  {
+   "label": "Drug-loaded cubic phase + PSM 4%(w/w)",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water / SVF / PSM solution (aqueous phase)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "porcine stomach mucin",
+     "canonical": "other:porcine stomach mucin",
+     "class": "glycoprotein",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "sertaconazole nitrate",
+     "wt_pct": null,
+     "raw": "0.5% w/w in precursor",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "起始前体含 GMO 79.60 wt%、水 19.90 wt% 和硝酸舍他康唑 0.50 wt%。第 3.5 节明确给出猪胃黏蛋白（PSM）溶液浓度为 4% w/w。文中未给出该测试样品实际吸收的 SVF 质量，也未给出溶胀凝胶与 PSM 溶液的混合质量比，因此无法确定最终混合物中各成分的 wt%。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro sertaconazole nitrate release",
+   "label": "Drug-loaded precursor solution",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": null,
+   "how": "每袋硝酸舍他康唑剂量（mg）等于注入的前体质量（g）乘以 5.00 mg/g。第 3.7 节未报告每袋注入的前体质量或体积。",
+   "evidence": "The drug-loaded precursor solution was injected into the dialysis bag, sealed at the extremities with suitable clamps and immersed into 100 mL of acceptor medium"
+  }
+ ],
+ "flags": [
+  "图 8b 的 65.9 µg 是曲线记录的最大释放量。每袋初始药量未知，无法将该曲线可靠换算为释放百分比。第 3.2、3.3 节的 1 mL 前体用于相变或吸液试验，第 3.7 节的 100 mL 为接收介质体积，两者均不能用于确定每袋剂量。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

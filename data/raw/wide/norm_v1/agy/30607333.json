@@ -1,0 +1,102 @@
+{
+ "study_id": "30607333",
+ "formulations": [
+  {
+   "label": "LLCPNPs",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 0.21,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 99.7,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Isoleucine-Proline-Proline (IPP)",
+     "wt_pct": 0.09,
+     "raw": "equimolar with SPC; 3 mg/ml LLCPNPs dispersion",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Dry LLCPNPs precursor was formed by reacting equimolar IPP (C16H27N3O4, standard MW 325.41 g/mol) and SPC (MW 775 g/mol) in ethanol followed by solvent evaporation (dry complex: 70.43 wt% SPC, 29.57 wt% IPP). Initial hydration water during preparation ('a predetermined amount of the precursor was hydrated at a neutral pH') was removed by 24 h lyophilization (unreported for fresh dispersion assays). Composition is given for the dispersion as tested in the dynamic dialysis release study ('LLCPNPs dispersion (2 ml, 3 mg/ml)'), taking 3 mg/mL as total LLCPNPs mass concentration (0.30 wt% solids, 99.70 wt% aqueous phase) assuming dispersion density of 1.00 g/mL and no removal of unencapsulated IPP prior to lyophilization (IE = 93.72%)."
+  },
+  {
+   "label": "ENPs",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "Empty nanoparticles without IPP prepared by hydrating SPC at neutral pH, homogenizing, and probe-sonicating in the same manner as LLCPNPs, then lyophilizing. Neither the SPC mass nor the hydration water amount is reported in the article, and ENPs was not tested in the release study (if taken as the dry lyophilized solid analyzed by DSC alone, it consists solely of SPC)."
+  },
+  {
+   "label": "free IPP",
+   "state": "solution",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phosphate buffer solution (pH 7.4)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Isoleucine-Proline-Proline (IPP)",
+     "wt_pct": null,
+     "raw": "free IPP",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Free IPP comparator assayed in pH 7.4 phosphate buffer release medium by dynamic dialysis; neither the IPP concentration nor the sample volume placed in the dialysis bag is reported."
+  }
+ ],
+ "doses": [
+  {
+   "test": "IPP release by dynamic dialysis",
+   "label": "LLCPNPs",
+   "dose_mg": 1.77,
+   "sample_amount": "LLCPNPs dispersion (2 ml, 3 mg/ml)",
+   "area_cm2": null,
+   "how": "2 mL x 3 mg/mL = 6.0 mg LLCPNPs (1:1 molar SPC:IPP, MW 775 and 325.41 g/mol); 6.0 mg x (325.41 / 1100.41) = 1.77 mg IPP",
+   "evidence": "In-vitro release profiles were obtained using a dynamic dialysis technique by sealing of LLCPNPs dispersion (2 ml, 3 mg/ml) in a dialysis bag and incubating at 37±0.5 °C in phosphate buffer solution (pH 7.4) with total volume of 200 ml."
+  }
+ ],
+ "flags": [
+  "Pre-lyophilization hydration ratio during preparation is unreported ('A predetermined amount of the precursor was hydrated at a neutral pH'); LLCPNPs wt% composition is derived from the dispersion as tested in the release study ('LLCPNPs dispersion (2 ml, 3 mg/ml)').",
+  "In 'LLCPNPs dispersion (2 ml, 3 mg/ml)', 3 mg/mL was taken literally as LLCPNPs nanoparticle/complex concentration (giving 0.21 wt% SPC, 0.09 wt% IPP, 99.70 wt% water, and 1.77 mg IPP dose in 2 mL); verify whether the authors could have meant 3 mg IPP/mL instead (which would give 0.71 wt% SPC, 0.30 wt% IPP, 98.99 wt% water, and 6.0 mg IPP dose).",
+  "Abstract reports incorporation efficiency of 93.72%, and no purification/washing step is reported in Preparation prior to lyophilization or dialysis; if free IPP had been separated, incorporated IPP in 6 mg solids would be ~1.66 mg (~0.08 wt% in dispersion).",
+  "Sample volume and drug concentration for the 'free IPP' comparator in the dynamic dialysis test are not stated in the article."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

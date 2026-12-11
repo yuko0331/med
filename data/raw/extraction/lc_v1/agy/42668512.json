@@ -1,0 +1,497 @@
+{
+ "pmid": "42668512",
+ "pmcid": "PMC13524639",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Water-triggered in situ gelling phospholipid/GDO oil enema precursor forming a lamellar liquid crystalline gel upon contact with colonic fluid"
+ },
+ "system": "Soybean phosphatidylcholine (PC-98), glyceryl dioleate (GDO), propylene glycol, and anhydrous ethanol",
+ "route": {
+  "intended": "rectal (enema)",
+  "in_vivo": "rectal (mouse, flexible polyurethane catheter, 4 cm depth)"
+ },
+ "drugs": [
+  {
+   "name": "budesonide",
+   "salt_form": null,
+   "loading_raw": "35 mg per 1 g PG oil (also reported as 35 mg/mL)",
+   "src": "Methods: Preparation of PG oil; Results: Characteristics of PG oils"
+  }
+ ],
+ "comp_unit": "g per batch (liquid cosolvents in mL and drug loading in extra)",
+ "formulations": [
+  {
+   "label": "PG",
+   "comp": {
+    "PC-98": 4,
+    "GDO": 5
+   },
+   "extra": {
+    "anhydrous ethanol": "1 mL",
+    "propylene glycol": "1 mL"
+   },
+   "drug_loaded": false,
+   "note": "Blank PG oil precursor; PC-98 is soybean phosphatidylcholine (98%), GDO is glyceryl dioleate",
+   "src": "Methods: Preparation of PG oil"
+  },
+  {
+   "label": "BUD-PG",
+   "comp": {
+    "PC-98": 4,
+    "GDO": 5
+   },
+   "extra": {
+    "anhydrous ethanol": "1 mL",
+    "propylene glycol": "1 mL",
+    "budesonide": "35 mg per 1 g PG oil (also reported as 35 mg/mL)"
+   },
+   "drug_loaded": true,
+   "note": "Drug-loaded PG oil precursor; in vivo dose used 0.3 mg/kg in 0.2 mL/mouse",
+   "src": "Methods: Preparation of PG oil; Results: Characteristics of PG oils"
+  }
+ ],
+ "phase": [
+  {
+   "label": "PG",
+   "state": "precursor before hydration",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation (clear oil-like liquid)",
+   "src": "Methods: Preparation of PG oil; Results: Characteristics of PG oils"
+  },
+  {
+   "label": "PG",
+   "state": "spread on distilled water interface (gel-like film)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM and CLSM",
+   "src": "Results: Characteristics of PG oils; Fig 2D, 2E"
+  },
+  {
+   "label": "PG",
+   "state": "hydrated with 33% to 500% water relative to PG oil",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "vial tilting and PLM",
+   "src": "Methods: In situ sol-gel transition; Results: Characteristics of PG oils"
+  },
+  {
+   "label": "BUD-PG",
+   "state": "precursor before hydration (35 mg/mL BUD)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation (clear solution)",
+   "src": "Results: Characteristics of PG oils; Fig 2H"
+  },
+  {
+   "label": "BUD-PG",
+   "state": "gel after hydration (35 mg/mL BUD)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "optical microscopy and CLSM (inferred from PG PLM)",
+   "src": "Methods: In situ sol-gel transition; Results: Characteristics of PG oils; Fig 2I"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Phase diagram of PG/water mixture showing oil-like solution, W/O emulsion, semisolid gel (33%–500% water), and O/W emulsion zones",
+   "src": "Fig 2B; Results: Characteristics of PG oils"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "PG",
+   "sample": "gel",
+   "test": "other",
+   "value": 30,
+   "sd": null,
+   "unit": "g",
+   "cond": "adhesive strength test on colonic mucosa (sustained weight)",
+   "src": "Results: Characteristics of PG oils (Fig S2A)"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "BUD-PG"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "0.3 g BUD-PG oil on pre-wetted filter paper (2 cm diameter)",
+   "medium": "phosphate-buffered saline",
+   "medium_ph": 7.4,
+   "volume_ml": 200,
+   "temp_c": 37,
+   "agitation": "thermostatic shaker at 100 rpm",
+   "replacement": "equal volume (1 mL) of fresh medium",
+   "duration_raw": "48 h",
+   "sampling_raw": "predetermined time points (1 mL withdrawn)",
+   "figure": "Fig 2J",
+   "points": [],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "BUD-PG",
+   "is_control": false,
+   "species": "mouse (ICR, male, 6–8 weeks, 20–22 g)",
+   "route": "rectal (enema, 0.2 mL via catheter at 4 cm depth)",
+   "dose_raw": "0.3 mg/kg daily for 6 days (days 8–13)",
+   "sampling_raw": "daily monitoring; endpoint at day 14",
+   "metrics": [
+    {
+     "name": "body_weight_baseline_pct",
+     "value": 89.9,
+     "sd": 0.6,
+     "unit": "%"
+    },
+    {
+     "name": "DAI",
+     "value": 6.7,
+     "sd": 0.5,
+     "unit": "score"
+    },
+    {
+     "name": "colon_length",
+     "value": 7.8,
+     "sd": 0.5,
+     "unit": "cm"
+    },
+    {
+     "name": "spleen_index",
+     "value": 4.3,
+     "sd": 0.3,
+     "unit": "not reported"
+    },
+    {
+     "name": "IL-6_IHC",
+     "value": 6.2,
+     "sd": 1.7,
+     "unit": "%"
+    },
+    {
+     "name": "TNF-alpha_IHC",
+     "value": 7.8,
+     "sd": 1.8,
+     "unit": "%"
+    },
+    {
+     "name": "IL-1beta_IHC",
+     "value": 6.5,
+     "sd": 1.5,
+     "unit": "%"
+    },
+    {
+     "name": "MCP-1_IHC",
+     "value": 7.8,
+     "sd": 0.1,
+     "unit": "%"
+    },
+    {
+     "name": "histological_score_HE",
+     "value": 1.7,
+     "sd": 0.5,
+     "unit": "score"
+    },
+    {
+     "name": "collagen_area_Masson",
+     "value": 16.7,
+     "sd": 0.9,
+     "unit": "%"
+    },
+    {
+     "name": "collagen_area_Sirius_red",
+     "value": 17.8,
+     "sd": 2.1,
+     "unit": "%"
+    },
+    {
+     "name": "goblet_cell_density",
+     "value": 35.2,
+     "sd": 0.4,
+     "unit": "% cells/field"
+    },
+    {
+     "name": "ZO-1_expression",
+     "value": 23.6,
+     "sd": 0.6,
+     "unit": "%"
+    },
+    {
+     "name": "Occludin-1_expression",
+     "value": 24.8,
+     "sd": 0.1,
+     "unit": "%"
+    },
+    {
+     "name": "Claudin-5_expression",
+     "value": 29.5,
+     "sd": 2,
+     "unit": "%"
+    }
+   ],
+   "note": "4% DSS colitis model (n = 5); equilibrated at 37 °C before dosing",
+   "src": "Methods: Animal experiments; Results sections (Fig 3–6)"
+  },
+  {
+   "label": "PG",
+   "is_control": false,
+   "species": "mouse (ICR, male, 6–8 weeks, 20–22 g)",
+   "route": "rectal (enema, 0.2 mL via catheter at 4 cm depth)",
+   "dose_raw": "0.2 mL blank PG oil daily for 6 days (days 8–13)",
+   "sampling_raw": "daily monitoring; endpoint at day 14",
+   "metrics": [
+    {
+     "name": "colon_length",
+     "value": 7.0,
+     "sd": 0.6,
+     "unit": "cm"
+    },
+    {
+     "name": "histological_score_HE",
+     "value": 3.0,
+     "sd": 0.8,
+     "unit": "score"
+    }
+   ],
+   "note": "Blank PG oil carrier group in 4% DSS colitis model (n = 5)",
+   "src": "Methods: Animal experiments; Results sections (Fig 3, 5)"
+  },
+  {
+   "label": "BUD",
+   "is_control": true,
+   "species": "mouse (ICR, male, 6–8 weeks, 20–22 g)",
+   "route": "rectal (enema, 0.2 mL via catheter at 4 cm depth)",
+   "dose_raw": "0.3 mg/kg daily for 6 days in 0.5% CMC-Na (0.2 mL/mouse)",
+   "sampling_raw": "daily monitoring; endpoint at day 14",
+   "metrics": [
+    {
+     "name": "body_weight_baseline_pct",
+     "value": 85.5,
+     "sd": 0.4,
+     "unit": "%"
+    },
+    {
+     "name": "DAI",
+     "value": 8,
+     "sd": null,
+     "unit": "score"
+    },
+    {
+     "name": "colon_length",
+     "value": 7.1,
+     "sd": 0.5,
+     "unit": "cm"
+    },
+    {
+     "name": "spleen_index",
+     "value": 4.9,
+     "sd": 0.8,
+     "unit": "not reported"
+    },
+    {
+     "name": "IL-6_IHC",
+     "value": 18.7,
+     "sd": 0.5,
+     "unit": "%"
+    },
+    {
+     "name": "TNF-alpha_IHC",
+     "value": 17.9,
+     "sd": 1.2,
+     "unit": "%"
+    },
+    {
+     "name": "IL-1beta_IHC",
+     "value": 18.11,
+     "sd": 0.1,
+     "unit": "%"
+    },
+    {
+     "name": "MCP-1_IHC",
+     "value": 26.1,
+     "sd": 1.9,
+     "unit": "%"
+    },
+    {
+     "name": "histological_score_HE",
+     "value": 2.7,
+     "sd": 0.5,
+     "unit": "score"
+    },
+    {
+     "name": "collagen_area_Masson",
+     "value": 32.5,
+     "sd": 1.7,
+     "unit": "%"
+    },
+    {
+     "name": "collagen_area_Sirius_red",
+     "value": 22.5,
+     "sd": 1.4,
+     "unit": "%"
+    },
+    {
+     "name": "goblet_cell_density",
+     "value": 15.3,
+     "sd": 0.1,
+     "unit": "% cells/field"
+    },
+    {
+     "name": "ZO-1_expression",
+     "value": 17.7,
+     "sd": 0.4,
+     "unit": "%"
+    },
+    {
+     "name": "Occludin-1_expression",
+     "value": 19.5,
+     "sd": 1.6,
+     "unit": "%"
+    },
+    {
+     "name": "Claudin-5_expression",
+     "value": 19.8,
+     "sd": 0.7,
+     "unit": "%"
+    }
+   ],
+   "note": "Free BUD suspension positive control in 0.5% CMC-Na (n = 5)",
+   "src": "Methods: Animal experiments; Results sections (Fig 3–6)"
+  },
+  {
+   "label": "Control",
+   "is_control": true,
+   "species": "mouse (ICR, male, 6–8 weeks, 20–22 g)",
+   "route": "none",
+   "dose_raw": "none (untreated 4% DSS colitis)",
+   "sampling_raw": "daily monitoring; endpoint at day 14",
+   "metrics": [
+    {
+     "name": "DAI",
+     "value": 9.0,
+     "sd": 0.8,
+     "unit": "score"
+    },
+    {
+     "name": "IL-6_IHC",
+     "value": 25.3,
+     "sd": 1.7,
+     "unit": "%"
+    },
+    {
+     "name": "MCP-1_IHC",
+     "value": 33.1,
+     "sd": 4.4,
+     "unit": "%"
+    },
+    {
+     "name": "IL-1beta_IHC",
+     "value": 26.6,
+     "sd": 1.2,
+     "unit": "%"
+    },
+    {
+     "name": "TNF-alpha_IHC",
+     "value": 27.7,
+     "sd": 4.9,
+     "unit": "%"
+    },
+    {
+     "name": "histological_score_HE",
+     "value": 4.3,
+     "sd": 0.5,
+     "unit": "score"
+    },
+    {
+     "name": "collagen_area_Masson",
+     "value": 43.8,
+     "sd": 3.4,
+     "unit": "%"
+    }
+   ],
+   "note": "Untreated DSS colitis disease control; Abstract states Masson collagen as 48.5%",
+   "src": "Abstract; Methods: Animal experiments; Results sections (Fig 3–5)"
+  },
+  {
+   "label": "Normal",
+   "is_control": true,
+   "species": "mouse (ICR, male, 6–8 weeks, 20–22 g)",
+   "route": "rectal",
+   "dose_raw": "PBS or saline",
+   "sampling_raw": "daily monitoring; endpoint at day 14",
+   "metrics": [
+    {
+     "name": "daily_food_intake",
+     "value": 3.34,
+     "sd": null,
+     "unit": "g"
+    },
+    {
+     "name": "proinflammatory_cytokine_IHC",
+     "value": 2.4,
+     "sd": 0.5,
+     "unit": "%"
+    },
+    {
+     "name": "proinflammatory_cytokines_IHC_range",
+     "value": "2.4–3.5",
+     "sd": null,
+     "unit": "%"
+    },
+    {
+     "name": "collagen_area_Masson",
+     "value": 6.1,
+     "sd": 0.1,
+     "unit": "%"
+    }
+   ],
+   "note": "Healthy control mice (n = 5); no pharmacokinetic metrics reported in study",
+   "src": "Methods: Animal experiments; Results sections (Fig 3–5)"
+  }
+ ],
+ "digitize": [
+  "Fig 2J: in vitro release curves of 2 formulations (BUD suspension and BUD-PG gel) over 48 h",
+  "Fig 2B: phase diagram of PG/water mixture across water percentages",
+  "Fig 2G: contact angles of PG oil and water on 4 substrates",
+  "Fig 3C: body weight profiles of 5 mouse groups over 14 days"
+ ],
+ "flags": [
+  "PG oil mixes mass (4 g PC-98, 5 g GDO) and volume (1 mL ethanol, 1 mL propylene glycol); Conclusion says 50% w/w GDO",
+  "BUD loading reported as 35 mg per 1 g PG oil (Methods) and 35 mg/mL (Results)",
+  "In vivo BUD-PG regimen (0.3 mg/kg in 0.2 mL per 20–22 g mouse) implies lower concentration than 35 mg/mL, with dilution unspecified",
+  "Release medium (200 mL pH 7.4 PBS, no surfactant) may lack sink conditions for 0.3 g BUD-PG (BUD aqueous solubility 0.021 mg/mL)",
+  "Non-LC control (BUD suspension) was also tested in Fig 2J release (rapid release within 48 h)",
+  "Statistical analysis states mean ± SD, whereas Fig 4–6 captions state means ± SEM",
+  "Control Masson's trichrome collagen area is 48.5% in Abstract vs 43.8 ± 3.4% in Results; Normal control received PBS or saline",
+  "Lamellar phase (Lalpha) assigned from PLM optical anisotropy only (no SAXS reported); spleen index unit not reported"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

@@ -1,0 +1,248 @@
+{
+ "study_id": "JHYZSQ8Z",
+ "formulations": [
+  {
+   "label": "Coa-ASC16",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ASC16",
+     "canonical": "other:6-O-ascorbyl palmitate",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "5% dextrose solution",
+     "canonical": "other:dextrose",
+     "class": "carbohydrate",
+     "wt_pct": 4.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "5% dextrose solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 93.1,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "按凝胶和葡萄糖水溶液密度均为 1.00 g/mL 换算。每 100 g 凝胶含 2 g ASC16 和 98 g 的 5% 葡萄糖溶液，因此葡萄糖为 4.90 g。"
+  },
+  {
+   "label": "OVA/Coa-ASC16",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ASC16",
+     "canonical": "other:6-O-ascorbyl palmitate",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "5% dextrose solution",
+     "canonical": "other:dextrose",
+     "class": "carbohydrate",
+     "wt_pct": 4.89,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "5% dextrose solution; 0.9% NaCl saline solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 93.11,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "ovalbumin",
+     "wt_pct": 0.0,
+     "raw": "24 μg in 1 mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按凝胶及水溶液密度 1.00 g/mL、使用第 2.2 节所列 10 mg/mL OVA 生理盐水储液换算。每 1 mL 凝胶含 20 mg ASC16，24 μg OVA 对应 2.4 μL 储液，余下 977.6 mg 为 5% 葡萄糖溶液。生理盐水载体计入 water。OVA 舍入前为 0.00240 wt%。"
+  },
+  {
+   "label": "dye-OVA/Coa-ASC16",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "ASC16",
+     "canonical": "other:6-O-ascorbyl palmitate",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "5% dextrose solution",
+     "canonical": "other:dextrose",
+     "class": "carbohydrate",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "5% dextrose solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "IRDye® 680RD-labeled ovalbumin",
+     "wt_pct": 0.0,
+     "raw": "1.2 μg/site/mouse in 50 μL/site",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按凝胶密度 1.00 g/mL，标记 OVA 为 24 μg/mL，即 0.00240 wt%。文章给出了未标记 OVA 的储液浓度，但未交代染料偶联后样品的加入形态或体积，因此无法确定最终葡萄糖和水的各自占比。"
+  },
+  {
+   "label": "OVA/Coa-ASC16 (immunization)",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ASC16",
+     "canonical": "other:6-O-ascorbyl palmitate",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "5% dextrose solution",
+     "canonical": "other:dextrose",
+     "class": "carbohydrate",
+     "wt_pct": 4.89,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "5% dextrose solution; 0.9% NaCl saline solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 93.11,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "ovalbumin",
+     "wt_pct": 0.0,
+     "raw": "6.6 μg/mouse/dose in 250 μL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按凝胶及水溶液密度 1.00 g/mL、使用 10 mg/mL OVA 生理盐水储液换算。每剂 250 mg 含 5 mg ASC16，6.6 μg OVA 对应 0.66 μL 储液，余下 244.34 mg 为 5% 葡萄糖溶液。生理盐水载体计入 water。OVA 舍入前为 0.00264 wt%。"
+  },
+  {
+   "label": "OVA/CpG-ODN/Coa-ASC16",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "ASC16",
+     "canonical": "other:6-O-ascorbyl palmitate",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "5% dextrose solution",
+     "canonical": "other:dextrose",
+     "class": "carbohydrate",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "5% dextrose solution; 0.9% NaCl saline solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "ovalbumin",
+     "wt_pct": 0.0,
+     "raw": "6.6 μg/mouse/dose in 250 μL",
+     "how": "volume_to_wt"
+    },
+    {
+     "name": "CpG-ODN",
+     "wt_pct": 0.03,
+     "raw": "75 μg/mouse/dose in 250 μL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按凝胶密度 1.00 g/mL，OVA 和 CpG-ODN 分别为 0.00264 和 0.03000 wt%。葡萄糖与水相合计 97.97 wt%。第 2.2 节说明 CpG-ODN 储液以生理盐水配制，但未给出储液浓度或加入体积，因此无法拆分葡萄糖与水相。"
+  },
+  {
+   "label": "OVA/Coa-ASC16 (E-SEM)",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "ASC16",
+     "canonical": "other:6-O-ascorbyl palmitate",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "5% dextrose solution",
+     "canonical": "other:dextrose",
+     "class": "carbohydrate",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "5% dextrose solution; 0.9% NaCl saline solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "ovalbumin",
+     "wt_pct": null,
+     "raw": "OVA formulated with Coa-ASC16",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "第 2.3 节给出所有凝胶的 ASC16 浓度均为 2%（w/v），按凝胶密度 1.00 g/mL 换算。第 2.4 节仅确认显微样品含 OVA，未给出载量，因此 OVA、葡萄糖和水相的质量分数均无法单独确定。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro OVA release",
+   "label": "OVA/Coa-ASC16",
+   "dose_mg": 0.024,
+   "sample_amount": "1 mL of Coa-ASC16 loaded with OVA (24 μg)",
+   "area_cm2": 2.27,
+   "how": "每个 Franz 池供体室加入 24 μg OVA，折合 0.024 mg。按直径 17 mm 计算烧结圆盘的单面几何面积，π × (1.7/2)² = 2.27 cm²。",
+   "evidence": "A Plain sintered disc (17 mm diameter and 5 mm thickness) was placed between the donor and receptor compartment and 1 mL of Coa-ASC16 loaded with OVA (24 μg)"
+  }
+ ],
+ "flags": [
+  "area_cm2 为烧结圆盘的几何面积。文章未单独报告装配后实际暴露的有效扩散面积。",
+  "第 2.5 节还报告葡萄糖溶液对照每池含 24 μg OVA（0.024 mg）。输入未提供该对照的配方标签。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

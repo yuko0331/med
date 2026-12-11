@@ -1,0 +1,809 @@
+{
+ "task_id": "42860573_fig2",
+ "image_size": [
+  820,
+  820
+ ],
+ "panels": [
+  {
+   "panel": "D",
+   "kind": "release",
+   "plot_bbox_px": [
+    76,
+    246,
+    339,
+    399
+   ],
+   "x_axis": {
+    "title": null,
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 2,
+      "px": 129
+     },
+     {
+      "value": 5,
+      "px": 208
+     },
+     {
+      "value": 8,
+      "px": 286
+     },
+     {
+      "value": 9,
+      "px": 312
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "IFX released (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 399
+     },
+     {
+      "value": 20,
+      "px": 369
+     },
+     {
+      "value": 40,
+      "px": 338
+     },
+     {
+      "value": 60,
+      "px": 308
+     },
+     {
+      "value": 80,
+      "px": 277
+     },
+     {
+      "value": 100,
+      "px": 246
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "InflixiPrint",
+     "label": "InflixiPrint",
+     "style": "open white circles with black outline, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        76,
+        399
+       ]
+      },
+      {
+       "x": 2,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        129,
+        399
+       ]
+      },
+      {
+       "x": 5,
+       "y": 3.3,
+       "y_err": null,
+       "px": [
+        208,
+        394
+       ]
+      },
+      {
+       "x": 8,
+       "y": 9.2,
+       "y_err": null,
+       "px": [
+        286,
+        385
+       ]
+      },
+      {
+       "x": 9,
+       "y": 13.8,
+       "y_err": null,
+       "px": [
+        312,
+        378
+       ]
+      }
+     ],
+     "note": "At 0, 2, and 5 h, markers overlap with InflixiCaps; at 5 h the circle is hidden behind the filled black square of InflixiCaps."
+    },
+    {
+     "legend": "InflixiCaps",
+     "label": "InflixiCaps",
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        76,
+        399
+       ]
+      },
+      {
+       "x": 2,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        129,
+        399
+       ]
+      },
+      {
+       "x": 5,
+       "y": 3.3,
+       "y_err": null,
+       "px": [
+        208,
+        394
+       ]
+      },
+      {
+       "x": 8,
+       "y": 15.7,
+       "y_err": 7.5,
+       "px": [
+        286,
+        375
+       ]
+      },
+      {
+       "x": 9,
+       "y": 28.9,
+       "y_err": null,
+       "px": [
+        312,
+        355
+       ]
+      }
+     ],
+     "note": "At 0 and 2 h, markers overlap with InflixiPrint at 0%. At 8 h, the lower error bar cap crosses inside the open circle of InflixiPrint."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "No x-axis title is printed beneath the tick labels; phase annotations inside the plot indicate 2h in HCl (0-2 h), 6h in FaSSIF (2-8 h), and 1h in FaSSCoF (8-9 h)."
+  },
+  {
+   "panel": "E",
+   "kind": "release",
+   "plot_bbox_px": [
+    474,
+    274,
+    660,
+    395
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 474
+     },
+     {
+      "value": 2,
+      "px": 520
+     },
+     {
+      "value": 4,
+      "px": 565
+     },
+     {
+      "value": 6,
+      "px": 611
+     },
+     {
+      "value": 8,
+      "px": 657
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "IFX released (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 395
+     },
+     {
+      "value": 25,
+      "px": 365
+     },
+     {
+      "value": 50,
+      "px": 334
+     },
+     {
+      "value": 75,
+      "px": 304
+     },
+     {
+      "value": 100,
+      "px": 274
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "PBS",
+     "label": "InflixiGel",
+     "style": "filled light-grey circles with black outline, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        474,
+        395
+       ]
+      },
+      {
+       "x": 4,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        565,
+        395
+       ]
+      },
+      {
+       "x": 6,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        611,
+        395
+       ]
+      },
+      {
+       "x": 8,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        657,
+        395
+       ]
+      }
+     ],
+     "note": "Markers are drawn only at 0, 4, 6, and 8 h (no markers at 1 or 2 h)."
+    },
+    {
+     "legend": "PBS w/ Lipase",
+     "label": "InflixiGel",
+     "style": "filled light-grey squares with black outline, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        474,
+        395
+       ]
+      },
+      {
+       "x": 1,
+       "y": 5.0,
+       "y_err": null,
+       "px": [
+        497,
+        389
+       ]
+      },
+      {
+       "x": 2,
+       "y": 9.1,
+       "y_err": null,
+       "px": [
+        520,
+        384
+       ]
+      },
+      {
+       "x": 4,
+       "y": 14.0,
+       "y_err": null,
+       "px": [
+        565,
+        378
+       ]
+      },
+      {
+       "x": 6,
+       "y": 18.2,
+       "y_err": null,
+       "px": [
+        611,
+        373
+       ]
+      },
+      {
+       "x": 8,
+       "y": 21.5,
+       "y_err": null,
+       "px": [
+        657,
+        369
+       ]
+      }
+     ],
+     "note": "At 0 h, marker is hidden behind the PBS circle."
+    },
+    {
+     "legend": "FaSSCoF",
+     "label": "InflixiGel",
+     "style": "filled black circles, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        474,
+        395
+       ]
+      },
+      {
+       "x": 4,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        565,
+        395
+       ]
+      },
+      {
+       "x": 6,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        611,
+        395
+       ]
+      },
+      {
+       "x": 8,
+       "y": 1.7,
+       "y_err": null,
+       "px": [
+        657,
+        393
+       ]
+      }
+     ],
+     "note": "Markers are drawn at 0, 4, 6, and 8 h; hidden behind PBS at 0, 4, and 6 h, and partially behind PBS at 8 h."
+    },
+    {
+     "legend": "FaSSCoF w/ Lipase",
+     "label": "InflixiGel",
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        474,
+        395
+       ]
+      },
+      {
+       "x": 1,
+       "y": 5.8,
+       "y_err": null,
+       "px": [
+        497,
+        388
+       ]
+      },
+      {
+       "x": 2,
+       "y": 19.0,
+       "y_err": null,
+       "px": [
+        520,
+        372
+       ]
+      },
+      {
+       "x": 4,
+       "y": 55.4,
+       "y_err": 10.1,
+       "px": [
+        565,
+        328
+       ]
+      },
+      {
+       "x": 6,
+       "y": 82.6,
+       "y_err": 7.9,
+       "px": [
+        611,
+        295
+       ]
+      },
+      {
+       "x": 8,
+       "y": 94.2,
+       "y_err": 5.0,
+       "px": [
+        657,
+        281
+       ]
+      }
+     ],
+     "note": "At 0 h, marker is hidden behind PBS; at 1 h, marker is mostly hidden behind PBS w/ Lipase with its top edge visible just above."
+    },
+    {
+     "legend": "FeSSCoF",
+     "label": "InflixiGel",
+     "style": "open white circles with black outline, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        474,
+        395
+       ]
+      },
+      {
+       "x": 4,
+       "y": 1.7,
+       "y_err": null,
+       "px": [
+        565,
+        393
+       ]
+      },
+      {
+       "x": 6,
+       "y": 5.0,
+       "y_err": null,
+       "px": [
+        611,
+        389
+       ]
+      },
+      {
+       "x": 8,
+       "y": 13.2,
+       "y_err": 4.1,
+       "px": [
+        657,
+        379
+       ]
+      }
+     ],
+     "note": "Markers are drawn at 0, 4, 6, and 8 h; hidden behind PBS at 0 h and partially behind PBS at 4 h."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "All five plotted curves represent InflixiGel in different media. Several markers near 0% and at 1 h overlap. FeSSCoF with lipase (mentioned in text extraction) is not shown in the panel or legend."
+  },
+  {
+   "panel": "N",
+   "kind": "release",
+   "plot_bbox_px": [
+    501,
+    628,
+    764,
+    781
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 2,
+      "px": 554
+     },
+     {
+      "value": 5,
+      "px": 632
+     },
+     {
+      "value": 8,
+      "px": 711
+     },
+     {
+      "value": 9,
+      "px": 738
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "IFX released (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 781
+     },
+     {
+      "value": 20,
+      "px": 750
+     },
+     {
+      "value": 40,
+      "px": 719
+     },
+     {
+      "value": 60,
+      "px": 689
+     },
+     {
+      "value": 80,
+      "px": 658
+     },
+     {
+      "value": 100,
+      "px": 628
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "InflixiPrint",
+     "label": "InflixiPrint_rat",
+     "style": "open white circles with black outline, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        501,
+        781
+       ]
+      },
+      {
+       "x": 2,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        554,
+        781
+       ]
+      },
+      {
+       "x": 5,
+       "y": 16.3,
+       "y_err": 5.2,
+       "px": [
+        632,
+        756
+       ]
+      },
+      {
+       "x": 8,
+       "y": 41.7,
+       "y_err": 19.5,
+       "px": [
+        711,
+        717
+       ]
+      },
+      {
+       "x": 9,
+       "y": 46.3,
+       "y_err": 16.9,
+       "px": [
+        738,
+        710
+       ]
+      }
+     ],
+     "note": "Error bars are drawn one-sided (+SD upward). At 0 and 2 h, markers overlap with InflixiCaps and PowderCaps. At 9 h, the upper error bar stem extends into the filled black square of InflixiCaps (cap occluded around y=684 px, ~16.9%, or coinciding with the cap at y=677 px, ~21.5%)."
+    },
+    {
+     "legend": "InflixiCaps",
+     "label": "InflixiCaps_rat",
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        501,
+        781
+       ]
+      },
+      {
+       "x": 2,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        554,
+        781
+       ]
+      },
+      {
+       "x": 5,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        632,
+        781
+       ]
+      },
+      {
+       "x": 8,
+       "y": 32.6,
+       "y_err": null,
+       "px": [
+        711,
+        731
+       ]
+      },
+      {
+       "x": 9,
+       "y": 63.2,
+       "y_err": 4.6,
+       "px": [
+        738,
+        684
+       ]
+      }
+     ],
+     "note": "Error bars are drawn one-sided (+SD upward). At 0 and 2 h, markers overlap with the other two series. At 8 h, marker overlaps the lower part of PowderCaps and any small upper error bar is hidden behind PowderCaps."
+    },
+    {
+     "legend": "PowderCaps",
+     "label": "PowderCaps",
+     "style": "filled light-grey squares with black outline, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        501,
+        781
+       ]
+      },
+      {
+       "x": 2,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        554,
+        781
+       ]
+      },
+      {
+       "x": 5,
+       "y": 30.0,
+       "y_err": 12.4,
+       "px": [
+        632,
+        735
+       ]
+      },
+      {
+       "x": 8,
+       "y": 35.2,
+       "y_err": null,
+       "px": [
+        711,
+        727
+       ]
+      },
+      {
+       "x": 9,
+       "y": 35.2,
+       "y_err": 4.6,
+       "px": [
+        738,
+        727
+       ]
+      }
+     ],
+     "note": "Error bars are drawn one-sided (+SD upward). At 0 and 2 h, markers are hidden behind the other series. At 8 h, lower half of marker is occluded by InflixiCaps and its upper error bar stem enters the open circle of InflixiPrint (cap occluded)."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "Miniaturized (rat-sized) oral dosage forms tested sequentially in HCl (2 h), FaSSIF (6 h), and FaSSCoF (1 h). Error bars are drawn in the +SD direction only, with partial marker/error-bar occlusion at 8 h and 9 h."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "A",
+   "why": "Photographs of InflixiPrint disintegration in simulated fluids"
+  },
+  {
+   "panel": "B",
+   "why": "Single-timepoint (6 h) endpoint release bar and replicate scatter chart comparing media, not release versus time"
+  },
+  {
+   "panel": "C",
+   "why": "Lipolysis free fatty acid titration curve (excipient digestion, not drug release)"
+  },
+  {
+   "panel": "F",
+   "why": "Single-timepoint (8 h) endpoint release bar and replicate scatter chart comparing formulations, not release versus time"
+  },
+  {
+   "panel": "G",
+   "why": "Single-timepoint (8 h) storage stability bar and replicate scatter chart (t = 0 vs t = 4 weeks), not release versus time"
+  },
+  {
+   "panel": "H",
+   "why": "Schematic and dimensions of miniaturized InflixiPrint"
+  },
+  {
+   "panel": "I",
+   "why": "Average weight bar and scatter chart of miniaturized InflixiPrint"
+  },
+  {
+   "panel": "J",
+   "why": "Average weight bar and scatter chart of miniaturized InflixiPrint shell"
+  },
+  {
+   "panel": "K",
+   "why": "Average weight bar and scatter chart of miniaturized InflixiPrint core"
+  },
+  {
+   "panel": "L",
+   "why": "Schematic and average weight bar and scatter chart of miniaturized InflixiCaps"
+  },
+  {
+   "panel": "M",
+   "why": "Schematic and average weight bar and scatter chart of miniaturized PowderCaps"
+  }
+ ],
+ "flags": [
+  "Panels B, F, and G referenced in text extraction are single-timepoint endpoint bar charts rather than release-versus-time plots and were placed in skipped_panels.",
+  "FeSSCoF with lipase mentioned in text extraction for Panel E is not present in Panel E or its legend."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "ADVS-9999-e78234-g001.webp",
+  "size": [
+   820,
+   820
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

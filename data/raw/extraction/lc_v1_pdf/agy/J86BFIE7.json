@@ -1,0 +1,1076 @@
+{
+ "pmid": "42293391",
+ "pmcid": null,
+ "doi": "10.1016/j.mtbio.2026.103319",
+ "year": 2026,
+ "journal": "Materials Today Bio",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable low-ethanol in situ gel-forming lyotropic liquid crystal precursor for sustained local ropivacaine delivery"
+ },
+ "system": "PC (LIPOID S-100) and GMO with corn oil and ethanol",
+ "route": {
+  "intended": "perineural and subcutaneous local injection",
+  "in_vivo": "perineural (rat sciatic nerve, 23G) and subcutaneous (rat dorsal infiltration; KM mouse)"
+ },
+ "drugs": [
+  {
+   "name": "ropivacaine",
+   "salt_form": "hydrochloride",
+   "loading_raw": "5, 10, or 20 mg in 400 μL formulation (in vivo); not reported for in vitro release",
+   "src": "Section 4.1, 4.4, and 4.14"
+  },
+  {
+   "name": "indocyanine green",
+   "salt_form": null,
+   "loading_raw": "specific amount of ICG solution (not reported; surrogate dye for in vivo release)",
+   "src": "Section 2.5 and 4.10"
+  }
+ ],
+ "comp_unit": "parts by mass in PC:GMO ratio",
+ "formulations": [
+  {
+   "label": "F1",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "corn oil": "7% mass fraction",
+    "ethanol": "7% mass fraction"
+   },
+   "drug_loaded": false,
+   "note": "Optimized blank LCFS; also referred to as Blank LCFS",
+   "src": "Section 2.2, 2.4, and 4.4"
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "PC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "corn oil": "7% mass fraction",
+    "ethanol": "7% mass fraction"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2 and 4.4"
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "PC": 60,
+    "GMO": 40
+   },
+   "extra": {
+    "corn oil": "7% mass fraction",
+    "ethanol": "7% mass fraction"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2 and 4.4"
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "corn oil": "14% mass fraction",
+    "ethanol": "7% mass fraction"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2 and 4.4"
+  },
+  {
+   "label": "F5",
+   "comp": {
+    "PC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "corn oil": "14% mass fraction",
+    "ethanol": "7% mass fraction"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2 and 4.4"
+  },
+  {
+   "label": "F6",
+   "comp": {
+    "PC": 60,
+    "GMO": 40
+   },
+   "extra": {
+    "corn oil": "14% mass fraction",
+    "ethanol": "7% mass fraction"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2 and 4.4"
+  },
+  {
+   "label": "F7",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "corn oil": "28% mass fraction",
+    "ethanol": "7% mass fraction"
+   },
+   "drug_loaded": false,
+   "note": "Screened out after PLM",
+   "src": "Section 2.2 and 4.4"
+  },
+  {
+   "label": "F8",
+   "comp": {
+    "PC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "corn oil": "28% mass fraction",
+    "ethanol": "7% mass fraction"
+   },
+   "drug_loaded": false,
+   "note": "Screened out after PLM",
+   "src": "Section 2.2 and 4.4"
+  },
+  {
+   "label": "F9",
+   "comp": {
+    "PC": 60,
+    "GMO": 40
+   },
+   "extra": {
+    "corn oil": "28% mass fraction",
+    "ethanol": "7% mass fraction"
+   },
+   "drug_loaded": false,
+   "note": "Remained in solution state upon hydration; screened out",
+   "src": "Section 2.2 and 4.4"
+  },
+  {
+   "label": "Rop@F1",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "corn oil": "7% mass fraction",
+    "ethanol": "7% mass fraction",
+    "ropivacaine hydrochloride": "measured amount (not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Ropivacaine-loaded F1 used in in vitro release; selected as optimized Rop@LCFS",
+   "src": "Section 2.4, 4.4, and 4.9"
+  },
+  {
+   "label": "Rop@F2",
+   "comp": {
+    "PC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "corn oil": "7% mass fraction",
+    "ethanol": "7% mass fraction",
+    "ropivacaine hydrochloride": "measured amount (not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Ropivacaine-loaded F2 used in in vitro release",
+   "src": "Section 2.4, 4.4, and 4.9"
+  },
+  {
+   "label": "Rop@F3",
+   "comp": {
+    "PC": 60,
+    "GMO": 40
+   },
+   "extra": {
+    "corn oil": "7% mass fraction",
+    "ethanol": "7% mass fraction",
+    "ropivacaine hydrochloride": "measured amount (not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Ropivacaine-loaded F3 used in in vitro release",
+   "src": "Section 2.4, 4.4, and 4.9"
+  },
+  {
+   "label": "Rop@F4",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "corn oil": "14% mass fraction",
+    "ethanol": "7% mass fraction",
+    "ropivacaine hydrochloride": "measured amount (not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Ropivacaine-loaded F4 used in in vitro release",
+   "src": "Section 2.4, 4.4, and 4.9"
+  },
+  {
+   "label": "Rop@F5",
+   "comp": {
+    "PC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "corn oil": "14% mass fraction",
+    "ethanol": "7% mass fraction",
+    "ropivacaine hydrochloride": "measured amount (not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Ropivacaine-loaded F5 used in in vitro release",
+   "src": "Section 2.4, 4.4, and 4.9"
+  },
+  {
+   "label": "Rop@F6",
+   "comp": {
+    "PC": 60,
+    "GMO": 40
+   },
+   "extra": {
+    "corn oil": "14% mass fraction",
+    "ethanol": "7% mass fraction",
+    "ropivacaine hydrochloride": "measured amount (not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Ropivacaine-loaded F6 used in in vitro release",
+   "src": "Section 2.4, 4.4, and 4.9"
+  },
+  {
+   "label": "Rop@LCFS-L",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "corn oil": "7% mass fraction",
+    "ethanol": "7% mass fraction",
+    "ropivacaine": "5 mg per 400 μL formulation"
+   },
+   "drug_loaded": true,
+   "note": "Low-dose optimized Rop@LCFS (F1 vehicle) for in vivo studies",
+   "src": "Section 2.6 and 4.14"
+  },
+  {
+   "label": "Rop@LCFS-M",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "corn oil": "7% mass fraction",
+    "ethanol": "7% mass fraction",
+    "ropivacaine": "10 mg per 400 μL formulation"
+   },
+   "drug_loaded": true,
+   "note": "Medium-dose optimized Rop@LCFS (F1 vehicle) for in vivo studies",
+   "src": "Section 2.6, 2.8, 4.14, and 4.15"
+  },
+  {
+   "label": "Rop@LCFS-H",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "corn oil": "7% mass fraction",
+    "ethanol": "7% mass fraction",
+    "ropivacaine": "20 mg per 400 μL formulation"
+   },
+   "drug_loaded": true,
+   "note": "High-dose optimized Rop@LCFS (F1 vehicle) for in vivo studies",
+   "src": "Section 2.6 and 4.14"
+  },
+  {
+   "label": "ICG@LCFS",
+   "comp": {
+    "PC": 40,
+    "GMO": 60
+   },
+   "extra": {
+    "corn oil": "7% mass fraction",
+    "ethanol": "7% mass fraction",
+    "ICG solution": "specific amount (not reported)"
+   },
+   "drug_loaded": true,
+   "note": "ICG-loaded optimized F1 vehicle for in vivo fluorescence imaging",
+   "src": "Section 2.5 and 4.10"
+  }
+ ],
+ "phase": [
+  {
+   "label": "F1",
+   "state": "hydrated in excess PBS for 10 min",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2 and 4.6"
+  },
+  {
+   "label": "F2",
+   "state": "hydrated in excess PBS for 10 min",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2 and 4.6"
+  },
+  {
+   "label": "F3",
+   "state": "hydrated in excess PBS for 10 min",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2 and 4.6"
+  },
+  {
+   "label": "F4",
+   "state": "hydrated in excess PBS for 10 min",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "polycrystalline (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2 and 4.6"
+  },
+  {
+   "label": "F5",
+   "state": "hydrated in excess PBS for 10 min",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2 and 4.6"
+  },
+  {
+   "label": "F6",
+   "state": "hydrated in excess PBS for 10 min",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2 and 4.6"
+  },
+  {
+   "label": "F7",
+   "state": "hydrated in excess PBS for 10 min",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2 and 4.6"
+  },
+  {
+   "label": "F8",
+   "state": "hydrated in excess PBS for 10 min",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2 and 4.6"
+  },
+  {
+   "label": "F9",
+   "state": "hydrated in excess PBS for 10 min",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 2.2 and 4.6"
+  },
+  {
+   "label": "F1",
+   "state": "hydrated gel (hydration details not reported)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 2.4 text and Fig 3B caption"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": 300,
+   "sd": null,
+   "unit": "s",
+   "cond": "1 drop precursor contacted with aqueous FITC solution on slide (CLSM)",
+   "src": "Section 2.1 and 4.5"
+  },
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "≤ 30",
+   "sd": null,
+   "unit": "min",
+   "cond": "100 μL subcutaneous injection in KM mice in vivo",
+   "src": "Section 2.1"
+  },
+  {
+   "label": "F1",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel formed (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL precursor in 200 μL PBS after 12 h",
+   "src": "Section 2.2 and 4.5"
+  },
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel formed (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL precursor in 200 μL PBS after 12 h",
+   "src": "Section 2.2 and 4.5"
+  },
+  {
+   "label": "F3",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel formed (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL precursor in 200 μL PBS after 12 h",
+   "src": "Section 2.2 and 4.5"
+  },
+  {
+   "label": "F4",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel formed (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL precursor in 200 μL PBS after 12 h",
+   "src": "Section 2.2 and 4.5"
+  },
+  {
+   "label": "F5",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel formed (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL precursor in 200 μL PBS after 12 h",
+   "src": "Section 2.2 and 4.5"
+  },
+  {
+   "label": "F6",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel formed (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL precursor in 200 μL PBS after 12 h",
+   "src": "Section 2.2 and 4.5"
+  },
+  {
+   "label": "F7",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel formed (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL precursor in 200 μL PBS after 12 h",
+   "src": "Section 2.2 and 4.5"
+  },
+  {
+   "label": "F8",
+   "sample": "gel",
+   "test": "other",
+   "value": "gel formed (non-flowing)",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL precursor in 200 μL PBS after 12 h",
+   "src": "Section 2.2 and 4.5"
+  },
+  {
+   "label": "F9",
+   "sample": "other",
+   "test": "other",
+   "value": "remained in solution state",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "tube inversion: 400 μL precursor in 200 μL PBS after 12 h",
+   "src": "Section 2.2 and 4.5"
+  },
+  {
+   "label": "F1",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G''",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "0.1–10 Hz, 0.5% strain, 25 °C, after 12 h equilibration in PBS",
+   "src": "Section 2.3 and 4.8"
+  },
+  {
+   "label": "F2",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G''",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "0.1–10 Hz, 0.5% strain, 25 °C, after 12 h equilibration in PBS",
+   "src": "Section 2.3 and 4.8"
+  },
+  {
+   "label": "F3",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G''",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "0.1–10 Hz, 0.5% strain, 25 °C, after 12 h equilibration in PBS",
+   "src": "Section 2.3 and 4.8"
+  },
+  {
+   "label": "F4",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G''",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "0.1–10 Hz, 0.5% strain, 25 °C, after 12 h equilibration in PBS",
+   "src": "Section 2.3 and 4.8"
+  },
+  {
+   "label": "F5",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G''",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "0.1–10 Hz, 0.5% strain, 25 °C, after 12 h equilibration in PBS",
+   "src": "Section 2.3 and 4.8"
+  },
+  {
+   "label": "F6",
+   "sample": "gel",
+   "test": "other",
+   "value": "G' > G''",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "0.1–10 Hz, 0.5% strain, 25 °C, after 12 h equilibration in PBS",
+   "src": "Section 2.3 and 4.8"
+  },
+  {
+   "label": "F1",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable through 23G needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "400 μL perineural injection in SD rats",
+   "src": "Section 2.6 and 4.14"
+  },
+  {
+   "label": "Rop@LCFS-L",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable through 23G needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "400 μL perineural injection in SD rats",
+   "src": "Section 2.6 and 4.14"
+  },
+  {
+   "label": "Rop@LCFS-M",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable through 23G needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "400 μL perineural injection in SD rats",
+   "src": "Section 2.6 and 4.14"
+  },
+  {
+   "label": "Rop@LCFS-H",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "injectable through 23G needle",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "400 μL perineural injection in SD rats",
+   "src": "Section 2.6 and 4.14"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "Rop@F1",
+    "Rop@F2",
+    "Rop@F3",
+    "Rop@F4",
+    "Rop@F5",
+    "Rop@F6"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "100 μL precursor solution",
+   "medium": "PBS",
+   "medium_ph": 7.4,
+   "volume_ml": 8,
+   "temp_c": 37,
+   "agitation": "horizontal shaker at 100 rpm",
+   "replacement": "complete removal and replacement with equal volume of fresh PBS",
+   "duration_raw": "168 h (7 d)",
+   "sampling_raw": "0, 1, 2, 4, 8, 12, 24, 48, 84, 120, and 168 h",
+   "figure": "Fig 3A",
+   "points": [
+    {
+     "label": "Rop@F1",
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 53.19,
+     "pct_hi": null,
+     "sd": 2.66,
+     "src": "Section 2.4 text"
+    },
+    {
+     "label": "Rop@F4",
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 68.49,
+     "pct_hi": null,
+     "sd": 5.7,
+     "src": "Section 2.4 text"
+    },
+    {
+     "label": "Rop@F1",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 79.03,
+     "pct_hi": null,
+     "sd": 4.33,
+     "src": "Section 2.4 text"
+    },
+    {
+     "label": "Rop@F4",
+     "t_raw": 7,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 83.66,
+     "pct_hi": null,
+     "sd": 7.76,
+     "src": "Section 2.4 text"
+    }
+   ],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "Saline",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks old, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "400 μL 0.9% NaCl",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": "none",
+     "sd": null,
+     "unit": "qualitative"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": "none",
+     "sd": null,
+     "unit": "qualitative"
+    }
+   ],
+   "note": "Negative control in sciatic nerve block model (n=6)",
+   "src": "Section 2.6 and 4.14"
+  },
+  {
+   "label": "F1",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 8 weeks old, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "400 μL (0 mg Rop)",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": "none",
+     "sd": null,
+     "unit": "qualitative"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": "none",
+     "sd": null,
+     "unit": "qualitative"
+    }
+   ],
+   "note": "Reported as Blank LCFS in sciatic nerve block model (n=6)",
+   "src": "Section 2.6 and 4.14"
+  },
+  {
+   "label": "CBL",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks old, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "4 mg bupivacaine in 300 μL (1.3-1.6 mg/100 g)",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": 2.83,
+     "sd": 1.84,
+     "unit": "h"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": 3.67,
+     "sd": 1.51,
+     "unit": "h"
+    }
+   ],
+   "note": "Commercial bupivacaine liposome injection positive control (n=6)",
+   "src": "Section 2.6 and 4.14"
+  },
+  {
+   "label": "Free Rop-L",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks old, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "5 mg Rop in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": 2.0,
+     "sd": 1.1,
+     "unit": "h"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": 4.33,
+     "sd": 0.82,
+     "unit": "h"
+    }
+   ],
+   "note": "Free ropivacaine low-dose control in sciatic nerve block (n=6)",
+   "src": "Section 2.6 and 4.14"
+  },
+  {
+   "label": "Free Rop-M",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks old, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "10 mg Rop in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": 2.5,
+     "sd": 1.23,
+     "unit": "h"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": 4.0,
+     "sd": 1.27,
+     "unit": "h"
+    }
+   ],
+   "note": "Free ropivacaine medium-dose control in sciatic nerve block (n=6)",
+   "src": "Section 2.6 and 4.14"
+  },
+  {
+   "label": "Free Rop-H",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks old, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "20 mg Rop in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "systemic_toxicity",
+     "value": "lethal toxicity within 1 h",
+     "sd": null,
+     "unit": "qualitative"
+    }
+   ],
+   "note": "Caused limb twitching, respiratory depression, and death within 1 h (n=6)",
+   "src": "Section 2.6, Fig 5 caption, and Section 4.14"
+  },
+  {
+   "label": "Rop@LCFS-L",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 8 weeks old, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "5 mg Rop in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": 5.0,
+     "sd": 1.67,
+     "unit": "h"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": 5.33,
+     "sd": 1.63,
+     "unit": "h"
+    }
+   ],
+   "note": "Sciatic nerve block model (n=6)",
+   "src": "Section 2.6 and 4.14"
+  },
+  {
+   "label": "Rop@LCFS-M",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 8 weeks old, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "10 mg Rop in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": 24.33,
+     "sd": 8.43,
+     "unit": "h"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": 17.33,
+     "sd": 8.91,
+     "unit": "h"
+    }
+   ],
+   "note": "Sciatic nerve block model (n=6)",
+   "src": "Section 2.6 and 4.14"
+  },
+  {
+   "label": "Rop@LCFS-H",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 8 weeks old, 250-300 g)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "20 mg Rop in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_sensory_blockade_duration",
+     "value": 24.0,
+     "sd": 6.69,
+     "unit": "h"
+    },
+    {
+     "name": "effective_motor_blockade_duration",
+     "value": 21.67,
+     "sd": 8.8,
+     "unit": "h"
+    }
+   ],
+   "note": "Sciatic nerve block model; no observable systemic toxicity (n=6)",
+   "src": "Section 2.6 and 4.14"
+  },
+  {
+   "label": "Saline",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks old)",
+   "route": "subcutaneous infiltration (dorsal midline)",
+   "dose_raw": "400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_infiltration_blockade_duration",
+     "value": "none",
+     "sd": null,
+     "unit": "qualitative"
+    }
+   ],
+   "note": "Negative control in subcutaneous infiltration model (n=6)",
+   "src": "Section 2.8 and 4.15"
+  },
+  {
+   "label": "CBL",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks old)",
+   "route": "subcutaneous infiltration (dorsal midline)",
+   "dose_raw": "4 mg bupivacaine in 300 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_infiltration_blockade_duration",
+     "value": 3.0,
+     "sd": 2.37,
+     "unit": "h"
+    }
+   ],
+   "note": "Commercial bupivacaine liposome injection positive control (n=6)",
+   "src": "Section 2.8 and 4.15"
+  },
+  {
+   "label": "Free Rop-M",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks old)",
+   "route": "subcutaneous infiltration (dorsal midline)",
+   "dose_raw": "10 mg ropivacaine in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_infiltration_blockade_duration",
+     "value": 4.67,
+     "sd": 1.03,
+     "unit": "h"
+    }
+   ],
+   "note": "Free ropivacaine control in subcutaneous infiltration model (n=6)",
+   "src": "Section 2.8 and 4.15"
+  },
+  {
+   "label": "Rop@LCFS-M",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 8 weeks old)",
+   "route": "subcutaneous infiltration (dorsal midline)",
+   "dose_raw": "10 mg ropivacaine in 400 μL",
+   "sampling_raw": null,
+   "metrics": [
+    {
+     "name": "effective_infiltration_blockade_duration",
+     "value": 12.33,
+     "sd": 5.85,
+     "unit": "h"
+    }
+   ],
+   "note": "Subcutaneous infiltration anesthesia model (n=6)",
+   "src": "Section 2.8 and 4.15"
+  },
+  {
+   "label": "Free ICG",
+   "is_control": true,
+   "species": "rat (Sprague-Dawley, male, 8 weeks old)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "400 μL",
+   "sampling_raw": "3, 6, 12, 24, 48, 96, and 168 h",
+   "metrics": [
+    {
+     "name": "local_fluorescence_retention",
+     "value": "< 24",
+     "sd": null,
+     "unit": "h"
+    }
+   ],
+   "note": "Near-complete clearance within 24 h (n=3)",
+   "src": "Section 2.5 and 4.10"
+  },
+  {
+   "label": "ICG@LCFS",
+   "is_control": false,
+   "species": "rat (Sprague-Dawley, male, 8 weeks old)",
+   "route": "perineural (sciatic nerve, 23G)",
+   "dose_raw": "400 μL",
+   "sampling_raw": "3, 6, 12, 24, 48, 96, and 168 h",
+   "metrics": [
+    {
+     "name": "local_fluorescence_retention",
+     "value": "≥ 7",
+     "sd": null,
+     "unit": "day"
+    }
+   ],
+   "note": "Fluorescence signal remained detectable after 7 days (n=3)",
+   "src": "Section 2.5 and 4.10"
+  },
+  {
+   "label": "F1",
+   "is_control": false,
+   "species": "mouse (KM)",
+   "route": "subcutaneous",
+   "dose_raw": "100 μL precursor solution",
+   "sampling_raw": "30 min, 1, 7, 14, and 28 d",
+   "metrics": [
+    {
+     "name": "depot_persistence",
+     "value": "≥ 28",
+     "sd": null,
+     "unit": "day"
+    }
+   ],
+   "note": "Gel intact at 7 d; partially degraded residual gel at 28 d (n=3)",
+   "src": "Section 2.1, 2.5, and 4.13"
+  }
+ ],
+ "digitize": [
+  "Fig 2A: precursor viscosity of 6 blank formulations (F1–F6)",
+  "Fig 2B: precursor viscosity vs shear rate (0.1–100 s^-1) curves of 6 formulations (F1–F6)",
+  "Fig 2C: gel G' and G'' vs frequency (0.1–10 Hz) curves of 6 formulations (F1–F6)",
+  "Fig 2D: gel self-healing G' and G'' alternating strain (1% and 100%) curves of 6 formulations (F1–F6)",
+  "Fig 3A: in vitro ropivacaine release curves of 6 formulations (Rop@F1–Rop@F6) over 7 days, with 12 h inset",
+  "Fig 3B: SAXS scattering curve of optimized LCFS gel (F1)",
+  "Fig 3C: in vitro gel remaining mass curves of F1 in PBS with 4 ethanol concentrations over 28 days",
+  "Fig 4B: in vivo local fluorescence intensity curves of Free ICG and ICG@LCFS over 168 h (2 curves)",
+  "Fig 5B: paw withdrawal latency vs time curves of 8 surviving groups in rat sciatic nerve block",
+  "Fig 5E: motor blockade score vs time curves of 8 surviving groups in rat sciatic nerve block",
+  "Fig 7B: pain inhibition rate vs time curves of 4 groups in rat subcutaneous infiltration model"
+ ],
+ "flags": [
+  "Prescription table is in unseen Fig 1C; F1–F9 mapping to PC:GMO (40:60, 50:50, 60:40) and CO (7, 14, 28%) inferred from Section 2.2",
+  "PC:GMO given as mass ratios and ethanol (7%) / CO (7, 14, 28%) as mass fractions; exact lipid wt% not stated in text",
+  "Ropivacaine HCl loading in Rop@F1–Rop@F6 for in vitro release is not reported ('a measured amount', Section 4.4)",
+  "In vivo doses (5, 10, 20 mg Rop per 400 μL) do not specify whether expressed as free base or HCl salt",
+  "SAXS experimental details (hydration condition, temperature, d-spacing/q values, blank vs drug-loaded) are omitted from Section 4 Methods",
+  "F7 and F8 described as cubic from dark PLM field without SAXS confirmation; recorded as isotropic (PLM)",
+  "Quantitative rheology values for F1–F6 (viscosity, G', G'') appear only graphically in Fig 2A–D",
+  "Section 4.4 mentions PC:GMO ratios from 3:7 to 7:3, whereas Section 2.2 reports only 40:60, 50:50, and 60:40 (F1–F9)"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

@@ -1,0 +1,190 @@
+{
+ "study_id": "V6GD9UVW",
+ "drug": {
+  "name": "FITC-dextran (4000 Da); FITC-dextran (7100 Da); FITC-dextran (21,000 Da)",
+  "loading_raw": "",
+  "salt_form": ""
+ },
+ "comp_unit": "% (w/w) of lipid composition",
+ "FORMULATIONS": [
+  {
+   "label": "PHYT_only",
+   "comp": {
+    "OA": 0,
+    "ST": 0
+   },
+   "extra": {
+    "PHYT": "PHYT alone"
+   },
+   "drug_loaded": false,
+   "note": "Structural screening composition."
+  },
+  {
+   "label": "PHYT_OA5",
+   "comp": {
+    "OA": 5
+   },
+   "extra": {
+    "PHYT": "present"
+   },
+   "drug_loaded": false,
+   "note": "ST content unspecified for the low-pH cubic observation."
+  },
+  {
+   "label": "PHYT_OA10_ST0",
+   "comp": {
+    "OA": 10,
+    "ST": 0
+   },
+   "extra": {
+    "PHYT": "present"
+   },
+   "drug_loaded": false,
+   "note": "Structural screening composition."
+  },
+  {
+   "label": "PHYT_OA10_ST30",
+   "comp": {
+    "OA": 10,
+    "ST": 30
+   },
+   "extra": {
+    "PHYT": "present"
+   },
+   "drug_loaded": false,
+   "note": "Structural screening composition."
+  },
+  {
+   "label": "PHYT_OA25_ST0",
+   "comp": {
+    "OA": 25,
+    "ST": 0
+   },
+   "extra": {
+    "PHYT": "present"
+   },
+   "drug_loaded": false,
+   "note": "Endpoint of the OA-only screening series."
+  },
+  {
+   "label": "PHYT55_OA15_ST30",
+   "comp": {
+    "PHYT": 55,
+    "OA": 15,
+    "ST": 30
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Reported lipid recipe. Cubic water channel diameter 10.4 nm. SAXS sample loading unspecified."
+  },
+  {
+   "label": "PHYT65_OA20_ST15",
+   "comp": {
+    "PHYT": 65,
+    "OA": 20,
+    "ST": 15
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Reported lipid recipe. Cubic water channel diameter 6.1 nm. SAXS sample loading unspecified."
+  },
+  {
+   "label": "PHYT55_OA15_ST30_4000",
+   "comp": {
+    "PHYT": 55,
+    "OA": 15,
+    "ST": 30
+   },
+   "extra": {
+    "FITC-dextran": "4000 Da; loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Fig. 6A"
+  },
+  {
+   "label": "PHYT55_OA15_ST30_7100",
+   "comp": {
+    "PHYT": 55,
+    "OA": 15,
+    "ST": 30
+   },
+   "extra": {
+    "FITC-dextran": "7100 Da; loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Fig. 6A"
+  },
+  {
+   "label": "PHYT55_OA15_ST30_21000",
+   "comp": {
+    "PHYT": 55,
+    "OA": 15,
+    "ST": 30
+   },
+   "extra": {
+    "FITC-dextran": "21,000 Da; loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Fig. 6A"
+  },
+  {
+   "label": "PHYT65_OA20_ST15_4000",
+   "comp": {
+    "PHYT": 65,
+    "OA": 20,
+    "ST": 15
+   },
+   "extra": {
+    "FITC-dextran": "4000 Da; loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Fig. 6B"
+  },
+  {
+   "label": "PHYT65_OA20_ST15_7100",
+   "comp": {
+    "PHYT": 65,
+    "OA": 20,
+    "ST": 15
+   },
+   "extra": {
+    "FITC-dextran": "7100 Da; loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Fig. 6B"
+  },
+  {
+   "label": "PHYT65_OA20_ST15_21000",
+   "comp": {
+    "PHYT": 65,
+    "OA": 20,
+    "ST": 15
+   },
+   "extra": {
+    "FITC-dextran": "21,000 Da; loading unspecified"
+   },
+   "drug_loaded": true,
+   "note": "Fig. 6B"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Reversible pH-triggered FITC-dextran release, n = 3",
+   "labels": [
+    "PHYT55_OA15_ST30_4000",
+    "PHYT55_OA15_ST30_7100",
+    "PHYT55_OA15_ST30_21000",
+    "PHYT65_OA20_ST15_4000",
+    "PHYT65_OA20_ST15_7100",
+    "PHYT65_OA20_ST15_21000"
+   ],
+   "sample": "Approximately 200 mg of loaded matrix per microwell; custom holder inverted into a 24-well plate",
+   "medium": "Citrate buffer (pH 5.5) and PBS (pH 7.4), alternated every 5–7 days, starting with citrate buffer",
+   "volume_ml": 2,
+   "apparatus": "membraneless",
+   "figure": "Fig. 6A–B"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

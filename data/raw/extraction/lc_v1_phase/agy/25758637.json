@@ -1,0 +1,362 @@
+{
+ "pmid": "25758637",
+ "pmcid": "PMC4381959",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "other",
+  "reason": "Biophysical study of bulk monoolein cubic-HII phase behavior in excess water and sucrose solutions; no drug formulation"
+ },
+ "system": "Monoolein in excess water and aqueous sucrose solutions (0.5–3.0 mol/kg)",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "mol/kg (sucrose molality in aqueous solution)",
+ "formulations": [
+  {
+   "label": "MO_W_dens",
+   "comp": {},
+   "extra": {
+    "monoolein": "~10 mg (< 1 wt%; range 0.5–5 wt %)",
+    "milliQ water": "~1.2 g"
+   },
+   "drug_loaded": false,
+   "note": "Densimetry sample; > 1 wt % monoolein clumped more easily",
+   "src": "Section 2.1 text"
+  },
+  {
+   "label": "MO_W_excess",
+   "comp": {},
+   "extra": {
+    "monoolein": "in excess water",
+    "water": "excess (Table 3 water weight fraction: 0.25 in cubic, 0.23 in HII at 90 °C)"
+   },
+   "drug_loaded": false,
+   "note": "DSC kinetics unmeasurable due to pan leakage near 100 °C; structural data at 90 °C in Table 3",
+   "src": "Section 1, Section 2.2, Table 3"
+  },
+  {
+   "label": "MO_Suc0.5",
+   "comp": {
+    "sucrose": 0.5
+   },
+   "extra": {
+    "monoolein": "about 1 mg",
+    "sucrose solution": "about 10 mg"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc1.0",
+   "comp": {
+    "sucrose": 1.0
+   },
+   "extra": {
+    "monoolein": "about 1 mg",
+    "sucrose solution": "about 10 mg"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc1.5",
+   "comp": {
+    "sucrose": 1.5
+   },
+   "extra": {
+    "monoolein": "about 1 mg",
+    "sucrose solution": "about 10 mg"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc2.0",
+   "comp": {
+    "sucrose": 2.0
+   },
+   "extra": {
+    "monoolein": "about 1 mg",
+    "sucrose solution": "about 10 mg"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc2.5",
+   "comp": {
+    "sucrose": 2.5
+   },
+   "extra": {
+    "monoolein": "about 1 mg",
+    "sucrose solution": "about 10 mg"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc3.0",
+   "comp": {
+    "sucrose": 3.0
+   },
+   "extra": {
+    "monoolein": "about 1 mg",
+    "sucrose solution": "about 10 mg"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 2.2, Table 1, Table 2"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MO_W_dens",
+   "state": "excess milliQ water (< 1 wt% monoolein), held 50 °C for 3 days",
+   "temp_raw": "7–50 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "literature phase diagrams (densimetry sample)",
+   "src": "Section 2.1 and 3.1 text"
+  },
+  {
+   "label": "MO_W_excess",
+   "state": "excess water",
+   "temp_raw": "below room temperature to 90 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "literature (cited from refs 1, 2)",
+   "src": "Section 1 text"
+  },
+  {
+   "label": "MO_W_excess",
+   "state": "excess water",
+   "temp_raw": "> 90 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "literature (cited from refs 1, 2)",
+   "src": "Section 1 text"
+  },
+  {
+   "label": "MO_W_excess",
+   "state": "excess water at cubic-HII transition (water weight fraction 0.25, 6.6 waters/lipid)",
+   "temp_raw": "90 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 70.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "cited from Briggs et al. (ref 1)",
+   "src": "Table 3"
+  },
+  {
+   "label": "MO_W_excess",
+   "state": "excess water at cubic-HII transition (water weight fraction 0.23, 5.9 waters/lipid)",
+   "temp_raw": "90 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 53.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "cited from Briggs et al. (ref 1)",
+   "src": "Table 3"
+  },
+  {
+   "label": "MO_W_excess",
+   "state": "extrapolated equilibrium transition at 0 mol/kg sucrose in excess water",
+   "temp_raw": "90.0 °C",
+   "with_drug": false,
+   "phase": "Pn3m+H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC extrapolation",
+   "src": "Section 3.3 text and Fig 5 caption"
+  },
+  {
+   "label": "MO_Suc0.5",
+   "state": "excess 0.5 mol/kg sucrose solution (~1 mg monoolein + ~10 mg solution)",
+   "temp_raw": "below cubic-HII transition (~20–90 °C DSC scan range)",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC",
+   "src": "Section 2.2, Section 3.3, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc0.5",
+   "state": "excess 0.5 mol/kg sucrose solution (~1 mg monoolein + ~10 mg solution)",
+   "temp_raw": "above cubic-HII transition (~20–90 °C DSC scan range)",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC",
+   "src": "Section 2.2, Section 3.3, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc1.0",
+   "state": "excess 1.0 mol/kg sucrose solution (~1 mg monoolein + ~10 mg solution)",
+   "temp_raw": "below cubic-HII transition (~20–90 °C DSC scan range)",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC",
+   "src": "Section 2.2, Section 3.3, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc1.0",
+   "state": "excess 1.0 mol/kg sucrose solution (~1 mg monoolein + ~10 mg solution)",
+   "temp_raw": "above cubic-HII transition (~20–90 °C DSC scan range)",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC",
+   "src": "Section 2.2, Section 3.3, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc1.5",
+   "state": "excess 1.5 mol/kg sucrose solution (~1 mg monoolein + ~10 mg solution)",
+   "temp_raw": "below cubic-HII transition (~20–90 °C DSC scan range)",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC",
+   "src": "Section 2.2, Section 3.3, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc1.5",
+   "state": "excess 1.5 mol/kg sucrose solution (~1 mg monoolein + ~10 mg solution)",
+   "temp_raw": "above cubic-HII transition (~20–90 °C DSC scan range)",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC",
+   "src": "Section 2.2, Section 3.3, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc2.0",
+   "state": "excess 2.0 mol/kg sucrose solution (~1 mg monoolein + ~10 mg solution)",
+   "temp_raw": "below cubic-HII transition (~20–90 °C DSC scan range)",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC",
+   "src": "Section 2.2, Section 3.3, Fig 3, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc2.0",
+   "state": "excess 2.0 mol/kg sucrose solution (~1 mg monoolein + ~10 mg solution)",
+   "temp_raw": "above cubic-HII transition (~20–90 °C DSC scan range)",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC",
+   "src": "Section 2.2, Section 3.3, Fig 3, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc2.5",
+   "state": "excess 2.5 mol/kg sucrose solution (~1 mg monoolein + ~10 mg solution)",
+   "temp_raw": "below cubic-HII transition (~20–90 °C DSC scan range)",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC",
+   "src": "Section 2.2, Section 3.3, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc2.5",
+   "state": "excess 2.5 mol/kg sucrose solution (~1 mg monoolein + ~10 mg solution)",
+   "temp_raw": "above cubic-HII transition (~20–90 °C DSC scan range)",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC",
+   "src": "Section 2.2, Section 3.3, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc3.0",
+   "state": "excess 3.0 mol/kg sucrose solution (~1 mg monoolein + ~10 mg solution)",
+   "temp_raw": "below cubic-HII transition (~20–90 °C DSC scan range)",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC",
+   "src": "Section 2.2, Section 3.3, Table 1, Table 2"
+  },
+  {
+   "label": "MO_Suc3.0",
+   "state": "excess 3.0 mol/kg sucrose solution (~1 mg monoolein + ~10 mg solution)",
+   "temp_raw": "above cubic-HII transition (~20–90 °C DSC scan range)",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "DSC",
+   "src": "Section 2.2, Section 3.3, Table 1, Table 2"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Kinetic and equilibrium diagram of monoolein in excess sucrose solutions (0–3.0 mol/kg, ~20–90 °C), cubic (Pn3m) and HII phases",
+   "src": "Fig 5"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3: DSC heating and cooling scans of monoolein in 2 mol/kg sucrose solution at 5 ramp rates",
+  "Fig 4: heating vs cooling cubic-HII transition temperatures for monoolein in 0.5–3.0 mol/kg sucrose solutions",
+  "Fig 5: kinetic and equilibrium phase diagram of monoolein in 0–3.0 mol/kg sucrose solutions (~20–90 °C), cubic and HII"
+ ],
+ "flags": [
+  "Biophysical study of monoolein phase transition kinetics and density in water and sucrose solutions; no drug or release data",
+  "Cubic phase in sucrose solutions is assigned Pn3m via DSC continuity with pure-water D-surface cubic phase; no SAXS performed",
+  "Per-sample transition temperatures for 0.5–3.0 mol/kg sucrose are only in Fig 4–5; equilibrium fit has intercept 90.0 °C, slope -19.8 °C/(mol/kg)",
+  "Table 3 lattice parameters (70.5 Å, 53.9 Å) and phase water weight fractions (0.25, 0.23) are cited from Briggs et al.",
+  "New monoolein density reported: 0.957 g/cm3 (619 Å3) at 90 °C in Table 3; linear V(T) fits around 24 °C in Fig 2"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1+prompt_v1_phase_addendum.md"
+}

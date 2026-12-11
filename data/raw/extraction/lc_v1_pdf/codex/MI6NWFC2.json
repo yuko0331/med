@@ -1,0 +1,676 @@
+{
+ "pmid": "11794810",
+ "pmcid": null,
+ "doi": "10.1081/ddc-100108370",
+ "year": 2001,
+ "journal": "Drug Development and Industrial Pharmacy",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Acyclovir crystals were suspended in a preformed bulk GMO–water cubic phase evaluated for topical drug release."
+ },
+ "system": "GMO-90 and water with suspended micronized or nonmicronized acyclovir",
+ "route": {
+  "intended": "topical cutaneous",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "acyclovir",
+   "salt_form": null,
+   "loading_raw": "1%–40% w/w for phase screening, 1%–5% w/w for release",
+   "src": "Results, Solubility and Homogeneity of Acyclovir, and Release of Acyclovir"
+  }
+ ],
+ "comp_unit": "% w/w of whole formulation",
+ "formulations": [
+  {
+   "label": "reference sample",
+   "comp": {
+    "GMO": 65,
+    "water": 35
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "1%, micronized",
+   "comp": {},
+   "extra": {
+    "GMO:water": "65%:35% w/w in vehicle",
+    "acyclovir": "1% w/w, micronized"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 1 legend and caption, Table 2"
+  },
+  {
+   "label": "1%, nonmicronized",
+   "comp": {},
+   "extra": {
+    "GMO:water": "65%:35% w/w in vehicle",
+    "acyclovir": "1% w/w, nonmicronized"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 1 legend and caption, Table 2"
+  },
+  {
+   "label": "2%, micronized",
+   "comp": {},
+   "extra": {
+    "GMO:water": "65%:35% w/w in vehicle",
+    "acyclovir": "2% w/w, micronized"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 1 legend and caption, Table 2"
+  },
+  {
+   "label": "2.5%, micronized",
+   "comp": {},
+   "extra": {
+    "GMO:water": "65%:35% w/w in vehicle",
+    "acyclovir": "2.5% w/w, micronized"
+   },
+   "drug_loaded": true,
+   "note": "X-ray diffraction sample.",
+   "src": "Results, X-Ray Diffraction Measurements"
+  },
+  {
+   "label": "2.5%, nonmicronized",
+   "comp": {},
+   "extra": {
+    "GMO:water": "65%:35% w/w in vehicle",
+    "acyclovir": "2.5% w/w, nonmicronized"
+   },
+   "drug_loaded": true,
+   "note": "X-ray diffraction sample.",
+   "src": "Results, X-Ray Diffraction Measurements"
+  },
+  {
+   "label": "3%, micronized",
+   "comp": {},
+   "extra": {
+    "GMO:water": "65%:35% w/w in vehicle",
+    "acyclovir": "3% w/w, micronized"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 1 legend and caption, Table 2"
+  },
+  {
+   "label": "4%, micronized",
+   "comp": {},
+   "extra": {
+    "GMO:water": "65%:35% w/w in vehicle",
+    "acyclovir": "4% w/w, micronized"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Fig 1 legend and caption, Table 2"
+  },
+  {
+   "label": "5%, micronized",
+   "comp": {
+    "GMO": 61.8,
+    "water": 33.3,
+    "acyclovir": 5.0
+   },
+   "extra": {
+    "acyclovir quality": "micronized"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1, footnote a, and Fig 1 legend"
+  },
+  {
+   "label": "5%, nonmicronized",
+   "comp": {
+    "GMO": 61.8,
+    "water": 33.3,
+    "acyclovir": 5.0
+   },
+   "extra": {
+    "acyclovir quality": "nonmicronized"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1, footnote b, and Fig 1 legend"
+  },
+  {
+   "label": "10.0%, micronized",
+   "comp": {},
+   "extra": {
+    "GMO:water": "65%:35% w/w in vehicle",
+    "acyclovir": "10.0% w/w, micronized"
+   },
+   "drug_loaded": true,
+   "note": "X-ray diffraction sample.",
+   "src": "Results, X-Ray Diffraction Measurements"
+  },
+  {
+   "label": "10.0%, nonmicronized",
+   "comp": {},
+   "extra": {
+    "GMO:water": "65%:35% w/w in vehicle",
+    "acyclovir": "10.0% w/w, nonmicronized"
+   },
+   "drug_loaded": true,
+   "note": "X-ray diffraction sample.",
+   "src": "Results, X-Ray Diffraction Measurements"
+  },
+  {
+   "label": "40%",
+   "comp": {},
+   "extra": {
+    "GMO:water": "65%:35% w/w in vehicle",
+    "acyclovir": "40% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Upper endpoint of microscopy screening. The text names both particle qualities collectively.",
+   "src": "Results, Solubility and Homogeneity of Acyclovir"
+  }
+ ],
+ "phase": [
+  {
+   "label": "reference sample",
+   "state": "equilibrated bulk, temperature scan",
+   "temp_raw": "20°C–70°C",
+   "with_drug": false,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "low-angle X-ray diffraction",
+   "src": "Results, X-Ray Diffraction Measurements"
+  },
+  {
+   "label": "2.5%, micronized",
+   "state": "equilibrated bulk, temperature scan",
+   "temp_raw": "20°C–70°C",
+   "with_drug": true,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "low-angle X-ray diffraction",
+   "src": "Results, X-Ray Diffraction Measurements"
+  },
+  {
+   "label": "2.5%, nonmicronized",
+   "state": "equilibrated bulk, temperature scan",
+   "temp_raw": "20°C–70°C",
+   "with_drug": true,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "low-angle X-ray diffraction",
+   "src": "Results, X-Ray Diffraction Measurements"
+  },
+  {
+   "label": "5%, micronized",
+   "state": "equilibrated bulk, temperature scan",
+   "temp_raw": "20°C–70°C",
+   "with_drug": true,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "low-angle X-ray diffraction",
+   "src": "Results, X-Ray Diffraction Measurements"
+  },
+  {
+   "label": "5%, nonmicronized",
+   "state": "equilibrated bulk, temperature scan",
+   "temp_raw": "20°C–70°C",
+   "with_drug": true,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "low-angle X-ray diffraction",
+   "src": "Results, X-Ray Diffraction Measurements"
+  },
+  {
+   "label": "10.0%, micronized",
+   "state": "equilibrated bulk, temperature scan",
+   "temp_raw": "20°C–70°C",
+   "with_drug": true,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "low-angle X-ray diffraction",
+   "src": "Results, X-Ray Diffraction Measurements"
+  },
+  {
+   "label": "10.0%, nonmicronized",
+   "state": "equilibrated bulk, temperature scan",
+   "temp_raw": "20°C–70°C",
+   "with_drug": true,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "low-angle X-ray diffraction",
+   "src": "Results, X-Ray Diffraction Measurements"
+  },
+  {
+   "label": "reference sample",
+   "state": "equilibrated bulk",
+   "temp_raw": "37°C",
+   "with_drug": false,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": 53.2,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "low-angle X-ray diffraction",
+   "src": "Table 1"
+  },
+  {
+   "label": "reference sample",
+   "state": "equilibrated bulk",
+   "temp_raw": "37°C",
+   "with_drug": false,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": 43.4,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "low-angle X-ray diffraction",
+   "src": "Table 1"
+  },
+  {
+   "label": "reference sample",
+   "state": "equilibrated bulk",
+   "temp_raw": "37°C",
+   "with_drug": false,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": 26.8,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "low-angle X-ray diffraction",
+   "src": "Table 1"
+  },
+  {
+   "label": "5%, micronized",
+   "state": "equilibrated bulk",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": 61.7,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "low-angle X-ray diffraction",
+   "src": "Table 1, row a"
+  },
+  {
+   "label": "5%, micronized",
+   "state": "equilibrated bulk",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": 51.4,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "low-angle X-ray diffraction",
+   "src": "Table 1, row a"
+  },
+  {
+   "label": "5%, micronized",
+   "state": "equilibrated bulk",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": 35.9,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "low-angle X-ray diffraction",
+   "src": "Table 1, row a"
+  },
+  {
+   "label": "5%, micronized",
+   "state": "equilibrated bulk",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": 29.9,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "low-angle X-ray diffraction",
+   "src": "Table 1, row a"
+  },
+  {
+   "label": "5%, nonmicronized",
+   "state": "equilibrated bulk",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": 61.7,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "low-angle X-ray diffraction",
+   "src": "Table 1, row b"
+  },
+  {
+   "label": "5%, nonmicronized",
+   "state": "equilibrated bulk",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": 51.4,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "low-angle X-ray diffraction",
+   "src": "Table 1, row b"
+  },
+  {
+   "label": "5%, nonmicronized",
+   "state": "equilibrated bulk",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": 35.9,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "low-angle X-ray diffraction",
+   "src": "Table 1, row b"
+  },
+  {
+   "label": "5%, nonmicronized",
+   "state": "equilibrated bulk",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "cubic (space group unresolved)",
+   "spacing_value": 29.9,
+   "spacing_unit": "Å",
+   "spacing_type": "d_spacing",
+   "method": "low-angle X-ray diffraction",
+   "src": "Table 1, row b"
+  },
+  {
+   "label": "1%, micronized",
+   "state": "equilibrated bulk before release",
+   "temp_raw": "22°C and 37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Solubility and Homogeneity of Acyclovir"
+  },
+  {
+   "label": "1%, nonmicronized",
+   "state": "equilibrated bulk before release",
+   "temp_raw": "22°C and 37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Solubility and Homogeneity of Acyclovir"
+  },
+  {
+   "label": "2%, micronized",
+   "state": "equilibrated bulk before release",
+   "temp_raw": "22°C and 37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Solubility and Homogeneity of Acyclovir"
+  },
+  {
+   "label": "3%, micronized",
+   "state": "equilibrated bulk before release",
+   "temp_raw": "22°C and 37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Solubility and Homogeneity of Acyclovir"
+  },
+  {
+   "label": "4%, micronized",
+   "state": "equilibrated bulk before release",
+   "temp_raw": "22°C and 37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Solubility and Homogeneity of Acyclovir"
+  },
+  {
+   "label": "40%",
+   "state": "equilibrated bulk, upper screening endpoint",
+   "temp_raw": "22°C and 37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Solubility and Homogeneity of Acyclovir"
+  },
+  {
+   "label": "1%, micronized",
+   "state": "after Franz cell release",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Release of Acyclovir, and Fig 1 legend"
+  },
+  {
+   "label": "1%, nonmicronized",
+   "state": "after Franz cell release",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Release of Acyclovir, and Fig 1 legend"
+  },
+  {
+   "label": "2%, micronized",
+   "state": "after Franz cell release",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Release of Acyclovir, and Fig 1 legend"
+  },
+  {
+   "label": "3%, micronized",
+   "state": "after Franz cell release",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Release of Acyclovir, and Fig 1 legend"
+  },
+  {
+   "label": "4%, micronized",
+   "state": "after Franz cell release",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Release of Acyclovir, and Fig 1 legend"
+  },
+  {
+   "label": "5%, micronized",
+   "state": "after Franz cell release",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Release of Acyclovir, and Fig 1 legend"
+  },
+  {
+   "label": "5%, nonmicronized",
+   "state": "after Franz cell release",
+   "temp_raw": "37°C",
+   "with_drug": true,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "polarized light microscopy",
+   "src": "Results, Release of Acyclovir, and Fig 1 legend"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "Acyclovir release from cubic phase suspensions",
+   "labels": [
+    "1%, micronized",
+    "1%, nonmicronized",
+    "2%, micronized",
+    "3%, micronized",
+    "4%, micronized",
+    "5%, micronized",
+    "5%, nonmicronized"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": null,
+   "sample": "about 300–350 mg spread over 1.8 cm² of cellulose membrane",
+   "medium": "isotonic 0.05 M phosphate buffer",
+   "medium_ph": 6.5,
+   "volume_ml": 6.8,
+   "temp_c": 37,
+   "agitation": "magnetic stirring at about 100 rpm",
+   "replacement": "2-ml samples replaced with fresh receptor medium",
+   "duration_raw": "24 h",
+   "sampling_raw": "at appropriate intervals",
+   "figure": "Figs 1–3",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "1%, micronized",
+     "model": "Higuchi",
+     "params": "k = 380 ± 50 mg h¹⁄², n = 3, correlation coefficient = 0.9996",
+     "src": "Table 2, row 1a"
+    },
+    {
+     "label": "1%, nonmicronized",
+     "model": "Higuchi",
+     "params": "k = 400 mg h¹⁄², n = 2, correlation coefficient = 0.9997",
+     "src": "Table 2, row 1b"
+    },
+    {
+     "label": "2%, micronized",
+     "model": "Higuchi",
+     "params": "k = 590 mg h¹⁄², n = 2, correlation coefficient = 0.9998",
+     "src": "Table 2, row 2a"
+    },
+    {
+     "label": "3%, micronized",
+     "model": "Higuchi",
+     "params": "k = 720 mg h¹⁄², n = 2, correlation coefficient = 0.9996",
+     "src": "Table 2, row 3a"
+    },
+    {
+     "label": "4%, micronized",
+     "model": "Higuchi",
+     "params": "k = 770 mg h¹⁄², n = 2, correlation coefficient = 0.9999",
+     "src": "Table 2, row 4a"
+    },
+    {
+     "label": "5%, micronized",
+     "model": "Higuchi",
+     "params": "k = 900 ± 101 mg h¹⁄², n = 5, correlation coefficient = 0.9999",
+     "src": "Table 2, row 5a,c"
+    },
+    {
+     "label": "5%, nonmicronized",
+     "model": "Higuchi",
+     "params": "k = 870 ± 31 mg h¹⁄², n = 3, correlation coefficient = 0.9999",
+     "src": "Table 2, row 5b,c"
+    }
+   ],
+   "src": "Experimental, Release Experiments, and Results, Release of Acyclovir and Release Kinetics"
+  },
+  {
+   "test": "Acyclovir release from commercial comparator",
+   "labels": [
+    "Zovir cream, 5%"
+   ],
+   "is_control": true,
+   "apparatus": "franz_cell",
+   "mwco_kda": null,
+   "sample": "about 300–350 mg cream containing 5% micronized acyclovir over 1.8 cm² of cellulose membrane",
+   "medium": "isotonic 0.05 M phosphate buffer",
+   "medium_ph": 6.5,
+   "volume_ml": 6.8,
+   "temp_c": 37,
+   "agitation": "magnetic stirring at about 100 rpm",
+   "replacement": "2-ml samples replaced with fresh receptor medium",
+   "duration_raw": "24 h",
+   "sampling_raw": "at appropriate intervals",
+   "figure": "Figs 1 and 2",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "Zovir cream, 5%",
+     "model": "square-root-of-time fit",
+     "params": "k = 160 ± 11 mg h¹⁄², n = 3, correlation coefficient = 0.9998",
+     "src": "Table 2, Zovir cream row"
+    }
+   ],
+   "src": "Experimental, Materials and Release Experiments, Fig 1 and Fig 2 legends, Table 2"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 1 legend and axis: 8 cumulative release curves (µg), seven cubic formulations and Zovir cream, through 24 h.",
+  "Fig 2 legend and axis: 8 cumulative release curves (µg), seven cubic formulations and Zovir cream, square-root time axis 0.00–3.00 h¹⁄².",
+  "Fig 3 legend and axis: 4 cumulative release curves (µg), both particle qualities at 1% and 5%, through 24 h."
+ ],
+ "flags": [
+  "Abstract and Release of Acyclovir: about 25%–50% released at 24 h across cubic formulations. Individual percentages and endpoint assignments are unspecified.",
+  "Table 2 prints mg h¹⁄² for k. Release Kinetics gives mg/h¹⁄². Abstract indicates µg/h¹⁄² for 380 and 900, with a corrupted prefix.",
+  "Fig 1 and Fig 3 legends give n=4 for 5% micronized acyclovir. Table 2 gives n=5 for its rate constant.",
+  "Fig 3 caption mentions Zovir cream and square-root time. Its legend lists four cubic formulations and its axis reads Time (h).",
+  "X-Ray Diffraction Measurements explicitly identifies cubic structure but cannot distinguish cubic space groups. The abstract gives a broader loading range than the diffraction methods.",
+  "DSC Measurements: blank and both 5% formulations solidified after 2 days at 5°C and regenerated cubic phase upon melting at about 16°C–17°C.",
+  "Solubility and Homogeneity: acyclovir solubility in the cubic phase was about 0.1% w/w. All release formulations contained suspended drug.",
+  "Release Experiments: cellulose pore size about 2.4 nm, retaining particles with molecular weight more than 12,000–14,000. No kDa unit is printed.",
+  "Table 2 footnotes: specific surface areas were 1.95 m² g⁻¹ for micronized and 0.35 m² g⁻¹ for nonmicronized acyclovir.",
+  "Release of Acyclovir: the blank was highly viscous, and acyclovir increased viscosity qualitatively. No numerical rheology was reported.",
+  "Release of Acyclovir: the authors describe full swelling during release as about 40% water and report retention of cubic phase by polarized light.",
+  "Comparison of Release Rates: at 5% loading, the cubic phase released acyclovir about 5–6 times faster than Zovir cream."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

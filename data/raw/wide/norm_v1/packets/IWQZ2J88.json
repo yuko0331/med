@@ -1,0 +1,172 @@
+{
+ "study_id": "IWQZ2J88",
+ "drug": {
+  "name": "bufalin",
+  "loading_raw": "",
+  "salt_form": ""
+ },
+ "comp_unit": "Materials mass ratios in Table S1. The only supplied hydration amount is approximate % w/w.",
+ "FORMULATIONS": [
+  {
+   "label": "B",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Starting microemulsion on the higher-oil dilution line."
+  },
+  {
+   "label": "C",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Starting microemulsion on the lower-oil dilution line."
+  },
+  {
+   "label": "B1",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Same hydration level as C1, with higher oil content."
+  },
+  {
+   "label": "B2",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Water-diluted B sample."
+  },
+  {
+   "label": "B3",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Water-diluted B sample near the phase boundary."
+  },
+  {
+   "label": "B4",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Water-diluted B sample near the phase boundary."
+  },
+  {
+   "label": "B5",
+   "comp": {},
+   "extra": {
+    "water": "∼90% w/w"
+   },
+   "drug_loaded": false,
+   "note": "Coarse emulsion region. Mean droplet diameter by DLS was 24.3 ± 0.8 nm."
+  },
+  {
+   "label": "C1",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Same hydration level as B1, with lower oil content."
+  },
+  {
+   "label": "C2",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Water-diluted C sample."
+  },
+  {
+   "label": "C3",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Water-diluted C sample near the phase boundary."
+  },
+  {
+   "label": "C4",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Water-diluted C sample near the phase boundary."
+  },
+  {
+   "label": "C5",
+   "comp": {},
+   "extra": {
+    "water": "∼90% w/w"
+   },
+   "drug_loaded": false,
+   "note": "Coarse emulsion region. Mean droplet diameter by DLS was 18.6 ± 0.5 nm."
+  },
+  {
+   "label": "B-LC-ME-BUF",
+   "comp": {},
+   "extra": {
+    "ethanol": "Used to dissolve bufalin"
+   },
+   "drug_loaded": true,
+   "note": "B-series drug-loaded carrier. Exact hydration of the freshly prepared release sample is unspecified."
+  },
+  {
+   "label": "C-LC-ME-BUF",
+   "comp": {},
+   "extra": {
+    "ethanol": "Used to dissolve bufalin"
+   },
+   "drug_loaded": true,
+   "note": "C-series drug-loaded carrier. Exact hydration of the release and pharmacokinetic samples is unspecified."
+  },
+  {
+   "label": "B1-BUF",
+   "comp": {},
+   "extra": {
+    "ethanol": "Used to dissolve bufalin"
+   },
+   "drug_loaded": true,
+   "note": "Drug-loaded B1 in the lamellar region."
+  },
+  {
+   "label": "C1-BUF",
+   "comp": {},
+   "extra": {
+    "ethanol": "Used to dissolve bufalin"
+   },
+   "drug_loaded": true,
+   "note": "Drug-loaded C1 in the lamellar region."
+  },
+  {
+   "label": "B-CE-BUF",
+   "comp": {},
+   "extra": {
+    "ethanol": "Used to dissolve bufalin"
+   },
+   "drug_loaded": true,
+   "note": "B-series drug-loaded sample in the coarse emulsion region. Exact water content unspecified."
+  },
+  {
+   "label": "C-CE-BUF",
+   "comp": {},
+   "extra": {
+    "ethanol": "Used to dissolve bufalin"
+   },
+   "drug_loaded": true,
+   "note": "C-series drug-loaded sample in the coarse emulsion region. Exact water content unspecified."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro cumulative bufalin release",
+   "labels": [
+    "B-LC-ME-BUF",
+    "C-LC-ME-BUF",
+    "Free BUF suspension"
+   ],
+   "sample": "Freshly prepared LC-ME-BUF samples in dialysis tubes. Free BUF aqueous suspension served as control.",
+   "medium": "PBS",
+   "volume_ml": 150,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 4"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "Free BUF suspension"
+ ],
+ "NON_PERCENT_SERIES": []
+}

@@ -1,0 +1,502 @@
+{
+ "study_id": "32104371",
+ "formulations": [
+  {
+   "label": "Fen-LCC",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 27.4,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 2.74,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "distilled water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 68.49,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fenofibrate",
+     "wt_pct": 1.37,
+     "raw": "1 g Fen",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按喷雾干燥前的分散体投料计算。蒸馏水密度取 1.00 g/mL，50 mL 折合 50 g，全批质量为 20 + 2 + 50 + 1 = 73 g。"
+  },
+  {
+   "label": "spray-dried Fen-LCC powder",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "maltodextrin",
+     "canonical": "other:maltodextrin",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fenofibrate",
+     "wt_pct": null,
+     "raw": "1 g Fen in starting dispersion",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "溶出试验直接称取干粉。GMO、F127、Fen 的投料质量比为 20∶2∶1。原文未说明 12.42% 麦芽糊精的质量基准或实际加入量，因此无法计算干粉各组分的 wt%。1∶10 为喷雾前加水稀释比例，成品残余水分未报告。"
+  },
+  {
+   "label": "GMO90_W10",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "H2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fenofibrate",
+     "wt_pct": null,
+     "raw": "Fen:GMO 6:94 to 1:99",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按 GMO、F127、水的顺序，载体为 90∶9∶10 质量份。该标签涵盖多个 Fen 投料水平，显微观察显示层状相。"
+  },
+  {
+   "label": "GMO80_W20",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "H2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fenofibrate",
+     "wt_pct": null,
+     "raw": "Fen:GMO 6:94 to 1:99",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按 GMO、F127、水的顺序，载体为 80∶8∶20 质量份。该标签涵盖多个 Fen 投料水平，显微观察显示层状相。"
+  },
+  {
+   "label": "GMO70_W30",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "H2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fenofibrate",
+     "wt_pct": null,
+     "raw": "Fen:GMO 6:94 to 1:99",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按 GMO、F127、水的顺序，载体为 70∶7∶30 质量份。该标签涵盖多个 Fen 投料水平。"
+  },
+  {
+   "label": "GMO60_W40",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "H2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fenofibrate",
+     "wt_pct": null,
+     "raw": "Fen:GMO 6:94 to 1:99",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按 GMO、F127、水的顺序，载体为 60∶6∶40 质量份。该标签涵盖多个 Fen 投料水平。"
+  },
+  {
+   "label": "GMO50_W50",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "H2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fenofibrate",
+     "wt_pct": null,
+     "raw": "Fen:GMO 6:94 to 1:99",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按 GMO、F127、水的顺序，载体为 50∶5∶50 质量份。该标签涵盖多个 Fen 投料水平。"
+  },
+  {
+   "label": "GMO40_W60",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "H2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fenofibrate",
+     "wt_pct": null,
+     "raw": "Fen:GMO 6:94 to 1:99",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按 GMO、F127、水的顺序，载体为 40∶4∶60 质量份。该标签涵盖多个 Fen 投料水平。"
+  },
+  {
+   "label": "GMO30_W70",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "H2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fenofibrate",
+     "wt_pct": null,
+     "raw": "Fen:GMO 6:94 to 1:99",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按 GMO、F127、水的顺序，载体为 30∶3∶70 质量份。该标签涵盖多个 Fen 投料水平。"
+  },
+  {
+   "label": "GMO20_W80",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "H2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fenofibrate",
+     "wt_pct": null,
+     "raw": "Fen:GMO 6:94 to 1:99",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按 GMO、F127、水的顺序，载体为 20∶2∶80 质量份。该标签涵盖多个 Fen 投料水平。"
+  },
+  {
+   "label": "GMO10_W90",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "H2O",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fenofibrate",
+     "wt_pct": null,
+     "raw": "Fen:GMO 6:94 to 1:99",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按 GMO、F127、水的顺序，载体为 10∶1∶90 质量份。该标签涵盖多个 Fen 投料水平。"
+  },
+  {
+   "label": "Spray-dried Fen-LCC",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "F127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "maltodextrin",
+     "canonical": "other:maltodextrin",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "fenofibrate",
+     "wt_pct": null,
+     "raw": "1 g Fen in starting dispersion",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "该标签指同一喷雾干燥粉末。GMO、F127、Fen 的投料质量比为 20∶2∶1，12.42% 麦芽糊精的基准和实际加入量未报告。粒径测定及口服给药使用复分散样品，复分散加水量也未报告。"
+  },
+  {
+   "label": "Fen raw material",
+   "state": "solid",
+   "complete": true,
+   "components": [],
+   "drugs": [
+    {
+     "name": "fenofibrate",
+     "wt_pct": 100.0,
+     "raw": "100 mg Fen raw materials (100 mesh)",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按体外溶出试验的名义投料组成计算，每份 100 mg 原料药，唯一投料成分为非诺贝特。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro dissolution of spray-dried powder and Fen raw material",
+   "label": "spray-dried Fen-LCC powder",
+   "dose_mg": 100.0,
+   "sample_amount": "spray-dried Fen-LCC powder (including 100 mg Fen)",
+   "area_cm2": null,
+   "how": "原文直接给出每杯粉末所含 Fen 为 100 mg。粉末总称样量未报告。",
+   "evidence": "spray-dried Fen-LCC powder (including 100 mg Fen)"
+  },
+  {
+   "test": "In vitro dissolution of spray-dried powder and Fen raw material",
+   "label": "Fen raw material",
+   "dose_mg": 100.0,
+   "sample_amount": "100 mg Fen raw materials (100 mesh)",
+   "area_cm2": null,
+   "how": "每杯直接称取 100 mg Fen 原料药，三个平行样各自使用该剂量。",
+   "evidence": "Three copies of 100 mg Fen raw materials (100 mesh)"
+  }
+ ],
+ "flags": [
+  "九个筛选标签分别固定 GMO∶水和 GMO∶F127 的比例。对每组，Fen 质量份等于该组 GMO 质量份乘以 Fen/GMO，报告范围为 1/99 至 6/94。缺少与单个样品对应的载药比，因此每个标签均无唯一的整剂 wt%。",
+  "图 4 图注将对照称为 suspension，但体外溶出方法明确记载每杯加入 100 mg、100 目的 Fen 原料药。含麦芽糊精的 Fen 混悬液用于动物给药。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

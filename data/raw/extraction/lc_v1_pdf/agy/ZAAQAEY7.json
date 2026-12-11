@@ -1,0 +1,348 @@
+{
+ "pmid": "21452814",
+ "pmcid": null,
+ "doi": "10.1021/la200591u",
+ "year": 2011,
+ "journal": "Langmuir",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Pre-formed pH-responsive bulk LLC mesophases of monolinolein and linoleic acid studied for oral controlled drug release"
+ },
+ "system": "Monolinolein (industrial grade Dimodan U/J) and linoleic acid with aqueous KCl/HEPES buffer (150 mM, pH 2 or 7)",
+ "route": {
+  "intended": "oral",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "phloroglucinol",
+   "salt_form": null,
+   "loading_raw": "0.25 wt % in aqueous solution (mixed 70:30 w/w lipid/solution, equilibrated in excess drug solution)",
+   "src": "Experimental Section: Materials and Bulk Mesophase Preparation; Sample Preparation"
+  }
+ ],
+ "comp_unit": "wt % of lipid phase",
+ "formulations": [
+  {
+   "label": "ML97_LA3_pH7_drug",
+   "comp": {
+    "monolinolein": 97,
+    "linoleic acid": 3
+   },
+   "extra": {
+    "water solution": "30 wt % of initial mesophase (150 mM KCl/HEPES, NaOH to pH 7, 0.25 wt % phloroglucinol), then excess solution",
+    "ethanol": "mixing solvent for 32.33 g Dimodan and 1 g linoleic acid, evaporated under vacuum"
+   },
+   "drug_loaded": true,
+   "note": "3.5 g lipid blend + 1.5 g pH 7 drug solution; 0.19 cm3 equilibrated 3 days in 2.31 cm3 drug solution",
+   "src": "Abstract; Experimental Section: Materials and Bulk Mesophase Preparation; Sample Preparation"
+  },
+  {
+   "label": "ML97_LA3_pH2_drug",
+   "comp": {
+    "monolinolein": 97,
+    "linoleic acid": 3
+   },
+   "extra": {
+    "water solution": "30 wt % of initial mesophase (150 mM KCl/HEPES, HCl to pH 2, 0.25 wt % phloroglucinol), then excess solution",
+    "ethanol": "mixing solvent for 32.33 g Dimodan and 1 g linoleic acid, evaporated under vacuum"
+   },
+   "drug_loaded": true,
+   "note": "3.5 g lipid blend + 1.5 g pH 2 drug solution; 0.19 cm3 equilibrated 3 days in 2.31 cm3 drug solution",
+   "src": "Abstract; Experimental Section: Materials and Bulk Mesophase Preparation; Sample Preparation"
+  },
+  {
+   "label": "ML97_LA3_pH7_blank",
+   "comp": {
+    "monolinolein": 97,
+    "linoleic acid": 3
+   },
+   "extra": {
+    "water solution": "30 wt % of initial mesophase (150 mM KCl/HEPES, NaOH to pH 7); 70:30 for CPOM or excess for SAXS/diffusion",
+    "ethanol": "mixing solvent for 32.33 g Dimodan and 1 g linoleic acid, evaporated under vacuum"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free mesophase at pH 7 for CPOM, SAXS, diffusion, and UV-vis background blank",
+   "src": "Experimental Section: Materials and Bulk Mesophase Preparation; Results: Mesophase Symmetry section"
+  },
+  {
+   "label": "ML97_LA3_pH2_blank",
+   "comp": {
+    "monolinolein": 97,
+    "linoleic acid": 3
+   },
+   "extra": {
+    "water solution": "30 wt % of initial mesophase (150 mM KCl/HEPES, HCl to pH 2); 70:30 for CPOM or excess for SAXS/diffusion",
+    "ethanol": "mixing solvent for 32.33 g Dimodan and 1 g linoleic acid, evaporated under vacuum"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free mesophase at pH 2 for CPOM, SAXS, diffusion, and UV-vis background blank",
+   "src": "Experimental Section: Materials and Bulk Mesophase Preparation; Results: Mesophase Symmetry section"
+  },
+  {
+   "label": "ML100_pH7_blank",
+   "comp": {
+    "monolinolein": 100
+   },
+   "extra": {
+    "water solution": "30 wt % of bulk mesophase (70:30 lipid/solution; 150 mM KCl/HEPES, NaOH to pH 7)"
+   },
+   "drug_loaded": false,
+   "note": "Pure Dimodan U/J control bulk phase at pH 7 for CPOM",
+   "src": "Experimental Section: CPOM; Results: Mesophase Symmetry section; Fig 3 caption"
+  },
+  {
+   "label": "ML100_pH2_blank",
+   "comp": {
+    "monolinolein": 100
+   },
+   "extra": {
+    "water solution": "30 wt % of bulk mesophase (70:30 lipid/solution; 150 mM KCl/HEPES, HCl to pH 2)"
+   },
+   "drug_loaded": false,
+   "note": "Pure Dimodan U/J control bulk phase at pH 2 for CPOM",
+   "src": "Experimental Section: CPOM; Results: Mesophase Symmetry section; Fig 3 caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "ML97_LA3_pH7_drug",
+   "state": "equilibrated 3 days in excess pH 7 drug solution (before release)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Mesophase Symmetry section; Fig 4a"
+  },
+  {
+   "label": "ML97_LA3_pH7_drug",
+   "state": "after release in excess pH 7 buffer",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Mesophase Symmetry section; Fig 4a"
+  },
+  {
+   "label": "ML97_LA3_pH2_drug",
+   "state": "equilibrated 3 days in excess pH 2 drug solution (before release)",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Mesophase Symmetry section; Fig 4b"
+  },
+  {
+   "label": "ML97_LA3_pH2_drug",
+   "state": "after release in excess pH 2 buffer",
+   "temp_raw": "37 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Mesophase Symmetry section; Fig 4b"
+  },
+  {
+   "label": "ML97_LA3_pH7_blank",
+   "state": "equilibrated 3 days in excess pH 7 buffer",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental: Sample Preparation; Results: Mesophase Symmetry section"
+  },
+  {
+   "label": "ML97_LA3_pH2_blank",
+   "state": "equilibrated 3 days in excess pH 2 buffer",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Experimental: Sample Preparation; Results: Mesophase Symmetry section"
+  },
+  {
+   "label": "ML97_LA3_pH7_blank",
+   "state": "reversibility step 1: equilibrated 5 days in excess pH 7 buffer",
+   "temp_raw": "37 °C",
+   "with_drug": null,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Mesophase Symmetry section; Fig 4c"
+  },
+  {
+   "label": "ML97_LA3_pH7_blank",
+   "state": "reversibility step 2: switched to excess pH 2 buffer for 5 days",
+   "temp_raw": "37 °C",
+   "with_drug": null,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Mesophase Symmetry section; Fig 4c"
+  },
+  {
+   "label": "ML97_LA3_pH7_blank",
+   "state": "reversibility step 3: switched back to excess pH 7 buffer for 5 days",
+   "temp_raw": "37 °C",
+   "with_drug": null,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Mesophase Symmetry section; Fig 4c"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Order-order transition temperature (bicontinuous cubic to reverse hexagonal) vs pH from 20 to 70 °C for Dimodan-water and 97:3 Dimodan/linoleic acid-water",
+   "src": "Fig 3; Results: Mesophase Symmetry section"
+  }
+ ],
+ "rheology": [],
+ "release": [
+  {
+   "test": "R1_pH7",
+   "labels": [
+    "ML97_LA3_pH7_drug"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "0.19 cm3 bulk mesophase in PMMA tube (two free surfaces of 0.385 cm2 each)",
+   "medium": "150 mM KCl/HEPES aqueous solution adjusted with NaOH",
+   "medium_ph": 7,
+   "volume_ml": 2.31,
+   "temp_c": 37,
+   "agitation": null,
+   "replacement": "solutions on both sides periodically removed and replaced with fresh solution",
+   "duration_raw": ">50-100 h (concentration plateau)",
+   "sampling_raw": null,
+   "figure": "Fig 5a, Fig 5b",
+   "points": [
+    {
+     "label": "ML97_LA3_pH7_drug",
+     "t_raw": 20,
+     "t_unit": "h",
+     "op": "≈",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: pH-Dependent Release section (nearly completed after 20 h)"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "ML97_LA3_pH7_drug",
+     "model": "Higuchi (Q vs t^0.5)",
+     "params": "D = 30.6 × 10^-8 cm2/s; slope = 5 × 10^-8 mol/(cm2·s^0.5)",
+     "src": "Results: pH-Dependent Release section"
+    }
+   ]
+  },
+  {
+   "test": "R2_pH2",
+   "labels": [
+    "ML97_LA3_pH2_drug"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "0.19 cm3 bulk mesophase in PMMA tube (two free surfaces of 0.385 cm2 each)",
+   "medium": "150 mM KCl/HEPES aqueous solution adjusted with HCl",
+   "medium_ph": 2,
+   "volume_ml": 2.31,
+   "temp_c": 37,
+   "agitation": null,
+   "replacement": "solutions on both sides periodically removed and replaced with fresh solution",
+   "duration_raw": ">50-100 h (concentration plateau)",
+   "sampling_raw": null,
+   "figure": "Fig 5a, Fig 5b",
+   "points": [
+    {
+     "label": "ML97_LA3_pH2_drug",
+     "t_raw": 20,
+     "t_unit": "h",
+     "op": "<",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results: pH-Dependent Release section (not yet released half at 20 h)"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "ML97_LA3_pH2_drug",
+     "model": "Higuchi (Q vs t^0.5)",
+     "params": "D = 2.2 × 10^-8 cm2/s; slope = 1.34 × 10^-8 mol/(cm2·s^0.5)",
+     "src": "Results: pH-Dependent Release section"
+    }
+   ]
+  },
+  {
+   "test": "R3_pH_switch",
+   "labels": [
+    "ML97_LA3_pH7_drug"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "0.19 cm3 bulk mesophase in PMMA tube (two free surfaces of 0.385 cm2 each)",
+   "medium": "150 mM KCl/HEPES aqueous solution switched sequentially pH 7 -> pH 2 -> pH 7",
+   "medium_ph": null,
+   "volume_ml": 2.31,
+   "temp_c": 37,
+   "agitation": null,
+   "replacement": "solutions on both sides periodically removed and replaced with fresh solution",
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": "Fig 6",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "ML97_LA3_pH7_drug",
+     "model": "Higuchi (Q vs t^0.5)",
+     "params": "slopes: 5.7 × 10^-8 (pH 7), 2.58 × 10^-8 (pH 2), 5.3 × 10^-8 (pH 7) mol/(cm2·s^0.5)",
+     "src": "Results: pH-Dependent Release section; Fig 6"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3: CPOM order-order transition temperature vs pH curves of 2 bulk systems from 20 to 70 °C",
+  "Fig 5a: cumulative % phloroglucinol release curves of 2 mesophases (pH 7 Im3m and pH 2 H2) up to >50-100 h",
+  "Fig 5b: moles phloroglucinol released per unit area vs t^0.5 curves of 2 mesophases (pH 7 Im3m and pH 2 H2)",
+  "Fig 6: phloroglucinol release profile vs t^0.5 (1 curve) upon sequential pH switch (pH 7 -> pH 2 -> pH 7)",
+  "Fig 7a-b: through-mesophase phloroglucinol diffusion curves (% diffused vs t and mol/cm2 vs t^0.5) of 2 neat mesophases over 400 h"
+ ],
+ "flags": [
+  "Formulation labels (ML97_LA3_*, ML100_*) were inferred as none were assigned in the article",
+  "Monolinolein was industrial-grade Dimodan U/J; sample and medium volumes were reported in cm3 (0.19 cm3 and 2.31 cm3)",
+  "Release % was normalized to 100% by the >50-100 h plateau after subtracting blank mesophase UV-vis background",
+  "20 h release points reflect text statements: 'nearly completed' (≈100% at pH 7) and 'not yet released half' (<50% at pH 2)",
+  "PDF-to-text conversion dropped '×' and '-' in 10^-8 exponents for D and Higuchi slopes; restored as 10^-8",
+  "Through-mesophase diffusion across neat LLC plugs (Fig 7, 400 h) showed S_Im3m/S_HII ≈ 4 and D_pH7/D_pH2 ≈ 16"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

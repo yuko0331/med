@@ -1,0 +1,426 @@
+{
+ "task_id": "HG5XEDH8_fig9",
+ "image_size": [
+  751,
+  590
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "release",
+   "plot_bbox_px": [
+    130,
+    45,
+    701,
+    481
+   ],
+   "x_axis": {
+    "title": "time, h",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 130
+     },
+     {
+      "value": 10,
+      "px": 244
+     },
+     {
+      "value": 20,
+      "px": 358
+     },
+     {
+      "value": 30,
+      "px": 471
+     },
+     {
+      "value": 40,
+      "px": 585
+     },
+     {
+      "value": 50,
+      "px": 701
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "drug released, %",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 477
+     },
+     {
+      "value": 20,
+      "px": 391
+     },
+     {
+      "value": 40,
+      "px": 306
+     },
+     {
+      "value": 60,
+      "px": 219
+     },
+     {
+      "value": 80,
+      "px": 132
+     },
+     {
+      "value": 100,
+      "px": 45
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "μ=0.25",
+     "label": "M92_PRO",
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        130,
+        477
+       ]
+      },
+      {
+       "x": 1,
+       "y": 12.2,
+       "y_err": null,
+       "px": [
+        143,
+        425
+       ]
+      },
+      {
+       "x": 3,
+       "y": 23.9,
+       "y_err": null,
+       "px": [
+        165,
+        374
+       ]
+      },
+      {
+       "x": 5,
+       "y": 33.8,
+       "y_err": null,
+       "px": [
+        189,
+        332
+       ]
+      },
+      {
+       "x": 10,
+       "y": 46.6,
+       "y_err": null,
+       "px": [
+        247,
+        277
+       ]
+      },
+      {
+       "x": 24,
+       "y": 69.0,
+       "y_err": null,
+       "px": [
+        406,
+        181
+       ]
+      },
+      {
+       "x": 34,
+       "y": 70.9,
+       "y_err": null,
+       "px": [
+        520,
+        173
+       ]
+      },
+      {
+       "x": 48,
+       "y": 75.2,
+       "y_err": null,
+       "px": [
+        680,
+        155
+       ]
+      }
+     ],
+     "note": "Marker at t=0 h is completely overwritten by overlapping open markers of the other three series at the origin; at t=10 h the top edge slightly overlaps the filled triangle of μ=0.75."
+    },
+    {
+     "legend": "μ=0.50",
+     "label": "M92_PRO",
+     "style": "open white-filled squares with black border, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        130,
+        477
+       ]
+      },
+      {
+       "x": 1,
+       "y": 8.1,
+       "y_err": null,
+       "px": [
+        142,
+        442
+       ]
+      },
+      {
+       "x": 3,
+       "y": 19.2,
+       "y_err": null,
+       "px": [
+        165,
+        395
+       ]
+      },
+      {
+       "x": 5,
+       "y": 26.8,
+       "y_err": null,
+       "px": [
+        188,
+        362
+       ]
+      },
+      {
+       "x": 10,
+       "y": 41.5,
+       "y_err": null,
+       "px": [
+        247,
+        299
+       ]
+      },
+      {
+       "x": 24,
+       "y": 65.0,
+       "y_err": null,
+       "px": [
+        406,
+        198
+       ]
+      },
+      {
+       "x": 34,
+       "y": 66.9,
+       "y_err": null,
+       "px": [
+        519,
+        190
+       ]
+      },
+      {
+       "x": 48,
+       "y": 68.0,
+       "y_err": null,
+       "px": [
+        680,
+        186
+       ]
+      }
+     ],
+     "note": "Overlaps other markers at t=0 h; partially overlapped by triangles at t=1, 5, 10, 24 h, and nearly coincident with μ=0.75 at t=34 h and t=48 h (also partially overlapped by μ=1.00 at t=48 h)."
+    },
+    {
+     "legend": "μ=0.75",
+     "label": "M92_PRO",
+     "style": "filled black upward triangles, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        130,
+        477
+       ]
+      },
+      {
+       "x": 1,
+       "y": 6.4,
+       "y_err": null,
+       "px": [
+        142,
+        450
+       ]
+      },
+      {
+       "x": 3,
+       "y": 16.7,
+       "y_err": null,
+       "px": [
+        165,
+        405
+       ]
+      },
+      {
+       "x": 5,
+       "y": 25.9,
+       "y_err": null,
+       "px": [
+        188,
+        366
+       ]
+      },
+      {
+       "x": 10,
+       "y": 49.6,
+       "y_err": null,
+       "px": [
+        246,
+        264
+       ]
+      },
+      {
+       "x": 24,
+       "y": 66.8,
+       "y_err": null,
+       "px": [
+        406,
+        190
+       ]
+      },
+      {
+       "x": 34,
+       "y": 67.2,
+       "y_err": null,
+       "px": [
+        520,
+        189
+       ]
+      },
+      {
+       "x": 48,
+       "y": 67.9,
+       "y_err": null,
+       "px": [
+        680,
+        186
+       ]
+      }
+     ],
+     "note": "Hidden behind open markers at t=0 h; at t=1 h sandwiched between the open square (μ=0.50) and open triangle (μ=1.00) with its apex visible inside the open square; overlaps μ=0.50 at t=5, 24, 34, and 48 h (nearly coincident with μ=0.50 at t=34 and 48 h)."
+    },
+    {
+     "legend": "μ=1.00",
+     "label": "M92_PRO",
+     "style": "open white-filled upward triangles with black border, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        130,
+        477
+       ]
+      },
+      {
+       "x": 1,
+       "y": 5.6,
+       "y_err": null,
+       "px": [
+        142,
+        453
+       ]
+      },
+      {
+       "x": 3,
+       "y": 14.5,
+       "y_err": null,
+       "px": [
+        165,
+        415
+       ]
+      },
+      {
+       "x": 5,
+       "y": 24.2,
+       "y_err": null,
+       "px": [
+        188,
+        373
+       ]
+      },
+      {
+       "x": 10,
+       "y": 42.8,
+       "y_err": null,
+       "px": [
+        247,
+        293
+       ]
+      },
+      {
+       "x": 24,
+       "y": 60.6,
+       "y_err": null,
+       "px": [
+        406,
+        217
+       ]
+      },
+      {
+       "x": 34,
+       "y": 63.2,
+       "y_err": null,
+       "px": [
+        520,
+        206
+       ]
+      },
+      {
+       "x": 48,
+       "y": 69.6,
+       "y_err": null,
+       "px": [
+        680,
+        179
+       ]
+      }
+     ],
+     "note": "Overlaps the other three series at t=0 h, partially overlaps μ=0.50 at t=10 h, and partially overlaps the upper half of μ=0.50/μ=0.75 at t=48 h."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "All four curves show propranolol HCl release from formulation M92_PRO at four release-medium ionic strengths (μ = 0.25, 0.50, 0.75, 1.00). The scanned figure has a slight clockwise tilt (~0.4 degrees: x-axis slopes from y=477 at x=130 to y=481 at x=701, y-axis from x=130 at y=477 to x=134 at y=45). Several markers overlap at t=0, 1, 5, 10, 24, 34, and 48 h, but marker borders and incoming curve trajectories resolve each series cleanly."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "HG5XEDH8_fig9.png",
+  "size": [
+   751,
+   590
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

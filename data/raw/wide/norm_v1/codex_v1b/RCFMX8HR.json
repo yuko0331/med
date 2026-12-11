@@ -1,0 +1,347 @@
+{
+ "study_id": "RCFMX8HR",
+ "formulations": [
+  {
+   "label": "LLCPr blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 19.01,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl sebacate",
+     "class": "oil",
+     "wt_pct": 19.01,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 40.68,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": 21.29,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 99.99,
+   "notes": "按第2.4节的体积配方，将0.4 mL油相按1:1体积比分为油酸乙酯和癸二酸二丁酯各0.2 mL。两者密度均按题设取1.00 g/mL，Tween 80和Soluphor P分别取1.07和1.12 g/mL。四种组分质量依次为200、200、428和224 mg。按体积可加估算，空白载体密度为1.052 g/mL。"
+  },
+  {
+   "label": "P-LLCPr blank",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl sebacate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "PLGA",
+     "canonical": "PLGA",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "四种液体辅料按列出顺序分别为0.2、0.2、0.4和0.2 mL。原文说明PLGA溶于Soluphor P，但未给出PLGA质量或溶液浓度，因此无法确定完整前体的总质量。"
+  },
+  {
+   "label": "LLCPr",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 17.36,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl sebacate",
+     "class": "oil",
+     "wt_pct": 17.36,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 37.15,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": 19.44,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alpha-beta arteether",
+     "wt_pct": 8.68,
+     "raw": "100 mg in 1 mL mixture",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "按第2.4节的投料量计算。1 mL空白载体含四种辅料各200、200、428和224 mg，估算密度为1.052 g/mL。加入100 mg ART后总质量为1152 mg。第3.4.1节另报成品实测ART浓度为98.6±2 mg/mL。"
+  },
+  {
+   "label": "P-LLCPr",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl sebacate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "PLGA",
+     "canonical": "PLGA",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alpha-beta arteether",
+     "wt_pct": null,
+     "raw": "100 mg in 1 mL mixture",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "四种液体辅料按列出顺序分别为0.2、0.2、0.4和0.2 mL。每1 mL含PLGA载体加入100 mg ART，成品实测ART浓度为99.8±0.3 mg/mL。PLGA用量及成品密度均未报告，无法换算整方wt%。"
+  },
+  {
+   "label": "Coumarin loaded LLCPr",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": 17.34,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl sebacate",
+     "class": "oil",
+     "wt_pct": 17.34,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 37.12,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": 19.43,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "6-coumarin",
+     "canonical": "other:coumarin 6",
+     "class": "tracer",
+     "wt_pct": 0.1,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alpha-beta arteether",
+     "wt_pct": 8.67,
+     "raw": "100 mg in 1 mL mixture",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "第2.4节以已载ART的前体为基准加入1 mg/mL香豆素示踪剂。加示踪剂前，四种液体辅料及ART的质量分数依次为200/1152、200/1152、428/1152、224/1152和100/1152。油酸乙酯、DBS和ART密度按题设取1.00 g/mL，Tween 80和Soluphor P分别取1.07和1.12 g/mL。按理想混合估算，1152 mg载药前体体积为1.100 mL，密度为1.0473 g/mL，对应加入1.10 mg示踪剂。"
+  },
+  {
+   "label": "Coumarin loaded P-LLCPr",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl oleate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl sebacate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "PLGA",
+     "canonical": "PLGA",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "6-coumarin",
+     "canonical": "other:coumarin 6",
+     "class": "tracer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alpha-beta arteether",
+     "wt_pct": null,
+     "raw": "100 mg in 1 mL mixture",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "四种液体辅料按列出顺序分别为0.2、0.2、0.4和0.2 mL。每1 mL含PLGA载体加入100 mg ART，再按每毫升载药前体1 mg加入香豆素。PLGA用量未知，无法估算载药前体密度及整方wt%。"
+  },
+  {
+   "label": "ART solution",
+   "state": "solution",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "alpha-beta arteether",
+     "wt_pct": null,
+     "raw": "ART solution",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "第2.5.9节仅报告每份对照溶液含10 mg ART，未说明溶剂、溶液浓度、注射体积或溶液质量。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Ex vivo release from excised Gallus gallus domesticus extensor digitorum longus muscle in an organ bath",
+   "label": "ART solution",
+   "dose_mg": 10.0,
+   "sample_amount": "equivalent to 10mg of ART",
+   "area_cm2": null,
+   "how": "第2.5.9节直接给出每块肌肉注入的ART剂量，每个器官浴容器放入一块注射后的肌肉。",
+   "evidence": "ART solution, LLCPr and P-LLCPr equivalent to 10mg of ART was injected"
+  },
+  {
+   "test": "Ex vivo release from excised Gallus gallus domesticus extensor digitorum longus muscle in an organ bath",
+   "label": "LLCPr",
+   "dose_mg": 10.0,
+   "sample_amount": "equivalent to 10mg of ART",
+   "area_cm2": null,
+   "how": "第2.5.9节直接给出每块肌肉注入的ART剂量，每个器官浴容器放入一块注射后的肌肉。",
+   "evidence": "ART solution, LLCPr and P-LLCPr equivalent to 10mg of ART was injected"
+  },
+  {
+   "test": "Ex vivo release from excised Gallus gallus domesticus extensor digitorum longus muscle in an organ bath",
+   "label": "P-LLCPr",
+   "dose_mg": 10.0,
+   "sample_amount": "equivalent to 10mg of ART",
+   "area_cm2": null,
+   "how": "第2.5.9节直接给出每块肌肉注入的ART剂量，每个器官浴容器放入一块注射后的肌肉。",
+   "evidence": "ART solution, LLCPr and P-LLCPr equivalent to 10mg of ART was injected"
+  }
+ ],
+ "flags": [
+  "含PLGA的三个配方均缺少聚合物用量。材料段的50:50指PLGA中丙交酯与乙交酯的比例。",
+  "香豆素配方的换算采用理想混合密度。原文未报告加示踪剂前载药前体的实测密度。",
+  "释放试验的50 mL含0.5% Tween 80的PBS属于外部介质。文中的约100 µL和500 µL注射量分别来自离体及体外植入物成形观察，图8释放试验仅给出10 mg ART等效剂量。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1+prompt_norm_v1b_addendum.md"
+}

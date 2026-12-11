@@ -1,0 +1,50 @@
+{
+ "study_id": "33472443",
+ "drug": {
+  "name": "resveratrol",
+  "loading_raw": "42 mg in 6 g GMO + 0.6 g ethanol + 3 g water (4.4 mg/g)",
+  "salt_form": ""
+ },
+ "comp_unit": "g (batch mass of vehicle; equivalent to 6:0.6:3 weight ratio)",
+ "FORMULATIONS": [
+  {
+   "label": "ROLG",
+   "comp": {
+    "GMO": 6,
+    "ethanol": 0.6,
+    "water": 3
+   },
+   "extra": {
+    "resveratrol": "42 mg per batch (4.4 mg/g in gel)"
+   },
+   "drug_loaded": true,
+   "note": "Homogeneous lamellar crystal gel prepared at 55 °C by hot solution dispersing method"
+  },
+  {
+   "label": "blank LCG",
+   "comp": {
+    "GMO": 6,
+    "ethanol": 0.6,
+    "water": 3
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Drug-free lamellar crystal gel vehicle at GMO/ethanol/purified water ratio 6:0.6:3"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "R1",
+   "labels": [
+    "ROLG"
+   ],
+   "sample": "1 g ROLG (reported as 4 mg resveratrol)",
+   "medium": "saline",
+   "volume_ml": 200,
+   "apparatus": "membraneless",
+   "figure": "Fig 5A"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

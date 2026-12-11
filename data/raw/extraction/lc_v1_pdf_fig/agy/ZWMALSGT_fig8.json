@@ -1,0 +1,733 @@
+{
+ "task_id": "ZWMALSGT_fig8",
+ "image_size": [
+  1239,
+  873
+ ],
+ "panels": [
+  {
+   "panel": "main",
+   "kind": "release",
+   "plot_bbox_px": [
+    138,
+    38,
+    1151,
+    746
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 138
+     },
+     {
+      "value": 24,
+      "px": 239
+     },
+     {
+      "value": 48,
+      "px": 340
+     },
+     {
+      "value": 72,
+      "px": 442
+     },
+     {
+      "value": 96,
+      "px": 543
+     },
+     {
+      "value": 120,
+      "px": 644
+     },
+     {
+      "value": 144,
+      "px": 746
+     },
+     {
+      "value": 168,
+      "px": 847
+     },
+     {
+      "value": 192,
+      "px": 948
+     },
+     {
+      "value": 216,
+      "px": 1049
+     },
+     {
+      "value": 240,
+      "px": 1151
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 746
+     },
+     {
+      "value": 10,
+      "px": 681
+     },
+     {
+      "value": 20,
+      "px": 617
+     },
+     {
+      "value": 30,
+      "px": 554
+     },
+     {
+      "value": 40,
+      "px": 489
+     },
+     {
+      "value": 50,
+      "px": 424
+     },
+     {
+      "value": 60,
+      "px": 359
+     },
+     {
+      "value": 70,
+      "px": 295
+     },
+     {
+      "value": 80,
+      "px": 230
+     },
+     {
+      "value": 90,
+      "px": 167
+     },
+     {
+      "value": 100,
+      "px": 102
+     },
+     {
+      "value": 110,
+      "px": 38
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "ISV2",
+     "label": "F1",
+     "style": "filled black diamonds, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        138,
+        746
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 28.56,
+       "y_err": 1.79,
+       "px": [
+        140,
+        562
+       ]
+      },
+      {
+       "x": 1,
+       "y": 37.42,
+       "y_err": 2.33,
+       "px": [
+        142,
+        505
+       ]
+      },
+      {
+       "x": 2,
+       "y": 45.19,
+       "y_err": 1.48,
+       "px": [
+        146,
+        455
+       ]
+      },
+      {
+       "x": 4,
+       "y": 57.69,
+       "y_err": 3.5,
+       "px": [
+        155,
+        374
+       ]
+      },
+      {
+       "x": 6,
+       "y": 62.35,
+       "y_err": 2.72,
+       "px": [
+        163,
+        344
+       ]
+      },
+      {
+       "x": 12,
+       "y": 70.43,
+       "y_err": 4.12,
+       "px": [
+        189,
+        292
+       ]
+      },
+      {
+       "x": 24,
+       "y": 81.46,
+       "y_err": 3.61,
+       "px": [
+        239,
+        222
+       ]
+      },
+      {
+       "x": 48,
+       "y": 87.68,
+       "y_err": 3.53,
+       "px": [
+        340,
+        182
+       ]
+      },
+      {
+       "x": 72,
+       "y": 89.85,
+       "y_err": 2.18,
+       "px": [
+        442,
+        168
+       ]
+      },
+      {
+       "x": 96,
+       "y": 91.25,
+       "y_err": 2.95,
+       "px": [
+        543,
+        158
+       ]
+      },
+      {
+       "x": 120,
+       "y": 91.72,
+       "y_err": 4.62,
+       "px": [
+        644,
+        156
+       ]
+      },
+      {
+       "x": 144,
+       "y": 91.72,
+       "y_err": 3.81,
+       "px": [
+        746,
+        156
+       ]
+      },
+      {
+       "x": 168,
+       "y": 91.72,
+       "y_err": null,
+       "px": [
+        847,
+        156
+       ]
+      },
+      {
+       "x": 192,
+       "y": 91.72,
+       "y_err": null,
+       "px": [
+        948,
+        156
+       ]
+      },
+      {
+       "x": 216,
+       "y": 91.79,
+       "y_err": null,
+       "px": [
+        1049,
+        155
+       ]
+      },
+      {
+       "x": 240,
+       "y": 91.79,
+       "y_err": null,
+       "px": [
+        1151,
+        155
+       ]
+      }
+     ],
+     "note": "ISV2 corresponds to formulation F1 (PT/ET/water 64:16:20 w/w/w, 6 mg/g SMH) per context ('ISV2/F1'). At 0 h and 168-240 h, diamond markers overlap with ISH2 squares; at 168-240 h no ISV2 error bar caps extend beyond the overlapped markers (visible caps are symmetric around ISH2)."
+    },
+    {
+     "legend": "ISH2",
+     "label": "ISH2",
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        138,
+        746
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 37.96,
+       "y_err": 1.79,
+       "px": [
+        140,
+        502
+       ]
+      },
+      {
+       "x": 1,
+       "y": 51.01,
+       "y_err": 1.98,
+       "px": [
+        142,
+        418
+       ]
+      },
+      {
+       "x": 2,
+       "y": 58.08,
+       "y_err": 4.12,
+       "px": [
+        146,
+        372
+       ]
+      },
+      {
+       "x": 4,
+       "y": 60.72,
+       "y_err": null,
+       "px": [
+        155,
+        355
+       ]
+      },
+      {
+       "x": 6,
+       "y": 63.21,
+       "y_err": 2.95,
+       "px": [
+        163,
+        339
+       ]
+      },
+      {
+       "x": 12,
+       "y": 67.56,
+       "y_err": 3.65,
+       "px": [
+        189,
+        311
+       ]
+      },
+      {
+       "x": 24,
+       "y": 75.87,
+       "y_err": 3.69,
+       "px": [
+        239,
+        258
+       ]
+      },
+      {
+       "x": 48,
+       "y": 81.62,
+       "y_err": 3.73,
+       "px": [
+        340,
+        220
+       ]
+      },
+      {
+       "x": 72,
+       "y": 84.96,
+       "y_err": 3.03,
+       "px": [
+        442,
+        199
+       ]
+      },
+      {
+       "x": 96,
+       "y": 87.13,
+       "y_err": 3.18,
+       "px": [
+        543,
+        185
+       ]
+      },
+      {
+       "x": 120,
+       "y": 88.77,
+       "y_err": 3.69,
+       "px": [
+        644,
+        174
+       ]
+      },
+      {
+       "x": 144,
+       "y": 89.85,
+       "y_err": 4.04,
+       "px": [
+        746,
+        168
+       ]
+      },
+      {
+       "x": 168,
+       "y": 90.99,
+       "y_err": 3.79,
+       "px": [
+        847,
+        160
+       ]
+      },
+      {
+       "x": 192,
+       "y": 91.48,
+       "y_err": 3.11,
+       "px": [
+        948,
+        157
+       ]
+      },
+      {
+       "x": 216,
+       "y": 92.03,
+       "y_err": 3.11,
+       "px": [
+        1049,
+        154
+       ]
+      },
+      {
+       "x": 240,
+       "y": 92.34,
+       "y_err": 3.51,
+       "px": [
+        1151,
+        152
+       ]
+      }
+     ],
+     "note": "At 4 h, any error bar is smaller than the square marker height and not visible outside the marker. At 0 h and 168-240 h, markers partially or mostly overlap with ISV2."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Main 0-240 h release profile. Points from 0-12 h lie inside the shaded dashed box on the left and are expanded horizontally in the inset panel."
+  },
+  {
+   "panel": "inset",
+   "kind": "release",
+   "plot_bbox_px": [
+    468,
+    293,
+    840,
+    603
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 468
+     },
+     {
+      "value": 1,
+      "px": 499
+     },
+     {
+      "value": 2,
+      "px": 531
+     },
+     {
+      "value": 3,
+      "px": 560
+     },
+     {
+      "value": 4,
+      "px": 592
+     },
+     {
+      "value": 5,
+      "px": 624
+     },
+     {
+      "value": 6,
+      "px": 655
+     },
+     {
+      "value": 7,
+      "px": 685
+     },
+     {
+      "value": 8,
+      "px": 716
+     },
+     {
+      "value": 9,
+      "px": 747
+     },
+     {
+      "value": 10,
+      "px": 777
+     },
+     {
+      "value": 11,
+      "px": 809
+     },
+     {
+      "value": 12,
+      "px": 840
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 603
+     },
+     {
+      "value": 10,
+      "px": 564
+     },
+     {
+      "value": 20,
+      "px": 526
+     },
+     {
+      "value": 30,
+      "px": 487
+     },
+     {
+      "value": 40,
+      "px": 447
+     },
+     {
+      "value": 50,
+      "px": 408
+     },
+     {
+      "value": 60,
+      "px": 370
+     },
+     {
+      "value": 70,
+      "px": 332
+     },
+     {
+      "value": 80,
+      "px": 293
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "ISV2",
+     "label": "F1",
+     "style": "filled black diamonds, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        468,
+        603
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 28.48,
+       "y_err": 1.93,
+       "px": [
+        484,
+        492
+       ]
+      },
+      {
+       "x": 1,
+       "y": 37.37,
+       "y_err": 2.45,
+       "px": [
+        499,
+        458
+       ]
+      },
+      {
+       "x": 2,
+       "y": 45.18,
+       "y_err": 1.37,
+       "px": [
+        531,
+        428
+       ]
+      },
+      {
+       "x": 4,
+       "y": 57.74,
+       "y_err": 3.48,
+       "px": [
+        592,
+        379
+       ]
+      },
+      {
+       "x": 6,
+       "y": 62.38,
+       "y_err": 2.84,
+       "px": [
+        655,
+        361
+       ]
+      },
+      {
+       "x": 12,
+       "y": 70.5,
+       "y_err": 4.0,
+       "px": [
+        840,
+        330
+       ]
+      }
+     ],
+     "note": "ISV2 mapped to F1 per context ('ISV2/F1'). Overlaps with ISH2 at 0 h and partially at 6 h."
+    },
+    {
+     "legend": "ISH2",
+     "label": "ISH2",
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        468,
+        603
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 37.89,
+       "y_err": null,
+       "px": [
+        484,
+        456
+       ]
+      },
+      {
+       "x": 1,
+       "y": 50.91,
+       "y_err": null,
+       "px": [
+        499,
+        406
+       ]
+      },
+      {
+       "x": 2,
+       "y": 58.12,
+       "y_err": 4.25,
+       "px": [
+        531,
+        378
+       ]
+      },
+      {
+       "x": 4,
+       "y": 60.83,
+       "y_err": null,
+       "px": [
+        592,
+        367
+       ]
+      },
+      {
+       "x": 6,
+       "y": 63.15,
+       "y_err": 3.22,
+       "px": [
+        655,
+        358
+       ]
+      },
+      {
+       "x": 12,
+       "y": 67.27,
+       "y_err": 3.61,
+       "px": [
+        840,
+        342
+       ]
+      }
+     ],
+     "note": "At 0.5, 1, and 4 h in the inset, error bars do not extend beyond the 15-px square markers (~1.9% half-height on the inset y scale)."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Expanded 0-12 h inset panel corresponding to the shaded region of the main panel; shares the main panel legend."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "ZWMALSGT_fig8.png",
+  "size": [
+   1239,
+   873
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

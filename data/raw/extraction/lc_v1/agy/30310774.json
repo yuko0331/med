@@ -1,0 +1,310 @@
+{
+ "pmid": "30310774",
+ "pmcid": "PMC6159309",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "dispersion",
+  "reason": "Dilute aqueous nanoparticle dispersions (1–2 w/w% GMS, 0.5–10 w/w% stabilizer, 42–503 nm particles); no bulk gel/depot or SAXS"
+ },
+ "system": "Glyceryl monostearate (GMS) with Pluronic F127 or colloidal silica in water",
+ "route": {
+  "intended": "oral",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "fenofibrate",
+   "salt_form": null,
+   "loading_raw": "1 w/w%",
+   "src": "Methods: Preparation of fenofibrate liquid crystal formulations"
+  }
+ ],
+ "comp_unit": "w/w%",
+ "formulations": [
+  {
+   "label": "P0.5G1",
+   "comp": {
+    "Pluronic F127": 0.5,
+    "GMS": 1,
+    "fenofibrate": 1
+   },
+   "extra": {
+    "water": "balance (aqueous solution)"
+   },
+   "drug_loaded": true,
+   "note": "Inferred from label code; min drug loading efficiency (>95%)",
+   "src": "Results: Drug loading; Methods: Preparation of fenofibrate liquid crystal formulations"
+  },
+  {
+   "label": "P0.5G1.5",
+   "comp": {
+    "Pluronic F127": 0.5,
+    "GMS": 1.5,
+    "fenofibrate": 1
+   },
+   "extra": {
+    "water": "balance (aqueous solution)"
+   },
+   "drug_loaded": true,
+   "note": "Confirmed in Abstract (1.5% GMS, 0.5% Pluronic F127); min size (42 nm), max LE% (>95%), max DE% (35.83%)",
+   "src": "Abstract; Results: Particle size distribution, Drug loading, Drug release"
+  },
+  {
+   "label": "P5G2",
+   "comp": {
+    "Pluronic F127": 5,
+    "GMS": 2,
+    "fenofibrate": 1
+   },
+   "extra": {
+    "water": "balance (aqueous solution)"
+   },
+   "drug_loaded": true,
+   "note": "Inferred from label code; max particle size (503 nm)",
+   "src": "Results: Particle size distribution, Drug release; Methods: Preparation"
+  },
+  {
+   "label": "P10G1",
+   "comp": {
+    "Pluronic F127": 10,
+    "GMS": 1,
+    "fenofibrate": 1
+   },
+   "extra": {
+    "water": "balance (aqueous solution)"
+   },
+   "drug_loaded": true,
+   "note": "Inferred from label code; significantly higher DE% than pure drug",
+   "src": "Results: Drug release; Methods: Preparation of fenofibrate liquid crystal formulations"
+  },
+  {
+   "label": "C0.5G1.5",
+   "comp": {
+    "colloidal silica": 0.5,
+    "GMS": 1.5,
+    "fenofibrate": 1
+   },
+   "extra": {
+    "water": "balance (aqueous solution)"
+   },
+   "drug_loaded": true,
+   "note": "Inferred from label code; DE% not higher than pure drug",
+   "src": "Results: Drug release; Methods: Preparation of fenofibrate liquid crystal formulations"
+  },
+  {
+   "label": "C5G2",
+   "comp": {
+    "colloidal silica": 5,
+    "GMS": 2,
+    "fenofibrate": 1
+   },
+   "extra": {
+    "water": "balance (aqueous solution)"
+   },
+   "drug_loaded": true,
+   "note": "Inferred from label code; min DE% (16.58%), not higher than pure drug",
+   "src": "Results: Drug release; Methods: Preparation of fenofibrate liquid crystal formulations"
+  }
+ ],
+ "phase": [
+  {
+   "label": "P0.5G1",
+   "state": "equilibrated 1 week in formulation",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "birefringent (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Methods: Recognition of anisotropy; Results: Ternary diagram and polarized microscopy"
+  },
+  {
+   "label": "P0.5G1.5",
+   "state": "equilibrated 1 week in formulation",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "birefringent (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Methods: Recognition of anisotropy; Results: Ternary diagram and polarized microscopy"
+  },
+  {
+   "label": "P5G2",
+   "state": "equilibrated 1 week in formulation",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "birefringent (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Methods: Recognition of anisotropy; Results: Ternary diagram and polarized microscopy"
+  },
+  {
+   "label": "P10G1",
+   "state": "equilibrated 1 week in formulation",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "birefringent (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Methods: Recognition of anisotropy; Results: Ternary diagram and polarized microscopy"
+  },
+  {
+   "label": "C0.5G1.5",
+   "state": "equilibrated 1 week in formulation",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "birefringent (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Methods: Recognition of anisotropy; Results: Ternary diagram and polarized microscopy"
+  },
+  {
+   "label": "C5G2",
+   "state": "equilibrated 1 week in formulation",
+   "temp_raw": "room temperature",
+   "with_drug": true,
+   "phase": "birefringent (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Methods: Recognition of anisotropy; Results: Ternary diagram and polarized microscopy"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Ternary phase diagram of GMS, stabilizer (Pluronic F127 or colloidal silica), and water (with 1 w/w% FFB) at room temperature",
+   "src": "Fig 1; Methods: Ternary diagram determination; Results: Ternary diagram"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "P0.5G1",
+   "sample": "dispersion",
+   "test": "other",
+   "value": "shear thinning",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "Brookfield DV-III rheometer, increasing shear rate (rpm), 25°C",
+   "src": "Methods: Rheological measurements; Results: Rheological properties"
+  },
+  {
+   "label": "P0.5G1.5",
+   "sample": "dispersion",
+   "test": "other",
+   "value": "shear thinning",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "Brookfield DV-III rheometer, increasing shear rate (rpm), 25°C",
+   "src": "Methods: Rheological measurements; Results: Rheological properties"
+  },
+  {
+   "label": "P5G2",
+   "sample": "dispersion",
+   "test": "other",
+   "value": "shear thinning",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "Brookfield DV-III rheometer, increasing shear rate (rpm), 25°C",
+   "src": "Methods: Rheological measurements; Results: Rheological properties"
+  },
+  {
+   "label": "P10G1",
+   "sample": "dispersion",
+   "test": "other",
+   "value": "shear thinning",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "Brookfield DV-III rheometer, increasing shear rate (rpm), 25°C",
+   "src": "Methods: Rheological measurements; Results: Rheological properties"
+  },
+  {
+   "label": "C0.5G1.5",
+   "sample": "dispersion",
+   "test": "other",
+   "value": "shear thinning",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "Brookfield DV-III rheometer, increasing shear rate (rpm), 25°C",
+   "src": "Methods: Rheological measurements; Results: Rheological properties"
+  },
+  {
+   "label": "C5G2",
+   "sample": "dispersion",
+   "test": "other",
+   "value": "shear thinning",
+   "sd": null,
+   "unit": "qualitative",
+   "cond": "Brookfield DV-III rheometer, increasing shear rate (rpm), 25°C",
+   "src": "Methods: Rheological measurements; Results: Rheological properties"
+  }
+ ],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "P0.5G1",
+    "P0.5G1.5",
+    "P5G2",
+    "P10G1",
+    "C0.5G1.5",
+    "C5G2"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 8,
+   "sample": "2 mg formulation in 6 cm2 cellulose acetate bag",
+   "medium": "1% Tween 20 in 0.1 N HCl",
+   "medium_ph": null,
+   "volume_ml": null,
+   "temp_c": null,
+   "agitation": "magnetic bar stirring at 200 rpm",
+   "replacement": "equal volume (400 μl) of fresh solution",
+   "duration_raw": "8 h",
+   "sampling_raw": "0.5, 1, 2, 3, 4, 5, 6, 7, and 8 h (400 μl withdrawn)",
+   "figure": "Fig 4",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "C5G2",
+     "model": "dissolution efficiency (DE%)",
+     "params": "DE% = 16.58% (min)",
+     "src": "Results: Drug release"
+    },
+    {
+     "label": "P0.5G1.5",
+     "model": "dissolution efficiency (DE%)",
+     "params": "DE% = 35.83% (max)",
+     "src": "Results: Drug release"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3: rheograms (shear rate vs shear stress at 25°C) of the 8 studied LC formulations",
+  "Fig 4: dissolution efficiency (DE% over 8 h) of 8 LC formulations and pure fenofibrate control (n = 3)"
+ ],
+ "flags": [
+  "Table 1 body missing in PMC XML; 8 of 18 screened formulations were studied, 6 labels appear in text",
+  "Compositions inferred from label code (P=Pluronic F127, C=colloidal silica, G=GMS in w/w%, verified by P0.5G1.5 in Abstract) plus 1 w/w% FFB",
+  "Dilute aqueous nanoparticle dispersions (42–503 nm by DLS, PDI <0.7, >95% loading efficiency), not bulk LC gels",
+  "Only PLM birefringence was measured; Discussion speculates on H1 hexagonal and cubic phases (and Conclusions on GMS bilayers) without SAXS",
+  "Only 8 h dissolution efficiency (DE%) is reported (Fig 4, with pure FFB control), not cumulative % release vs time",
+  "Release medium is 0.1 N HCl + 1% Tween 20; medium volume and release temperature are not reported; sample mass stated as 2 mg",
+  "Dialysis cutoff reported as 8000 Da (recorded as 8 in mwco_kda); UV wavelength stated as 288 nm (assay/release) vs 228 nm (loading)"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

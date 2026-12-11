@@ -1,0 +1,1391 @@
+{
+ "task_id": "AZ7NFEXL_fig6",
+ "image_size": [
+  798,
+  615
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    128,
+    45,
+    757,
+    507
+   ],
+   "x_axis": {
+    "title": "% HD",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 133.5
+     },
+     {
+      "value": 5,
+      "px": 203.0
+     },
+     {
+      "value": 10,
+      "px": 272.5
+     },
+     {
+      "value": 15,
+      "px": 341.5
+     },
+     {
+      "value": 20,
+      "px": 410.5
+     },
+     {
+      "value": 25,
+      "px": 479.5
+     },
+     {
+      "value": 30,
+      "px": 548.5
+     },
+     {
+      "value": 35,
+      "px": 617.5
+     },
+     {
+      "value": 40,
+      "px": 687.5
+     },
+     {
+      "value": 45,
+      "px": 756.5
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 20,
+      "px": 492.5
+     },
+     {
+      "value": 30,
+      "px": 418.5
+     },
+     {
+      "value": 40,
+      "px": 343.5
+     },
+     {
+      "value": 50,
+      "px": 268.5
+     },
+     {
+      "value": 60,
+      "px": 193.5
+     },
+     {
+      "value": 70,
+      "px": 119.0
+     },
+     {
+      "value": 80,
+      "px": 44.5
+     }
+    ]
+   },
+   "series": null,
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "V2",
+     "phase": "cubic_unspecified",
+     "polygon_px": [
+      [
+       128,
+       410
+      ],
+      [
+       143,
+       416
+      ],
+      [
+       155,
+       431
+      ],
+      [
+       168,
+       447
+      ],
+      [
+       180,
+       466
+      ],
+      [
+       195,
+       490
+      ],
+      [
+       207,
+       507
+      ],
+      [
+       128,
+       507
+      ]
+     ],
+     "note": "Inverse bicontinuous cubic phase (V2); bounded by the lower-left solid curve and the plot axes (curve continues slightly below x-axis to [209, 515])."
+    },
+    {
+     "raw": "H2",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       128,
+       119
+      ],
+      [
+       146,
+       123
+      ],
+      [
+       166,
+       128
+      ],
+      [
+       195,
+       140
+      ],
+      [
+       224,
+       152
+      ],
+      [
+       260,
+       183
+      ],
+      [
+       296,
+       214
+      ],
+      [
+       332,
+       245
+      ],
+      [
+       354,
+       273
+      ],
+      [
+       376,
+       300
+      ],
+      [
+       386,
+       327
+      ],
+      [
+       400,
+       346
+      ],
+      [
+       415,
+       366
+      ],
+      [
+       450,
+       385
+      ],
+      [
+       486,
+       405
+      ],
+      [
+       496,
+       441
+      ],
+      [
+       498,
+       470
+      ],
+      [
+       500,
+       507
+      ],
+      [
+       207,
+       507
+      ],
+      [
+       195,
+       490
+      ],
+      [
+       180,
+       466
+      ],
+      [
+       168,
+       447
+      ],
+      [
+       155,
+       431
+      ],
+      [
+       143,
+       416
+      ],
+      [
+       128,
+       410
+      ]
+     ],
+     "note": "Inverse hexagonal phase (H2); bounded by the two solid phase-boundary curves and the x- and y-axes (right boundary curve continues slightly below x-axis to [501, 515])."
+    },
+    {
+     "raw": "L2",
+     "phase": "L2",
+     "polygon_px": [
+      [
+       128,
+       119
+      ],
+      [
+       128,
+       45
+      ],
+      [
+       757,
+       45
+      ],
+      [
+       757,
+       507
+      ],
+      [
+       500,
+       507
+      ],
+      [
+       498,
+       470
+      ],
+      [
+       496,
+       441
+      ],
+      [
+       486,
+       405
+      ],
+      [
+       450,
+       385
+      ],
+      [
+       415,
+       366
+      ],
+      [
+       400,
+       346
+      ],
+      [
+       386,
+       327
+      ],
+      [
+       376,
+       300
+      ],
+      [
+       354,
+       273
+      ],
+      [
+       332,
+       245
+      ],
+      [
+       296,
+       214
+      ],
+      [
+       260,
+       183
+      ],
+      [
+       224,
+       152
+      ],
+      [
+       195,
+       140
+      ],
+      [
+       166,
+       128
+      ],
+      [
+       146,
+       123
+      ]
+     ],
+     "note": "Inverse micellar phase (L2); bounded on the bottom-left by the H2/L2 solid curve and closed along plot_bbox_px on the open bottom, right, and top sides."
+    }
+   ],
+   "marks": [
+    {
+     "phase_raw": "V2",
+     "phase": "cubic_unspecified",
+     "px": [
+      161,
+      492
+     ]
+    },
+    {
+     "phase_raw": "V2",
+     "phase": "cubic_unspecified",
+     "px": [
+      161,
+      455
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      162,
+      418
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      162,
+      381
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      162,
+      343
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      162,
+      306
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      162,
+      269
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      162,
+      231
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      162,
+      194
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      162,
+      119
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      189,
+      493
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      189,
+      455
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      189,
+      418
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      189,
+      381
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      189,
+      343
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      189,
+      306
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      189,
+      269
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      189,
+      231
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      189,
+      194
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      189,
+      156
+     ]
+    },
+    {
+     "phase_raw": "coexistence",
+     "phase": "two_phase",
+     "px": [
+      203,
+      493
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      203,
+      455
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      203,
+      418
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      203,
+      381
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      203,
+      343
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      203,
+      306
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      203,
+      269
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      203,
+      231
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      341,
+      493
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      341,
+      455
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      341,
+      418
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      341,
+      381
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      341,
+      343
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      341,
+      306
+     ]
+    },
+    {
+     "phase_raw": "coexistence",
+     "phase": "two_phase",
+     "px": [
+      341,
+      269
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      341,
+      156
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      410,
+      493
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      410,
+      455
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      410,
+      418
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      410,
+      381
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      410,
+      343
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      410,
+      306
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      410,
+      269
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      410,
+      231
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      410,
+      194
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      410,
+      156
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      480,
+      493
+     ]
+    },
+    {
+     "phase_raw": "H2",
+     "phase": "H2",
+     "px": [
+      480,
+      455
+     ]
+    },
+    {
+     "phase_raw": "coexistence",
+     "phase": "two_phase",
+     "px": [
+      480,
+      418
+     ]
+    },
+    {
+     "phase_raw": "coexistence",
+     "phase": "two_phase",
+     "px": [
+      480,
+      381
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      480,
+      343
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      480,
+      306
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      480,
+      269
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      480,
+      231
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      480,
+      194
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      480,
+      156
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      480,
+      119
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      521,
+      493
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      521,
+      455
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      521,
+      418
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      521,
+      381
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      521,
+      343
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      521,
+      306
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      521,
+      269
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      521,
+      231
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      521,
+      194
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      521,
+      156
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      521,
+      119
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      521,
+      82
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      549,
+      493
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      549,
+      455
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      549,
+      418
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      549,
+      381
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      549,
+      343
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      549,
+      306
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      549,
+      269
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      549,
+      231
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      549,
+      194
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      549,
+      156
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      577,
+      493
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      577,
+      455
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      577,
+      418
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      577,
+      381
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      577,
+      343
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      577,
+      306
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      577,
+      269
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      577,
+      194
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      577,
+      156
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      618,
+      493
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      618,
+      455
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      618,
+      418
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      618,
+      381
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      618,
+      343
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      618,
+      306
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      618,
+      269
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      618,
+      231
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      618,
+      194
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      618,
+      156
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      646,
+      493
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      646,
+      455
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      646,
+      381
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      646,
+      343
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      646,
+      306
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      646,
+      269
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      646,
+      231
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      646,
+      194
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      646,
+      156
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      646,
+      119
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      673,
+      493
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      673,
+      455
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      673,
+      418
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      673,
+      381
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      673,
+      343
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      673,
+      306
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      673,
+      269
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      673,
+      231
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      673,
+      194
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      673,
+      156
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      687,
+      493
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      687,
+      455
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      687,
+      418
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      687,
+      381
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      687,
+      343
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      687,
+      306
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      687,
+      269
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      687,
+      231
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      687,
+      194
+     ]
+    },
+    {
+     "phase_raw": "L2",
+     "phase": "L2",
+     "px": [
+      687,
+      156
+     ]
+    }
+   ],
+   "quality": "good",
+   "note": "Pseudobinary temperature-composition phase diagram of phytantriol/HD in excess water. X-axis title prints '% HD' without specifying wt%/vol%/mol% basis (normalised to 'other'; note x=0 tick is at px=133.5, slightly right of the y-axis at px=128). No symbol legend is printed on the plot (and the provided caption is truncated), but symbol meanings are clear from the region labels and paper context: filled black circles = V2 (cubic_unspecified), open diamonds = H2, open upward triangles = L2, and filled black squares on phase boundaries = two-phase coexistence (V2+H2 at [203, 493]; H2+L2 at [341, 269], [480, 418], and [480, 381])."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "No symbol legend drawn inside figure and caption is truncated; mark phases assigned from printed region labels (V2, H2, L2) and text context (coexistence)",
+  "X-axis prints '% HD' without specifying weight, volume, or mole percent basis"
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "AZ7NFEXL_fig6.png",
+  "size": [
+   798,
+   615
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

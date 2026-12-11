@@ -1,0 +1,467 @@
+{
+ "study_id": "HG5XEDH8",
+ "formulations": [
+  {
+   "label": "M92_blank",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–92",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Anhydrous neat molten Myverol 18–92 (distilled glycerol monolinoleate; >95% non-ionic monoglycerides with trace free fatty acids) poured into Petri dishes and congealed (Fig. 1, Fig. 8); swells in situ into cubic/lamellar phase upon hydration."
+  },
+  {
+   "label": "M92_PRO",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Myverol 18–92",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": null,
+     "raw": "5 or 10% w/w (loading unspecified)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Methods state 5 or 10% w/w drug loading unless otherwise mentioned (leaving 95 or 90% w/w Myverol 18–92), but the exact propranolol HCl loading used in Fig. 2 and Fig. 9 is not specified in the article text."
+  },
+  {
+   "label": "M99_blank",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Anhydrous neat molten Myverol 18–99 (distilled glycerol monooleate; supplier specification acid value <3, ~1.7% free fatty acids) poured into Petri dishes and congealed (Fig. 3, Fig. 10); forms cubic phase upon hydration."
+  },
+  {
+   "label": "M99_OA5_blank",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 95.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 5.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Drug-free (0% propranolol HCl) Myverol 18–99 matrix containing 5% w/w oleic acid (Fig. 3, Fig. 6); Myverol 18–99 filled as remainder (95% w/w)."
+  },
+  {
+   "label": "M99_OA10_blank",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 90.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Drug-free Myverol 18–99 matrix containing 10% w/w oleic acid (Fig. 3B); Myverol 18–99 filled as remainder (90% w/w)."
+  },
+  {
+   "label": "M99_OA0_PRO10",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 90.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": 10.0,
+     "raw": "10%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "0% w/w oleic acid control with 10% w/w propranolol HCl in the Fig. 4 series (tested in pH 7.4 buffer in Fig. 4B; fragmented in 0.1 N HCl); Myverol 18–99 filled as remainder (90% w/w)."
+  },
+  {
+   "label": "M99_OA5_PRO10",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 85.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 5.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": 10.0,
+     "raw": "10%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "5% w/w oleic acid and 10% w/w propranolol HCl weighed into molten Myverol 18–99 (Fig. 4B; fragmented in 0.1 N HCl); Myverol 18–99 filled as remainder (85% w/w)."
+  },
+  {
+   "label": "M99_OA10_PRO10",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": 10.0,
+     "raw": "10%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "10% w/w oleic acid and 10% w/w propranolol HCl weighed into molten Myverol 18–99 (Fig. 4A,B); Myverol 18–99 filled as remainder (80% w/w)."
+  },
+  {
+   "label": "M99_OA15_PRO10",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 15.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": 10.0,
+     "raw": "10%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "15% w/w oleic acid and 10% w/w propranolol HCl weighed into molten Myverol 18–99 (Fig. 4A,B); Myverol 18–99 filled as remainder (75% w/w)."
+  },
+  {
+   "label": "M99_OA5_PRO_intermediate",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 5.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": null,
+     "raw": "intermediate drug loading within 0–6%; exact levels unavailable",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Placeholder for intermediate propranolol HCl loading(s) strictly between 0 and 6% w/w in Myverol 18–99 matrices containing 5% w/w oleic acid (Fig. 6, Fig. 7); exact intermediate drug wt% and resulting Myverol 18–99 remainder (between 89 and 95% w/w) are not stated in the text."
+  },
+  {
+   "label": "M99_OA5_PRO6",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 89.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 5.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": 6.0,
+     "raw": "6%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "5% w/w oleic acid and 6% w/w propranolol HCl weighed into molten Myverol 18–99 (highest drug loading in the 0–6% series of Fig. 6 and Fig. 7); Myverol 18–99 filled as remainder (89% w/w)."
+  },
+  {
+   "label": "M99_GUA_OA_series",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "guaifenesin",
+     "wt_pct": null,
+     "raw": "5 or 10% w/w (loading unspecified)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Series placeholder for Fig. 5A,B; neither the exact guaifenesin loading (5 or 10% w/w) nor the individual oleic acid concentrations in Myverol 18–99 are stated in the article text or caption."
+  },
+  {
+   "label": "M99_CPM",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Myverol 18–99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "chlorpheniramine maleate",
+     "wt_pct": null,
+     "raw": "5 or 10% w/w (loading unspecified)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Myverol 18–99 matrix containing chlorpheniramine maleate (Fig. 11); exact drug loading (5 or 10% w/w, leaving 95 or 90% w/w Myverol 18–99) is not specified in the text. Bile salts (5 mM sodium cholate or deoxycholic acid) were added to the dissolution medium, not to the matrix."
+  },
+  {
+   "label": "M1892_blank",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18-92",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Anhydrous neat molten Myverol 18-92 (>95% non-ionic monoglycerides with trace free fatty acids) poured into Petri dishes and congealed (Fig. 1, Fig. 8); duplicate label corresponding to M92_blank."
+  },
+  {
+   "label": "M1892_PrHCl",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Myverol 18-92",
+     "canonical": "MLO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "propranolol hydrochloride",
+     "wt_pct": null,
+     "raw": "5 or 10% w/w (not specified)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Exact propranolol HCl loading (5 or 10% w/w, leaving 95 or 90% w/w Myverol 18-92) is not specified in the text for Fig. 2 and Fig. 9; duplicate label corresponding to M92_PRO."
+  },
+  {
+   "label": "M1899_blank",
+   "state": "solid",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18-99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Anhydrous neat molten Myverol 18-99 (supplier specification acid value <3, ~1.7% free fatty acids) poured into Petri dishes and congealed (Fig. 3, Fig. 10); duplicate label corresponding to M99_blank."
+  },
+  {
+   "label": "M1899_OA_Gua",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Myverol 18-99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "guaifenesin",
+     "wt_pct": null,
+     "raw": "5 or 10% w/w (not specified)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Series placeholder for Fig. 5A,B; neither the exact guaifenesin loading (5 or 10% w/w) nor the individual oleic acid levels in Myverol 18-99 are stated in the text; duplicate label corresponding to M99_GUA_OA_series."
+  },
+  {
+   "label": "M1899_CPM",
+   "state": "solid",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Myverol 18-99",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "chlorpheniramine maleate",
+     "wt_pct": null,
+     "raw": "5 or 10% w/w (not specified)",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Exact chlorpheniramine maleate loading (5 or 10% w/w, leaving 95 or 90% w/w Myverol 18-99) is not specified in the text for Fig. 11; bile salts were added only to the release medium; duplicate label corresponding to M99_CPM."
+  }
+ ],
+ "doses": [],
+ "flags": [
+  "Duplicate formulation labels appear in FORMULATIONS (and duplicate release test entries R8, R9, R12 appear in RELEASE_TESTS): M1892_blank duplicates M92_blank; M1892_PrHCl duplicates M92_PRO; M1899_blank duplicates M99_blank; M1899_OA_Gua duplicates M99_GUA_OA_series; M1899_CPM duplicates M99_CPM.",
+  "Several compositions are incomplete in the text-only extract because plot legends inside the figures are omitted: whether 5% or 10% w/w drug loading was used in Figs. 2, 5, 9, and 11, which intermediate propranolol HCl loadings within 0–6% w/w were plotted in Figs. 6–7, and which oleic acid levels were plotted in Fig. 5 should be checked against the original figure graphics.",
+  "For ternary Myverol 18–99 / oleic acid / propranolol HCl matrices (Figs. 4, 6, 7), both oleic acid % w/w and drug % w/w were treated as % w/w of the total matrix (with Myverol 18–99 as remainder to 100% w/w) because all three components were weighed together in a beaker; an alternative reading of 'Myverol 18–99 matrices containing 5% w/w oleic acid' in Figs. 6–7 is 5% oleic acid in the lipid base prior to drug incorporation (e.g., 4.70% oleic acid and 89.30% Myverol 18–99 at 6% drug).",
+  "State is set to 'solid' because molten monoglyceride matrices (with suspended drug crystals) were poured into 5 cm Petri dishes and congealed at -15°C into anhydrous solid/semisolid slabs before testing rather than low-viscosity liquid precursors, though they transform in situ into cubic/hexagonal/lamellar mesophases upon hydration.",
+  "No exact dose_mg can be computed for any release test (NON_PERCENT_SERIES is empty and all release curves are in %): sample mass cast per 5 cm Petri dish (~19.63 cm²) is reported only as a 1–3 g range (corresponding to 100–300 mg drug at 10% w/w loading and 60–180 mg drug at 6% w/w loading)."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

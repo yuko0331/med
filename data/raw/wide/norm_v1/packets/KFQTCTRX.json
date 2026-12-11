@@ -1,0 +1,107 @@
+{
+ "study_id": "KFQTCTRX",
+ "drug": {
+  "name": "metronidazole",
+  "loading_raw": "1% w/w",
+  "salt_form": ""
+ },
+ "comp_unit": "% w/w of formulation",
+ "FORMULATIONS": [
+  {
+   "label": "LC1",
+   "comp": {
+    "Polyvinyl alcohol solution": 55,
+    "Sesame oil": 5,
+    "Smix": 40
+   },
+   "extra": {
+    "Polyvinyl alcohol solution": "10% w/w aqueous solution",
+    "Smix": "Span 80–Tween 80, 1:2 w/w"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "comp_alias": {
+    "polyvinyl alcohol solution (10% w/w)": 55,
+    "sesame oil": 5,
+    "Smix (Span 80:Tween 80 1:2 w/w)": 40
+   }
+  },
+  {
+   "label": "LC1M",
+   "comp": {
+    "Polyvinyl alcohol solution": 54,
+    "Sesame oil": 5,
+    "Smix": 40,
+    "Metronidazole": 1
+   },
+   "extra": {
+    "Polyvinyl alcohol solution": "10% w/w aqueous solution",
+    "Smix": "Span 80–Tween 80, 1:2 w/w"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "comp_alias": {
+    "polyvinyl alcohol solution (10% w/w)": 54,
+    "sesame oil": 5,
+    "Smix (Span 80:Tween 80 1:2 w/w)": 40,
+    "metronidazole": 1
+   }
+  },
+  {
+   "label": "LC2",
+   "comp": {
+    "Polyvinyl alcohol solution": 50,
+    "Sesame oil": 5,
+    "Smix": 45
+   },
+   "extra": {
+    "Polyvinyl alcohol solution": "10% w/w aqueous solution",
+    "Smix": "Span 80–Tween 80, 1:2 w/w"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "comp_alias": {
+    "polyvinyl alcohol solution (10% w/w)": 50,
+    "sesame oil": 5,
+    "Smix (Span 80:Tween 80 1:2 w/w)": 45
+   }
+  },
+  {
+   "label": "LC2M",
+   "comp": {
+    "Polyvinyl alcohol solution": 49,
+    "Sesame oil": 5,
+    "Smix": 45,
+    "Metronidazole": 1
+   },
+   "extra": {
+    "Polyvinyl alcohol solution": "10% w/w aqueous solution",
+    "Smix": "Span 80–Tween 80, 1:2 w/w"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "comp_alias": {
+    "polyvinyl alcohol solution (10% w/w)": 49,
+    "sesame oil": 5,
+    "Smix (Span 80:Tween 80 1:2 w/w)": 45,
+    "metronidazole": 1
+   }
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Metronidazole release across activated dialysis membrane",
+   "labels": [
+    "LC1M",
+    "LC2M"
+   ],
+   "sample": "≈1 g molten gel poured into donor compartment",
+   "medium": "Phosphate buffer (pH 7.2) stated for the test; water specified for the receptor compartment",
+   "volume_ml": 50,
+   "apparatus": "franz_cell",
+   "figure": "Fig. 5a"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

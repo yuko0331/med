@@ -1,0 +1,397 @@
+{
+ "pmid": "32916575",
+ "pmcid": null,
+ "doi": "10.1016/j.jcis.2020.08.084",
+ "year": 2021,
+ "journal": "Journal of Colloid and Interface Science",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "In situ forming inverse cubic LC depot precursors and equilibrated hydrated gels for intra-articular delivery; SAXS structural study without drug"
+ },
+ "system": "Monoolein (MO) and castor oil (CO) with N-methyl-2-pyrolidone (NMP) hydrated in PBS, PBS with 2% HSA, or synovial fluid",
+ "route": {
+  "intended": "intra-articular",
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "weight ratio parts of lipid mixture (MO/CO)",
+ "formulations": [
+  {
+   "label": "MO",
+   "comp": {
+    "MO": 100
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Neat MO precursor hydrated at 3/1 buffer/precursor v/v in Samples 1-2",
+   "src": "Section 2.3 and Table 1 (Samples 1-2)"
+  },
+  {
+   "label": "MO_NMP",
+   "comp": {
+    "MO": 100
+   },
+   "extra": {
+    "NMP": "lipid/organic solvent ratio 60/40 (Table 1)"
+   },
+   "drug_loaded": false,
+   "note": "CO-free organic stock solution hydrated at 3/1 buffer/precursor v/v in Samples 3-4",
+   "src": "Section 2.3 and Table 1 (Samples 3-4)"
+  },
+  {
+   "label": "P1",
+   "comp": {
+    "MO": 90,
+    "CO": 10
+   },
+   "extra": {
+    "NMP": "60 wt% of precursor with 40 wt% MO/CO mixture (Section 2.2); lipid/organic solvent ratio 60/40 (Table 1)"
+   },
+   "drug_loaded": false,
+   "note": "Low-viscous organic stock solution hydrated at 3/1 medium/precursor v/v in Samples 5-13",
+   "src": "Section 2.2 and Table 1 (Samples 5-13)"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MO",
+   "state": "Sample 1: equilibrated 1-2 weeks in 75 (w/v)% PBS pH 7.4 (3/1 v/v)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.91,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 1)"
+  },
+  {
+   "label": "MO",
+   "state": "Sample 2: equilibrated 1-2 weeks in 75 (w/v)% PBS pH 7.4 with 2% (w/v) albumin (3/1 v/v)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.91,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 2)"
+  },
+  {
+   "label": "MO_NMP",
+   "state": "Sample 3: equilibrated 1-2 weeks in 75 (w/v)% PBS pH 7.4 (3/1 v/v)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.73,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 3)"
+  },
+  {
+   "label": "MO_NMP",
+   "state": "Sample 4: equilibrated 1-2 weeks in 75 (w/v)% PBS pH 7.4 with 2% (w/v) albumin (3/1 v/v)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.73,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 4)"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 5: equilibrated 1-2 weeks in 75 (w/v)% PBS pH 7.4 (3/1 v/v; coexisting Im3m+Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 12.21,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 5)"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 5: equilibrated 1-2 weeks in 75 (w/v)% PBS pH 7.4 (3/1 v/v; coexisting Im3m+Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.47,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 5)"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 6: equilibrated 1-2 weeks in 75 (w/v)% PBS pH 7.4 with 2% (w/v) albumin (3/1 v/v)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.33,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 6)"
+  },
+  {
+   "label": "P1",
+   "state": "precursor before hydration (0-120 s before fluid front arrival)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "synchrotron SAXS",
+   "src": "Section 2.2 and Section 3.2 text"
+  },
+  {
+   "label": "P1",
+   "state": "initial hydration on exposure to SF after ~120 s lag (3/1 v/v; ~10.40 nm)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.4,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Section 3.2 text"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 7: after 460 s exposure to SF (3/1 v/v)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.26,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 7)"
+  },
+  {
+   "label": "P1",
+   "state": "after 600 s exposure to SF (3/1 v/v; first Pn3m, second Pn3m emerging)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.19,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Section 3.2 text"
+  },
+  {
+   "label": "P1",
+   "state": "after ~600 s exposure to SF (3/1 v/v; second coexisting Pn3m at start of 600-5280 s stage)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.32,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Section 3.2 text"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 8: after 630 s exposure to SF (3/1 v/v; first coexisting Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.07,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 8)"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 8: after 630 s exposure to SF (3/1 v/v; second coexisting Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.35,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 8)"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 9: after 5280 s exposure to SF (3/1 v/v; first coexisting Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.01,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 9)"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 9: after 5280 s exposure to SF (3/1 v/v; second coexisting Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.41,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 9)"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 10: after 260 s exposure to PBS with 2% (w/v) albumin (3/1 v/v; coexisting Im3m+Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 13.45,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 10)"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 10: after 260 s exposure to PBS with 2% (w/v) albumin (3/1 v/v; coexisting Im3m+Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.48,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 10)"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 11: after 460 s exposure to PBS with 2% (w/v) albumin (3/1 v/v; coexisting Im3m + 2 Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 13.24,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 11)"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 11: after 460 s exposure to PBS with 2% (w/v) albumin (3/1 v/v; first coexisting Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.1,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 11)"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 11: after 460 s exposure to PBS with 2% (w/v) albumin (3/1 v/v; second coexisting Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.61,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 11)"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 12: after 630 s exposure to PBS with 2% (w/v) albumin (3/1 v/v; coexisting Im3m + 2 Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 12.99,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 12)"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 12: after 630 s exposure to PBS with 2% (w/v) albumin (3/1 v/v; first coexisting Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.9,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 12)"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 12: after 630 s exposure to PBS with 2% (w/v) albumin (3/1 v/v; second coexisting Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.4,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 12)"
+  },
+  {
+   "label": "P1",
+   "state": "after 1350 s exposure to PBS with 2% (w/v) albumin (3/1 v/v; intermediate Im3m still detectable with 2 Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m+Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "synchrotron SAXS",
+   "src": "Section 3.2 text and Fig 5B caption"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 13: after 2340 s exposure to PBS with 2% (w/v) albumin (3/1 v/v; main Pn3m)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.13,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 13)"
+  },
+  {
+   "label": "P1",
+   "state": "Sample 13: after 2340 s exposure to PBS with 2% (w/v) albumin (3/1 v/v; traces of second Pn3m, ~10.50 nm)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 10.5,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "synchrotron SAXS",
+   "src": "Table 1 (Sample 13)"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [],
+ "flags": [
+  "No drug was loaded and no drug release, rheology, permeation, or in vivo studies were conducted; SAXS phase study only.",
+  "Precursor P1 is 40 wt% MO/CO (90/10) and 60 wt% NMP in text/captions, whereas Table 1 lists Lipid/organic solvent ratio 60/40 for Samples 3-13.",
+  "Inferred precursor labels MO (Samples 1-2) and MO_NMP (Samples 3-4); Samples 5-13 all use precursor P1 at 3/1 medium/precursor v/v.",
+  "Text typos: Section 3.1 calls Sample 3 NMP-free (it is CO-free); Section 3.2 cites 1350 s instead of 630 s for Table 1.",
+  "PDF font conversion artifacts: '-20 °C' appears as '20 °C' (Section 2.1) and '60/180 µL' appear as '60/180 ml' (Section 2.4).",
+  "Sample 13 second Pn3m lattice parameter is reported as ~10.50 nm (traces); recorded numerically as 10.50."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

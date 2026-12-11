@@ -1,0 +1,95 @@
+{
+ "study_id": "42668512",
+ "drug": {
+  "name": "budesonide",
+  "loading_raw": "35 mg in 1 g PG oil; also reported as 35 mg/mL",
+  "salt_form": ""
+ },
+ "comp_unit": "g per prepared batch of PG oil vehicle",
+ "FORMULATIONS": [
+  {
+   "label": "PG",
+   "comp": {
+    "PC-98": 4,
+    "GDO": 5
+   },
+   "extra": {
+    "anhydrous ethanol": "1 mL",
+    "propylene glycol": "1 mL"
+   },
+   "drug_loaded": false,
+   "note": "Blank PG oil; PC-98 purity 98%."
+  },
+  {
+   "label": "BUD-PG",
+   "comp": {
+    "PC-98": 4,
+    "GDO": 5
+   },
+   "extra": {
+    "anhydrous ethanol": "1 mL",
+    "propylene glycol": "1 mL",
+    "budesonide": "35 mg dissolved in 1 g PG oil"
+   },
+   "drug_loaded": true,
+   "note": "Results describe the loaded oil as containing 35 mg/mL BUD."
+  },
+  {
+   "label": "DIO-labeled PG oil",
+   "comp": {
+    "PC-98": 4,
+    "GDO": 5
+   },
+   "extra": {
+    "anhydrous ethanol": "1 mL",
+    "propylene glycol": "1 mL",
+    "DIO": "fluorescent label; amount unreported"
+   },
+   "drug_loaded": false,
+   "note": "Microscopy sample; 500 μL of oil was spread on distilled water."
+  },
+  {
+   "label": "BUD/PG gel physical mixture",
+   "comp": {
+    "PC-98": 4,
+    "GDO": 5
+   },
+   "extra": {
+    "anhydrous ethanol": "1 mL",
+    "propylene glycol": "1 mL",
+    "water": "amount unreported",
+    "budesonide": "physically mixed with PG gel; amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "Microscopy comparator. Numeric amounts describe the PG vehicle batch."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro BUD release from hydrated PG gel",
+   "labels": [
+    "BUD-PG"
+   ],
+   "sample": "0.3 g BUD-PG oil gelled on distilled-water-prewetted filter paper, 2 cm in diameter, at the vessel bottom",
+   "medium": "phosphate-buffered saline",
+   "volume_ml": 200,
+   "apparatus": "membraneless",
+   "figure": "Fig. 2J"
+  },
+  {
+   "test": "BUD suspension comparator in the same release experiment",
+   "labels": [
+    "BUD"
+   ],
+   "sample": "BUD suspension",
+   "medium": "phosphate-buffered saline",
+   "volume_ml": 200,
+   "apparatus": null,
+   "figure": "Fig. 2J"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "BUD"
+ ],
+ "NON_PERCENT_SERIES": []
+}

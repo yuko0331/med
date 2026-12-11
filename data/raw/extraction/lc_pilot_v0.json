@@ -1,0 +1,548 @@
+{
+  "schema": "lc_extract_v0",
+  "extracted_by": "claude-opus-5-5@extract_lc_v0",
+  "extraction_mode": "ai_only",
+  "extracted_date": "2026-11-27",
+  "source": "PubMed Central 全文（PubMed MCP get_full_text_article，纯文本，不含图）",
+  "rules": [
+    "只抄原文数值和原文单位，不做单位换算和推算；换算交给 src/lc_flatten.py",
+    "每个值带 src（表/图/节）；正文里只有定性描述的不录数值",
+    "release.points 只收正文或表格里明确写出的数；曲线数据待扒图（digitize 列表）",
+    "op 取值：= 精确，≈ 约（原文 about/approximately），< > ≤ ≥ 不等式，between 区间（pct~pct_hi）",
+    "AI 预填，未经人工核对，不得直接进正式库（docs/AI辅助筛选与提取.md §6）"
+  ],
+  "papers": [
+    {
+      "pmid": "33638122",
+      "pmcid": "PMC7909736",
+      "doi": "10.1007/s11095-021-03014-y",
+      "year": 2021,
+      "journal": "Pharm Res",
+      "system": "C17MGE + 磷脂（DSPC/DOPC/DOPE/DOPG）+ 乙醇 + 吐温 80",
+      "dosage_state": "bulk_precursor",
+      "route": {"intended": "sc", "in_vivo": "sc"},
+      "drug": {"name": "leuprolide acetate", "loading_raw": "37.5 mg/mL in formulation", "src": "Methods: Preparation of Formulations"},
+      "comp_unit": "wt% of vehicle（药物另加）",
+      "formulations": [
+        {"label": "M_only", "comp": {"C17MGE": 100}},
+        {"label": "M", "comp": {"C17MGE": 88, "ethanol": 10, "Tween 80": 2}},
+        {"label": "M_DSPC12", "comp": {"C17MGE": 76, "DSPC": 12, "ethanol": 10, "Tween 80": 2}},
+        {"label": "M_DSPC24", "comp": {"C17MGE": 64, "DSPC": 24, "ethanol": 10, "Tween 80": 2}},
+        {"label": "M_DOPC12", "comp": {"C17MGE": 76, "DOPC": 12, "ethanol": 10, "Tween 80": 2}},
+        {"label": "M_DOPC24", "comp": {"C17MGE": 64, "DOPC": 24, "ethanol": 10, "Tween 80": 2}},
+        {"label": "M_DOPE12", "comp": {"C17MGE": 76, "DOPE": 12, "ethanol": 10, "Tween 80": 2}},
+        {"label": "M_DOPE24", "comp": {"C17MGE": 64, "DOPE": 24, "ethanol": 10, "Tween 80": 2}},
+        {"label": "M_DOPG12", "comp": {"C17MGE": 76, "DOPG": 12, "ethanol": 10, "Tween 80": 2}},
+        {"label": "M_DOPG24", "comp": {"C17MGE": 64, "DOPG": 24, "ethanol": 10, "Tween 80": 2}}
+      ],
+      "phase": [
+        {"label": "M_only", "state": "PBS 6 h", "with_drug": true, "phase": "H2+Pn3m", "spacing_nm": 4.10, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV"},
+        {"label": "M", "state": "PBS 6 h", "with_drug": true, "phase": "Pn3m", "spacing_nm": 4.82, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV"},
+        {"label": "M_DSPC12", "state": "PBS 6 h", "with_drug": true, "phase": "Pn3m", "spacing_nm": 5.46, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV"},
+        {"label": "M_DSPC24", "state": "PBS 6 h", "with_drug": true, "phase": "Pn3m", "spacing_nm": 6.22, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV"},
+        {"label": "M_DOPC12", "state": "PBS 6 h", "with_drug": true, "phase": "Pn3m", "spacing_nm": 5.35, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV"},
+        {"label": "M_DOPC24", "state": "PBS 6 h", "with_drug": true, "phase": "Pn3m", "spacing_nm": 5.87, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV"},
+        {"label": "M_DOPE12", "state": "PBS 6 h", "with_drug": true, "phase": "H2+Pn3m", "spacing_nm": 4.30, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV"},
+        {"label": "M_DOPE24", "state": "PBS 6 h", "with_drug": true, "phase": "H2+Pn3m", "spacing_nm": 4.37, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV"},
+        {"label": "M_DOPG12", "state": "PBS 6 h", "with_drug": true, "phase": "Pn3m", "spacing_nm": 5.65, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV"},
+        {"label": "M_DOPG24", "state": "PBS 6 h", "with_drug": true, "phase": "Pn3m", "spacing_nm": 6.91, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV"},
+        {"label": "M_only", "state": "PBS 6 h", "with_drug": false, "phase": "H2", "spacing_nm": 4.36, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV（括号内）"},
+        {"label": "M", "state": "PBS 6 h", "with_drug": false, "phase": "H2", "spacing_nm": 4.36, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV（括号内）"},
+        {"label": "M_DSPC12", "state": "PBS 6 h", "with_drug": false, "phase": "H2+Pn3m", "spacing_nm": 4.87, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV（括号内）"},
+        {"label": "M_DSPC24", "state": "PBS 6 h", "with_drug": false, "phase": "H2", "spacing_nm": 5.49, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV（括号内）"},
+        {"label": "M_DOPC12", "state": "PBS 6 h", "with_drug": false, "phase": "H2", "spacing_nm": 4.65, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV（括号内）"},
+        {"label": "M_DOPC24", "state": "PBS 6 h", "with_drug": false, "phase": "H2", "spacing_nm": 4.95, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV（括号内）"},
+        {"label": "M_DOPE12", "state": "PBS 6 h", "with_drug": false, "phase": "H2", "spacing_nm": 4.55, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV（括号内）"},
+        {"label": "M_DOPE24", "state": "PBS 6 h", "with_drug": false, "phase": "H2", "spacing_nm": 4.55, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV（括号内）"},
+        {"label": "M_DOPG12", "state": "PBS 6 h", "with_drug": false, "phase": "Pn3m", "spacing_nm": 5.82, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV（括号内）"},
+        {"label": "M_DOPG24", "state": "PBS 6 h", "with_drug": false, "phase": "Pn3m", "spacing_nm": 7.31, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table IV（括号内）"}
+      ],
+      "rheology": [],
+      "release": [
+        {
+          "test": "R1",
+          "labels": ["M", "M_DSPC12", "M_DSPC24", "M_DOPC12", "M_DOPC24", "M_DOPE12", "M_DOPE24", "M_DOPG12", "M_DOPG24"],
+          "apparatus": "dialysis_bag", "mwco_kda": 12, "sample": "100 µL 前体",
+          "medium": "PBS + 0.02% Tween 80", "volume_ml": 20, "temp_c": 37,
+          "agitation": "取样前移液枪混匀 10 s", "replacement": "取样后补等量", "duration_h": 168,
+          "figure": "Fig 3（对 √t 作图）",
+          "points": [
+            {"label": "M_DOPG12", "t_h": 168, "op": "≈", "pct": 20, "src": "Results: In Vitro Release（only about 20%）"},
+            {"label": "M_DOPG24", "t_h": 168, "op": "≈", "pct": 20, "src": "Results: In Vitro Release（only about 20%）"},
+            {"label": "M_DSPC12", "t_h": 168, "op": ">", "pct": 40, "src": "Results: In Vitro Release（>40% after 7 days）"},
+            {"label": "M_DSPC24", "t_h": 168, "op": ">", "pct": 40, "src": "Results: In Vitro Release（>40% after 7 days）"},
+            {"label": "M_DOPE12", "t_h": 168, "op": ">", "pct": 40, "src": "Results: In Vitro Release（>40% after 7 days）"},
+            {"label": "M_DOPE24", "t_h": 168, "op": ">", "pct": 40, "src": "Results: In Vitro Release（>40% after 7 days）"}
+          ]
+        }
+      ],
+      "invivo": [
+        {"label": "LA_sol", "is_control": true, "species": "rat (Wistar, M)", "route": "sc", "dose_raw": "18.75 mg/kg", "src": "Table V",
+         "metrics": [{"name": "AUC_21d", "value": 36.48, "sd": 4.57, "unit": "μg/min/mL（原文如此）"}, {"name": "F", "value": 4.31, "sd": 0.54, "unit": "%"}],
+         "note": "约 6 h 后测不到"},
+        {"label": "M", "species": "rat (Wistar, M)", "route": "sc", "dose_raw": "18.75 mg/kg", "src": "Table V",
+         "metrics": [{"name": "AUC_21d", "value": 540.55, "sd": 41.75, "unit": "μg/min/mL（原文如此）"}, {"name": "F", "value": 63.84, "sd": 4.93, "unit": "%"}],
+         "note": "21 d 内均可测到"},
+        {"label": "M_DOPG12", "species": "rat (Wistar, M)", "route": "sc", "dose_raw": "18.75 mg/kg", "src": "Table V",
+         "metrics": [{"name": "AUC_21d", "value": 754.06, "sd": 44.47, "unit": "μg/min/mL（原文如此）"}, {"name": "F", "value": 89.05, "sd": 5.25, "unit": "%"}],
+         "note": "21 d 内均可测到"},
+        {"label": "M_DOPG24", "species": "rat (Wistar, M)", "route": "sc", "dose_raw": "18.75 mg/kg", "src": "Table V",
+         "metrics": [{"name": "AUC_21d", "value": 660.71, "sd": 69.31, "unit": "μg/min/mL（原文如此）"}, {"name": "F", "value": 78.03, "sd": 8.19, "unit": "%"}],
+         "note": "21 d 内均可测到"}
+      ],
+      "digitize": ["Fig 3：9 条释放曲线，7 d", "Fig 4：血药曲线，21 d，4 组"],
+      "flags": ["相态在 PBS 浸泡 6 h 后测；加药使 H2 变为 Pn3m（DOPG 组除外）", "d 为 Bragg 面间距，不是晶格参数"]
+    },
+    {
+      "pmid": "35456619",
+      "pmcid": "PMC9031317",
+      "doi": "10.3390/pharmaceutics14040785",
+      "year": 2022,
+      "journal": "Pharmaceutics",
+      "system": "MGE / Pluronic F127 / DOPG / DOPC 脂质颗粒（分散体）",
+      "dosage_state": "dispersion",
+      "route": {"intended": "sc", "in_vivo": "sc"},
+      "drug": {"name": "leuprolide acetate", "loading_raw": "用 1.0 mg/mL LA 的 PBS 溶液水化", "src": "2.2.1"},
+      "comp_unit": "mM（分散体中各组分浓度）",
+      "formulations": [
+        {"label": "MP_1.0", "comp": {"MGE": 1, "Pluronic F127": 1, "DOPG": 1.75, "DOPC": 0.25}},
+        {"label": "MP_5.0", "comp": {"MGE": 5, "Pluronic F127": 5, "DOPG": 5.75, "DOPC": 0.25}},
+        {"label": "MP_10", "comp": {"MGE": 10, "Pluronic F127": 10, "DOPG": 10.75, "DOPC": 0.25}},
+        {"label": "P", "comp": {"Pluronic F127": 10, "DOPG": 10.75, "DOPC": 0.25}},
+        {"label": "Lipo_1.0", "comp": {"DOPG": 0.75, "DOPC": 0.25}},
+        {"label": "Lipo_10", "comp": {"DOPG": 7.5, "DOPC": 2.5}}
+      ],
+      "phase": [
+        {"label": "MP_1.0", "state": "水分散体", "with_drug": true, "phase": "无衍射峰", "method": "SAXS", "src": "3.3"},
+        {"label": "MP_5.0", "state": "水分散体", "with_drug": true, "phase": "胶束立方（FCC），首峰宽化", "method": "SAXS + cryo-TEM", "src": "3.3"},
+        {"label": "MP_10", "state": "水分散体", "with_drug": true, "phase": "胶束立方（FCC）", "method": "SAXS + cryo-TEM", "src": "3.3"},
+        {"label": "P", "state": "水分散体", "with_drug": true, "phase": "胶束立方（FCC）", "method": "SAXS + cryo-TEM", "src": "3.3"}
+      ],
+      "rheology": [
+        {"label": "LA_sol", "sample": "solution", "test": "viscosity", "value": 0.94, "unit": "mPa·s", "cond": "电磁旋转黏度计 EMS-100，25 °C", "src": "3.1"},
+        {"label": "MP_10", "sample": "dispersion", "test": "viscosity", "value": 20, "unit": "mPa·s", "cond": "电磁旋转黏度计 EMS-100，25 °C", "src": "3.1"},
+        {"label": "P", "sample": "dispersion", "test": "viscosity", "value": 14, "unit": "mPa·s", "cond": "电磁旋转黏度计 EMS-100，25 °C", "src": "3.1（原文写 P_10）"}
+      ],
+      "release": [
+        {
+          "test": "R1",
+          "labels": ["MP_1.0", "MP_5.0", "MP_10", "P", "Lipo_1.0", "Lipo_10"],
+          "apparatus": "dialysis_bag", "mwco_kda": 12, "sample": "100 µL",
+          "medium": "PBS (1/30 M)", "volume_ml": 40, "temp_c": 37, "agitation": "100 rpm", "duration_h": 6,
+          "figure": "Fig 7",
+          "points": [
+            {"label": "MP_1.0", "t_h": 6, "op": "<", "pct": 20, "src": "3.5"},
+            {"label": "MP_5.0", "t_h": 6, "op": "<", "pct": 20, "src": "3.5"},
+            {"label": "MP_10", "t_h": 6, "op": "<", "pct": 20, "src": "3.5"},
+            {"label": "P", "t_h": 6, "op": "<", "pct": 20, "src": "3.5"},
+            {"label": "Lipo_1.0", "t_h": 6, "op": "between", "pct": 40, "pct_hi": 60, "src": "3.5"},
+            {"label": "Lipo_10", "t_h": 6, "op": "between", "pct": 40, "pct_hi": 60, "src": "3.5"}
+          ]
+        }
+      ],
+      "invivo": [
+        {"label": "LA_sol", "is_control": true, "species": "rat (Wistar, M)", "route": "sc（腹部，23G）", "dose_raw": "2.0 mg/kg", "src": "3.6 + Table 3",
+         "metrics": [{"name": "Cmax", "value": 34.2, "unit": "ng/mL"}, {"name": "Tmax", "value": 1.0, "unit": "h", "note": "around"}, {"name": "AUC_0-24h", "value": 59.7, "sd": 6.49, "unit": "ng·h/mL"}]},
+        {"label": "MP_1.0", "species": "rat (Wistar, M)", "route": "sc（腹部，23G）", "dose_raw": "2.0 mg/kg", "src": "Table 3",
+         "metrics": [{"name": "AUC_0-24h", "value": 61.1, "sd": 16.0, "unit": "ng·h/mL"}]},
+        {"label": "MP_5.0", "species": "rat (Wistar, M)", "route": "sc（腹部，23G）", "dose_raw": "2.0 mg/kg", "src": "Table 3",
+         "metrics": [{"name": "AUC_0-24h", "value": 193, "sd": 23.0, "unit": "ng·h/mL"}]},
+        {"label": "MP_10", "species": "rat (Wistar, M)", "route": "sc（腹部，23G）", "dose_raw": "2.0 mg/kg", "src": "3.6 + Table 3",
+         "metrics": [{"name": "AUC_0-24h", "value": 683, "sd": 41.1, "unit": "ng·h/mL"}, {"name": "Cmax", "value": 98.5, "unit": "ng/mL"}, {"name": "Tmax", "value": 4, "unit": "h"}]},
+        {"label": "P", "species": "rat (Wistar, M)", "route": "sc（腹部，23G）", "dose_raw": "2.0 mg/kg", "src": "3.6",
+         "metrics": [{"name": "Tmax", "value": 6, "unit": "h"}]}
+      ],
+      "digitize": ["Fig 7：释放曲线，6 h", "Fig 8：血药曲线"],
+      "flags": ["分散体（纳米颗粒），不是体相凝胶：是否纳入取决于 cubosome 范围决定", "释放只测 6 h，算不出 24 h / 1 周终点", "方法写 AUC_12h，Table 3 表头写 AUC_0–24 h", "Table 3 只读到 MP_10 行，P / Lipo / Phy- 行在文本中缺失"]
+    },
+    {
+      "pmid": "40838067",
+      "pmcid": "PMC12363284",
+      "doi": "10.3389/fddev.2023.1270584",
+      "year": 2023,
+      "journal": "Front Drug Deliv",
+      "system": "SPC / DOPG / Span 85 + 乙醇",
+      "dosage_state": "bulk_precursor",
+      "route": {"intended": "sc", "in_vivo": "sc"},
+      "drug": {"name": "leuprolide acetate", "loading_raw": "3.75 mg / 100 µL 脂质溶液", "src": "2.3"},
+      "comp_unit": "脂质质量比（SPC:DOPG:Span 85，合计 100）",
+      "solvent_raw": "乙醇 50 µL / 100 mg 脂质",
+      "formulations": [
+        {"label": "F_85:5:10", "comp": {"SPC": 85, "DOPG": 5, "Span 85": 10}},
+        {"label": "F_70:5:25", "comp": {"SPC": 70, "DOPG": 5, "Span 85": 25}},
+        {"label": "F_55:5:40", "comp": {"SPC": 55, "DOPG": 5, "Span 85": 40}},
+        {"label": "F_75:15:10", "comp": {"SPC": 75, "DOPG": 15, "Span 85": 10}},
+        {"label": "F_60:15:25", "comp": {"SPC": 60, "DOPG": 15, "Span 85": 25}},
+        {"label": "F_45:15:40", "comp": {"SPC": 45, "DOPG": 15, "Span 85": 40}},
+        {"label": "F_65:25:10", "comp": {"SPC": 65, "DOPG": 25, "Span 85": 10}},
+        {"label": "F_50:25:25", "comp": {"SPC": 50, "DOPG": 25, "Span 85": 25}},
+        {"label": "F_35:25:40", "comp": {"SPC": 35, "DOPG": 25, "Span 85": 40}},
+        {"label": "F_25:25:50", "comp": {"SPC": 25, "DOPG": 25, "Span 85": 50}},
+        {"label": "F_12.5:25:62.5", "comp": {"SPC": 12.5, "DOPG": 25, "Span 85": 62.5}},
+        {"label": "F_55:35:10", "comp": {"SPC": 55, "DOPG": 35, "Span 85": 10}},
+        {"label": "F_25:50:25", "comp": {"SPC": 25, "DOPG": 50, "Span 85": 25}},
+        {"label": "F_12.5:75:12.5", "comp": {"SPC": 12.5, "DOPG": 75, "Span 85": 12.5}}
+      ],
+      "phase": [
+        {"label": "F_85:5:10", "state": "PBS 4 h", "with_drug": true, "phase": "Im3m", "spacing_nm": 2.75, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table 2"},
+        {"label": "F_70:5:25", "state": "PBS 4 h", "with_drug": true, "phase": "H2", "spacing_nm": 4.12, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table 2"},
+        {"label": "F_55:5:40", "state": "PBS 4 h", "with_drug": true, "phase": "H2", "spacing_nm": 4.63, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table 2"},
+        {"label": "F_75:15:10", "state": "PBS 4 h", "with_drug": true, "phase": "H2", "spacing_nm": 3.02, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table 2"},
+        {"label": "F_60:15:25", "state": "PBS 4 h", "with_drug": true, "phase": "Fd3m", "spacing_nm": 3.51, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table 2"},
+        {"label": "F_45:15:40", "state": "PBS 4 h", "with_drug": true, "phase": "Fd3m", "spacing_nm": 3.87, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table 2"},
+        {"label": "F_65:25:10", "state": "PBS 4 h", "with_drug": true, "phase": "Fd3m", "spacing_nm": 2.61, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table 2"},
+        {"label": "F_50:25:25", "state": "PBS 4 h", "with_drug": true, "phase": "Fd3m", "spacing_nm": 3.23, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table 2"},
+        {"label": "F_35:25:40", "state": "PBS 4 h", "with_drug": true, "phase": "Fd3m", "spacing_nm": 2.78, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table 2"},
+        {"label": "F_55:35:10", "state": "PBS 4 h", "with_drug": true, "phase": "Fd3m", "spacing_nm": 1.29, "spacing_type": "d_bragg", "method": "SAXS", "src": "Table 2"},
+        {"label": "F_25:25:50", "state": "接触水后", "with_drug": true, "phase": "无双折射（PLM，未做 SAXS）", "method": "PLM", "src": "3.1"},
+        {"label": "F_12.5:25:62.5", "state": "接触水后", "with_drug": true, "phase": "无双折射（PLM，未做 SAXS）", "method": "PLM", "src": "3.1"}
+      ],
+      "rheology": [
+        {"label": "F_65:25:10", "sample": "precursor", "test": "injection_force", "value": 7.38, "unit": "N", "cond": "1 mL 注射器 + 23G，1 mm/s，质构仪", "src": "3.5"},
+        {"label": "F_55:35:10", "sample": "precursor", "test": "injection_force", "value": 7.37, "unit": "N", "cond": "1 mL 注射器 + 23G，1 mm/s，质构仪", "src": "3.5"},
+        {"label": "F_55:5:40", "sample": "precursor", "test": "injection_force", "value": 7.07, "unit": "N", "cond": "1 mL 注射器 + 23G，1 mm/s，质构仪", "src": "3.5"},
+        {"label": "F_25:50:25", "sample": "precursor", "test": "syringeable", "value": "no", "unit": "", "cond": "23G，黏度过高（DOPG >50%）", "src": "3.1"},
+        {"label": "F_12.5:75:12.5", "sample": "precursor", "test": "syringeable", "value": "no", "unit": "", "cond": "23G，黏度过高（DOPG >50%）", "src": "3.1"}
+      ],
+      "release": [
+        {
+          "test": "R1",
+          "labels": ["F_85:5:10", "F_75:15:10", "F_65:25:10", "F_55:35:10", "F_55:5:40", "F_45:15:40", "F_35:25:40", "F_70:5:25", "F_60:15:25", "F_50:25:25"],
+          "apparatus": "dialysis_bag", "mwco_kda": 12, "sample": "100 µL 前体",
+          "medium": "PBS", "volume_ml": 20, "temp_c": 37, "agitation": "搅拌子", "replacement": "取 500 µL 补等量", "duration_h": 168,
+          "figure": "Fig 3A–C",
+          "points": [
+            {"label": "F_85:5:10", "t_h": 168, "op": "<", "pct": 50, "src": "3.3（more than 50% remaining after 7 days，适用于全部处方）"},
+            {"label": "F_75:15:10", "t_h": 168, "op": "<", "pct": 50, "src": "3.3"},
+            {"label": "F_65:25:10", "t_h": 168, "op": "<", "pct": 50, "src": "3.3"},
+            {"label": "F_55:35:10", "t_h": 168, "op": "<", "pct": 50, "src": "3.3"},
+            {"label": "F_70:5:25", "t_h": 168, "op": "<", "pct": 50, "src": "3.3"},
+            {"label": "F_60:15:25", "t_h": 168, "op": "<", "pct": 50, "src": "3.3"},
+            {"label": "F_50:25:25", "t_h": 168, "op": "<", "pct": 50, "src": "3.3"},
+            {"label": "F_55:5:40", "t_h": 168, "op": "=", "pct": 44, "src": "3.3（Q7d 44%）"},
+            {"label": "F_45:15:40", "t_h": 168, "op": "=", "pct": 33, "src": "3.3（Q7d 33%）"},
+            {"label": "F_35:25:40", "t_h": 168, "op": "=", "pct": 23, "src": "3.3（Q7d 23%）"}
+          ]
+        }
+      ],
+      "invivo": [
+        {"label": "LA_sol", "is_control": true, "species": "rat", "route": "sc（背部，23G）", "dose_raw": "18.75 mg/kg", "src": "3.4",
+         "metrics": [{"name": "AUC_21d", "value": 0.61, "sd": 0.08, "unit": "μg·h/mL"}], "note": "8 h 降到 LOQ（1 ng/mL）"},
+        {"label": "F_55:5:40", "species": "rat", "route": "sc（背部，23G）", "dose_raw": "18.75 mg/kg", "src": "3.4",
+         "metrics": [{"name": "AUC_21d", "value": 0.84, "sd": 0.12, "unit": "μg·h/mL"}], "note": "原文：detected until 24 h after administration for 21 days（语义含糊）"},
+        {"label": "F_65:25:10", "species": "rat", "route": "sc（背部，23G）", "dose_raw": "18.75 mg/kg", "src": "3.4",
+         "metrics": [{"name": "AUC_21d", "value": 1.47, "sd": 0.44, "unit": "μg·h/mL"}]},
+        {"label": "F_55:35:10", "species": "rat", "route": "sc（背部，23G）", "dose_raw": "18.75 mg/kg", "src": "3.4",
+         "metrics": [{"name": "AUC_21d", "value": 2.2, "sd": 0.42, "unit": "μg·h/mL"}]}
+      ],
+      "digitize": ["Fig 3A–C：10 条释放曲线，7 d", "Fig 4：血药曲线，21 d"],
+      "flags": ["Fd3m 的 d 值 1.29–3.87 nm 远小于常见 Fd3m 间距（d111 约 8–10 nm），需对照 Fig 2 核实", "F_25:25:50 等无双折射：可能是立方相或 L2，PLM 区分不了", "作者指出体外释放差异在体内没有体现"]
+    },
+    {
+      "pmid": "41754980",
+      "pmcid": "PMC12944097",
+      "doi": "10.3390/pharmaceutics18020239",
+      "year": 2026,
+      "journal": "Pharmaceutics",
+      "system": "SPC / GDO（50:50 w/w）+ 乙醇（+ pH 调节剂）",
+      "dosage_state": "bulk_precursor",
+      "route": {"intended": "sc", "in_vivo": "sc"},
+      "drug": {"name": "octreotide acetate", "loading_raw": "pH 系列 2.42% w/w（Table 4）；乙醇系列未写", "src": "Table 4"},
+      "comp_unit": "wt% of precursor",
+      "formulations": [
+        {"label": "EtOH_5.0", "comp": {"ethanol": 5.0}, "lipid_raw": "SPC:GDO 50:50 w/w（余量）"},
+        {"label": "EtOH_6.5", "comp": {"ethanol": 6.5}, "lipid_raw": "SPC:GDO 50:50 w/w（余量）"},
+        {"label": "EtOH_7.5", "comp": {"ethanol": 7.5}, "lipid_raw": "SPC:GDO 50:50 w/w（余量）"},
+        {"label": "EtOH_8", "comp": {"ethanol": 8}, "lipid_raw": "SPC:GDO 50:50 w/w（余量）"},
+        {"label": "EtOH_10", "comp": {"ethanol": 10}, "lipid_raw": "SPC:GDO 50:50 w/w（余量）"},
+        {"label": "EtOH_12.5", "comp": {"ethanol": 12.5}, "lipid_raw": "SPC:GDO 50:50 w/w（余量）"},
+        {"label": "EtOH_15", "comp": {"ethanol": 15}, "lipid_raw": "SPC:GDO 50:50 w/w（余量）"},
+        {"label": "EtOH_20", "comp": {"ethanol": 20}, "lipid_raw": "SPC:GDO 50:50 w/w（余量）"},
+        {"label": "pH5.1", "comp": {"SPC": 43.80, "GDO": 43.80, "ethanol": 7.70, "3M HCl-EtOH": 2.37, "octreotide acetate": 2.42}},
+        {"label": "pH5.4", "comp": {"SPC": 43.80, "GDO": 43.80, "ethanol": 7.70, "3M HCl-EtOH": 2.31, "octreotide acetate": 2.42}},
+        {"label": "pH5.7_opt", "comp": {"SPC": 43.80, "GDO": 43.80, "ethanol": 7.70, "3M HCl-EtOH": 2.16, "octreotide acetate": 2.42}, "note": "最终优化处方（10% 乙醇、pH 5.7）"},
+        {"label": "pH6.0", "comp": {"SPC": 43.80, "GDO": 43.80, "ethanol": 7.70, "3M HCl-EtOH": 2.07, "octreotide acetate": 2.42}},
+        {"label": "OCT-HCl_LLC", "comp": {}, "note": "盐酸奥曲肽对照处方，组成未在正文给出"}
+      ],
+      "phase": [
+        {"label": "pH5.7_opt", "state": "新鲜制备（水化状态未写）", "with_drug": true, "phase": "H2", "spacing_raw": "q = 1.3708, 2.3422, 2.7147 nm⁻¹（1:√3:2）", "method": "SAXS", "src": "3.7"},
+        {"label": "pH5.7_opt", "state": "新鲜制备（水化状态未写）", "with_drug": true, "phase": "Q2+H2 共存", "method": "cryo-TEM", "src": "3.7"},
+        {"label": "pH5.7_opt", "state": "新鲜制备", "with_drug": true, "phase": "扇形 + 多边形织构（各向异性）", "method": "PLM", "src": "3.7"}
+      ],
+      "rheology": [
+        {"label": "EtOH_5.0", "sample": "precursor", "test": "viscosity", "value": 1475, "sd": 68, "unit": "mPa·s", "cond": "锥板，25 °C，稳态剪切（剪切速率未写）", "src": "Table 1"},
+        {"label": "EtOH_6.5", "sample": "precursor", "test": "viscosity", "value": 972, "sd": 54, "unit": "mPa·s", "cond": "锥板，25 °C，稳态剪切（剪切速率未写）", "src": "Table 1"},
+        {"label": "EtOH_7.5", "sample": "precursor", "test": "viscosity", "value": 859, "sd": 47, "unit": "mPa·s", "cond": "锥板，25 °C，稳态剪切（剪切速率未写）", "src": "Table 1"},
+        {"label": "EtOH_10", "sample": "precursor", "test": "viscosity", "value": 392, "sd": 20, "unit": "mPa·s", "cond": "锥板，25 °C，稳态剪切（剪切速率未写）", "src": "Table 1"},
+        {"label": "EtOH_12.5", "sample": "precursor", "test": "viscosity", "value": 316, "sd": 18, "unit": "mPa·s", "cond": "锥板，25 °C，稳态剪切（剪切速率未写）", "src": "Table 1"},
+        {"label": "EtOH_15", "sample": "precursor", "test": "viscosity", "value": 212, "sd": 15, "unit": "mPa·s", "cond": "锥板，25 °C，稳态剪切（剪切速率未写）", "src": "Table 1"},
+        {"label": "EtOH_20", "sample": "precursor", "test": "viscosity", "value": 79, "sd": 8, "unit": "mPa·s", "cond": "锥板，25 °C，稳态剪切（剪切速率未写）", "src": "Table 1"},
+        {"label": "EtOH_5.0", "sample": "precursor", "test": "gelation_time", "value": 0.3, "sd": 0.1, "unit": "h", "cond": "0.1 g 注入 37 °C PBS", "src": "Table 1"},
+        {"label": "EtOH_10", "sample": "precursor", "test": "gelation_time", "value": 10.0, "sd": 0.5, "unit": "h", "cond": "0.1 g 注入 37 °C PBS", "src": "Table 1"},
+        {"label": "EtOH_15", "sample": "precursor", "test": "gelation_time", "value": 5.0, "sd": 0.4, "unit": "h", "cond": "0.1 g 注入 37 °C PBS", "src": "Table 1"}
+      ],
+      "release": [],
+      "invivo": [
+        {"label": "EtOH_8", "species": "rat (SD, M)", "route": "sc", "dose_raw": "20 mg/kg", "src": "Table 2", "sampling_h": 672,
+         "metrics": [{"name": "t1/2", "value": 132.7, "sd": 33.2, "unit": "h"}, {"name": "Tmax", "value": 0.81, "sd": 0.38, "unit": "h"}, {"name": "Cmax", "value": 137.3, "sd": 29.0, "unit": "ng/mL"}, {"name": "AUC_0-t", "value": 13877, "sd": 1805, "unit": "h·ng/mL"}]},
+        {"label": "EtOH_10", "species": "rat (SD, M)", "route": "sc", "dose_raw": "20 mg/kg", "src": "Table 2", "sampling_h": 672,
+         "metrics": [{"name": "t1/2", "value": 153.2, "sd": 61.6, "unit": "h"}, {"name": "Tmax", "value": 0.81, "sd": 0.38, "unit": "h"}, {"name": "Cmax", "value": 139.8, "sd": 8.0, "unit": "ng/mL"}, {"name": "AUC_0-t", "value": 13217, "sd": 2423, "unit": "h·ng/mL"}]},
+        {"label": "EtOH_15", "species": "rat (SD, M)", "route": "sc", "dose_raw": "20 mg/kg", "src": "Table 2", "sampling_h": 672,
+         "metrics": [{"name": "t1/2", "value": 100.8, "sd": 29.8, "unit": "h"}, {"name": "Tmax", "value": 1.03, "sd": 0.13, "unit": "h"}, {"name": "Cmax", "value": 216.0, "sd": 32.9, "unit": "ng/mL"}, {"name": "AUC_0-t", "value": 12851, "sd": 2431, "unit": "h·ng/mL"}]},
+        {"label": "Sandostatin_sc", "is_control": true, "species": "rat (SD, M)", "route": "sc", "dose_raw": "0.2 mg/kg", "src": "Table 2", "sampling_h": 24,
+         "metrics": [{"name": "t1/2", "value": 1.7, "sd": 1.9, "unit": "h"}, {"name": "Tmax", "value": 0.42, "sd": 0.10, "unit": "h"}, {"name": "Cmax", "value": 181.8, "sd": 13.0, "unit": "ng/mL"}, {"name": "AUC_0-t", "value": 327, "sd": 26, "unit": "h·ng/mL"}]},
+        {"label": "pH5.7_opt", "species": "rat (SD, M)", "route": "sc", "dose_raw": "20 mg/kg", "src": "Table 5（研究 2）", "sampling_h": 672,
+         "metrics": [{"name": "t1/2", "value": 123.80, "sd": 14.90, "unit": "h"}, {"name": "Tmax", "value": 1.00, "sd": 0.26, "unit": "h"}, {"name": "Cmax", "value": 167.00, "sd": 24.50, "unit": "ng/mL"}, {"name": "AUC_0-t", "value": 14036.83, "sd": 1123.00, "unit": "h·ng/mL"}, {"name": "AUC_0-inf", "value": 14270.61, "sd": 1141.65, "unit": "h·ng/mL"}, {"name": "AUC_0-24h_pct", "value": 12.29, "sd": 3.08, "unit": "%"}]},
+        {"label": "OCT-HCl_LLC", "species": "rat (SD, M)", "route": "sc", "dose_raw": "20 mg/kg", "src": "Table 5（研究 2）", "sampling_h": 672,
+         "metrics": [{"name": "t1/2", "value": 146.00, "sd": 19.60, "unit": "h"}, {"name": "Tmax", "value": 1.00, "sd": 0.29, "unit": "h"}, {"name": "Cmax", "value": 131.07, "sd": 19.70, "unit": "ng/mL"}, {"name": "AUC_0-t", "value": 13502.16, "sd": 1215.20, "unit": "h·ng/mL"}, {"name": "AUC_0-inf", "value": 14230.33, "sd": 1278.40, "unit": "h·ng/mL"}, {"name": "AUC_0-24h_pct", "value": 7.48, "sd": 2.22, "unit": "%"}]},
+        {"label": "pH5.7_opt", "species": "rat (SD, M)", "route": "sc", "dose_raw": "20 mg/kg", "src": "Table 6（研究 3）", "sampling_h": 672,
+         "metrics": [{"name": "Cmax", "value": 136.30, "sd": 1.23, "unit": "ng/mL"}, {"name": "Tmax", "value": 1.00, "sd": 0.00, "unit": "h"}, {"name": "t1/2", "value": 190.12, "sd": 14.64, "unit": "h"}, {"name": "AUC_0-t", "value": 12934.24, "sd": 311.71, "unit": "h·ng/mL"}]},
+        {"label": "Sandostatin_LAR", "is_control": true, "species": "rat (SD, M)", "route": "im", "dose_raw": "20 mg/kg", "src": "Table 6（研究 3）", "sampling_h": 672,
+         "metrics": [{"name": "Cmax", "value": 12.23, "sd": 0.95, "unit": "ng/mL"}, {"name": "Tmax", "value": 0.25, "sd": 0.00, "unit": "h"}, {"name": "AUC_0-t", "value": 2544.19, "sd": 224.10, "unit": "h·ng/mL"}]}
+      ],
+      "digitize": ["Fig 1：不同乙醇含量的血药曲线，28 d", "Fig 8：与市售品对比的血药曲线"],
+      "flags": ["无体外释放实验，只有体内 PK", "盐型影响稳定性（醋酸盐 vs 盐酸盐），药物描述符要区分盐型", "SAXS 样品的水化状态未写"]
+    },
+    {
+      "pmid": "42293391",
+      "pmcid": "PMC13264336",
+      "doi": "10.1016/j.mtbio.2026.103319",
+      "year": 2026,
+      "journal": "Mater Today Bio",
+      "system": "PC / GMO + 玉米油 + 乙醇（LCFS）",
+      "dosage_state": "bulk_precursor",
+      "route": {"intended": "神经周围 / 皮下浸润（局麻）", "in_vivo": "坐骨神经周围 + 皮下浸润，只有药效，无 PK；ICG 成像"},
+      "drug": {"name": "ropivacaine hydrochloride", "loading_raw": "体外载药量未写；体内 L/M/H = 5/10/20 mg Rop / 400 µL", "src": "4.4, 4.14"},
+      "comp_unit": "PC:GMO 质量比；乙醇、玉米油为 wt%",
+      "formulations": [
+        {"label": "F1", "comp": {"PC": 40, "GMO": 60}, "extra": {"ethanol": "7 wt%", "corn oil": "7 wt%"}},
+        {"label": "F2", "comp": {"PC": 50, "GMO": 50}, "extra": {"ethanol": "7 wt%", "corn oil": "7 wt%"}},
+        {"label": "F3", "comp": {"PC": 60, "GMO": 40}, "extra": {"ethanol": "7 wt%", "corn oil": "7 wt%"}},
+        {"label": "F4", "comp": {"PC": 40, "GMO": 60}, "extra": {"ethanol": "7 wt%", "corn oil": "14 wt%"}},
+        {"label": "F5", "comp": {"PC": 50, "GMO": 50}, "extra": {"ethanol": "7 wt%", "corn oil": "14 wt%"}},
+        {"label": "F6", "comp": {"PC": 60, "GMO": 40}, "extra": {"ethanol": "7 wt%", "corn oil": "14 wt%"}},
+        {"label": "F7", "comp": {"PC": 40, "GMO": 60}, "extra": {"ethanol": "7 wt%", "corn oil": "28 wt%"}},
+        {"label": "F8", "comp": {"PC": 50, "GMO": 50}, "extra": {"ethanol": "7 wt%", "corn oil": "28 wt%"}},
+        {"label": "F9", "comp": {"PC": 60, "GMO": 40}, "extra": {"ethanol": "7 wt%", "corn oil": "28 wt%"}}
+      ],
+      "phase": [
+        {"label": "F1", "state": "接触水后", "with_drug": false, "phase": "H2（扇形/条纹）", "method": "PLM", "src": "2.2"},
+        {"label": "F2", "state": "接触水后", "with_drug": false, "phase": "H2（扇形/条纹）", "method": "PLM", "src": "2.2"},
+        {"label": "F3", "state": "接触水后", "with_drug": false, "phase": "H2（扇形/条纹）", "method": "PLM", "src": "2.2"},
+        {"label": "F4", "state": "接触水后", "with_drug": false, "phase": "不规则，疑为多晶", "method": "PLM", "src": "2.2"},
+        {"label": "F5", "state": "接触水后", "with_drug": false, "phase": "H2（条纹）", "method": "PLM", "src": "2.2"},
+        {"label": "F6", "state": "接触水后", "with_drug": false, "phase": "H2（条纹）", "method": "PLM", "src": "2.2"},
+        {"label": "F7", "state": "接触水后", "with_drug": false, "phase": "各向同性暗场（作者判为立方相）", "method": "PLM", "src": "2.2"},
+        {"label": "F8", "state": "接触水后", "with_drug": false, "phase": "各向同性暗场（作者判为立方相）", "method": "PLM", "src": "2.2"},
+        {"label": "F9", "state": "接触水后", "with_drug": false, "phase": "Lα（马耳他十字）；倒管法仍为溶液", "method": "PLM", "src": "2.2"},
+        {"label": "F1", "state": "PBS 中成凝胶", "with_drug": true, "phase": "H2（1:√3:√7）", "method": "SAXS", "src": "2.4"}
+      ],
+      "rheology": [
+        {"label": "F1–F6", "sample": "precursor", "test": "viscosity", "value": "只在图中", "unit": "", "cond": "平行板 15 mm，25 °C，0.1–100 s⁻¹；PC 越多黏度越高，剪切变稀", "src": "Fig 2A/B"},
+        {"label": "F1–F6", "sample": "gel", "test": "frequency_sweep", "value": "只在图中（G′ > G″）", "unit": "", "cond": "PBS 平衡 12 h；0.1–10 Hz，应变 0.5%，25 °C", "src": "Fig 2C"}
+      ],
+      "release": [
+        {
+          "test": "R1",
+          "labels": ["F1", "F2", "F3", "F4", "F5", "F6"],
+          "apparatus": "membraneless", "sample": "100 µL 前体直接注入",
+          "medium": "PBS pH 7.4", "volume_ml": 8, "temp_c": 37, "agitation": "水平摇床 100 rpm",
+          "replacement": "每个时间点全量更换", "duration_h": 168,
+          "sampling_h": [0, 1, 2, 4, 8, 12, 24, 48, 84, 120, 168],
+          "figure": "Fig 3A",
+          "points": [
+            {"label": "F1", "t_h": 12, "op": "=", "pct": 53.19, "sd": 2.66, "src": "2.4"},
+            {"label": "F1", "t_h": 168, "op": "=", "pct": 79.03, "sd": 4.33, "src": "2.4"},
+            {"label": "F4", "t_h": 12, "op": "=", "pct": 68.49, "sd": 5.70, "src": "2.4"},
+            {"label": "F4", "t_h": 168, "op": "=", "pct": 83.66, "sd": 7.76, "src": "2.4"}
+          ]
+        }
+      ],
+      "invivo": [
+        {"label": "F1 (Rop@LCFS-M)", "species": "rat (SD, M)", "route": "perineural（坐骨神经）", "dose_raw": "10 mg Rop / 400 µL", "src": "2.6",
+         "metrics": [{"name": "sensory_block", "value": 24.33, "sd": 8.43, "unit": "h"}], "note": "药效终点，非 PK"},
+        {"label": "F1 (Rop@LCFS-H)", "species": "rat (SD, M)", "route": "perineural（坐骨神经）", "dose_raw": "20 mg Rop / 400 µL", "src": "2.6",
+         "metrics": [{"name": "sensory_block", "value": 24.00, "sd": 6.69, "unit": "h"}], "note": "药效终点，非 PK"}
+      ],
+      "digitize": ["Fig 3A：6 条释放曲线，7 d", "Fig 2A–C：黏度和 G′/G″"],
+      "flags": ["F1–F9 与组成的对应按正文顺序推断，需对照 Fig 1D/1F 核实", "方法写 PC:GMO 3:7–7:3，结果只用了 40:60–60:40", "F4 原文：84 h 已接近完全释放"]
+    },
+    {
+      "pmid": "39856354",
+      "pmcid": "PMC11759670",
+      "doi": "10.1038/s41598-025-87750-w",
+      "year": 2025,
+      "journal": "Sci Rep",
+      "system": "GMO / PC + 乙醇（ISFG）",
+      "dosage_state": "bulk_precursor",
+      "route": {"intended": "sc", "in_vivo": null},
+      "drug": {"name": "curcumin; piperine", "loading_raw": "CUR 1% w/w，PIP 1% w/w，或 CUR + PIP 各 0.5% w/w", "src": "Table 2"},
+      "comp_unit": "wt% of precursor",
+      "formulations": [
+        {"label": "GMO (a)", "comp": {"GMO": 83.5, "ethanol": 16.5}, "drug_loaded": false},
+        {"label": "GMO (b)", "comp": {"GMO": 86.4, "ethanol": 13.6}, "drug_loaded": false},
+        {"label": "GMO/PC 8:2 (a)", "comp": {"GMO": 66.8, "PC": 16.7, "ethanol": 16.5}, "drug_loaded": false},
+        {"label": "GMO/PC 8:2 (b)", "comp": {"GMO": 69.1, "PC": 17.3, "ethanol": 13.6}, "drug_loaded": false},
+        {"label": "GMO/PC 8:2 (c)", "comp": {"GMO": 71.5, "PC": 17.9, "ethanol": 10.6}, "drug_loaded": false},
+        {"label": "GMO/PC 8:2 (d)", "comp": {"GMO": 74.1, "PC": 18.6, "ethanol": 7.3}, "drug_loaded": false},
+        {"label": "GMO/PC 8:2 (e)", "comp": {"GMO": 77, "PC": 19.2, "ethanol": 3.8}, "drug_loaded": false},
+        {"label": "GMO/PC 7:3 (a)", "comp": {"GMO": 58.4, "PC": 25.1, "ethanol": 16.5}, "drug_loaded": false},
+        {"label": "GMO/PC 7:3 (b)", "comp": {"GMO": 60.4, "PC": 26, "ethanol": 13.6}, "drug_loaded": false},
+        {"label": "GMO/PC 7:3 (c)", "comp": {"GMO": 62.6, "PC": 26.8, "ethanol": 10.6}, "drug_loaded": false},
+        {"label": "GMO/PC 7:3 (d)", "comp": {"GMO": 64.9, "PC": 27.8, "ethanol": 7.3}, "drug_loaded": false},
+        {"label": "GMO/PC 7:3 (e)", "comp": {"GMO": 67.3, "PC": 28.9, "ethanol": 3.8}, "drug_loaded": false},
+        {"label": "GMO/PC 6:4 (a)", "comp": {"GMO": 50.1, "PC": 33.4, "ethanol": 16.5}, "drug_loaded": false},
+        {"label": "GMO/PC 6:4 (b)", "comp": {"GMO": 51.8, "PC": 34.6, "ethanol": 13.6}, "drug_loaded": false},
+        {"label": "GMO/PC 6:4 (c)", "comp": {"GMO": 53.6, "PC": 35.8, "ethanol": 10.6}, "drug_loaded": false},
+        {"label": "GMO/PC 6:4 (d)", "comp": {"GMO": 55.6, "PC": 37.1, "ethanol": 7.3}, "drug_loaded": false},
+        {"label": "GMO/PC 6:4 (e)", "comp": {"GMO": 57.7, "PC": 38.5, "ethanol": 3.8}, "drug_loaded": false},
+        {"label": "GMO/PC 5:5 (a)", "comp": {"GMO": 41.7, "PC": 41.7, "ethanol": 16.5}, "drug_loaded": false},
+        {"label": "GMO/PC 5:5 (b)", "comp": {"GMO": 43.2, "PC": 43.2, "ethanol": 13.6}, "drug_loaded": false},
+        {"label": "GMO/PC 5:5 (c)", "comp": {"GMO": 44.7, "PC": 44.7, "ethanol": 10.6}, "drug_loaded": false},
+        {"label": "GMO/PC 5:5 (d)", "comp": {"GMO": 46.3, "PC": 46.3, "ethanol": 7.3}, "drug_loaded": false},
+        {"label": "GMO/PC 5:5 (e)", "comp": {"GMO": 48.1, "PC": 48.1, "ethanol": 3.8}, "drug_loaded": false},
+        {"label": "GMO5/PC CUR", "comp": {"GMO": 51.2, "PC": 34.2, "ethanol": 13.6, "curcumin": 1}},
+        {"label": "GMO5/PC PIP", "comp": {"GMO": 51.2, "PC": 34.2, "ethanol": 13.6, "piperine": 1}},
+        {"label": "GMO5/PC CUR+PIP", "comp": {"GMO": 51.2, "PC": 34.2, "ethanol": 13.6, "curcumin": 0.5, "piperine": 0.5}},
+        {"label": "GMO4/PC CUR", "comp": {"GMO": 42.7, "PC": 42.7, "ethanol": 13.6, "curcumin": 1}},
+        {"label": "GMO4/PC PIP", "comp": {"GMO": 42.7, "PC": 42.7, "ethanol": 13.6, "piperine": 1}},
+        {"label": "GMO4/PC CUR+PIP", "comp": {"GMO": 42.7, "PC": 42.7, "ethanol": 13.6, "curcumin": 0.5, "piperine": 0.5}}
+      ],
+      "phase": [
+        {"label": "GMO4/PC（空白及载药）", "state": "前体（水化前），37 °C", "with_drug": "both", "phase": "L2（宽峰约 0.19 Å⁻¹，约 33 Å）", "method": "SAXS", "src": "Structural characterization"},
+        {"label": "GMO5/PC（空白及载药）", "state": "前体（水化前），37 °C", "with_drug": "both", "phase": "L2（宽峰约 0.19 Å⁻¹，约 33 Å）", "method": "SAXS", "src": "Structural characterization"},
+        {"label": "GMO4/PC", "state": "过量水 / c_w 0.3–0.5，平衡 2 周，37 °C", "with_drug": false, "phase": "H2（低含水时另有一个未识别相）", "spacing_nm": 7.25, "spacing_type": "lattice_a", "method": "XRD", "src": "Fig 2C"},
+        {"label": "GMO5/PC", "state": "过量水 / c_w 0.3–0.5，平衡 2 周，37 °C", "with_drug": false, "phase": "H2（低含水时另有一个未识别相）", "spacing_nm": 6.59, "spacing_type": "lattice_a", "method": "XRD", "src": "Fig 2D"},
+        {"label": "GMO5/PC（空白及载药）", "state": "过量水 48 h", "with_drug": "both", "phase": "H2 (6.59 nm) + Pn3m（约 8.0 nm）", "method": "XRD", "src": "Fig 2H"},
+        {"label": "GMO4/PC 载药", "state": "过量水 48 h", "with_drug": true, "phase": "H2（约 7.3 nm）+ 第二相（Lα 4.6–4.8 nm 或低含水 H2 5.3–5.5 nm）", "method": "XRD", "src": "Fig 2G"},
+        {"label": "GMO4/PC、GMO5/PC", "state": "过量水 2 周", "with_drug": "both", "phase": "只剩 H2", "method": "XRD", "src": "正文（data not shown）"}
+      ],
+      "rheology": [
+        {"label": "Table 1 全部 22 个", "sample": "precursor", "test": "syringeable", "value": "见 Table 1：只有乙醇 16.5% 的 8:2/7:3/6:4/5:5，以及乙醇 13.6% 的 6:4/5:5 可推注", "unit": "", "cond": "1 mL 注射器 + 26G，手推，制备后 24 h", "src": "Table 1"},
+        {"label": "Table 2 全部 6 个", "sample": "precursor", "test": "syringeable", "value": "yes", "unit": "", "cond": "1 mL 注射器 + 26G，手推", "src": "Table 2"}
+      ],
+      "release": [
+        {
+          "test": "R1",
+          "labels": ["GMO5/PC CUR", "GMO5/PC PIP", "GMO5/PC CUR+PIP", "GMO4/PC CUR", "GMO4/PC PIP", "GMO4/PC CUR+PIP"],
+          "apparatus": "dialysis_bag", "mwco_kda": "6–8", "sample": "300 µg（原文如此，疑为 µL）注入预装 1 mL 水的透析管",
+          "medium": "水/乙醇 50:50 (v/v)", "volume_ml": 200, "temp_c": 37, "agitation": "磁力搅拌", "duration_h": 96,
+          "figure": "Fig 3A（CUR）/ 3B（PIP）",
+          "points": []
+        }
+      ],
+      "invivo": [],
+      "other": [
+        {"what": "吸水率", "value": "1 h：GMO5/PC 约 20%，GMO4/PC 约 28%；约 300 h 平衡：GMO4/PC 约 180%，GMO5/PC 约 250%（顺序照原文）", "src": "Water uptake"}
+      ],
+      "digitize": ["Fig 3A/B：12 条释放曲线（6 个处方 × CUR/PIP），96 h", "Fig 4：吸水曲线"],
+      "flags": ["释放介质含 50% 乙醇，非生理条件，是强 C 级混杂", "样品量单位存疑（300 µg vs 300 µL）", "Table 1 可推注一栏原文符号是 ⎫，按正文判为可推注"]
+    },
+    {
+      "pmid": "40066714",
+      "pmcid": "PMC11899226",
+      "doi": "10.1080/10717544.2025.2460708",
+      "year": 2025,
+      "journal": "Drug Deliv",
+      "system": "乙醇 / 卵磷脂（1:1）+ GMO 或单亚油酸甘油酯",
+      "dosage_state": "bulk_precursor",
+      "route": {"intended": "sc", "in_vivo": null},
+      "drug": {"name": "thymosin alpha 1", "loading_raw": "1.6 mg/g 前体", "src": "Sample preparation"},
+      "comp_unit": "wt% of precursor",
+      "formulations": [
+        {"label": "(E/L)Go50", "comp": {"ethanol": 25, "lecithin": 25, "GMO": 50}},
+        {"label": "(E/L)Gl50", "comp": {"ethanol": 25, "lecithin": 25, "glycerol monolinoleate": 50}},
+        {"label": "(E/L)Go60", "comp": {"ethanol": 30, "lecithin": 30, "GMO": 40}},
+        {"label": "(E/L)Gl60", "comp": {"ethanol": 30, "lecithin": 30, "glycerol monolinoleate": 40}},
+        {"label": "(E/L)Go70", "comp": {"ethanol": 35, "lecithin": 35, "GMO": 30}},
+        {"label": "(E/L)Gl70", "comp": {"ethanol": 35, "lecithin": 35, "glycerol monolinoleate": 30}},
+        {"label": "(E/L)Go80", "comp": {"ethanol": 40, "lecithin": 40, "GMO": 20}},
+        {"label": "(E/L)Gl80", "comp": {"ethanol": 40, "lecithin": 40, "glycerol monolinoleate": 20}}
+      ],
+      "phase": [
+        {"label": "(E/L)Go50", "state": "原位凝胶与水平衡后", "with_drug": "NR", "phase": "H2", "method": "PLM + 流变", "src": "Rheological / release discussion"},
+        {"label": "(E/L)Gl50", "state": "原位凝胶与水平衡后", "with_drug": "NR", "phase": "H2", "method": "PLM + 流变", "src": "同上"},
+        {"label": "(E/L)Go60", "state": "原位凝胶与水平衡后", "with_drug": "NR", "phase": "H2", "method": "PLM + 流变", "src": "同上"},
+        {"label": "(E/L)Gl60", "state": "原位凝胶与水平衡后", "with_drug": "NR", "phase": "H2", "method": "PLM + 流变", "src": "同上"},
+        {"label": "(E/L)Go70", "state": "原位凝胶与水平衡后", "with_drug": "NR", "phase": "H2", "method": "PLM + 流变 + DSC", "src": "同上"},
+        {"label": "(E/L)Gl70", "state": "原位凝胶与水平衡后", "with_drug": "NR", "phase": "H2", "method": "PLM + 流变", "src": "同上"},
+        {"label": "(E/L)Go80", "state": "原位凝胶与水平衡后", "with_drug": "NR", "phase": "H2+Lα", "method": "PLM + 流变", "src": "同上"},
+        {"label": "(E/L)Gl80", "state": "原位凝胶与水平衡后", "with_drug": "NR", "phase": "H2+Lα", "method": "PLM + 流变", "src": "同上"}
+      ],
+      "phase_diagrams": [
+        {"what": "4 张拟三元相图（乙醇或乙醇/卵磷脂 × GMO 或单亚油酸甘油酯 × 水），每张 9 条稀释线，水滴定法，PLM 25/37 °C 判 LCC", "src": "Pseudoternary phase diagram（只在图中）"}
+      ],
+      "rheology": [
+        {"label": "(E/L)Go50", "sample": "precursor", "test": "viscosity", "value": 36.9, "unit": "cP", "cond": "条件见原文 Rheological measurements", "src": "Table（Rheological）"},
+        {"label": "(E/L)Gl50", "sample": "precursor", "test": "viscosity", "value": 29.3, "unit": "cP", "cond": "同上", "src": "同上"},
+        {"label": "(E/L)Go60", "sample": "precursor", "test": "viscosity", "value": 28.8, "unit": "cP", "cond": "同上", "src": "同上"},
+        {"label": "(E/L)Gl60", "sample": "precursor", "test": "viscosity", "value": 23.2, "unit": "cP", "cond": "同上", "src": "同上"},
+        {"label": "(E/L)Go70", "sample": "precursor", "test": "viscosity", "value": 24.1, "unit": "cP", "cond": "同上", "src": "同上"},
+        {"label": "(E/L)Gl70", "sample": "precursor", "test": "viscosity", "value": 18.5, "unit": "cP", "cond": "同上", "src": "同上"},
+        {"label": "(E/L)Go80", "sample": "precursor", "test": "viscosity", "value": 19.8, "unit": "cP", "cond": "同上", "src": "同上"},
+        {"label": "(E/L)Gl80", "sample": "precursor", "test": "viscosity", "value": 17.0, "unit": "cP", "cond": "同上", "src": "同上"},
+        {"label": "(E/L)Go50", "sample": "gel", "test": "viscosity", "value": 689.0, "sd": 20.0, "unit": "Pa·s", "cond": "原位凝胶与水平衡后", "src": "同上"},
+        {"label": "(E/L)Gl50", "sample": "gel", "test": "viscosity", "value": 429.3, "sd": 14.1, "unit": "Pa·s", "cond": "同上", "src": "同上"},
+        {"label": "(E/L)Go60", "sample": "gel", "test": "viscosity", "value": 470.5, "sd": 13.4, "unit": "Pa·s", "cond": "同上", "src": "同上"},
+        {"label": "(E/L)Gl60", "sample": "gel", "test": "viscosity", "value": 323.2, "sd": 11.2, "unit": "Pa·s", "cond": "同上", "src": "同上"},
+        {"label": "(E/L)Go70", "sample": "gel", "test": "viscosity", "value": 420.0, "sd": 15.8, "unit": "Pa·s", "cond": "同上", "src": "同上"},
+        {"label": "(E/L)Gl70", "sample": "gel", "test": "viscosity", "value": 205.5, "sd": 5.9, "unit": "Pa·s", "cond": "同上", "src": "同上"},
+        {"label": "(E/L)Go80", "sample": "gel", "test": "viscosity", "value": 113.5, "sd": 7.0, "unit": "Pa·s", "cond": "同上", "src": "同上"},
+        {"label": "(E/L)Gl80", "sample": "gel", "test": "viscosity", "value": 111.9, "sd": 4.1, "unit": "Pa·s", "cond": "同上", "src": "同上"}
+      ],
+      "release": [
+        {
+          "test": "R1",
+          "labels": ["(E/L)Go50", "(E/L)Gl50", "(E/L)Go60", "(E/L)Gl60", "(E/L)Go70", "(E/L)Gl70", "(E/L)Go80", "(E/L)Gl80"],
+          "apparatus": "membraneless", "sample": "1 g 前体，25G 直接注入",
+          "medium": "PBS pH 6.8 + 5% (m/m) 乙醇", "volume_ml": 15, "temp_c": 37, "agitation": "摇床 50 rpm",
+          "replacement": "取 1 mL 补等量", "duration_h": 336,
+          "sampling_h": [1, 6, 12, 24, 36, 48, 72, 168, 240, 336],
+          "figure": "Fig 8",
+          "points": [
+            {"label": "(E/L)Go80", "t_h": 336, "op": "=", "pct": 84.2, "src": "In vitro release of Tα1"},
+            {"label": "(E/L)Gl80", "t_h": 336, "op": "=", "pct": 93.4, "src": "同上"},
+            {"label": "(E/L)Go70", "t_h": 336, "op": "=", "pct": 19.1, "src": "同上"},
+            {"label": "(E/L)Gl70", "t_h": 336, "op": "=", "pct": 8.4, "src": "同上"},
+            {"label": "(E/L)Go50", "t_h": 336, "op": "=", "pct": 8.3, "src": "同上"},
+            {"label": "(E/L)Gl50", "t_h": 336, "op": "=", "pct": 7.8, "src": "同上"},
+            {"label": "(E/L)Gl60", "t_h": 336, "op": "=", "pct": 5.8, "src": "同上"},
+            {"label": "(E/L)Go60", "t_h": 336, "op": "=", "pct": 5.5, "src": "同上"}
+          ]
+        }
+      ],
+      "invivo": [],
+      "digitize": ["Fig 8：8 条释放曲线，14 d", "Fig 7：G′/G″/η*", "拟三元相图 4 张（组成 → 相态点）"],
+      "flags": ["六方相凝胶 14 d 仅释放 5–19%：要考虑多肽吸附或降解，是方法学问题还是真慢释放", "释放介质含 5% 乙醇", "作者：初期释放后只略有增加"]
+    },
+    {
+      "pmid": "41087663",
+      "pmcid": "PMC12521388",
+      "doi": "10.1038/s42004-025-01739-0",
+      "year": 2025,
+      "journal": "Commun Chem",
+      "system": "SPC / GDO 50:50 + 10% 乙醇（无药）",
+      "dosage_state": "bulk_drugfree",
+      "route": {"intended": "sc（机理研究）", "in_vivo": null},
+      "drug": null,
+      "comp_unit": "质量比",
+      "formulations": [
+        {"label": "SPC/GDO 50:50", "comp": {"SPC": 50, "GDO": 50}, "extra": {"ethanol": "10%（基准未写）"}, "drug_loaded": false},
+        {"label": "SPC-rich", "comp": {}, "note": "SPC 更高的对照，比例见 Fig 4 / SI", "drug_loaded": false}
+      ],
+      "phase": [
+        {"label": "SPC/GDO 50:50", "state": "水化前", "with_drug": false, "phase": "L2", "method": "SAXS", "src": "Results"},
+        {"label": "SPC/GDO 50:50", "state": "PBS 37 °C 1–2 d", "with_drug": false, "phase": "分层：外层 H2 / 中层 Fd3m / 中心 L2", "method": "空间分辨 SAXS", "src": "Fig 2–3"},
+        {"label": "SPC/GDO 50:50", "state": "PBS 37 °C 早期", "with_drug": false, "phase": "Fd3m", "spacing_raw": "a = 13.1–15.3 nm", "spacing_type": "lattice_a", "method": "SAXS", "src": "Fig 2c"},
+        {"label": "SPC/GDO 50:50", "state": "PBS 37 °C 1 周", "with_drug": false, "phase": "Fd3m 遍布全贮库 + 边缘 H2", "method": "空间分辨 SAXS", "src": "Fig 3"},
+        {"label": "SPC/GDO 50:50", "state": "PBS 37 °C 4 周", "with_drug": false, "phase": "Fd3m + 边缘 H2", "spacing_raw": "a = 15.7–17.2 nm", "spacing_type": "lattice_a", "method": "SAXS", "src": "Fig 2c"},
+        {"label": "SPC-rich", "state": "PBS 37 °C 1 周", "with_drug": false, "phase": "中心出现 Pm3n；外层更厚", "method": "空间分辨 SAXS", "src": "Fig 4, Fig S9"}
+      ],
+      "rheology": [],
+      "release": [],
+      "invivo": [],
+      "digitize": [],
+      "flags": ["只有相态（含水化动力学），没有药物和释放：只进相态模型"]
+    }
+  ]
+}

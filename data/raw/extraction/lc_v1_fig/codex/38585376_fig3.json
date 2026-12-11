@@ -1,0 +1,7558 @@
+{
+ "task_id": "38585376_fig3",
+ "image_size": [
+  664,
+  380
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    78,
+    0,
+    654,
+    313
+   ],
+   "x_axis": {
+    "title": "Water content, %(w/w)",
+    "unit": "wt%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 78
+     },
+     {
+      "value": 20,
+      "px": 222
+     },
+     {
+      "value": 40,
+      "px": 366
+     },
+     {
+      "value": 60,
+      "px": 510
+     },
+     {
+      "value": 80,
+      "px": 654
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Temperature, °C",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": -5,
+      "px": 313
+     },
+     {
+      "value": 25,
+      "px": 238
+     },
+     {
+      "value": 55,
+      "px": 163
+     },
+     {
+      "value": 85,
+      "px": 88
+     },
+     {
+      "value": 115,
+      "px": 13
+     }
+    ]
+   },
+   "series": null,
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "FI",
+     "phase": "isotropic",
+     "polygon_px": [
+      [
+       78,
+       29
+      ],
+      [
+       324,
+       29
+      ],
+      [
+       329,
+       43
+      ],
+      [
+       334,
+       57
+      ],
+      [
+       312,
+       57
+      ],
+      [
+       267,
+       71
+      ],
+      [
+       222,
+       85
+      ],
+      [
+       184,
+       117
+      ],
+      [
+       148,
+       175
+      ],
+      [
+       110,
+       234
+      ],
+      [
+       94,
+       228
+      ],
+      [
+       78,
+       222
+      ]
+     ],
+     "note": "The polygon stops at the upper end of the drawn FI hydration boundary. Its top edge is a digitization limit."
+    },
+    {
+     "raw": "FI + water",
+     "phase": "isotropic+other",
+     "polygon_px": [
+      [
+       324,
+       29
+      ],
+      [
+       489,
+       29
+      ],
+      [
+       654,
+       29
+      ],
+      [
+       654,
+       57
+      ],
+      [
+       494,
+       57
+      ],
+      [
+       334,
+       57
+      ],
+      [
+       329,
+       43
+      ]
+     ],
+     "note": "Other denotes excess water. The upper edge is clipped to the last visible point of the dashed hydration boundary."
+    },
+    {
+     "raw": "Lc",
+     "phase": "crystal",
+     "polygon_px": [
+      [
+       78,
+       222
+      ],
+      [
+       94,
+       228
+      ],
+      [
+       109,
+       234
+      ],
+      [
+       109,
+       273
+      ],
+      [
+       109,
+       313
+      ],
+      [
+       78,
+       313
+      ]
+     ],
+     "note": "Low-water crystalline region."
+    },
+    {
+     "raw": "Lα",
+     "phase": "Lalpha",
+     "polygon_px": [
+      [
+       109,
+       234
+      ],
+      [
+       147,
+       176
+      ],
+      [
+       184,
+       117
+      ],
+      [
+       202,
+       174
+      ],
+      [
+       222,
+       234
+      ],
+      [
+       263,
+       234
+      ],
+      [
+       263,
+       313
+      ],
+      [
+       229,
+       313
+      ],
+      [
+       229,
+       269
+      ],
+      [
+       214,
+       269
+      ],
+      [
+       214,
+       313
+      ],
+      [
+       109,
+       313
+      ]
+     ],
+     "note": "The indentation follows the red dashed Lc* annotation at 20 wt% water."
+    },
+    {
+     "raw": "Lc*",
+     "phase": "crystal",
+     "polygon_px": [
+      [
+       214,
+       269
+      ],
+      [
+       222,
+       269
+      ],
+      [
+       229,
+       269
+      ],
+      [
+       229,
+       313
+      ],
+      [
+       222,
+       313
+      ],
+      [
+       214,
+       313
+      ]
+     ],
+     "note": "Footprint of the red dashed callout. The caption identifies a likely transition from undercooled Lα to Lc in the 20 wt% sample. The rectangle width does not establish a measured composition range."
+    },
+    {
+     "raw": "Ia3d",
+     "phase": "Ia3d",
+     "polygon_px": [
+      [
+       184,
+       117
+      ],
+      [
+       222,
+       85
+      ],
+      [
+       267,
+       71
+      ],
+      [
+       312,
+       57
+      ],
+      [
+       319,
+       117
+      ],
+      [
+       325,
+       170
+      ],
+      [
+       330,
+       217
+      ],
+      [
+       339,
+       262
+      ],
+      [
+       350,
+       313
+      ],
+      [
+       263,
+       313
+      ],
+      [
+       263,
+       234
+      ],
+      [
+       222,
+       234
+      ],
+      [
+       203,
+       176
+      ]
+     ],
+     "note": null
+    },
+    {
+     "raw": "Pn3m",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       312,
+       57
+      ],
+      [
+       334,
+       57
+      ],
+      [
+       339,
+       99
+      ],
+      [
+       345,
+       152
+      ],
+      [
+       351,
+       204
+      ],
+      [
+       357,
+       256
+      ],
+      [
+       363,
+       313
+      ],
+      [
+       350,
+       313
+      ],
+      [
+       339,
+       262
+      ],
+      [
+       330,
+       217
+      ],
+      [
+       325,
+       170
+      ],
+      [
+       319,
+       117
+      ]
+     ],
+     "note": "The left-pointing black arrow identifies the narrow field. Its right edge is the estimated hydration boundary."
+    },
+    {
+     "raw": "Pn3m + Aq.",
+     "phase": "Pn3m+other",
+     "polygon_px": [
+      [
+       334,
+       57
+      ],
+      [
+       494,
+       57
+      ],
+      [
+       654,
+       57
+      ],
+      [
+       654,
+       185
+      ],
+      [
+       654,
+       313
+      ],
+      [
+       363,
+       313
+      ],
+      [
+       357,
+       256
+      ],
+      [
+       351,
+       204
+      ],
+      [
+       345,
+       152
+      ],
+      [
+       339,
+       99
+      ]
+     ],
+     "note": "Other denotes the aqueous phase labelled Aq."
+    }
+   ],
+   "marks": [
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      27
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      32
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      37
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      42
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      47
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      52
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      57
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      62
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      67
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      72
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      77
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      82
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      88
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      93
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      98
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      103
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      108
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      113
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      118
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      123
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      128
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      133
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      139
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      144
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      149
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      154
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      159
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      164
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      169
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      174
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      180
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      185
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      190
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      195
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      200
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      205
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      210
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      215
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      220
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      225
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      231
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      236
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      242
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      247
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      78,
+      252
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      225
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      231
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      236
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      242
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      248
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      253
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      259
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      264
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      268
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      273
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      278
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      283
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      288
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      293
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      298
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      302
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      307
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      78,
+      312
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      49
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      54
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      59
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      64
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      69
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      74
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      79
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      84
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      89
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      94
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      99
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      104
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      109
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      114
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      119
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      124
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      129
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      134
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      140
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      145
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      149
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      155
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      160
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      165
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      170
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      175
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      181
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      186
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      191
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      196
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      201
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      206
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      211
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      216
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      221
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      226
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      231
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      235
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      239
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      244
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      250
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      255
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      260
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      264
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      269
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      274
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      279
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      284
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      289
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      294
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      299
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      114,
+      304
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      231
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      235
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      239
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      244
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      250
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      254
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      260
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      264
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      269
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      274
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      279
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      284
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      289
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      294
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      299
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      304
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      114,
+      310
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      27
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      32
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      37
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      42
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      48
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      53
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      58
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      63
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      68
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      73
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      78
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      83
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      89
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      94
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      99
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      104
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      109
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      114
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      119
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      124
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      130
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      135
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      140
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      145
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      150
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      155
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      161
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      166
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      171
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      176
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      181
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      186
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      191
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      196
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      201
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      150,
+      206
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      172
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      176
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      181
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      186
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      191
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      196
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      201
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      206
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      212
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      217
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      222
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      227
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      232
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      236
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      241
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      245
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      250
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      255
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      260
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      265
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      270
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      275
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      280
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      285
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      290
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      295
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      300
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      305
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      150,
+      310
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      30
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      35
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      40
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      45
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      50
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      55
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      60
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      65
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      70
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      75
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      80
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      85
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      90
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      96
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      101
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      106
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      111
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      116
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      121
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      126
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      131
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      136
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      141
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      146
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      151
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      156
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      162
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      166
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      172
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      177
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      182
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      187
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      192
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      186,
+      197
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      121
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      126
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      131
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      136
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      141
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      146
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      151
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      156
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      162
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      166
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      172
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      177
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      182
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      187
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      192
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      197
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      202
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      207
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      212
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      217
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      222
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      227
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      233
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      236
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      241
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      246
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      251
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      256
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      261
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      266
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      271
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      276
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      281
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      286
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      291
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      296
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      300
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      305
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      186,
+      310
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      34
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      39
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      44
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      49
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      54
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      59
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      64
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      69
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      74
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      79
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      84
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      89
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      94
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      99
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      104
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      109
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      114
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      119
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      124
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      129
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      134
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      139
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      144
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      148
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      154
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      159
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      164
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      169
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      174
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      178
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      184
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      189
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      222,
+      194
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      89
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      94
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      99
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      104
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      109
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      114
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      119
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      124
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      129
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      134
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      139
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      144
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      148
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      153
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      159
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      164
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      169
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      174
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      179
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      184
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      189
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      193
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      198
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      204
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      209
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      213
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      218
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      224
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      228
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      222,
+      233
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      222,
+      236
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      222,
+      241
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      222,
+      246
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      222,
+      251
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      222,
+      256
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      222,
+      261
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      222,
+      266
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      222,
+      271
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      222,
+      276
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      222,
+      281
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      222,
+      286
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      222,
+      291
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      222,
+      296
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      222,
+      300
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      222,
+      305
+     ]
+    },
+    {
+     "phase_raw": "Lc",
+     "phase": "crystal",
+     "px": [
+      222,
+      310
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      84
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      89
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      94
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      99
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      104
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      109
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      114
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      118
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      124
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      129
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      134
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      139
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      144
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      148
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      153
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      159
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      258,
+      163
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      84
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      89
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      94
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      99
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      104
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      109
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      114
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      118
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      124
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      129
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      134
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      139
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      143
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      148
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      153
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      159
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      163
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      169
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      174
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      178
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      184
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      189
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      194
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      199
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      204
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      208
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      213
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      218
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      223
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      228
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      233
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      237
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      242
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      247
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      252
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      258,
+      257
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      237
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      242
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      247
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      252
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      257
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      262
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      267
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      272
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      277
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      282
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      287
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      292
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      297
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      301
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      306
+     ]
+    },
+    {
+     "phase_raw": "Lα",
+     "phase": "Lalpha",
+     "px": [
+      258,
+      311
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      31
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      35
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      41
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      46
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      51
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      56
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      61
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      66
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      71
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      76
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      81
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      86
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      91
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      96
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      102
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      107
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      112
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      117
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      122
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      127
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      294,
+      132
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      66
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      71
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      76
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      81
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      86
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      91
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      96
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      102
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      107
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      112
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      116
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      122
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      127
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      132
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      138
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      143
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      147
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      152
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      157
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      162
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      168
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      173
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      178
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      183
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      188
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      193
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      198
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      203
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      208
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      213
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      218
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      223
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      228
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      233
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      237
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      242
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      247
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      252
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      257
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      262
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      266
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      272
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      277
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      282
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      287
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      291
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      296
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      301
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      306
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      294,
+      311
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      330,
+      29
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      330,
+      34
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      330,
+      39
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      330,
+      44
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      330,
+      49
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      330,
+      54
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      330,
+      60
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      60
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      65
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      70
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      75
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      80
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      85
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      90
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      95
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      100
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      105
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      110
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      115
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      120
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      126
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      131
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      136
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      141
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      146
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      151
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      156
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      161
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      167
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      172
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      177
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      182
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      188
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      192
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      197
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      202
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      208
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      212
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      330,
+      217
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      208
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      212
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      218
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      223
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      228
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      233
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      237
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      242
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      246
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      252
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      257
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      262
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      266
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      271
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      276
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      281
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      286
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      291
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      296
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      301
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      306
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      330,
+      311
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      366,
+      30
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      366,
+      35
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      366,
+      40
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      366,
+      45
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      366,
+      50
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      366,
+      55
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      366,
+      60
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      60
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      65
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      70
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      75
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      80
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      85
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      90
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      95
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      100
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      106
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      111
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      116
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      120
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      126
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      131
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      136
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      141
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      146
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      151
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      156
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      161
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      167
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      172
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      177
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      182
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      186
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      192
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      197
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      202
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      207
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      212
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      217
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      222
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      228
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      233
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      366,
+      237
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      366,
+      241
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      366,
+      246
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      366,
+      251
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      366,
+      256
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      366,
+      262
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      366,
+      267
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      366,
+      272
+     ]
+    },
+    {
+     "phase_raw": "Ia3d",
+     "phase": "Ia3d",
+     "px": [
+      366,
+      276
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      251
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      256
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      261
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      266
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      271
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      276
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      282
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      286
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      291
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      296
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      301
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      306
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      366,
+      311
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      402,
+      30
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      402,
+      35
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      402,
+      40
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      402,
+      45
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      402,
+      51
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      402,
+      56
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      402,
+      61
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      402,
+      66
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      402,
+      71
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      402,
+      76
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      82
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      87
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      92
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      97
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      102
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      107
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      112
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      118
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      123
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      128
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      133
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      139
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      144
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      149
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      154
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      159
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      164
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      170
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      175
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      180
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      186
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      190
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      195
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      201
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      206
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      211
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      216
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      221
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      227
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      232
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      236
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      241
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      245
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      250
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      255
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      260
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      265
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      270
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      276
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      281
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      286
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      290
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      295
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      300
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      305
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      402,
+      310
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      438,
+      29
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      438,
+      34
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      438,
+      39
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      438,
+      44
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      438,
+      49
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      438,
+      55
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      438,
+      60
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      438,
+      65
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      65
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      71
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      75
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      81
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      86
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      91
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      96
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      101
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      107
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      112
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      117
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      122
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      127
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      132
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      138
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      143
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      148
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      153
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      158
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      164
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      169
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      174
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      179
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      184
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      190
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      195
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      200
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      205
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      210
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      215
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      221
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      226
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      231
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      235
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      240
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      245
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      250
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      255
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      260
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      265
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      270
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      275
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      280
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      284
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      290
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      294
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      299
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      305
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      438,
+      310
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      474,
+      27
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      474,
+      32
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      474,
+      37
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      474,
+      42
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      474,
+      48
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      474,
+      53
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      474,
+      58
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      58
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      64
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      69
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      74
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      79
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      84
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      90
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      95
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      100
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      105
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      110
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      115
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      120
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      126
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      131
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      136
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      141
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      146
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      152
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      157
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      162
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      167
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      173
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      178
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      183
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      189
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      194
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      199
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      204
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      209
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      214
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      220
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      225
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      230
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      234
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      239
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      244
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      249
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      254
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      259
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      264
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      269
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      274
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      280
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      285
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      289
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      294
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      299
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      304
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      474,
+      310
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      510,
+      24
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      510,
+      30
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      510,
+      35
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      510,
+      40
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      510,
+      45
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      510,
+      50
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      510,
+      55
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      50
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      56
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      62
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      66
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      71
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      77
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      82
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      87
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      92
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      98
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      103
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      108
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      113
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      118
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      124
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      129
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      134
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      139
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      144
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      150
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      155
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      160
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      166
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      171
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      176
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      182
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      187
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      192
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      197
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      203
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      208
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      213
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      218
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      224
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      510,
+      229
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      582,
+      25
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      582,
+      30
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      582,
+      35
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      582,
+      40
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      582,
+      45
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      582,
+      50
+     ]
+    },
+    {
+     "phase_raw": "FI",
+     "phase": "isotropic",
+     "px": [
+      582,
+      55
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      40
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      45
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      50
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      56
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      61
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      66
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      71
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      76
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      81
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      87
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      92
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      97
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      102
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      107
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      112
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      118
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      123
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      128
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      133
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      138
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      144
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      149
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      154
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      159
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      164
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      170
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      175
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      180
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      186
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      191
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      196
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      201
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      207
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      212
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      217
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      223
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      228
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      232
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      237
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      242
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      247
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      252
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      257
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      262
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      268
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      273
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      278
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      283
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      288
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      293
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      298
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      304
+     ]
+    },
+    {
+     "phase_raw": "Pn3m",
+     "phase": "Pn3m",
+     "px": [
+      582,
+      309
+     ]
+    }
+   ],
+   "quality": "fair",
+   "note": "The caption assigns □ to Lc, ○ to Lα, ◊ to Ia3d, △ to Pn3m, and + to FI. Pale symbols overlap vertically and sometimes share a center. Phase assignments and counts are least certain at the ends of overlapping runs, along the left axis, under text, and where the 25 °C reference line crosses a column. Coincident entries record the best reading of distinct symbol shapes. The red and blue arrows indicate heating and cooling from approximately 25 °C. The caption gives a temperature reliability of ±1 °C and describes the phase boundaries as approximate."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "Individual overlapping symbols cannot all be independently verified at the published resolution.",
+  "The dashed FI hydration boundary ends inside the plotting area. Its continuation above that point is undetermined."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "cg4c00087_0003.jpg",
+  "size": [
+   664,
+   380
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

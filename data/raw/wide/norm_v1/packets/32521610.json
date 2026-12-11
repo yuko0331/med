@@ -1,0 +1,248 @@
+{
+ "study_id": "32521610",
+ "drug": {
+  "name": "vancomycin",
+  "loading_raw": "9.5% w/w VHCl in the aqueous solution",
+  "salt_form": "hydrochloride"
+ },
+ "comp_unit": "% w/w of bulk formulation",
+ "FORMULATIONS": [
+  {
+   "label": "Hexagonal phase without tuning agent",
+   "comp": {
+    "MO": 63
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Reference formulation from prior work [37]. Only the MO amount is listed in the reference row."
+  },
+  {
+   "label": "PE10",
+   "comp": {
+    "MO": 53,
+    "PE": 10,
+    "PO": 7,
+    "VHCl solution": 30
+   },
+   "extra": {
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": "Included in SAXS screening.",
+   "comp_sources": {
+    "codex": {
+     "MO": 53,
+     "PE": 10,
+     "PO": 7,
+     "VHCl solution": 30
+    },
+    "agy": {
+     "MO": 53,
+     "PE": 10,
+     "PO": 7
+    }
+   }
+  },
+  {
+   "label": "PE20",
+   "comp": {
+    "MO": 43,
+    "PE": 20,
+    "PO": 7,
+    "VHCl solution": 30
+   },
+   "extra": {
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "comp_sources": {
+    "codex": {
+     "MO": 43,
+     "PE": 20,
+     "PO": 7,
+     "VHCl solution": 30
+    },
+    "agy": {
+     "MO": 43,
+     "PE": 20,
+     "PO": 7
+    }
+   }
+  },
+  {
+   "label": "PE25",
+   "comp": {
+    "MO": 38,
+    "PE": 25,
+    "PO": 7,
+    "VHCl solution": 30
+   },
+   "extra": {
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "comp_sources": {
+    "codex": {
+     "MO": 38,
+     "PE": 25,
+     "PO": 7,
+     "VHCl solution": 30
+    },
+    "agy": {
+     "MO": 38,
+     "PE": 25,
+     "PO": 7
+    }
+   }
+  },
+  {
+   "label": "PE30",
+   "comp": {
+    "MO": 33,
+    "PE": 30,
+    "PO": 7,
+    "VHCl solution": 30
+   },
+   "extra": {
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "comp_sources": {
+    "codex": {
+     "MO": 33,
+     "PE": 30,
+     "PO": 7,
+     "VHCl solution": 30
+    },
+    "agy": {
+     "MO": 33,
+     "PE": 30,
+     "PO": 7
+    }
+   }
+  },
+  {
+   "label": "TC1",
+   "comp": {
+    "MO": 63,
+    "PO": 7,
+    "aqueous TC and VHCl solution": 30
+   },
+   "extra": {
+    "TC": "1% w/w in aqueous solution",
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "comp_sources": {
+    "codex": {
+     "MO": 63,
+     "PO": 7,
+     "aqueous TC and VHCl solution": 30
+    },
+    "agy": {
+     "MO": 63,
+     "PO": 7
+    }
+   }
+  },
+  {
+   "label": "TC5",
+   "comp": {
+    "MO": 63,
+    "PO": 7,
+    "aqueous TC and VHCl solution": 30
+   },
+   "extra": {
+    "TC": "5% w/w in aqueous solution",
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "comp_sources": {
+    "codex": {
+     "MO": 63,
+     "PO": 7,
+     "aqueous TC and VHCl solution": 30
+    },
+    "agy": {
+     "MO": 63,
+     "PO": 7
+    }
+   }
+  },
+  {
+   "label": "TC10",
+   "comp": {
+    "MO": 63,
+    "PO": 7,
+    "aqueous TC and VHCl solution": 30
+   },
+   "extra": {
+    "TC": "10% w/w in aqueous solution",
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "comp_sources": {
+    "codex": {
+     "MO": 63,
+     "PO": 7,
+     "aqueous TC and VHCl solution": 30
+    },
+    "agy": {
+     "MO": 63,
+     "PO": 7
+    }
+   }
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro VHCl release test I",
+   "labels": [
+    "PE20",
+    "PE25",
+    "PE30",
+    "TC1",
+    "TC5",
+    "TC10"
+   ],
+   "sample": "10–20 mg insert, 2 mm in diameter and 4 mm in length, in a 1.5 mL polypropylene tube",
+   "medium": "freshly prepared simulated tear fluid",
+   "volume_ml": 1,
+   "apparatus": "membraneless",
+   "figure": "Figs 3 and 4"
+  },
+  {
+   "test": "Historical topical ocular release comparator [37]",
+   "labels": [
+    "Hexagonal phase without tuning agent"
+   ],
+   "sample": null,
+   "medium": "simulated tear fluid",
+   "volume_ml": null,
+   "apparatus": null,
+   "figure": null
+  },
+  {
+   "test": "In vitro VHCl release test II, Scissor simulated intravitreal administration",
+   "labels": [
+    "PE30",
+    "VHCl solution"
+   ],
+   "sample": "About 1 g injected into a cartridge containing 5 mg/mL hyaluronic acid gel. VHCl solution control concentration was 6 g/100 mL.",
+   "medium": "carbonate buffer in the receiver chamber",
+   "volume_ml": 300,
+   "apparatus": "other",
+   "figure": "Fig 5"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "VHCl solution"
+ ],
+ "NON_PERCENT_SERIES": []
+}

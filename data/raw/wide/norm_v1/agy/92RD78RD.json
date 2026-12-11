@@ -1,0 +1,730 @@
+{
+ "study_id": "92RD78RD",
+ "formulations": [
+  {
+   "label": "SMEDDS 1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": 25.3,
+     "how": "reported"
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 74.7,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Undiluted drug-free SMEDDS 1 vehicle from Table 1; PGDCDC is propylene glycol mono- and dicaprylate and mono- and dicaprate."
+  },
+  {
+   "label": "SMEDDS 2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": 19.8,
+     "how": "reported"
+    },
+    {
+     "raw": "P40HC",
+     "canonical": "other:polyoxyl_40_hydrogenated_castor_oil",
+     "class": "surfactant",
+     "wt_pct": 80.2,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Undiluted drug-free SMEDDS 2 vehicle from Table 1; P40HC is polyoxyl 40 hydrogenated castor oil."
+  },
+  {
+   "label": "SMEDDS 3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": 22.7,
+     "how": "reported"
+    },
+    {
+     "raw": "TPGS 1000",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 77.3,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Undiluted drug-free SMEDDS 3 vehicle from Table 1."
+  },
+  {
+   "label": "SMEDDS 1 +UC 781",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "UC 781",
+     "wt_pct": null,
+     "raw": "25% of its solubility in the corresponding SMEDDS formulation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Drug-free vehicle is PGDCDC/P80 25.3/74.7 % (w/w). UC 781 wt% cannot be determined reliably: Section 3.2 reports UC 781 solubility in SMEDDS 1 as 6.34 ± 0.03 mg/l (inconsistent with the 2.15 mg UC 781 dissolution dose in 1 L water in Sections 2.2.4 and 3.3, likely a unit error for mg/mL or g/L or an unapplied dilution factor), and the density of PGDCDC/SMEDDS 1 is not given."
+  },
+  {
+   "label": "SMEDDS 2 +UC 781",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "P40HC",
+     "canonical": "other:polyoxyl_40_hydrogenated_castor_oil",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "UC 781",
+     "wt_pct": null,
+     "raw": "25% of its solubility in the corresponding SMEDDS formulation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Drug-free vehicle is PGDCDC/P40HC 19.8/80.2 % (w/w). UC 781 wt% cannot be determined reliably: Section 3.2 reports UC 781 solubility in SMEDDS 2 as 6.91 ± 0.05 mg/l (inconsistent with the 2.15 mg UC 781 dissolution dose in 1 L water in Sections 2.2.4 and 3.3, likely a unit error for mg/mL or g/L or an unapplied dilution factor), and the densities of PGDCDC and P40HC are not given."
+  },
+  {
+   "label": "SMEDDS 3 +UC 781",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "TPGS 1000",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "UC 781",
+     "wt_pct": null,
+     "raw": "25% of its solubility in the corresponding SMEDDS formulation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Drug-free vehicle is PGDCDC/TPGS 1000 22.7/77.3 % (w/w). UC 781 wt% cannot be determined reliably: Section 3.2 reports UC 781 solubility in SMEDDS 3 as 4.53 ± 0.05 mg/l (inconsistent with the 2.15 mg UC 781 dissolution dose in 1 L water in Sections 2.2.4 and 3.3, likely a unit error for mg/mL or g/L or an unapplied dilution factor), and the density of PGDCDC/SMEDDS 3 is not given."
+  },
+  {
+   "label": "SMEDDS 1 W10",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": 22.77,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 67.23,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "90% (w/w) SMEDDS 1 and 10% (w/w) water; highly viscous bulk phase exhibiting distorted lamellar or random periodic (wormlike) nanostructure by SAXS."
+  },
+  {
+   "label": "SMEDDS 1 W20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": 20.24,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 59.76,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "80% (w/w) SMEDDS 1 and 20% (w/w) water; ordered lamellar liquid crystalline mesophase by SAXS."
+  },
+  {
+   "label": "SMEDDS 1 W40",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": 15.18,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 44.82,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 40.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "60% (w/w) SMEDDS 1 and 40% (w/w) water; hexagonal liquid crystalline mesophase by SAXS."
+  },
+  {
+   "label": "SMEDDS 1 W60",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": 10.12,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 29.88,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 60.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "40% (w/w) SMEDDS 1 and 60% (w/w) water; vesicular or micellar dispersion formed upon dilution of hexagonal phase (Section 3.1.2)."
+  },
+  {
+   "label": "SMEDDS 1 W10 +UC 781",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "UC 781",
+     "wt_pct": null,
+     "raw": "25% of its solubility in the corresponding SMEDDS formulation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Prepared by adding 10% (w/w) water to SMEDDS 1 +UC 781 (90% w/w drug-loaded SMEDDS 1, where drug-free vehicle is PGDCDC/P80 25.3/74.7 w/w). Exact wt% of UC 781, PGDCDC, and P80 cannot be determined due to the ambiguous mg/l solubility unit in Section 3.2 and missing PGDCDC/vehicle density (plus Fig. 6 diluted solubilities are not tabulated)."
+  },
+  {
+   "label": "SMEDDS 1 W20 +UC 781",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "UC 781",
+     "wt_pct": null,
+     "raw": "25% of its solubility in the corresponding SMEDDS formulation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Prepared by adding 20% (w/w) water to SMEDDS 1 +UC 781 (80% w/w drug-loaded SMEDDS 1, lamellar phase). Exact wt% of UC 781, PGDCDC, and P80 cannot be determined due to the ambiguous mg/l solubility unit in Section 3.2 and missing PGDCDC/vehicle density."
+  },
+  {
+   "label": "SMEDDS 1 W40 +UC 781",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 40.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "UC 781",
+     "wt_pct": null,
+     "raw": "25% of its solubility in the corresponding SMEDDS formulation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Prepared by adding 40% (w/w) water to SMEDDS 1 +UC 781 (60% w/w drug-loaded SMEDDS 1, hexagonal phase). Exact wt% of UC 781, PGDCDC, and P80 cannot be determined due to the ambiguous mg/l solubility unit in Section 3.2 and missing PGDCDC/vehicle density."
+  },
+  {
+   "label": "SMEDDS 1 W60 +UC 781",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "P80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 60.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "UC 781",
+     "wt_pct": null,
+     "raw": "25% of its solubility in the corresponding SMEDDS formulation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Prepared by adding 60% (w/w) water to SMEDDS 1 +UC 781 (40% w/w drug-loaded SMEDDS 1, vesicular/micellar dispersion). Exact wt% of UC 781, PGDCDC, and P80 cannot be determined due to the ambiguous mg/l solubility unit in Section 3.2 and missing PGDCDC/vehicle density."
+  },
+  {
+   "label": "SMEDDS 2 W10",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": 17.82,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P40HC",
+     "canonical": "other:polyoxyl_40_hydrogenated_castor_oil",
+     "class": "surfactant",
+     "wt_pct": 72.18,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "90% (w/w) SMEDDS 2 and 10% (w/w) water; highly viscous bulk phase exhibiting random periodic nanostructure by SAXS."
+  },
+  {
+   "label": "SMEDDS 2 W20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": 15.84,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P40HC",
+     "canonical": "other:polyoxyl_40_hydrogenated_castor_oil",
+     "class": "surfactant",
+     "wt_pct": 64.16,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "80% (w/w) SMEDDS 2 and 20% (w/w) water; lamellar liquid crystalline mesophase by SAXS."
+  },
+  {
+   "label": "SMEDDS 2 W40",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": 11.88,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P40HC",
+     "canonical": "other:polyoxyl_40_hydrogenated_castor_oil",
+     "class": "surfactant",
+     "wt_pct": 48.12,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 40.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "60% (w/w) SMEDDS 2 and 40% (w/w) water; lamellar liquid crystalline mesophase by SAXS."
+  },
+  {
+   "label": "SMEDDS 2 W60",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": 7.92,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "P40HC",
+     "canonical": "other:polyoxyl_40_hydrogenated_castor_oil",
+     "class": "surfactant",
+     "wt_pct": 32.08,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 60.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "40% (w/w) SMEDDS 2 and 60% (w/w) water; vesicular or micellar oil-in-water microemulsion dispersion (Section 3.1.3)."
+  },
+  {
+   "label": "SMEDDS 3 W10",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": 20.43,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TPGS 1000",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 69.57,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "90% (w/w) SMEDDS 3 and 10% (w/w) water; lamellar liquid crystalline mesophase by SAXS."
+  },
+  {
+   "label": "SMEDDS 3 W20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": 18.16,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TPGS 1000",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 61.84,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "80% (w/w) SMEDDS 3 and 20% (w/w) water; lamellar liquid crystalline mesophase by SAXS (with minor unmixed crystalline TPGS fraction at 25 °C that disappears at 37 °C)."
+  },
+  {
+   "label": "SMEDDS 3 W40",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": 13.62,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TPGS 1000",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 46.38,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 40.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "60% (w/w) SMEDDS 3 and 40% (w/w) water; hexagonal liquid crystalline mesophase by SAXS."
+  },
+  {
+   "label": "SMEDDS 3 W60",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PGDCDC",
+     "canonical": "other:PG_caprylate_caprate",
+     "class": "oil",
+     "wt_pct": 9.08,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TPGS 1000",
+     "canonical": "TPGS",
+     "class": "surfactant",
+     "wt_pct": 30.92,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 60.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "40% (w/w) SMEDDS 3 and 60% (w/w) water; high-viscosity dispersion of micellar or vesicular objects by SAXS (Sections 3.1.1 and 3.2)."
+  }
+ ],
+ "doses": [
+  {
+   "test": "UC 781 dissolution, USP29 paddle method A",
+   "label": "SMEDDS 1 +UC 781",
+   "dose_mg": 2.15,
+   "sample_amount": "an amount of SMEDDS containing 2.15 mg UC781",
+   "area_cm2": null,
+   "how": "reported directly as 2.15 mg UC 781 per vessel",
+   "evidence": "To start the experiment an amount of SMEDDS containing 2.15 mg UC781 was added to the dissolution vessel."
+  },
+  {
+   "test": "UC 781 dissolution, USP29 paddle method A",
+   "label": "SMEDDS 2 +UC 781",
+   "dose_mg": 2.15,
+   "sample_amount": "an amount of SMEDDS containing 2.15 mg UC781",
+   "area_cm2": null,
+   "how": "reported directly as 2.15 mg UC 781 per vessel",
+   "evidence": "To start the experiment an amount of SMEDDS containing 2.15 mg UC781 was added to the dissolution vessel."
+  },
+  {
+   "test": "UC 781 dissolution, USP29 paddle method A",
+   "label": "SMEDDS 3 +UC 781",
+   "dose_mg": 2.15,
+   "sample_amount": "an amount of SMEDDS containing 2.15 mg UC781",
+   "area_cm2": null,
+   "how": "reported directly as 2.15 mg UC 781 per vessel",
+   "evidence": "To start the experiment an amount of SMEDDS containing 2.15 mg UC781 was added to the dissolution vessel."
+  }
+ ],
+ "flags": [
+  "Probable unit error in Section 3.2 for UC 781 equilibrium solubilities in pure SMEDDS: reported as 6.34 ± 0.03 mg/l (SMEDDS 1), 6.91 ± 0.05 mg/l (SMEDDS 2), and 4.53 ± 0.05 mg/l (SMEDDS 3). Taken literally as mg/L, 25% of solubility (1.13–1.73 mg/L) would require adding 1.24–1.90 L of SMEDDS into a 1.0 L USP paddle vessel to achieve the stated 2.15 mg UC 781 dose (Sections 2.2.4 and 3.3). Likely intended as mg/mL (g/L) or affected by an unapplied HPLC dilution factor; combined with missing densities for PGDCDC and P40HC, all +UC 781 formulations are marked complete: false.",
+  "Slight wording ambiguity for SMEDDS 1 W10..W60 +UC 781: Section 2.2.1 and Section 3.1.4 state that water was added to a PGDCDC-surfactant-UC 781 mixture loaded at 25% of pure SMEDDS solubility, whereas Table 2 caption says 'present at 25% its solubility in the respective SMEDDS formulation' (solubilities of aqueous dilutions are only plotted in Fig. 6 without numerical values in text).",
+  "Section 3.3 casually appends '(w/w)' to relative percentages ('present in the formulation at 25% (w/w) of its maximal solubility' and '77.4 ± 4.6% (w/w) ... of drug being dissolved'), whereas solubility in Section 2.2.2/3.2 was measured on 1 ml samples and reported volumetrically.",
+  "Non-canonical excipients mapped to other:<name>: PGDCDC (propylene glycol mono- and dicaprylate and mono- and dicaprate) mapped to other:PG_caprylate_caprate (oil), and P40HC (polyoxyl 40 hydrogenated castor oil, i.e., Cremophor RH 40 / Kolliphor RH 40, distinct from unsaturated polyoxyl 35 castor oil Cremophor_EL) mapped to other:polyoxyl_40_hydrogenated_castor_oil (surfactant)."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

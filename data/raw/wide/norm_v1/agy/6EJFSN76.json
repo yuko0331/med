@@ -1,0 +1,501 @@
+{
+ "study_id": "6EJFSN76",
+ "formulations": [
+  {
+   "label": "PYT-80",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 20.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank precursor solution representing PYT:NMP ratio of 80:20 (0.8:0.2 w/w)."
+  },
+  {
+   "label": "PYT-70",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 70.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 30.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank precursor solution representing PYT:NMP ratio of 70:30 (0.7:0.3 w/w); also 0% HCPT in Fig 5A."
+  },
+  {
+   "label": "NMP:PYT (0.4:0.6)",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 60.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 40.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank precursor solution from viscosity screen (Table 2), NMP:PYT = 0.4:0.6 w/w."
+  },
+  {
+   "label": "DMSO:PYT (0.2:0.8)",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 20.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank precursor solution from viscosity screen (Table 2), DMSO:PYT = 0.2:0.8 w/w."
+  },
+  {
+   "label": "DMSO:PYT (0.3:0.7)",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 70.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 30.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank precursor solution from viscosity screen (Table 2), DMSO:PYT = 0.3:0.7 w/w."
+  },
+  {
+   "label": "DMSO:PYT (0.4:0.6)",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 60.0,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 40.0,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank precursor solution from viscosity screen (Table 2), DMSO:PYT = 0.4:0.6 w/w."
+  },
+  {
+   "label": "F1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 49.9,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 39.92,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 9.98,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "hydroxycamptothecine",
+     "wt_pct": 0.2,
+     "raw": "0.2%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Vehicle PYT:NMP:water = 0.5:0.4:0.1 w/w with 0.2% (w/w) HCPT in the precursor formulation; vehicle scaled by 0.998."
+  },
+  {
+   "label": "F2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 69.86,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 29.94,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "hydroxycamptothecine",
+     "wt_pct": 0.2,
+     "raw": "0.2%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Vehicle PYT:NMP:water = 0.7:0.3:0 w/w (0% initial water) with 0.2% (w/w) HCPT; vehicle scaled by 0.998. Same composition as PYT-70 with 0.2% HCPT in Fig 7B/D and Fig 8B."
+  },
+  {
+   "label": "F3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 79.84,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 19.96,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "hydroxycamptothecine",
+     "wt_pct": 0.2,
+     "raw": "0.2%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Vehicle PYT:NMP:water = 0.8:0.2:0 w/w (0% initial water) with 0.2% (w/w) HCPT; vehicle scaled by 0.998 (PYT-80 with 0.2% HCPT)."
+  },
+  {
+   "label": "PYT-70 with 0.1% HCPT",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 69.93,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 29.97,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "hydroxycamptothecine",
+     "wt_pct": 0.1,
+     "raw": "0.1%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Vehicle PYT:NMP = 70:30 w/w with 0.1% (w/w) HCPT in the precursor formulation; vehicle scaled by 0.999."
+  },
+  {
+   "label": "PYT-70 with 0.5% HCPT",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 69.65,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 29.85,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "hydroxycamptothecine",
+     "wt_pct": 0.5,
+     "raw": "0.5%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Vehicle PYT:NMP = 70:30 w/w with 0.5% (w/w) HCPT in the precursor formulation; vehicle scaled by 0.995. Clear precursor solution for 90 min before partial drug precipitation (redispersible by hand-shaking)."
+  },
+  {
+   "label": "PYT-70 with 1.0% HCPT",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 69.3,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 29.7,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "hydroxycamptothecine",
+     "wt_pct": 1.0,
+     "raw": "1.0%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Vehicle PYT:NMP = 70:30 w/w with 1.0% (w/w) HCPT in the precursor formulation; vehicle scaled by 0.99 (if 1.0% were added on top of 100 parts vehicle, PYT/NMP/HCPT would be 69.31/29.70/0.99 wt%)."
+  },
+  {
+   "label": "PYT-80 with 0.5% HCPT",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PYT",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 79.6,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 19.9,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "hydroxycamptothecine",
+     "wt_pct": 0.5,
+     "raw": "0.5%",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Vehicle PYT:NMP = 80:20 w/w with 0.5% (w/w) HCPT in the precursor formulation; vehicle scaled by 0.995. Clear precursor solution for 30 min before partial drug precipitation (redispersible by hand-shaking)."
+  },
+  {
+   "label": "PYT_W0",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Binary phytantriol/water matrix containing 0% (w/w) initial water, molded (0.5 g) into glass bottles for swelling studies; phytantriol is the 100% remainder (neat unhydrated lipid matrix that swells into lamellar and cubic LLC phases upon buffer contact)."
+  },
+  {
+   "label": "PYT_W10",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 90.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Binary phytantriol/water bulk matrix containing 10% (w/w) water, molded (0.5 g) and equilibrated for at least 3 days prior to swelling studies; phytantriol (90.0 wt%) filled as remainder."
+  },
+  {
+   "label": "PYT_W20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "remainder"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Binary phytantriol/water bulk matrix containing 20% (w/w) water, molded (0.5 g) and equilibrated for at least 3 days prior to swelling studies; phytantriol (80.0 wt%) filled as remainder."
+  }
+ ],
+ "doses": [
+  {
+   "test": "Initial composition and HCPT loading comparisons",
+   "label": "F1",
+   "dose_mg": 0.78,
+   "sample_amount": "approximately 400 µL of HCPT-loaded precursor formulation",
+   "area_cm2": null,
+   "how": "0.4 mL x 0.974 g/mL (ideal-mixing density from PYT 0.93, NMP 1.028, water 1.0 g/mL at 50:40:10 w/w) x 0.2% w/w = 0.78 mg",
+   "evidence": "approximately 400 µL of HCPT-loaded precursor formulation was placed in a dialysis bag (MWCO14000, Spectrum)"
+  },
+  {
+   "test": "Initial composition and HCPT loading comparisons",
+   "label": "F2",
+   "dose_mg": 0.77,
+   "sample_amount": "approximately 400 µL of HCPT-loaded precursor formulation",
+   "area_cm2": null,
+   "how": "0.4 mL x 0.957 g/mL (ideal-mixing density from PYT 0.93 and NMP 1.028 g/mL at 70:30 w/w) x 0.2% w/w = 0.77 mg",
+   "evidence": "approximately 400 µL of HCPT-loaded precursor formulation was placed in a dialysis bag (MWCO14000, Spectrum)"
+  },
+  {
+   "test": "Initial composition and HCPT loading comparisons",
+   "label": "F3",
+   "dose_mg": 0.76,
+   "sample_amount": "approximately 400 µL of HCPT-loaded precursor formulation",
+   "area_cm2": null,
+   "how": "0.4 mL x 0.948 g/mL (ideal-mixing density from PYT 0.93 and NMP 1.028 g/mL at 80:20 w/w) x 0.2% w/w = 0.76 mg",
+   "evidence": "approximately 400 µL of HCPT-loaded precursor formulation was placed in a dialysis bag (MWCO14000, Spectrum)"
+  },
+  {
+   "test": "Initial composition and HCPT loading comparisons",
+   "label": "PYT-70 with 0.1% HCPT",
+   "dose_mg": 0.38,
+   "sample_amount": "approximately 400 µL of HCPT-loaded precursor formulation",
+   "area_cm2": null,
+   "how": "0.4 mL x 0.957 g/mL (ideal-mixing density from PYT 0.93 and NMP 1.028 g/mL at 70:30 w/w) x 0.1% w/w = 0.38 mg",
+   "evidence": "approximately 400 µL of HCPT-loaded precursor formulation was placed in a dialysis bag (MWCO14000, Spectrum)"
+  },
+  {
+   "test": "Initial composition and HCPT loading comparisons",
+   "label": "PYT-70 with 0.5% HCPT",
+   "dose_mg": 1.91,
+   "sample_amount": "approximately 400 µL of HCPT-loaded precursor formulation",
+   "area_cm2": null,
+   "how": "0.4 mL x 0.957 g/mL (ideal-mixing density from PYT 0.93 and NMP 1.028 g/mL at 70:30 w/w) x 0.5% w/w = 1.91 mg",
+   "evidence": "approximately 400 µL of HCPT-loaded precursor formulation was placed in a dialysis bag (MWCO14000, Spectrum)"
+  },
+  {
+   "test": "Initial composition and HCPT loading comparisons",
+   "label": "PYT-70 with 1.0% HCPT",
+   "dose_mg": 3.83,
+   "sample_amount": "approximately 400 µL of HCPT-loaded precursor formulation",
+   "area_cm2": null,
+   "how": "0.4 mL x 0.957 g/mL (ideal-mixing density from PYT 0.93 and NMP 1.028 g/mL at 70:30 w/w) x 1.0% w/w = 3.83 mg",
+   "evidence": "approximately 400 µL of HCPT-loaded precursor formulation was placed in a dialysis bag (MWCO14000, Spectrum)"
+  }
+ ],
+ "flags": [
+  "HCPT loadings (0.1, 0.2, 0.5, 1.0%) are treated as % w/w of the final precursor formulation per text statements equating loading/content with % w/w of precursor ('desired drug-loading of HCPT in precursor solution ... 0.7-10 mg/mL (0.07-1%, w/w)', 'drug content of PYT-80 precursor formulations reached 0.5%'). Treating x% as parts added to 100 parts vehicle gives identical rounded wt% for 0.1%, 0.2%, and 0.5%, and 69.31/29.70/0.99 wt% for PYT-70 with 1.0% HCPT.",
+  "Input comp dicts for F2 and F3 contained duplicate merged keys ('PYT' and 'phytantriol') plus 'water': 0; per Fig 7 and Fig 8 captions (PYT:NMP:water = 0.7:0.3:0 and 0.8:0.2:0), these represent single phytantriol entries with 0% initial water.",
+  "Release sample volume is stated only as 'approximately 400 µL' without measured precursor densities or glass-tube surface area (area_cm2 is null). Doses were computed using canonical component densities (0.948-0.974 g/mL); if density = 1.00 g/mL is assumed (matching the article's rough discussion equivalence '0.7-10 mg/mL (0.07-1%, w/w)'), doses would be 0.80 mg (F1-F3) and 0.40, 2.00, and 4.00 mg (PYT-70 with 0.1%, 0.5%, and 1.0% HCPT).",
+  "Article text on p. 310 contains a ratio-order typo ('viscosity of NMP:PYT at 0.8:0.2 and 0.7:0.3 at 37 C were 115.1 and 47.1 cP'); Table 2 confirms NMP:PYT (0.2:0.8) = 115.1 cP (PYT-80) and NMP:PYT (0.3:0.7) = 47.1 cP (PYT-70)."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

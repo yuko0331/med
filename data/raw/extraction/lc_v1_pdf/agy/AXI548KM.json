@@ -1,0 +1,240 @@
+{
+ "pmid": "unknown",
+ "pmcid": "",
+ "doi": "10.21065/19204159.7.4.182",
+ "year": 2015,
+ "journal": "Journal of Applied Pharmacy",
+ "relevance": {
+  "is_lc_formulation": false,
+  "dosage_state": "dispersion",
+  "reason": "Only colloidal nanoparticle dispersions (monoolein cubosomes and vesicles) studied with no bulk LC phase"
+ },
+ "system": "Monoolein (GMOrphic-801) and Poloxamer 407 (Lutrol F127) aqueous colloidal dispersions (vesicles and autoclaved cubic nanoparticles)",
+ "route": {
+  "intended": "intravenous",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "5,10,15,20-tetrakis(4-hydroxyphenyl)-21H,23H-porphine (porphyrin)",
+   "salt_form": null,
+   "loading_raw": "500 µl of 10 mg/ml methanol solution added to 10 ml dispersion",
+   "src": "Materials and Methods: Materials; Preparation of the donor monoolein dispersions"
+  }
+ ],
+ "comp_unit": "% of dispersion (drug solution added on top)",
+ "formulations": [
+  {
+   "label": "Monoolein vesicles",
+   "comp": {
+    "monoolein + Poloxamer 407": 5
+   },
+   "extra": {
+    "Poloxamer 407": "12% related to total amphiphile amount",
+    "water": "aqueous dispersion medium (balance)",
+    "methanol": "500 µl (10 mg/ml porphyrin stock) per 10 ml dispersion"
+   },
+   "drug_loaded": true,
+   "note": "Homogenized at 350 bar for 15 min at 40°C, non-autoclaved; mean size about 100 nm",
+   "src": "Materials and Methods: Preparation of the donor monoolein dispersions; Results: Particle size analysis; Table 1"
+  },
+  {
+   "label": "Monoolein cubic particles",
+   "comp": {
+    "monoolein + Poloxamer 407": 5
+   },
+   "extra": {
+    "Poloxamer 407": "12% related to total amphiphile amount",
+    "water": "aqueous dispersion medium (balance)",
+    "methanol": "500 µl (10 mg/ml porphyrin stock) per 10 ml dispersion"
+   },
+   "drug_loaded": true,
+   "note": "Homogenized at 350 bar (15 min, 40°C) then autoclaved at 121°C (15 min + 5 min equilibration); mean size about 320 nm",
+   "src": "Materials and Methods: Preparation of the donor monoolein dispersions; Results: Particle size analysis; Table 1"
+  }
+ ],
+ "phase": [
+  {
+   "label": "Monoolein vesicles",
+   "state": "5% amphiphile aqueous dispersion after homogenization (non-autoclaved)",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "vesicular (no SAXS reflections)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Small angle diffraction measurements of monoolein dispersions; Fig 2"
+  },
+  {
+   "label": "Monoolein cubic particles",
+   "state": "5% amphiphile aqueous dispersion after homogenization and autoclaving (121°C, 15 min)",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results: Small angle diffraction measurements of monoolein dispersions; Fig 2"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "Centrifugation_1_25",
+   "labels": [
+    "Monoolein vesicles",
+    "Monoolein cubic particles"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "donor dispersion mixed with 600 µl acceptor MLV at 1:25 lipid molar ratio",
+   "medium": "600 µl acceptor MLV (EPC/cholesterol) in HBS (20 mM Hepes, 150 mM NaCl)",
+   "medium_ph": 7.4,
+   "volume_ml": 1,
+   "temp_c": 37,
+   "agitation": "shaking water bath",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": "Fig 3",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "Monoolein vesicles",
+     "model": "exponential transfer fit: Aacc = Afinal - A*exp(-k*t)",
+     "params": "K = 0.26 ± 0.043 hr-1, Final % transferred = 44.2 ± 1 %, Equilibrium time = 26 h, R2 = 0.983",
+     "src": "Table 1"
+    },
+    {
+     "label": "Monoolein cubic particles",
+     "model": "exponential transfer fit: Aacc = Afinal - A*exp(-k*t)",
+     "params": "K = 0.14 ± 0.017 hr-1, Final % transferred = 32.5 ± 1.8 %, Equilibrium time = 36 h, R2 = 0.987",
+     "src": "Table 1"
+    }
+   ]
+  },
+  {
+   "test": "Centrifugation_1_100",
+   "labels": [
+    "Monoolein vesicles",
+    "Monoolein cubic particles"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "donor dispersion mixed with 600 µl acceptor MLV at 1:100 lipid molar ratio",
+   "medium": "600 µl acceptor MLV (EPC/cholesterol) in HBS (20 mM Hepes, 150 mM NaCl)",
+   "medium_ph": 7.4,
+   "volume_ml": 1,
+   "temp_c": 37,
+   "agitation": "shaking water bath",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": "Fig 4",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "Monoolein vesicles",
+     "model": "exponential transfer fit: Aacc = Afinal - A*exp(-k*t)",
+     "params": "K = 0.25 ± 0.038 hr-1, Final % transferred = 68.5 ± 1.9 %, Equilibrium time = 27 h, R2 = 0.985",
+     "src": "Table 1"
+    },
+    {
+     "label": "Monoolein cubic particles",
+     "model": "exponential transfer fit: Aacc = Afinal - A*exp(-k*t)",
+     "params": "K = 0.16 ± 0.018 hr-1, Final % transferred = 58.5 ± 1.4 %, Equilibrium time = 40 h, R2 = 0.988",
+     "src": "Table 1"
+    }
+   ]
+  },
+  {
+   "test": "Flow_cytometric_1_25",
+   "labels": [
+    "Monoolein vesicles",
+    "Monoolein cubic particles"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "donor dispersion mixed with 600 µl acceptor MLV at 1:25 lipid molar ratio",
+   "medium": "600 µl acceptor MLV (EPC/cholesterol) in HBS (20 mM Hepes, 150 mM NaCl)",
+   "medium_ph": 7.4,
+   "volume_ml": null,
+   "temp_c": 37,
+   "agitation": "water bath shaker",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": "Fig 5",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "Monoolein vesicles",
+     "model": "exponential transfer fit: Aacc = Afinal - A*exp(-k*t)",
+     "params": "K = 0.22 ± 0.031 hr-1, Final % transferred = 45.2 ± 1.7 %, Equilibrium time = 25.5 h, R2 = 0.991",
+     "src": "Table 1"
+    },
+    {
+     "label": "Monoolein cubic particles",
+     "model": "exponential transfer fit: Aacc = Afinal - A*exp(-k*t)",
+     "params": "K = 0.12 ± 0.011 hr-1, Final % transferred = 31.5 ± 1.9 %, Equilibrium time = 36 h, R2 = 0.987",
+     "src": "Table 1"
+    }
+   ]
+  },
+  {
+   "test": "Flow_cytometric_1_100",
+   "labels": [
+    "Monoolein vesicles",
+    "Monoolein cubic particles"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "donor dispersion mixed with 600 µl acceptor MLV at 1:100 lipid molar ratio",
+   "medium": "600 µl acceptor MLV (EPC/cholesterol) in HBS (20 mM Hepes, 150 mM NaCl)",
+   "medium_ph": 7.4,
+   "volume_ml": null,
+   "temp_c": 37,
+   "agitation": "water bath shaker",
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": "Fig 6",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "Monoolein vesicles",
+     "model": "exponential transfer fit: Aacc = Afinal - A*exp(-k*t)",
+     "params": "K = 0.21 ± 0.025 hr-1, Final % transferred = 67.5 ± 1.8 %, Equilibrium time = 26 h, R2 = 0.993",
+     "src": "Table 1"
+    },
+    {
+     "label": "Monoolein cubic particles",
+     "model": "exponential transfer fit: Aacc = Afinal - A*exp(-k*t)",
+     "params": "K = 0.13 ± 0.021 hr-1, Final % transferred = 57.5 ± 1.7 %, Equilibrium time = 40 h, R2 = 0.985",
+     "src": "Table 1"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3: porphyrin transfer curves of 2 formulations (vesicles, cubic particles) at 1:25 molar ratio via centrifugation (time span not stated in text)",
+  "Fig 4: porphyrin transfer curves of 2 formulations (vesicles, cubic particles) at 1:100 molar ratio via centrifugation (time span not stated in text)",
+  "Fig 5: porphyrin transfer curves of 2 formulations (vesicles, cubic particles) at 1:25 molar ratio via flow cytometry (time span not stated in text)",
+  "Fig 6: porphyrin transfer curves of 2 formulations (vesicles, cubic particles) at 1:100 molar ratio via flow cytometry (time span not stated in text)"
+ ],
+ "flags": [
+  "Only colloidal nanoparticle dispersions studied (vesicles ~100 nm, autoclaved cubosomes ~320 nm at 5% amphiphile); no bulk LC phase.",
+  "Both donor formulations share identical chemical composition and differ only by autoclaving (121°C, 15 min), converting vesicles into P-type cubic particles.",
+  "Composition reported as 5% amphiphile (monoolein + poloxamer 407) in water with 12% poloxamer of total amphiphile; w/w vs w/v unspecified.",
+  "Release studied as drug transfer to lipophilic acceptor MLV (EPC/cholesterol, ~10 µm) in HBS pH 7.4 at 1:25 and 1:100 lipid molar ratios.",
+  "Table 1 reports fitted exponential plateau (Final % transferred) and calculated 99%-equilibrium time rather than raw time-series points; recorded in kinetics.",
+  "SAXS temperature and drug-loading state not specified; reported P-type cubic phase mapped to Im3m; no spacing values reported.",
+  "Plus-minus symbols in Table 1 were missing in pdftotext conversion and restored as ± from column spacing and n=3 captions."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

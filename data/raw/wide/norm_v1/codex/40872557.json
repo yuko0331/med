@@ -1,0 +1,583 @@
+{
+ "study_id": "40872557",
+ "formulations": [
+  {
+   "label": "F",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Procetyl® AWS",
+     "canonical": "other:PPG-5-CETETH-20",
+     "class": "surfactant",
+     "wt_pct": 40.0,
+     "how": "reported"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 30.0,
+     "how": "reported"
+    },
+    {
+     "raw": "low-molecular-weight chitosan",
+     "canonical": "chitosan",
+     "class": "polymer",
+     "wt_pct": 0.15,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water in chitosan dispersion",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 29.85,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 S1 给出的质量比为 Procetyl® AWS、油酸、壳聚糖分散液 40:30:30。取分散液密度为 1.00 g/mL，则每 100 g 前体的 30 g 分散液含壳聚糖 0.15 g，余量为水。[作者在审稿回复中列出的表 S1](https://www.mdpi.com/1424-8247/18/8/1166/review_report)"
+  },
+  {
+   "label": "F30",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Procetyl® AWS",
+     "canonical": "other:PPG-5-CETETH-20",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "low-molecular-weight chitosan",
+     "canonical": "chitosan",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water in chitosan dispersion and artificial saliva",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "NaCl",
+     "canonical": "other:sodium chloride",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "KH2PO4",
+     "canonical": "other:potassium dihydrogen phosphate",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Na2HPO4",
+     "canonical": "other:disodium hydrogen phosphate",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "每 10 mL F 加入 3 mL 人工唾液。F 的组成已知，但其密度未报告，无法确定这 10 mL 前体的质量。"
+  },
+  {
+   "label": "F100",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Procetyl® AWS",
+     "canonical": "other:PPG-5-CETETH-20",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "low-molecular-weight chitosan",
+     "canonical": "chitosan",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water in chitosan dispersion and artificial saliva",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "NaCl",
+     "canonical": "other:sodium chloride",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "KH2PO4",
+     "canonical": "other:potassium dihydrogen phosphate",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Na2HPO4",
+     "canonical": "other:disodium hydrogen phosphate",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "F 与人工唾液等体积混合。缺少 F 的密度，无法确定两者在凝胶中的质量占比。"
+  },
+  {
+   "label": "FL",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Procetyl® AWS",
+     "canonical": "other:PPG-5-CETETH-20",
+     "class": "surfactant",
+     "wt_pct": 38.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 28.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "low-molecular-weight chitosan",
+     "canonical": "chitosan",
+     "class": "polymer",
+     "wt_pct": 0.14,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water in chitosan dispersion",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 28.36,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "lidocaine hydrochloride",
+     "wt_pct": 5.0,
+     "raw": "5% (w/w) LH",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "图 5 标明释放试验使用含 5% 盐酸利多卡因的 FL。按成品载药量计算，每 100 g FL 含 95 g 载体。载体沿用表 S1 的 40:30:30 质量比，壳聚糖分散液密度取 1.00 g/mL。"
+  },
+  {
+   "label": "FL30",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Procetyl® AWS",
+     "canonical": "other:PPG-5-CETETH-20",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "low-molecular-weight chitosan",
+     "canonical": "chitosan",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water in chitosan dispersion and artificial saliva",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "NaCl",
+     "canonical": "other:sodium chloride",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "KH2PO4",
+     "canonical": "other:potassium dihydrogen phosphate",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Na2HPO4",
+     "canonical": "other:disodium hydrogen phosphate",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "lidocaine hydrochloride",
+     "wt_pct": null,
+     "raw": "5% (w/w) in undiluted FL",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "每 10 mL FL 加入 3 mL 人工唾液。若 FL 在凝胶中的质量分数为 f，则凝胶含盐酸利多卡因 5.00 × f wt%。缺少 FL 的密度。"
+  },
+  {
+   "label": "FL100",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Procetyl® AWS",
+     "canonical": "other:PPG-5-CETETH-20",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "low-molecular-weight chitosan",
+     "canonical": "chitosan",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water in chitosan dispersion and artificial saliva",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "NaCl",
+     "canonical": "other:sodium chloride",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "KH2PO4",
+     "canonical": "other:potassium dihydrogen phosphate",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Na2HPO4",
+     "canonical": "other:disodium hydrogen phosphate",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "lidocaine hydrochloride",
+     "wt_pct": null,
+     "raw": "5% (w/w) in undiluted FL",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "FL 与人工唾液等体积混合。缺少 FL 的密度，无法将前体的 5.00 wt% 载药量换算为凝胶载药量。"
+  },
+  {
+   "label": "FLE",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Procetyl® AWS",
+     "canonical": "other:PPG-5-CETETH-20",
+     "class": "surfactant",
+     "wt_pct": 38.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 28.5,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "low-molecular-weight chitosan",
+     "canonical": "chitosan",
+     "class": "polymer",
+     "wt_pct": 0.14,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water in chitosan dispersion",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 28.36,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "lidocaine hydrochloride",
+     "wt_pct": 5.0,
+     "raw": "5% (w/w) LH",
+     "how": "reported"
+    },
+    {
+     "name": "epinephrine",
+     "wt_pct": 0.0,
+     "raw": "0.001% (w/w) epinephrine",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按图 1 的成品载药量，每 100 g FLE 含盐酸利多卡因 5 g、肾上腺素 0.001 g、载体 94.999 g。载体按 40:30:30 分配，壳聚糖分散液密度取 1.00 g/mL。肾上腺素实为 0.001 wt%（10 µg/g），保留两位小数后显示为 0.00。"
+  },
+  {
+   "label": "FLE30",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Procetyl® AWS",
+     "canonical": "other:PPG-5-CETETH-20",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "low-molecular-weight chitosan",
+     "canonical": "chitosan",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water in chitosan dispersion and artificial saliva",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "NaCl",
+     "canonical": "other:sodium chloride",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "KH2PO4",
+     "canonical": "other:potassium dihydrogen phosphate",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Na2HPO4",
+     "canonical": "other:disodium hydrogen phosphate",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "lidocaine hydrochloride",
+     "wt_pct": null,
+     "raw": "5% (w/w) in undiluted FLE",
+     "how": null
+    },
+    {
+     "name": "epinephrine",
+     "wt_pct": null,
+     "raw": "0.001% (w/w) in undiluted FLE",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "每 10 mL FLE 加入 3 mL 人工唾液。若 FLE 在凝胶中的质量分数为 f，两种药物分别占 5.00 × f wt% 和 0.001 × f wt%。缺少 FLE 的密度。"
+  },
+  {
+   "label": "FLE100",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "Procetyl® AWS",
+     "canonical": "other:PPG-5-CETETH-20",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "oleic acid",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "low-molecular-weight chitosan",
+     "canonical": "chitosan",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water in chitosan dispersion and artificial saliva",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "NaCl",
+     "canonical": "other:sodium chloride",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "KH2PO4",
+     "canonical": "other:potassium dihydrogen phosphate",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Na2HPO4",
+     "canonical": "other:disodium hydrogen phosphate",
+     "class": "salt",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "lidocaine hydrochloride",
+     "wt_pct": null,
+     "raw": "5% (w/w) in undiluted FLE",
+     "how": null
+    },
+    {
+     "name": "epinephrine",
+     "wt_pct": null,
+     "raw": "0.001% (w/w) in undiluted FLE",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "FLE 与人工唾液等体积混合。缺少 FLE 的密度，无法确定凝胶中两种药物的质量百分比。"
+  },
+  {
+   "label": "FC",
+   "state": "other",
+   "complete": false,
+   "components": [
+    {
+     "raw": "macrogol",
+     "canonical": "other:macrogol",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "lidocaine",
+     "wt_pct": 5.0,
+     "raw": "lidocaine 50 mg/g dermatological ointment",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "FC 为 EMS 橙味软膏，50 mg/g 相当于 5.00 wt%。辅料合计 95.00 wt%。正文指明基质含 macrogol，但未列出其分子量、用量、橙味成分或完整辅料处方。第 4.1 节产品名称使用 lidocaine，第 2.3 节统称盐酸利多卡因，因此保留产品标示名称及强度。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Lidocaine release, FL arm",
+   "label": "FL",
+   "dose_mg": null,
+   "sample_amount": "undiluted FL, infinite dose",
+   "area_cm2": 1.77,
+   "how": "每池剂量为 50 mg/g 乘以供体池中 FL 的质量（g）。第 4.6 节仅说明采用无限剂量条件，未给出该质量。",
+   "evidence": "Formulations were transferred to the dosing ring in the donor compartment of the Franz diffusion cell under infinite dose conditions."
+  },
+  {
+   "test": "Lidocaine release, commercial comparator arm",
+   "label": "FC",
+   "dose_mg": null,
+   "sample_amount": "lidocaine 50 mg/g ointment, infinite dose",
+   "area_cm2": 1.77,
+   "how": "每池剂量为 50 mg/g 乘以供体池中 FC 的质量（g）。第 4.6 节未给出软膏用量。",
+   "evidence": "Formulations were transferred to the dosing ring in the donor compartment of the Franz diffusion cell under infinite dose conditions."
+  }
+ ],
+ "flags": [
+  "第 2.1 节及表 S1 将唾液添加量标为 w/w，第 4.2 节则明确规定唾液与前体的体积比为 3:10 或 1:1。按任务指定的第 4.2 节体积口径，六个凝胶均缺相应前体密度。若采用表 S1 的质量口径，两个系列的唾液质量占比分别为 23.08% 和 50.00%。[正文](https://www.mdpi.com/1424-8247/18/8/1166) [作者列出的表 S1](https://www.mdpi.com/1424-8247/18/8/1166/review_report)",
+  "六个凝胶可按同一公式补算。取人工唾液密度为 1.00 g/mL，第 4.2 节的配方折合 NaCl 0.800 wt%、KH2PO4 0.019 wt%、Na2HPO4 0.228 wt%、水 98.953 wt%。令 r 为唾液与前体的体积比（0.30 或 1.00），则前体质量分数 f = ρ前体/(ρ前体 + r × ρ唾液)。每种组分在凝胶中的 wt% = f × 前体中该组分的 wt% + (1 − f) × 唾液中该组分的 wt%。",
+  "图 5 的释放试验仅给出无限剂量条件。第 4.7 节的 FL 0.5 g 和 FC 0.7 g 属于图 6 的黏膜渗透试验。第 4.6 节的 7 mL 是接收液体积。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

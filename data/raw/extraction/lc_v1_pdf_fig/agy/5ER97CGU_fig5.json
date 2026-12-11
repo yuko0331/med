@@ -1,0 +1,250 @@
+{
+ "task_id": "5ER97CGU_fig5",
+ "image_size": [
+  1551,
+  751
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    510,
+    187,
+    926,
+    631
+   ],
+   "x_axis": {
+    "title": "Time (Days)",
+    "unit": "d",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 510
+     },
+     {
+      "value": 3,
+      "px": 593
+     },
+     {
+      "value": 6,
+      "px": 676
+     },
+     {
+      "value": 9,
+      "px": 760
+     },
+     {
+      "value": 12,
+      "px": 843
+     },
+     {
+      "value": 15,
+      "px": 926
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative drug release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 631
+     },
+     {
+      "value": 25,
+      "px": 520
+     },
+     {
+      "value": 50,
+      "px": 409
+     },
+     {
+      "value": 75,
+      "px": 298
+     },
+     {
+      "value": 100,
+      "px": 187
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "#101",
+     "label": "Depot #101",
+     "style": "filled green circles, solid green line",
+     "points": [
+      {
+       "x": 0,
+       "y": 3.9,
+       "y_err": null,
+       "px": [
+        510,
+        614
+       ]
+      },
+      {
+       "x": 1,
+       "y": 23.3,
+       "y_err": null,
+       "px": [
+        538,
+        528
+       ]
+      },
+      {
+       "x": 3,
+       "y": 31.7,
+       "y_err": null,
+       "px": [
+        593,
+        491
+       ]
+      },
+      {
+       "x": 7,
+       "y": 43.7,
+       "y_err": null,
+       "px": [
+        704,
+        437
+       ]
+      },
+      {
+       "x": 9,
+       "y": 73.0,
+       "y_err": 3.6,
+       "px": [
+        760,
+        307
+       ]
+      },
+      {
+       "x": 14,
+       "y": 95.8,
+       "y_err": 20.9,
+       "px": [
+        898,
+        205
+       ]
+      }
+     ],
+     "note": "The fifth point is plotted at x = 9 days (directly above tick 9 at px = 760), although the text specifies day 10. Error bars at x = 0, 1, 3, and 7 days do not extend visibly beyond the markers. At x = 14 days, the upper error bar is clipped at the 100% y-axis ceiling (y_px = 187), so y_err = 20.9 is measured from the unclipped lower error bar cap at y_px = 299 (74.9%)."
+    },
+    {
+     "legend": "#102",
+     "label": "Depot #102",
+     "style": "filled red upward triangles, solid red line",
+     "points": [
+      {
+       "x": 0,
+       "y": 23.7,
+       "y_err": null,
+       "px": [
+        510,
+        526
+       ]
+      },
+      {
+       "x": 1,
+       "y": 61.1,
+       "y_err": 4.1,
+       "px": [
+        538,
+        360
+       ]
+      },
+      {
+       "x": 3,
+       "y": 84.7,
+       "y_err": null,
+       "px": [
+        593,
+        255
+       ]
+      },
+      {
+       "x": 7,
+       "y": 91.4,
+       "y_err": 3.9,
+       "px": [
+        704,
+        225
+       ]
+      }
+     ],
+     "note": "At x = 0 days, the base of the red triangle slightly overlaps the #103 black diamond along the y-axis; no distinct error bar caps extend visibly beyond the markers at x = 0 or x = 3 days."
+    },
+    {
+     "legend": "#103",
+     "label": "Depot #103",
+     "style": "filled black diamonds, solid black line",
+     "points": [
+      {
+       "x": 0,
+       "y": 21.3,
+       "y_err": 4.4,
+       "px": [
+        510,
+        537
+       ]
+      },
+      {
+       "x": 1,
+       "y": 87.0,
+       "y_err": 7.9,
+       "px": [
+        538,
+        245
+       ]
+      },
+      {
+       "x": 3,
+       "y": 91.4,
+       "y_err": 1.8,
+       "px": [
+        593,
+        225
+       ]
+      }
+     ],
+     "note": "At x = 0 days, the upper error bar is obscured by the #102 marker and connecting lines along the y-axis, so y_err = 4.4 is read from the visible lower error bar cap at y_px = 556.5."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Clear release panel with a vertical yellow dashed line at x = 3 days labelled 'Critical window 72-h'."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "B",
+   "why": "SAXS scattering profiles (Counts(x 10000) vs scattering vector q (nm^-1) with inset showing 1:sqrt(3):sqrt(4) peak relationship)"
+  }
+ ],
+ "flags": [
+  "Panel A plots the fifth data point of #101 at day 9, whereas the text extraction lists sampling at days 0, 1, 3, 7, 10, and 14."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "5ER97CGU_fig5.png",
+  "size": [
+   1551,
+   751
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

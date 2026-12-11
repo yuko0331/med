@@ -1,0 +1,439 @@
+{
+ "pmid": null,
+ "pmcid": null,
+ "doi": "10.1016/j.jddst.2024.105640",
+ "year": 2024,
+ "journal": "Journal of Drug Delivery Science and Technology",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable lipid suspensions form bulk liquid-crystalline gel depots on contact with aqueous medium."
+ },
+ "system": "Phosphatidylcholine (PC) and N-methyl-2-pyrrolidone (NMP) with sorbitan monooleate (SMO), glycerol monooleate (GMO), glycerol di-oleate (GDO), or glycerol trioleate (GTO)",
+ "route": {
+  "intended": "subcutaneous",
+  "in_vivo": "subcutaneous in rats"
+ },
+ "drugs": [
+  {
+   "name": "aripiprazole",
+   "salt_form": null,
+   "loading_raw": "20%",
+   "src": "Section 2.2 text"
+  }
+ ],
+ "comp_unit": "% as reported for the drug-loaded formulation; percentage basis unspecified",
+ "formulations": [
+  {
+   "label": "LLC-SMO",
+   "comp": {
+    "PC": 33.3,
+    "SMO": 33.3,
+    "NMP": 13.3
+   },
+   "extra": {
+    "aripiprazole": "20%"
+   },
+   "drug_loaded": true,
+   "note": "Selected for pharmacokinetic and accelerated stability studies.",
+   "src": "Sections 2.2, 2.10 and 3.1 text"
+  },
+  {
+   "label": "LLC-GMO",
+   "comp": {
+    "PC": 33.3,
+    "GMO": 33.3,
+    "NMP": 13.3
+   },
+   "extra": {
+    "aripiprazole": "20%"
+   },
+   "drug_loaded": true,
+   "note": "Slow initial release. Drug release remained incomplete during the 30-day study.",
+   "src": "Sections 2.2 and 3.1 text"
+  },
+  {
+   "label": "LLC-GDO",
+   "comp": {
+    "PC": 33.3,
+    "GDO": 33.3,
+    "NMP": 13.3
+   },
+   "extra": {
+    "aripiprazole": "20%"
+   },
+   "drug_loaded": true,
+   "note": "Burst release within 24 h. Selected for pharmacokinetic studies.",
+   "src": "Sections 2.2, 2.10 and 3.1 text"
+  },
+  {
+   "label": "LLC-GTO",
+   "comp": {
+    "PC": 33.3,
+    "GTO": 33.3,
+    "NMP": 13.3
+   },
+   "extra": {
+    "aripiprazole": "20%"
+   },
+   "drug_loaded": true,
+   "note": "Burst release within 24 h. Drug release was complete in less than a month.",
+   "src": "Sections 2.2 and 3.1 text"
+  },
+  {
+   "label": "LLC-GDO without drug",
+   "comp": {},
+   "extra": {
+    "carrier": "PC, GDO and NMP"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free microscopy sample. Component percentages on a drug-free basis were not reported.",
+   "src": "Section 2.2 text and Fig 4 caption"
+  },
+  {
+   "label": "LLC-SMO without drug",
+   "comp": {},
+   "extra": {
+    "carrier": "PC, SMO and NMP"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free microscopy sample. Component percentages on a drug-free basis were not reported.",
+   "src": "Section 2.2 text and Fig 4 caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LLC-GDO",
+   "state": "After 15 min in deionized water",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM, 10×",
+   "src": "Sections 2.3 and 3.1 text and Fig 4 caption"
+  },
+  {
+   "label": "LLC-GDO without drug",
+   "state": "After 15 min in deionized water",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM, 10×",
+   "src": "Sections 2.3 and 3.1 text and Fig 4 caption"
+  },
+  {
+   "label": "LLC-SMO",
+   "state": "After 15 min in deionized water",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM, 10×",
+   "src": "Sections 2.3 and 3.1 text and Fig 4 caption"
+  },
+  {
+   "label": "LLC-SMO without drug",
+   "state": "After 15 min in deionized water",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM, 10×",
+   "src": "Sections 2.3 and 3.1 text and Fig 4 caption"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "LLC-SMO",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 1.806,
+   "sd": 0.118,
+   "unit": "Pa. s",
+   "cond": "Brookfield viscometer. Pseudoplastic behavior over 10–100 Pa. Stress corresponding to the quoted viscosity unspecified.",
+   "src": "Sections 2.4 and 3.1 text and Fig 5B caption"
+  },
+  {
+   "label": "LLC-GDO",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 1.018,
+   "sd": 0.104,
+   "unit": "Pa. s",
+   "cond": "Brookfield viscometer. Pseudoplastic behavior over 10–100 Pa. Stress corresponding to the quoted viscosity unspecified.",
+   "src": "Sections 2.4 and 3.1 text and Fig 5A caption"
+  },
+  {
+   "label": "LLC-SMO",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "easily passed",
+   "sd": null,
+   "unit": null,
+   "cond": "23 G needle",
+   "src": "Sections 2.4 and 3.1 text"
+  },
+  {
+   "label": "LLC-GDO",
+   "sample": "precursor",
+   "test": "syringeable",
+   "value": "easily passed",
+   "sd": null,
+   "unit": null,
+   "cond": "23 G needle",
+   "src": "Sections 2.4 and 3.1 text"
+  },
+  {
+   "label": "LLC-SMO",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "rapidly",
+   "sd": null,
+   "unit": null,
+   "cond": "On contact with PB, pH 7.4, at room temperature",
+   "src": "Section 3.1 text"
+  },
+  {
+   "label": "LLC-GDO",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "rapidly",
+   "sd": null,
+   "unit": null,
+   "cond": "On contact with PB, pH 7.4, at room temperature",
+   "src": "Section 3.1 text"
+  }
+ ],
+ "release": [
+  {
+   "test": "Aripiprazole release screening",
+   "labels": [
+    "LLC-SMO",
+    "LLC-GMO",
+    "LLC-GDO",
+    "LLC-GTO"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 12,
+   "sample": "Formulation containing 300 mg of aripiprazole",
+   "medium": "Phosphate buffer (PB) with 2% tween 80",
+   "medium_ph": 7.4,
+   "volume_ml": 90,
+   "temp_c": 37,
+   "agitation": "50 rpm",
+   "replacement": "1 mL withdrawn and replaced with 1 mL of fresh PB buffer",
+   "duration_raw": "30 days",
+   "sampling_raw": "1, 3, 6, 12, 24, and 32 h, and 2, 3, 7, 10, 14, 21, and 30 days",
+   "figure": "Fig 3",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "LLC-SMO",
+     "model": "Korsmeyer-Peppas and Weibull",
+     "params": null,
+     "src": "Section 3.1 text, joint statement for SMO and GDO"
+    },
+    {
+     "label": "LLC-GDO",
+     "model": "Korsmeyer-Peppas and Weibull",
+     "params": null,
+     "src": "Section 3.1 text, joint statement for SMO and GDO"
+    }
+   ],
+   "src": "Sections 2.7 and 3.1 text and Fig 3 caption"
+  },
+  {
+   "test": "Aripiprazole release after 0, 3 and 6 months of accelerated storage",
+   "labels": [
+    "LLC-SMO"
+   ],
+   "apparatus": "dialysis_bag",
+   "mwco_kda": 12,
+   "sample": "LLC-SMO prepared by paired syringe after separate storage of carrier and aripiprazole",
+   "medium": "Phosphate buffer (PB) with 2% tween 80",
+   "medium_ph": 7.4,
+   "volume_ml": 90,
+   "temp_c": 37,
+   "agitation": "50 rpm",
+   "replacement": "1 mL withdrawn and replaced with 1 mL of fresh PB buffer",
+   "duration_raw": null,
+   "sampling_raw": null,
+   "figure": "Fig 8",
+   "points": [],
+   "kinetics": [],
+   "src": "Sections 2.7, 2.12 and 3.1 text and Fig 8 caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "LLC-SMO",
+   "is_control": false,
+   "species": "male Wister rats (200–400 g)",
+   "route": "subcutaneous",
+   "dose_raw": "300 mg/kg",
+   "sampling_raw": "1, 4, 12, 24, 48 h, and 3, 4, 5, 6, 7, 8, 9, 11, 13, 15, 20, 27, and 34 days",
+   "metrics": [
+    {
+     "name": "AUC 0-35",
+     "value": 527710.1,
+     "sd": 12989.4,
+     "unit": "ng/ml*h"
+    },
+    {
+     "name": "Cmax",
+     "value": 873.86,
+     "sd": 17.76,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 120,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 739.2,
+     "sd": 24.83,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 458.75,
+     "sd": 20.45,
+     "unit": "h"
+    }
+   ],
+   "note": "Group IV, six rats. Normal spleen tissue.",
+   "src": "Table 1 and Sections 2.10 and 3.3 text"
+  },
+  {
+   "label": "LLC-GDO",
+   "is_control": false,
+   "species": "male Wister rats (200–400 g)",
+   "route": "subcutaneous, back",
+   "dose_raw": "300 mg/kg",
+   "sampling_raw": "1, 4, 12, 24, 48 h, and 3, 4, 5, 6, 7, 8, 9, 11, 13, 15, 20, 27, and 34 days",
+   "metrics": [
+    {
+     "name": "AUC 0-35",
+     "value": 384195.5,
+     "sd": 11214.4,
+     "unit": "ng/ml*h"
+    },
+    {
+     "name": "Cmax",
+     "value": 869.166,
+     "sd": 22.04,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 144,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 1190.57,
+     "sd": 505.3,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 841.11,
+     "sd": 409.7,
+     "unit": "h"
+    }
+   ],
+   "note": "Group III, six rats. Normal spleen tissue.",
+   "src": "Table 1 and Sections 2.10 and 3.3 text"
+  },
+  {
+   "label": "Aripiprazole solution in NMP",
+   "is_control": true,
+   "species": "male Wister rats (200–400 g)",
+   "route": "subcutaneous",
+   "dose_raw": "300 mg/kg",
+   "sampling_raw": "1, 4, 12, 24, 48 h, and 3, 4, 5, 6, 7, 8, 9, 11, 13, 15, 20, 27, and 34 days",
+   "metrics": [
+    {
+     "name": "AUC 0-35",
+     "value": 242478,
+     "sd": 12244.07,
+     "unit": "ng/ml*h"
+    },
+    {
+     "name": "Cmax",
+     "value": 910.63,
+     "sd": 33.6,
+     "unit": "ng/mL"
+    },
+    {
+     "name": "Tmax",
+     "value": 144,
+     "sd": null,
+     "unit": "h"
+    },
+    {
+     "name": "MRT",
+     "value": 887.66,
+     "sd": 167.3,
+     "unit": "h"
+    },
+    {
+     "name": "t1/2",
+     "value": 861.15,
+     "sd": 166.5,
+     "unit": "h"
+    }
+   ],
+   "note": "Group II, six rats. Splenic degeneration, necrosis, congestion and hemorrhage.",
+   "src": "Table 1 and Sections 2.10 and 3.3 text"
+  },
+  {
+   "label": "Control group (Group I)",
+   "is_control": true,
+   "species": "male Wister rats (200–400 g)",
+   "route": null,
+   "dose_raw": null,
+   "sampling_raw": null,
+   "metrics": [],
+   "note": "Six rats. No signs of tissue damage on histopathology.",
+   "src": "Sections 2.10 and 3.3 text and Fig 11 caption"
+  }
+ ],
+ "digitize": [
+  "Fig 3. Four aripiprazole release curves for LLC-SMO, LLC-GMO, LLC-GDO and LLC-GTO over the 30-day study (Sections 2.7 and 3.1).",
+  "Fig 8. Three LLC-SMO release curves after 0, 3 and 6 months of storage. Release-axis duration unspecified (Section 3.1 and caption).",
+  "Fig 10. Three serum concentration curves after subcutaneous LLC-SMO, LLC-GDO or aripiprazole solution in NMP. Scheduled sampling spans 1 h through 34 days (Section 2.10)."
+ ],
+ "flags": [
+  "Section 2.2 reports composition in prose. The loaded percentages are reproduced without normalization.",
+  "Section 3.1 calls the POM textures hexagonal. H2 is inferred from context. Inverse topology was not independently verified by SAXS.",
+  "Section 3.1 reports first-day NMP solvent release of 16.6 ± 0.53% for LLC-SMO and 36.18 ± 1.15% for LLC-GDO.",
+  "Section 3.1 reports gel-formation water contents of 21.5 ± 3.13% w/w for SMO and 32.4 ± 2.84% for GDO.",
+  "Section 3.1 reports one-month matrix degradation of 31% for LLC-SMO and 53% for LLC-GDO.",
+  "Section 2.7 specifies fresh PB for replacement. Tween 80 content of the replacement buffer is unspecified.",
+  "Fig 8 assay settings are inferred from Section 2.7. Section 2.12 identifies 0, 3 and 6 months as storage intervals.",
+  "Section 2.12 reports accelerated storage at 75 ± 5% humidity and 40 ± 2 °C.",
+  "Section 3.1 describes the stability-release profiles as statistically indistinguishable while reporting p-value <0.05.",
+  "Section 3.1 names both kinetic models jointly for SMO and GDO. Individual model rankings, coefficients and fit statistics are unavailable.",
+  "Table 1 labels AUC 0-35. Section 2.10 lists final sampling at 34 days, while Section 2.11 reports sacrifice after 30 days.",
+  "Section 3.2 identifies the HPLC quantification limit of 94 ng/mL as a limitation for half-life estimation.",
+  "Fig 9 reproduces external intramuscular comparator data from reference 30.",
+  "Section 3.3 describes renal inflammation, vascular changes and mild hepatic congestion in treated groups despite the broader safety conclusion."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

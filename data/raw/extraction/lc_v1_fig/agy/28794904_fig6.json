@@ -1,0 +1,719 @@
+{
+ "task_id": "28794904_fig6",
+ "image_size": [
+  679,
+  305
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    35,
+    6,
+    304,
+    265
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 35
+     },
+     {
+      "value": 2,
+      "px": 80
+     },
+     {
+      "value": 4,
+      "px": 125
+     },
+     {
+      "value": 6,
+      "px": 170
+     },
+     {
+      "value": 8,
+      "px": 214
+     },
+     {
+      "value": 10,
+      "px": 259
+     },
+     {
+      "value": 12,
+      "px": 304
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative % TDF Release",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 265
+     },
+     {
+      "value": 20,
+      "px": 222
+     },
+     {
+      "value": 40,
+      "px": 178
+     },
+     {
+      "value": 60,
+      "px": 135
+     },
+     {
+      "value": 80,
+      "px": 92
+     },
+     {
+      "value": 100,
+      "px": 49
+     },
+     {
+      "value": 120,
+      "px": 6
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "TDF loaded LCP",
+     "label": "B5",
+     "style": "filled blue triangles with dark outline, light olive/beige solid line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        35,
+        265
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 9.8,
+       "y_err": null,
+       "px": [
+        40,
+        244
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 17.4,
+       "y_err": null,
+       "px": [
+        46,
+        227
+       ]
+      },
+      {
+       "x": 0.75,
+       "y": 25.9,
+       "y_err": null,
+       "px": [
+        52,
+        209
+       ]
+      },
+      {
+       "x": 1,
+       "y": 36.6,
+       "y_err": 2.0,
+       "px": [
+        57,
+        186
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 47.8,
+       "y_err": 2.5,
+       "px": [
+        68,
+        162
+       ]
+      },
+      {
+       "x": 2,
+       "y": 56.7,
+       "y_err": 2.9,
+       "px": [
+        80,
+        142
+       ]
+      },
+      {
+       "x": 3,
+       "y": 69.3,
+       "y_err": 3.5,
+       "px": [
+        102,
+        115
+       ]
+      },
+      {
+       "x": 4,
+       "y": 76.1,
+       "y_err": 3.9,
+       "px": [
+        125,
+        101
+       ]
+      },
+      {
+       "x": 5,
+       "y": 81.2,
+       "y_err": 4.1,
+       "px": [
+        147,
+        89
+       ]
+      },
+      {
+       "x": 6,
+       "y": 89.9,
+       "y_err": 4.6,
+       "px": [
+        170,
+        71
+       ]
+      },
+      {
+       "x": 7,
+       "y": 98.1,
+       "y_err": 5.0,
+       "px": [
+        192,
+        53
+       ]
+      },
+      {
+       "x": 8,
+       "y": 98.7,
+       "y_err": 4.9,
+       "px": [
+        215,
+        52
+       ]
+      },
+      {
+       "x": 9,
+       "y": 99.4,
+       "y_err": 5.1,
+       "px": [
+        237,
+        50
+       ]
+      },
+      {
+       "x": 10,
+       "y": 99.0,
+       "y_err": 5.1,
+       "px": [
+        259,
+        51
+       ]
+      },
+      {
+       "x": 11,
+       "y": 98.5,
+       "y_err": 4.9,
+       "px": [
+        282,
+        52
+       ]
+      }
+     ],
+     "note": "At t = 0 h, the blue triangle is mostly hidden behind the red square of TDF solution (only its lower base protrudes). Error bars at t <= 0.75 h do not visibly extend past the triangle markers."
+    },
+    {
+     "legend": "TDF solution",
+     "label": "TDF solution",
+     "style": "filled red squares with dark outline, green/teal solid line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        35,
+        265
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 38.8,
+       "y_err": 1.9,
+       "px": [
+        40,
+        181
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 63.2,
+       "y_err": 3.1,
+       "px": [
+        46,
+        128
+       ]
+      },
+      {
+       "x": 0.75,
+       "y": 86.0,
+       "y_err": 4.3,
+       "px": [
+        52,
+        79
+       ]
+      },
+      {
+       "x": 1,
+       "y": 96.8,
+       "y_err": 4.8,
+       "px": [
+        57,
+        56
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 99.9,
+       "y_err": 5.1,
+       "px": [
+        68,
+        49
+       ]
+      },
+      {
+       "x": 2,
+       "y": 98.0,
+       "y_err": 4.9,
+       "px": [
+        80,
+        53
+       ]
+      },
+      {
+       "x": 3,
+       "y": 96.2,
+       "y_err": 4.9,
+       "px": [
+        102,
+        57
+       ]
+      }
+     ],
+     "note": "At t = 0 h, the marker overlaps the TDF loaded LCP marker and no error bar is visible. A tiny right-side horizontal error-bar cap from Excel is also visible at t = 3 h."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Sampling times are 0, 0.25, 0.5, 0.75, 1, 1.5, 2, 3 h (and hourly up to 11 h for TDF loaded LCP)."
+  },
+  {
+   "panel": "B",
+   "kind": "release",
+   "plot_bbox_px": [
+    358,
+    6,
+    673,
+    273
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 358
+     },
+     {
+      "value": 2,
+      "px": 411
+     },
+     {
+      "value": 4,
+      "px": 463
+     },
+     {
+      "value": 6,
+      "px": 515
+     },
+     {
+      "value": 8,
+      "px": 568
+     },
+     {
+      "value": 10,
+      "px": 621
+     },
+     {
+      "value": 12,
+      "px": 673
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative % TDF release",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 273
+     },
+     {
+      "value": 20,
+      "px": 229
+     },
+     {
+      "value": 40,
+      "px": 185
+     },
+     {
+      "value": 60,
+      "px": 140
+     },
+     {
+      "value": 80,
+      "px": 95
+     },
+     {
+      "value": 100,
+      "px": 51
+     },
+     {
+      "value": 120,
+      "px": 6
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "TDF solution",
+     "label": "TDF solution",
+     "style": "filled red squares with dark outline, dark green/teal solid line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        358,
+        273
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 0.2,
+       "y_err": 3.0,
+       "px": [
+        365,
+        273
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 0.6,
+       "y_err": null,
+       "px": [
+        372,
+        272
+       ]
+      },
+      {
+       "x": 0.75,
+       "y": 1.0,
+       "y_err": 2.9,
+       "px": [
+        378,
+        271
+       ]
+      },
+      {
+       "x": 1,
+       "y": 1.7,
+       "y_err": 3.0,
+       "px": [
+        383,
+        270
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 2.3,
+       "y_err": 3.2,
+       "px": [
+        398,
+        268
+       ]
+      },
+      {
+       "x": 2,
+       "y": 4.2,
+       "y_err": 3.1,
+       "px": [
+        411,
+        264
+       ]
+      },
+      {
+       "x": 3,
+       "y": 6.4,
+       "y_err": 3.1,
+       "px": [
+        436,
+        259
+       ]
+      },
+      {
+       "x": 4,
+       "y": 9.0,
+       "y_err": 3.3,
+       "px": [
+        463,
+        253
+       ]
+      },
+      {
+       "x": 5,
+       "y": 12.5,
+       "y_err": 3.0,
+       "px": [
+        489,
+        245
+       ]
+      },
+      {
+       "x": 6,
+       "y": 16.3,
+       "y_err": 3.1,
+       "px": [
+        515,
+        237
+       ]
+      },
+      {
+       "x": 7,
+       "y": 20.8,
+       "y_err": 3.3,
+       "px": [
+        542,
+        227
+       ]
+      },
+      {
+       "x": 8,
+       "y": 25.7,
+       "y_err": 3.1,
+       "px": [
+        569,
+        216
+       ]
+      },
+      {
+       "x": 9,
+       "y": 32.0,
+       "y_err": 3.4,
+       "px": [
+        594,
+        202
+       ]
+      },
+      {
+       "x": 10,
+       "y": 37.9,
+       "y_err": 3.1,
+       "px": [
+        621,
+        189
+       ]
+      }
+     ],
+     "note": "At t = 0 h, the red square is hidden behind the blue triangle of TDF loaded LCP; at t = 0.25 h it is partially occluded by the blue triangle (its upper error bar protrudes above the triangle); at t = 0.5 h its upper error bar is obscured by the blue triangle above it. Lower error bars for t <= 1.5 h are clipped at the x-axis."
+    },
+    {
+     "legend": "TDF loaded LCP",
+     "label": "B5",
+     "style": "filled blue triangles with dark outline, light green solid line",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        359,
+        273
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 1.0,
+       "y_err": null,
+       "px": [
+        366,
+        271
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 2.8,
+       "y_err": null,
+       "px": [
+        372,
+        267
+       ]
+      },
+      {
+       "x": 0.75,
+       "y": 5.8,
+       "y_err": null,
+       "px": [
+        378,
+        260
+       ]
+      },
+      {
+       "x": 1,
+       "y": 9.8,
+       "y_err": null,
+       "px": [
+        384,
+        251
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 13.9,
+       "y_err": null,
+       "px": [
+        398,
+        242
+       ]
+      },
+      {
+       "x": 2,
+       "y": 19.1,
+       "y_err": 1.2,
+       "px": [
+        411,
+        231
+       ]
+      },
+      {
+       "x": 3,
+       "y": 26.7,
+       "y_err": 1.2,
+       "px": [
+        437,
+        214
+       ]
+      },
+      {
+       "x": 4,
+       "y": 34.7,
+       "y_err": 1.7,
+       "px": [
+        463,
+        196
+       ]
+      },
+      {
+       "x": 5,
+       "y": 43.7,
+       "y_err": 2.1,
+       "px": [
+        490,
+        176
+       ]
+      },
+      {
+       "x": 6,
+       "y": 52.8,
+       "y_err": 2.4,
+       "px": [
+        516,
+        156
+       ]
+      },
+      {
+       "x": 7,
+       "y": 63.0,
+       "y_err": 3.1,
+       "px": [
+        542,
+        133
+       ]
+      },
+      {
+       "x": 8,
+       "y": 74.7,
+       "y_err": 3.5,
+       "px": [
+        569,
+        107
+       ]
+      },
+      {
+       "x": 9,
+       "y": 85.9,
+       "y_err": 4.6,
+       "px": [
+        594,
+        82
+       ]
+      },
+      {
+       "x": 10,
+       "y": 98.5,
+       "y_err": 4.7,
+       "px": [
+        622,
+        54
+       ]
+      }
+     ],
+     "note": "Error bars for t <= 1.5 h do not visibly extend beyond the triangle markers. Mapped to B5 as the same optimized TDF loaded LCP formulation shown in panel A."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "In vitro permeation through goat intestine membrane (y-axis labelled 'Cumulative % TDF release'). Markers for t = 0 to 0.5 h are closely spaced near y = 0."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "gr6.jpg",
+  "size": [
+   679,
+   305
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

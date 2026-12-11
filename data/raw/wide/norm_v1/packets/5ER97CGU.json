@@ -1,0 +1,128 @@
+{
+ "study_id": "5ER97CGU",
+ "drug": {
+  "name": "ropivacaine",
+  "loading_raw": "",
+  "salt_form": "HCl"
+ },
+ "comp_unit": null,
+ "FORMULATIONS": [
+  {
+   "label": "Depot #101",
+   "comp": {},
+   "extra": {
+    "solution A": "lecithin (Soy PC S 100), Span 20, and tocopherol acetate in ethanol",
+    "solution B": "ropivacaine in DMSO",
+    "solution A:solution B": "3:1 w/w"
+   },
+   "drug_loaded": true,
+   "note": "Selected for structural, release, pharmacokinetic, and efficacy studies."
+  },
+  {
+   "label": "Depot #102",
+   "comp": {},
+   "extra": {
+    "solution A": "lecithin (Soy PC S 100), Span 20, and tocopherol acetate in ethanol",
+    "solution B": "ropivacaine in DMSO",
+    "solution A:solution B": "3:1 w/w"
+   },
+   "drug_loaded": true,
+   "note": "Lamellar comparator with a distinct lipid ratio."
+  },
+  {
+   "label": "Depot #103",
+   "comp": {},
+   "extra": {
+    "solution A": "lecithin (Soy PC S 100), Span 20, and tocopherol acetate in ethanol",
+    "solution B": "ropivacaine in DMSO",
+    "solution A:solution B": "3:1 w/w"
+   },
+   "drug_loaded": true,
+   "note": "Lamellar comparator with a distinct lipid ratio."
+  },
+  {
+   "label": "Depot #104",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Release-screening formulation; individual lipid amounts unavailable."
+  },
+  {
+   "label": "Depot #105",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Release-screening formulation; individual lipid amounts unavailable."
+  },
+  {
+   "label": "Depot #106",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Release-screening formulation; individual lipid amounts unavailable."
+  },
+  {
+   "label": "Depot #107",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Release-screening formulation; individual lipid amounts unavailable."
+  },
+  {
+   "label": "Depot #108",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Release-screening formulation; individual lipid amounts unavailable."
+  },
+  {
+   "label": "Depot #109",
+   "comp": {},
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Release-screening formulation; individual lipid amounts unavailable."
+  },
+  {
+   "label": "Depot #101 (G2)",
+   "comp": {},
+   "extra": {
+    "DiD": "fluorescent tracer mixed with Depot #101; amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "DiD-labeled variant used for depot localization."
+  },
+  {
+   "label": "Depot #101 (DiD)",
+   "comp": {},
+   "extra": {
+    "Depot #101": "base ropivacaine LLC precursor",
+    "DiD": "fluorescent tracer added (amount not reported)"
+   },
+   "drug_loaded": true,
+   "note": "Depot #101 mixed with DiD tracer for in vivo bioimaging"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Cumulative in vitro ropivacaine release by HPLC",
+   "labels": [
+    "Depot #101",
+    "Depot #102",
+    "Depot #103",
+    "Depot #104",
+    "Depot #105",
+    "Depot #106",
+    "Depot #107",
+    "Depot #108",
+    "Depot #109"
+   ],
+   "sample": "50 μL of each formulation gelled directly in buffer for 30–60 min before rotation",
+   "medium": "5 mM phosphate buffer",
+   "volume_ml": 5,
+   "apparatus": "membraneless",
+   "figure": "Fig 2B; Fig 5A"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

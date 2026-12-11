@@ -1,0 +1,713 @@
+{
+ "pmid": "34369787",
+ "pmcid": "PMC8397388",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Bulk GMO mesophases were hydrated with acidified water or insulin solution and characterized across OA concentrations and temperatures."
+ },
+ "system": "GMO and oleic acid (OA) bulk mesophases in excess aqueous medium at pH 3",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "human recombinant insulin",
+   "salt_form": null,
+   "loading_raw": "4% w/w insulin/lipid ratio; 10 mg/mL insulin hydration solution",
+   "src": "Materials and Preparation of LLC Mesophases"
+  }
+ ],
+ "comp_unit": "mol % OA in the lipid mixture",
+ "formulations": [
+  {
+   "label": "GMO",
+   "comp": {
+    "OA": 0
+   },
+   "extra": {
+    "GMO": "lipid matrix",
+    "water": "excess, typically 80% w/w, acidified to pH 3 with HCl"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Preparation of LLC Mesophases and Table 1"
+  },
+  {
+   "label": "GMO + Ins 4%",
+   "comp": {
+    "OA": 0
+   },
+   "extra": {
+    "GMO": "lipid matrix",
+    "water": "same volume as blank hydration water, pH 3",
+    "insulin": "10 mg/mL hydration solution, 4% w/w insulin/lipid ratio"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Preparation of LLC Mesophases and Table 1"
+  },
+  {
+   "label": "GMO/OA 10%",
+   "comp": {
+    "OA": 10
+   },
+   "extra": {
+    "GMO": "lipid matrix",
+    "water": "excess, typically 80% w/w, acidified to pH 3 with HCl"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Preparation of LLC Mesophases and Table 1"
+  },
+  {
+   "label": "GMO/OA 10% + Ins 4%",
+   "comp": {
+    "OA": 10
+   },
+   "extra": {
+    "GMO": "lipid matrix",
+    "water": "same volume as blank hydration water, pH 3",
+    "insulin": "10 mg/mL hydration solution, 4% w/w insulin/lipid ratio"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Preparation of LLC Mesophases and Table 1"
+  },
+  {
+   "label": "GMO/OA 25%",
+   "comp": {
+    "OA": 25
+   },
+   "extra": {
+    "GMO": "lipid matrix",
+    "water": "excess, typically 80% w/w, acidified to pH 3 with HCl"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Preparation of LLC Mesophases and Table 1"
+  },
+  {
+   "label": "GMO/OA 25% + Ins 4%",
+   "comp": {
+    "OA": 25
+   },
+   "extra": {
+    "GMO": "lipid matrix",
+    "water": "same volume as blank hydration water, pH 3",
+    "insulin": "10 mg/mL hydration solution, 4% w/w insulin/lipid ratio"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Preparation of LLC Mesophases and Table 1"
+  },
+  {
+   "label": "GMO (D2O)",
+   "comp": {
+    "OA": 0
+   },
+   "extra": {
+    "GMO": "lipid matrix",
+    "D2O": "hydration medium, pD 3"
+   },
+   "drug_loaded": false,
+   "note": "ATR-FTIR blank",
+   "src": "Preparation of LLC Mesophases and Results and Discussion, ATR-FTIR text"
+  },
+  {
+   "label": "GMO + Ins 4% (D2O)",
+   "comp": {
+    "OA": 0
+   },
+   "extra": {
+    "GMO": "lipid matrix",
+    "D2O": "hydration medium, pD 3",
+    "insulin": "10 mg/mL in D2O, 4% w/w insulin/lipid ratio"
+   },
+   "drug_loaded": true,
+   "note": "ATR-FTIR sample",
+   "src": "Preparation of LLC Mesophases and Table 3"
+  },
+  {
+   "label": "GMO/OA 10% (D2O)",
+   "comp": {
+    "OA": 10
+   },
+   "extra": {
+    "GMO": "lipid matrix",
+    "D2O": "hydration medium, pD 3"
+   },
+   "drug_loaded": false,
+   "note": "ATR-FTIR blank",
+   "src": "Preparation of LLC Mesophases and Results and Discussion, ATR-FTIR text"
+  },
+  {
+   "label": "GMO/OA 10% + Ins 4% (D2O)",
+   "comp": {
+    "OA": 10
+   },
+   "extra": {
+    "GMO": "lipid matrix",
+    "D2O": "hydration medium, pD 3",
+    "insulin": "10 mg/mL in D2O, 4% w/w insulin/lipid ratio"
+   },
+   "drug_loaded": true,
+   "note": "ATR-FTIR sample",
+   "src": "Preparation of LLC Mesophases and Table 3"
+  },
+  {
+   "label": "GMO/OA 25% (D2O)",
+   "comp": {
+    "OA": 25
+   },
+   "extra": {
+    "GMO": "lipid matrix",
+    "D2O": "hydration medium, pD 3"
+   },
+   "drug_loaded": false,
+   "note": "ATR-FTIR blank",
+   "src": "Preparation of LLC Mesophases and Results and Discussion, ATR-FTIR text"
+  },
+  {
+   "label": "GMO/OA 25% + Ins 4% (D2O)",
+   "comp": {
+    "OA": 25
+   },
+   "extra": {
+    "GMO": "lipid matrix",
+    "D2O": "hydration medium, pD 3",
+    "insulin": "10 mg/mL in D2O, 4% w/w insulin/lipid ratio"
+   },
+   "drug_loaded": true,
+   "note": "ATR-FTIR sample",
+   "src": "Preparation of LLC Mesophases and Table 3"
+  }
+ ],
+ "phase": [
+  {
+   "label": "GMO",
+   "state": "excess water, pH 3, after 24 h equilibration",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 9.84,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "excess water, pH 3, heating",
+   "temp_raw": "45 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 8.78,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "excess water, pH 3, heating",
+   "temp_raw": "55 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 8.18,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "excess water, pH 3, heating",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 7.59,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO + Ins 4%",
+   "state": "excess insulin solution, pH 3, after 24 h equilibration",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 9.83,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO + Ins 4%",
+   "state": "excess insulin solution, pH 3, heating",
+   "temp_raw": "45 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 8.81,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO + Ins 4%",
+   "state": "excess insulin solution, pH 3, heating",
+   "temp_raw": "55 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 8.21,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO + Ins 4%",
+   "state": "excess insulin solution, pH 3, heating",
+   "temp_raw": "70 °C",
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": 7.61,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 10%",
+   "state": "excess water, pH 3, after 24 h equilibration",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 5.81,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 10%",
+   "state": "excess water, pH 3, heating",
+   "temp_raw": "45 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 5.45,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 10%",
+   "state": "excess water, pH 3, heating",
+   "temp_raw": "55 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 5.31,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 10%",
+   "state": "excess water, pH 3, heating",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 5.1,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 10% + Ins 4%",
+   "state": "excess insulin solution, pH 3, after 24 h equilibration",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.19,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 10% + Ins 4%",
+   "state": "excess insulin solution, pH 3, heating",
+   "temp_raw": "45 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.79,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 10% + Ins 4%",
+   "state": "excess insulin solution, pH 3, heating",
+   "temp_raw": "55 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.6,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 10% + Ins 4%",
+   "state": "excess insulin solution, pH 3, heating",
+   "temp_raw": "70 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.35,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 25%",
+   "state": "excess water, pH 3, after 24 h equilibration",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 4.91,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 25%",
+   "state": "excess water, pH 3, heating",
+   "temp_raw": "45 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 4.69,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 25%",
+   "state": "excess water, pH 3, heating",
+   "temp_raw": "55 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 4.6,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 25%",
+   "state": "excess water, pH 3, heating",
+   "temp_raw": "68 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 4.5,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Results and Discussion, text following Table 1"
+  },
+  {
+   "label": "GMO/OA 25%",
+   "state": "excess water, pH 3, heating",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": 3.9,
+   "spacing_unit": "nm",
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 25% + Ins 4%",
+   "state": "excess insulin solution, pH 3, after 24 h equilibration",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 5.2,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 25% + Ins 4%",
+   "state": "excess insulin solution, pH 3, heating",
+   "temp_raw": "45 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 4.93,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 25% + Ins 4%",
+   "state": "excess insulin solution, pH 3, heating",
+   "temp_raw": "55 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 4.81,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO/OA 25% + Ins 4%",
+   "state": "excess insulin solution, pH 3, heating",
+   "temp_raw": "70 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 4.65,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1"
+  },
+  {
+   "label": "GMO",
+   "state": "hydrated matrix, frequency sweep",
+   "temp_raw": "50 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Oscillatory rheology, cubic response attributed to Pn3m",
+   "src": "Results and Discussion, Fig 4A text"
+  },
+  {
+   "label": "GMO",
+   "state": "hydrated matrix, frequency sweep",
+   "temp_raw": "70 °C",
+   "with_drug": false,
+   "phase": "Pn3m+H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Oscillatory rheology, inferred coexistence",
+   "src": "Results and Discussion, Fig 4A text"
+  },
+  {
+   "label": "GMO",
+   "state": "hydrated matrix, frequency sweep",
+   "temp_raw": "90 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Oscillatory rheology, inferred hexagonal phase",
+   "src": "Results and Discussion, Fig 4A text"
+  },
+  {
+   "label": "GMO",
+   "state": "hydrated matrix, complete melting, L2 + water",
+   "temp_raw": "above around 100 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Oscillatory rheology, temperature sweep interpretation",
+   "src": "Results and Discussion, Fig 3 text"
+  },
+  {
+   "label": "GMO/OA 25%",
+   "state": "hydrated matrix, frequency sweep, L2 + water",
+   "temp_raw": "90 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Oscillatory rheology, frequency sweep interpretation",
+   "src": "Results and Discussion, Fig 4A text"
+  },
+  {
+   "label": "GMO/OA 25% + Ins 4%",
+   "state": "hydrated matrix, temperature sweep, reported single hexagonal phase",
+   "temp_raw": "below 60 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Oscillatory rheology, temperature sweep interpretation",
+   "src": "Results and Discussion, Fig 5 text"
+  },
+  {
+   "label": "GMO/OA 25% + Ins 4%",
+   "state": "hydrated matrix, temperature sweep, reported single lamellar phase",
+   "temp_raw": "above 80 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "Oscillatory rheology, temperature sweep interpretation",
+   "src": "Results and Discussion, Fig 5 text"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "GMO",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": ">100 000",
+   "sd": null,
+   "unit": "Pa",
+   "cond": "Between 25 and 70 °C, 1 Hz, 0.5 Pa, heating at 1 °C/min",
+   "src": "Results and Discussion, Fig 3 text and Rheological Measurements"
+  },
+  {
+   "label": "GMO",
+   "sample": "gel",
+   "test": "other",
+   "value": "<45",
+   "sd": null,
+   "unit": "°",
+   "cond": "Phase angle in the cubic and hexagonal regimes, temperature sweep at 1 Hz and 0.5 Pa",
+   "src": "Results and Discussion, Fig S1 text and Rheological Measurements"
+  },
+  {
+   "label": "GMO",
+   "sample": "gel",
+   "test": "other",
+   "value": "about 0.05",
+   "sd": null,
+   "unit": "Hz",
+   "cond": "G′ and G″ crossover at 70 °C, frequency sweep at 0.5 Pa",
+   "src": "Results and Discussion, Fig 4A text and Rheological Measurements"
+  },
+  {
+   "label": "GMO/OA 10%",
+   "sample": "gel",
+   "test": "other",
+   "value": "more than 100",
+   "sd": null,
+   "unit": "°C",
+   "cond": "Apparent liquid-phase formation during heating at 1 °C/min, 1 Hz and 0.5 Pa",
+   "src": "Results and Discussion, Fig 3 text and Rheological Measurements"
+  },
+  {
+   "label": "GMO/OA 25%",
+   "sample": "gel",
+   "test": "other",
+   "value": "about 85",
+   "sd": null,
+   "unit": "°C",
+   "cond": "Apparent liquid-phase formation during heating at 1 °C/min, 1 Hz and 0.5 Pa",
+   "src": "Results and Discussion, Fig 3 text and Rheological Measurements"
+  },
+  {
+   "label": "GMO + Ins 4%",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": "No appreciable difference in temperature dependence versus empty GMO",
+   "sd": null,
+   "unit": "Pa",
+   "cond": "Temperature sweep, 25–120 °C, 1 Hz, 0.5 Pa, 1 °C/min",
+   "src": "Results and Discussion, Fig 5 text and Rheological Measurements"
+  },
+  {
+   "label": "GMO/OA 10% + Ins 4%",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": "Loading effect appreciable only at temperatures >80 °C",
+   "sd": null,
+   "unit": "Pa",
+   "cond": "Temperature sweep versus corresponding empty sample, 1 Hz, 0.5 Pa, 1 °C/min",
+   "src": "Results and Discussion, Fig 5 text and Rheological Measurements"
+  },
+  {
+   "label": "GMO/OA 25% + Ins 4%",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": "Slightly larger than empty sample",
+   "sd": null,
+   "unit": "Pa",
+   "cond": "Below 60 and above 80 °C, temperature sweep, 1 Hz, 0.5 Pa, 1 °C/min",
+   "src": "Results and Discussion, Fig 5 text and Rheological Measurements"
+  },
+  {
+   "label": "GMO/OA 25% + Ins 4%",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": "Slightly lower than empty sample",
+   "sd": null,
+   "unit": "Pa",
+   "cond": "60–80 °C, temperature sweep, 1 Hz, 0.5 Pa, 1 °C/min",
+   "src": "Results and Discussion, Fig 5 text and Rheological Measurements"
+  },
+  {
+   "label": "GMO/OA 25% + Ins 4%",
+   "sample": "gel",
+   "test": "G_double_prime",
+   "value": "Lower than empty sample",
+   "sd": null,
+   "unit": "Pa",
+   "cond": "Temperature >50 °C, frequency sweep, 0.01–10 Hz, 0.5 Pa",
+   "src": "Results and Discussion, Fig 4B text and Rheological Measurements"
+  },
+  {
+   "label": "GMO/OA 25% + Ins 4%",
+   "sample": "gel",
+   "test": "G_prime",
+   "value": "Weaker frequency dependence than empty sample",
+   "sd": null,
+   "unit": "Pa",
+   "cond": "Temperature >50 °C, frequency sweep, 0.01–10 Hz, 0.5 Pa",
+   "src": "Results and Discussion, Fig 4B text and Rheological Measurements"
+  }
+ ],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 1: Two representative SAXS patterns at 25 °C, empty GMO and GMO/OA 25%, with indexed peaks.",
+  "Fig 2: Temperature-dependent SAXS patterns for empty and insulin-loaded GMO/OA 25%. Scan range 25–70 °C. Caption does not specify pattern count.",
+  "Fig 3: G′ versus temperature for three empty matrices, 25–120 °C.",
+  "Fig 4A: G′ and G″ versus frequency, 0.01–10 Hz, for three empty formulations at 25, 50, 70, and 90 °C.",
+  "Fig 4B: G′ and G″ versus frequency, 0.01–10 Hz, for three loaded formulations at 25, 50, 70, and 90 °C.",
+  "Fig 5: G′ versus temperature for three empty and three insulin-loaded matrices, 25–120 °C.",
+  "Fig S1: Phase angle versus temperature. Results text references the figure without specifying curve count."
+ ],
+ "flags": [
+  "Preparation of LLC Mesophases reports “40 mg of GMO and OA” without specifying individual lipid masses.",
+  "Preparation of LLC Mesophases gives OA in mol %, hydration water as typically 80% w/w, and insulin relative to lipid mass.",
+  "Table 1 gives 3.9 nm for empty GMO/OA 25% at 70 °C without identifying the L2 spacing type.",
+  "Table 1 identifies Pn3m for empty GMO at 70 °C. Fig 4A text interprets the rheology as Pn3m and H2 coexistence.",
+  "Empty GMO/OA 25% shows L2 by SAXS at 70 °C in Table 1 and becomes liquid-like near 85 °C in Fig 3 text.",
+  "Fig 5 text describes a hexagonal-to-lamellar transition at 60–80 °C. Table 1 identifies H2 in loaded GMO/OA 25% at 70 °C.",
+  "Fig 5 text discusses loaded versus empty GMO/OA 25% together. Its high-temperature lamellar assignment lacks SAXS confirmation.",
+  "Rheological Measurements includes 37 °C among frequency sweeps. Fig 4 caption lists only 25, 50, 70, and 90 °C.",
+  "Table 3 reports insulin secondary-structure percentages in D2O. These values describe protein conformation."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1+prompt_v1_phase_addendum.md"
+}

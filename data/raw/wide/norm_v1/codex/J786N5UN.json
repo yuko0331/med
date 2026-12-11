@@ -1,0 +1,377 @@
+{
+ "study_id": "J786N5UN",
+ "formulations": [
+  {
+   "label": "GMO:DOPG",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 70.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "DOPG",
+     "canonical": "DOPG",
+     "class": "phospholipid",
+     "wt_pct": 7.86,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.82,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 9.82,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "diclofenac",
+     "wt_pct": 1.8,
+     "raw": "18 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "每克含药前体含 18 mg 双氯芬酸游离酸。载体占前体质量的 98.20%，按 72:8:10:10 分配。DOPG 使用钠盐。"
+  },
+  {
+   "label": "GMO:MCT",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 66.78,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 11.78,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.82,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 9.82,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "diclofenac",
+     "wt_pct": 1.8,
+     "raw": "18 mg/g",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "每克含药前体含 18 mg 双氯芬酸游离酸。载体占前体质量的 98.20%，按 68:12:10:10 分配。MCT 为 Captex 300。"
+  },
+  {
+   "label": "C1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 70.7,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 7.86,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.82,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 9.82,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "diclofenac",
+     "wt_pct": 1.8,
+     "raw": "18 mg/g",
+     "how": "inferred_from_text"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "第 3.3 节给出 C1 的载体质量比 72:8:10:10。按输入记录的含药状态，采用正文所述全研究通用载药量 18 mg/g 换算。正文未单独报告 C1 的载药量。"
+  },
+  {
+   "label": "C2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 74.63,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 3.93,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.82,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 9.82,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "diclofenac",
+     "wt_pct": 1.8,
+     "raw": "18 mg/g",
+     "how": "inferred_from_text"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "第 3.3 节给出 C2 的载体质量比 76:4:10:10。按输入记录的含药状态，采用正文所述全研究通用载药量 18 mg/g 换算。正文未单独报告 C2 的载药量。"
+  },
+  {
+   "label": "C3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 68.0,
+     "how": "reported"
+    },
+    {
+     "raw": "MCT",
+     "canonical": "MCT",
+     "class": "oil",
+     "wt_pct": 12.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "图 S7 的 C3 使用空白 GMO/MCT 前体。所列质量分数对应加入 PBS 前的组成。"
+  },
+  {
+   "label": "GMO:DOPG_blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 72.0,
+     "how": "reported"
+    },
+    {
+     "raw": "DOPG",
+     "canonical": "DOPG",
+     "class": "phospholipid",
+     "wt_pct": 8.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 10.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "第 2.3 节的溶解度实验先制备此四组分空白载体，再加入过量双氯芬酸。标签对应加药前的载体。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "PBS, apparent release within UV image area",
+   "label": "GMO:DOPG",
+   "dose_mg": 5.7,
+   "sample_amount": "300 µL preformulation",
+   "area_cm2": null,
+   "how": "0.300 mL × 18.9 mg/mL = 5.67 mg，原文报告为 5.7 mg。",
+   "evidence": "an injected amount of 5.7 mg solubilized in 300 µL preformulation"
+  },
+  {
+   "test": "PBS, apparent release within UV image area",
+   "label": "GMO:MCT",
+   "dose_mg": 5.7,
+   "sample_amount": "300 µL preformulation",
+   "area_cm2": null,
+   "how": "0.300 mL × 18.9 mg/mL = 5.67 mg，原文报告为 5.7 mg。",
+   "evidence": "an injected amount of 5.7 mg solubilized in 300 µL preformulation"
+  },
+  {
+   "test": "HA, apparent release within UV image area",
+   "label": "GMO:DOPG",
+   "dose_mg": 5.7,
+   "sample_amount": "300 µL preformulation",
+   "area_cm2": null,
+   "how": "0.300 mL × 18.9 mg/mL = 5.67 mg，原文报告为 5.7 mg。",
+   "evidence": "an injected amount of 5.7 mg solubilized in 300 µL preformulation"
+  },
+  {
+   "test": "HA, apparent release within UV image area",
+   "label": "GMO:MCT",
+   "dose_mg": 5.7,
+   "sample_amount": "300 µL preformulation",
+   "area_cm2": null,
+   "how": "0.300 mL × 18.9 mg/mL = 5.67 mg，原文报告为 5.7 mg。",
+   "evidence": "an injected amount of 5.7 mg solubilized in 300 µL preformulation"
+  },
+  {
+   "test": "PBS, total release into collected medium",
+   "label": "GMO:DOPG",
+   "dose_mg": 5.7,
+   "sample_amount": "300 µL preformulation",
+   "area_cm2": null,
+   "how": "收集同一成像池内的终点介质，采用该池原文报告的注入剂量 5.7 mg。",
+   "evidence": "an injected amount of 5.7 mg solubilized in 300 µL preformulation"
+  },
+  {
+   "test": "PBS, total release into collected medium",
+   "label": "GMO:MCT",
+   "dose_mg": 5.7,
+   "sample_amount": "300 µL preformulation",
+   "area_cm2": null,
+   "how": "收集同一成像池内的终点介质，采用该池原文报告的注入剂量 5.7 mg。",
+   "evidence": "an injected amount of 5.7 mg solubilized in 300 µL preformulation"
+  },
+  {
+   "test": "HA, whole-medium endpoint concentrations",
+   "label": "GMO:DOPG",
+   "dose_mg": 5.7,
+   "sample_amount": "300 µL preformulation",
+   "area_cm2": null,
+   "how": "终点浓度来自同一成像池，采用该池原文报告的注入剂量 5.7 mg。",
+   "evidence": "an injected amount of 5.7 mg solubilized in 300 µL preformulation"
+  },
+  {
+   "test": "HA, whole-medium endpoint concentrations",
+   "label": "GMO:MCT",
+   "dose_mg": 5.7,
+   "sample_amount": "300 µL preformulation",
+   "area_cm2": null,
+   "how": "终点浓度来自同一成像池，采用该池原文报告的注入剂量 5.7 mg。",
+   "evidence": "an injected amount of 5.7 mg solubilized in 300 µL preformulation"
+  },
+  {
+   "test": "PBS swelling vial, non-agitated endpoint concentrations",
+   "label": "GMO:DOPG",
+   "dose_mg": null,
+   "sample_amount": "150 µL diclofenac-loaded (18 mg/g) preformulation",
+   "area_cm2": null,
+   "how": "每瓶剂量等于 18 mg/g 乘以加入的前体质量。原文仅给出体积，未列出每瓶加入的质量或该批次的密度。",
+   "evidence": "addition of 150 µL diclofenac-loaded (18 mg/g) preformulation"
+  },
+  {
+   "test": "PBS swelling vial, non-agitated endpoint concentrations",
+   "label": "GMO:MCT",
+   "dose_mg": null,
+   "sample_amount": "150 µL diclofenac-loaded (18 mg/g) preformulation",
+   "area_cm2": null,
+   "how": "每瓶剂量等于 18 mg/g 乘以加入的前体质量。原文仅给出体积，未列出每瓶加入的质量或该批次的密度。",
+   "evidence": "addition of 150 µL diclofenac-loaded (18 mg/g) preformulation"
+  },
+  {
+   "test": "PBS swelling vial, agitated endpoint concentrations",
+   "label": "GMO:DOPG",
+   "dose_mg": null,
+   "sample_amount": "150 µL diclofenac-loaded (18 mg/g) preformulation",
+   "area_cm2": null,
+   "how": "每瓶剂量等于 18 mg/g 乘以加入的前体质量。原文仅给出体积，未列出每瓶加入的质量或该批次的密度。",
+   "evidence": "addition of 150 µL diclofenac-loaded (18 mg/g) preformulation"
+  },
+  {
+   "test": "PBS swelling vial, agitated endpoint concentrations",
+   "label": "GMO:MCT",
+   "dose_mg": null,
+   "sample_amount": "150 µL diclofenac-loaded (18 mg/g) preformulation",
+   "area_cm2": null,
+   "how": "每瓶剂量等于 18 mg/g 乘以加入的前体质量。原文仅给出体积，未列出每瓶加入的质量或该批次的密度。",
+   "evidence": "addition of 150 µL diclofenac-loaded (18 mg/g) preformulation"
+  }
+ ],
+ "flags": [
+  "C1 和 C2 的含药状态由比较实验推断。其 1.80 wt% 采用正文关于 18 mg/g 在全研究中使用的说明，缺少逐配方确认。",
+  "18.9 mg/mL 是两种成像前体的实测浓度。若溶胀瓶前体具有相同体积浓度，150 µL 对应约 2.84 mg。原文未确认该条件，因此溶胀瓶的 dose_mg 留空。",
+  "所有释放实验均无膜。图 5 统计成像视野内的表观释放量，实验未规定固定扩散面积。将表 2 的终点浓度换算为总释放量时，需要相应实验实际回收的介质体积。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

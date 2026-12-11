@@ -1,0 +1,166 @@
+{
+ "study_id": "VP6XFHKY",
+ "drug": {
+  "name": "aripiprazole",
+  "loading_raw": "20%",
+  "salt_form": ""
+ },
+ "comp_unit": "% as reported for the drug-loaded formulation; percentage basis unspecified",
+ "FORMULATIONS": [
+  {
+   "label": "LLC-SMO",
+   "comp": {
+    "PC": 33.3,
+    "SMO": 33.3,
+    "NMP": 13.3,
+    "aripiprazole": 20
+   },
+   "extra": {
+    "aripiprazole": "20%"
+   },
+   "drug_loaded": true,
+   "note": "Selected for pharmacokinetic and accelerated stability studies.",
+   "comp_sources": {
+    "codex": {
+     "PC": 33.3,
+     "SMO": 33.3,
+     "NMP": 13.3
+    },
+    "agy": {
+     "PC": 33.3,
+     "SMO": 33.3,
+     "NMP": 13.3,
+     "aripiprazole": 20
+    }
+   }
+  },
+  {
+   "label": "LLC-GMO",
+   "comp": {
+    "PC": 33.3,
+    "GMO": 33.3,
+    "NMP": 13.3,
+    "aripiprazole": 20
+   },
+   "extra": {
+    "aripiprazole": "20%"
+   },
+   "drug_loaded": true,
+   "note": "Slow initial release. Drug release remained incomplete during the 30-day study.",
+   "comp_sources": {
+    "codex": {
+     "PC": 33.3,
+     "GMO": 33.3,
+     "NMP": 13.3
+    },
+    "agy": {
+     "PC": 33.3,
+     "GMO": 33.3,
+     "NMP": 13.3,
+     "aripiprazole": 20
+    }
+   }
+  },
+  {
+   "label": "LLC-GDO",
+   "comp": {
+    "PC": 33.3,
+    "GDO": 33.3,
+    "NMP": 13.3,
+    "aripiprazole": 20
+   },
+   "extra": {
+    "aripiprazole": "20%"
+   },
+   "drug_loaded": true,
+   "note": "Burst release within 24 h. Selected for pharmacokinetic studies.",
+   "comp_sources": {
+    "codex": {
+     "PC": 33.3,
+     "GDO": 33.3,
+     "NMP": 13.3
+    },
+    "agy": {
+     "PC": 33.3,
+     "GDO": 33.3,
+     "NMP": 13.3,
+     "aripiprazole": 20
+    }
+   }
+  },
+  {
+   "label": "LLC-GTO",
+   "comp": {
+    "PC": 33.3,
+    "GTO": 33.3,
+    "NMP": 13.3,
+    "aripiprazole": 20
+   },
+   "extra": {
+    "aripiprazole": "20%"
+   },
+   "drug_loaded": true,
+   "note": "Burst release within 24 h. Drug release was complete in less than a month.",
+   "comp_sources": {
+    "codex": {
+     "PC": 33.3,
+     "GTO": 33.3,
+     "NMP": 13.3
+    },
+    "agy": {
+     "PC": 33.3,
+     "GTO": 33.3,
+     "NMP": 13.3,
+     "aripiprazole": 20
+    }
+   }
+  },
+  {
+   "label": "LLC-GDO without drug",
+   "comp": {},
+   "extra": {
+    "carrier": "PC, GDO and NMP"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free microscopy sample. Component percentages on a drug-free basis were not reported."
+  },
+  {
+   "label": "LLC-SMO without drug",
+   "comp": {},
+   "extra": {
+    "carrier": "PC, SMO and NMP"
+   },
+   "drug_loaded": false,
+   "note": "Drug-free microscopy sample. Component percentages on a drug-free basis were not reported."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Aripiprazole release screening",
+   "labels": [
+    "LLC-SMO",
+    "LLC-GMO",
+    "LLC-GDO",
+    "LLC-GTO"
+   ],
+   "sample": "Formulation containing 300 mg of aripiprazole",
+   "medium": "Phosphate buffer (PB) with 2% tween 80",
+   "volume_ml": 90,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 3"
+  },
+  {
+   "test": "Aripiprazole release after 0, 3 and 6 months of accelerated storage",
+   "labels": [
+    "LLC-SMO"
+   ],
+   "sample": "LLC-SMO prepared by paired syringe after separate storage of carrier and aripiprazole",
+   "medium": "Phosphate buffer (PB) with 2% tween 80",
+   "volume_ml": 90,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 8"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

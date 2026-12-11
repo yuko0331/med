@@ -1,0 +1,332 @@
+{
+ "pmid": "22837957",
+ "pmcid": "PMC3401670",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Preformed monoolein–water liquid crystalline gels were tested as sustained-release gentamicin implants for curetted bone cavities."
+ },
+ "system": "Monoolein–water gel containing gentamicin sulfate and varying amounts of hydroxyapatite",
+ "route": {
+  "intended": "local implantation in curetted bone cavities",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "gentamicin",
+   "salt_form": "sulfate",
+   "loading_raw": null,
+   "src": "Preparation of the Implants; Table 1 caption"
+  }
+ ],
+ "comp_unit": "%, w/w",
+ "formulations": [
+  {
+   "label": "Implant 0%",
+   "comp": {
+    "hydroxyapatite": 0
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Translucent gel without visible particles.",
+   "src": "Abstract; Preparation of the Implants; Results and Discussion"
+  },
+  {
+   "label": "Implant 2.5%",
+   "comp": {
+    "hydroxyapatite": 2.5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null,
+   "src": "Abstract; Preparation of the Implants"
+  },
+  {
+   "label": "Implant 5%",
+   "comp": {
+    "hydroxyapatite": 5
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null,
+   "src": "Abstract; Preparation of the Implants"
+  },
+  {
+   "label": "Implant 10%",
+   "comp": {
+    "hydroxyapatite": 10
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null,
+   "src": "Abstract; Preparation of the Implants"
+  },
+  {
+   "label": "Implant 20%",
+   "comp": {
+    "hydroxyapatite": 20
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": null,
+   "src": "Abstract; Preparation of the Implants"
+  },
+  {
+   "label": "Blank implant",
+   "comp": {
+    "hydroxyapatite": 2.5,
+    "water": 19.5
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Prepared without gentamicin sulfate.",
+   "src": "Preparation of the Implants; Results and Discussion, DSC paragraph"
+  }
+ ],
+ "phase": [],
+ "phase_diagrams": [],
+ "rheology": [
+  {
+   "label": "Implant 0%",
+   "sample": "gel",
+   "test": "other",
+   "value": "pseudoplastic behavior",
+   "sd": null,
+   "unit": null,
+   "cond": "Preliquefied at 40°C; Brookfield n° 8 spindle at 37°C, 0.3 to 100.0 rpm and back.",
+   "src": "Rheological Studies; Results and Discussion, Fig 1 paragraph"
+  },
+  {
+   "label": "Implant 2.5%",
+   "sample": "gel",
+   "test": "other",
+   "value": "negative thixotropic behavior",
+   "sd": null,
+   "unit": null,
+   "cond": "Preliquefied at 40°C; Brookfield n° 8 spindle at 37°C, 0.3 to 100.0 rpm and back.",
+   "src": "Rheological Studies; Results and Discussion, Fig 1 paragraph"
+  },
+  {
+   "label": "Implant 5%",
+   "sample": "gel",
+   "test": "other",
+   "value": "negative thixotropic behavior",
+   "sd": null,
+   "unit": null,
+   "cond": "Preliquefied at 40°C; Brookfield n° 8 spindle at 37°C, 0.3 to 100.0 rpm and back.",
+   "src": "Rheological Studies; Results and Discussion, Fig 1 paragraph"
+  },
+  {
+   "label": "Implant 10%",
+   "sample": "gel",
+   "test": "other",
+   "value": "negative thixotropic behavior",
+   "sd": null,
+   "unit": null,
+   "cond": "Preliquefied at 40°C; Brookfield n° 8 spindle at 37°C, 0.3 to 100.0 rpm and back.",
+   "src": "Rheological Studies; Results and Discussion, Fig 1 paragraph"
+  },
+  {
+   "label": "Implant 20%",
+   "sample": "gel",
+   "test": "other",
+   "value": "negative thixotropic behavior",
+   "sd": null,
+   "unit": null,
+   "cond": "Preliquefied at 40°C; Brookfield n° 8 spindle at 37°C, 0.3 to 100.0 rpm and back.",
+   "src": "Rheological Studies; Results and Discussion, Fig 1 paragraph"
+  },
+  {
+   "label": "Blank implant",
+   "sample": "gel",
+   "test": "other",
+   "value": "negative thixotropic behavior",
+   "sd": null,
+   "unit": null,
+   "cond": "37°C; group statement for hydroxyapatite-containing formulations. Fig 1 includes the blank.",
+   "src": "Results and Discussion, rheology paragraph; Fig 1 caption"
+  }
+ ],
+ "release": [
+  {
+   "test": "In vitro dissolution in triplicate",
+   "labels": [
+    "Implant 0%",
+    "Implant 2.5%",
+    "Implant 5%",
+    "Implant 10%",
+    "Implant 20%"
+   ],
+   "apparatus": "USP_paddle",
+   "mwco_kda": null,
+   "sample": "About 1.6 g of implant in a topical dissolution cell",
+   "medium": "acetate-phosphate buffer containing Polysorbate 20",
+   "medium_ph": 7.0,
+   "volume_ml": 500,
+   "temp_c": 37.0,
+   "agitation": "60 rpm; paddle 3.5 cm from vessel bottom",
+   "replacement": "15 ml withdrawn at each sampling and immediately replaced with dissolution medium maintained at 37°C",
+   "duration_raw": "26th day",
+   "sampling_raw": "3, 6, 24, 48, 96, 168, 240, 336, 480, 552, and 624 hours",
+   "figure": "Fig 4",
+   "src": "In vitro Dissolution Testing; Fig 4 caption",
+   "points": [
+    {
+     "label": "Implant 0%",
+     "t_raw": 168,
+     "t_unit": "h",
+     "op": ">",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results and Discussion, Fig 4 paragraph"
+    },
+    {
+     "label": "Implant 2.5%",
+     "t_raw": 168,
+     "t_unit": "h",
+     "op": ">",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results and Discussion, Fig 4 paragraph"
+    },
+    {
+     "label": "Implant 5%",
+     "t_raw": 168,
+     "t_unit": "h",
+     "op": ">",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results and Discussion, Fig 4 paragraph"
+    },
+    {
+     "label": "Implant 10%",
+     "t_raw": 168,
+     "t_unit": "h",
+     "op": ">",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results and Discussion, Fig 4 paragraph"
+    },
+    {
+     "label": "Implant 20%",
+     "t_raw": 168,
+     "t_unit": "h",
+     "op": ">",
+     "pct": 50,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results and Discussion, Fig 4 paragraph"
+    },
+    {
+     "label": "Implant 0%",
+     "t_raw": 480,
+     "t_unit": "h",
+     "op": ">",
+     "pct": 60,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results and Discussion, Fig 4 paragraph"
+    },
+    {
+     "label": "Implant 2.5%",
+     "t_raw": 480,
+     "t_unit": "h",
+     "op": ">",
+     "pct": 60,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results and Discussion, Fig 4 paragraph"
+    },
+    {
+     "label": "Implant 5%",
+     "t_raw": 480,
+     "t_unit": "h",
+     "op": ">",
+     "pct": 60,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results and Discussion, Fig 4 paragraph"
+    },
+    {
+     "label": "Implant 10%",
+     "t_raw": 480,
+     "t_unit": "h",
+     "op": ">",
+     "pct": 60,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results and Discussion, Fig 4 paragraph"
+    },
+    {
+     "label": "Implant 20%",
+     "t_raw": 480,
+     "t_unit": "h",
+     "op": ">",
+     "pct": 60,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Results and Discussion, Fig 4 paragraph"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "Implant 0%",
+     "model": "linear cumulative release versus square root of time; Fickian diffusion",
+     "params": "r2 varied from 0.90 to 0.98 across implants",
+     "src": "Results and Discussion, release kinetics paragraph"
+    },
+    {
+     "label": "Implant 2.5%",
+     "model": "linear cumulative release versus square root of time; diffusion and erosion",
+     "params": "r2 varied from 0.90 to 0.98 across implants",
+     "src": "Results and Discussion, release kinetics and residual implant paragraphs"
+    },
+    {
+     "label": "Implant 5%",
+     "model": "linear cumulative release versus square root of time; diffusion and erosion",
+     "params": "r2 varied from 0.90 to 0.98 across implants",
+     "src": "Results and Discussion, release kinetics and residual implant paragraphs"
+    },
+    {
+     "label": "Implant 10%",
+     "model": "linear cumulative release versus square root of time; Fickian diffusion",
+     "params": "r2 varied from 0.90 to 0.98 across implants",
+     "src": "Results and Discussion, release kinetics paragraph"
+    },
+    {
+     "label": "Implant 20%",
+     "model": "linear cumulative release versus square root of time; Fickian diffusion",
+     "params": "r2 varied from 0.90 to 0.98 across implants",
+     "src": "Results and Discussion, release kinetics paragraph"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 4: Five cumulative gentamicin sulfate release curves with SD error bars. In vitro Dissolution Testing specifies sampling from 3 to 624 hours.",
+  "Fig 1: Six ascending shear-stress versus shear-rate curves at 37°C, including the blank implant. Descending curves were omitted."
+ ],
+ "flags": [
+  "Tables 1 and 2 contain captions only in the supplied article. Full compositions, viscosity values, and residual drug measurements are unavailable.",
+  "Introduction cites 80-15-5% w/w monoolein-water-gentamicin sulfate for an earlier implant. Results and Discussion describes it as similar to Implant 0%.",
+  "Abstract describes a cubic phase. Fig 3 and X-ray Diffraction report two peaks at 20°C without a cubic space-group assignment or lattice spacing.",
+  "Preparation of the Implants identifies the hydroxyapatite reagent as “fluoroapatite Unsintered.”",
+  "Results and Discussion reports increasing viscosity with increasing hydroxyapatite content at 37°C.",
+  "Results and Discussion gives both release thresholds collectively for all five loaded implants. Individual percentages are unavailable in the text.",
+  "In vitro Dissolution Testing used 37.0 ± 0.5°C. The Polysorbate 20 concentration was unspecified.",
+  "In vitro Dissolution Testing corrected release for fatty-acid interactions using a parallel vessel containing about 80 mg gentamicin sulfate and 1.6 g blank implant.",
+  "Results and Discussion reports fastest release from Implant 0%. Among hydroxyapatite-containing implants, lower hydroxyapatite content gave slower release.",
+  "Results and Discussion reports fragments from Implants 2.5% and 5% in the dissolution medium, supporting an erosion contribution.",
+  "Implant 20% sustained release without marked burst effects for three weeks in Results and Discussion and four weeks in the Abstract and Conclusion."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

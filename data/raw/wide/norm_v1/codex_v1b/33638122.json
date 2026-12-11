@@ -1,0 +1,867 @@
+{
+ "study_id": "33638122",
+ "formulations": [
+  {
+   "label": "Monly",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 96.25,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "leuprolide acetate",
+     "wt_pct": 3.75,
+     "raw": "37.5 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "载体中 C17MGE 的质量分数为 1.00。按缺省密度 1.00 g/mL 估算，1 mL 前体含醋酸亮丙瑞林（LA）0.0375 g。"
+  },
+  {
+   "label": "M",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 84.62,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.62,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 1.92,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "leuprolide acetate",
+     "wt_pct": 3.85,
+     "raw": "37.5 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "C17MGE、乙醇、Tween 80 的载体质量分数依次为 0.88、0.10、0.02，理想混合密度约为 0.9752 g/mL。各项独立四舍五入后合计为 100.01%。"
+  },
+  {
+   "label": "MDSPC12",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 73.09,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DSPC",
+     "canonical": "DSPC",
+     "class": "phospholipid",
+     "wt_pct": 11.54,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.62,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 1.92,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "leuprolide acetate",
+     "wt_pct": 3.83,
+     "raw": "37.5 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "C17MGE、DSPC、乙醇、Tween 80 的载体质量分数依次为 0.76、0.12、0.10、0.02，理想混合密度约为 0.9785 g/mL。"
+  },
+  {
+   "label": "MDSPC24",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 61.56,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DSPC",
+     "canonical": "DSPC",
+     "class": "phospholipid",
+     "wt_pct": 23.08,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.62,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 1.92,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "leuprolide acetate",
+     "wt_pct": 3.82,
+     "raw": "37.5 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "C17MGE、DSPC、乙醇、Tween 80 的载体质量分数依次为 0.64、0.24、0.10、0.02，理想混合密度约为 0.9819 g/mL。"
+  },
+  {
+   "label": "MDOPC12",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 73.09,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DOPC",
+     "canonical": "DOPC",
+     "class": "phospholipid",
+     "wt_pct": 11.54,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.62,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 1.92,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "leuprolide acetate",
+     "wt_pct": 3.83,
+     "raw": "37.5 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "C17MGE、DOPC、乙醇、Tween 80 的载体质量分数依次为 0.76、0.12、0.10、0.02，理想混合密度约为 0.9785 g/mL。"
+  },
+  {
+   "label": "MDOPC24",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 61.56,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DOPC",
+     "canonical": "DOPC",
+     "class": "phospholipid",
+     "wt_pct": 23.08,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.62,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 1.92,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "leuprolide acetate",
+     "wt_pct": 3.82,
+     "raw": "37.5 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "C17MGE、DOPC、乙醇、Tween 80 的载体质量分数依次为 0.64、0.24、0.10、0.02，理想混合密度约为 0.9819 g/mL。"
+  },
+  {
+   "label": "MDOPE12",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 73.09,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DOPE",
+     "canonical": "DOPE",
+     "class": "phospholipid",
+     "wt_pct": 11.54,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.62,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 1.92,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "leuprolide acetate",
+     "wt_pct": 3.83,
+     "raw": "37.5 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "C17MGE、DOPE、乙醇、Tween 80 的载体质量分数依次为 0.76、0.12、0.10、0.02，理想混合密度约为 0.9785 g/mL。"
+  },
+  {
+   "label": "MDOPE24",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 61.56,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DOPE",
+     "canonical": "DOPE",
+     "class": "phospholipid",
+     "wt_pct": 23.08,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.62,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 1.92,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "leuprolide acetate",
+     "wt_pct": 3.82,
+     "raw": "37.5 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "C17MGE、DOPE、乙醇、Tween 80 的载体质量分数依次为 0.64、0.24、0.10、0.02，理想混合密度约为 0.9819 g/mL。"
+  },
+  {
+   "label": "MDOPG12",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 73.09,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DOPG",
+     "canonical": "DOPG",
+     "class": "phospholipid",
+     "wt_pct": 11.54,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.62,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 1.92,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "leuprolide acetate",
+     "wt_pct": 3.83,
+     "raw": "37.5 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "C17MGE、DOPG 钠盐、乙醇、Tween 80 的载体质量分数依次为 0.76、0.12、0.10、0.02，理想混合密度约为 0.9785 g/mL。"
+  },
+  {
+   "label": "MDOPG24",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 61.56,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DOPG",
+     "canonical": "DOPG",
+     "class": "phospholipid",
+     "wt_pct": 23.08,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 9.62,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 1.92,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "leuprolide acetate",
+     "wt_pct": 3.82,
+     "raw": "37.5 mg/mL",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "C17MGE、DOPG 钠盐、乙醇、Tween 80 的载体质量分数依次为 0.64、0.24、0.10、0.02，理想混合密度约为 0.9819 g/mL。"
+  },
+  {
+   "label": "Monly_blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 III 的纯 C17MGE 载体，对应表 IV 的无 LA 配方。"
+  },
+  {
+   "label": "M_blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 88.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 III 的载体质量百分比即为空白前体组成。"
+  },
+  {
+   "label": "MDSPC12_blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 76.0,
+     "how": "reported"
+    },
+    {
+     "raw": "DSPC",
+     "canonical": "DSPC",
+     "class": "phospholipid",
+     "wt_pct": 12.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 III 的载体质量百分比即为空白前体组成。"
+  },
+  {
+   "label": "MDSPC24_blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 64.0,
+     "how": "reported"
+    },
+    {
+     "raw": "DSPC",
+     "canonical": "DSPC",
+     "class": "phospholipid",
+     "wt_pct": 24.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 III 的载体质量百分比即为空白前体组成。"
+  },
+  {
+   "label": "MDOPC12_blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 76.0,
+     "how": "reported"
+    },
+    {
+     "raw": "DOPC",
+     "canonical": "DOPC",
+     "class": "phospholipid",
+     "wt_pct": 12.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 III 的载体质量百分比即为空白前体组成。"
+  },
+  {
+   "label": "MDOPC24_blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 64.0,
+     "how": "reported"
+    },
+    {
+     "raw": "DOPC",
+     "canonical": "DOPC",
+     "class": "phospholipid",
+     "wt_pct": 24.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 III 的载体质量百分比即为空白前体组成。"
+  },
+  {
+   "label": "MDOPE12_blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 76.0,
+     "how": "reported"
+    },
+    {
+     "raw": "DOPE",
+     "canonical": "DOPE",
+     "class": "phospholipid",
+     "wt_pct": 12.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 III 的载体质量百分比即为空白前体组成。"
+  },
+  {
+   "label": "MDOPE24_blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 64.0,
+     "how": "reported"
+    },
+    {
+     "raw": "DOPE",
+     "canonical": "DOPE",
+     "class": "phospholipid",
+     "wt_pct": 24.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 III 的载体质量百分比即为空白前体组成。"
+  },
+  {
+   "label": "MDOPG12_blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 76.0,
+     "how": "reported"
+    },
+    {
+     "raw": "DOPG",
+     "canonical": "DOPG",
+     "class": "phospholipid",
+     "wt_pct": 12.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 III 的载体质量百分比即为空白前体组成。DOPG 为钠盐。"
+  },
+  {
+   "label": "MDOPG24_blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "C17MGE",
+     "canonical": "other:C17MGE",
+     "class": "lipid",
+     "wt_pct": 64.0,
+     "how": "reported"
+    },
+    {
+     "raw": "DOPG",
+     "canonical": "DOPG",
+     "class": "phospholipid",
+     "wt_pct": 24.0,
+     "how": "reported"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 2.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 III 的载体质量百分比即为空白前体组成。DOPG 为钠盐。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Cumulative LA release relative to loaded LA",
+   "label": "M",
+   "dose_mg": 3.75,
+   "sample_amount": "100 μL LA-loaded formulation",
+   "area_cm2": null,
+   "how": "0.100 mL × 37.5 mg/mL = 3.75 mg LA",
+   "evidence": "The prepared formulation containing LA (100 μL) was added to dialysis tubing"
+  },
+  {
+   "test": "Cumulative LA release relative to loaded LA",
+   "label": "MDSPC12",
+   "dose_mg": 3.75,
+   "sample_amount": "100 μL LA-loaded formulation",
+   "area_cm2": null,
+   "how": "0.100 mL × 37.5 mg/mL = 3.75 mg LA",
+   "evidence": "The prepared formulation containing LA (100 μL) was added to dialysis tubing"
+  },
+  {
+   "test": "Cumulative LA release relative to loaded LA",
+   "label": "MDSPC24",
+   "dose_mg": 3.75,
+   "sample_amount": "100 μL LA-loaded formulation",
+   "area_cm2": null,
+   "how": "0.100 mL × 37.5 mg/mL = 3.75 mg LA",
+   "evidence": "The prepared formulation containing LA (100 μL) was added to dialysis tubing"
+  },
+  {
+   "test": "Cumulative LA release relative to loaded LA",
+   "label": "MDOPC12",
+   "dose_mg": 3.75,
+   "sample_amount": "100 μL LA-loaded formulation",
+   "area_cm2": null,
+   "how": "0.100 mL × 37.5 mg/mL = 3.75 mg LA",
+   "evidence": "The prepared formulation containing LA (100 μL) was added to dialysis tubing"
+  },
+  {
+   "test": "Cumulative LA release relative to loaded LA",
+   "label": "MDOPC24",
+   "dose_mg": 3.75,
+   "sample_amount": "100 μL LA-loaded formulation",
+   "area_cm2": null,
+   "how": "0.100 mL × 37.5 mg/mL = 3.75 mg LA",
+   "evidence": "The prepared formulation containing LA (100 μL) was added to dialysis tubing"
+  },
+  {
+   "test": "Cumulative LA release relative to loaded LA",
+   "label": "MDOPE12",
+   "dose_mg": 3.75,
+   "sample_amount": "100 μL LA-loaded formulation",
+   "area_cm2": null,
+   "how": "0.100 mL × 37.5 mg/mL = 3.75 mg LA",
+   "evidence": "The prepared formulation containing LA (100 μL) was added to dialysis tubing"
+  },
+  {
+   "test": "Cumulative LA release relative to loaded LA",
+   "label": "MDOPE24",
+   "dose_mg": 3.75,
+   "sample_amount": "100 μL LA-loaded formulation",
+   "area_cm2": null,
+   "how": "0.100 mL × 37.5 mg/mL = 3.75 mg LA",
+   "evidence": "The prepared formulation containing LA (100 μL) was added to dialysis tubing"
+  },
+  {
+   "test": "Cumulative LA release relative to loaded LA",
+   "label": "MDOPG12",
+   "dose_mg": 3.75,
+   "sample_amount": "100 μL LA-loaded formulation",
+   "area_cm2": null,
+   "how": "0.100 mL × 37.5 mg/mL = 3.75 mg LA",
+   "evidence": "The prepared formulation containing LA (100 μL) was added to dialysis tubing"
+  },
+  {
+   "test": "Cumulative LA release relative to loaded LA",
+   "label": "MDOPG24",
+   "dose_mg": 3.75,
+   "sample_amount": "100 μL LA-loaded formulation",
+   "area_cm2": null,
+   "how": "0.100 mL × 37.5 mg/mL = 3.75 mg LA",
+   "evidence": "The prepared formulation containing LA (100 μL) was added to dialysis tubing"
+  }
+ ],
+ "flags": [
+  "原文给出成品 LA 浓度，未报告成品密度。各载药配方以加药前载体的理想混合密度 ρ 近似成品密度。采用的密度为 C17MGE 1.00（缺省值）、各磷脂 1.03、乙醇 0.789、Tween 80 1.07 g/mL。LA 质量百分比按 100 × 0.0375 / ρ 计算，其余质量按表 III 的载体比例分配。",
+  "每个透析管的 3.75 mg LA 均由原文浓度和取样体积直接计算，与密度估算无关。20 mL 含 0.02% Tween 80 的 PBS 为管外释放介质。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1+prompt_norm_v1b_addendum.md"
+}

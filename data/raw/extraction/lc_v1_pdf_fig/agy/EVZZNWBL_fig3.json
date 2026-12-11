@@ -1,0 +1,571 @@
+{
+ "task_id": "EVZZNWBL_fig3",
+ "image_size": [
+  890,
+  631
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "release",
+   "plot_bbox_px": [
+    105,
+    36,
+    860,
+    535
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 105
+     },
+     {
+      "value": 24,
+      "px": 178
+     },
+     {
+      "value": 48,
+      "px": 250
+     },
+     {
+      "value": 72,
+      "px": 323
+     },
+     {
+      "value": 96,
+      "px": 395
+     },
+     {
+      "value": 120,
+      "px": 468
+     },
+     {
+      "value": 144,
+      "px": 540
+     },
+     {
+      "value": 168,
+      "px": 613
+     },
+     {
+      "value": 192,
+      "px": 686
+     },
+     {
+      "value": 216,
+      "px": 759
+     },
+     {
+      "value": 240,
+      "px": 831
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Clonidine release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 535
+     },
+     {
+      "value": 20,
+      "px": 435
+     },
+     {
+      "value": 40,
+      "px": 336
+     },
+     {
+      "value": 60,
+      "px": 236
+     },
+     {
+      "value": 80,
+      "px": 137
+     },
+     {
+      "value": 100,
+      "px": 36
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "F2",
+     "label": "F2",
+     "style": "filled black squares, accompanied by a solid black theoretical fit curve (Theory)",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        105,
+        535
+       ]
+      },
+      {
+       "x": 6,
+       "y": 23.2,
+       "y_err": 2.1,
+       "px": [
+        123,
+        419
+       ]
+      },
+      {
+       "x": 12,
+       "y": 29.5,
+       "y_err": null,
+       "px": [
+        142,
+        388
+       ]
+      },
+      {
+       "x": 24,
+       "y": 39.8,
+       "y_err": 1.5,
+       "px": [
+        178,
+        337
+       ]
+      },
+      {
+       "x": 48,
+       "y": 60.6,
+       "y_err": 2.2,
+       "px": [
+        250,
+        233
+       ]
+      },
+      {
+       "x": 72,
+       "y": 74.6,
+       "y_err": 2.2,
+       "px": [
+        323,
+        163
+       ]
+      },
+      {
+       "x": 96,
+       "y": 82.8,
+       "y_err": 2.2,
+       "px": [
+        396,
+        122
+       ]
+      },
+      {
+       "x": 144,
+       "y": 90.1,
+       "y_err": 1.6,
+       "px": [
+        541,
+        86
+       ]
+      },
+      {
+       "x": 240,
+       "y": 92.8,
+       "y_err": 2.4,
+       "px": [
+        831,
+        73
+       ]
+      }
+     ],
+     "note": "All five series overlap at (0, 0). Partially overlaps with F8 at 96 h (F2 slightly below F8) and 144 h (F2 slightly above F8; bottom error bar cap hidden inside F8)."
+    },
+    {
+     "legend": "F8",
+     "label": "F8",
+     "style": "filled black circles, accompanied by a solid black theoretical fit curve (Theory)",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        105,
+        535
+       ]
+      },
+      {
+       "x": 6,
+       "y": 28.0,
+       "y_err": 3.4,
+       "px": [
+        123,
+        396
+       ]
+      },
+      {
+       "x": 12,
+       "y": 35.8,
+       "y_err": null,
+       "px": [
+        142,
+        357
+       ]
+      },
+      {
+       "x": 24,
+       "y": 47.8,
+       "y_err": 1.8,
+       "px": [
+        178,
+        297
+       ]
+      },
+      {
+       "x": 48,
+       "y": 65.5,
+       "y_err": 2.9,
+       "px": [
+        250,
+        208
+       ]
+      },
+      {
+       "x": 72,
+       "y": 78.2,
+       "y_err": 2.5,
+       "px": [
+        323,
+        145
+       ]
+      },
+      {
+       "x": 96,
+       "y": 83.4,
+       "y_err": 2.0,
+       "px": [
+        396,
+        119
+       ]
+      },
+      {
+       "x": 144,
+       "y": 88.9,
+       "y_err": null,
+       "px": [
+        541,
+        92
+       ]
+      },
+      {
+       "x": 240,
+       "y": 88.8,
+       "y_err": 1.6,
+       "px": [
+        831,
+        92
+       ]
+      }
+     ],
+     "note": "All five series overlap at (0, 0). Partially overlaps with F2 at 96 h and 144 h; at 144 h any error bar is obscured by the overlapping F2 marker and fit curves."
+    },
+    {
+     "legend": "F9",
+     "label": "F9",
+     "style": "open black circles, accompanied by a solid black theoretical fit curve (Theory)",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        105,
+        535
+       ]
+      },
+      {
+       "x": 6,
+       "y": 15.7,
+       "y_err": null,
+       "px": [
+        123,
+        457
+       ]
+      },
+      {
+       "x": 12,
+       "y": 24.6,
+       "y_err": 3.3,
+       "px": [
+        142,
+        412
+       ]
+      },
+      {
+       "x": 24,
+       "y": 32.0,
+       "y_err": null,
+       "px": [
+        178,
+        376
+       ]
+      },
+      {
+       "x": 48,
+       "y": 45.5,
+       "y_err": null,
+       "px": [
+        250,
+        308
+       ]
+      },
+      {
+       "x": 72,
+       "y": 56.2,
+       "y_err": null,
+       "px": [
+        323,
+        255
+       ]
+      },
+      {
+       "x": 96,
+       "y": 64.2,
+       "y_err": null,
+       "px": [
+        396,
+        215
+       ]
+      },
+      {
+       "x": 144,
+       "y": 75.2,
+       "y_err": 1.4,
+       "px": [
+        541,
+        160
+       ]
+      },
+      {
+       "x": 240,
+       "y": 81.2,
+       "y_err": 2.0,
+       "px": [
+        831,
+        130
+       ]
+      }
+     ],
+     "note": "All five series overlap at (0, 0). At 6 h, the F9 open circle overlaps heavily with the F11 open square at [123, 458]; no separate error bar beyond F11's is distinguishable for F9 at 6 h, and error bars at 24–96 h are smaller than the marker."
+    },
+    {
+     "legend": "F10",
+     "label": "F10",
+     "style": "open black downward-pointing triangles, accompanied by a solid black theoretical fit curve (Theory)",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        105,
+        535
+       ]
+      },
+      {
+       "x": 6,
+       "y": 12.2,
+       "y_err": 3.2,
+       "px": [
+        123,
+        474
+       ]
+      },
+      {
+       "x": 12,
+       "y": 16.4,
+       "y_err": 2.1,
+       "px": [
+        142,
+        453
+       ]
+      },
+      {
+       "x": 24,
+       "y": 22.2,
+       "y_err": 2.0,
+       "px": [
+        178,
+        424
+       ]
+      },
+      {
+       "x": 48,
+       "y": 30.2,
+       "y_err": 2.8,
+       "px": [
+        250,
+        384
+       ]
+      },
+      {
+       "x": 72,
+       "y": 35.2,
+       "y_err": 2.1,
+       "px": [
+        323,
+        360
+       ]
+      },
+      {
+       "x": 96,
+       "y": 39.4,
+       "y_err": 1.4,
+       "px": [
+        396,
+        339
+       ]
+      },
+      {
+       "x": 144,
+       "y": 47.2,
+       "y_err": 2.8,
+       "px": [
+        541,
+        300
+       ]
+      },
+      {
+       "x": 240,
+       "y": 55.7,
+       "y_err": 2.9,
+       "px": [
+        831,
+        257
+       ]
+      }
+     ],
+     "note": "All five series overlap at (0, 0). At 6 h, the upper error bar cap is obscured inside the F9/F11 marker cluster above, so y_err is read from the symmetric lower error bar."
+    },
+    {
+     "legend": "F11",
+     "label": "F11",
+     "style": "open black squares, accompanied by a solid black theoretical fit curve (Theory)",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        105,
+        535
+       ]
+      },
+      {
+       "x": 6,
+       "y": 15.5,
+       "y_err": 2.1,
+       "px": [
+        123,
+        458
+       ]
+      },
+      {
+       "x": 12,
+       "y": 20.3,
+       "y_err": 1.7,
+       "px": [
+        142,
+        434
+       ]
+      },
+      {
+       "x": 24,
+       "y": 27.9,
+       "y_err": 1.2,
+       "px": [
+        178,
+        396
+       ]
+      },
+      {
+       "x": 48,
+       "y": 38.3,
+       "y_err": 2.0,
+       "px": [
+        250,
+        344
+       ]
+      },
+      {
+       "x": 72,
+       "y": 43.4,
+       "y_err": 2.7,
+       "px": [
+        323,
+        319
+       ]
+      },
+      {
+       "x": 96,
+       "y": 49.6,
+       "y_err": 2.3,
+       "px": [
+        396,
+        288
+       ]
+      },
+      {
+       "x": 144,
+       "y": 56.5,
+       "y_err": 2.0,
+       "px": [
+        541,
+        254
+       ]
+      },
+      {
+       "x": 240,
+       "y": 63.6,
+       "y_err": 2.2,
+       "px": [
+        831,
+        218
+       ]
+      }
+     ],
+     "note": "All five series overlap at (0, 0). Overlaps with F9 at 6 h."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "The legend entry 'Theory' (solid black line) indicates the theoretical model fit curves drawn for each of the five experimental series (F2, F8, F9, F10, F11), not an independent experimental formulation series. Note that F11 (open squares) lies above F10 (open downward triangles) throughout the plot, and F2 crosses above F8 between 96 h and 144 h."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "EVZZNWBL_fig3.png",
+  "size": [
+   890,
+   631
+  ],
+  "scale": 2,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

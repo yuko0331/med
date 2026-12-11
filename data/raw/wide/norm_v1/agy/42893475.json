@@ -1,0 +1,445 @@
+{
+ "study_id": "42893475",
+ "formulations": [
+  {
+   "label": "F0",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 38.89,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 38.89,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 11.11,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 11.11,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "OA-free screening precursor (0 wt% OA). Basal lipid precursor prepared at relative mass ratio SPC:SMO:ethanol:DMSO = 35:35:10:10 (90 parts total, normalized to 100 wt%)."
+  },
+  {
+   "label": "F1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OA",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 2.0,
+     "how": "reported"
+    },
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 38.11,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 38.11,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.89,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 10.89,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "2 wt% OA defined as W_OA / (W_basal + W_OA) * 100%; remaining 98 wt% is the basal matrix (SPC:SMO:ethanol:DMSO = 35:35:10:10 by mass)."
+  },
+  {
+   "label": "Blank LLC",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OA",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 5.0,
+     "how": "reported"
+    },
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 36.94,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 36.94,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.56,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 10.56,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Peptide-free F2 precursor matrix containing 5 wt% OA (W_OA / (W_basal + W_OA) * 100%) and 95 wt% basal matrix (SPC:SMO:ethanol:DMSO = 35:35:10:10 by mass)."
+  },
+  {
+   "label": "F3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OA",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 35.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 35.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "10 wt% OA defined as W_OA / (W_basal + W_OA) * 100%; remaining 90 wt% is the basal matrix (SPC:SMO:ethanol:DMSO = 35:35:10:10 by mass)."
+  },
+  {
+   "label": "VDAP-LLC",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OA",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 4.95,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 36.58,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 36.58,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.45,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 10.45,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Vpr-derived antitumor peptide (VDAP)",
+     "wt_pct": 1.0,
+     "raw": "10 mg g−1",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "VDAP loaded into the F2 precursor at a final peptide concentration of 10 mg/g (1.00 wt%); F2 vehicle components scaled by 0.99 (unrounded SPC and SMO are 36.575 wt% each). Assumes the DMSO used to pre-disperse VDAP is part of the formulation's DMSO fraction."
+  },
+  {
+   "label": "semaglutide-loaded LLC",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OA",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 4.95,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 36.58,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 36.58,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.45,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 10.45,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "semaglutide",
+     "wt_pct": 1.0,
+     "raw": "10 mg g−1",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "Non-cationic peptide control replacing VDAP with semaglutide while maintaining the same F2 LLC/OA vehicle composition and 10 mg/g (1.00 wt%) final peptide concentration; vehicle components scaled by 0.99."
+  },
+  {
+   "label": "Cy5.5-labeled VDAP-LLC",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OA",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 5.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 36.94,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 36.94,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.56,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 10.56,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Fluorescence-tracking variant prepared from the F2 precursor vehicle (values shown are on a peptide-free vehicle basis) and Cy5.5-labeled VDAP (1:1 feed molar conjugation of VDAP with Cy5.5-SE). The final loading concentration of Cy5.5-labeled VDAP in the precursor is not reported in the article, so the labeled-peptide wt% is missing and vehicle components could not be scaled for drug loading."
+  },
+  {
+   "label": "F2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OA",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 5.0,
+     "how": "reported"
+    },
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 36.94,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 36.94,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.56,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 10.56,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Optimal blank precursor matrix (also denoted Blank LLC) containing 5 wt% OA (W_OA / (W_basal + W_OA) * 100%) and 95 wt% basal matrix (SPC:SMO:ethanol:DMSO = 35:35:10:10 by mass)."
+  }
+ ],
+ "doses": [
+  {
+   "test": "Fixed pH 7.4",
+   "label": "VDAP-LLC",
+   "dose_mg": null,
+   "sample_amount": "0.1 mL precursor",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "The VDAP-LLC precursor (0.1 mL) was injected into 10 mL of pre-warmed release media at 37°C to establish strict sink conditions."
+  },
+  {
+   "test": "Fixed pH 7.4",
+   "label": "semaglutide-loaded LLC",
+   "dose_mg": null,
+   "sample_amount": "same depot mass as 0.1 mL VDAP-LLC precursor",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "Semaglutide-loaded LLC was evaluated in parallel under the same release conditions, including the same depot mass, release-medium volume, buffer composition, temperature, orbital agitation, sampling schedule, and medium-replacement procedure."
+  },
+  {
+   "test": "Fixed pH 6.5",
+   "label": "VDAP-LLC",
+   "dose_mg": null,
+   "sample_amount": "0.1 mL precursor",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "The VDAP-LLC precursor (0.1 mL) was injected into 10 mL of pre-warmed release media at 37°C to establish strict sink conditions."
+  },
+  {
+   "test": "Fixed pH 6.5",
+   "label": "semaglutide-loaded LLC",
+   "dose_mg": null,
+   "sample_amount": "same depot mass as 0.1 mL VDAP-LLC precursor",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "Semaglutide-loaded LLC was evaluated in parallel under the same release conditions, including the same depot mass, release-medium volume, buffer composition, temperature, orbital agitation, sampling schedule, and medium-replacement procedure."
+  },
+  {
+   "test": "Fixed pH 5.0",
+   "label": "VDAP-LLC",
+   "dose_mg": null,
+   "sample_amount": "0.1 mL precursor",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "The VDAP-LLC precursor (0.1 mL) was injected into 10 mL of pre-warmed release media at 37°C to establish strict sink conditions."
+  },
+  {
+   "test": "Fixed pH 5.0",
+   "label": "semaglutide-loaded LLC",
+   "dose_mg": null,
+   "sample_amount": "same depot mass as 0.1 mL VDAP-LLC precursor",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "Semaglutide-loaded LLC was evaluated in parallel under the same release conditions, including the same depot mass, release-medium volume, buffer composition, temperature, orbital agitation, sampling schedule, and medium-replacement procedure."
+  },
+  {
+   "test": "Stepwise pH challenge",
+   "label": "VDAP-LLC",
+   "dose_mg": null,
+   "sample_amount": "0.1 mL precursor",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "The VDAP-LLC precursor (0.1 mL) was injected into 10 mL of pre-warmed release media at 37°C ... For the step-wise pH challenge (pH-switch experiment), depots were initially incubated in pH 7.4 PBS for 24 h, followed by a complete medium replacement with pH 5.0 acetate buffer."
+  }
+ ],
+ "flags": [
+  "Supporting Information Table S1 (referenced in the text for F0-F3 compositions) is not included in the main article text; compositions were derived from the Experimental Section formula W_OA / (W_basal + W_OA) * 100% and basal matrix mass ratio SPC:SMO:ethanol:DMSO = 35:35:10:10 (90 parts total).",
+  "F2 and Blank LLC appear as separate labels in FORMULATIONS and denote the identical optimal peptide-free 5 wt% OA precursor.",
+  "For VDAP-LLC and semaglutide-loaded LLC, the Experimental Section states that peptide was molecularly dispersed in DMSO and blended into the precursor to yield a final concentration of 10 mg/g while maintaining the LLC/OA composition; we treated this DMSO as part of the formulation's existing DMSO fraction (scaling F2 by 0.99), which should be verified against Table S1 if available.",
+  "For Cy5.5-labeled VDAP-LLC, the final loading concentration of Cy5.5-labeled VDAP in the precursor is not reported in the main text, so complete is set to false.",
+  "In vitro release tests report cumulative % release (NON_PERCENT_SERIES is empty) and specify precursor sample volume (0.1 mL) with mass-based drug loading (10 mg/g), without stating precursor density or depot mass in mg; dose_mg is therefore left null rather than estimated (~0.99 mg peptide if ideal-mixing component density ~0.985 g/mL is assumed)."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

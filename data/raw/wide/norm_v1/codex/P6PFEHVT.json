@@ -1,0 +1,855 @@
+{
+ "study_id": "P6PFEHVT",
+ "formulations": [
+  {
+   "label": "QII GMO glucose",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution (PBS)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "¹⁴C-glucose",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "假设含药 PBS 密度为 1.00 g/mL。每 100 g 凝胶含 25 g 药液，其中葡萄糖 0.375 g、PBS 24.625 g。GMO 指商品脂质 Myverol 18–99 K。"
+  },
+  {
+   "label": "QII PHYT glucose",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution (PBS)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "¹⁴C-glucose",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "含药 PBS 占凝胶的 25 wt%。按药液密度 1.00 g/mL 换算，葡萄糖占凝胶的 0.375 wt%。"
+  },
+  {
+   "label": "HII PHYT+VitEA glucose",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 71.25,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "vitamin E acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.75,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "aqueous drug solution (PBS)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "¹⁴C-glucose",
+     "wt_pct": 0.38,
+     "raw": "15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "脂质混合物占凝胶的 75 wt%，其中维生素 E 醋酸酯占 5 wt%。含药 PBS 占凝胶的 25 wt%，假设药液密度为 1.00 g/mL。"
+  },
+  {
+   "label": "QII GMO Allura Red",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution (PBS)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Allura Red AC",
+     "wt_pct": 0.38,
+     "raw": "Allura Red AC, 15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按含药 PBS 占 25 wt%、密度为 1.00 g/mL 换算。药物质量按原文使用的 Allura Red AC 二钠盐计。"
+  },
+  {
+   "label": "QII PHYT Allura Red",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution (PBS)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Allura Red AC",
+     "wt_pct": 0.38,
+     "raw": "Allura Red AC, 15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按含药 PBS 占 25 wt%、密度为 1.00 g/mL 换算。药物质量按二钠盐计。"
+  },
+  {
+   "label": "HII PHYT+VitEA Allura Red",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 71.25,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "vitamin E acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.75,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "aqueous drug solution (PBS)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Allura Red AC",
+     "wt_pct": 0.38,
+     "raw": "Allura Red AC, 15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "75 wt% 脂质按 95∶5 拆分。含药 PBS 占 25 wt%，假设密度为 1.00 g/mL。药物质量按二钠盐计。"
+  },
+  {
+   "label": "QII GMO FD-4",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution (PBS)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 4 (FD-4)",
+     "wt_pct": 0.38,
+     "raw": "FD-4, 15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "含药 PBS 占 25 wt%，假设药液密度为 1.00 g/mL。"
+  },
+  {
+   "label": "QII PHYT FD-4",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution (PBS)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 4 (FD-4)",
+     "wt_pct": 0.38,
+     "raw": "FD-4, 15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "含药 PBS 占 25 wt%，假设药液密度为 1.00 g/mL。"
+  },
+  {
+   "label": "HII PHYT+VitEA FD-4",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 71.25,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "vitamin E acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.75,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "aqueous drug solution (PBS)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 4 (FD-4)",
+     "wt_pct": 0.38,
+     "raw": "FD-4, 15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "75 wt% 脂质按 95∶5 拆分。含药 PBS 占 25 wt%，假设药液密度为 1.00 g/mL。可定量释放的重复样品少于 3 个。"
+  },
+  {
+   "label": "QII GMO FD-20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution (PBS)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 20 (FD-20)",
+     "wt_pct": 0.38,
+     "raw": "FD-20, 15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "含药 PBS 占 25 wt%，假设药液密度为 1.00 g/mL。"
+  },
+  {
+   "label": "QII PHYT FD-20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution (PBS)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 20 (FD-20)",
+     "wt_pct": 0.38,
+     "raw": "FD-20, 15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "含药 PBS 占 25 wt%，假设药液密度为 1.00 g/mL。可定量释放的重复样品少于 3 个。"
+  },
+  {
+   "label": "HII PHYT+VitEA FD-20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 71.25,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "vitamin E acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.75,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "aqueous drug solution (PBS)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 20 (FD-20)",
+     "wt_pct": 0.38,
+     "raw": "FD-20, 15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "75 wt% 脂质按 95∶5 拆分。含药 PBS 占 25 wt%，假设药液密度为 1.00 g/mL。12 天内释放量低于定量限。"
+  },
+  {
+   "label": "QII GMO FD-70",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution (PBS)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 70 (FD-70)",
+     "wt_pct": 0.38,
+     "raw": "FD-70, 15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "含药 PBS 占 25 wt%，假设药液密度为 1.00 g/mL。图 3E 仅展示可定量的个别样品数据。"
+  },
+  {
+   "label": "QII PHYT FD-70",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 75.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous drug solution (PBS)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 70 (FD-70)",
+     "wt_pct": 0.38,
+     "raw": "FD-70, 15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "含药 PBS 占 25 wt%，假设药液密度为 1.00 g/mL。释放过慢，未获得可定量的释放数据。"
+  },
+  {
+   "label": "HII PHYT+VitEA FD-70",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 71.25,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "vitamin E acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 3.75,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "aqueous drug solution (PBS)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.62,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "FITC-dextran 70 (FD-70)",
+     "wt_pct": 0.38,
+     "raw": "FD-70, 15.0 mg/mL in PBS",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "75 wt% 脂质按 95∶5 拆分。含药 PBS 占 25 wt%，假设药液密度为 1.00 g/mL。释放过慢，未获得可定量的释放数据。"
+  },
+  {
+   "label": "QII GMO precursor",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "Myverol 18–99 K",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 90.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous glucose solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 8.33,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "glucose (unlabeled + ¹⁴C-glucose)",
+     "wt_pct": 1.67,
+     "raw": "167 mg/mL glucose; 1 µCi ¹⁴C-glucose mixed with unlabeled glucose",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "给药前葡萄糖水溶液占 10 wt%。假设药液密度为 1.00 g/mL，每 100 g 前体含总葡萄糖 1.67 g，包括示踪葡萄糖。"
+  },
+  {
+   "label": "QII PHYT precursor",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 90.0,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous glucose solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 8.33,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "glucose (unlabeled + ¹⁴C-glucose)",
+     "wt_pct": 1.67,
+     "raw": "167 mg/mL glucose; 1 µCi ¹⁴C-glucose mixed with unlabeled glucose",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "给药前葡萄糖水溶液占 10 wt%。假设药液密度为 1.00 g/mL，每 100 g 前体含总葡萄糖 1.67 g，包括示踪葡萄糖。"
+  },
+  {
+   "label": "HII PHYT+VitEA precursor",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 85.5,
+     "how": "reported"
+    },
+    {
+     "raw": "vitamin E acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": 4.5,
+     "how": "reported"
+    },
+    {
+     "raw": "aqueous glucose solution",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 8.33,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "glucose (unlabeled + ¹⁴C-glucose)",
+     "wt_pct": 1.67,
+     "raw": "167 mg/mL glucose; 1 µCi ¹⁴C-glucose mixed with unlabeled glucose",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "第 2.5.1 节直接给出两种脂质占前体的质量百分比。该节简称 vitamin E，按文中 VitEA 的定义映射为维生素 E 醋酸酯。葡萄糖水溶液占 10 wt%，假设密度为 1.00 g/mL，药物按总葡萄糖计。"
+  },
+  {
+   "label": "PHYT",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "PBS / SGF / SIF (PC) / SIF (LPC)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "表 1 中起始脂质全部为 phytantriol。四种介质分别接触脂质，37 °C 时界面均形成 QII 凝胶。原文未给出界面吸收的介质量，无法求得水合样品的质量分数。"
+  },
+  {
+   "label": "GMO",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "PBS / SGF / SIF (PC) / SIF (LPC)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "表 1 中起始脂质全部为 Myverol 18–99 K。四种介质分别接触脂质，37 °C 时界面均形成 QII 凝胶。原文未给出水合样品的水相质量分数。"
+  },
+  {
+   "label": "PHYT + VitEA",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "vitamin E acetate",
+     "canonical": "vitamin_E_acetate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "PBS / SGF / SIF (PC) / SIF (LPC)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "表 1 浸液实验的起始脂质混合物含 10 wt% 维生素 E 醋酸酯，余下 90 wt% 为 phytantriol。37 °C 时四种介质均对应 HII 凝胶。水合后脂质所占比例未知，无法将 90∶10 换算为整个凝胶的质量百分比。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Glucose release into PBS",
+   "label": "QII GMO glucose",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "micro-beaker with an approximate volume of 400 µL, and a single open face circular face with fixed surface area of 50.2 mm²"
+  },
+  {
+   "test": "Glucose release into PBS",
+   "label": "QII PHYT glucose",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "micro-beaker with an approximate volume of 400 µL, and a single open face circular face with fixed surface area of 50.2 mm²"
+  },
+  {
+   "test": "Glucose release into PBS",
+   "label": "HII PHYT+VitEA glucose",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "micro-beaker with an approximate volume of 400 µL, and a single open face circular face with fixed surface area of 50.2 mm²"
+  },
+  {
+   "test": "Allura Red release into PBS",
+   "label": "QII GMO Allura Red",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "micro-beaker with an approximate volume of 400 µL, and a single open face circular face with fixed surface area of 50.2 mm²"
+  },
+  {
+   "test": "Allura Red release into PBS",
+   "label": "QII PHYT Allura Red",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "micro-beaker with an approximate volume of 400 µL, and a single open face circular face with fixed surface area of 50.2 mm²"
+  },
+  {
+   "test": "Allura Red release into PBS",
+   "label": "HII PHYT+VitEA Allura Red",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "micro-beaker with an approximate volume of 400 µL, and a single open face circular face with fixed surface area of 50.2 mm²"
+  },
+  {
+   "test": "FD-4 release into PBS",
+   "label": "QII GMO FD-4",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "micro-beaker with an approximate volume of 400 µL, and a single open face circular face with fixed surface area of 50.2 mm²"
+  },
+  {
+   "test": "FD-4 release into PBS",
+   "label": "QII PHYT FD-4",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "micro-beaker with an approximate volume of 400 µL, and a single open face circular face with fixed surface area of 50.2 mm²"
+  },
+  {
+   "test": "FD-4 release into PBS",
+   "label": "HII PHYT+VitEA FD-4",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "micro-beaker with an approximate volume of 400 µL, and a single open face circular face with fixed surface area of 50.2 mm²"
+  },
+  {
+   "test": "FD-20 release into PBS",
+   "label": "QII GMO FD-20",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "micro-beaker with an approximate volume of 400 µL, and a single open face circular face with fixed surface area of 50.2 mm²"
+  },
+  {
+   "test": "FD-20 release into PBS",
+   "label": "QII PHYT FD-20",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "micro-beaker with an approximate volume of 400 µL, and a single open face circular face with fixed surface area of 50.2 mm²"
+  },
+  {
+   "test": "FD-20 release into PBS",
+   "label": "HII PHYT+VitEA FD-20",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "micro-beaker with an approximate volume of 400 µL, and a single open face circular face with fixed surface area of 50.2 mm²"
+  },
+  {
+   "test": "FD-70 release into PBS",
+   "label": "QII GMO FD-70",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "micro-beaker with an approximate volume of 400 µL, and a single open face circular face with fixed surface area of 50.2 mm²"
+  },
+  {
+   "test": "FD-70 release into PBS",
+   "label": "QII PHYT FD-70",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "micro-beaker with an approximate volume of 400 µL, and a single open face circular face with fixed surface area of 50.2 mm²"
+  },
+  {
+   "test": "FD-70 release into PBS",
+   "label": "HII PHYT+VitEA FD-70",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "micro-beaker with an approximate volume of 400 µL, and a single open face circular face with fixed surface area of 50.2 mm²"
+  },
+  {
+   "test": "Glucose release into hydrochloric acid",
+   "label": "QII GMO glucose",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "The release experiments for glucose from all three matrices were repeated using 0.1 M HCl as the receptor medium"
+  },
+  {
+   "test": "Glucose release into hydrochloric acid",
+   "label": "QII PHYT glucose",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "The release experiments for glucose from all three matrices were repeated using 0.1 M HCl as the receptor medium"
+  },
+  {
+   "test": "Glucose release into hydrochloric acid",
+   "label": "HII PHYT+VitEA glucose",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": 0.502,
+   "how": null,
+   "evidence": "The release experiments for glucose from all three matrices were repeated using 0.1 M HCl as the receptor medium"
+  }
+ ],
+ "flags": [
+  "体外释放凝胶的换算载药量为 3.75 mg/g。约 400 µL 是微烧杯容量，原文未给出每杯实际装入的凝胶质量或体积，因此单杯药物剂量未知。50.2 mm² 是凝胶直接接触介质的面积，折合 0.502 cm²。",
+  "15 种体外凝胶的药物和 PBS 在舍入前分别为 0.375 wt% 和 24.625 wt%。采用中点取偶保留两位小数，分别为 0.38 wt% 和 24.62 wt%。PBS 中的缓冲盐和叠氮化钠一并计入 water。",
+  "前体所用 167 mg/mL 葡萄糖溶液未报告实测密度。1.67 wt% 为按 1.00 g/mL 换算的总葡萄糖估计值。1 µCi 表示示踪剂活度。",
+  "表 1 的三个无药样品按 37 °C 下观察到的水合界面相标记为 gel。各温度及介质对应的相态见表 1，介质进入界面相的质量分数均未报告。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

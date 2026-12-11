@@ -1,0 +1,542 @@
+{
+ "pmid": "22548845",
+ "pmcid": null,
+ "doi": "10.1016/j.ijpharm.2012.04.020",
+ "year": 2012,
+ "journal": "International Journal of Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "In-situ phase-transitioning microemulsion precursor forming a lamellar liquid crystal depot upon aqueous contact for prolonged parenteral delivery"
+ },
+ "system": "Miglyol 812N, Solutol HS 15, Span 80, ethanol, and Milli-Q water",
+ "route": {
+  "intended": "parenteral (extravascular / subcutaneous injection)",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "progesterone",
+   "salt_form": null,
+   "loading_raw": "1% (w/w)",
+   "src": "Section 2.6 text"
+  },
+  {
+   "name": "pertechnetate (99mTc)",
+   "salt_form": "sodium",
+   "loading_raw": "20 MBq/ml",
+   "src": "Section 2.1 and 2.5 text"
+  }
+ ],
+ "comp_unit": "%, w/w (vehicle basis; drug in extra)",
+ "formulations": [
+  {
+   "label": "CE-forming ME",
+   "comp": {
+    "water": 8,
+    "Miglyol 812N": 41,
+    "Solutol HS 15": 34,
+    "Span 80": 11.3,
+    "ethanol": 5.7
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank microemulsion selected from dilution line A",
+   "src": "Table 1"
+  },
+  {
+   "label": "LC-forming ME",
+   "comp": {
+    "water": 20,
+    "Miglyol 812N": 15,
+    "Solutol HS 15": 43.3,
+    "Span 80": 14.5,
+    "ethanol": 7.2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank microemulsion selected from dilution line B",
+   "src": "Table 1"
+  },
+  {
+   "label": "CE_W30",
+   "comp": {
+    "water": 30
+   },
+   "extra": {
+    "Miglyol 812N:surfactant/cosurfactant": "45:55 (w/w)",
+    "Solutol HS 15:Span 80:ethanol": "3:1:0.5 (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Coarse emulsion sample 'CE' from dilution line A with 30% water",
+   "src": "Table 2 and Section 2.2.1, 2.3 text"
+  },
+  {
+   "label": "LC_W23",
+   "comp": {
+    "water": 23
+   },
+   "extra": {
+    "Miglyol 812N:surfactant/cosurfactant": "20:80 (w/w)",
+    "Solutol HS 15:Span 80:ethanol": "3:1:0.5 (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Liquid crystal sample 'LC' from dilution line B with 23% water",
+   "src": "Table 2 and Section 2.2.1, 2.3 text"
+  },
+  {
+   "label": "LC_W30",
+   "comp": {
+    "water": 30
+   },
+   "extra": {
+    "Miglyol 812N:surfactant/cosurfactant": "20:80 (w/w)",
+    "Solutol HS 15:Span 80:ethanol": "3:1:0.5 (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Liquid crystal sample 'LC' from dilution line B with 30% water",
+   "src": "Table 2 and Section 2.2.1, 2.3 text"
+  },
+  {
+   "label": "CE-forming ME_99mTc",
+   "comp": {
+    "water": 8,
+    "Miglyol 812N": 41,
+    "Solutol HS 15": 34,
+    "Span 80": 11.3,
+    "ethanol": 5.7
+   },
+   "extra": {
+    "99mTc": "20 MBq/ml (spiked from 1000 MBq/ml aqueous stock)"
+   },
+   "drug_loaded": true,
+   "note": "CE-forming ME radiolabeled with sodium pertechnetate (99mTc)",
+   "src": "Table 1 and Section 2.5 text"
+  },
+  {
+   "label": "LC-forming ME_99mTc",
+   "comp": {
+    "water": 20,
+    "Miglyol 812N": 15,
+    "Solutol HS 15": 43.3,
+    "Span 80": 14.5,
+    "ethanol": 7.2
+   },
+   "extra": {
+    "99mTc": "20 MBq/ml (spiked from 1000 MBq/ml aqueous stock)"
+   },
+   "drug_loaded": true,
+   "note": "LC-forming ME radiolabeled with sodium pertechnetate (99mTc)",
+   "src": "Table 1 and Section 2.5 text"
+  },
+  {
+   "label": "CE-forming ME_Prog",
+   "comp": {
+    "water": 8,
+    "Miglyol 812N": 41,
+    "Solutol HS 15": 34,
+    "Span 80": 11.3,
+    "ethanol": 5.7
+   },
+   "extra": {
+    "progesterone": "1% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "CE-forming ME loaded with 1% (w/w) progesterone",
+   "src": "Table 1 and Section 2.6 text"
+  },
+  {
+   "label": "LC-forming ME_Prog",
+   "comp": {
+    "water": 20,
+    "Miglyol 812N": 15,
+    "Solutol HS 15": 43.3,
+    "Span 80": 14.5,
+    "ethanol": 7.2
+   },
+   "extra": {
+    "progesterone": "1% (w/w)"
+   },
+   "drug_loaded": true,
+   "note": "LC-forming ME loaded with 1% (w/w) progesterone",
+   "src": "Table 1 and Section 2.6 text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "CE-forming ME",
+   "state": "precursor (8% water)",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation, PLM, DLS, FF-TEM",
+   "src": "Section 3.1, 3.2.2 and Table 2"
+  },
+  {
+   "label": "CE-forming ME",
+   "state": "precursor (8% water)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation, PLM, DLS",
+   "src": "Section 3.1, 3.2.2 and Table 2"
+  },
+  {
+   "label": "LC-forming ME",
+   "state": "precursor (20% water)",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation, PLM, DLS, FF-TEM",
+   "src": "Section 3.1, 3.2.2 and Table 2"
+  },
+  {
+   "label": "LC-forming ME",
+   "state": "precursor (20% water)",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation, PLM, DLS",
+   "src": "Section 3.1, 3.2.2 and Table 2"
+  },
+  {
+   "label": "LC_W23",
+   "state": "water content 23%",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation, PLM, FF-TEM",
+   "src": "Section 3.2.1, 3.2.2 and Table 2"
+  },
+  {
+   "label": "LC_W23",
+   "state": "water content 23%",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation, PLM",
+   "src": "Section 3.2.1, 3.2.2 and Table 2"
+  },
+  {
+   "label": "LC_W30",
+   "state": "water content 30%",
+   "temp_raw": "20 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation, PLM, FF-TEM",
+   "src": "Section 3.2.1, 3.2.2 and Table 2"
+  },
+  {
+   "label": "LC_W30",
+   "state": "water content 30%",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation, PLM",
+   "src": "Section 3.2.1, 3.2.2 and Table 2"
+  },
+  {
+   "label": "LC-forming ME",
+   "state": "ME/water interface upon contact with water (5-30 s)",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM (birefringent LC shell; lamellar on path B)",
+   "src": "Section 3.3 and Fig 4"
+  },
+  {
+   "label": "CE-forming ME_Prog",
+   "state": "precursor stored up to 3 months",
+   "temp_raw": "4, 25, and 40 °C",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation",
+   "src": "Section 2.6 and 3.5 text"
+  },
+  {
+   "label": "LC-forming ME_Prog",
+   "state": "precursor stored up to 3 months",
+   "temp_raw": "4, 25, and 40 °C",
+   "with_drug": true,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "visual observation",
+   "src": "Section 2.6 and 3.5 text"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Pseudo-ternary diagram of Miglyol 812N, water, and Solutol HS 15/Span 80/ethanol (3:1:0.5 w/w) at 20 °C (ME, LC, CE regions)",
+   "src": "Fig 1a"
+  },
+  {
+   "what": "Pseudo-ternary diagram of Miglyol 812N, water, and Solutol HS 15/Span 80/ethanol (3:1:0.5 w/w) at 37 °C (ME, LC, CE regions)",
+   "src": "Fig 1b"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "CE-forming ME",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 57.2,
+   "sd": 0.7,
+   "unit": "mPa s",
+   "cond": "20 °C, 20 rpm, CP-40 cone-plate (Newtonian)",
+   "src": "Table 2"
+  },
+  {
+   "label": "CE-forming ME",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 24.5,
+   "sd": 0.6,
+   "unit": "mPa s",
+   "cond": "37 °C, 20 rpm, CP-40 cone-plate (Newtonian)",
+   "src": "Table 2"
+  },
+  {
+   "label": "CE_W30",
+   "sample": "other",
+   "test": "viscosity",
+   "value": 421.5,
+   "sd": 56.3,
+   "unit": "mPa s",
+   "cond": "20 °C, 20 rpm, CP-40 cone-plate, coarse emulsion (Non-Newtonian)",
+   "src": "Table 2"
+  },
+  {
+   "label": "CE_W30",
+   "sample": "other",
+   "test": "viscosity",
+   "value": 278.2,
+   "sd": 20.4,
+   "unit": "mPa s",
+   "cond": "37 °C, 20 rpm, CP-40 cone-plate, coarse emulsion (Non-Newtonian)",
+   "src": "Table 2"
+  },
+  {
+   "label": "LC-forming ME",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 92.5,
+   "sd": 1.4,
+   "unit": "mPa s",
+   "cond": "20 °C, 20 rpm, CP-40 cone-plate (Newtonian)",
+   "src": "Table 2"
+  },
+  {
+   "label": "LC-forming ME",
+   "sample": "precursor",
+   "test": "viscosity",
+   "value": 43.2,
+   "sd": 2.1,
+   "unit": "mPa s",
+   "cond": "37 °C, 20 rpm, CP-40 cone-plate (Newtonian)",
+   "src": "Table 2"
+  },
+  {
+   "label": "LC_W23",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 698.5,
+   "sd": 23.0,
+   "unit": "mPa s",
+   "cond": "20 °C, 20 rpm, CP-40 cone-plate (Non-Newtonian)",
+   "src": "Table 2"
+  },
+  {
+   "label": "LC_W23",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 254.0,
+   "sd": 11.1,
+   "unit": "mPa s",
+   "cond": "37 °C, 20 rpm, CP-40 cone-plate (Non-Newtonian)",
+   "src": "Table 2"
+  },
+  {
+   "label": "LC_W30",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 823.5,
+   "sd": 19.5,
+   "unit": "mPa s",
+   "cond": "20 °C, 20 rpm, CP-40 cone-plate (Non-Newtonian)",
+   "src": "Table 2"
+  },
+  {
+   "label": "LC_W30",
+   "sample": "gel",
+   "test": "viscosity",
+   "value": 357.2,
+   "sd": 10.2,
+   "unit": "mPa s",
+   "cond": "37 °C, 20 rpm, CP-40 cone-plate (Non-Newtonian)",
+   "src": "Table 2"
+  }
+ ],
+ "release": [
+  {
+   "test": "99mTc release (gamma-scintigraphy)",
+   "labels": [
+    "CE-forming ME_99mTc",
+    "LC-forming ME_99mTc"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "100 µl formulation",
+   "medium": "distilled water",
+   "medium_ph": null,
+   "volume_ml": 5,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": null,
+   "duration_raw": "3 h",
+   "sampling_raw": "every 1 min for first 1 h, then every 5 min for next 2 h",
+   "figure": "Fig 6",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "CE-forming ME_99mTc",
+     "model": "first-order",
+     "params": "t1/2 < 10 min",
+     "src": "Section 3.4 text"
+    },
+    {
+     "label": "LC-forming ME_99mTc",
+     "model": "first-order",
+     "params": "t1/2 > 90 min",
+     "src": "Section 3.4 text"
+    }
+   ]
+  },
+  {
+   "test": "progesterone release (Franz diffusion cell)",
+   "labels": [
+    "CE-forming ME_Prog",
+    "LC-forming ME_Prog"
+   ],
+   "apparatus": "franz_cell",
+   "mwco_kda": 12.4,
+   "sample": "2 ml (1.1 cm thick slab, 1.77 cm2 area)",
+   "medium": "40% PG in water (v/v)",
+   "medium_ph": null,
+   "volume_ml": 12,
+   "temp_c": 37,
+   "agitation": "magnetic stirring",
+   "replacement": "1 ml withdrawn and replaced with equal volume of fresh media",
+   "duration_raw": "10 days",
+   "sampling_raw": null,
+   "figure": "Fig 7",
+   "points": [
+    {
+     "label": "LC-forming ME_Prog",
+     "t_raw": 10,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 8,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.5 text"
+    },
+    {
+     "label": "CE-forming ME_Prog",
+     "t_raw": 10,
+     "t_unit": "day",
+     "op": "=",
+     "pct": 12,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.5 text"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "CE-forming ME_Prog",
+     "model": "first-order",
+     "params": "R2 >= 0.999 (best fit across all curves in Fig 7)",
+     "src": "Section 3.5 text"
+    },
+    {
+     "label": "LC-forming ME_Prog",
+     "model": "first-order",
+     "params": "R2 >= 0.999 (best fit across all curves in Fig 7)",
+     "src": "Section 3.5 text"
+    },
+    {
+     "label": "CE-forming ME_Prog",
+     "model": "Higuchi",
+     "params": "R2 < 0.96 (across all curves in Fig 7)",
+     "src": "Section 3.5 text"
+    },
+    {
+     "label": "LC-forming ME_Prog",
+     "model": "Higuchi",
+     "params": "R2 < 0.96 (across all curves in Fig 7)",
+     "src": "Section 3.5 text"
+    },
+    {
+     "label": "CE-forming ME_Prog",
+     "model": "Korsmeyer-Peppas",
+     "params": "R2 = 0.993-0.996, n = 0.647-0.727 (across all curves in Fig 7)",
+     "src": "Section 3.5 text"
+    },
+    {
+     "label": "LC-forming ME_Prog",
+     "model": "Korsmeyer-Peppas",
+     "params": "R2 = 0.993-0.996, n = 0.647-0.727 (across all curves in Fig 7)",
+     "src": "Section 3.5 text"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 6: 99mTc radioactivity remaining curves of 2 formulations (LC-forming ME and CE-forming ME) over 180 min (3 h)",
+  "Fig 7: cumulative progesterone release curves of 3 systems (CE-forming ME, LC-forming ME, and Miglyol 812N oil solution control) over 240 h (10 days)"
+ ],
+ "flags": [
+  "Label mapping: CE_W30, LC_W23, LC_W30 denote Table 2 diluted samples; _99mTc and _Prog suffixes denote radiolabeled and progesterone-loaded Table 1 MEs.",
+  "Control in Fig 7 (1% w/w progesterone in Miglyol 812N oil solution) is not an LC formulation; showed slowest release (no numerical % in text).",
+  "Non-physiological release medium in Franz cell test: 40% (v/v) propylene glycol in water used to maintain progesterone sink conditions.",
+  "Gamma-scintigraphy (Fig 6) tracks 99mTc loss from Petri-dish injection area; CE-forming ME decline reflects both vehicle spreading and release.",
+  "Lamellar (Lalpha) phase assigned from PLM birefringence and FF-TEM lamellar structure in Section 3.2.2; no SAXS was performed.",
+  "Minor text discrepancies: viscosity n=3 in Section 2.3.1 vs n=6 in Table 2; dialysis MWCO 12,000 in Section 2.1 vs 12,400 in Section 2.6.",
+  "PDF text extraction omitted Greek mu prefix in several volume/concentration units (e.g., 500 ul, 100 ul, 30 ul, 50 ug/ml)."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

@@ -1,0 +1,109 @@
+{
+ "study_id": "30607333",
+ "formulations": [
+  {
+   "label": "LLCPNPs",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Isoleucine-Proline-Proline (IPP)",
+     "wt_pct": null,
+     "raw": "IPP was allowed to react with equilmolar concentration of SPC",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按 IPP 325.41 g/mol、SPC 775 g/mol 换算，等摩尔投料对应干基 IPP 29.57 wt%、SPC 70.43 wt%。乙醇在水化前已除去。原文未注明释放样品的 3 mg/ml 指总固体还是 IPP。若指按投料比保留的总固体，按水性分散液密度 1.00 g/mL 计算，测试样品含 SPC 0.21 wt%、IPP 0.09 wt%、水 99.70 wt%。"
+  },
+  {
+   "label": "ENPs",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "空白颗粒采用相同的水化方法制备，未加入 IPP。原文未给出该分散液的 SPC 浓度或 SPC 与水的质量比。"
+  },
+  {
+   "label": "free IPP",
+   "state": "solution",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phosphate buffer solution (pH 7.4)",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Isoleucine-Proline-Proline (IPP)",
+     "wt_pct": null,
+     "raw": "free IPP",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "游离 IPP 在同一磷酸盐缓冲释放介质中测试。原文未单独说明对照供体液的配制方法或 IPP 浓度。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "IPP release by dynamic dialysis",
+   "label": "LLCPNPs",
+   "dose_mg": null,
+   "sample_amount": "LLCPNPs dispersion (2 ml, 3 mg/ml)",
+   "area_cm2": null,
+   "how": "2 mL × 3 mg/mL = 6 mg。若浓度指总 IPP，每袋剂量为 6 mg。若浓度指总固体，且保留等摩尔投料比，每袋名义 IPP 剂量为 6 × 325.41 / (325.41 + 775) = 1.77 mg。原文未明确浓度基准。",
+   "evidence": "sealing of LLCPNPs dispersion (2 ml, 3 mg/ml) in a dialysis bag"
+  },
+  {
+   "test": "Free IPP comparator in the same release medium",
+   "label": "free IPP",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": null,
+   "how": null,
+   "evidence": "The release behavior of the free IPP in the release medium was assayed for comparison."
+  }
+ ],
+ "flags": [
+  "93.72% 表示已结合 IPP 占总 IPP 的比例。原文仅在测定结合率时描述了游离 IPP 的分离，未说明释放试验前也进行了分离。",
+  "200 mL 是袋外释放介质体积。游离 IPP 对照的取样量和剂量均未单独报告。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1+prompt_norm_v1b_addendum.md"
+}

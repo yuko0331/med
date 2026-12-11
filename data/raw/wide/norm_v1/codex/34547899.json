@@ -1,0 +1,740 @@
+{
+ "study_id": "34547899",
+ "formulations": [
+  {
+   "label": "MO_blank_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 60.0,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 40.0,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "60 mg MO 加 40 μL 水。水密度按 1.00 g/mL 计，总质量为 100 mg。"
+  },
+  {
+   "label": "MO_DPH_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 60.0,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "DPH aqueous stock",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 39.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "diphenhydramine hydrochloride",
+     "wt_pct": 1.0,
+     "raw": "DPH, 1 mg per 100 mg of hydrated gel",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按储备液密度 1.00 g/mL 和文中标称载量，40 μL 储备液约含 1 mg DPH 和 39 mg 水。"
+  },
+  {
+   "label": "MO_CBX_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 60.0,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "CBX aqueous stock",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 39.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "carbinoxamine maleate",
+     "wt_pct": 1.0,
+     "raw": "CBX, 1 mg per 100 mg of hydrated gel",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按储备液密度 1.00 g/mL 和文中标称载量，40 μL 储备液约含 1 mg CBX 和 39 mg 水。"
+  },
+  {
+   "label": "MO_CZH_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 59.41,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 39.6,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "cetirizine dihydrochloride",
+     "wt_pct": 0.99,
+     "raw": "CZH, 1 mg added to every 60 mg of MO",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按实际投料归一化。60 mg MO、1 mg CZH 和 40 μL 水合计约 101 mg（水密度 1.00 g/mL）。文中标称载量为 1 wt%。"
+  },
+  {
+   "label": "MO_AZL_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 59.41,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 39.6,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "azelastine hydrochloride",
+     "wt_pct": 0.99,
+     "raw": "AZL, 1 mg added to every 60 mg of MO",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按实际投料归一化。60 mg MO、1 mg AZL 和 40 μL 水合计约 101 mg（水密度 1.00 g/mL）。文中标称载量为 1 wt%。"
+  },
+  {
+   "label": "MPL_blank_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MPL",
+     "canonical": "monopalmitolein",
+     "class": "lipid",
+     "wt_pct": 50.0,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 50.0,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "50 mg MPL 加 50 μL 水。水密度按 1.00 g/mL 计，总质量为 100 mg。"
+  },
+  {
+   "label": "MPL_DPH_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MPL",
+     "canonical": "monopalmitolein",
+     "class": "lipid",
+     "wt_pct": 50.0,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "DPH aqueous stock",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 49.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "diphenhydramine hydrochloride",
+     "wt_pct": 1.0,
+     "raw": "DPH, 1 mg per 100 mg of hydrated gel",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按储备液密度 1.00 g/mL 和文中标称载量，50 μL 储备液约含 1 mg DPH 和 49 mg 水。"
+  },
+  {
+   "label": "MPL_CBX_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MPL",
+     "canonical": "monopalmitolein",
+     "class": "lipid",
+     "wt_pct": 50.0,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "CBX aqueous stock",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 49.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "carbinoxamine maleate",
+     "wt_pct": 1.0,
+     "raw": "CBX, 1 mg per 100 mg of hydrated gel",
+     "how": "reported"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按储备液密度 1.00 g/mL 和文中标称载量，50 μL 储备液约含 1 mg CBX 和 49 mg 水。"
+  },
+  {
+   "label": "MPL_CZH_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MPL",
+     "canonical": "monopalmitolein",
+     "class": "lipid",
+     "wt_pct": 49.5,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 49.5,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "cetirizine dihydrochloride",
+     "wt_pct": 0.99,
+     "raw": "CZH, 1 mg added to every 50 mg of MPL",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "50 mg MPL、1 mg CZH 和 50 μL 水合计约 101 mg（水密度 1.00 g/mL）。按投料计算载量，文中标称值为 1 wt%。各项取两位小数后合计 99.99%。"
+  },
+  {
+   "label": "MPL_AZL_bulk",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MPL",
+     "canonical": "monopalmitolein",
+     "class": "lipid",
+     "wt_pct": 49.5,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 49.5,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "azelastine hydrochloride",
+     "wt_pct": 0.99,
+     "raw": "AZL, 1 mg added to every 50 mg of MPL",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "50 mg MPL、1 mg AZL 和 50 μL 水合计约 101 mg（水密度 1.00 g/mL）。按投料计算载量，文中标称值为 1 wt%。各项取两位小数后合计 99.99%。"
+  },
+  {
+   "label": "MO_blank_cub_F0",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water + PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Pluronic F-127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "500 mg 凝胶含 300 mg MO 和 200 mg 水。无稳定剂组的 PBS 加入量未明确给出。"
+  },
+  {
+   "label": "MO_DPH_cub_F0",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water + PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Pluronic F-127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "diphenhydramine hydrochloride",
+     "wt_pct": null,
+     "raw": "DPH, 1 wt % in bulk gel before fragmentation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "500 mg 凝胶含 300 mg MO、195 mg 水和 5 mg DPH。无稳定剂组的 PBS 加入量未明确给出。"
+  },
+  {
+   "label": "MO_CBX_cub_F0",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water + PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Pluronic F-127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "carbinoxamine maleate",
+     "wt_pct": null,
+     "raw": "CBX, 1 wt % in bulk gel before fragmentation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "500 mg 凝胶含 300 mg MO、195 mg 水和 5 mg CBX。无稳定剂组的 PBS 加入量未明确给出。"
+  },
+  {
+   "label": "MO_CZH_cub_F0",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Milli-Q water + PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Pluronic F-127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "cetirizine dihydrochloride",
+     "wt_pct": null,
+     "raw": "CZH, nominal 1 wt % in bulk gel before fragmentation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按凝胶投料比例，500 mg 凝胶约含 297.03 mg MO、198.02 mg 水和 4.95 mg CZH。无稳定剂组的 PBS 加入量未明确给出。"
+  },
+  {
+   "label": "MO_AZL_cub_F0",
+   "state": "dispersion",
+   "complete": false,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Milli-Q water + PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Pluronic F-127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "azelastine hydrochloride",
+     "wt_pct": null,
+     "raw": "AZL, nominal 1 wt % in bulk gel before fragmentation",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按凝胶投料比例，500 mg 凝胶约含 297.03 mg MO、198.02 mg 水和 4.95 mg AZL。无稳定剂组的 PBS 加入量未明确给出。"
+  },
+  {
+   "label": "MO_blank_cub_F1",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.46,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water + PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 97.56,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Pluronic F-127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.98,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "20 mL 稳定剂溶液按密度 1.00 g/mL 折合 0.20 g F127 和 19.80 g PBS。加入 0.50 g 空白凝胶后总质量为 20.50 g。"
+  },
+  {
+   "label": "MO_DPH_cub_F1",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.46,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water + PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 97.54,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Pluronic F-127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.98,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "diphenhydramine hydrochloride",
+     "wt_pct": 0.02,
+     "raw": "DPH, 1 wt % in bulk gel before fragmentation",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "500 mg 凝胶含 5 mg DPH。20 mL 稳定剂溶液按 1.00 g/mL 计，整批分散液为 20.50 g。"
+  },
+  {
+   "label": "MO_CBX_cub_F1",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.46,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "water + PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 97.54,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Pluronic F-127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.98,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "carbinoxamine maleate",
+     "wt_pct": 0.02,
+     "raw": "CBX, 1 wt % in bulk gel before fragmentation",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "500 mg 凝胶含 5 mg CBX。20 mL 稳定剂溶液按 1.00 g/mL 计，整批分散液为 20.50 g。"
+  },
+  {
+   "label": "MO_CZH_cub_F1",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.45,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water + PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 97.55,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Pluronic F-127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.98,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "cetirizine dihydrochloride",
+     "wt_pct": 0.02,
+     "raw": "CZH, nominal 1 wt % in bulk gel before fragmentation",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按凝胶投料比例，500 mg 凝胶含约 4.95 mg CZH。20 mL 稳定剂溶液按 1.00 g/mL 计，整批分散液为 20.50 g。"
+  },
+  {
+   "label": "MO_AZL_cub_F1",
+   "state": "dispersion",
+   "complete": true,
+   "components": [
+    {
+     "raw": "MO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 1.45,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water + PBS",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 97.55,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Pluronic F-127",
+     "canonical": "F127",
+     "class": "surfactant",
+     "wt_pct": 0.98,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "azelastine hydrochloride",
+     "wt_pct": 0.02,
+     "raw": "AZL, nominal 1 wt % in bulk gel before fragmentation",
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "按凝胶投料比例，500 mg 凝胶含约 4.95 mg AZL。20 mL 稳定剂溶液按 1.00 g/mL 计，整批分散液为 20.50 g。"
+  },
+  {
+   "label": "free DPH",
+   "state": "solid",
+   "complete": true,
+   "components": [],
+   "drugs": [
+    {
+     "name": "diphenhydramine hydrochloride",
+     "wt_pct": 100.0,
+     "raw": "as-received free drug (DPH)",
+     "how": "remainder"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "直接称取晶态盐酸苯海拉明原料，按单一配方成分计为 100 wt%。原料标示纯度 ≥98%。"
+  },
+  {
+   "label": "free CBX",
+   "state": "solid",
+   "complete": true,
+   "components": [],
+   "drugs": [
+    {
+     "name": "carbinoxamine maleate",
+     "wt_pct": 100.0,
+     "raw": "as-received free drug (CBX)",
+     "how": "remainder"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "直接使用晶态马来酸卡比沙明原料，按单一配方成分计为 100 wt%。原料标示纯度 ≥98%。"
+  },
+  {
+   "label": "free CZH",
+   "state": "solid",
+   "complete": true,
+   "components": [],
+   "drugs": [
+    {
+     "name": "cetirizine dihydrochloride",
+     "wt_pct": 100.0,
+     "raw": "as-received free drug (CZH)",
+     "how": "remainder"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "直接使用西替利嗪二盐酸盐晶体原料，按单一配方成分计为 100 wt%。原料标示纯度 ≥98%。"
+  },
+  {
+   "label": "free AZL",
+   "state": "solid",
+   "complete": true,
+   "components": [],
+   "drugs": [
+    {
+     "name": "azelastine hydrochloride",
+     "wt_pct": 100.0,
+     "raw": "as-received free drug (AZL)",
+     "how": "remainder"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "直接使用晶态盐酸氮卓斯汀原料，按单一配方成分计为 100 wt%。原料标示纯度 ≥98%。"
+  }
+ ],
+ "doses": [],
+ "flags": [
+  "图 5–7 均按百分比报告。图 6 的凝胶处方给出了每份制备样品的投料，但释放方法未明确每个容器装入的凝胶质量，也未说明每瓶使用整份样品，因此单瓶剂量无法确定。",
+  "图 7 给出的 15 mL 是透析接收液体积。文中未给出每个透析装置的供体分散液装量或膜面积。图 5 给出的 100 mL 是溶出介质体积，每瓶晶态药物的投料质量未报告。",
+  "F0 组明确省略 F127。文中仅在描述含 F127 的配方时明确给出 20 mL 分散介质，因此 F0 组的最终质量分数保留为空。",
+  "AZL 和 CZH 的标称载量为 1 mg/100 mg 成品凝胶，但逐项投料合计约 101 mg。本记录按投料量归一化，得到 0.99 wt%，并沿用该比例计算对应分散液。",
+  "分散液药物质量分数包含颗粒内药物和连续相中的游离药物。文中离心分离用于测定包封率，释放试验未报告移除游离药物。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

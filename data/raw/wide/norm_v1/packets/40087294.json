@@ -1,0 +1,221 @@
+{
+ "study_id": "40087294",
+ "drug": {
+  "name": "finasteride; silodosin",
+  "loading_raw": "1% w/w; 1% w/w",
+  "salt_form": ""
+ },
+ "comp_unit": "% of vehicle; Table 1 gives vehicle composition, and drug loading is reported separately as % w/w",
+ "FORMULATIONS": [
+  {
+   "label": "TW ME",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 60
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Base vehicle before drug addition."
+  },
+  {
+   "label": "TW-Ethanol ME",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "ethanol": 30
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Base vehicle before drug addition."
+  },
+  {
+   "label": "TW-PG ME",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "propylene glycol": 30
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Base vehicle before drug addition."
+  },
+  {
+   "label": "TW ME (finasteride)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 60
+   },
+   "extra": {
+    "finasteride": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Finasteride present as a suspension."
+  },
+  {
+   "label": "TW-Ethanol ME (finasteride)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "ethanol": 30
+   },
+   "extra": {
+    "finasteride": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Finasteride formed a clear solution."
+  },
+  {
+   "label": "TW-PG ME (finasteride)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "propylene glycol": 30
+   },
+   "extra": {
+    "finasteride": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": "Finasteride formed a clear solution."
+  },
+  {
+   "label": "TW ME (silodosin)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 60
+   },
+   "extra": {
+    "silodosin": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "TW-Ethanol ME (silodosin)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "ethanol": 30
+   },
+   "extra": {
+    "silodosin": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "TW-PG ME (silodosin)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "propylene glycol": 30
+   },
+   "extra": {
+    "silodosin": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "TW ME (combination)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 60
+   },
+   "extra": {
+    "finasteride": "1% w/w",
+    "silodosin": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "TW-Ethanol ME (combination)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "ethanol": 30
+   },
+   "extra": {
+    "finasteride": "1% w/w",
+    "silodosin": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": null
+  },
+  {
+   "label": "TW-PG ME (combination)",
+   "comp": {
+    "menthol": 20,
+    "water": 20,
+    "Tween 80": 30,
+    "propylene glycol": 30
+   },
+   "extra": {
+    "finasteride": "1% w/w",
+    "silodosin": "1% w/w"
+   },
+   "drug_loaded": true,
+   "note": null
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Finasteride and silodosin release through cellulose membrane",
+   "labels": [
+    "TW ME (combination)",
+    "TW-Ethanol ME (combination)",
+    "TW-PG ME (combination)",
+    "Aqueous control (combination)"
+   ],
+   "sample": "2 ml formulation in a tightly covered donor; cellulose tubing, M.W cutoff 14 KD; diffusional area 2.27 cm2",
+   "medium": "40% (v/v) propylene glycol in distilled water",
+   "volume_ml": 14.5,
+   "apparatus": "franz_cell",
+   "figure": "Fig. 6a–b"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "Aqueous control (combination)"
+ ],
+ "NON_PERCENT_SERIES": [
+  {
+   "test": "Finasteride and silodosin release through cellulose membrane",
+   "label": "Aqueous control (combination)",
+   "unit": "µg/cm2",
+   "n_points": 6,
+   "max_value": 709.35
+  },
+  {
+   "test": "Finasteride and silodosin release through cellulose membrane",
+   "label": "TW-PG ME (combination)",
+   "unit": "µg/cm2",
+   "n_points": 6,
+   "max_value": 214.25
+  },
+  {
+   "test": "Finasteride and silodosin release through cellulose membrane",
+   "label": "TW-Ethanol ME (combination)",
+   "unit": "µg/cm2",
+   "n_points": 6,
+   "max_value": 211.1
+  },
+  {
+   "test": "Finasteride and silodosin release through cellulose membrane",
+   "label": "TW ME (combination)",
+   "unit": "µg/cm2",
+   "n_points": 6,
+   "max_value": 198.3
+  }
+ ]
+}

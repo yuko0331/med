@@ -1,0 +1,356 @@
+{
+ "pmid": "27518452",
+ "pmcid": null,
+ "doi": "10.1016/j.colsurfb.2016.08.003",
+ "year": 2016,
+ "journal": "Colloids and Surfaces B: Biointerfaces",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "dispersion",
+  "reason": "Drug-free nanoparticle dispersions underwent lipase-triggered phase transitions. The study reports no bulk dosage form or drug-release measurements."
+ },
+ "system": "Aqueous dispersions of phytantriol nanoparticles stabilized by polysorbate 80, with optional decyl betainate chloride (DBC).",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "mg/ml of final dispersion",
+ "formulations": [
+  {
+   "label": "NP-PS0.2",
+   "comp": {
+    "phytantriol": 20,
+    "polysorbate 80": 0.2
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Lowest reported screening concentration. Cubosomes agglomerated below 5.0 mg/ml polysorbate 80.",
+   "src": "Sections 2.2, 3 and 4 text"
+  },
+  {
+   "label": "NP-PS5.0",
+   "comp": {
+    "phytantriol": 20,
+    "polysorbate 80": 5.0
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Lowest polysorbate 80 concentration yielding a dispersion without macroscopic agglomerates.",
+   "src": "Table 1 and Section 3 text"
+  },
+  {
+   "label": "NP-PS9.0",
+   "comp": {
+    "phytantriol": 20,
+    "polysorbate 80": 9.0
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Highest polysorbate 80 concentration screened.",
+   "src": "Section 3 text and Fig. 2b caption"
+  },
+  {
+   "label": "NP-PS5.0-B0.12",
+   "comp": {
+    "polysorbate 80": 5.0,
+    "DBC": 0.12
+   },
+   "extra": {
+    "DBC and phytantriol": "200 mg/10 mL formulation",
+    "DBC to phytantriol": "0.6:99.4 w/w"
+   },
+   "drug_loaded": false,
+   "note": "Bimodal size distribution included micrometer-sized particles.",
+   "src": "Table 1 and Sections 2.2 and 3 text"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "comp": {
+    "polysorbate 80": 5.0,
+    "DBC": 0.24
+   },
+   "extra": {
+    "DBC and phytantriol": "200 mg/10 mL formulation"
+   },
+   "drug_loaded": false,
+   "note": "Selected for lipase studies. Both apparent size populations were within the nanometric range.",
+   "src": "Table 1 and Sections 2.2 and 3 text"
+  },
+  {
+   "label": "NP-PS5.0-B0.48",
+   "comp": {
+    "polysorbate 80": 5.0,
+    "DBC": 0.48
+   },
+   "extra": {
+    "DBC and phytantriol": "200 mg/10 mL formulation"
+   },
+   "drug_loaded": false,
+   "note": "Lost cubic order.",
+   "src": "Table 1 and Sections 2.2 and 3 text"
+  },
+  {
+   "label": "NP-PS5.0-B0.72",
+   "comp": {
+    "polysorbate 80": 5.0,
+    "DBC": 0.72
+   },
+   "extra": {
+    "DBC and phytantriol": "200 mg/10 mL formulation",
+    "DBC to phytantriol": "3.6:96.4 w/w"
+   },
+   "drug_loaded": false,
+   "note": "Lost cubic order.",
+   "src": "Table 1 and Sections 2.2 and 3 text"
+  },
+  {
+   "label": "NP-PS5.0-1-decanol",
+   "comp": {
+    "polysorbate 80": 5.0
+   },
+   "extra": {
+    "1-decanol": "Replaced DBC at the same molar ratio used for NP-PS5.0-B0.24."
+   },
+   "drug_loaded": false,
+   "note": "Phytantriol dispersion prepared to test the effect of the hydrophobic DBC hydrolysis product.",
+   "src": "Sections 2.2 and 3 text referring to Table S1 and Fig. S2"
+  },
+  {
+   "label": "NP-PS5.0-CTAB",
+   "comp": {
+    "polysorbate 80": 5.0
+   },
+   "extra": {
+    "CTAB": "Replaced DBC in the phytantriol formulation. CTAB concentration unspecified."
+   },
+   "drug_loaded": false,
+   "note": "Non-cleavable cationic surfactant comparator.",
+   "src": "Section 4 text referring to Fig. S3"
+  }
+ ],
+ "phase": [
+  {
+   "label": "NP-PS5.0",
+   "state": "Dispersion before dilution",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 12.1,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3 text and Fig. 2a caption"
+  },
+  {
+   "label": "NP-PS5.0",
+   "state": "Dispersion before dilution",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 11.2,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3 text and Fig. 2a caption"
+  },
+  {
+   "label": "NP-PS9.0",
+   "state": "Dispersion before dilution, broadened cubic peaks",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS, tentative assignment by comparison with NP-PS5.0",
+   "src": "Sections 3 and 4 text and Fig. 2b caption"
+  },
+  {
+   "label": "NP-PS5.0-B0.12",
+   "state": "Dispersion before dilution, shoulders suggest two Im3m domains with different lattice dimensions",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3 text and Fig. 4b caption"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "state": "Dispersion before dilution, only larger-lattice cubic domain detectable",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3 text and Fig. 4c caption"
+  },
+  {
+   "label": "NP-PS5.0-B0.48",
+   "state": "Dispersion before dilution, probable isotropic micellar phase",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3 text and Fig. 4d caption"
+  },
+  {
+   "label": "NP-PS5.0-B0.72",
+   "state": "Dispersion before dilution, probable isotropic micellar phase",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "isotropic",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3 text and Fig. 4e caption"
+  },
+  {
+   "label": "NP-PS5.0",
+   "state": "360 min after 1:1 (v/v) dilution with water",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Sections 2.5 and 3 text and Fig. 3a caption"
+  },
+  {
+   "label": "NP-PS5.0",
+   "state": "360 min after 1:1 (v/v) dilution with CALB solution, lattice parameter for H2",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2+Im3m",
+   "spacing_value": 4.7,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Sections 2.5 and 3 text and Fig. 3b caption"
+  },
+  {
+   "label": "NP-PS5.0",
+   "state": "360 min after 1:1 (v/v) dilution with RMML solution",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Sections 2.5 and 3 text and Fig. 3c caption"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "state": "10 min and 360 min after 1:1 (v/v) dilution with water",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Sections 2.5 and 3 text and Fig. 5a caption"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "state": "10 min after 1:1 (v/v) dilution with CALB solution",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Sections 2.5 and 4 text and Fig. 5b caption"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "state": "10 min after 1:1 (v/v) dilution with RMML solution",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Sections 2.5 and 4 text and Fig. 5c caption"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "state": "360 min after 1:1 (v/v) dilution with CALB solution, lattice parameter for H2",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2+Im3m",
+   "spacing_value": 4.8,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Sections 2.5 and 3 text and Fig. 5b caption"
+  },
+  {
+   "label": "NP-PS5.0-B0.24",
+   "state": "360 min after 1:1 (v/v) dilution with RMML solution",
+   "temp_raw": "37 °C",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 4.8,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Sections 2.5 and 3 text and Fig. 5c caption"
+  },
+  {
+   "label": "NP-PS5.0-CTAB",
+   "state": "After CALB exposure, hexagonal phase formed",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 4 text referring to Fig. S3"
+  },
+  {
+   "label": "NP-PS5.0-CTAB",
+   "state": "After RMML exposure, hexagonal phase formed",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 4 text referring to Fig. S3"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [],
+ "flags": [
+  "Section 2.2: Ethanol was removed during preparation. The final dispersion volume was 10 mL.",
+  "Section 3: NP-PS0.2 follows the naming convention. Individual intermediate screening concentrations below 5.0 mg/ml were unspecified.",
+  "Sections 2.2 and 3: Individual phytantriol concentrations in DBC formulations were unspecified. The total phytantriol plus DBC concentration was 20 mg/ml.",
+  "Sections 3 and 4: Comparator labels and their polysorbate 80 concentrations were inferred from replacement of DBC in NP-PS5.0-B0.24.",
+  "Section 3, Fig. S2 discussion: The 1-decanol comparator remained cubic. Its space group was unspecified.",
+  "Section 4, Fig. S3 discussion: The CTAB comparator started cubic. Initial space group and residual cubic order after lipase exposure were unspecified.",
+  "Section 2.5: CALB and RMML solutions contained 0.07 U/mL and 0.02 U/mL, respectively, before mixing. No buffer was added.",
+  "Section 3, Fig. 6 discussion: The strongest Im3m peak disappeared after 240 min with RMML in NP-PS5.0-B0.24.",
+  "Section 4, Fig. S4 discussion: The 3.8 and 5.9 nm distances describe broad form-factor peaks, distinct from Bragg spacings and lattice parameters."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

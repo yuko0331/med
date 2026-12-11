@@ -1,0 +1,367 @@
+{
+ "study_id": "JTMZFZIH",
+ "formulations": [
+  {
+   "label": "W/GMO",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic liquid crystalline phase from Table 1 (20% W, 80% GMO w/w; samples prepared by weighing components to 5 g total)."
+  },
+  {
+   "label": "W/GMO/PG",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 35.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 50.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PG",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 15.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic liquid crystalline phase from Table 1 and Fig. 4a (50:15:35 wt% GMO/PG/W)."
+  },
+  {
+   "label": "W/GME/PG",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GME",
+     "canonical": "selachyl_alcohol",
+     "class": "lipid",
+     "wt_pct": 61.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PG",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 15.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic liquid crystalline phase from Table 1 (24% W, 61% GME, 15% PG w/w). GME (glyceryl monooleyl ether, Nikko Chemicals) is chemically 1-O-oleylglycerol, mapped to canonical selachyl_alcohol."
+  },
+  {
+   "label": "W/GMO/GME",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 64.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GME",
+     "canonical": "selachyl_alcohol",
+     "class": "lipid",
+     "wt_pct": 16.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 104.0,
+   "notes": "Table 1 prints W/GMO/GME as 24% W, 64% GMO, 16% GME, which sums to 104% rather than 100%. Rheology text and Fig. 5 identify the GMO/GME/W sample as 64:16:20 wt% (20% W, summing to 100%, listed separately as GMO/GME/W_64_16_20), indicating 24% W in Table 1 is likely a misprint copied from the W/GME/PG row above. GME mapped to selachyl_alcohol."
+  },
+  {
+   "label": "W/GME",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GME",
+     "canonical": "selachyl_alcohol",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk reversed hexagonal liquid crystalline phase from Table 1 and Fig. 4b (80:20 wt% GME/W). GME (glyceryl monooleyl ether) mapped to selachyl_alcohol."
+  },
+  {
+   "label": "GMO/GME/W_64_16_20",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 64.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "GME",
+     "canonical": "selachyl_alcohol",
+     "class": "lipid",
+     "wt_pct": 16.0,
+     "how": "inferred_from_text"
+    },
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "inferred_from_text"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Preformed bulk cubic liquid crystalline phase (at 20 °C; reversed hexagonal at 40 °C) explicitly stated in Fig. 5 caption as 64:16:20 wt% GMO/GME/W. GME mapped to selachyl_alcohol."
+  },
+  {
+   "label": "W/GMO/PG (MB)",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 35.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 50.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PG",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 15.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methylene blue",
+     "wt_pct": null,
+     "raw": null,
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Bulk cubic phase used for methylene blue release (Table 1, Table 2, Fig. 3). Vehicle composition is 35% W, 50% GMO, 15% PG w/w, but the article never reports the methylene blue loading/concentration or how it was incorporated, so drug wt% and any vehicle scaling are unknown."
+  },
+  {
+   "label": "W/GMO/GME (MB)",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GMO",
+     "canonical": "GMO",
+     "class": "lipid",
+     "wt_pct": 64.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GME",
+     "canonical": "selachyl_alcohol",
+     "class": "lipid",
+     "wt_pct": 16.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methylene blue",
+     "wt_pct": null,
+     "raw": null,
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 104.0,
+   "notes": "Bulk cubic phase used for methylene blue release (Table 1, Table 2, Fig. 3). Incomplete because (1) methylene blue loading/concentration is not stated anywhere in the article, and (2) Table 1 prints the vehicle as 24% W, 64% GMO, 16% GME (summing to 104%), whereas Fig. 5 reports 64:16:20 wt% GMO/GME/W (20% W, summing to 100%). GME mapped to selachyl_alcohol."
+  },
+  {
+   "label": "W/GME/PG (MB)",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 24.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GME",
+     "canonical": "selachyl_alcohol",
+     "class": "lipid",
+     "wt_pct": 61.0,
+     "how": "reported"
+    },
+    {
+     "raw": "PG",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 15.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methylene blue",
+     "wt_pct": null,
+     "raw": null,
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Bulk cubic phase used for methylene blue release (Table 1, Table 2, Fig. 3). Vehicle composition is 24% W, 61% GME, 15% PG w/w, but the article never reports the methylene blue loading/concentration or how it was incorporated, so drug wt% and any vehicle scaling are unknown. GME mapped to selachyl_alcohol."
+  },
+  {
+   "label": "W/GME (MB)",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "W",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 20.0,
+     "how": "reported"
+    },
+    {
+     "raw": "GME",
+     "canonical": "selachyl_alcohol",
+     "class": "lipid",
+     "wt_pct": 80.0,
+     "how": "reported"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "methylene blue",
+     "wt_pct": null,
+     "raw": null,
+     "how": null
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Bulk reversed hexagonal phase used for methylene blue release (Table 1, Table 2, Fig. 3). Vehicle composition is 20% W, 80% GME w/w, but the article never reports the methylene blue loading/concentration or how it was incorporated, so drug wt% and any vehicle scaling are unknown. GME mapped to selachyl_alcohol."
+  }
+ ],
+ "doses": [
+  {
+   "test": "Methylene blue release from bulk LC disks",
+   "label": "W/GMO/PG (MB)",
+   "dose_mg": null,
+   "sample_amount": "0.5 cm3",
+   "area_cm2": 2.5,
+   "how": null,
+   "evidence": "Each formulation was applied in a disk with a 0.5 cm3 recess (2.5 cm2 area exposed to the water)"
+  },
+  {
+   "test": "Methylene blue release from bulk LC disks",
+   "label": "W/GMO/GME (MB)",
+   "dose_mg": null,
+   "sample_amount": "0.5 cm3",
+   "area_cm2": 2.5,
+   "how": null,
+   "evidence": "Each formulation was applied in a disk with a 0.5 cm3 recess (2.5 cm2 area exposed to the water)"
+  },
+  {
+   "test": "Methylene blue release from bulk LC disks",
+   "label": "W/GME/PG (MB)",
+   "dose_mg": null,
+   "sample_amount": "0.5 cm3",
+   "area_cm2": 2.5,
+   "how": null,
+   "evidence": "Each formulation was applied in a disk with a 0.5 cm3 recess (2.5 cm2 area exposed to the water)"
+  },
+  {
+   "test": "Methylene blue release from bulk LC disks",
+   "label": "W/GME (MB)",
+   "dose_mg": null,
+   "sample_amount": "0.5 cm3",
+   "area_cm2": 2.5,
+   "how": null,
+   "evidence": "Each formulation was applied in a disk with a 0.5 cm3 recess (2.5 cm2 area exposed to the water)"
+  }
+ ],
+ "flags": [
+  "Methylene blue loading/concentration is completely omitted from the article text and tables; all four drug-loaded formulations ('(MB)') are marked complete: false and dose_mg is null (check ESI if available).",
+  "Table 1 prints W/GMO/GME as 24% W, 64% GMO, 16% GME (sum = 104%), whereas Fig. 5 caption specifies the GMO/GME/W rheology sample as 64:16:20 wt% (20% W, sum = 100%, captured under GMO/GME/W_64_16_20); 24% W in Table 1 appears to be a typo copied from the W/GME/PG row above.",
+  "GME (defined as glyceryl monooleyl ether, supplied by Nikko Chemicals) is chemically 1-O-oleylglycerol (MW 342.6 g/mol), which is synonymous with canonical selachyl_alcohol.",
+  "Release sample quantity is reported only by recess volume (0.5 cm3, 2.5 cm2 exposed area) rather than weighed sample mass."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

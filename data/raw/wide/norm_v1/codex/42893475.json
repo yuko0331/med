@@ -1,0 +1,456 @@
+{
+ "study_id": "42893475",
+ "formulations": [
+  {
+   "label": "F0",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OA",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 0.0,
+     "how": "reported"
+    },
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 38.89,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 38.89,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 11.11,
+     "how": "ratio_normalized"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 11.11,
+     "how": "ratio_normalized"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "F0 仅含基础基质。SPC、SMO、乙醇和 DMSO 的相对质量份数合计为 90，各组分均按其份数除以 90 换算。"
+  },
+  {
+   "label": "F1",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OA",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 2.0,
+     "how": "reported"
+    },
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 38.11,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 38.11,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.89,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 10.89,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "OA 占前体总质量的 2.00%。其余 98.00% 按 SPC、SMO、乙醇、DMSO 的质量比 35:35:10:10 分配。"
+  },
+  {
+   "label": "Blank LLC",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OA",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 5.0,
+     "how": "reported"
+    },
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 36.94,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 36.94,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.56,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 10.56,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Blank LLC 是空白前体 F2。OA 占 5.00%，基础基质占 95.00%，按 35:35:10:10 分配。"
+  },
+  {
+   "label": "F3",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OA",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 10.0,
+     "how": "reported"
+    },
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 35.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 35.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 10.0,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "OA 占前体总质量的 10.00%。其余 90.00% 按 35:35:10:10 分配。"
+  },
+  {
+   "label": "VDAP-LLC",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OA",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 4.95,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 36.58,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 36.58,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.45,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 10.45,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Vpr-derived antitumor peptide (VDAP)",
+     "wt_pct": 1.0,
+     "raw": "final peptide concentration of 10 mg g−1",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "每克最终前体含 10 mg VDAP。F2 载体占 99.00%，按未舍入的 F2 配比折算，溶解 VDAP 所用的 DMSO 计入载体总 DMSO。各项保留两位小数后合计 100.01%。"
+  },
+  {
+   "label": "semaglutide-loaded LLC",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OA",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 4.95,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 36.58,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 36.58,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.45,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 10.45,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "semaglutide",
+     "wt_pct": 1.0,
+     "raw": "maintaining the same LLC/OA composition and peptide loading concentration",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.01,
+   "notes": "原文说明司美格鲁肽替换 VDAP 后沿用相同的载体配比和终载药浓度，即每克前体含 10 mg 肽。F2 载体占 99.00%，各项保留两位小数后合计 100.01%。"
+  },
+  {
+   "label": "Cy5.5-labeled VDAP-LLC",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "OA",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "Cy5.5-labeled VDAP",
+     "wt_pct": null,
+     "raw": "VDAP was covalently conjugated with Cy5.5‐SE at a feed molar ratio of 1:1",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按输入记录，此制剂沿用 F2 载体，OA 占载体的 5.00%，其余 95.00% 按 SPC、SMO、乙醇、DMSO 的质量比 35:35:10:10 分配。1:1 是偶联反应的投料摩尔比。原文未给出纯化后标记肽在最终前体中的载量，因此各组分在最终前体中的 wt% 均无法确定。"
+  },
+  {
+   "label": "F2",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "OA",
+     "canonical": "oleic_acid",
+     "class": "oil",
+     "wt_pct": 5.0,
+     "how": "reported"
+    },
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 36.94,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 36.94,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 10.56,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "DMSO",
+     "canonical": "DMSO",
+     "class": "solvent",
+     "wt_pct": 10.56,
+     "how": "scaled_from_submixture"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "F2 与 Blank LLC 为同一空白前体。OA 占 5.00%，其余 95.00% 按 35:35:10:10 分配。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "Fixed pH 7.4",
+   "label": "VDAP-LLC",
+   "dose_mg": null,
+   "sample_amount": "0.1 mL VDAP-LLC precursor",
+   "area_cm2": null,
+   "how": "单容器剂量为 0.1 mL × 前体密度（g/mL）× 10 mg/g。原文未给出前体密度或取样质量。",
+   "evidence": "The VDAP‐LLC precursor (0.1 mL) was injected into 10 mL of pre‐warmed release media"
+  },
+  {
+   "test": "Fixed pH 7.4",
+   "label": "semaglutide-loaded LLC",
+   "dose_mg": null,
+   "sample_amount": "与 0.1 mL VDAP-LLC 前体等质量",
+   "area_cm2": null,
+   "how": "单容器剂量为匹配的样品质量（g）× 10 mg/g。原文未给出该质量的数值。",
+   "evidence": "Semaglutide‐loaded LLC was evaluated in parallel under the same release conditions, including the same depot mass"
+  },
+  {
+   "test": "Fixed pH 6.5",
+   "label": "VDAP-LLC",
+   "dose_mg": null,
+   "sample_amount": "0.1 mL VDAP-LLC precursor",
+   "area_cm2": null,
+   "how": "单容器剂量为 0.1 mL × 前体密度（g/mL）× 10 mg/g。原文未给出前体密度或取样质量。",
+   "evidence": "The VDAP‐LLC precursor (0.1 mL) was injected into 10 mL of pre‐warmed release media"
+  },
+  {
+   "test": "Fixed pH 6.5",
+   "label": "semaglutide-loaded LLC",
+   "dose_mg": null,
+   "sample_amount": "与 0.1 mL VDAP-LLC 前体等质量",
+   "area_cm2": null,
+   "how": "单容器剂量为匹配的样品质量（g）× 10 mg/g。原文未给出该质量的数值。",
+   "evidence": "Semaglutide‐loaded LLC was evaluated in parallel under the same release conditions, including the same depot mass"
+  },
+  {
+   "test": "Fixed pH 5.0",
+   "label": "VDAP-LLC",
+   "dose_mg": null,
+   "sample_amount": "0.1 mL VDAP-LLC precursor",
+   "area_cm2": null,
+   "how": "单容器剂量为 0.1 mL × 前体密度（g/mL）× 10 mg/g。原文未给出前体密度或取样质量。",
+   "evidence": "The VDAP‐LLC precursor (0.1 mL) was injected into 10 mL of pre‐warmed release media"
+  },
+  {
+   "test": "Fixed pH 5.0",
+   "label": "semaglutide-loaded LLC",
+   "dose_mg": null,
+   "sample_amount": "与 0.1 mL VDAP-LLC 前体等质量",
+   "area_cm2": null,
+   "how": "单容器剂量为匹配的样品质量（g）× 10 mg/g。原文未给出该质量的数值。",
+   "evidence": "Semaglutide‐loaded LLC was evaluated in parallel under the same release conditions, including the same depot mass"
+  },
+  {
+   "test": "Stepwise pH challenge",
+   "label": "VDAP-LLC",
+   "dose_mg": null,
+   "sample_amount": "0.1 mL VDAP-LLC precursor",
+   "area_cm2": null,
+   "how": "按初始加入的 0.1 mL 前体计算。原文未给出前体密度或取样质量。24 h 时更换释放介质，同一份样品继续释放。",
+   "evidence": "depots were initially incubated in pH 7.4 PBS for 24 h, followed by a complete medium replacement with pH 5.0 acetate buffer"
+  }
+ ],
+ "flags": [
+  "汇总独立配方数时，F2 与 Blank LLC 应计为同一配方。",
+  "释放试验采用非水前体和无膜装置。原文给出了取样体积，但缺少将该体积换算为质量所需的前体密度。所有释放曲线均已按百分比报告。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

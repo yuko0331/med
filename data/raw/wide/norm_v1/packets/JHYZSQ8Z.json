@@ -1,0 +1,98 @@
+{
+ "study_id": "JHYZSQ8Z",
+ "drug": {
+  "name": "ovalbumin (OVA); IRDye® 680RD-labeled OVA; CpG-ODN",
+  "loading_raw": "24 μg in 1 mL for release, 6.6 μg/mouse/dose in 250 μL for immunization; 1.2 μg/site/mouse in 50 μL/site; 75 μg/mouse/dose in 250 μL",
+  "salt_form": ""
+ },
+ "comp_unit": "% (w/v) in final formulation",
+ "FORMULATIONS": [
+  {
+   "label": "Coa-ASC16",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "vehicle": "5% dextrose solution"
+   },
+   "drug_loaded": false,
+   "note": "White, soft curds remained homogeneous for at least 15 days."
+  },
+  {
+   "label": "OVA/Coa-ASC16",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "vehicle": "5% dextrose solution",
+    "OVA": "24 μg in 1 mL for release"
+   },
+   "drug_loaded": true,
+   "note": "The E-SEM sample shares this article label. Its OVA loading was unspecified."
+  },
+  {
+   "label": "dye-OVA/Coa-ASC16",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "vehicle": "5% dextrose solution",
+    "IRDye® 680RD OVA": "1.2 μg/site/mouse in 50 μL/site"
+   },
+   "drug_loaded": true,
+   "note": "Fluorescent antigen used for injection-site imaging."
+  },
+  {
+   "label": "OVA/Coa-ASC16 (immunization)",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "vehicle": "5% dextrose solution",
+    "OVA": "6.6 μg/mouse/dose in 250 μL"
+   },
+   "drug_loaded": true,
+   "note": "Immunization suffix distinguishes the reported loading from the release assay."
+  },
+  {
+   "label": "OVA/CpG-ODN/Coa-ASC16",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "vehicle": "5% dextrose solution",
+    "OVA": "6.6 μg/mouse/dose in 250 μL",
+    "CpG-ODN": "75 μg/mouse/dose in 250 μL"
+   },
+   "drug_loaded": true,
+   "note": "CpG-ODN was a co-loaded adjuvant."
+  },
+  {
+   "label": "OVA/Coa-ASC16 (E-SEM)",
+   "comp": {
+    "ASC16": 2
+   },
+   "extra": {
+    "5% dextrose solution": "aqueous medium",
+    "OVA": "amount not reported"
+   },
+   "drug_loaded": true,
+   "note": "OVA-loaded coagel examined by E-SEM; exact OVA concentration not stated in Section 2.4"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro OVA release",
+   "labels": [
+    "OVA/Coa-ASC16"
+   ],
+   "sample": "1 mL of coagel containing 24 μg OVA, separated from receptor by a plain sintered disc",
+   "medium": "Tris–HCl buffer",
+   "volume_ml": 4.3,
+   "apparatus": "franz_cell",
+   "figure": "Fig 1E"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

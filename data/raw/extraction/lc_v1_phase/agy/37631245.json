@@ -1,0 +1,1043 @@
+{
+ "pmid": "37631245",
+ "pmcid": "PMC10459996",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Bulk GMO/DOTAP/water bicontinuous cubic LC gels characterized as topical matrices for biomarker extraction and transdermal drug delivery"
+ },
+ "system": "GMO and DOTAP with Milli-Q water or 150 mM NaCl",
+ "route": {
+  "intended": "topical / transdermal",
+  "in_vivo": "topical (human skin)"
+ },
+ "drugs": [
+  {
+   "name": "L-tryptophan",
+   "salt_form": null,
+   "loading_raw": "0.125 mM to 1 mM aq solution (lipid:Trp molar ratio 7200:1–900:1) in partitioning test",
+   "src": "Section 2.1, Section 2.6"
+  },
+  {
+   "name": "L-kynurenine",
+   "salt_form": null,
+   "loading_raw": "0.125 mM to 1 mM aq solution (lipid:Kyn molar ratio 7200:1–900:1) in partitioning test",
+   "src": "Section 2.1, Section 2.6"
+  }
+ ],
+ "comp_unit": "% (w/w) of lipid mixture",
+ "formulations": [
+  {
+   "label": "GMO_film",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "prep": "10–20 µL of 8 mM ethanol solution spin-coated, vacuum dried, vapor hydrated"
+   },
+   "drug_loaded": false,
+   "note": "Dry lipid film for HS-QCM-D humidity scanning",
+   "src": "Section 2.4, Section 3.2, Fig 3"
+  },
+  {
+   "label": "GD90_10_film",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "prep": "10–20 µL of 8 mM ethanol solution spin-coated, vacuum dried, vapor hydrated"
+   },
+   "drug_loaded": false,
+   "note": "Dry GMO/DOTAP 90/10 film for HS-QCM-D humidity scanning",
+   "src": "Section 2.4, Section 3.2, Fig 3"
+  },
+  {
+   "label": "DOTAP_film",
+   "comp": {
+    "DOTAP": 100
+   },
+   "extra": {
+    "prep": "10–20 µL of 8 mM ethanol solution spin-coated, vacuum dried, vapor hydrated"
+   },
+   "drug_loaded": false,
+   "note": "Dry DOTAP film for HS-QCM-D humidity scanning",
+   "src": "Section 2.4, Section 3.2, Fig 3"
+  },
+  {
+   "label": "GMO_W15",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "water": "15% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Measured water activity aw = 0.900 at 25 °C",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "GMO_L70.2",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "phi_lipid": "70.2 % w/w",
+    "Phi_lipid": "73.2 % v/v",
+    "water_nominal": "30% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Pure GMO with nominal 30% (w/w) H2O",
+   "src": "Table 1, Section 3.1"
+  },
+  {
+   "label": "GMO_W38",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "water": "38% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Fully swollen GMO Pn3m candidate matrix tested in 2 h human skin study",
+   "src": "Section 3.2, Fig 4"
+  },
+  {
+   "label": "GMO_L64.0",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "phi_lipid": "64.0 % w/w",
+    "Phi_lipid": "64.8 % v/v",
+    "water_nominal": "45% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Pure GMO prepared with 45% (w/w) H2O; coexists with excess water above ~38% w/w water",
+   "src": "Table 1, Section 3.1"
+  },
+  {
+   "label": "GMO_W50_TrpKyn",
+   "comp": {
+    "GMO": 100
+   },
+   "extra": {
+    "water": "1:1 weight ratio (excess removed after 7 d)",
+    "Trp_Kyn_solution": "500 µL of 0.125–1 mM Trp/Kyn (1:1 molar) per ~0.25 g cubic phase"
+   },
+   "drug_loaded": true,
+   "note": "Fully swollen GMO Pn3m phase equilibrated 1 and 2 weeks with Trp and Kyn",
+   "src": "Section 2.6, Section 3.4, Fig 6"
+  },
+  {
+   "label": "DOTAP_W95",
+   "comp": {
+    "DOTAP": 100
+   },
+   "extra": {
+    "water": "about 95% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Pure DOTAP at maximum lamellar swelling limit",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD97.5_2.5_W45",
+   "comp": {
+    "GMO": 97.5,
+    "DOTAP": 2.5
+   },
+   "extra": {
+    "water": "45% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD97.5_2.5_W60",
+   "comp": {
+    "GMO": 97.5,
+    "DOTAP": 2.5
+   },
+   "extra": {
+    "water": "60% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Three-phase region (CD+CP+water)",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD97.5_2.5_Wgt90",
+   "comp": {
+    "GMO": 97.5,
+    "DOTAP": 2.5
+   },
+   "extra": {
+    "water": ">90% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Two-phase region (CP+water); no CD observed",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD95_5_W50",
+   "comp": {
+    "GMO": 95,
+    "DOTAP": 5
+   },
+   "extra": {
+    "water": "about 50 wt%"
+   },
+   "drug_loaded": false,
+   "note": "Upper swelling limit of Im3m for GMO/DOTAP 95/5",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD95_5_Wgt90",
+   "comp": {
+    "GMO": 95,
+    "DOTAP": 5
+   },
+   "extra": {
+    "water": ">90% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Two-phase region (CP+water) with slight dip in Im3m lattice parameter",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD90_10_L84.3",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "phi_lipid": "84.3 % w/w",
+    "Phi_lipid": "87.6 % v/v"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "GD90_10_L70.0",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "phi_lipid": "70.0 % w/w",
+    "Phi_lipid": "70.0 % v/v",
+    "water": "30% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Measured water activity aw = 0.962 at 25 °C",
+   "src": "Table 1, Section 3.2"
+  },
+  {
+   "label": "GD90_10_W45",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "water": "45% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "aw = 0.991 at 25 °C; likely corresponds to φlipid = 54.2 % w/w in Table 1",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "GD90_10_L54.2",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "phi_lipid": "54.2 % w/w",
+    "Phi_lipid_Pn3m": "55.6 % v/v",
+    "Phi_lipid_Im3m": "56.0 % v/v"
+   },
+   "drug_loaded": false,
+   "note": "Coexisting Pn3m and Im3m phases",
+   "src": "Table 1"
+  },
+  {
+   "label": "GD90_10_L40.0",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "phi_lipid": "40.0 % w/w",
+    "Phi_lipid": "43.4 % v/v",
+    "water": "60% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "aw = 0.999 at 25 °C; candidate Im3m matrix tested in 2 h human skin study",
+   "src": "Table 1, Section 3.2, Fig 4"
+  },
+  {
+   "label": "GD90_10_L25.1",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "phi_lipid": "25.1 % w/w",
+    "Phi_lipid": "28.5 % v/v"
+   },
+   "drug_loaded": false,
+   "note": null,
+   "src": "Table 1"
+  },
+  {
+   "label": "GD90_10_W80",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "water": "about 80% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Approximate upper boundary of single-phase Im3m region",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD90_10_L10.0",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "phi_lipid": "10.0 % w/w",
+    "Phi_lipid_Im3m": "27.4 % v/v"
+   },
+   "drug_loaded": false,
+   "note": "Coexisting Im3m and Lalpha phases",
+   "src": "Table 1"
+  },
+  {
+   "label": "GD90_10_L7.0",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "phi_lipid": "7.0 % w/w",
+    "Phi_lipid_Im3m": "20.6 % v/v"
+   },
+   "drug_loaded": false,
+   "note": "Coexisting Im3m and Lalpha phases",
+   "src": "Table 1"
+  },
+  {
+   "label": "GD90_10_L5.0",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "phi_lipid": "5.0 % w/w"
+   },
+   "drug_loaded": false,
+   "note": "Lamellar phase at 5.0 % w/w lipid",
+   "src": "Table 1"
+  },
+  {
+   "label": "GD80_20_W45",
+   "comp": {
+    "GMO": 80,
+    "DOTAP": 20
+   },
+   "extra": {
+    "water": "45% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Transition boundary from Ia3d to Pn3m at 45% (w/w) water",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD80_20_W70",
+   "comp": {
+    "GMO": 80,
+    "DOTAP": 20
+   },
+   "extra": {
+    "water": "about 70% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Upper Pn3m swelling limit before transition to Im3m",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD80_20_W90",
+   "comp": {
+    "GMO": 80,
+    "DOTAP": 20
+   },
+   "extra": {
+    "water": "close to 90% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Upper Im3m swelling limit before transition to Lalpha",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD80_20_W95",
+   "comp": {
+    "GMO": 80,
+    "DOTAP": 20
+   },
+   "extra": {
+    "water": "95% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Vesicles confirmed by PLOM at 95% (w/w) water",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD97.5_2.5_NaCl_gt45",
+   "comp": {
+    "GMO": 97.5,
+    "DOTAP": 2.5
+   },
+   "extra": {
+    "150 mM NaCl (aq)": ">45% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Pn3m in equilibrium with excess 150 mM NaCl; no Im3m formed",
+   "src": "Section 3.3, Fig 2 caption, Fig 5"
+  },
+  {
+   "label": "GD95_5_NaCl_gt45",
+   "comp": {
+    "GMO": 95,
+    "DOTAP": 5
+   },
+   "extra": {
+    "150 mM NaCl (aq)": ">45% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Pn3m in equilibrium with excess 150 mM NaCl; no Im3m formed",
+   "src": "Section 3.3, Fig 2 caption, Fig 5"
+  },
+  {
+   "label": "GD90_10_NaCl_gt45",
+   "comp": {
+    "GMO": 90,
+    "DOTAP": 10
+   },
+   "extra": {
+    "150 mM NaCl (aq)": ">45% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Pn3m in equilibrium with excess 150 mM NaCl; no Im3m formed",
+   "src": "Section 3.3, Fig 2 caption, Fig 5"
+  },
+  {
+   "label": "GD85_15_NaCl_gt45",
+   "comp": {
+    "GMO": 85,
+    "DOTAP": 15
+   },
+   "extra": {
+    "150 mM NaCl (aq)": ">45% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Pn3m in equilibrium with excess 150 mM NaCl; no Im3m formed",
+   "src": "Section 3.3, Fig 2 caption, Fig 5"
+  },
+  {
+   "label": "GD80_20_NaCl_gt45",
+   "comp": {
+    "GMO": 80,
+    "DOTAP": 20
+   },
+   "extra": {
+    "150 mM NaCl (aq)": ">45% (w/w)"
+   },
+   "drug_loaded": false,
+   "note": "Pn3m in equilibrium with excess 150 mM NaCl; no Im3m formed",
+   "src": "Section 3.3, Fig 2 caption, Fig 5"
+  }
+ ],
+ "phase": [
+  {
+   "label": "GMO_film",
+   "state": "vapor hydration below aw 0.60–0.70 (<3–4% w/w water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "HS-QCM-D",
+   "src": "Section 3.2, Fig 3"
+  },
+  {
+   "label": "GMO_film",
+   "state": "vapor hydration aw 0.60–0.70 (3–4% w/w water) to 0.96–0.98 (15–16% w/w water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "HS-QCM-D",
+   "src": "Section 3.2, Fig 3"
+  },
+  {
+   "label": "GMO_film",
+   "state": "vapor hydration above aw 0.96–0.98 (>15–16% w/w water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "HS-QCM-D",
+   "src": "Section 3.2, Fig 3"
+  },
+  {
+   "label": "GD90_10_film",
+   "state": "vapor hydration below aw ~0.60–0.70",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "HS-QCM-D",
+   "src": "Section 3.2, Fig 3"
+  },
+  {
+   "label": "GD90_10_film",
+   "state": "vapor hydration aw ~0.60–0.70 to ~0.96–0.98",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "HS-QCM-D",
+   "src": "Section 3.2, Fig 3"
+  },
+  {
+   "label": "GD90_10_film",
+   "state": "vapor hydration above aw ~0.96–0.98",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "HS-QCM-D",
+   "src": "Section 3.2, Fig 3"
+  },
+  {
+   "label": "GMO_W15",
+   "state": "equilibrated bulk (15% w/w water, aw = 0.900)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD / PLOM",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "GMO_L70.2",
+   "state": "equilibrated bulk (φlipid 70.2 % w/w; nominal 30% w/w H2O)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 126.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Table 1 (126.8 Å in Section 3.1 text)"
+  },
+  {
+   "label": "GMO_W38",
+   "state": "equilibrated bulk before skin application (approx. 38 wt% water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 94.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Section 3.2, Fig 4"
+  },
+  {
+   "label": "GMO_W38",
+   "state": "after 2 h in vivo topical application on human skin",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 133.6,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Section 3.2, Fig 4"
+  },
+  {
+   "label": "GMO_L64.0",
+   "state": "equilibrated bulk in excess water (φlipid 64.0 % w/w; 45% w/w nominal H2O)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 93.5,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Table 1, Section 3.1"
+  },
+  {
+   "label": "GMO_W50_TrpKyn",
+   "state": "fully swollen bulk equilibrated with 0.125–1 mM Trp/Kyn aq (1–2 weeks)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "phase diagram assignment",
+   "src": "Section 2.6, Section 3.4, Fig 6"
+  },
+  {
+   "label": "DOTAP_W95",
+   "state": "equilibrated bulk at maximum swelling (about 95% w/w water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 708,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD97.5_2.5_W45",
+   "state": "equilibrated bulk (45% w/w water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m+Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD97.5_2.5_W60",
+   "state": "equilibrated bulk in excess water (60% w/w water; CD+CP+water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m+Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD97.5_2.5_Wgt90",
+   "state": "equilibrated bulk in excess water (>90% w/w water; CP+water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD95_5_W50",
+   "state": "equilibrated bulk at Im3m swelling limit (about 50 wt% water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD95_5_Wgt90",
+   "state": "equilibrated bulk in excess water (>90% w/w water; CP+water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD90_10_L84.3",
+   "state": "equilibrated bulk (φlipid 84.3 % w/w)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 99.9,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Table 1"
+  },
+  {
+   "label": "GD90_10_L70.0",
+   "state": "equilibrated bulk (φlipid 70.0 % w/w; 30% w/w water, aw = 0.962)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 134.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Table 1, Section 3.2"
+  },
+  {
+   "label": "GD90_10_W45",
+   "state": "equilibrated bulk (45% w/w water, aw = 0.991)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m+Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Section 3.2"
+  },
+  {
+   "label": "GD90_10_L54.2",
+   "state": "equilibrated bulk (φlipid 54.2 % w/w; coexisting Pn3m+Im3m, Pn3m phase)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 111.4,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Table 1"
+  },
+  {
+   "label": "GD90_10_L54.2",
+   "state": "equilibrated bulk (φlipid 54.2 % w/w; coexisting Pn3m+Im3m, Im3m phase)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 141.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Table 1"
+  },
+  {
+   "label": "GD90_10_L40.0",
+   "state": "equilibrated bulk before skin application (φlipid 40.0 % w/w; 60% w/w water, aw = 0.999)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 186.6,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Table 1, Section 3.2, Fig 4"
+  },
+  {
+   "label": "GD90_10_L40.0",
+   "state": "after 2 h in vivo topical application on human skin",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 178.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Section 3.2, Fig 4"
+  },
+  {
+   "label": "GD90_10_L25.1",
+   "state": "equilibrated bulk (φlipid 25.1 % w/w)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 289.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Table 1"
+  },
+  {
+   "label": "GD90_10_W80",
+   "state": "equilibrated bulk at upper Im3m boundary (about 80% w/w water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD90_10_L10.0",
+   "state": "equilibrated bulk (φlipid 10.0 % w/w; coexisting Im3m+Lalpha, Im3m phase)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 301.2,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Table 1"
+  },
+  {
+   "label": "GD90_10_L10.0",
+   "state": "equilibrated bulk (φlipid 10.0 % w/w; coexisting Im3m+Lalpha, Lalpha phase)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 406.4,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Table 1"
+  },
+  {
+   "label": "GD90_10_L7.0",
+   "state": "equilibrated bulk (φlipid 7.0 % w/w; coexisting Im3m+Lalpha, Im3m phase)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": 402.8,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Table 1"
+  },
+  {
+   "label": "GD90_10_L7.0",
+   "state": "equilibrated bulk (φlipid 7.0 % w/w; coexisting Im3m+Lalpha, Lalpha phase)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 534.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Table 1"
+  },
+  {
+   "label": "GD90_10_L5.0",
+   "state": "equilibrated bulk (φlipid 5.0 % w/w)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": 708.8,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Table 1"
+  },
+  {
+   "label": "GD80_20_W45",
+   "state": "equilibrated bulk at upper Ia3d boundary before Pn3m transition (45% w/w water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": 184.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD80_20_W45",
+   "state": "equilibrated bulk at lower Pn3m boundary (45% w/w water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 114.3,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD80_20_W70",
+   "state": "equilibrated bulk at upper Pn3m boundary before Im3m transition (about 70% w/w water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 214.4,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXD",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD80_20_W90",
+   "state": "equilibrated bulk at upper Im3m boundary before Lalpha transition (close to 90% w/w water)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Im3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD80_20_W95",
+   "state": "equilibrated at 95% w/w water (vesicles confirmed by PLOM)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Lalpha",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD / PLOM",
+   "src": "Section 3.1"
+  },
+  {
+   "label": "GD97.5_2.5_NaCl_gt45",
+   "state": "equilibrated bulk in excess 150 mM NaCl (>45% w/w aq)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Section 3.3, Fig 2 caption, Fig 5"
+  },
+  {
+   "label": "GD95_5_NaCl_gt45",
+   "state": "equilibrated bulk in excess 150 mM NaCl (>45% w/w aq)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Section 3.3, Fig 2 caption, Fig 5"
+  },
+  {
+   "label": "GD90_10_NaCl_gt45",
+   "state": "equilibrated bulk in excess 150 mM NaCl (>45% w/w aq)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Section 3.3, Fig 2 caption, Fig 5"
+  },
+  {
+   "label": "GD85_15_NaCl_gt45",
+   "state": "equilibrated bulk in excess 150 mM NaCl (>45% w/w aq)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Section 3.3, Fig 2 caption, Fig 5"
+  },
+  {
+   "label": "GD80_20_NaCl_gt45",
+   "state": "equilibrated bulk in excess 150 mM NaCl (>45% w/w aq)",
+   "temp_raw": "25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXD",
+   "src": "Section 3.3, Fig 2 caption, Fig 5"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Partial ternary phase diagram of GMO/DOTAP/H2O at 25 °C (GMO/DOTAP 100/0 to 80/20 w/w); phases Lalpha, Ia3d, Pn3m, Im3m",
+   "src": "Fig 1"
+  },
+  {
+   "what": "Partial pseudoternary phase diagram of GMO/DOTAP in 150 mM NaCl at 25 °C (100/0 to 80/20 w/w); phases Lalpha, Ia3d, Pn3m",
+   "src": "Fig 5"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [
+  {
+   "label": "GD90_10_L40.0",
+   "is_control": false,
+   "species": "human (35 healthy subjects)",
+   "route": "topical",
+   "dose_raw": null,
+   "sampling_raw": "2 hours",
+   "metrics": [
+    {
+     "name": "water_absorbed_by_skin",
+     "value": 2.1,
+     "sd": null,
+     "unit": "mg·cm−2"
+    }
+   ],
+   "note": "Im3m lattice parameter decreased from 186.6 to 178.7 Å; lipid matrices twice as effective as hydrogels [54]",
+   "src": "Section 3.2, Section 3.4, Fig 4"
+  },
+  {
+   "label": "GMO_W38",
+   "is_control": false,
+   "species": "human (35 healthy subjects)",
+   "route": "topical",
+   "dose_raw": null,
+   "sampling_raw": "2 hours",
+   "metrics": [
+    {
+     "name": "water_absorbed_by_skin",
+     "value": 7.0,
+     "sd": null,
+     "unit": "mg·cm−2"
+    }
+   ],
+   "note": "Phase transitioned from Pn3m (94.3 Å) to Ia3d (133.6 Å); lipid matrices twice as effective as hydrogels [54]",
+   "src": "Section 3.2, Section 3.4, Fig 4"
+  }
+ ],
+ "digitize": [
+  "Fig 1: partial ternary phase diagram of GMO/DOTAP/H2O at 25 °C (100/0 to 80/20 w/w), Lalpha, Ia3d, Pn3m, Im3m",
+  "Fig 2: normalized lattice parameter a/l vs lipid weight fraction for 5 GMO/DOTAP ratios in water and 150 mM NaCl",
+  "Fig 3: GMO water sorption isotherm and HS-QCM-D dissipation vs RH for GMO, DOTAP, and GMO/DOTAP 90/10",
+  "Fig 4: SAXD patterns before and after 2 h human skin application for GMO/DOTAP 90/10 and fully swollen GMO",
+  "Fig 5: partial pseudoternary phase diagram of GMO/DOTAP in 150 mM NaCl at 25 °C, Lalpha, Ia3d, Pn3m",
+  "Fig 6: bilayer/water partition coefficients of Trp and Kyn in fully swollen GMO Pn3m phase at 1 and 2 weeks"
+ ],
+ "flags": [
+  "Primary focus is topical biomarker extraction (Trp, Kyn uptake into blank cubic phases), not drug release from pre-loaded gels",
+  "Partitioning into GMO Pn3m gave KQ/w = 2.2 (Trp), 1.3 (Kyn) and Kbl/w = 3.0 (Trp), 1.5 (Kyn) (Section 3.4)",
+  "Table 1 Rows 1–2 correspond to pure GMO (30% and 45% nominal H2O); Rows 3–13 correspond to GMO/DOTAP 90/10 (w/w)",
+  "Pure GMO with 30% w/w H2O lattice parameter is reported as 126.9 Å in Table 1 vs 126.8 Å in Section 3.1",
+  "Quantitative human in vivo biomarker extraction data and hydrogel controls (chitosan, agarose) are reported separately in ref [54]"
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1+prompt_v1_phase_addendum.md"
+}

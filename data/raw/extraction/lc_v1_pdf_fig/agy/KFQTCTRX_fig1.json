@@ -1,0 +1,199 @@
+{
+ "task_id": "KFQTCTRX_fig1",
+ "image_size": [
+  1184,
+  621
+ ],
+ "panels": [
+  {
+   "panel": "Fig. 1",
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    598,
+    120,
+    1068,
+    527
+   ],
+   "x_axis": null,
+   "y_axis": null,
+   "series": null,
+   "ternary": {
+    "components": [
+     "PVA solution",
+     "Sesame oil",
+     "Surfactant mix"
+    ],
+    "calib": [
+     {
+      "px": [
+       598,
+       527
+      ],
+      "comp": {
+       "PVA solution": 100,
+       "Sesame oil": 0,
+       "Surfactant mix": 0
+      }
+     },
+     {
+      "px": [
+       833,
+       120
+      ],
+      "comp": {
+       "PVA solution": 0,
+       "Sesame oil": 100,
+       "Surfactant mix": 0
+      }
+     },
+     {
+      "px": [
+       1068,
+       527
+      ],
+      "comp": {
+       "PVA solution": 0,
+       "Sesame oil": 0,
+       "Surfactant mix": 100
+      }
+     }
+    ]
+   },
+   "regions": [
+    {
+     "raw": "Gels",
+     "phase": "gel",
+     "polygon_px": [
+      [
+       868,
+       384
+      ],
+      [
+       881,
+       384
+      ],
+      [
+       893,
+       405
+      ],
+      [
+       881,
+       406
+      ],
+      [
+       881,
+       446
+      ],
+      [
+       858,
+       487
+      ],
+      [
+       875,
+       518
+      ],
+      [
+       804,
+       518
+      ],
+      [
+       820,
+       487
+      ],
+      [
+       832,
+       446
+      ],
+      [
+       820,
+       425
+      ],
+      [
+       833,
+       404
+      ],
+      [
+       857,
+       404
+      ]
+     ],
+     "note": "Main lower blue gel region."
+    },
+    {
+     "raw": "Gels",
+     "phase": "gel",
+     "polygon_px": [
+      [
+       833,
+       343
+      ],
+      [
+       845,
+       343
+      ],
+      [
+       852,
+       354
+      ],
+      [
+       845,
+       365
+      ],
+      [
+       833,
+       365
+      ],
+      [
+       826,
+       354
+      ]
+     ],
+     "note": "Smaller detached hexagonal blue gel island above the main region."
+    }
+   ],
+   "marks": [
+    {
+     "phase_raw": "LLC gels",
+     "phase": "LC_unspecified",
+     "px": [
+      797,
+      506
+     ]
+    },
+    {
+     "phase_raw": "LLC gels",
+     "phase": "LC_unspecified",
+     "px": [
+      822,
+      506
+     ]
+    }
+   ],
+   "quality": "good",
+   "note": "Axis ticks are printed as fractions from 0.00 to 1.00 (scaled to 0-100 in ternary.calib). The two yellow circle markers represent LLC gel compositions LC1 ([797, 506]) and LC2 ([822, 506], drawn overlapping the bottom-left corner of the blue Gels region). Inset vial photographs for LC1 and LC2 occupy an otherwise unshaded portion of the triangle."
+  }
+ ],
+ "skipped_panels": [
+  {
+   "panel": "inset",
+   "why": "Photographs of inverted vials for formulations LC1 and LC2"
+  }
+ ],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "KFQTCTRX_fig1.png",
+  "size": [
+   1184,
+   621
+  ],
+  "scale": 1,
+  "step": 100,
+  "minor": 20,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

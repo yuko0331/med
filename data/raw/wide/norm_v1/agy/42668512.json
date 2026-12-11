@@ -1,0 +1,234 @@
+{
+ "study_id": "42668512",
+ "formulations": [
+  {
+   "label": "PG",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PC-98",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 36.95,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": 46.19,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "anhydrous ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 7.29,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 9.57,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "Prepared per batch from 4 g soybean phosphatidylcholine (PC-98), 5 g GDO, 1 mL anhydrous ethanol (0.789 g using table density 0.789 g/mL), and 1 mL propylene glycol (1.036 g using table density 1.036 g/mL); total batch mass = 10.825 g."
+  },
+  {
+   "label": "BUD-PG",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "PC-98",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 35.7,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": 44.63,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "anhydrous ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": 7.04,
+     "how": "loading_converted"
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": 9.25,
+     "how": "loading_converted"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "budesonide",
+     "wt_pct": 3.38,
+     "raw": "35 mg dissolved in 1 g PG oil",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "35 mg (0.035 g) budesonide powder dissolved directly in 1 g PG oil vehicle (total mass 1.035 g), giving 3.38 wt% budesonide and scaling the PG oil vehicle components (computed using canonical densities 0.789 g/mL for ethanol and 1.036 g/mL for propylene glycol) by 1.000/1.035 = 0.96618. Results also describe this oil as 35 mg/mL BUD."
+  },
+  {
+   "label": "DIO-labeled PG oil",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PC-98",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "anhydrous ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "DIO",
+     "canonical": "other:DIO",
+     "class": "dye",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "PG oil vehicle (36.95 wt% PC-98, 46.19 wt% GDO, 7.29 wt% anhydrous ethanol, 9.57 wt% propylene glycol before labeling) labeled with 3,3'-dioctadecyloxacarbocyanine perchlorate (DIO) for CLSM; the mass/concentration of DIO (and any dye stock solvent) is unreported, so final wt% values cannot be determined."
+  },
+  {
+   "label": "BUD/PG gel physical mixture",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "PC-98",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "anhydrous ethanol",
+     "canonical": "ethanol",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "propylene glycol",
+     "canonical": "PG",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "budesonide",
+     "wt_pct": null,
+     "raw": "physically mixed with PG gel; amount unreported",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Microscopy comparator (Fig. 2I) prepared by physically mixing budesonide powder with hydrated PG gel. Although the anhydrous PG oil batch composition is known (4 g PC-98, 5 g GDO, 1 mL ethanol, 1 mL propylene glycol), neither the amount of water added to form the PG gel nor the amount of budesonide mixed into the gel is reported."
+  },
+  {
+   "label": "BUD",
+   "state": "suspension",
+   "complete": false,
+   "components": [
+    {
+     "raw": "carboxymethylcellulose sodium (CMC—Na)",
+     "canonical": "other:CMC-Na",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "budesonide",
+     "wt_pct": null,
+     "raw": "BUD powder",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Free budesonide suspension comparator. The in vitro release section (Fig. 2J) does not state the suspending medium, drug concentration, or sample amount. In the in vivo colitis section, BUD suspension is prepared by dispersing 'an equivalent amount of BUD powder in 0.5% carboxymethylcellulose sodium (CMC—Na) solution' for a 0.3 mg/kg dose at 0.2 mL per mouse (~100 uL per 10 g body weight, ~0.03 mg/mL), which conflicts with the 35 mg/mL BUD-PG concentration and would be below the 2-50 ug/mL UV calibration range if tested at comparable sample size in 200 mL PBS; drug wt% is therefore left undetermined."
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro BUD release from hydrated PG gel",
+   "label": "BUD-PG",
+   "dose_mg": 10.14,
+   "sample_amount": "0.3 g BUD-PG oil",
+   "area_cm2": null,
+   "how": "0.3 g x (35 mg / 1.035 g)",
+   "evidence": "a piece of filter paper (2 cm in diameter) was pre-wetted with distilled water, onto which 0.3 g of BUD-PG oil was loaded to allow gel formation"
+  }
+ ],
+ "flags": [
+  "Conclusion casually refers to GDO concentration as '50% w/w', whereas the exact batch recipe in Methods (4 g PC-98, 5 g GDO, 1 mL anhydrous ethanol [0.789 g], 1 mL propylene glycol [1.036 g]; 10.825 g total) yields 46.19 wt% GDO in PG oil and 44.63 wt% in BUD-PG.",
+  "BUD-PG drug loading is described gravimetrically in Methods as 35 mg BUD dissolved in 1 g PG oil (33.82 mg/g = 3.38 wt%, giving 10.14 mg BUD in 0.3 g sample) and volumetrically in Abstract/Results as 35 mg/mL (consistent with PG oil density ~0.96 g/mL; if 35 mg per g final oil were assumed instead, dose_mg would be 10.50 mg).",
+  "In the in vitro release test (Fig. 2J), the BUD-PG oil was gelled on a 2 cm diameter pre-wetted filter paper support (disk area 3.14 cm2) in a membraneless vessel, while no sample amount, drug dose, or suspending vehicle is reported for the comparator 'BUD' suspension.",
+  "In vivo dosing states 0.3 mg/kg BUD in 0.2 mL per ~20-22 g mouse (~100 uL/10 g body weight, corresponding to ~0.03 mg/mL BUD), which is ~1,100-fold lower than the 35 mg/mL BUD-PG oil described in Preparation with no dilution step reported."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

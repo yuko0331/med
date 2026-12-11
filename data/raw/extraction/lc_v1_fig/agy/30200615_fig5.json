@@ -1,0 +1,705 @@
+{
+ "task_id": "30200615_fig5",
+ "image_size": [
+  721,
+  509
+ ],
+ "panels": [
+  {
+   "panel": "main",
+   "kind": "release",
+   "plot_bbox_px": [
+    71,
+    12,
+    639,
+    435
+   ],
+   "x_axis": {
+    "title": "Time(h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 71
+     },
+     {
+      "value": 24,
+      "px": 125
+     },
+     {
+      "value": 48,
+      "px": 180
+     },
+     {
+      "value": 72,
+      "px": 234
+     },
+     {
+      "value": 96,
+      "px": 289
+     },
+     {
+      "value": 120,
+      "px": 344
+     },
+     {
+      "value": 144,
+      "px": 398
+     },
+     {
+      "value": 168,
+      "px": 453
+     },
+     {
+      "value": 192,
+      "px": 508
+     },
+     {
+      "value": 216,
+      "px": 562
+     },
+     {
+      "value": 240,
+      "px": 617
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Cumulative release(%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": -10,
+      "px": 436
+     },
+     {
+      "value": 0,
+      "px": 397
+     },
+     {
+      "value": 10,
+      "px": 358
+     },
+     {
+      "value": 20,
+      "px": 320
+     },
+     {
+      "value": 30,
+      "px": 281
+     },
+     {
+      "value": 40,
+      "px": 243
+     },
+     {
+      "value": 50,
+      "px": 205
+     },
+     {
+      "value": 60,
+      "px": 166
+     },
+     {
+      "value": 70,
+      "px": 127
+     },
+     {
+      "value": 80,
+      "px": 89
+     },
+     {
+      "value": 90,
+      "px": 50
+     },
+     {
+      "value": 100,
+      "px": 12
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "in situ cubic phase",
+     "label": "F2_20mg/g",
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 10.0,
+       "y_err": null,
+       "px": [
+        72,
+        358
+       ]
+      },
+      {
+       "x": 1,
+       "y": 13.0,
+       "y_err": null,
+       "px": [
+        73,
+        347
+       ]
+      },
+      {
+       "x": 2,
+       "y": 19.0,
+       "y_err": 2.0,
+       "px": [
+        75,
+        324
+       ]
+      },
+      {
+       "x": 4,
+       "y": 27.0,
+       "y_err": 4.0,
+       "px": [
+        80,
+        293
+       ]
+      },
+      {
+       "x": 6,
+       "y": 32.5,
+       "y_err": 1.4,
+       "px": [
+        84,
+        272
+       ]
+      },
+      {
+       "x": 8,
+       "y": 35.0,
+       "y_err": 2.1,
+       "px": [
+        89,
+        262
+       ]
+      },
+      {
+       "x": 12,
+       "y": 41.1,
+       "y_err": 2.3,
+       "px": [
+        98,
+        239
+       ]
+      },
+      {
+       "x": 24,
+       "y": 76.0,
+       "y_err": 2.5,
+       "px": [
+        125,
+        104
+       ]
+      },
+      {
+       "x": 48,
+       "y": 92.0,
+       "y_err": 2.0,
+       "px": [
+        180,
+        43
+       ]
+      },
+      {
+       "x": 72,
+       "y": 95.0,
+       "y_err": 2.5,
+       "px": [
+        234,
+        31
+       ]
+      },
+      {
+       "x": 96,
+       "y": 96.0,
+       "y_err": 1.9,
+       "px": [
+        289,
+        27
+       ]
+      },
+      {
+       "x": 120,
+       "y": 96.0,
+       "y_err": 2.4,
+       "px": [
+        344,
+        27
+       ]
+      },
+      {
+       "x": 144,
+       "y": 96.0,
+       "y_err": 2.0,
+       "px": [
+        398,
+        27
+       ]
+      },
+      {
+       "x": 168,
+       "y": 96.0,
+       "y_err": 1.8,
+       "px": [
+        453,
+        27
+       ]
+      },
+      {
+       "x": 192,
+       "y": 96.0,
+       "y_err": 2.3,
+       "px": [
+        508,
+        27
+       ]
+      },
+      {
+       "x": 216,
+       "y": 96.0,
+       "y_err": 1.8,
+       "px": [
+        562,
+        27
+       ]
+      },
+      {
+       "x": 240,
+       "y": 96.0,
+       "y_err": 2.4,
+       "px": [
+        617,
+        27
+       ]
+      }
+     ],
+     "note": "At 0.5 h and 1 h, markers are crowded against the y-axis and their error bars are occluded by the marker itself or adjacent markers (see inset panel for resolved 0.5-12 h points and error bars). Note that at 12 h the main panel plots y=41.1% whereas the inset plots y=42.0%, and drawn error bars at 2, 6 and 8 h are smaller in the main panel than in the inset."
+    },
+    {
+     "legend": "Periocline",
+     "label": "Periocline®",
+     "style": "filled black upward triangles, solid black line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 5.0,
+       "y_err": 2.7,
+       "px": [
+        72,
+        378
+       ]
+      },
+      {
+       "x": 1,
+       "y": 7.0,
+       "y_err": 2.9,
+       "px": [
+        73,
+        370
+       ]
+      },
+      {
+       "x": 2,
+       "y": 12.0,
+       "y_err": null,
+       "px": [
+        75,
+        351
+       ]
+      },
+      {
+       "x": 4,
+       "y": 16.5,
+       "y_err": 2.4,
+       "px": [
+        80,
+        334
+       ]
+      },
+      {
+       "x": 6,
+       "y": 18.0,
+       "y_err": 2.0,
+       "px": [
+        84,
+        328
+       ]
+      },
+      {
+       "x": 8,
+       "y": 22.0,
+       "y_err": 2.1,
+       "px": [
+        89,
+        312
+       ]
+      },
+      {
+       "x": 12,
+       "y": 24.0,
+       "y_err": 3.8,
+       "px": [
+        98,
+        305
+       ]
+      },
+      {
+       "x": 24,
+       "y": 42.0,
+       "y_err": 3.9,
+       "px": [
+        125,
+        235
+       ]
+      },
+      {
+       "x": 48,
+       "y": 53.0,
+       "y_err": 3.6,
+       "px": [
+        180,
+        193
+       ]
+      },
+      {
+       "x": 72,
+       "y": 61.0,
+       "y_err": 2.1,
+       "px": [
+        234,
+        162
+       ]
+      },
+      {
+       "x": 96,
+       "y": 68.0,
+       "y_err": 1.8,
+       "px": [
+        289,
+        135
+       ]
+      },
+      {
+       "x": 120,
+       "y": 70.0,
+       "y_err": 2.2,
+       "px": [
+        344,
+        127
+       ]
+      },
+      {
+       "x": 144,
+       "y": 71.0,
+       "y_err": 2.4,
+       "px": [
+        398,
+        124
+       ]
+      },
+      {
+       "x": 168,
+       "y": 72.0,
+       "y_err": 3.0,
+       "px": [
+        453,
+        120
+       ]
+      },
+      {
+       "x": 192,
+       "y": 72.0,
+       "y_err": 2.9,
+       "px": [
+        508,
+        120
+       ]
+      },
+      {
+       "x": 216,
+       "y": 72.0,
+       "y_err": 2.1,
+       "px": [
+        562,
+        120
+       ]
+      },
+      {
+       "x": 240,
+       "y": 72.0,
+       "y_err": 1.8,
+       "px": [
+        617,
+        120
+       ]
+      }
+     ],
+     "note": "At 0.5 h and 1 h, y_err is read from the visible lower error bar cap (upper cap occluded by adjacent markers). At 2 h, both error bar caps are occluded by adjacent markers in the main panel (resolved in the inset). Drawn error bars at 4-8 h are smaller in the main panel than in the inset."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Main 0-240 h release profile. Points in the dashed box (0.5-12 h) are horizontally compressed near the y-axis and shown enlarged in the inset panel."
+  },
+  {
+   "panel": "inset",
+   "kind": "release",
+   "plot_bbox_px": [
+    255,
+    206,
+    465,
+    382
+   ],
+   "x_axis": {
+    "title": "Time(h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 255
+     },
+     {
+      "value": 2,
+      "px": 285
+     },
+     {
+      "value": 4,
+      "px": 315
+     },
+     {
+      "value": 6,
+      "px": 345
+     },
+     {
+      "value": 8,
+      "px": 375
+     },
+     {
+      "value": 10,
+      "px": 405
+     },
+     {
+      "value": 12,
+      "px": 435
+     },
+     {
+      "value": 14,
+      "px": 465
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "cumulative release(%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 369
+     },
+     {
+      "value": 10,
+      "px": 341
+     },
+     {
+      "value": 20,
+      "px": 314
+     },
+     {
+      "value": 30,
+      "px": 287
+     },
+     {
+      "value": 40,
+      "px": 260
+     },
+     {
+      "value": 50,
+      "px": 233
+     },
+     {
+      "value": 60,
+      "px": 206
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "in situ cubic phase",
+     "label": "F2_20mg/g",
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 10.0,
+       "y_err": 2.5,
+       "px": [
+        263,
+        341
+       ]
+      },
+      {
+       "x": 1,
+       "y": 13.0,
+       "y_err": 3.3,
+       "px": [
+        270,
+        333
+       ]
+      },
+      {
+       "x": 2,
+       "y": 19.0,
+       "y_err": 3.4,
+       "px": [
+        285,
+        317
+       ]
+      },
+      {
+       "x": 4,
+       "y": 27.0,
+       "y_err": 4.0,
+       "px": [
+        315,
+        295
+       ]
+      },
+      {
+       "x": 6,
+       "y": 32.5,
+       "y_err": 4.2,
+       "px": [
+        345,
+        280
+       ]
+      },
+      {
+       "x": 8,
+       "y": 35.0,
+       "y_err": 3.5,
+       "px": [
+        375,
+        274
+       ]
+      },
+      {
+       "x": 12,
+       "y": 42.0,
+       "y_err": 2.3,
+       "px": [
+        435,
+        255
+       ]
+      }
+     ],
+     "note": "Legend shared with main panel. At 0.5 h, the lower error bar cap overlaps the upper error bar cap of Periocline at y=348 px."
+    },
+    {
+     "legend": "Periocline",
+     "label": "Periocline®",
+     "style": "filled black upward triangles, solid black line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 5.0,
+       "y_err": 2.7,
+       "px": [
+        263,
+        355
+       ]
+      },
+      {
+       "x": 1,
+       "y": 7.0,
+       "y_err": 3.2,
+       "px": [
+        270,
+        349
+       ]
+      },
+      {
+       "x": 2,
+       "y": 12.0,
+       "y_err": 3.5,
+       "px": [
+        285,
+        336
+       ]
+      },
+      {
+       "x": 4,
+       "y": 16.5,
+       "y_err": 4.2,
+       "px": [
+        315,
+        324
+       ]
+      },
+      {
+       "x": 6,
+       "y": 18.0,
+       "y_err": 4.2,
+       "px": [
+        345,
+        320
+       ]
+      },
+      {
+       "x": 8,
+       "y": 22.0,
+       "y_err": 4.3,
+       "px": [
+        375,
+        309
+       ]
+      },
+      {
+       "x": 12,
+       "y": 24.0,
+       "y_err": 3.8,
+       "px": [
+        435,
+        303
+       ]
+      }
+     ],
+     "note": "Legend shared with main panel. At 0.5 h, the upper error bar cap overlaps the lower error bar cap of in situ cubic phase at y=348 px."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Inserted panel showing release profiles during the first 12 h. Legend is drawn in the main panel."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "molecules-23-02275-g005.jpg",
+  "size": [
+   721,
+   509
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

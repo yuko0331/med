@@ -1,0 +1,103 @@
+{
+ "study_id": "29435430",
+ "drug": {
+  "name": "exemestane",
+  "loading_raw": "200 μg/mL",
+  "salt_form": ""
+ },
+ "comp_unit": "mL",
+ "FORMULATIONS": [
+  {
+   "label": "A1",
+   "comp": {
+    "GMO": 1.0,
+    "Tween 80": 2.0,
+    "water": 1.5
+   },
+   "extra": {
+    "exemestane": "200 μg/mL",
+    "cholesterol": "1% w/v",
+    "glycerol": "present, amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "Translucent, viscous. Encapsulation efficiency 87 ± 2.36%."
+  },
+  {
+   "label": "A2",
+   "comp": {
+    "GMO": 1.0,
+    "Tween 80": 1.5,
+    "water": 2.0
+   },
+   "extra": {
+    "exemestane": "200 μg/mL",
+    "cholesterol": "1% w/v",
+    "glycerol": "present, amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "Translucent, viscous. Encapsulation efficiency 92 ± 4.57%."
+  },
+  {
+   "label": "B1",
+   "comp": {
+    "GMO": 1.0,
+    "F127": 1.5,
+    "water": 2.0
+   },
+   "extra": {
+    "exemestane": "200 μg/mL",
+    "cholesterol": "1% w/v",
+    "glycerol": "present, amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "Opaque, more viscous. Encapsulation efficiency 89 ± 1.63%."
+  },
+  {
+   "label": "B2",
+   "comp": {
+    "GMO": 1.5,
+    "F127": 1.0,
+    "water": 2.0
+   },
+   "extra": {
+    "exemestane": "200 μg/mL",
+    "cholesterol": "1% w/v",
+    "glycerol": "present, amount unreported"
+   },
+   "drug_loaded": true,
+   "note": "Opaque, more viscous. Encapsulation efficiency 85 ± 2.30%."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "In vitro release across Strat-MTM membrane",
+   "labels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "sample": "1 g gel on a 2.5 cm diameter Strat-MTM membrane",
+   "medium": "PBS",
+   "volume_ml": 18,
+   "apparatus": "franz_cell",
+   "figure": "Fig. 3A"
+  },
+  {
+   "test": "In vitro release across cellulose acetate membrane",
+   "labels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "sample": "1 g gel on a 2.5 cm diameter cellulose acetate membrane",
+   "medium": "PBS",
+   "volume_ml": 18,
+   "apparatus": "franz_cell",
+   "figure": "Fig. 3B"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

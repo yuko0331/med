@@ -1,0 +1,119 @@
+{
+ "study_id": "AXI548KM",
+ "drug": {
+  "name": "5,10,15,20-tetrakis (4-hydroxyphenyl)-21H, 23H-porphine (porphyrin)",
+  "loading_raw": "500 µl of a porphyrin stock solution in methanol (10 mg/ml) to 10 ml of the monoolein dispersions",
+  "salt_form": ""
+ },
+ "comp_unit": "% of donor dispersion before porphyrin loading",
+ "FORMULATIONS": [
+  {
+   "label": "Monoolein vesicles (before loading)",
+   "comp": {
+    "amphiphile (monoolein + poloxamer)": 5
+   },
+   "extra": {
+    "poloxamer 407": "12% of the total amphiphile amount",
+    "water": "amount unspecified"
+   },
+   "drug_loaded": false,
+   "note": "Homogenized at 350 bar for 15 min at 40°C."
+  },
+  {
+   "label": "Monoolein cubic particles (before loading)",
+   "comp": {
+    "amphiphile (monoolein + poloxamer)": 5
+   },
+   "extra": {
+    "poloxamer 407": "12% of the total amphiphile amount",
+    "water": "amount unspecified"
+   },
+   "drug_loaded": false,
+   "note": "Homogenized dispersion autoclaved at 121°C for 15 min plus an equilibration time of 5 min."
+  },
+  {
+   "label": "Monoolein vesicles",
+   "comp": {
+    "amphiphile (monoolein + poloxamer)": 5
+   },
+   "extra": {
+    "poloxamer 407": "12% of the total amphiphile amount",
+    "water": "amount unspecified",
+    "porphyrin": "500 µl of methanolic stock (10 mg/ml) per 10 ml of dispersion"
+   },
+   "drug_loaded": true,
+   "note": "Nonautoclaved donor shaken with porphyrin for 3 days at 25°C.",
+   "comp_alias": {
+    "monoolein + Poloxamer 407": 5
+   }
+  },
+  {
+   "label": "Monoolein cubic particles",
+   "comp": {
+    "amphiphile (monoolein + poloxamer)": 5
+   },
+   "extra": {
+    "poloxamer 407": "12% of the total amphiphile amount",
+    "water": "amount unspecified",
+    "porphyrin": "500 µl of methanolic stock (10 mg/ml) per 10 ml of dispersion"
+   },
+   "drug_loaded": true,
+   "note": "Autoclaved donor shaken with porphyrin for 3 days at 25°C.",
+   "comp_alias": {
+    "monoolein + Poloxamer 407": 5
+   }
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Centrifugation, 1:25 donor:acceptor lipid molar ratio",
+   "labels": [
+    "Monoolein vesicles",
+    "Monoolein cubic particles"
+   ],
+   "sample": "Loaded donor dispersion in an Eppendorf tube",
+   "medium": "600 µl acceptor MLV in HBS (20 mM Hepes, 150 mM NaCl), with additional HBS",
+   "volume_ml": 1,
+   "apparatus": "membraneless",
+   "figure": "Fig 3"
+  },
+  {
+   "test": "Centrifugation, 1:100 donor:acceptor lipid molar ratio",
+   "labels": [
+    "Monoolein vesicles",
+    "Monoolein cubic particles"
+   ],
+   "sample": "Loaded donor dispersion in an Eppendorf tube",
+   "medium": "600 µl acceptor MLV in HBS (20 mM Hepes, 150 mM NaCl), with additional HBS",
+   "volume_ml": 1,
+   "apparatus": "membraneless",
+   "figure": "Fig 4"
+  },
+  {
+   "test": "Flow cytometry, 1:25 donor:acceptor lipid molar ratio",
+   "labels": [
+    "Monoolein vesicles",
+    "Monoolein cubic particles"
+   ],
+   "sample": "Loaded donor dispersion in an Eppendorf tube",
+   "medium": "600 µl acceptor MLV suspended in HBS (20 mM Hepes, 150 mM NaCl)",
+   "volume_ml": null,
+   "apparatus": "membraneless",
+   "figure": "Fig 5"
+  },
+  {
+   "test": "Flow cytometry, 1:100 donor:acceptor lipid molar ratio",
+   "labels": [
+    "Monoolein vesicles",
+    "Monoolein cubic particles"
+   ],
+   "sample": "Loaded donor dispersion in an Eppendorf tube",
+   "medium": "600 µl acceptor MLV suspended in HBS (20 mM Hepes, 150 mM NaCl)",
+   "volume_ml": null,
+   "apparatus": "membraneless",
+   "figure": "Fig 6"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

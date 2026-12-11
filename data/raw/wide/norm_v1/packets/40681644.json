@@ -1,0 +1,91 @@
+{
+ "study_id": "40681644",
+ "drug": {
+  "name": "recombinant stromal cell-derived factor-1 alpha (SDF-1α)",
+  "loading_raw": "Release: 2000 ng per gram or 2000 ng in 100 µL. Scratch assay: 25 ng and 50 ng. Animal study: 300 ng.",
+  "salt_form": ""
+ },
+ "comp_unit": "parts by weight in the SPC:GMO lipid blend",
+ "FORMULATIONS": [
+  {
+   "label": "LLC hydrogel",
+   "comp": {
+    "SPC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "ethanol": "10% of the total weight"
+   },
+   "drug_loaded": false,
+   "note": "Plain hydrogel used in scratch and animal studies."
+  },
+  {
+   "label": "SDF-1α 25 ng/LLC",
+   "comp": {
+    "SPC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "ethanol": "10% of the total weight",
+    "SDF-1α": "25 ng"
+   },
+   "drug_loaded": true,
+   "note": "Scratch-assay treatment amount. Results describe an exposure of 25 ng/mL."
+  },
+  {
+   "label": "SDF-1α 50 ng/LLC",
+   "comp": {
+    "SPC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "ethanol": "10% of the total weight",
+    "SDF-1α": "50 ng"
+   },
+   "drug_loaded": true,
+   "note": "Scratch-assay treatment amount. Results describe an exposure of 50 ng/mL."
+  },
+  {
+   "label": "SDF-1α 300 ng/LLC",
+   "comp": {
+    "SPC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "ethanol": "10% of the total weight",
+    "SDF-1α": "300 ng"
+   },
+   "drug_loaded": true,
+   "note": "Animal-study hydrogel. The amount of vehicle corresponding to 300 ng was unspecified."
+  },
+  {
+   "label": "SDF-1α/LLC release sample",
+   "comp": {
+    "SPC": 50,
+    "GMO": 50
+   },
+   "extra": {
+    "ethanol": "10% of the total weight",
+    "SDF-1α (Methods)": "2000 ng per gram",
+    "SDF-1α (Results)": "2000 ng in 100 µL LLC hydrogel"
+   },
+   "drug_loaded": true,
+   "note": "One release experiment with conflicting sample and loading descriptions."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "SDF-1α cumulative release by ELISA",
+   "labels": [
+    "SDF-1α/LLC release sample"
+   ],
+   "sample": "Methods: 100 mg hydrogel containing 2000 ng per gram. Results: 100 µL hydrogel loaded with 2000 ng.",
+   "medium": "phosphate-buffered saline (PBS)",
+   "volume_ml": 1,
+   "apparatus": "membraneless",
+   "figure": "Fig. 2C"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [],
+ "NON_PERCENT_SERIES": []
+}

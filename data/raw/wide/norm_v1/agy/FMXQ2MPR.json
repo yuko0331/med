@@ -1,0 +1,196 @@
+{
+ "study_id": "FMXQ2MPR",
+ "formulations": [
+  {
+   "label": "LLC-GDO",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 35.71,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": 35.71,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 14.29,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "naltrexone",
+     "wt_pct": 14.29,
+     "raw": "200 mg",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "In situ forming LLC precursor prepared per batch from 500 mg SPC (Lipoid S100, written PC in Section 2.2), 500 mg GDO, 200 mg NMP, and 200 mg naltrexone free base (total batch mass 1400 mg)."
+  },
+  {
+   "label": "LLC-SMO",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 35.71,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": 35.71,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": 14.29,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "naltrexone",
+     "wt_pct": 14.29,
+     "raw": "200 mg",
+     "how": "amount_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "In situ forming LLC precursor prepared per batch from 500 mg SPC (Lipoid S100), 500 mg SMO (sorbitan monooleate), 200 mg NMP, and 200 mg naltrexone free base (total batch mass 1400 mg)."
+  },
+  {
+   "label": "LLC-GDO without NTX",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "Drug-free control formulation (Group IV in vivo; also used in in vitro degradation and MTT assays). Section 2.2 gives the LLC vehicle as 500 mg PC (SPC) + 500 mg GDO (1:1 w/w), while NMP (200 mg) is only stated as part of the NTX solution (200 mg NTX in 200 mg NMP). Because SPC + GDO + NMP is described as the injectable LLC precursor base (injected via 21G needle) but the NMP amount in the blank formulation is not reported (e.g., 200 mg NMP would yield 41.67% SPC, 41.67% GDO, 16.67% NMP; 0 mg NMP would yield 50.0% SPC, 50.0% GDO), the wt% composition cannot be determined."
+  },
+  {
+   "label": "LLC-SMO without NTX",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "SPC",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "SMO",
+     "canonical": "Span80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "Drug-free control formulation (Group VI in vivo; also used in in vitro degradation and MTT assays). Section 2.2 gives the LLC vehicle as 500 mg PC (SPC) + 500 mg SMO (1:1 w/w), while NMP (200 mg) is only stated as part of the NTX solution (200 mg NTX in 200 mg NMP). Because the blank-specific NMP amount is not reported (e.g., 200 mg NMP would yield 41.67% SPC, 41.67% SMO, 16.67% NMP; 0 mg NMP would yield 50.0% SPC, 50.0% SMO), the wt% composition cannot be determined."
+  },
+  {
+   "label": "Vivitrol®",
+   "state": "suspension",
+   "complete": false,
+   "components": [
+    {
+     "raw": "poly-(D, L-lactide-co-glycolide)",
+     "canonical": "PLGA",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "aqueous diluent",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "naltrexone",
+     "wt_pct": null,
+     "raw": "34% w/w in microspheres",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Commercial PLGA microsphere comparator reconstituted in the manufacturer-supplied aqueous diluent before injection through a 20G needle into dialysis bags (Section 2.4) and IM injection in rats (Section 2.5). Section 1 states the dry microspheres contain 34% w/w naltrexone in poly-(D, L-lactide-co-glycolide) (66% w/w PLGA), but the article does not state the mass/volume ratio of microspheres to aqueous diluent or the excipient composition of the diluent in the injected suspension."
+  }
+ ],
+ "doses": [
+  {
+   "test": "Cumulative in vitro NTX release",
+   "label": "LLC-GDO",
+   "dose_mg": 100.0,
+   "sample_amount": "all formulations containing 100 mg of NTX",
+   "area_cm2": null,
+   "how": "reported directly as 100 mg of NTX per dialysis bag",
+   "evidence": "LLC formulations (LLC-GDO and LLC-SMO) and Vivitrol® (all formulations containing 100 mg of NTX) were injected into dialysis bags (cut off 12 kDa) using a 20-gauge needle."
+  },
+  {
+   "test": "Cumulative in vitro NTX release",
+   "label": "LLC-SMO",
+   "dose_mg": 100.0,
+   "sample_amount": "all formulations containing 100 mg of NTX",
+   "area_cm2": null,
+   "how": "reported directly as 100 mg of NTX per dialysis bag",
+   "evidence": "LLC formulations (LLC-GDO and LLC-SMO) and Vivitrol® (all formulations containing 100 mg of NTX) were injected into dialysis bags (cut off 12 kDa) using a 20-gauge needle."
+  },
+  {
+   "test": "Cumulative in vitro NTX release",
+   "label": "Vivitrol®",
+   "dose_mg": 100.0,
+   "sample_amount": "all formulations containing 100 mg of NTX",
+   "area_cm2": null,
+   "how": "reported directly as 100 mg of NTX per dialysis bag",
+   "evidence": "LLC formulations (LLC-GDO and LLC-SMO) and Vivitrol® (all formulations containing 100 mg of NTX) were injected into dialysis bags (cut off 12 kDa) using a 20-gauge needle."
+  }
+ ],
+ "flags": [
+  "Solubility vs. batch recipe discrepancy: Section 3.1 reports NTX free base solubility in NMP as 100 ± 3.14 mg/mL, whereas Section 2.2 states 'NTX solution was prepared by dissolving 200 mg NTX in 200 mg NMP' (~1028 mg/mL in pure NMP before mixing with lipids and sonicating at 60 °C).",
+  "Blank formulation NMP content unreported: Section 2.2 defines the LLC vehicle as 500 mg PC + 500 mg GDO/SMO and introduces 200 mg NMP only via the NTX solution; whether 200 mg NMP (or another amount) was added to 'LLC-GDO without NTX' and 'LLC-SMO without NTX' is not stated.",
+  "Vivitrol® suspension reconstitution details omitted: dry microspheres are stated to be 34% w/w NTX in PLGA, suspended in the manufacturer's aqueous diluent before 20G needle / IM injection, without reporting the microsphere-to-diluent ratio or diluent composition.",
+  "Release medium volume typo in Section 2.4: text states each dialysis bag was placed into a vial containing '75 μL PBS containing Tween 80 (2% w/w)' while exchanging '2 mL of release media' at each time point ('75 μL' is evidently a typo for '75 mL')."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

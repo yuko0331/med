@@ -1,0 +1,467 @@
+{
+ "pmid": "26319637",
+ "pmcid": null,
+ "doi": "10.1016/j.ijpharm.2015.08.072",
+ "year": 2015,
+ "journal": "International Journal of Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Pre-equilibrated bulk phytantriol/oleic acid/sucrose stearate liquid crystalline gels with pH-triggered H2-V2 phase switching for macromolecule release"
+ },
+ "system": "Phytantriol (PHYT), oleic acid (OA), and sucrose stearate (ST) in excess PBS (pH 7.4) or citrate buffer (pH 5.5)",
+ "route": {
+  "intended": "oral (gastric to intestinal) or subcutaneous (parenteral)",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "FITC-dextran (4000 Da)",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Section 2.1 text, Section 2.2 text"
+  },
+  {
+   "name": "FITC-dextran (7100 Da)",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Section 2.1 text, Section 2.2 text"
+  },
+  {
+   "name": "FITC-dextran (21,000 Da)",
+   "salt_form": null,
+   "loading_raw": null,
+   "src": "Section 2.1 text, Section 2.2 text"
+  }
+ ],
+ "comp_unit": "% w/w of lipid mixture",
+ "formulations": [
+  {
+   "label": "PHYT_OA0_ST0",
+   "comp": {
+    "OA": 0,
+    "ST": 0
+   },
+   "extra": {
+    "PHYT": "balance of 500 mg lipid mixture (pure PHYT)",
+    "buffer": "10 mL PBS (pH 7.4) or citrate buffer (pH 5.5)"
+   },
+   "drug_loaded": false,
+   "note": "Pure PHYT (0% w/w OA, 0% w/w ST) equilibrated in excess buffer",
+   "src": "Section 3.1 text, Section 4 text"
+  },
+  {
+   "label": "PHYT_OA5",
+   "comp": {
+    "OA": 5
+   },
+   "extra": {
+    "PHYT": "balance of 500 mg lipid mixture",
+    "buffer": "10 mL citrate buffer (pH 5.5)"
+   },
+   "drug_loaded": false,
+   "note": "PHYT with 5% OA at pH 5.5; ST content not specified in sentence",
+   "src": "Section 3.1 text"
+  },
+  {
+   "label": "PHYT_OA10_ST0",
+   "comp": {
+    "OA": 10,
+    "ST": 0
+   },
+   "extra": {
+    "PHYT": "balance of 500 mg lipid mixture",
+    "buffer": "10 mL PBS (pH 7.4) or citrate buffer (pH 5.5)"
+   },
+   "drug_loaded": false,
+   "note": "PHYT with 10% w/w OA and 0% w/w ST equilibrated in excess buffer",
+   "src": "Section 3.1 text, Fig 3 caption, Fig 4 caption"
+  },
+  {
+   "label": "PHYT_OA10_ST30",
+   "comp": {
+    "OA": 10,
+    "ST": 30
+   },
+   "extra": {
+    "PHYT": "balance of 500 mg lipid mixture",
+    "buffer": "10 mL PBS (pH 7.4) or citrate buffer (pH 5.5)"
+   },
+   "drug_loaded": false,
+   "note": "PHYT with 10% w/w OA and 30% w/w ST equilibrated in excess buffer",
+   "src": "Section 3.1 text, Fig 3 caption, Fig 4 caption"
+  },
+  {
+   "label": "PHYT_OA25_ST0",
+   "comp": {
+    "OA": 25,
+    "ST": 0
+   },
+   "extra": {
+    "PHYT": "balance of 500 mg lipid mixture",
+    "buffer": "10 mL PBS (pH 7.4)"
+   },
+   "drug_loaded": false,
+   "note": "PHYT with 25% w/w OA and 0% w/w ST equilibrated in excess buffer",
+   "src": "Section 3.1 text, Section 4 text"
+  },
+  {
+   "label": "PHYT55_OA15_ST30",
+   "comp": {
+    "PHYT": 55,
+    "OA": 15,
+    "ST": 30
+   },
+   "extra": {
+    "buffer": "10 mL PBS (pH 7.4) or citrate buffer (pH 5.5) per 500 mg mixture"
+   },
+   "drug_loaded": false,
+   "note": "Large water channel lipid system (10.4 nm in Table 1; 10.39 nm in text)",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT65_OA20_ST15",
+   "comp": {
+    "PHYT": 65,
+    "OA": 20,
+    "ST": 15
+   },
+   "extra": {
+    "buffer": "10 mL PBS (pH 7.4) or citrate buffer (pH 5.5) per 500 mg mixture"
+   },
+   "drug_loaded": false,
+   "note": "Small water channel lipid system (6.1 nm in Table 1; 6.10 nm in text)",
+   "src": "Table 1"
+  },
+  {
+   "label": "PHYT55_OA15_ST30_FD4k",
+   "comp": {
+    "PHYT": 55,
+    "OA": 15,
+    "ST": 30
+   },
+   "extra": {
+    "FITC-dextran (4000 Da)": "loading not reported (combined to 500 mg total before hydration)",
+    "buffer": "10 mL buffer per 500 mg mixture"
+   },
+   "drug_loaded": true,
+   "note": "Large channel system (10.39 nm cubic channel diameter) with 4000 Da FITC-dextran",
+   "src": "Table 1, Section 2.2 text, Section 3.2 text"
+  },
+  {
+   "label": "PHYT55_OA15_ST30_FD7.1k",
+   "comp": {
+    "PHYT": 55,
+    "OA": 15,
+    "ST": 30
+   },
+   "extra": {
+    "FITC-dextran (7100 Da)": "loading not reported (combined to 500 mg total before hydration)",
+    "buffer": "10 mL buffer per 500 mg mixture"
+   },
+   "drug_loaded": true,
+   "note": "Large channel system (10.39 nm cubic channel diameter) with 7100 Da FITC-dextran",
+   "src": "Table 1, Section 2.2 text, Section 3.2 text"
+  },
+  {
+   "label": "PHYT55_OA15_ST30_FD21k",
+   "comp": {
+    "PHYT": 55,
+    "OA": 15,
+    "ST": 30
+   },
+   "extra": {
+    "FITC-dextran (21,000 Da)": "loading not reported (combined to 500 mg total before hydration)",
+    "buffer": "10 mL buffer per 500 mg mixture"
+   },
+   "drug_loaded": true,
+   "note": "Large channel system (10.39 nm cubic channel diameter) with 21,000 Da FITC-dextran",
+   "src": "Table 1, Section 2.2 text, Section 3.2 text"
+  },
+  {
+   "label": "PHYT65_OA20_ST15_FD4k",
+   "comp": {
+    "PHYT": 65,
+    "OA": 20,
+    "ST": 15
+   },
+   "extra": {
+    "FITC-dextran (4000 Da)": "loading not reported (combined to 500 mg total before hydration)",
+    "buffer": "10 mL buffer per 500 mg mixture"
+   },
+   "drug_loaded": true,
+   "note": "Small channel system (6.10 nm cubic channel diameter) with 4000 Da FITC-dextran",
+   "src": "Table 1, Section 2.2 text, Section 3.2 text"
+  },
+  {
+   "label": "PHYT65_OA20_ST15_FD7.1k",
+   "comp": {
+    "PHYT": 65,
+    "OA": 20,
+    "ST": 15
+   },
+   "extra": {
+    "FITC-dextran (7100 Da)": "loading not reported (combined to 500 mg total before hydration)",
+    "buffer": "10 mL buffer per 500 mg mixture"
+   },
+   "drug_loaded": true,
+   "note": "Small channel system (6.10 nm cubic channel diameter) with 7100 Da FITC-dextran",
+   "src": "Table 1, Section 2.2 text, Section 3.2 text"
+  },
+  {
+   "label": "PHYT65_OA20_ST15_FD21k",
+   "comp": {
+    "PHYT": 65,
+    "OA": 20,
+    "ST": 15
+   },
+   "extra": {
+    "FITC-dextran (21,000 Da)": "loading not reported (combined to 500 mg total before hydration)",
+    "buffer": "10 mL buffer per 500 mg mixture"
+   },
+   "drug_loaded": true,
+   "note": "Small channel system (6.10 nm cubic channel diameter) with 21,000 Da FITC-dextran",
+   "src": "Table 1, Section 2.2 text, Section 3.2 text"
+  }
+ ],
+ "phase": [
+  {
+   "label": "PHYT_OA0_ST0",
+   "state": "equilibrated 5–7 days in excess citrate buffer (pH 5.5)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "V2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1 text"
+  },
+  {
+   "label": "PHYT_OA0_ST0",
+   "state": "equilibrated 5–7 days in excess PBS (pH 7.4)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "V2",
+   "spacing_value": 75,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 4 text"
+  },
+  {
+   "label": "PHYT_OA5",
+   "state": "equilibrated 5–7 days in excess citrate buffer (pH 5.5)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "V2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.1 text"
+  },
+  {
+   "label": "PHYT_OA10_ST0",
+   "state": "equilibrated 5–7 days in excess PBS (pH 7.4)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 85,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.1 text"
+  },
+  {
+   "label": "PHYT_OA10_ST0",
+   "state": "equilibrated 5–7 days in excess citrate buffer (pH 5.5)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 47,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.1 text"
+  },
+  {
+   "label": "PHYT_OA10_ST30",
+   "state": "equilibrated 5–7 days in excess PBS (pH 7.4)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 164,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.1 text"
+  },
+  {
+   "label": "PHYT_OA10_ST30",
+   "state": "equilibrated 5–7 days in excess citrate buffer (pH 5.5)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": 95,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 3.1 text"
+  },
+  {
+   "label": "PHYT_OA25_ST0",
+   "state": "equilibrated 5–7 days in excess PBS (pH 7.4)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "V2",
+   "spacing_value": 123,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Section 4 text"
+  },
+  {
+   "label": "PHYT55_OA15_ST30",
+   "state": "equilibrated 5–7 days in excess PBS (pH 7.4)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "V2",
+   "spacing_value": 185.1,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 3.2 text, Fig 6A"
+  },
+  {
+   "label": "PHYT55_OA15_ST30",
+   "state": "equilibrated 5–7 days in excess citrate buffer (pH 5.5)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.2 text, Section 4 text, Fig 5B"
+  },
+  {
+   "label": "PHYT65_OA20_ST15",
+   "state": "equilibrated 5–7 days in excess PBS (pH 7.4)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "V2",
+   "spacing_value": 114.7,
+   "spacing_unit": "Å",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Section 3.2 text, Fig 6B"
+  },
+  {
+   "label": "PHYT65_OA20_ST15",
+   "state": "equilibrated 5–7 days in excess citrate buffer (pH 5.5)",
+   "temp_raw": "room temperature",
+   "with_drug": false,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Section 3.2 text, Section 4 text, Fig 5B"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Contour plots of lattice parameter vs OA and ST concentrations in excess buffer at pH 7.4 (cubic phase)",
+   "src": "Fig 5A"
+  },
+  {
+   "what": "Contour plots of lattice parameter vs OA and ST concentrations in excess buffer at pH 5.5 (hexagonal phase)",
+   "src": "Fig 5B"
+  }
+ ],
+ "rheology": [],
+ "release": [
+  {
+   "test": "R1",
+   "labels": [
+    "PHYT55_OA15_ST30_FD4k",
+    "PHYT55_OA15_ST30_FD7.1k",
+    "PHYT55_OA15_ST30_FD21k",
+    "PHYT65_OA20_ST15_FD4k",
+    "PHYT65_OA20_ST15_FD7.1k",
+    "PHYT65_OA20_ST15_FD21k"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "~200 mg liquid crystalline sample in custom inverted microwell holder",
+   "medium": "citrate buffer (pH 5.5) and PBS buffer (pH 7.4), alternated every 5–7 days",
+   "medium_ph": null,
+   "volume_ml": 2,
+   "temp_c": 37,
+   "agitation": "Ratek Solid State Control agitator at 50 RPM",
+   "replacement": "200 µL aliquot collected; 2 mL fresh buffer added after each sample collection",
+   "duration_raw": null,
+   "sampling_raw": "regular time intervals",
+   "figure": "Fig 6",
+   "points": [],
+   "kinetics": [
+    {
+     "label": "PHYT55_OA15_ST30_FD4k",
+     "model": "Higuchi diffusion model (linear vs t^1/2; Q = 2 C0 (Dt/π)^1/2)",
+     "params": "D = 16.3 × 10^-8 cm^2 s^-1 (1st V2 switch); D = 13.3 × 10^-8 cm^2 s^-1 (2nd V2 switch)",
+     "src": "Section 2.4, Section 3.2, Section 4 text"
+    },
+    {
+     "label": "PHYT55_OA15_ST30_FD7.1k",
+     "model": "Higuchi diffusion model (linear vs t^1/2; Q = 2 C0 (Dt/π)^1/2)",
+     "params": "D shown only in Fig 7",
+     "src": "Section 2.4, Section 3.2, Fig 7"
+    },
+    {
+     "label": "PHYT55_OA15_ST30_FD21k",
+     "model": "Higuchi diffusion model (linear vs t^1/2; Q = 2 C0 (Dt/π)^1/2)",
+     "params": "D = 6.90 × 10^-9 cm^2 s^-1 (V2 phase, large channel)",
+     "src": "Section 2.4, Section 3.2, Section 4 text"
+    },
+    {
+     "label": "PHYT65_OA20_ST15_FD4k",
+     "model": "Higuchi diffusion model (linear vs t^1/2; Q = 2 C0 (Dt/π)^1/2)",
+     "params": "D shown only in Fig 7",
+     "src": "Section 2.4, Section 3.2, Fig 7"
+    },
+    {
+     "label": "PHYT65_OA20_ST15_FD7.1k",
+     "model": "Higuchi diffusion model (linear vs t^1/2; Q = 2 C0 (Dt/π)^1/2)",
+     "params": "D shown only in Fig 7",
+     "src": "Section 2.4, Section 3.2, Fig 7"
+    },
+    {
+     "label": "PHYT65_OA20_ST15_FD21k",
+     "model": "Higuchi diffusion model (linear vs t^1/2; Q = 2 C0 (Dt/π)^1/2)",
+     "params": "D = 2.60 × 10^-9 cm^2 s^-1 (V2 phase, small channel)",
+     "src": "Section 2.4, Section 3.2, Section 4 text"
+    }
+   ]
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 6A: release curves of 3 FITC-dextrans from PHYT55_OA15_ST30 over ~30 hrs^0.5 across 4 alternating pH stages",
+  "Fig 6B: release curves of 3 FITC-dextrans from PHYT65_OA20_ST15 over ~30 hrs^0.5 across 4 alternating pH stages",
+  "Fig 7: diffusion coefficients of 3 FITC-dextrans in 2 lipid formulations across alternating pH 5.5 (H2) and pH 7.4 (V2) stages",
+  "Fig 4A-B: lattice parameter and water channel diameter vs ST (0–30% w/w) for PHYT + 10% OA at pH 5.5 and 7.4"
+ ],
+ "flags": [
+  "FITC-dextran loading amount is not reported; Section 2.2 only states PHYT, OA, ST, and FITC-dextran totaled 500 mg before hydration.",
+  "Middle FITC-dextran MW is stated as 7100 Da in text (Sections 2.1, 3.2) but 7000 Da in Fig 6 caption.",
+  "Section 3.2 states ~50%, ~20%, and ~10% release in PHYT55_OA15_ST30 upon first V2 switch, without reporting an exact timestamp.",
+  "Release medium pH alternated between 5.5 and 7.4 every 5–7 days; 200 µL sampled and replaced with 2 mL fresh buffer.",
+  "pdftotext stripped math signs (×, −, ±), printing D as e.g. '2.60 109 cm2 s1' for 2.60 × 10^-9 cm^2 s^-1.",
+  "Article calls cubic phase V2; Bragg ratios √2:√3:√4:√6:√8:√9 at 10% OA indicate Pn3m, though channel radii appear to use Eq 3.",
+  "Section 3.1 notes 5% OA at pH 5.5 remained cubic, whereas Section 4 generalizes all OA formulations were H2 at pH 5.5.",
+  "Full SAXS lattice parameters in Supplementary Tables S1–S2 are absent; PHYT balance amounts not printed in text were kept in extra."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}

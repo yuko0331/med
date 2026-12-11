@@ -1,0 +1,349 @@
+{
+ "study_id": "RCFMX8HR",
+ "formulations": [
+  {
+   "label": "LLCPr blank",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl_oleate",
+     "class": "oil",
+     "wt_pct": 17.17,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl_sebacate",
+     "class": "oil",
+     "wt_pct": 18.48,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 42.24,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": 22.11,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "1 mL blank preconcentrate comprises 0.4 mL of ethyl oleate:DBS (1:1 v/v, i.e., 0.2 mL each), 0.4 mL Tween 80, and 0.2 mL Soluphor P (BASF trade name for 2-pyrrolidone). Converted from volumes to mass (total 1.0132 g) using canonical table densities for Tween 80 (1.07 g/mL -> 0.428 g) and 2-pyrrolidone (1.12 g/mL -> 0.224 g) and standard 25 °C densities assumed for ethyl oleate (0.87 g/mL -> 0.174 g) and dibutyl sebacate (0.936 g/mL -> 0.1872 g)."
+  },
+  {
+   "label": "P-LLCPr blank",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl_oleate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl_sebacate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "PLGA",
+     "canonical": "PLGA",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": null,
+   "notes": "Prepared by mixing 0.4 mL ethyl oleate:DBS (1:1 v/v, 0.2 mL each; 0.174 g ethyl oleate and 0.1872 g DBS) with 0.4 mL Tween 80 (0.428 g) and adding PLGA (50:50, Mw 40,000-75,000) dissolved in 0.2 mL Soluphor P / 2-pyrrolidone (0.224 g). The mass or concentration of PLGA is never reported in the article, so total mass and whole-formulation wt% values cannot be determined."
+  },
+  {
+   "label": "LLCPr",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl_oleate",
+     "class": "oil",
+     "wt_pct": 15.63,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl_sebacate",
+     "class": "oil",
+     "wt_pct": 16.82,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 38.45,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": 20.12,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alpha-beta arteether",
+     "wt_pct": 8.98,
+     "raw": "100 mg in 1mL mixture",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Prepared by dissolving 100 mg (0.100 g) alpha-beta arteether (ART) in 1 mL of blank preconcentrate (0.2 mL ethyl oleate [0.174 g], 0.2 mL DBS [0.1872 g], 0.4 mL Tween 80 [0.428 g], 0.2 mL Soluphor P / 2-pyrrolidone [0.224 g]; vehicle mass 1.0132 g, total mass 1.1132 g). Assumed standard 25 °C densities of 0.87 g/mL for ethyl oleate and 0.936 g/mL for DBS, and canonical table densities of 1.07 g/mL for Tween 80 and 1.12 g/mL for 2-pyrrolidone."
+  },
+  {
+   "label": "P-LLCPr",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl_oleate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl_sebacate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "PLGA",
+     "canonical": "PLGA",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alpha-beta arteether",
+     "wt_pct": null,
+     "raw": "100 mg in 1mL mixture",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Prepared by dissolving 100 mg ART in 1 mL of P-LLCPr blank (0.2 mL ethyl oleate [0.174 g], 0.2 mL DBS [0.1872 g], 0.4 mL Tween 80 [0.428 g], plus an unreported amount of PLGA dissolved in 0.2 mL Soluphor P / 2-pyrrolidone [0.224 g]). Because the PLGA mass/concentration is not stated in the article, total formulation mass and individual wt% values cannot be determined."
+  },
+  {
+   "label": "Coumarin loaded LLCPr",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl_oleate",
+     "class": "oil",
+     "wt_pct": 15.62,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl_sebacate",
+     "class": "oil",
+     "wt_pct": 16.8,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": 38.41,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": 20.1,
+     "how": "volume_to_wt"
+    },
+    {
+     "raw": "coumarin",
+     "canonical": "other:6-coumarin",
+     "class": "dye",
+     "wt_pct": 0.09,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alpha-beta arteether",
+     "wt_pct": 8.98,
+     "raw": "100 mg in 1mL mixture",
+     "how": "loading_converted"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "Prepared by dissolving 6-coumarin (1 mg/mL visualization tracer) in the drug-loaded LLCPr (~1 mL per batch of 1.0132 g liquid vehicle + 0.100 g ART, consistent with measured 98.6 mg/mL = 98.6% nominal drug content; total batch mass 1.1142 g). Assumed densities: ethyl oleate 0.87 g/mL, DBS 0.936 g/mL; canonical table densities: Tween 80 1.07 g/mL, Soluphor P (2-pyrrolidone) 1.12 g/mL."
+  },
+  {
+   "label": "Coumarin loaded P-LLCPr",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "ethyl oleate",
+     "canonical": "other:ethyl_oleate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "DBS",
+     "canonical": "other:dibutyl_sebacate",
+     "class": "oil",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Tween 80",
+     "canonical": "Tween80",
+     "class": "surfactant",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "Soluphor P",
+     "canonical": "2-pyrrolidone",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "PLGA",
+     "canonical": "PLGA",
+     "class": "polymer",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "coumarin",
+     "canonical": "other:6-coumarin",
+     "class": "dye",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alpha-beta arteether",
+     "wt_pct": null,
+     "raw": "100 mg in 1mL mixture",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Prepared by dissolving 6-coumarin (1 mg/mL visualization tracer) in drug-loaded P-LLCPr. Because the PLGA mass/concentration in Soluphor P (2-pyrrolidone) is unreported in the article, total formulation mass and individual wt% values cannot be determined."
+  },
+  {
+   "label": "ART solution",
+   "state": "solution",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "alpha-beta arteether",
+     "wt_pct": null,
+     "raw": "ART",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "Control ART solution tested in the ex vivo muscle release study (equivalent to 10 mg ART injected). Neither the solvent/vehicle nor the drug concentration of this control solution is stated in the article."
+  }
+ ],
+ "doses": [
+  {
+   "test": "Ex vivo release from excised Gallus gallus domesticus extensor digitorum longus muscle in an organ bath",
+   "label": "ART solution",
+   "dose_mg": 10.0,
+   "sample_amount": "equivalent to 10mg of ART",
+   "area_cm2": null,
+   "how": "reported directly as equivalent to 10 mg of ART",
+   "evidence": "ART solution, LLCPr and P-LLCPr equivalent to 10mg of ART was injected to a depth of 0.75mm into the muscle using a marked 21G needle."
+  },
+  {
+   "test": "Ex vivo release from excised Gallus gallus domesticus extensor digitorum longus muscle in an organ bath",
+   "label": "LLCPr",
+   "dose_mg": 10.0,
+   "sample_amount": "equivalent to 10mg of ART",
+   "area_cm2": null,
+   "how": "reported directly as equivalent to 10 mg of ART",
+   "evidence": "ART solution, LLCPr and P-LLCPr equivalent to 10mg of ART was injected to a depth of 0.75mm into the muscle using a marked 21G needle."
+  },
+  {
+   "test": "Ex vivo release from excised Gallus gallus domesticus extensor digitorum longus muscle in an organ bath",
+   "label": "P-LLCPr",
+   "dose_mg": 10.0,
+   "sample_amount": "equivalent to 10mg of ART",
+   "area_cm2": null,
+   "how": "reported directly as equivalent to 10 mg of ART",
+   "evidence": "ART solution, LLCPr and P-LLCPr equivalent to 10mg of ART was injected to a depth of 0.75mm into the muscle using a marked 21G needle."
+  }
+ ],
+ "flags": [
+  "PLGA concentration/mass in Soluphor P (0.2 mL) is never stated in the article, leaving P-LLCPr blank, P-LLCPr, and Coumarin loaded P-LLCPr incomplete.",
+  "The solvent/vehicle and drug concentration of the control 'ART solution' in the ex vivo release test are not reported.",
+  "Soluphor P is mapped to canonical '2-pyrrolidone' (BASF pharmaceutical trade name; density 1.12 g/mL). Standard 25 °C densities were assumed for non-table oils ethyl oleate (0.87 g/mL) and dibutyl sebacate (0.936 g/mL), and 'ethyl oleate and DBS 1:1 (0.4mL)' was taken as 1:1 v/v (0.2 mL each) consistent with volume blending in Sections 2.3-2.4.",
+  "ART loading ('ART (100 mg) was dissolved in these mixtures (1mL)') was converted by mass addition (0.100 g ART + 1.0132 g vehicle = 1.1132 g, giving 8.98 wt% ART); measured drug content of 98.6 mg/mL (reported as 98.6%) confirms minimal volume expansion (~1.01 mL batch volume).",
+  "Section 2.5.9 prints the ~2 cm3 excised EDL muscle weight as '~1.6 mg' (apparent typo for ~1.6 g; cf. ~2.5 g in Section 2.5.8), which does not affect the stated 10 mg ART dose."
+ ],
+ "_normalised_by": "gemini-4-carbon@agy(gemini-4-carbon-high)@prompt_norm_v1"
+}

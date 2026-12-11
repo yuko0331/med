@@ -1,0 +1,185 @@
+{
+ "study_id": "40872557",
+ "drug": {
+  "name": "lidocaine; epinephrine",
+  "loading_raw": "5% (w/w) in FL and FLE before saliva addition; 0.001% (w/w) in FLE before saliva addition",
+  "salt_form": "hydrochloride"
+ },
+ "comp_unit": "% (v/v) artificial saliva added relative to precursor volume, as reported in Section 4.2",
+ "FORMULATIONS": [
+  {
+   "label": "F",
+   "comp": {},
+   "extra": {
+    "Procetyl® AWS": "surfactant",
+    "oleic acid": "oil",
+    "chitosan dispersion": "0.5% (w/v) aqueous dispersion"
+   },
+   "drug_loaded": false,
+   "note": "Selected transparent liquid precursor."
+  },
+  {
+   "label": "F30",
+   "comp": {
+    "artificial saliva": 30
+   },
+   "extra": {
+    "vehicle": "F",
+    "chitosan dispersion": "0.5% (w/v) before formulation"
+   },
+   "drug_loaded": false,
+   "note": "3:10 artificial saliva to F.",
+   "comp_sources": {
+    "codex": {
+     "artificial saliva": 30
+    },
+    "agy": {}
+   }
+  },
+  {
+   "label": "F100",
+   "comp": {
+    "artificial saliva": 100
+   },
+   "extra": {
+    "vehicle": "F",
+    "chitosan dispersion": "0.5% (w/v) before formulation"
+   },
+   "drug_loaded": false,
+   "note": "1:1 artificial saliva to F.",
+   "comp_sources": {
+    "codex": {
+     "artificial saliva": 100
+    },
+    "agy": {}
+   }
+  },
+  {
+   "label": "FL",
+   "comp": {},
+   "extra": {
+    "Procetyl® AWS": "surfactant",
+    "oleic acid": "oil",
+    "chitosan dispersion": "0.5% (w/v) aqueous dispersion",
+    "lidocaine hydrochloride": "5% (w/w), introduced into aqueous phase"
+   },
+   "drug_loaded": true,
+   "note": "Lidocaine-only precursor used for release and permeation."
+  },
+  {
+   "label": "FL30",
+   "comp": {
+    "artificial saliva": 30
+   },
+   "extra": {
+    "vehicle": "FL",
+    "lidocaine hydrochloride": "5% (w/w) in undiluted FL"
+   },
+   "drug_loaded": true,
+   "note": "3:10 artificial saliva to FL.",
+   "comp_sources": {
+    "codex": {
+     "artificial saliva": 30
+    },
+    "agy": {}
+   }
+  },
+  {
+   "label": "FL100",
+   "comp": {
+    "artificial saliva": 100
+   },
+   "extra": {
+    "vehicle": "FL",
+    "lidocaine hydrochloride": "5% (w/w) in undiluted FL"
+   },
+   "drug_loaded": true,
+   "note": "1:1 artificial saliva to FL.",
+   "comp_sources": {
+    "codex": {
+     "artificial saliva": 100
+    },
+    "agy": {}
+   }
+  },
+  {
+   "label": "FLE",
+   "comp": {},
+   "extra": {
+    "Procetyl® AWS": "surfactant",
+    "oleic acid": "oil",
+    "chitosan dispersion": "0.5% (w/v) aqueous dispersion",
+    "lidocaine hydrochloride": "5% (w/w), introduced into aqueous phase",
+    "epinephrine": "0.001% (w/w), introduced into oil phase"
+   },
+   "drug_loaded": true,
+   "note": "Co-loaded precursor."
+  },
+  {
+   "label": "FLE30",
+   "comp": {
+    "artificial saliva": 30
+   },
+   "extra": {
+    "vehicle": "FLE",
+    "lidocaine hydrochloride": "5% (w/w) in undiluted FLE",
+    "epinephrine": "0.001% (w/w) in undiluted FLE"
+   },
+   "drug_loaded": true,
+   "note": "3:10 artificial saliva to FLE.",
+   "comp_sources": {
+    "codex": {
+     "artificial saliva": 30
+    },
+    "agy": {}
+   }
+  },
+  {
+   "label": "FLE100",
+   "comp": {
+    "artificial saliva": 100
+   },
+   "extra": {
+    "vehicle": "FLE",
+    "lidocaine hydrochloride": "5% (w/w) in undiluted FLE",
+    "epinephrine": "0.001% (w/w) in undiluted FLE"
+   },
+   "drug_loaded": true,
+   "note": "1:1 artificial saliva to FLE.",
+   "comp_sources": {
+    "codex": {
+     "artificial saliva": 100
+    },
+    "agy": {}
+   }
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "Lidocaine release, FL arm",
+   "labels": [
+    "FL"
+   ],
+   "sample": "Undiluted FL, infinite dose, 1.77 cm2 area, synthetic cellulose acetate membrane (12–14 kDa MWCO)",
+   "medium": "phosphate-buffered saline (PBS)",
+   "volume_ml": 7,
+   "apparatus": "franz_cell",
+   "figure": "Fig 5"
+  },
+  {
+   "test": "Lidocaine release, commercial comparator arm",
+   "labels": [
+    "FC"
+   ],
+   "sample": "Lidocaine 50 mg/g ointment, infinite dose, 1.77 cm2 area, synthetic cellulose acetate membrane (12–14 kDa MWCO)",
+   "medium": "phosphate-buffered saline (PBS)",
+   "volume_ml": 7,
+   "apparatus": "franz_cell",
+   "figure": "Fig 5"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "FC"
+ ],
+ "NON_PERCENT_SERIES": []
+}

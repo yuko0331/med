@@ -1,0 +1,166 @@
+{
+ "study_id": "38212864",
+ "formulations": [
+  {
+   "label": "LLC-GDO",
+   "state": "precursor",
+   "complete": false,
+   "components": [
+    {
+     "raw": "soy phosphatidylcholine",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "glycerol dioleate",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": null,
+     "how": null
+    },
+    {
+     "raw": "NMP",
+     "canonical": "NMP",
+     "class": "solvent",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "pexiganan",
+     "wt_pct": null,
+     "raw": "10 mg dissolved in NMP",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按注入释放介质前的前体计。每批含 SPC 250 mg、GDO 250 mg 和 pexiganan 10 mg。三者合计 510 mg，另含用量未报告的 NMP，因此各成分占完整前体的 wt% 均无法确定。"
+  },
+  {
+   "label": "LLC vehicle",
+   "state": "precursor",
+   "complete": true,
+   "components": [
+    {
+     "raw": "soy phosphatidylcholine",
+     "canonical": "SPC",
+     "class": "phospholipid",
+     "wt_pct": 50.0,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "glycerol dioleate",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": 50.0,
+     "how": "amount_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "该标签指加入 pexiganan 的 NMP 溶液前制得的脂质载体。两种脂质各 250 mg，载体共 500 mg。"
+  },
+  {
+   "label": "GDO",
+   "state": "other",
+   "complete": true,
+   "components": [
+    {
+     "raw": "GDO",
+     "canonical": "GDO",
+     "class": "lipid",
+     "wt_pct": 100.0,
+     "how": "remainder"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "表 2 将该对照单列为 GDO。正文说明其中无 NMP、PC 或 pexiganan，且未列出其他成分，故按单组分脂质载体计。"
+  },
+  {
+   "label": "Clarithromycin:LLC",
+   "state": "other",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "clarithromycin",
+     "wt_pct": null,
+     "raw": "Clarithromycin:LLC",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "表 2 仅给出小鼠给药剂量 20 mg/kg。该组的载体成分、载药量和给药时的物态均未报告。"
+  },
+  {
+   "label": "Pexiganan",
+   "state": "other",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "pexiganan",
+     "wt_pct": null,
+     "raw": "Pexiganan",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "图 2 将其列为无 LLC 载体的游离药物对照。对照样品的物态、溶剂和浓度均未说明。制备段的 10 mg pexiganan 溶于 NMP 用于配制 LLC-GDO。"
+  },
+  {
+   "label": "Clarithromycin",
+   "state": "other",
+   "complete": false,
+   "components": [],
+   "drugs": [
+    {
+     "name": "clarithromycin",
+     "wt_pct": null,
+     "raw": "Clarithromycin",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "图 2 将其列为无 LLC 载体的游离药物对照。对照样品的物态、溶剂和浓度均未说明。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "In vitro cumulative release",
+   "label": "LLC-GDO",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": null,
+   "how": null,
+   "evidence": "The LLC formulations were introduced to vials using a 20-gauge needle filled with 75 ml of release media"
+  },
+  {
+   "test": "In vitro cumulative release",
+   "label": "Pexiganan",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": null,
+   "how": null,
+   "evidence": "both clarithromycin as well as pexiganan have initial burst release without vehicle"
+  },
+  {
+   "test": "In vitro cumulative release",
+   "label": "Clarithromycin",
+   "dose_mg": null,
+   "sample_amount": null,
+   "area_cm2": null,
+   "how": null,
+   "evidence": "both clarithromycin as well as pexiganan have initial burst release without vehicle"
+  }
+ ],
+ "flags": [
+  "图 2 按百分比报告释放。三个样品均未报告单瓶投样量或药物剂量；LLC-GDO 的 10 mg 是整批投药量。",
+  "75 mL 是每瓶释放介质体积，2 mL 是每次取样体积。PBS、Tween 80 和 HCl 均属于释放介质。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1"
+}

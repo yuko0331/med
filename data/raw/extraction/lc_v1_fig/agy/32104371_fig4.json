@@ -1,0 +1,272 @@
+{
+ "task_id": "32104371_fig4",
+ "image_size": [
+  625,
+  324
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "release",
+   "plot_bbox_px": [
+    58,
+    10,
+    618,
+    245
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "categorical",
+    "ticks": [
+     {
+      "value": 0.5,
+      "px": 98
+     },
+     {
+      "value": 1,
+      "px": 178
+     },
+     {
+      "value": 3,
+      "px": 258
+     },
+     {
+      "value": 5,
+      "px": 338
+     },
+     {
+      "value": 7,
+      "px": 418
+     },
+     {
+      "value": 9,
+      "px": 498
+     },
+     {
+      "value": 11,
+      "px": 578
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Q %",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 245
+     },
+     {
+      "value": 10,
+      "px": 222
+     },
+     {
+      "value": 20,
+      "px": 198
+     },
+     {
+      "value": 30,
+      "px": 175
+     },
+     {
+      "value": 40,
+      "px": 151
+     },
+     {
+      "value": 50,
+      "px": 127
+     },
+     {
+      "value": 60,
+      "px": 105
+     },
+     {
+      "value": 70,
+      "px": 81
+     },
+     {
+      "value": 80,
+      "px": 58
+     },
+     {
+      "value": 90,
+      "px": 34
+     },
+     {
+      "value": 100,
+      "px": 10
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "suspension",
+     "label": null,
+     "style": "filled black diamonds, solid black line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 5.5,
+       "y_err": 1.2,
+       "px": [
+        98,
+        232
+       ]
+      },
+      {
+       "x": 1,
+       "y": 16.4,
+       "y_err": 2.1,
+       "px": [
+        178,
+        207
+       ]
+      },
+      {
+       "x": 3,
+       "y": 26.8,
+       "y_err": 2.3,
+       "px": [
+        258,
+        182
+       ]
+      },
+      {
+       "x": 5,
+       "y": 38.8,
+       "y_err": 3.5,
+       "px": [
+        338,
+        154
+       ]
+      },
+      {
+       "x": 7,
+       "y": 42.8,
+       "y_err": 3.5,
+       "px": [
+        418,
+        145
+       ]
+      },
+      {
+       "x": 9,
+       "y": 43.8,
+       "y_err": 4.1,
+       "px": [
+        498,
+        143
+       ]
+      },
+      {
+       "x": 11,
+       "y": 44.3,
+       "y_err": 4.0,
+       "px": [
+        578,
+        141
+       ]
+      }
+     ],
+     "note": "Error bar caps overlap the diamond markers at 0.5, 1, and 3 h. Mapping to context formulation labels is ambiguous because the figure/caption names 'suspension' and 'cubosomes' whereas context lists spray-dried Fen-LCC powder and Fen raw material."
+    },
+    {
+     "legend": "cubosomes",
+     "label": null,
+     "style": "filled black squares, solid black line",
+     "points": [
+      {
+       "x": 0.5,
+       "y": 12.3,
+       "y_err": null,
+       "px": [
+        98,
+        216
+       ]
+      },
+      {
+       "x": 1,
+       "y": 46.9,
+       "y_err": null,
+       "px": [
+        178,
+        135
+       ]
+      },
+      {
+       "x": 3,
+       "y": 60.0,
+       "y_err": 2.9,
+       "px": [
+        258,
+        105
+       ]
+      },
+      {
+       "x": 5,
+       "y": 80.4,
+       "y_err": 3.1,
+       "px": [
+        338,
+        57
+       ]
+      },
+      {
+       "x": 7,
+       "y": 93.2,
+       "y_err": null,
+       "px": [
+        418,
+        27
+       ]
+      },
+      {
+       "x": 9,
+       "y": 97.3,
+       "y_err": null,
+       "px": [
+        498,
+        17
+       ]
+      },
+      {
+       "x": 11,
+       "y": 99.9,
+       "y_err": null,
+       "px": [
+        578,
+        11
+       ]
+      }
+     ],
+     "note": "Error bar caps protrude beyond the large square markers only at 3 h and 5 h; at 0.5, 1, 7, 9, and 11 h any error bars are smaller than the square marker height (approx. +/-2.4%) and are obscured. Mapping to context formulation labels is left null because the figure/caption names 'cubosomes' and 'suspension' rather than the spray-dried powder/raw material labels in the context."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Single-panel plot with an Excel-style categorical x-axis: tick marks are drawn at category boundaries (x = 58, 138, 219, 299, 378, 458, 539, 618 px) while the equally spaced time labels (0.5, 1, 3, 5, 7, 9, 11 h) and data markers are centered in each 80 px category slot. The figure and caption show 'cubosomes' and 'suspension' sampled starting at 0.5 h, differing from the context text extraction ('spray-dried Fen-LCC powder' and 'Fen raw material' starting at 0 h)."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "ajps456-fig-0004.jpg",
+  "size": [
+   625,
+   324
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

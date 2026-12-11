@@ -1,0 +1,345 @@
+{
+ "task_id": "33472443_fig5",
+ "image_size": [
+  750,
+  301
+ ],
+ "panels": [
+  {
+   "panel": "A",
+   "kind": "release",
+   "plot_bbox_px": [
+    75.3,
+    9.8,
+    333,
+    237.3
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 75.3
+     },
+     {
+      "value": 25,
+      "px": 333
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Qₘ (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 237.3
+     },
+     {
+      "value": 100,
+      "px": 9.8
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "ROLGs",
+     "label": "ROLG",
+     "style": "Black solid curve with small black point centers and capped vertical error bars.",
+     "points": [
+      {
+       "x": 0.1,
+       "y": 2.7,
+       "y_err": null,
+       "px": [
+        76.4,
+        231.2
+       ]
+      },
+      {
+       "x": 0.25,
+       "y": 6.3,
+       "y_err": null,
+       "px": [
+        78,
+        223
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 10.3,
+       "y_err": 0.7,
+       "px": [
+        80.5,
+        213.8
+       ]
+      },
+      {
+       "x": 1,
+       "y": 15.4,
+       "y_err": 0.9,
+       "px": [
+        85.6,
+        202.2
+       ]
+      },
+      {
+       "x": 2,
+       "y": 24.9,
+       "y_err": 1.1,
+       "px": [
+        96,
+        180.6
+       ]
+      },
+      {
+       "x": 7,
+       "y": 67.4,
+       "y_err": 3.5,
+       "px": [
+        147.5,
+        84
+       ]
+      },
+      {
+       "x": 16,
+       "y": 75.3,
+       "y_err": 3.8,
+       "px": [
+        240.4,
+        66
+       ]
+      },
+      {
+       "x": 24,
+       "y": 84.3,
+       "y_err": 4.2,
+       "px": [
+        322.7,
+        45.6
+       ]
+      }
+     ],
+     "note": "The earliest point partly merges with the y-axis. Error-bar caps cannot be distinguished at the first two points, and the next three error estimates are approximate."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "fair",
+   "note": "The curve extends to 24 h. The 7 h point is an intermediate measurement."
+  },
+  {
+   "panel": "B",
+   "kind": "release",
+   "plot_bbox_px": [
+    476.3,
+    13.3,
+    736.3,
+    241.7
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 476.3
+     },
+     {
+      "value": 25,
+      "px": 736.3
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Qₙ (µg/cm²)",
+    "unit": "µg/cm2",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 241.7
+     },
+     {
+      "value": 3000,
+      "px": 13.3
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "ROLGs",
+     "label": "ROLG",
+     "style": "Filled black circles joined by a solid black line, with black capped vertical error bars.",
+     "points": [
+      {
+       "x": 1,
+       "y": 55,
+       "y_err": null,
+       "px": [
+        486.8,
+        237.5
+       ]
+      },
+      {
+       "x": 3,
+       "y": 412,
+       "y_err": 50,
+       "px": [
+        507.5,
+        210.3
+       ]
+      },
+      {
+       "x": 5,
+       "y": 846,
+       "y_err": 79,
+       "px": [
+        528.4,
+        177.3
+       ]
+      },
+      {
+       "x": 7,
+       "y": 1060,
+       "y_err": 66,
+       "px": [
+        549.1,
+        161
+       ]
+      },
+      {
+       "x": 11,
+       "y": 1558,
+       "y_err": 85,
+       "px": [
+        590.8,
+        123.1
+       ]
+      },
+      {
+       "x": 19,
+       "y": 2363,
+       "y_err": 72,
+       "px": [
+        674,
+        61.8
+       ]
+      },
+      {
+       "x": 24,
+       "y": 2777,
+       "y_err": 217,
+       "px": [
+        726,
+        30.3
+       ]
+      }
+     ],
+     "note": "At 1 h the red square covers the lower part of the black circle. At 3 h the error-bar caps nearly coincide with the marker edges. At 24 h the upper cap meets the top frame."
+    },
+    {
+     "legend": "RHSs",
+     "label": null,
+     "style": "Filled red squares joined by a solid red line, with red vertical error bars visible at later times.",
+     "points": [
+      {
+       "x": 1,
+       "y": 12,
+       "y_err": null,
+       "px": [
+        486.8,
+        240.8
+       ]
+      },
+      {
+       "x": 3,
+       "y": 58,
+       "y_err": null,
+       "px": [
+        507.5,
+        237.3
+       ]
+      },
+      {
+       "x": 5,
+       "y": 209,
+       "y_err": null,
+       "px": [
+        528.4,
+        225.8
+       ]
+      },
+      {
+       "x": 7,
+       "y": 494,
+       "y_err": null,
+       "px": [
+        549.1,
+        204.1
+       ]
+      },
+      {
+       "x": 11,
+       "y": 809,
+       "y_err": null,
+       "px": [
+        590.8,
+        180.1
+       ]
+      },
+      {
+       "x": 19,
+       "y": 1115,
+       "y_err": 46,
+       "px": [
+        674,
+        156.8
+       ]
+      },
+      {
+       "x": 24,
+       "y": 1223,
+       "y_err": 85,
+       "px": [
+        726,
+        148.6
+       ]
+      }
+     ],
+     "note": "The first red square overlaps the black marker and the baseline. The 19 h error bar is close to the marker height. The 24 h estimate uses the visible distance from the marker center to the upper cap."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Both permeation series are identifiable. The supplied formulation labels include a match for ROLGs only."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "Panel A shows measurements through 24 h, while the text extraction gives a duration of 7 h."
+ ],
+ "_digitized_by": "gpt-6.2-astra@codex@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "IDRD_A_1872739_F0005_C.jpg",
+  "size": [
+   750,
+   301
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

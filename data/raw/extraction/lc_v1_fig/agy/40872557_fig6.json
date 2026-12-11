@@ -1,0 +1,258 @@
+{
+ "task_id": "40872557_fig6",
+ "image_size": [
+  768,
+  437
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "release",
+   "plot_bbox_px": [
+    124,
+    15,
+    760,
+    349
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 124
+     },
+     {
+      "value": 1,
+      "px": 329
+     },
+     {
+      "value": 2,
+      "px": 534
+     },
+     {
+      "value": 3,
+      "px": 740
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Lidocaine permeated (ug/cm²)",
+    "unit": "µg/cm2",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 349
+     },
+     {
+      "value": 250,
+      "px": 282
+     },
+     {
+      "value": 500,
+      "px": 215
+     },
+     {
+      "value": 750,
+      "px": 149
+     },
+     {
+      "value": 1000,
+      "px": 82
+     },
+     {
+      "value": 1250,
+      "px": 15
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "FC",
+     "label": "FC",
+     "style": "filled light grey circles, solid light grey line",
+     "points": [
+      {
+       "x": 0.25,
+       "y": 43.1,
+       "y_err": null,
+       "px": [
+        175,
+        338
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 80.5,
+       "y_err": null,
+       "px": [
+        226,
+        328
+       ]
+      },
+      {
+       "x": 0.75,
+       "y": 117.9,
+       "y_err": null,
+       "px": [
+        278,
+        318
+       ]
+      },
+      {
+       "x": 1.0,
+       "y": 147.8,
+       "y_err": null,
+       "px": [
+        329,
+        310
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 269.4,
+       "y_err": 38.6,
+       "px": [
+        432,
+        277
+       ]
+      },
+      {
+       "x": 2.0,
+       "y": 484.4,
+       "y_err": 120.9,
+       "px": [
+        534,
+        220
+       ]
+      },
+      {
+       "x": 2.5,
+       "y": 720.0,
+       "y_err": 206.0,
+       "px": [
+        637,
+        157
+       ]
+      },
+      {
+       "x": 3.0,
+       "y": 923.1,
+       "y_err": 254.5,
+       "px": [
+        740,
+        102
+       ]
+      }
+     ],
+     "note": "Error bars are visible for t >= 1.5 h; at t <= 1.0 h error bars are not drawn or are smaller than the circular marker radius. At t = 0.25 h, the bottom edge of the FC marker slightly overlaps the top edge of the FL marker."
+    },
+    {
+     "legend": "FL",
+     "label": "FL",
+     "style": "filled dark grey circles, solid dark grey line",
+     "points": [
+      {
+       "x": 0.25,
+       "y": 9.4,
+       "y_err": null,
+       "px": [
+        175,
+        346
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 13.2,
+       "y_err": null,
+       "px": [
+        226,
+        345
+       ]
+      },
+      {
+       "x": 0.75,
+       "y": 16.9,
+       "y_err": null,
+       "px": [
+        278,
+        344
+       ]
+      },
+      {
+       "x": 1.0,
+       "y": 24.4,
+       "y_err": null,
+       "px": [
+        329,
+        343
+       ]
+      },
+      {
+       "x": 1.5,
+       "y": 35.6,
+       "y_err": null,
+       "px": [
+        432,
+        340
+       ]
+      },
+      {
+       "x": 2.0,
+       "y": 45.0,
+       "y_err": null,
+       "px": [
+        534,
+        337
+       ]
+      },
+      {
+       "x": 2.5,
+       "y": 58.0,
+       "y_err": null,
+       "px": [
+        637,
+        334
+       ]
+      },
+      {
+       "x": 3.0,
+       "y": 65.5,
+       "y_err": null,
+       "px": [
+        740,
+        332
+       ]
+      }
+     ],
+     "note": "No error bars are visible (not drawn or smaller than the circular marker radius)."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Single unlabelled panel; data points start at t = 0.25 h (no point drawn at t = 0 h). Y-axis title prints 'ug/cm²' with an ASCII 'u'."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "pharmaceuticals-18-01166-g006.jpg",
+  "size": [
+   768,
+   437
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

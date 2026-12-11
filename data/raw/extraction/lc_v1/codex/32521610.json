@@ -1,0 +1,582 @@
+{
+ "pmid": "32521610",
+ "pmcid": "PMC7356114",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Preformed, hydrated bulk liquid crystalline phases were shaped into ocular inserts and tested for vancomycin release."
+ },
+ "system": "Glycerol monooleate (MO), paraffin oil (PO), and aqueous vancomycin hydrochloride (VHCl), modified with polyglycerol ester (PE) or triblock copolymer (TC).",
+ "route": {
+  "intended": "topical ocular and intravitreal",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "vancomycin",
+   "salt_form": "hydrochloride",
+   "loading_raw": "9.5% w/w VHCl in the aqueous solution",
+   "src": "Section 2.2.1"
+  }
+ ],
+ "comp_unit": "% w/w of bulk formulation",
+ "formulations": [
+  {
+   "label": "Hexagonal phase without tuning agent",
+   "comp": {
+    "MO": 63
+   },
+   "extra": {},
+   "drug_loaded": true,
+   "note": "Reference formulation from prior work [37]. Only the MO amount is listed in the reference row.",
+   "src": "Table 1; Sections 1 and 4"
+  },
+  {
+   "label": "PE10",
+   "comp": {
+    "MO": 53,
+    "PE": 10,
+    "PO": 7,
+    "VHCl solution": 30
+   },
+   "extra": {
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": "Included in SAXS screening.",
+   "src": "Table 1; Section 2.2.1; Fig 2a caption"
+  },
+  {
+   "label": "PE20",
+   "comp": {
+    "MO": 43,
+    "PE": 20,
+    "PO": 7,
+    "VHCl solution": 30
+   },
+   "extra": {
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Section 2.2.1; Fig 2a caption"
+  },
+  {
+   "label": "PE25",
+   "comp": {
+    "MO": 38,
+    "PE": 25,
+    "PO": 7,
+    "VHCl solution": 30
+   },
+   "extra": {
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Sections 2.2.1 and 4; Fig 2a caption"
+  },
+  {
+   "label": "PE30",
+   "comp": {
+    "MO": 33,
+    "PE": 30,
+    "PO": 7,
+    "VHCl solution": 30
+   },
+   "extra": {
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Sections 2.2.1 and 2.2.2, release test II"
+  },
+  {
+   "label": "TC1",
+   "comp": {
+    "MO": 63,
+    "PO": 7,
+    "aqueous TC and VHCl solution": 30
+   },
+   "extra": {
+    "TC": "1% w/w in aqueous solution",
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Section 2.2.1"
+  },
+  {
+   "label": "TC5",
+   "comp": {
+    "MO": 63,
+    "PO": 7,
+    "aqueous TC and VHCl solution": 30
+   },
+   "extra": {
+    "TC": "5% w/w in aqueous solution",
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Section 2.2.1"
+  },
+  {
+   "label": "TC10",
+   "comp": {
+    "MO": 63,
+    "PO": 7,
+    "aqueous TC and VHCl solution": 30
+   },
+   "extra": {
+    "TC": "10% w/w in aqueous solution",
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": null,
+   "src": "Table 1; Section 2.2.1; Fig 2b caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "Hexagonal phase without tuning agent",
+   "state": "bulk reference LCP from [37]",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6538,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, reference row, as printed"
+  },
+  {
+   "label": "PE10",
+   "state": "as-prepared bulk LCP",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 7.253,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, HII column"
+  },
+  {
+   "label": "PE10",
+   "state": "bulk LCP, alternative indexing of additional peak; parenthesized table entry",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 4.965,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS, tentative",
+   "src": "Table 1, Lα column; Section 3.2"
+  },
+  {
+   "label": "PE10",
+   "state": "bulk LCP, possible indexing of one additional peak",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Ia3d",
+   "spacing_value": 12.1387,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS, tentative",
+   "src": "Table 1, Ia3d column; Section 3.2"
+  },
+  {
+   "label": "PE20",
+   "state": "as-prepared bulk LCP",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, birefringent fan-like texture",
+   "src": "Section 3.1; Fig 2a caption"
+  },
+  {
+   "label": "PE20",
+   "state": "bulk LCP, hexagonal component of H2+Lalpha",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 7.625,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, HII column; Section 3.2"
+  },
+  {
+   "label": "PE20",
+   "state": "bulk LCP, lamellar component of H2+Lalpha",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 4.887,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Lα column; Section 3.2"
+  },
+  {
+   "label": "PE25",
+   "state": "bulk LCP, hexagonal component of H2+Lalpha",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 7.996,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, HII column; Section 3.2"
+  },
+  {
+   "label": "PE25",
+   "state": "bulk LCP, lamellar component of H2+Lalpha",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 4.913,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Lα column; Section 3.2"
+  },
+  {
+   "label": "PE30",
+   "state": "bulk LCP, hexagonal component of H2+Lalpha",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 8.7,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, HII column; Section 3.2"
+  },
+  {
+   "label": "PE30",
+   "state": "bulk LCP, lamellar component of H2+Lalpha",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "Lalpha",
+   "spacing_value": 5.009,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, Lα column; Section 3.2"
+  },
+  {
+   "label": "TC1",
+   "state": "bulk LCP, coexisting unidentified phase",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.732,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, HII column; Section 3.2"
+  },
+  {
+   "label": "TC5",
+   "state": "bulk LCP, coexisting unidentified phase",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.379,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, HII column; Section 3.2"
+  },
+  {
+   "label": "TC10",
+   "state": "as-prepared bulk LCP",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM, birefringent fan-like texture",
+   "src": "Section 3.1; Fig 2b caption"
+  },
+  {
+   "label": "TC10",
+   "state": "bulk LCP, coexisting unidentified phase",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6.061,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1, HII column; Section 3.2"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "In vitro VHCl release test I",
+   "labels": [
+    "PE20",
+    "PE25",
+    "PE30",
+    "TC1",
+    "TC5",
+    "TC10"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "10–20 mg insert, 2 mm in diameter and 4 mm in length, in a 1.5 mL polypropylene tube",
+   "medium": "freshly prepared simulated tear fluid",
+   "medium_ph": 7.4,
+   "volume_ml": 1,
+   "temp_c": 32,
+   "agitation": "300 rpm, thermomixer",
+   "replacement": null,
+   "duration_raw": "2880 min",
+   "sampling_raw": "0, 5, 10, 30, 60, 120, 180, 360, 600, 1440, 2880 min",
+   "figure": "Figs 3 and 4",
+   "points": [
+    {
+     "label": "PE20",
+     "t_raw": 1440,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 25.17,
+     "pct_hi": null,
+     "sd": 4.1,
+     "src": "Section 4"
+    },
+    {
+     "label": "PE25",
+     "t_raw": 1440,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 42.22,
+     "pct_hi": null,
+     "sd": 8.3,
+     "src": "Section 4"
+    },
+    {
+     "label": "PE30",
+     "t_raw": 1440,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 65.61,
+     "pct_hi": null,
+     "sd": 4.8,
+     "src": "Sections 3.3 and 4"
+    },
+    {
+     "label": "PE30",
+     "t_raw": 2880,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 63.18,
+     "pct_hi": null,
+     "sd": 9.6,
+     "src": "Sections 3.3 and 4"
+    },
+    {
+     "label": "TC10",
+     "t_raw": 1440,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 26.46,
+     "pct_hi": null,
+     "sd": 15.0,
+     "src": "Section 3.3, comparison at 1440 min"
+    },
+    {
+     "label": "TC5",
+     "t_raw": 2880,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 23.81,
+     "pct_hi": null,
+     "sd": 3.6,
+     "src": "Section 4"
+    },
+    {
+     "label": "TC10",
+     "t_raw": 2880,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 41.12,
+     "pct_hi": null,
+     "sd": 6.5,
+     "src": "Sections 3.3 and 4"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "PE20",
+     "model": "Higuchi, early time points",
+     "params": "PE series R2 range 0.9327–0.9538; individual value unreported",
+     "src": "Sections 2.2.2 and 3.3; Fig 3b caption"
+    },
+    {
+     "label": "PE25",
+     "model": "Higuchi, early time points",
+     "params": "PE series R2 range 0.9327–0.9538; individual value unreported",
+     "src": "Sections 2.2.2 and 3.3; Fig 3b caption"
+    },
+    {
+     "label": "PE30",
+     "model": "Higuchi, early time points",
+     "params": "PE series R2 range 0.9327–0.9538; individual value unreported",
+     "src": "Sections 2.2.2 and 3.3; Fig 3b caption"
+    },
+    {
+     "label": "TC1",
+     "model": "Higuchi, early time points",
+     "params": "TC series R2 range 0.8973–0.9832; individual value unreported",
+     "src": "Sections 2.2.2 and 3.3; Fig 4b caption"
+    },
+    {
+     "label": "TC5",
+     "model": "Higuchi, early time points",
+     "params": "TC series R2 range 0.8973–0.9832; individual value unreported",
+     "src": "Sections 2.2.2 and 3.3; Fig 4b caption"
+    },
+    {
+     "label": "TC10",
+     "model": "Higuchi, early time points",
+     "params": "TC series R2 range 0.8973–0.9832; individual value unreported",
+     "src": "Sections 2.2.2 and 3.3; Fig 4b caption"
+    }
+   ],
+   "src": "Sections 2.2.2, 3.3 and 4; Figs 3 and 4 captions"
+  },
+  {
+   "test": "Historical topical ocular release comparator [37]",
+   "labels": [
+    "Hexagonal phase without tuning agent"
+   ],
+   "apparatus": null,
+   "mwco_kda": null,
+   "sample": null,
+   "medium": "simulated tear fluid",
+   "medium_ph": null,
+   "volume_ml": null,
+   "temp_c": null,
+   "agitation": null,
+   "replacement": null,
+   "duration_raw": null,
+   "sampling_raw": "1440 min reported",
+   "figure": null,
+   "points": [
+    {
+     "label": "Hexagonal phase without tuning agent",
+     "t_raw": 1440,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 2.73,
+     "pct_hi": null,
+     "sd": 0.3,
+     "src": "Sections 1 and 3.3, citing [37]"
+    }
+   ],
+   "kinetics": [],
+   "src": "Sections 1 and 3.3, citing [37]"
+  },
+  {
+   "test": "In vitro VHCl release test II, Scissor simulated intravitreal administration",
+   "labels": [
+    "PE30",
+    "VHCl solution"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "About 1 g injected into a cartridge containing 5 mg/mL hyaluronic acid gel. VHCl solution control concentration was 6 g/100 mL.",
+   "medium": "carbonate buffer in the receiver chamber",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 32,
+   "agitation": "200 rpm",
+   "replacement": null,
+   "duration_raw": "4320 min",
+   "sampling_raw": "0, 60, 120, 180, 240, 360, 480, 960, 1440, 2160, 2880, 3600, and 4320 min",
+   "figure": "Fig 5",
+   "points": [
+    {
+     "label": "VHCl solution",
+     "is_control": true,
+     "t_raw": 1440,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 81.4,
+     "pct_hi": null,
+     "sd": 2.5,
+     "src": "Section 3.4"
+    },
+    {
+     "label": "PE30",
+     "t_raw": 1440,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 18.8,
+     "pct_hi": null,
+     "sd": 0.8,
+     "src": "Sections 3.4 and 4"
+    },
+    {
+     "label": "PE30",
+     "t_raw": 2880,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 32.85,
+     "pct_hi": null,
+     "sd": 0.1,
+     "src": "Section 4, percentage diffused"
+    },
+    {
+     "label": "PE30",
+     "t_raw": 4320,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 44.75,
+     "pct_hi": null,
+     "sd": 0.9,
+     "src": "Section 3.4"
+    }
+   ],
+   "kinetics": [],
+   "src": "Sections 2.2.2, 3.4 and 4; Fig 5 caption"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3a: PE20, PE25 and PE30 release in simulated tear fluid, 0–2880 min. Fig 3b replots early release against square-root time.",
+  "Fig 4a: three inferred TC curves (TC1, TC5, TC10), 0–2880 min. Fig 4b replots early release against square-root time.",
+  "Fig 5: two Scissor diffusion curves, PE30 and VHCl solution control, 0–4320 min."
+ ],
+ "flags": [
+  "Table 1 prints the untuned HII parameter as '6538 ± 0.02(37)' nm. The decimal placement is questionable.",
+  "Table 1 and Section 3.2: PE10 has one additional peak. The parenthesized Lα and tentative Ia3d entries do not establish three coexisting phases.",
+  "Section 2.2.1 and Fig 2b: TC label percentages refer to the aqueous solution used at 30% w/w of the bulk formulation.",
+  "Section 2.2.1, Fig 2a and release test II: the common 30% w/w aqueous fraction was applied to PE10 and PE25 from the PE series recipe.",
+  "Table 1 calculated HII water-channel radii (nm): untuned 3.70, PE10 4.63, PE20 5.36, PE25 5.86, PE30 6.63, TC1 3.81, TC5 3.61, TC10 3.43.",
+  "Table 1 HII parameter SDs (nm): PE10 0.06, PE20 0.07, PE25 0.07, PE30 0.20, TC1 0.02, TC5 0.06, TC10 0.04.",
+  "Table 1 Lα parameter SDs (nm): PE10 0.05, PE20 0.01, PE25 0.01, PE30 0.04. The tentative PE10 Ia3d parameter SD was 0.05 nm.",
+  "Section 2.2.2: release test I temperature was 32 ± 0.5 °C.",
+  "Section 4 reports first-2-h values up to 26% for PE and 16% for TC as fractions of total VHCl diffused, without individual formulation values.",
+  "Section 4 reports declining measured release after 1440 min for PE25 and PE30 and suggests adsorption to polypropylene tubes.",
+  "Section 2.2.2: the Scissor cartridge cutoff is printed as 1,00,000 Da.",
+  "Section 4: the 2880 min discussion identifies 32.85 ± 0.1 as a percentage and separately reports 32.9 μg/mL.",
+  "Figs 3 and 4 captions omit curve counts. Counts are inferred from Table 1 and the concentration series described in Section 4."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

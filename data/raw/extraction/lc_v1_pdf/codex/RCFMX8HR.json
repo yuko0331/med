@@ -1,0 +1,451 @@
+{
+ "pmid": "unknown",
+ "pmcid": null,
+ "doi": "10.2174/2468187307666171013163728",
+ "year": 2018,
+ "journal": "Current Nanomedicine",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_precursor",
+  "reason": "Injectable SMEDDS preconcentrates formed anisotropic liquid crystalline gels on hydration. Arteether release was measured in excised chicken muscle."
+ },
+ "system": "Ethyl oleate–DBS, Tween 80 and Soluphor P preconcentrates with or without PLGA",
+ "route": {
+  "intended": "intramuscular",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "alpha-beta arteether",
+   "salt_form": null,
+   "loading_raw": "100 mg dissolved in 1mL of preconcentrate",
+   "src": "Sections 2.1 and 2.4"
+  }
+ ],
+ "comp_unit": "mL per 1mL preconcentrate mixture",
+ "formulations": [
+  {
+   "label": "LLCPr blank",
+   "comp": {
+    "ethyl oleate and DBS": 0.4,
+    "Tween 80": 0.4,
+    "Soluphor P": 0.2
+   },
+   "extra": {
+    "ethyl oleate:DBS": "1:1"
+   },
+   "drug_loaded": false,
+   "note": "Polymer-free vehicle before ART addition.",
+   "src": "Section 2.4"
+  },
+  {
+   "label": "P-LLCPr blank",
+   "comp": {
+    "ethyl oleate and DBS": 0.4,
+    "Tween 80": 0.4,
+    "Soluphor P": 0.2
+   },
+   "extra": {
+    "ethyl oleate:DBS": "1:1",
+    "PLGA": "Present, amount unreported"
+   },
+   "drug_loaded": false,
+   "note": "Polymer-containing vehicle before ART addition.",
+   "src": "Section 2.4"
+  },
+  {
+   "label": "LLCPr",
+   "comp": {
+    "ethyl oleate and DBS": 0.4,
+    "Tween 80": 0.4,
+    "Soluphor P": 0.2
+   },
+   "extra": {
+    "ethyl oleate:DBS": "1:1",
+    "ART": "100 mg in 1mL mixture"
+   },
+   "drug_loaded": true,
+   "note": "Measured ART content 98.6±2 mg/mL (98.6%).",
+   "src": "Sections 2.4 and 3.4.1"
+  },
+  {
+   "label": "P-LLCPr",
+   "comp": {
+    "ethyl oleate and DBS": 0.4,
+    "Tween 80": 0.4,
+    "Soluphor P": 0.2
+   },
+   "extra": {
+    "ethyl oleate:DBS": "1:1",
+    "PLGA": "Present, amount unreported",
+    "ART": "100 mg in 1mL mixture"
+   },
+   "drug_loaded": true,
+   "note": "Measured ART content 99.8±0.3 mg/mL (99.8 %).",
+   "src": "Sections 2.4 and 3.4.1"
+  },
+  {
+   "label": "Coumarin loaded LLCPr",
+   "comp": {
+    "ethyl oleate and DBS": 0.4,
+    "Tween 80": 0.4,
+    "Soluphor P": 0.2
+   },
+   "extra": {
+    "ethyl oleate:DBS": "1:1",
+    "ART": "100 mg in 1mL mixture",
+    "coumarin": "1mg/mL"
+   },
+   "drug_loaded": true,
+   "note": "Tracer added to drug-loaded precursor for implant visualization.",
+   "src": "Sections 2.4, 2.5.7 and 2.5.8"
+  },
+  {
+   "label": "Coumarin loaded P-LLCPr",
+   "comp": {
+    "ethyl oleate and DBS": 0.4,
+    "Tween 80": 0.4,
+    "Soluphor P": 0.2
+   },
+   "extra": {
+    "ethyl oleate:DBS": "1:1",
+    "PLGA": "Present, amount unreported",
+    "ART": "100 mg in 1mL mixture",
+    "coumarin": "1mg/mL"
+   },
+   "drug_loaded": true,
+   "note": "Tracer added to drug-loaded precursor for implant visualization.",
+   "src": "Sections 2.4, 2.5.7 and 2.5.8"
+  }
+ ],
+ "phase": [
+  {
+   "label": "LLCPr",
+   "state": "precursor before water addition",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Section 3.4.3 and Fig 3"
+  },
+  {
+   "label": "P-LLCPr",
+   "state": "precursor before water addition",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": "isotropic (PLM)",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Section 3.4.3 and Fig 3"
+  },
+  {
+   "label": "LLCPr",
+   "state": "anisotropic gel after water addition",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Sections 2.5.3 and 3.4.3, Fig 3"
+  },
+  {
+   "label": "P-LLCPr",
+   "state": "anisotropic gel after water addition",
+   "temp_raw": null,
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "POM",
+   "src": "Sections 2.5.3 and 3.4.3, Fig 3"
+  },
+  {
+   "label": "P-LLCPr",
+   "state": "gel after water addition, significant low-angle diffraction",
+   "temp_raw": "25 °C",
+   "with_drug": null,
+   "phase": null,
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "XRD",
+   "src": "Sections 2.5.4 and 3.4.4, Fig 4 caption"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Capmul MCM, Tween 80–Soluphor P and water. Only a microemulsion region was reported.",
+   "src": "Section 3.2 and Fig 2A"
+  },
+  {
+   "what": "DBS, Tween 80–Soluphor P and water. Only a microemulsion region was reported.",
+   "src": "Section 3.2 and Fig 2B"
+  },
+  {
+   "what": "DBS, Solutol HS–Soluphor P and water. Only a microemulsion region was reported.",
+   "src": "Section 3.2 and Fig 2C"
+  },
+  {
+   "what": "Ethyl oleate, Tween 80–Soluphor P and water. Viscous and gel regions formed.",
+   "src": "Section 3.2 and Fig 2D"
+  },
+  {
+   "what": "Ethyl oleate, Solutol HS–Soluphor P and water. Viscous and gel regions formed.",
+   "src": "Section 3.2 and Fig 2E"
+  },
+  {
+   "what": "Capmul MCM–DBS, Tween 80–Soluphor P and water. Viscous and gel regions formed.",
+   "src": "Section 3.2 and Fig 2F"
+  },
+  {
+   "what": "Ethyl oleate–DBS, Tween 80–Soluphor P and water. This system had the largest gel region and was selected for drug loading.",
+   "src": "Sections 3.2–3.3 and Fig 2G"
+  },
+  {
+   "what": "Ethyl oleate–DBS, Solutol HS–Soluphor P and water. The gel region was smaller than with Tween 80.",
+   "src": "Section 3.2 and Fig 2H"
+  }
+ ],
+ "rheology": [
+  {
+   "label": "LLCPr",
+   "sample": "precursor",
+   "test": "injection_force",
+   "value": "<25",
+   "sd": null,
+   "unit": "N",
+   "cond": "Empty glass vessel, 3mL syringe, 21G needle, 100 mm/min.",
+   "src": "Sections 2.5.5 and 3.4.5, Fig 5A"
+  },
+  {
+   "label": "LLCPr",
+   "sample": "precursor",
+   "test": "injection_force",
+   "value": "<25",
+   "sd": null,
+   "unit": "N",
+   "cond": "Excised chicken EDL muscle, 0.5 inches deep, 3mL syringe, 21G needle, 100 mm/min.",
+   "src": "Sections 2.5.5 and 3.4.5, Fig 5B"
+  },
+  {
+   "label": "P-LLCPr",
+   "sample": "precursor",
+   "test": "injection_force",
+   "value": "<25",
+   "sd": null,
+   "unit": "N",
+   "cond": "Empty glass vessel, 3mL syringe, 21G needle, 100 mm/min.",
+   "src": "Sections 2.5.5 and 3.4.5, Fig 5C"
+  },
+  {
+   "label": "P-LLCPr",
+   "sample": "precursor",
+   "test": "injection_force",
+   "value": "<25",
+   "sd": null,
+   "unit": "N",
+   "cond": "Excised chicken EDL muscle, 0.5 inches deep, 3mL syringe, 21G needle, 100 mm/min.",
+   "src": "Sections 2.5.5 and 3.4.5, Fig 5D"
+  },
+  {
+   "label": "LLCPr",
+   "sample": "gel",
+   "test": "other",
+   "value": 0.288,
+   "sd": 0.12,
+   "unit": "mJ",
+   "cond": "Gel strength by penetration at 1.0 mm/s after equilibrating 50 g precursor with 25 mL water for 1h at 25 ºC.",
+   "src": "Sections 2.5.6 and 3.4.6"
+  },
+  {
+   "label": "P-LLCPr",
+   "sample": "gel",
+   "test": "other",
+   "value": 1.03,
+   "sd": 0.2,
+   "unit": "mJ",
+   "cond": "Gel strength by penetration at 1.0 mm/s after equilibrating 50 g precursor with 25 mL water for 1h at 25 ºC.",
+   "src": "Sections 2.5.6 and 3.4.6"
+  },
+  {
+   "label": "Coumarin loaded LLCPr",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "Instantaneous",
+   "sd": null,
+   "unit": null,
+   "cond": "500 µL injected into 10mL isotonic PBS, pH 7.4, at 37 ºC through a 26 G needle.",
+   "src": "Sections 2.5.7 and 3.4.6, Fig 6A"
+  },
+  {
+   "label": "Coumarin loaded P-LLCPr",
+   "sample": "precursor",
+   "test": "gelation_time",
+   "value": "Instantaneous",
+   "sd": null,
+   "unit": null,
+   "cond": "500 µL injected into 10mL isotonic PBS, pH 7.4, at 37 ºC through a 26 G needle.",
+   "src": "Sections 2.5.7 and 3.4.6, Fig 6B"
+  },
+  {
+   "label": "LLCPr",
+   "sample": "precursor",
+   "test": "other",
+   "value": "++",
+   "sd": null,
+   "unit": null,
+   "cond": "Gelling property after storage at 5º±3 ºC or 25 ºC/60% RH, initially and at 3, 6 and 12 months.",
+   "src": "Table 2"
+  },
+  {
+   "label": "P-LLCPr",
+   "sample": "precursor",
+   "test": "other",
+   "value": "+++",
+   "sd": null,
+   "unit": null,
+   "cond": "Gelling property after storage at 5º±3 ºC or 25 ºC/60% RH, initially and at 3, 6 and 12 months.",
+   "src": "Table 2"
+  }
+ ],
+ "release": [
+  {
+   "test": "Ex vivo release from excised Gallus gallus domesticus extensor digitorum longus muscle in an organ bath",
+   "labels": [
+    "ART solution",
+    "LLCPr",
+    "P-LLCPr"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "Equivalent to 10mg of ART injected 0.75mm into muscle through a 21G needle",
+   "medium": "PBS comprising 0.5% Tween 80",
+   "medium_ph": 7.4,
+   "volume_ml": 50,
+   "temp_c": 37,
+   "agitation": "Air bubbled at 10 bubble/sec",
+   "replacement": "1mL withdrawn and replaced with fresh PBS",
+   "duration_raw": "48h",
+   "sampling_raw": "0.5, 1, 2, 4, 8, 12, 24 and 48h",
+   "figure": "Fig 8",
+   "points": [
+    {
+     "label": "ART solution",
+     "is_control": true,
+     "t_raw": 12,
+     "t_unit": "h",
+     "op": "=",
+     "pct": 100,
+     "pct_hi": null,
+     "sd": null,
+     "src": "Section 3.4.7 text: 100% release in about 12h"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "ART solution",
+     "is_control": true,
+     "model": "Zero order kinetics",
+     "params": "r2 = 0.933",
+     "src": "Table 1"
+    },
+    {
+     "label": "ART solution",
+     "is_control": true,
+     "model": "First order kinetics",
+     "params": "r2 = 0.981, selected model",
+     "src": "Table 1 and Section 3.4.7"
+    },
+    {
+     "label": "ART solution",
+     "is_control": true,
+     "model": "Higuchi kinetic model",
+     "params": "r2 = 0.963",
+     "src": "Table 1"
+    },
+    {
+     "label": "ART solution",
+     "is_control": true,
+     "model": "Koresmeyer-Peppas model",
+     "params": "r2 = 0.971",
+     "src": "Table 1"
+    },
+    {
+     "label": "LLCPr",
+     "model": "Zero order kinetics",
+     "params": "r2 = 0.654",
+     "src": "Table 1"
+    },
+    {
+     "label": "LLCPr",
+     "model": "First order kinetics",
+     "params": "r2 = 0.941, selected model",
+     "src": "Table 1 and Section 3.4.7"
+    },
+    {
+     "label": "LLCPr",
+     "model": "Higuchi kinetic model",
+     "params": "r2 = 0.846",
+     "src": "Table 1"
+    },
+    {
+     "label": "LLCPr",
+     "model": "Koresmeyer-Peppas model",
+     "params": "r2 = 0.876",
+     "src": "Table 1"
+    },
+    {
+     "label": "P-LLCPr",
+     "model": "Zero order kinetics",
+     "params": "r2 = 0.9333",
+     "src": "Table 1"
+    },
+    {
+     "label": "P-LLCPr",
+     "model": "First order kinetics",
+     "params": "r2 = 0.9634",
+     "src": "Table 1"
+    },
+    {
+     "label": "P-LLCPr",
+     "model": "Higuchi kinetic model",
+     "params": "r2 = 0.9811, selected model",
+     "src": "Table 1 and Section 3.4.7"
+    },
+    {
+     "label": "P-LLCPr",
+     "model": "Koresmeyer-Peppas model",
+     "params": "r2 = 0.9531",
+     "src": "Table 1"
+    }
+   ],
+   "src": "Section 2.5.9, Section 3.4.7, Fig 8 and Table 1"
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 8: Three ex vivo cumulative ART release curves through 48h for ART solution, LLCPr and P-LLCPr. Sampling schedule in Section 2.5.9."
+ ],
+ "flags": [
+  "Section 2.4 reports 0.4mL for the combined 1:1 oil blend. Individual oil volumes are unreported.",
+  "Sections 2.1 and 2.4 specify PLGA lactide/glycolide ratio 50:50 and Mw = 40,000–75,000. Polymer loading is unreported.",
+  "Section 2.3 used surfactant:cosurfactant 1:0.5 and oil:Smix ratios 9:1 through 1:9 for water titration at 25ºC.",
+  "Sections 2.5.3–2.5.4 and 3.4.3–3.4.4 do not specify ART presence during phase measurements or assign hydrated mesophase symmetry.",
+  "Section 3.4.6 explicitly gives mJ for P-LLCPr gel strength. The LLCPr value shares the unit by context.",
+  "Section 3.4.7 reports exactly 100% release for ART solution at an approximate time of 12h.",
+  "The abstract reports 100% release in <24 h for ART solution and LLCPr. Section 3.4.7 describes LLCPr release over 24h without an exact endpoint.",
+  "Section 3.4.7 describes 100% P-LLCPr release at >48h as a possibility. Sampling ended at 48h.",
+  "Section 2.5.9 reports 37±0.5°C, triplicate measurements and fresh PBS replacement. Tween 80 content of replacement PBS is unspecified.",
+  "Section 2.5.9 reports approximately 2 cm3 of muscle weighing ~1.6 mg. The reported volume and mass appear inconsistent."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1"
+}

@@ -1,0 +1,801 @@
+{
+ "task_id": "30813650_fig6",
+ "image_size": [
+  742,
+  809
+ ],
+ "panels": [
+  {
+   "panel": "a",
+   "kind": "release",
+   "plot_bbox_px": [
+    76,
+    27,
+    351,
+    211
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 76
+     },
+     {
+      "value": 2,
+      "px": 113
+     },
+     {
+      "value": 4,
+      "px": 150
+     },
+     {
+      "value": 6,
+      "px": 188
+     },
+     {
+      "value": 20,
+      "px": 220
+     },
+     {
+      "value": 21,
+      "px": 253
+     },
+     {
+      "value": 22,
+      "px": 286
+     },
+     {
+      "value": 23,
+      "px": 319
+     },
+     {
+      "value": 24,
+      "px": 351
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 211
+     },
+     {
+      "value": 20,
+      "px": 180
+     },
+     {
+      "value": 40,
+      "px": 150
+     },
+     {
+      "value": 60,
+      "px": 119
+     },
+     {
+      "value": 80,
+      "px": 88
+     },
+     {
+      "value": 100,
+      "px": 58
+     },
+     {
+      "value": 120,
+      "px": 27
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "formulation 5",
+     "style": "small filled black circles connected by solid black line, with vertical error bars",
+     "points": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        76,
+        211
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 33.3,
+       "y_err": 2.3,
+       "px": [
+        85,
+        160
+       ]
+      },
+      {
+       "x": 1,
+       "y": 50.0,
+       "y_err": 2.0,
+       "px": [
+        94,
+        135
+       ]
+      },
+      {
+       "x": 2,
+       "y": 66.5,
+       "y_err": 2.3,
+       "px": [
+        113,
+        109
+       ]
+      },
+      {
+       "x": 3,
+       "y": 66.5,
+       "y_err": 2.3,
+       "px": [
+        132,
+        109
+       ]
+      },
+      {
+       "x": 4,
+       "y": 83.2,
+       "y_err": 2.0,
+       "px": [
+        151,
+        84
+       ]
+      },
+      {
+       "x": 5,
+       "y": 100.0,
+       "y_err": 2.0,
+       "px": [
+        169,
+        58
+       ]
+      },
+      {
+       "x": 6,
+       "y": 100.0,
+       "y_err": 2.0,
+       "px": [
+        188,
+        58
+       ]
+      },
+      {
+       "x": 7,
+       "y": 100.0,
+       "y_err": 2.0,
+       "px": [
+        207,
+        58
+       ]
+      },
+      {
+       "x": 20,
+       "y": 100.0,
+       "y_err": 1.6,
+       "px": [
+        220,
+        58
+       ]
+      },
+      {
+       "x": 21,
+       "y": 100.0,
+       "y_err": 1.6,
+       "px": [
+        253,
+        58
+       ]
+      },
+      {
+       "x": 22,
+       "y": 100.0,
+       "y_err": 2.0,
+       "px": [
+        286,
+        58
+       ]
+      },
+      {
+       "x": 23,
+       "y": 100.0,
+       "y_err": 1.6,
+       "px": [
+        319,
+        58
+       ]
+      },
+      {
+       "x": 24,
+       "y": 100.0,
+       "y_err": null,
+       "px": [
+        351,
+        58
+       ]
+      }
+     ],
+     "note": "Error bars at t = 0 h and t = 24 h are within the symbols."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Broken x-axis with two linear segments: 0 to 7 h (px 76 to 207, 18.75 px/h) and 20 to 24 h (px 220 to 351, 32.85 px/h). Although the caption lists (a) as Linear regression, panel a plots the cumulative release profile vs time."
+  },
+  {
+   "panel": "b",
+   "kind": "release",
+   "plot_bbox_px": [
+    442,
+    32,
+    717,
+    214
+   ],
+   "x_axis": {
+    "title": "sqrt(t)",
+    "unit": "sqrt_min",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 442
+     },
+     {
+      "value": 5,
+      "px": 511
+     },
+     {
+      "value": 10,
+      "px": 580
+     },
+     {
+      "value": 15,
+      "px": 648
+     },
+     {
+      "value": 20,
+      "px": 717
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "Release (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 214
+     },
+     {
+      "value": 20,
+      "px": 184
+     },
+     {
+      "value": 40,
+      "px": 154
+     },
+     {
+      "value": 60,
+      "px": 123
+     },
+     {
+      "value": 80,
+      "px": 93
+     },
+     {
+      "value": 100,
+      "px": 62
+     },
+     {
+      "value": 120,
+      "px": 32
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "formulation 5",
+     "style": "filled black circles with solid black linear regression line",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        442,
+        215
+       ]
+      },
+      {
+       "x": 5.49,
+       "y": 33.3,
+       "y_err": null,
+       "px": [
+        518,
+        164
+       ]
+      },
+      {
+       "x": 7.7,
+       "y": 50.1,
+       "y_err": null,
+       "px": [
+        548,
+        138
+       ]
+      },
+      {
+       "x": 11.0,
+       "y": 66.7,
+       "y_err": null,
+       "px": [
+        593,
+        113
+       ]
+      },
+      {
+       "x": 13.4,
+       "y": 66.7,
+       "y_err": null,
+       "px": [
+        626,
+        113
+       ]
+      },
+      {
+       "x": 15.49,
+       "y": 83.4,
+       "y_err": null,
+       "px": [
+        655,
+        88
+       ]
+      },
+      {
+       "x": 18.99,
+       "y": 100.1,
+       "y_err": null,
+       "px": [
+        703,
+        62
+       ]
+      }
+     ],
+     "note": "Linear fit line is drawn from px [443, 207] (x = 0, y = 4.9) to px [703, 62] (x = 19.0, y = 100.1); error bars are within the symbols."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Higuchi model plot; time t is in minutes (0, 30, 60, 120, 180, 240, 360 min giving sqrt(t) = 0, 5.48, 7.75, 10.95, 13.42, 15.49, 18.97)."
+  },
+  {
+   "panel": "c",
+   "kind": "release",
+   "plot_bbox_px": [
+    81,
+    293,
+    360,
+    480
+   ],
+   "x_axis": {
+    "title": "ln (t)",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 3,
+      "px": 81
+     },
+     {
+      "value": 4,
+      "px": 151
+     },
+     {
+      "value": 5,
+      "px": 221
+     },
+     {
+      "value": 6,
+      "px": 290
+     },
+     {
+      "value": 7,
+      "px": 360
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "ln (R)",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 3.0,
+      "px": 480
+     },
+     {
+      "value": 3.5,
+      "px": 433
+     },
+     {
+      "value": 4.0,
+      "px": 386
+     },
+     {
+      "value": 4.5,
+      "px": 340
+     },
+     {
+      "value": 5.0,
+      "px": 293
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "formulation 5",
+     "style": "filled dark grey/black circles with solid black linear regression line",
+     "points": [
+      {
+       "x": 3.4,
+       "y": 3.5,
+       "y_err": null,
+       "px": [
+        109,
+        433
+       ]
+      },
+      {
+       "x": 4.1,
+       "y": 3.89,
+       "y_err": null,
+       "px": [
+        158,
+        396
+       ]
+      },
+      {
+       "x": 4.8,
+       "y": 4.2,
+       "y_err": null,
+       "px": [
+        206,
+        368
+       ]
+      },
+      {
+       "x": 5.2,
+       "y": 4.2,
+       "y_err": null,
+       "px": [
+        235,
+        368
+       ]
+      },
+      {
+       "x": 5.5,
+       "y": 4.4,
+       "y_err": null,
+       "px": [
+        256,
+        349
+       ]
+      },
+      {
+       "x": 5.9,
+       "y": 4.6,
+       "y_err": null,
+       "px": [
+        283,
+        331
+       ]
+      }
+     ],
+     "note": "Linear fit line is drawn between x = 3.40 and x = 5.90; error bars are within the symbols."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Siepmann-Peppas model linearization: ln(R) vs ln(t), with R in % and t in minutes (30 to 360 min)."
+  },
+  {
+   "panel": "d",
+   "kind": "release",
+   "plot_bbox_px": [
+    449,
+    295,
+    729,
+    481
+   ],
+   "x_axis": {
+    "title": "Time (h)",
+    "unit": "h",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 449
+     },
+     {
+      "value": 1,
+      "px": 505
+     },
+     {
+      "value": 2,
+      "px": 561
+     },
+     {
+      "value": 3,
+      "px": 617
+     },
+     {
+      "value": 4,
+      "px": 673
+     },
+     {
+      "value": 5,
+      "px": 729
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "ln(1-R/100)",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0.0,
+      "px": 481
+     },
+     {
+      "value": 0.5,
+      "px": 435
+     },
+     {
+      "value": 1.0,
+      "px": 388
+     },
+     {
+      "value": 1.5,
+      "px": 342
+     },
+     {
+      "value": 2.0,
+      "px": 295
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "formulation 5",
+     "style": "filled black circles with solid black linear regression line",
+     "points": [
+      {
+       "x": 0.0,
+       "y": 0.0,
+       "y_err": null,
+       "px": [
+        449,
+        481
+       ]
+      },
+      {
+       "x": 0.5,
+       "y": 0.4,
+       "y_err": null,
+       "px": [
+        477,
+        444
+       ]
+      },
+      {
+       "x": 1.0,
+       "y": 0.7,
+       "y_err": null,
+       "px": [
+        505,
+        416
+       ]
+      },
+      {
+       "x": 2.0,
+       "y": 1.1,
+       "y_err": null,
+       "px": [
+        561,
+        379
+       ]
+      },
+      {
+       "x": 3.0,
+       "y": 1.1,
+       "y_err": null,
+       "px": [
+        617,
+        379
+       ]
+      },
+      {
+       "x": 4.0,
+       "y": 1.8,
+       "y_err": null,
+       "px": [
+        673,
+        314
+       ]
+      }
+     ],
+     "note": "Linear fit line is drawn from x = 0.0 (y = 0.16, px [449, 466]) to x = 4.0 (y = 1.74, px [673, 319]); error bars are within the symbols."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Noyes-Whitney model linearization vs Time (h). Although the y-axis title is printed as ln(1-R/100), the plotted values are positive, corresponding to -ln(1-R/100)."
+  },
+  {
+   "panel": "e",
+   "kind": "release",
+   "plot_bbox_px": [
+    311,
+    560,
+    561,
+    727
+   ],
+   "x_axis": {
+    "title": "ln (t)",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 3,
+      "px": 311
+     },
+     {
+      "value": 4,
+      "px": 394
+     },
+     {
+      "value": 5,
+      "px": 478
+     },
+     {
+      "value": 6,
+      "px": 561
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "ln(-ln(1-R/100))",
+    "unit": "other",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": -1.0,
+      "px": 727
+     },
+     {
+      "value": -0.5,
+      "px": 685
+     },
+     {
+      "value": 0.0,
+      "px": 643
+     },
+     {
+      "value": 0.5,
+      "px": 601
+     },
+     {
+      "value": 1.0,
+      "px": 560
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": null,
+     "label": "formulation 5",
+     "style": "filled black circles with solid black linear regression line",
+     "points": [
+      {
+       "x": 3.4,
+       "y": -0.9,
+       "y_err": null,
+       "px": [
+        344,
+        718
+       ]
+      },
+      {
+       "x": 4.09,
+       "y": -0.37,
+       "y_err": null,
+       "px": [
+        402,
+        674
+       ]
+      },
+      {
+       "x": 4.79,
+       "y": 0.09,
+       "y_err": null,
+       "px": [
+        460,
+        636
+       ]
+      },
+      {
+       "x": 5.19,
+       "y": 0.09,
+       "y_err": null,
+       "px": [
+        494,
+        636
+       ]
+      },
+      {
+       "x": 5.48,
+       "y": 0.58,
+       "y_err": null,
+       "px": [
+        518,
+        595
+       ]
+      }
+     ],
+     "note": "Linear fit line is drawn between x = 3.40 (y = -0.89, px [344, 717]) and x = 5.48 (y = 0.45, px [518, 605]); horizontal dotted reference line at y = 0.0; error bars are within the symbols."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Weibull model linearization: ln(-ln(1-R/100)) vs ln(t), with t in minutes (30 to 240 min)."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "Panel a has a broken x-axis between 7 h (px 207) and 20 h (px 220) with different linear scales on the left and right segments.",
+  "In panels b, c, and e, time t is expressed in minutes rather than hours.",
+  "In panel d, the y-axis label is printed as ln(1-R/100), whereas the plotted values are -ln(1-R/100).",
+  "Caption describes (a) as Linear regression, whereas panel a shows the untransformed cumulative release profile and panels b-e show the Higuchi, Siepmann-Peppas, Noyes-Whitney, and Weibull model fits."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "materials-12-00693-g006.jpg",
+  "size": [
+   742,
+   809
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

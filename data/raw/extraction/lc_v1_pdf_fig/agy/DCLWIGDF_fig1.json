@@ -1,0 +1,830 @@
+{
+ "task_id": "DCLWIGDF_fig1",
+ "image_size": [
+  821,
+  641
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "phase_diagram",
+   "plot_bbox_px": [
+    184,
+    104,
+    778,
+    528
+   ],
+   "x_axis": {
+    "title": "water concentration, c (w/w)",
+    "unit": "ratio",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 184
+     },
+     {
+      "value": 0.1,
+      "px": 300
+     },
+     {
+      "value": 0.2,
+      "px": 419
+     },
+     {
+      "value": 0.3,
+      "px": 539
+     },
+     {
+      "value": 0.4,
+      "px": 658
+     },
+     {
+      "value": 0.5,
+      "px": 779
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "temperature (°C)",
+    "unit": "°C",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 484
+     },
+     {
+      "value": 20,
+      "px": 418
+     },
+     {
+      "value": 40,
+      "px": 347
+     },
+     {
+      "value": 60,
+      "px": 282
+     },
+     {
+      "value": 80,
+      "px": 210
+     },
+     {
+      "value": 100,
+      "px": 136
+     }
+    ]
+   },
+   "series": [],
+   "ternary": null,
+   "regions": [
+    {
+     "raw": "F I",
+     "phase": "isotropic",
+     "polygon_px": [
+      [
+       184,
+       104
+      ],
+      [
+       426,
+       104
+      ],
+      [
+       431,
+       120
+      ],
+      [
+       437,
+       136
+      ],
+      [
+       421,
+       144
+      ],
+      [
+       403,
+       156
+      ],
+      [
+       387,
+       168
+      ],
+      [
+       376,
+       180
+      ],
+      [
+       357,
+       200
+      ],
+      [
+       341,
+       220
+      ],
+      [
+       326,
+       240
+      ],
+      [
+       311,
+       260
+      ],
+      [
+       293,
+       280
+      ],
+      [
+       276,
+       290
+      ],
+      [
+       258,
+       310
+      ],
+      [
+       246,
+       330
+      ],
+      [
+       240,
+       350
+      ],
+      [
+       234,
+       370
+      ],
+      [
+       228,
+       390
+      ],
+      [
+       219,
+       381
+      ],
+      [
+       210,
+       373
+      ],
+      [
+       198,
+       368
+      ],
+      [
+       184,
+       367
+      ]
+     ],
+     "note": "Fluid isotropic phase"
+    },
+    {
+     "raw": "FI + water",
+     "phase": "isotropic+other",
+     "polygon_px": [
+      [
+       426,
+       104
+      ],
+      [
+       778,
+       104
+      ],
+      [
+       778,
+       136
+      ],
+      [
+       437,
+       136
+      ],
+      [
+       433,
+       124
+      ],
+      [
+       430,
+       114
+      ]
+     ],
+     "note": "Fluid isotropic + excess water"
+    },
+    {
+     "raw": "H",
+     "phase": "H2",
+     "polygon_px": [
+      [
+       438,
+       140
+      ],
+      [
+       447,
+       152
+      ],
+      [
+       457,
+       164
+      ],
+      [
+       467,
+       178
+      ],
+      [
+       423,
+       178
+      ],
+      [
+       401,
+       179
+      ],
+      [
+       386,
+       179
+      ],
+      [
+       397,
+       168
+      ],
+      [
+       414,
+       156
+      ],
+      [
+       426,
+       148
+      ]
+     ],
+     "note": "Inverse hexagonal phase (H2)"
+    },
+    {
+     "raw": "H + water",
+     "phase": "H2+other",
+     "polygon_px": [
+      [
+       437,
+       136
+      ],
+      [
+       778,
+       136
+      ],
+      [
+       778,
+       174
+      ],
+      [
+       465,
+       174
+      ],
+      [
+       454,
+       160
+      ],
+      [
+       444,
+       148
+      ]
+     ],
+     "note": "Inverse hexagonal (H2) + excess water"
+    },
+    {
+     "raw": "Ia3d",
+     "phase": "Ia3d",
+     "polygon_px": [
+      [
+       385,
+       180
+      ],
+      [
+       401,
+       179
+      ],
+      [
+       421,
+       179
+      ],
+      [
+       428,
+       202
+      ],
+      [
+       437,
+       227
+      ],
+      [
+       446,
+       251
+      ],
+      [
+       461,
+       275
+      ],
+      [
+       480,
+       299
+      ],
+      [
+       504,
+       323
+      ],
+      [
+       534,
+       347
+      ],
+      [
+       571,
+       371
+      ],
+      [
+       611,
+       395
+      ],
+      [
+       668,
+       419
+      ],
+      [
+       708,
+       432
+      ],
+      [
+       590,
+       432
+      ],
+      [
+       520,
+       419
+      ],
+      [
+       470,
+       407
+      ],
+      [
+       435,
+       395
+      ],
+      [
+       387,
+       371
+      ],
+      [
+       351,
+       347
+      ],
+      [
+       325,
+       323
+      ],
+      [
+       306,
+       299
+      ],
+      [
+       299,
+       286
+      ],
+      [
+       318,
+       260
+      ],
+      [
+       334,
+       240
+      ],
+      [
+       356,
+       210
+      ],
+      [
+       374,
+       190
+      ]
+     ],
+     "note": "Bicontinuous cubic Ia3d phase (shaded yellow)"
+    },
+    {
+     "raw": "Pn3m",
+     "phase": "Pn3m",
+     "polygon_px": [
+      [
+       423,
+       178
+      ],
+      [
+       468,
+       178
+      ],
+      [
+       481,
+       202
+      ],
+      [
+       495,
+       226
+      ],
+      [
+       511,
+       250
+      ],
+      [
+       530,
+       274
+      ],
+      [
+       552,
+       298
+      ],
+      [
+       574,
+       322
+      ],
+      [
+       601,
+       346
+      ],
+      [
+       633,
+       370
+      ],
+      [
+       676,
+       394
+      ],
+      [
+       737,
+       418
+      ],
+      [
+       777,
+       436
+      ],
+      [
+       777,
+       444
+      ],
+      [
+       750,
+       438
+      ],
+      [
+       727,
+       431
+      ],
+      [
+       687,
+       418
+      ],
+      [
+       632,
+       394
+      ],
+      [
+       591,
+       370
+      ],
+      [
+       556,
+       346
+      ],
+      [
+       523,
+       322
+      ],
+      [
+       492,
+       298
+      ],
+      [
+       477,
+       274
+      ],
+      [
+       463,
+       250
+      ],
+      [
+       453,
+       226
+      ],
+      [
+       442,
+       202
+      ]
+     ],
+     "note": "Bicontinuous cubic Pn3m phase (shaded red, indicated by arrow)"
+    },
+    {
+     "raw": "Pn3m + water",
+     "phase": "Pn3m+other",
+     "polygon_px": [
+      [
+       465,
+       174
+      ],
+      [
+       778,
+       174
+      ],
+      [
+       778,
+       434
+      ],
+      [
+       741,
+       418
+      ],
+      [
+       682,
+       394
+      ],
+      [
+       638,
+       370
+      ],
+      [
+       605,
+       346
+      ],
+      [
+       578,
+       322
+      ],
+      [
+       555,
+       298
+      ],
+      [
+       533,
+       274
+      ],
+      [
+       514,
+       250
+      ],
+      [
+       498,
+       226
+      ],
+      [
+       483,
+       202
+      ]
+     ],
+     "note": "Pn3m + excess water"
+    },
+    {
+     "raw": "Lα",
+     "phase": "Lalpha",
+     "polygon_px": [
+      [
+       298,
+       287
+      ],
+      [
+       306,
+       310
+      ],
+      [
+       317,
+       330
+      ],
+      [
+       332,
+       350
+      ],
+      [
+       349,
+       370
+      ],
+      [
+       371,
+       390
+      ],
+      [
+       398,
+       410
+      ],
+      [
+       428,
+       426
+      ],
+      [
+       348,
+       426
+      ],
+      [
+       297,
+       422
+      ],
+      [
+       273,
+       416
+      ],
+      [
+       254,
+       410
+      ],
+      [
+       238,
+       400
+      ],
+      [
+       231,
+       392
+      ],
+      [
+       237,
+       370
+      ],
+      [
+       243,
+       350
+      ],
+      [
+       249,
+       330
+      ],
+      [
+       263,
+       310
+      ],
+      [
+       282,
+       290
+      ]
+     ],
+     "note": "Fluid lamellar phase"
+    },
+    {
+     "raw": "Lc",
+     "phase": "crystal",
+     "polygon_px": [
+      [
+       184,
+       367
+      ],
+      [
+       194,
+       370
+      ],
+      [
+       202,
+       379
+      ],
+      [
+       205,
+       390
+      ],
+      [
+       209,
+       405
+      ],
+      [
+       212,
+       429
+      ],
+      [
+       215,
+       453
+      ],
+      [
+       217,
+       477
+      ],
+      [
+       218,
+       501
+      ],
+      [
+       221,
+       528
+      ],
+      [
+       184,
+       528
+      ]
+     ],
+     "note": "Crystalline lamellar phase; right boundary is dashed below ~35 °C"
+    },
+    {
+     "raw": "Lc + Pn3m",
+     "phase": "crystal+Pn3m",
+     "polygon_px": [
+      [
+       212,
+       432
+      ],
+      [
+       730,
+       432
+      ],
+      [
+       755,
+       439
+      ],
+      [
+       778,
+       444
+      ],
+      [
+       778,
+       460
+      ],
+      [
+       216,
+       460
+      ],
+      [
+       214,
+       446
+      ]
+     ],
+     "note": "Crystalline lamellar + Pn3m coexistence"
+    },
+    {
+     "raw": "Lc + water",
+     "phase": "crystal+other",
+     "polygon_px": [
+      [
+       216,
+       460
+      ],
+      [
+       778,
+       460
+      ],
+      [
+       778,
+       484
+      ],
+      [
+       217,
+       484
+      ],
+      [
+       217,
+       472
+      ],
+      [
+       216,
+       466
+      ]
+     ],
+     "note": "Crystalline lamellar + excess water"
+    },
+    {
+     "raw": "Lc + ice",
+     "phase": "crystal+other",
+     "polygon_px": [
+      [
+       217,
+       484
+      ],
+      [
+       778,
+       484
+      ],
+      [
+       778,
+       528
+      ],
+      [
+       221,
+       528
+      ],
+      [
+       219,
+       510
+      ],
+      [
+       218,
+       496
+      ]
+     ],
+     "note": "Crystalline lamellar + ice"
+    }
+   ],
+   "marks": [],
+   "quality": "good",
+   "note": "Single-panel MO/water temperature-concentration phase diagram. Water concentration is given as mass fraction c (w/w) from 0 to 0.5 (normalised to ratio). Excess water and ice phases in two-phase regions are normalised to 'other'. Narrow unlabelled two-phase coexistence corridors appear between single-phase regions (e.g. FI/H, FI/Ia3d, FI/Lalpha, Lalpha/Ia3d, Ia3d/Pn3m, and a thin horizontal strip around y=424-432). A thick dashed reference isotherm is drawn near 25 °C (from [184, 404] to [778, 412]). Notice minor tick-spacing irregularity in the original redrawn y-axis (65-74 px per 20 °C)."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "DCLWIGDF_fig1.png",
+  "size": [
+   821,
+   641
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "pmid": "42473147",
+ "pmcid": "PMC13450430",
+ "doi": null,
+ "year": null,
+ "journal": null,
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Drug-free bulk pastes were studied by SAXS under controlled hydration and temperature. Drug delivery is discussed as a potential application."
+ },
+ "system": "Phytantriol/C16EO10 (Brij C10)/deionized water",
+ "route": {
+  "intended": null,
+  "in_vivo": null
+ },
+ "drugs": [],
+ "comp_unit": "% (w/w) hydration of final paste",
+ "formulations": [
+  {
+   "label": "Brij_W5",
+   "comp": {
+    "water": 5
+   },
+   "extra": {
+    "phytantriol": "80% of dry mixture",
+    "C16EO10": "20% (w/w) of dry mixture"
+   },
+   "drug_loaded": false,
+   "note": "Lowest prepared hydration.",
+   "src": "Preparation of Fixed Hydration Pastes"
+  },
+  {
+   "label": "Brij_W25",
+   "comp": {
+    "water": 25
+   },
+   "extra": {
+    "phytantriol": "80% of dry mixture",
+    "C16EO10": "20% (w/w) of dry mixture"
+   },
+   "drug_loaded": false,
+   "note": "Lower endpoint of the reported midrange hydration interval.",
+   "src": "Preparation of Fixed Hydration Pastes; Results and Discussion, Fig 3 text"
+  },
+  {
+   "label": "Brij_W50",
+   "comp": {
+    "water": 50
+   },
+   "extra": {
+    "phytantriol": "80% of dry mixture",
+    "C16EO10": "20% (w/w) of dry mixture"
+   },
+   "drug_loaded": false,
+   "note": "Upper endpoint of the reported midrange hydration interval.",
+   "src": "Preparation of Fixed Hydration Pastes; Results and Discussion, Fig 3 text"
+  },
+  {
+   "label": "Brij_W55",
+   "comp": {
+    "water": 55
+   },
+   "extra": {
+    "phytantriol": "80% of dry mixture",
+    "C16EO10": "20% (w/w) of dry mixture"
+   },
+   "drug_loaded": false,
+   "note": "Temperature changes whether excess water accompanies the diamond phase.",
+   "src": "Preparation of Fixed Hydration Pastes; Results and Discussion, Fig 3 text"
+  },
+  {
+   "label": "Brij_W60",
+   "comp": {
+    "water": 60
+   },
+   "extra": {
+    "phytantriol": "80% of dry mixture",
+    "C16EO10": "20% (w/w) of dry mixture"
+   },
+   "drug_loaded": false,
+   "note": "Reported onset of excess hydration at low temperatures.",
+   "src": "Preparation of Fixed Hydration Pastes; Results and Discussion, Fig 4b text"
+  },
+  {
+   "label": "Brij_W70",
+   "comp": {
+    "water": 70
+   },
+   "extra": {
+    "phytantriol": "80% of dry mixture",
+    "C16EO10": "20% (w/w) of dry mixture"
+   },
+   "drug_loaded": false,
+   "note": "Highest prepared hydration.",
+   "src": "Preparation of Fixed Hydration Pastes; Results and Discussion, Fig 3 text"
+  },
+  {
+   "label": "Phytantriol_W26-28_ref",
+   "comp": {},
+   "extra": {
+    "phytantriol": "sole lipid",
+    "water": "26–28% hydration"
+   },
+   "drug_loaded": false,
+   "note": "Literature comparison. Diamond hydration interval reported collectively.",
+   "src": "Results and Discussion, Fig 3 text"
+  },
+  {
+   "label": "Phytantriol_gyroid_ref",
+   "comp": {},
+   "extra": {
+    "phytantriol": "sole lipid",
+    "water": "hydration unspecified"
+   },
+   "drug_loaded": false,
+   "note": "Literature comparison for the binary gyroid lattice parameter range.",
+   "src": "Results and Discussion, Fig 4a text"
+  },
+  {
+   "label": "Phytantriol_diamond_ref",
+   "comp": {},
+   "extra": {
+    "phytantriol": "sole lipid",
+    "water": "hydration unspecified for cited value"
+   },
+   "drug_loaded": false,
+   "note": "Literature comparator for the ternary diamond lattice parameter in excess water at room temperature.",
+   "src": "Results and Discussion, Fig 4b text"
+  },
+  {
+   "label": "Monoolein_before_acid",
+   "comp": {},
+   "extra": {
+    "monoolein": "amount unspecified"
+   },
+   "drug_loaded": false,
+   "note": "Supporting experiment before hexachloroplatinic acid addition. Hydration unspecified.",
+   "src": "Introduction, Fig S1 discussion"
+  },
+  {
+   "label": "Monoolein_with_acid",
+   "comp": {},
+   "extra": {
+    "monoolein": "amount unspecified",
+    "hexachloroplatinic acid": "amount unspecified"
+   },
+   "drug_loaded": false,
+   "note": "Supporting experiment after acid addition. Hexagonal phase reported without explicit symmetry indexing.",
+   "src": "Introduction, Fig S1 discussion"
+  }
+ ],
+ "phase": [
+  {
+   "label": "Brij_W5",
+   "state": "fixed hydration paste, below 25% hydration",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "L2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion, Fig 3 text"
+  },
+  {
+   "label": "Brij_W25",
+   "state": "25–50% hydration series, initial cubic region",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion, Fig 3 text, range-level assignment"
+  },
+  {
+   "label": "Brij_W50",
+   "state": "25–50% hydration series, initial cubic region",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion, Fig 3 text, range-level assignment"
+  },
+  {
+   "label": "Brij_W55",
+   "state": "fixed hydration paste, without excess water",
+   "temp_raw": "25 °C and below",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion, Fig 3 text"
+  },
+  {
+   "label": "Brij_W55",
+   "state": "fixed hydration paste, diamond region with excess water",
+   "temp_raw": "above 25 °C",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion, Fig 3 text"
+  },
+  {
+   "label": "Brij_W60",
+   "state": "onset of excess hydration",
+   "temp_raw": "low temperatures",
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion, Fig 4b text"
+  },
+  {
+   "label": "Brij_W70",
+   "state": "fixed hydration paste, diamond dominates the 55 to 70% region",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "SAXS",
+   "src": "Results and Discussion, Fig 3 text"
+  },
+  {
+   "label": "Phytantriol_W26-28_ref",
+   "state": "binary phytantriol/water, 26–28% hydration",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": null,
+   "src": "Results and Discussion, Fig 3 text, cited literature"
+  },
+  {
+   "label": "Phytantriol_gyroid_ref",
+   "state": "binary phytantriol/water, hydration unspecified",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Ia3d",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": null,
+   "src": "Results and Discussion, Fig 4a text, literature comparison"
+  },
+  {
+   "label": "Phytantriol_diamond_ref",
+   "state": "binary phytantriol/water literature comparator",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": 7.0,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": null,
+   "src": "Results and Discussion, Fig 4b text, previously reported 7.0 ± 0.2 nm"
+  },
+  {
+   "label": "Monoolein_before_acid",
+   "state": "before hexachloroplatinic acid addition",
+   "temp_raw": null,
+   "with_drug": false,
+   "phase": "Pn3m",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": null,
+   "src": "Introduction, Fig S1 discussion"
+  }
+ ],
+ "phase_diagrams": [
+  {
+   "what": "Water hydration (5% to 70% w/w) versus temperature (0 to 80 °C), fixed phytantriol/C16EO10 blend. L2, Ia3d, Pn3m, Pn3m with excess water.",
+   "src": "Fig 3 caption; Experimental Section; Results and Discussion"
+  }
+ ],
+ "rheology": [],
+ "release": [],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3: hydration–temperature phase boundaries for fixed phytantriol/C16EO10, 5% to 70% hydration and 0 to 80 °C, including excess-water regions.",
+  "Fig 4a: gyroid lattice parameter versus temperature by hydration. Individual values and number of series are unavailable in the text.",
+  "Fig 4b: diamond lattice parameter versus temperature by hydration, including the excess-water plateau. Individual values and number of series are unavailable in the text."
+ ],
+ "flags": [
+  "Results and Discussion, Fig 3: the 25–50% series follows Ia3d → Pn3m → L2 on heating. Individual endpoint transitions and temperatures require figure inspection.",
+  "Results and Discussion, Fig 3: Pn3m persists up to 70 °C somewhere in the ternary diagram. The corresponding hydration is unspecified.",
+  "Results and Discussion, Fig 4a: ternary Ia3d lattice parameters range from 10 to 18 nm. Composition-specific endpoints are unspecified.",
+  "Results and Discussion, Fig 4b: ternary Pn3m lattice parameters are 12–13 nm in excess water at room temperature. Individual hydration values are unspecified.",
+  "Results and Discussion, Fig 4a: binary phytantriol/water Ia3d lattice parameters range between 8.6 and 10 nm in the literature comparison.",
+  "Introduction, Fig S1: adding hexachloroplatinic acid to monoolein produces a hexagonal phase. The supplied text does not explicitly identify H2."
+ ],
+ "_extracted_by": "gpt-6.2-astra@codex@prompt_v1+prompt_v1_phase_addendum.md"
+}

@@ -1,0 +1,145 @@
+{
+ "study_id": "30200615",
+ "drug": {
+  "name": "minocycline",
+  "loading_raw": "10 mg/g, 15 mg/g and 20 mg/g",
+  "salt_form": "hydrochloride"
+ },
+ "comp_unit": "% by weight of the PT/PG/water vehicle",
+ "FORMULATIONS": [
+  {
+   "label": "F1",
+   "comp": {
+    "PT": 72,
+    "PG": 18,
+    "water": 10
+   },
+   "extra": {
+    "MH": "10 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.22. Drug precipitation occurred at elevated loading."
+  },
+  {
+   "label": "F2",
+   "comp": {
+    "PT": 63,
+    "PG": 27,
+    "water": 10
+   },
+   "extra": {
+    "MH": "10 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.17."
+  },
+  {
+   "label": "F3",
+   "comp": {
+    "PT": 54,
+    "PG": 36,
+    "water": 10
+   },
+   "extra": {
+    "MH": "10 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.11."
+  },
+  {
+   "label": "F4",
+   "comp": {
+    "PT": 48,
+    "PG": 32,
+    "water": 20
+   },
+   "extra": {
+    "MH": "10 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "pH 5.25."
+  },
+  {
+   "label": "F2_15mg/g",
+   "comp": {
+    "PT": 63,
+    "PG": 27,
+    "water": 10
+   },
+   "extra": {
+    "MH": "15 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "F2 loading variant."
+  },
+  {
+   "label": "F2_20mg/g",
+   "comp": {
+    "PT": 63,
+    "PG": 27,
+    "water": 10
+   },
+   "extra": {
+    "MH": "20 mg/g"
+   },
+   "drug_loaded": true,
+   "note": "Selected optimal formulation."
+  },
+  {
+   "label": "F2_blank",
+   "comp": {
+    "PT": 63,
+    "PG": 27,
+    "water": 10
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank SAXS comparator assigned the optimal F2 vehicle composition."
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "PT/PG ratio and water content at 10 mg/g MH",
+   "labels": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ],
+   "sample": "0.5 g in a 6 cm dialysis bag; MWCO 14,000 Da",
+   "medium": "PBS (PH 7.2–7.4) with sodium azide (0.02% w/w)",
+   "volume_ml": 6,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 3a–b"
+  },
+  {
+   "test": "Effect of MH loading in F2",
+   "labels": [
+    "F2",
+    "F2_15mg/g",
+    "F2_20mg/g"
+   ],
+   "sample": "0.5 g in a 6 cm dialysis bag; MWCO 14,000 Da",
+   "medium": "PBS (PH 7.2–7.4) with sodium azide (0.02% w/w)",
+   "volume_ml": 6,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 4"
+  },
+  {
+   "test": "Optimal formulation versus marketed control",
+   "labels": [
+    "F2_20mg/g",
+    "Periocline®"
+   ],
+   "sample": "0.5 g in a 6 cm dialysis bag; MWCO 14,000 Da",
+   "medium": "PBS (PH 7.2–7.4) with sodium azide (0.02% w/w)",
+   "volume_ml": 6,
+   "apparatus": "dialysis_bag",
+   "figure": "Fig 5"
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "Periocline®"
+ ],
+ "NON_PERCENT_SERIES": []
+}

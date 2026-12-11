@@ -1,0 +1,513 @@
+{
+ "study_id": "32698376",
+ "formulations": [
+  {
+   "label": "0% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 65.22,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 0.0,
+     "how": "reported"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.78,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "按第 3.3.1 节的投料量计算，30 mg 植烷三醇加入 16 µL 水。水密度取 1.00 g/mL。表 1 中该组的晶格参数引自文献 [37]。"
+  },
+  {
+   "label": "5% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 63.05,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 3.32,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 33.63,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "SS 占干脂质混合物的 5%。以 30 mg 植烷三醇计，SS 为 30 × 5/95 mg。加入 16 µL 水，水密度取 1.00 g/mL。"
+  },
+  {
+   "label": "10% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 60.81,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 6.76,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 32.43,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "SS 占干脂质混合物的 10%。以 30 mg 植烷三醇计，SS 为 30 × 10/90 mg。加入 16 µL 水，水密度取 1.00 g/mL。"
+  },
+  {
+   "label": "15% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 58.49,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 10.32,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "Milli-Q water",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.19,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [],
+   "sum_wt_pct": 100.0,
+   "notes": "SS 占干脂质混合物的 15%。以 30 mg 植烷三醇计，SS 为 30 × 15/85 mg。加入 16 µL 水，水密度取 1.00 g/mL。"
+  },
+  {
+   "label": "Phyt",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 65.93,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 0.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 34.02,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "p-nitrophenyl phosphate",
+     "wt_pct": 0.04,
+     "raw": "31 µL of 5 × 10−3 M",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "植烷三醇用量加倍至 60 mg。31 µL 底物溶液按 1.00 g/mL 计为 31 mg。按文中摩尔质量 263.05 g/mol，0.155 µmol 底物为 0.04077 mg，余下 30.95923 mg 计入缓冲液。"
+  },
+  {
+   "label": "Phyt/5% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 63.72,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 3.35,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 32.88,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "p-nitrophenyl phosphate",
+     "wt_pct": 0.04,
+     "raw": "31 µL of 5 × 10−3 M",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 99.99,
+   "notes": "植烷三醇为 60 mg，SS 为 60 × 5/95 mg。31 µL 底物溶液按 1.00 g/mL 计，含底物 0.04077 mg（263.05 g/mol）及缓冲液 30.95923 mg。"
+  },
+  {
+   "label": "Phyt/10% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 61.43,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 6.83,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 31.7,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "p-nitrophenyl phosphate",
+     "wt_pct": 0.04,
+     "raw": "31 µL of 5 × 10−3 M",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "植烷三醇为 60 mg，SS 为 60 × 10/90 mg。31 µL 底物溶液按 1.00 g/mL 计，含底物 0.04077 mg（263.05 g/mol）及缓冲液 30.95923 mg。"
+  },
+  {
+   "label": "Phyt/15% SS",
+   "state": "gel",
+   "complete": true,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 59.06,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 10.42,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": 30.48,
+     "how": "volume_to_wt"
+    }
+   ],
+   "drugs": [
+    {
+     "name": "p-nitrophenyl phosphate",
+     "wt_pct": 0.04,
+     "raw": "31 µL of 5 × 10−3 M",
+     "how": "volume_to_wt"
+    }
+   ],
+   "sum_wt_pct": 100.0,
+   "notes": "植烷三醇为 60 mg，SS 为 60 × 15/85 mg。31 µL 底物溶液按 1.00 g/mL 计，含底物 0.04077 mg（263.05 g/mol）及缓冲液 30.95923 mg。"
+  },
+  {
+   "label": "Phyt_AP",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 65.75,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 0.0,
+     "how": "reported"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alkaline phosphatase",
+     "wt_pct": null,
+     "raw": "16 U/mL AP enzyme; theoretical 0.2 U/mL in 2.5 mL",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "按理论总活力 0.2 U/mL × 2.5 mL = 0.50 U 反推，16 U/mL 酶液用量约 31.25 µL。按 1.00 g/mL 计，酶液与 60 mg 植烷三醇混合后占 34.25 wt%。文中缺少比活力（U/mg）或蛋白质量浓度，无法拆分酶与缓冲液的质量。"
+  },
+  {
+   "label": "Phyt/5% SS_AP",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 63.55,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 3.34,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alkaline phosphatase",
+     "wt_pct": null,
+     "raw": "16 U/mL AP enzyme; theoretical 0.2 U/mL in 2.5 mL",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "植烷三醇为 60 mg，SS 为 60 × 5/95 mg。按理论总活力 0.50 U 反推，酶液约 31.25 µL；按 1.00 g/mL 计，酶和缓冲液合计 33.10 wt%。缺少比活力或蛋白质量浓度，无法拆分。"
+  },
+  {
+   "label": "Phyt/10% SS_AP",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 61.28,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 6.81,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alkaline phosphatase",
+     "wt_pct": null,
+     "raw": "16 U/mL AP enzyme; theoretical 0.2 U/mL in 2.5 mL",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "植烷三醇为 60 mg，SS 为 60 × 10/90 mg。按理论总活力 0.50 U 反推，酶液约 31.25 µL；按 1.00 g/mL 计，酶和缓冲液合计 31.91 wt%。缺少比活力或蛋白质量浓度，无法拆分。"
+  },
+  {
+   "label": "Phyt/15% SS_AP",
+   "state": "gel",
+   "complete": false,
+   "components": [
+    {
+     "raw": "phytantriol",
+     "canonical": "phytantriol",
+     "class": "lipid",
+     "wt_pct": 58.92,
+     "how": "amount_to_wt"
+    },
+    {
+     "raw": "sucrose stearate",
+     "canonical": "other:sucrose stearate",
+     "class": "surfactant",
+     "wt_pct": 10.4,
+     "how": "scaled_from_submixture"
+    },
+    {
+     "raw": "TRIS buffer pH 7.5",
+     "canonical": "water",
+     "class": "aqueous",
+     "wt_pct": null,
+     "how": null
+    }
+   ],
+   "drugs": [
+    {
+     "name": "alkaline phosphatase",
+     "wt_pct": null,
+     "raw": "16 U/mL AP enzyme; theoretical 0.2 U/mL in 2.5 mL",
+     "how": null
+    }
+   ],
+   "sum_wt_pct": null,
+   "notes": "植烷三醇为 60 mg，SS 为 60 × 15/85 mg。按理论总活力 0.50 U 反推，酶液约 31.25 µL；按 1.00 g/mL 计，酶和缓冲液合计 30.69 wt%。缺少比活力或蛋白质量浓度，无法拆分。"
+  }
+ ],
+ "doses": [
+  {
+   "test": "R1_substrate_confinement",
+   "label": "Phyt",
+   "dose_mg": null,
+   "sample_amount": "塑料环中的块状立方相，每份脂质膜用 31 µL 底物溶液水化",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "hydrating the lipid films with 31 µL of TRIS buffer solution pH 7.5 containing 5 × 10−3 M of the substrate"
+  },
+  {
+   "test": "R1_substrate_confinement",
+   "label": "Phyt/5% SS",
+   "dose_mg": null,
+   "sample_amount": "塑料环中的块状立方相，每份脂质膜用 31 µL 底物溶液水化",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "hydrating the lipid films with 31 µL of TRIS buffer solution pH 7.5 containing 5 × 10−3 M of the substrate"
+  },
+  {
+   "test": "R1_substrate_confinement",
+   "label": "Phyt/10% SS",
+   "dose_mg": null,
+   "sample_amount": "塑料环中的块状立方相，每份脂质膜用 31 µL 底物溶液水化",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "hydrating the lipid films with 31 µL of TRIS buffer solution pH 7.5 containing 5 × 10−3 M of the substrate"
+  },
+  {
+   "test": "R1_substrate_confinement",
+   "label": "Phyt/15% SS",
+   "dose_mg": null,
+   "sample_amount": "塑料环中的块状立方相，每份脂质膜用 31 µL 底物溶液水化",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "hydrating the lipid films with 31 µL of TRIS buffer solution pH 7.5 containing 5 × 10−3 M of the substrate"
+  },
+  {
+   "test": "R2_enzyme_confinement",
+   "label": "Phyt_AP",
+   "dose_mg": null,
+   "sample_amount": "塑料环中的块状立方相，初始理论酶活力 0.50 U",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "16 U/mL AP enzyme, with a theoretical final value in cuvette after dilution (final volume 2.5 mL) of 0.2 U/mL"
+  },
+  {
+   "test": "R2_enzyme_confinement",
+   "label": "Phyt/5% SS_AP",
+   "dose_mg": null,
+   "sample_amount": "塑料环中的块状立方相，初始理论酶活力 0.50 U",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "16 U/mL AP enzyme, with a theoretical final value in cuvette after dilution (final volume 2.5 mL) of 0.2 U/mL"
+  },
+  {
+   "test": "R2_enzyme_confinement",
+   "label": "Phyt/10% SS_AP",
+   "dose_mg": null,
+   "sample_amount": "塑料环中的块状立方相，初始理论酶活力 0.50 U",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "16 U/mL AP enzyme, with a theoretical final value in cuvette after dilution (final volume 2.5 mL) of 0.2 U/mL"
+  },
+  {
+   "test": "R2_enzyme_confinement",
+   "label": "Phyt/15% SS_AP",
+   "dose_mg": null,
+   "sample_amount": "塑料环中的块状立方相，初始理论酶活力 0.50 U",
+   "area_cm2": null,
+   "how": null,
+   "evidence": "16 U/mL AP enzyme, with a theoretical final value in cuvette after dilution (final volume 2.5 mL) of 0.2 U/mL"
+  }
+ ],
+ "flags": [
+  "R1 的四条序列均不宜按累积释放质量换算百分比。图 3b、3c 的 400 nm 吸光度反映产物对硝基苯酚的形成，图 3d 的 310 nm 吸光度反映外液中尚未转化的底物。每份凝胶的初始底物投料为 0.04077 mg，相关序列的 dose_mg 按非质量终点留空。",
+  "R2 的四条序列同样不宜换算为酶释放百分比。图 4b–d 测量产物在 400 nm 的吸光度，凝胶内保留的酶也能催化反应。图 5b 在两项试验中均给出反应速率。R2 的 0.50 U 仅对应初始理论酶活力，换液后凝胶中的剩余酶质量未报告。",
+  "所有 wt% 均按水化时的整体投料计算。SAXS 样品使用过量水，文中未单独测定平衡后液晶相内的含水量。UV–vis 试验的 2.5 mL 外液未计入凝胶质量。"
+ ],
+ "_normalised_by": "gpt-6.2-astra@codex@prompt_norm_v1+prompt_norm_v1b_addendum.md"
+}

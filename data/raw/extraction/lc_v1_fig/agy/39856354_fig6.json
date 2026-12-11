@@ -1,0 +1,161 @@
+{
+ "task_id": "39856354_fig6",
+ "image_size": [
+  669,
+  480
+ ],
+ "panels": [
+  {
+   "panel": null,
+   "kind": "release",
+   "plot_bbox_px": [
+    88,
+    7,
+    668,
+    424
+   ],
+   "x_axis": {
+    "title": null,
+    "unit": "other",
+    "scale": "categorical",
+    "ticks": [
+     {
+      "value": "Medium Injection",
+      "px": 233
+     },
+     {
+      "value": "Tissue Injection",
+      "px": 523
+     }
+    ]
+   },
+   "y_axis": {
+    "title": "% CUR release × 10² (%)",
+    "unit": "%",
+    "scale": "linear",
+    "ticks": [
+     {
+      "value": 0,
+      "px": 424
+     },
+     {
+      "value": 0.5,
+      "px": 379
+     },
+     {
+      "value": 1,
+      "px": 332
+     },
+     {
+      "value": 1.5,
+      "px": 286
+     },
+     {
+      "value": 2,
+      "px": 239
+     },
+     {
+      "value": 2.5,
+      "px": 193
+     },
+     {
+      "value": 3,
+      "px": 147
+     },
+     {
+      "value": 3.5,
+      "px": 100
+     },
+     {
+      "value": 4,
+      "px": 54
+     },
+     {
+      "value": 4.5,
+      "px": 7
+     }
+    ]
+   },
+   "series": [
+    {
+     "legend": "GMO5/PC CUR+PIP",
+     "label": "GMO5/PC CUR + PIP",
+     "style": "diagonal-hatched black-and-white bars with black outline",
+     "points": [
+      {
+       "x": "Medium Injection",
+       "y": 2.69,
+       "y_err": 0.46,
+       "px": [
+        192,
+        176
+       ]
+      },
+      {
+       "x": "Tissue Injection",
+       "y": 1.53,
+       "y_err": 0.38,
+       "px": [
+        482,
+        283
+       ]
+      }
+     ],
+     "note": "px gives the top-edge centre of each bar, horizontally offset from the group tick centre."
+    },
+    {
+     "legend": "GMO5/PC CUR",
+     "label": "GMO5/PC CUR",
+     "style": "unfilled white bars with black outline",
+     "points": [
+      {
+       "x": "Medium Injection",
+       "y": 2.9,
+       "y_err": 1.14,
+       "px": [
+        274,
+        156
+       ]
+      },
+      {
+       "x": "Tissue Injection",
+       "y": 0.82,
+       "y_err": 0.21,
+       "px": [
+        565,
+        349
+       ]
+      }
+     ],
+     "note": "px gives the top-edge centre of each bar, horizontally offset from the group tick centre."
+    }
+   ],
+   "ternary": null,
+   "regions": [],
+   "marks": [],
+   "quality": "good",
+   "note": "Grouped bar chart of single-endpoint (24 h, per text context) CUR release under two experimental injection conditions ('Medium Injection' and 'Tissue Injection') on a categorical x-axis. Each point's px is the centre of the bar's top edge, while x_axis.ticks give the category centres. Note that the y-axis title '% CUR release × 10² (%)' includes a × 10² scaling factor; y and y_err values are reported directly as printed on the axis (0–4.5)."
+  }
+ ],
+ "skipped_panels": [],
+ "flags": [
+  "Grouped bar chart showing single-timepoint (24 h) release across two experimental conditions ('Medium Injection' and 'Tissue Injection') rather than a multi-timepoint release curve.",
+  "Y-axis title '% CUR release × 10² (%)' contains a × 10² multiplier (1 axis unit = 0.01% release); y and y_err are digitized as printed on the tick labels."
+ ],
+ "_digitized_by": "gemini-4-carbon-medium@agy@prompt_fig_v1",
+ "_image": {
+  "status": "ok",
+  "source": "41598_2025_87750_Fig6_HTML.jpg",
+  "size": [
+   669,
+   480
+  ],
+  "scale": 2,
+  "step": 50,
+  "minor": 10,
+  "margin": [
+   46,
+   26
+  ]
+ }
+}

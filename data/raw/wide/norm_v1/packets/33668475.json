@@ -1,0 +1,170 @@
+{
+ "study_id": "33668475",
+ "drug": {
+  "name": "bevacizumab",
+  "loading_raw": "1.25 mg/mL in W/O ME; 1.6 mg/mL in O/W ME",
+  "salt_form": ""
+ },
+ "comp_unit": "mg per formulation as listed in Table 3",
+ "FORMULATIONS": [
+  {
+   "label": "M1",
+   "comp": {
+    "Ethyl oleate": 313,
+    "Epikuron® 200": 220,
+    "Polysorbate 80": 244,
+    "Water": 150
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank W/O microemulsion."
+  },
+  {
+   "label": "M2",
+   "comp": {
+    "Ethyl oleate": 313,
+    "Epikuron® 200": 220,
+    "Polysorbate 80": 233
+   },
+   "extra": {
+    "Avastin®": "150 µL, previously diluted to 8.33 mg/mL of BVZ with vehicle"
+   },
+   "drug_loaded": true,
+   "note": "W/O microemulsion containing free BVZ in the inner aqueous phase."
+  },
+  {
+   "label": "LC1",
+   "comp": {
+    "Ethyl oleate": 313,
+    "Epikuron® 200": 220,
+    "Polysorbate 80": 286,
+    "Water": 350
+   },
+   "extra": {},
+   "drug_loaded": false,
+   "note": "Blank lamellar liquid crystal."
+  },
+  {
+   "label": "LC2",
+   "comp": {
+    "Ethyl oleate": 313,
+    "Epikuron® 200": 227,
+    "Polysorbate 80": 250,
+    "Water": 170
+   },
+   "extra": {
+    "Avastin®": "150 µL, previously diluted to 8.33 mg/mL of BVZ with vehicle"
+   },
+   "drug_loaded": true,
+   "note": "BVZ-loaded lamellar liquid crystal."
+  },
+  {
+   "label": "PL1",
+   "comp": {
+    "Ethyl oleate": 17,
+    "Labrasol®": 30,
+    "Polysorbate 80": 265,
+    "Pluronic® F-127 solution": 937
+   },
+   "extra": {
+    "Pluronic® F127 concentration": "20% w/w in aqueous solution"
+   },
+   "drug_loaded": false,
+   "note": "Blank thermogelling O/W microemulsion."
+  },
+  {
+   "label": "PL2",
+   "comp": {
+    "Ethyl oleate": 17,
+    "Labrasol®": 30,
+    "Polysorbate 80": 318,
+    "Pluronic® F-127 solution": 773
+   },
+   "extra": {
+    "Avastin®": "80 µL",
+    "Pluronic® F127 concentration": "20% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": "Free BVZ in the external aqueous phase of the O/W microemulsion."
+  },
+  {
+   "label": "PL2 BVZ–AOT (1:150)",
+   "comp": {},
+   "extra": {
+    "BVZ:AOT": "1:150 molar ratio"
+   },
+   "drug_loaded": true,
+   "note": "PL2 variant containing precipitated BVZ–AOT in the inner oil phase. Variant-specific ingredient masses were not tabulated."
+  },
+  {
+   "label": "PL2 BVZ–CEF (1:150)",
+   "comp": {},
+   "extra": {
+    "BVZ:CEF": "1:150 molar ratio"
+   },
+   "drug_loaded": true,
+   "note": "PL2 variant containing precipitated BVZ–CEF in the inner oil phase. Variant-specific ingredient masses were not tabulated."
+  },
+  {
+   "label": "Pluronic F127 gel",
+   "comp": {},
+   "extra": {
+    "Pluronic F127": "20% w/w in aqueous solution"
+   },
+   "drug_loaded": false,
+   "note": "Blank thermoreversible polymer gel reference"
+  },
+  {
+   "label": "Pluronic F127 + BVZ",
+   "comp": {},
+   "extra": {
+    "Pluronic F127": "20% w/w in aqueous/vehicle solution",
+    "BVZ": "incorporated as Avastin"
+   },
+   "drug_loaded": true,
+   "note": "BVZ-loaded thermoreversible polymer gel reference"
+  }
+ ],
+ "RELEASE_TESTS": [
+  {
+   "test": "O/W microemulsion release at 32 °C",
+   "labels": [
+    "PL2",
+    "PL2 BVZ–AOT (1:150)",
+    "PL2 BVZ–CEF (1:150)"
+   ],
+   "sample": "1 mL ME in a test tube",
+   "medium": "0.1 M phosphate buffer",
+   "volume_ml": 1,
+   "apparatus": "membraneless",
+   "figure": null
+  },
+  {
+   "test": "O/W microemulsion release at 18 °C",
+   "labels": [
+    "PL2 BVZ–AOT (1:150)",
+    "PL2 BVZ–CEF (1:150)"
+   ],
+   "sample": "1 mL ME in a test tube",
+   "medium": "0.1 M phosphate buffer",
+   "volume_ml": 1,
+   "apparatus": "membraneless",
+   "figure": null
+  },
+  {
+   "test": "Polymer reference release at 32 °C",
+   "labels": [
+    "Pluronic® F127 + BVZ"
+   ],
+   "sample": "Pluronic® F127 solution containing free BVZ",
+   "medium": "0.1 M phosphate buffer",
+   "volume_ml": 1,
+   "apparatus": "membraneless",
+   "figure": null
+  }
+ ],
+ "RELEASE_ONLY_LABELS": [
+  "Pluronic® F127 + BVZ"
+ ],
+ "NON_PERCENT_SERIES": []
+}

@@ -1,0 +1,550 @@
+{
+ "pmid": "32521610",
+ "pmcid": null,
+ "doi": "10.3390/pharmaceutics12060521",
+ "year": 2020,
+ "journal": "Pharmaceutics",
+ "relevance": {
+  "is_lc_formulation": true,
+  "dosage_state": "bulk_gel",
+  "reason": "Pre-hydrated bulk glycerol monooleate liquid crystalline phases (inserts/depots) tuned with surfactants for ocular vancomycin delivery"
+ },
+ "system": "Glycerol monooleate (MO) and paraffin oil (PO) with polyglycerol ester (PE) or Lutrol F 127 (TC) and water",
+ "route": {
+  "intended": "ocular (topical and intravitreal)",
+  "in_vivo": null
+ },
+ "drugs": [
+  {
+   "name": "vancomycin",
+   "salt_form": "hydrochloride",
+   "loading_raw": "9.5% w/w in aqueous solution (30% w/w of formulation)",
+   "src": "Section 2.2.1; Section 2.2.2; Fig 2 caption"
+  }
+ ],
+ "comp_unit": "% w/w",
+ "formulations": [
+  {
+   "label": "MO63",
+   "comp": {
+    "glycerol monooleate": 63,
+    "paraffin oil": 7,
+    "aqueous solution": 30
+   },
+   "extra": {
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": "Hexagonal phase without tuning agent from ref [37]",
+   "src": "Table 1; Section 2.2.1; Section 4"
+  },
+  {
+   "label": "MO53_PE10",
+   "comp": {
+    "glycerol monooleate": 53,
+    "polyglycerol ester": 10,
+    "paraffin oil": 7,
+    "aqueous solution": 30
+   },
+   "extra": {
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": "LCP tuned with 10% w/w PE (GRINSTED PGE 308/D KOSHER)",
+   "src": "Table 1; Section 2.2.1"
+  },
+  {
+   "label": "MO43_PE20",
+   "comp": {
+    "glycerol monooleate": 43,
+    "polyglycerol ester": 20,
+    "paraffin oil": 7,
+    "aqueous solution": 30
+   },
+   "extra": {
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": "LCP tuned with 20% w/w PE",
+   "src": "Table 1; Section 2.2.1; Fig 2a caption"
+  },
+  {
+   "label": "MO38_PE25",
+   "comp": {
+    "glycerol monooleate": 38,
+    "polyglycerol ester": 25,
+    "paraffin oil": 7,
+    "aqueous solution": 30
+   },
+   "extra": {
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": "LCP tuned with 25% w/w PE",
+   "src": "Table 1; Section 2.2.1"
+  },
+  {
+   "label": "MO33_PE30",
+   "comp": {
+    "glycerol monooleate": 33,
+    "polyglycerol ester": 30,
+    "paraffin oil": 7,
+    "aqueous solution": 30
+   },
+   "extra": {
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": "LCP tuned with 30% w/w PE",
+   "src": "Table 1; Section 2.2.1; Section 2.2.2"
+  },
+  {
+   "label": "MO63_TC1",
+   "comp": {
+    "glycerol monooleate": 63,
+    "paraffin oil": 7,
+    "aqueous solution": 30
+   },
+   "extra": {
+    "Lutrol F 127": "1% w/w in aqueous solution",
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": "LCP tuned with 1% w/w TC (Lutrol F 127)",
+   "src": "Table 1; Section 2.2.1"
+  },
+  {
+   "label": "MO63_TC5",
+   "comp": {
+    "glycerol monooleate": 63,
+    "paraffin oil": 7,
+    "aqueous solution": 30
+   },
+   "extra": {
+    "Lutrol F 127": "5% w/w in aqueous solution",
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": "LCP tuned with 5% w/w TC (Lutrol F 127)",
+   "src": "Table 1; Section 2.2.1"
+  },
+  {
+   "label": "MO63_TC10",
+   "comp": {
+    "glycerol monooleate": 63,
+    "paraffin oil": 7,
+    "aqueous solution": 30
+   },
+   "extra": {
+    "Lutrol F 127": "10% w/w in aqueous solution",
+    "VHCl": "9.5% w/w in aqueous solution"
+   },
+   "drug_loaded": true,
+   "note": "LCP tuned with 10% w/w TC (Lutrol F 127)",
+   "src": "Table 1; Section 2.2.1; Fig 2b caption"
+  }
+ ],
+ "phase": [
+  {
+   "label": "MO43_PE20",
+   "state": "bulk LCP as prepared (30% w/w aqueous solution)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.1; Fig 2a"
+  },
+  {
+   "label": "MO63_TC10",
+   "state": "bulk LCP as prepared (30% w/w aqueous solution)",
+   "temp_raw": null,
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": null,
+   "spacing_unit": null,
+   "spacing_type": null,
+   "method": "PLM",
+   "src": "Section 3.1; Fig 2b"
+  },
+  {
+   "label": "MO63",
+   "state": "bulk LCP as prepared, sealed paste holder",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2",
+   "spacing_value": 6538,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (from ref [37], printed as 6538 ± 0.02)"
+  },
+  {
+   "label": "MO53_PE10",
+   "state": "bulk LCP as prepared, sealed paste holder (H2 component)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2+Ia3d",
+   "spacing_value": 7.253,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (HII column); Section 3.2"
+  },
+  {
+   "label": "MO53_PE10",
+   "state": "bulk LCP as prepared, sealed paste holder (tentative Ia3d from single extra peak)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2+Ia3d",
+   "spacing_value": 12.1387,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (Ia3d column); Section 3.2"
+  },
+  {
+   "label": "MO53_PE10",
+   "state": "bulk LCP as prepared, sealed paste holder (tentative Lalpha in parentheses)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2+Lalpha",
+   "spacing_value": 4.965,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 (Lalpha column, in parentheses); Section 3.2"
+  },
+  {
+   "label": "MO43_PE20",
+   "state": "bulk LCP as prepared, sealed paste holder (H2 component)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2+Lalpha",
+   "spacing_value": 7.625,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (HII column)"
+  },
+  {
+   "label": "MO43_PE20",
+   "state": "bulk LCP as prepared, sealed paste holder (Lalpha component)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2+Lalpha",
+   "spacing_value": 4.887,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 (Lalpha column); Section 3.2"
+  },
+  {
+   "label": "MO38_PE25",
+   "state": "bulk LCP as prepared, sealed paste holder (H2 component)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2+Lalpha",
+   "spacing_value": 7.996,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (HII column)"
+  },
+  {
+   "label": "MO38_PE25",
+   "state": "bulk LCP as prepared, sealed paste holder (Lalpha component)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2+Lalpha",
+   "spacing_value": 4.913,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 (Lalpha column); Section 3.2"
+  },
+  {
+   "label": "MO33_PE30",
+   "state": "bulk LCP as prepared, sealed paste holder (H2 component)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2+Lalpha",
+   "spacing_value": 8.7,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1 (HII column)"
+  },
+  {
+   "label": "MO33_PE30",
+   "state": "bulk LCP as prepared, sealed paste holder (Lalpha component)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2+Lalpha",
+   "spacing_value": 5.009,
+   "spacing_unit": "nm",
+   "spacing_type": "d_spacing",
+   "method": "SAXS",
+   "src": "Table 1 (Lalpha column); Section 3.2"
+  },
+  {
+   "label": "MO63_TC1",
+   "state": "bulk LCP as prepared, sealed paste holder (H2 coexisting with unidentified phase)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2+unidentified",
+   "spacing_value": 6.732,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Section 3.2"
+  },
+  {
+   "label": "MO63_TC5",
+   "state": "bulk LCP as prepared, sealed paste holder (H2 coexisting with unidentified phase)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2+unidentified",
+   "spacing_value": 6.379,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Section 3.2"
+  },
+  {
+   "label": "MO63_TC10",
+   "state": "bulk LCP as prepared, sealed paste holder (H2 coexisting with unidentified phase)",
+   "temp_raw": "25 °C",
+   "with_drug": true,
+   "phase": "H2+unidentified",
+   "spacing_value": 6.061,
+   "spacing_unit": "nm",
+   "spacing_type": "lattice_parameter",
+   "method": "SAXS",
+   "src": "Table 1; Section 3.2"
+  }
+ ],
+ "phase_diagrams": [],
+ "rheology": [],
+ "release": [
+  {
+   "test": "In vitro VHCl release test I",
+   "labels": [
+    "MO63",
+    "MO43_PE20",
+    "MO38_PE25",
+    "MO33_PE30",
+    "MO63_TC1",
+    "MO63_TC5",
+    "MO63_TC10"
+   ],
+   "apparatus": "membraneless",
+   "mwco_kda": null,
+   "sample": "10–20 mg insert (2 mm diameter × 4 mm length)",
+   "medium": "simulated tear fluid (NaHCO3 0.218, NaCl 0.678, CaCl2·2H2O 0.0084, KCl 0.138 g/100.0 mL)",
+   "medium_ph": 7.4,
+   "volume_ml": 1,
+   "temp_c": 32,
+   "agitation": "shaken at 300 rpm (Eppendorf Comfort thermomixer)",
+   "replacement": null,
+   "duration_raw": "2880 min",
+   "sampling_raw": "0, 5, 10, 30, 60, 120, 180, 360, 600, 1440, 2880 min",
+   "figure": "Fig 3; Fig 4",
+   "points": [
+    {
+     "label": "MO63",
+     "t_raw": 1440,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 2.73,
+     "pct_hi": null,
+     "sd": 0.3,
+     "src": "Section 1; Section 3.3 (from ref [37])"
+    },
+    {
+     "label": "MO43_PE20",
+     "t_raw": 1440,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 25.17,
+     "pct_hi": null,
+     "sd": 4.1,
+     "src": "Section 4 text"
+    },
+    {
+     "label": "MO38_PE25",
+     "t_raw": 1440,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 42.22,
+     "pct_hi": null,
+     "sd": 8.3,
+     "src": "Section 4 text"
+    },
+    {
+     "label": "MO33_PE30",
+     "t_raw": 1440,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 65.61,
+     "pct_hi": null,
+     "sd": 4.8,
+     "src": "Section 3.3 text; Section 4 text"
+    },
+    {
+     "label": "MO33_PE30",
+     "t_raw": 2880,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 63.18,
+     "pct_hi": null,
+     "sd": 9.6,
+     "src": "Section 3.3 text; Section 4 text"
+    },
+    {
+     "label": "MO63_TC10",
+     "t_raw": 1440,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 26.46,
+     "pct_hi": null,
+     "sd": 15.0,
+     "src": "Section 3.3 text"
+    },
+    {
+     "label": "MO63_TC5",
+     "t_raw": 2880,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 23.81,
+     "pct_hi": null,
+     "sd": 3.6,
+     "src": "Section 4 text"
+    },
+    {
+     "label": "MO63_TC10",
+     "t_raw": 2880,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 41.12,
+     "pct_hi": null,
+     "sd": 6.5,
+     "src": "Section 3.3 text; Section 4 text"
+    }
+   ],
+   "kinetics": [
+    {
+     "label": "MO43_PE20",
+     "model": "Higuchi (linear vs square root of time, early time points)",
+     "params": "R2 = 0.9327–0.9538 across PE formulations",
+     "src": "Section 2.2.2; Section 3.3; Fig 3b"
+    },
+    {
+     "label": "MO38_PE25",
+     "model": "Higuchi (linear vs square root of time, early time points)",
+     "params": "R2 = 0.9327–0.9538 across PE formulations",
+     "src": "Section 2.2.2; Section 3.3; Fig 3b"
+    },
+    {
+     "label": "MO33_PE30",
+     "model": "Higuchi (linear vs square root of time, early time points)",
+     "params": "R2 = 0.9327–0.9538 across PE formulations",
+     "src": "Section 2.2.2; Section 3.3; Fig 3b"
+    },
+    {
+     "label": "MO63_TC1",
+     "model": "Higuchi (linear vs square root of time, early time points)",
+     "params": "R2 = 0.8973–0.9832 across TC formulations",
+     "src": "Section 2.2.2; Section 3.3; Fig 4b"
+    },
+    {
+     "label": "MO63_TC5",
+     "model": "Higuchi (linear vs square root of time, early time points)",
+     "params": "R2 = 0.8973–0.9832 across TC formulations",
+     "src": "Section 2.2.2; Section 3.3; Fig 4b"
+    },
+    {
+     "label": "MO63_TC10",
+     "model": "Higuchi (linear vs square root of time, early time points)",
+     "params": "R2 = 0.8973–0.9832 across TC formulations",
+     "src": "Section 2.2.2; Section 3.3; Fig 4b"
+    }
+   ]
+  },
+  {
+   "test": "In vitro VHCl release test II",
+   "labels": [
+    "MO33_PE30"
+   ],
+   "apparatus": "other",
+   "mwco_kda": null,
+   "sample": "about 1 g injected into cartridge with 5 mg/mL hyaluronic acid gel",
+   "medium": "carbonate buffer (chamber) with 5 mg/mL hyaluronic acid gel artificial ECM (cartridge)",
+   "medium_ph": 7.4,
+   "volume_ml": 300,
+   "temp_c": 32,
+   "agitation": "stirring at 200 rpm",
+   "replacement": null,
+   "duration_raw": "4320 min",
+   "sampling_raw": "0, 60, 120, 180, 240, 360, 480, 960, 1440, 2160, 2880, 3600, 4320 min",
+   "figure": "Fig 5",
+   "points": [
+    {
+     "label": "MO33_PE30",
+     "t_raw": 1440,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 18.8,
+     "pct_hi": null,
+     "sd": 0.8,
+     "src": "Section 3.4 text; Section 4 text"
+    },
+    {
+     "label": "MO33_PE30",
+     "t_raw": 2880,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 32.85,
+     "pct_hi": null,
+     "sd": 0.1,
+     "src": "Section 4 text"
+    },
+    {
+     "label": "MO33_PE30",
+     "t_raw": 4320,
+     "t_unit": "min",
+     "op": "=",
+     "pct": 44.75,
+     "pct_hi": null,
+     "sd": 0.9,
+     "src": "Section 3.4 text"
+    }
+   ],
+   "kinetics": []
+  }
+ ],
+ "permeation": [],
+ "invivo": [],
+ "digitize": [
+  "Fig 3a: Test I release curves of 3 PE-modulated LCP formulations (20, 25, 30% w/w PE) over 2880 min",
+  "Fig 3b: Higuchi plot (% VHCl released vs square root of time) of 3 PE-modulated LCP formulations",
+  "Fig 4a: Test I release curves of 3 TC-modulated LCP formulations (1, 5, 10% w/w TC) over 2880 min",
+  "Fig 4b: Higuchi plot (% VHCl released vs square root of time) of 3 TC-modulated LCP formulations",
+  "Fig 5: Test II release curves of 2 samples (MO33_PE30 LCP and VHCl control solution) over 4320 min"
+ ],
+ "flags": [
+  "Formulation labels (MO63, MO53_PE10..MO33_PE30, MO63_TC1..MO63_TC10) were assigned from Table 1 percentages as the article uses descriptive names.",
+  "In TC formulations, TC (1–10% w/w) and VHCl (9.5% w/w) are percentages in the aqueous solution, which is 30% w/w of formulation.",
+  "Table 1 prints HII structure parameter for MO63 (ref [37]) as '6538 ± 0.02(37)' nm, an obvious missing-decimal typo for 6.538 nm.",
+  "MO63 baseline SAXS and 1440 min release (2.73 ± 0.3%) are cited from the authors' prior study [37] using the same MO/PO/VHCl composition.",
+  "For MO53_PE10, SAXS showed H2 plus one extra peak tentatively indexed as Ia3d (12.1387 nm) or Lalpha (4.965 nm, in parentheses).",
+  "Table 1 also reports calculated hexagonal water channel radii from Equation 1 (3.70 nm for MO63; 4.63–6.63 nm for PE; 3.81–3.43 nm for TC).",
+  "Release test II cartridge membrane cutoff is printed as '1,00,000 Da' (Section 2.2.2); mwco_kda left null due to unit and comma ambiguity.",
+  "Control VHCl solution (6 g/100 mL) in release test II released 81.40 ± 2.5% during the first 1440 min (Section 2.2.2; Section 3.4).",
+  "Section 4 states 2 h Test I release was up to 26% (PE) and 16% (TC) of total VHCl diffused (ambiguous basis).",
+  "Slight VHCl release decrease after 1440 min for 25–30% PE in Test I was attributed by authors to polypropylene tube adsorption (Section 4)."
+ ],
+ "_extracted_by": "gemini-4-carbon-high@agy@prompt_v1"
+}
